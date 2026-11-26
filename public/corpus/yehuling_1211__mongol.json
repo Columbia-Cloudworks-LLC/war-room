@@ -1,0 +1,3491 @@
+{
+  "briefingId": "yehuling_1211__mongol",
+  "battleId": "yehuling_1211",
+  "factionName": "Mongol army (Chinggis Khan)",
+  "commanderTitle": "Chinggis Khan",
+  "commander": {
+    "rank": "Khan",
+    "name": "Chinggis Khan",
+    "sourceIds": [
+      "shengwu_qinzheng_lu",
+      "yuan_shi_1"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/yehuling_1211/portraits/chinggis.jpg",
+        "width": 500,
+        "height": 667,
+        "credit": "Unknown court painter. National Palace Museum, Taipei (album of Yuan emperor portraits), digitized by the museum; via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait_(cropped).jpg"
+      },
+      "dated": "14th century (as catalogued on Commons)",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.937
+      },
+      "sourceIds": [
+        "commons_yuanemperoralbumgenghisportrait_cropped_"
+      ],
+      "identification": "A posthumous court portrait from the Yuan album of emperors, painted long after his death (the record dates it only to the 14th century) and not from life. It is no evidence of how he looked in 1211."
+    }
+  },
+  "flag": {
+    "name": "Modern flag for the Mongol Empire: a purported banner of Genghis Khan, a falcon and nine tails (unofficial design from Wikimedia Commons, filed there as conjectural; the state flew no national flag)",
+    "image": {
+      "file": "exhibits/yehuling_1211/portraits/flag-mongol-banner-genghis.png",
+      "width": 960,
+      "height": 600,
+      "credit": "Paolo Interdonato, after a flag by William G. Crampton. Wikimedia Commons",
+      "license": "CC0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Purputed_banner_of_Genghis_Khan.png"
+    },
+    "sourceIds": [
+      "commons_purputed_banner_of_genghis_khan"
+    ]
+  },
+  "setting": {
+    "location": "The Mongol army before the Yehuling ridge, at Huan'erzui as the Shengwu qinzheng lu has it",
+    "localTime": "Before the fight; no source gives the day or the hour",
+    "dateLabel": "1211, as the Shengwu qinzheng lu has it; the eighth month (autumn), by the Jin shi"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "NORTH_CHINA_FRONTIER",
+  "accentPool": [
+    "en-MN",
+    "en-CN"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Myriarch",
+      "name": "Muqali",
+      "post": "Commander of the ten thousand of the left wing",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-MN",
+        "age": 41
+      },
+      "sourceIds": [
+        "secret_history_rachewiltz",
+        "yuan_shi_1",
+        "yuan_shi_119"
+      ]
+    },
+    {
+      "role": "INTEL",
+      "rank": "Officer in the Jin army (no title recorded)",
+      "name": "Shimo Ming'an",
+      "post": "Sent by Jiujin to the Mongol line; has ridden over to the Khan",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-CN",
+        "age": 47
+      },
+      "sourceIds": [
+        "shengwu_qinzheng_lu",
+        "yuan_shi_150"
+      ]
+    }
+  ],
+  "rootNodeId": "ops_ridge",
+  "nodes": {
+    "ops_ridge": {
+      "nodeId": "ops_ridge",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The Jin army north of Yehuling",
+      "summaryText": "The Jin army is drawn up north of Yehuling, and it is called four hundred thousand. The ridge is high, with a deep ravine. Muqali: they are many and we are few; unless we fight to the death they will not easily be broken.",
+      "transcript": "Khan, we took Yunzhong and Jiuyuan, and advanced to lay siege to Fuzhou. Now the Jin army is drawn up north of Yehuling. It is called four hundred thousand. That is the name it goes by, not a count. Yehuling is the ridge on the road south of Fuzhou. At the top it is very high. A deep ravine runs through the middle, and in summer and autumn it carries much water. On the far side the road comes down into the county of Xuanping. The Jin made Xuanping a county because their army on the northern frontier used to be stationed there. Beyond it the road runs on to Xuande, and from there to Huailai. In the Year of the Tiger you gave me the ten thousand of the left wing. You sent Chagan to look at their strength. And Ming'an has ridden over from their line. They are many, and we are few. Unless we fight to the death, they will not easily be broken.",
+      "mapState": {
+        "center": {
+          "lat": 40.88,
+          "lon": 114.85
+        },
+        "zoom": 4.3,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.0171,
+          "lon": 114.7333,
+          "label": "Yehuling"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_ridge_0",
+          "triggerTerm": "look at their strength",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_chagan"
+        },
+        {
+          "anchorId": "a_ops_ridge_1",
+          "triggerTerm": "ridden over from their line",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_envoy"
+        },
+        {
+          "anchorId": "a_ops_ridge_2",
+          "triggerTerm": "the road south of Fuzhou",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        }
+      ],
+      "sourceIds": [
+        "jin_shi_24",
+        "secret_history_rachewiltz",
+        "shengwu_qinzheng_lu",
+        "yuan_shi_119",
+        "yuan_shi_120",
+        "yuan_shi_150",
+        "zhou_boqi_hucong_ji"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "siege of Fuzhou",
+            "refs": [
+              {
+                "featureId": "site_fuzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "called 400,000",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "a name, not a count",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the road south",
+            "refs": [
+              {
+                "featureId": "route_south"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_zhou_boqi",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "very high",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_zhou_boqi",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the ravine",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_zhou_boqi",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "down to Xuanping",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "site_xuanping"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 40.8,
+              "lon": 114.85
+            },
+            "zoom": 8
+          },
+          "exhibit": {
+            "exhibitId": "doc_zhou_boqi",
+            "highlight": [
+              3
+            ]
+          },
+          "underlay": [
+            "map_zhili_dhalde_1735"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "site_xuanping"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 40.8,
+              "lon": 114.85
+            },
+            "zoom": 8
+          },
+          "exhibit": {
+            "exhibitId": "doc_jinshi_geography",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "underlay": [
+            "map_zhili_dhalde_1735"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "on to Xuande",
+            "refs": [
+              {
+                "featureId": "site_xuanping"
+              },
+              {
+                "featureId": "site_xuande"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 40.8,
+              "lon": 114.85
+            },
+            "zoom": 8
+          },
+          "exhibit": {
+            "exhibitId": "doc_zhou_boqi",
+            "highlight": [
+              4,
+              5
+            ]
+          },
+          "underlay": [
+            "map_zhili_dhalde_1735"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_muqali_secret_history",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "you sent Chagan",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              2
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 41.05,
+              "lon": 114.73
+            },
+            "zoom": 9
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "note": "Ming'an",
+            "side": "ENEMY",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mingan_yuanshi",
+            "highlight": [
+              0
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 41.05,
+              "lon": 114.73
+            },
+            "zoom": 9
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "many against few",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              4
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 41.05,
+              "lon": 114.73
+            },
+            "zoom": 9
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "fight to the death",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_muqali_yuanshi",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "ops_march": {
+      "nodeId": "ops_march",
+      "parentId": "ops_ridge",
+      "advisorRole": "OPS",
+      "title": "From the Kerulen to Fuzhou",
+      "summaryText": "The Kerulen in spring; Hucha'er sent to scout the western border; in autumn the host sworn, Dashuiluo, Wushabao, Chang, Huan and Fu taken, inside the Jin boundary. Why the Khan marches.",
+      "transcript": "Khan, in the spring you lay on the Kerulen. You sent the general Hucha'er with two thousand horse to scout the western border. In the autumn you swore the host to the southern campaign. We took Dashuiluo first. Then we took Wushabao, and the prefectures of Chang, Huan and Fu. The Jin boundary runs across the north of Huan, Fu and Chang. Along the hills the Jin have dug a trench as their frontier, to divide the north from the south. The Jin killed your kinsman Ambaghai, and you mean to avenge him. Deserters from the Jin told you that their ruler Jing killed his own kinsmen and grew more dissolute by the day, and you said that now your march had a just cause. When Yongji came to you as the Jin envoy, you gave him no ceremony. Now he is their emperor, and you have asked how such a weakling could be emperor of the Central Plain. Yelü Ahai, grandson of a Jin prefect of Huanzhou, has told you that the Jin do not keep up their defences, and that their fall can be awaited.",
+      "mapState": {
+        "center": {
+          "lat": 41.72,
+          "lon": 115.3
+        },
+        "zoom": 2.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 41.1482,
+          "lon": 114.7163,
+          "label": "Fuzhou"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_march_0",
+          "triggerTerm": "the prefectures of Chang, Huan and Fu",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_envoy"
+        },
+        {
+          "anchorId": "a_ops_march_1",
+          "triggerTerm": "swore the host to the southern campaign",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_hunegen"
+        },
+        {
+          "anchorId": "a_ops_march_2",
+          "triggerTerm": "their fall can be awaited",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ridge"
+        }
+      ],
+      "sourceIds": [
+        "jin_shi_24",
+        "shengwu_qinzheng_lu",
+        "yuan_shi_1",
+        "yuan_shi_118",
+        "yuan_shi_119",
+        "yuan_shi_150"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_shengwu_campaign",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_shengwu_campaign",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "obj_mongol_bronze_helmet"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_shengwu_campaign",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Chang, Huan, Fu",
+            "refs": [
+              {
+                "featureId": "zone_changzhou"
+              },
+              {
+                "featureId": "zone_huanzhou"
+              },
+              {
+                "featureId": "site_fuzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_campaign",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the boundary lies north of them",
+            "refs": [
+              {
+                "featureId": "zone_huanzhou"
+              },
+              {
+                "featureId": "zone_changzhou"
+              },
+              {
+                "featureId": "site_fuzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_jinshi_geography",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_jin_boundary_wall_qingzhou"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_yuanshi_march",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_yuanshi_march",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_yuanshi_march",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_yuanshi_march",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_yuanshi_march",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "intel_envoy": {
+      "nodeId": "intel_envoy",
+      "parentId": "ops_ridge",
+      "advisorRole": "INTEL",
+      "title": "Jiujin's message",
+      "summaryText": "Ming'an, a man of Huanzhou under Jiujin, says the Jin have set Jiujin and Wannu with a great army on Yehuling, with Husha behind. Jiujin sent him to ask why the Khan took up arms, and to rebuke him. He rode over, and is bound until the fight is done.",
+      "transcript": "Khan, I am Ming'an, a man of Huanzhou. Huanzhou is in your hands now, with Chang and Fu. I serve under Jiujin, the pacification commissioner. The Jin have set Jiujin and the army supervisor Wannu at the head of a great army on Yehuling. Husha, a participant in the government, comes on behind them with an army in support. Jiujin gave me my orders himself. He said: you were sent north once, and you know the Khan well. Go to his line, and ask him why he has taken up arms, and what wrong the Jin have done him. And if it is not so, rebuke him. At your line I said what I was taught to say. Then I rode over to you. You have had me bound, and you say you will question me when the fight is done.",
+      "mapState": {
+        "center": {
+          "lat": 41.05,
+          "lon": 114.73
+        },
+        "zoom": 9,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.0171,
+          "lon": 114.7333,
+          "label": "Yehuling"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_envoy_0",
+          "triggerTerm": "a great army on Yehuling",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_hunegen"
+        },
+        {
+          "anchorId": "a_intel_envoy_1",
+          "triggerTerm": "Huanzhou is in your hands",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        },
+        {
+          "anchorId": "a_intel_envoy_2",
+          "triggerTerm": "question me when the fight is done",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ridge"
+        }
+      ],
+      "sourceIds": [
+        "shengwu_qinzheng_lu",
+        "yuan_shi_150"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Huanzhou",
+            "refs": [
+              {
+                "featureId": "zone_huanzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mingan_yuanshi",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "taken",
+            "refs": [
+              {
+                "featureId": "zone_huanzhou"
+              },
+              {
+                "featureId": "zone_changzhou"
+              },
+              {
+                "featureId": "site_fuzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_campaign",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "obj_jin_bronze_seal_1172"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "before I came",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "he said",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "earlier": "go to his line",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "if it is not so",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "at your line",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "note": "rode over",
+            "side": "ENEMY",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "bound",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_shengwu_mingan",
+            "highlight": [
+              6
+            ]
+          }
+        }
+      ]
+    },
+    "ops_hunegen": {
+      "nodeId": "ops_hunegen",
+      "parentId": "intel_envoy",
+      "advisorRole": "OPS",
+      "title": "Two bodies before Hünegen Daba'an",
+      "summaryText": "While the Khan lay at Fuzhou, the Jurchen commanders Gyu-gin and On-nu came on ahead and halted in battle order on Hünegen Daba'an. Word came at the meal; the army poured out its cauldrons and stands in two bodies at Kuan-jiu. Gyu-gin's man Min-an is held until after the battle.",
+      "transcript": "Khan, you lay at Fuzhou. Meanwhile the Jurchen commanders, Gyu-gin and On-nu, each a commander of ten thousand, marched out in front with a great army. They have halted in battle order on the hill of Hünegen Daba'an. Our name for it means the Fox Pass; the Jin call it Yehuling. When word came, the army had cooked its food and was eating. We poured out the cauldrons and moved off at once. Now we stand in two bodies at the place called Kuan-jiu, waiting for the enemy to come. You keep both watching for the enemy's approach, and you have drawn up the ranks for battle. The Altan Khan's army is very numerous. Gyu-gin has sent you an amir, Min-an, who was among us before and knows you. Min-an asked what wrong you had seen from them, that you came against them with such an army. You ordered him seized and held, to be questioned about his words after the battle.",
+      "mapState": {
+        "center": {
+          "lat": 41.06,
+          "lon": 114.73
+        },
+        "zoom": 8,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.085,
+          "lon": 114.725,
+          "label": "Kuan-jiu: our army"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_hunegen_0",
+          "triggerTerm": "sent you an amir, Min-an",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_envoy"
+        },
+        {
+          "anchorId": "a_ops_hunegen_1",
+          "triggerTerm": "watching for the enemy's approach",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_chagan"
+        }
+      ],
+      "sourceIds": [
+        "rashid_k2_t8",
+        "secret_history_rachewiltz",
+        "shengwu_qinzheng_lu",
+        "vostlit_same_translator_s_notes_to"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Fuzhou",
+            "refs": [
+              {
+                "featureId": "site_fuzhou"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Gyu-gin and On-nu",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "obj_jin_dutong_seal"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "note": "to Kuan-jiu",
+            "earlier": "when word came",
+            "refs": [
+              {
+                "featureId": "site_fuzhou"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Kuan-jiu (approximate)",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "obj_mongol_iron_helmet"
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Min-an",
+            "side": "ENEMY",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Min-an asks why",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "held",
+            "refs": [
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rashid",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "ops_chagan": {
+      "nodeId": "ops_chagan",
+      "parentId": "ops_ridge",
+      "advisorRole": "OPS",
+      "title": "Chagan's look at the Jin",
+      "summaryText": "The Jin general Dingxue holds Yehuling with a heavy force. Chagan, sent to see how strong the Jin really are, says their horses' feet move lightly and that they are not to be feared.",
+      "transcript": "Khan, Chagan is back from Yehuling. You sent him to spy out how strong the Jin really are. Chagan, first named Yide, is a Tangut of the Umi clan. The Jin general Dingxue holds Yehuling with a heavy force. He says their horses' feet move lightly. In his words, they are not to be feared.",
+      "mapState": {
+        "center": {
+          "lat": 41.03,
+          "lon": 114.73
+        },
+        "zoom": 9,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.0171,
+          "lon": 114.7333,
+          "label": "Yehuling"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_chagan_0",
+          "triggerTerm": "holds Yehuling with a heavy force",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ridge"
+        }
+      ],
+      "sourceIds": [
+        "yuan_shi_120"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "map_xuanfu_biantu_1558"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "you sent him",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Dingxue",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Chagan's report",
+            "refs": [
+              {
+                "featureId": "zone_jin"
+              },
+              {
+                "featureId": "zone_ours"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_jin"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_chagan_yuanshi",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_fuzhou",
+      "kind": "SITE",
+      "label": "Fuzhou",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.1482,
+        "lon": 114.7163
+      },
+      "overlays": [],
+      "sourceIds": [
+        "jin_shi_24",
+        "rashid_k2_t8",
+        "secret_history_rachewiltz",
+        "shengwu_qinzheng_lu",
+        "zhai_fei_2024_abstract"
+      ]
+    },
+    {
+      "featureId": "zone_jin",
+      "kind": "ZONE",
+      "label": "Jin army, Yehuling",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 41.0171,
+        "lon": 114.7333
+      },
+      "radiusKm": 5,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ming_shi_40",
+        "shengwu_qinzheng_lu",
+        "yuan_shi_119"
+      ]
+    },
+    {
+      "featureId": "zone_ours",
+      "kind": "ZONE",
+      "label": "Our army (approximate)",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 41.085,
+        "lon": 114.725
+      },
+      "radiusKm": 5,
+      "overlays": [],
+      "sourceIds": [
+        "rashid_k2_t8",
+        "shengwu_qinzheng_lu",
+        "tu_ji_mengwuer_3",
+        "vostlit_same_translator_s_notes_to"
+      ]
+    },
+    {
+      "featureId": "route_south",
+      "kind": "ROUTE",
+      "label": "Road south over the ridge",
+      "allegiance": "NEUTRAL",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": 41.1482,
+          "lon": 114.7163
+        },
+        {
+          "lat": 41.0171,
+          "lon": 114.7333
+        },
+        {
+          "lat": 40.679,
+          "lon": 114.6966
+        },
+        {
+          "lat": 40.6067,
+          "lon": 115.0722
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "zhou_boqi_hucong_ji"
+      ]
+    },
+    {
+      "featureId": "site_xuanping",
+      "kind": "SITE",
+      "label": "Xuanping",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 40.679,
+        "lon": 114.6966
+      },
+      "overlays": [],
+      "sourceIds": [
+        "jin_shi_24"
+      ]
+    },
+    {
+      "featureId": "site_xuande",
+      "kind": "SITE",
+      "label": "Xuande",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 40.6067,
+        "lon": 115.0722
+      },
+      "overlays": [],
+      "sourceIds": [
+        "jin_shi_24",
+        "ming_shi_40"
+      ]
+    },
+    {
+      "featureId": "zone_huanzhou",
+      "kind": "ZONE",
+      "label": "Huanzhou (taken)",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 42.2718,
+        "lon": 115.9835
+      },
+      "radiusKm": 10,
+      "overlays": [],
+      "sourceIds": [
+        "shengwu_qinzheng_lu"
+      ]
+    },
+    {
+      "featureId": "zone_changzhou",
+      "kind": "ZONE",
+      "label": "Changzhou (taken; site disputed)",
+      "allegiance": "FRIENDLY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": 41.72,
+        "lon": 115.13
+      },
+      "radiusKm": 30,
+      "overlays": [],
+      "sourceIds": [
+        "jin_shi_24",
+        "shengwu_qinzheng_lu",
+        "state_council_2006_sites"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_jin_boundary_wall_qingzhou",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "A stretch of the Jin boundary wall north of Qingzhou, Inner Mongolia",
+      "caption": "A Jin dynasty earthen boundary wall (the 金界壕) north of Qingzhou, in modern Bailin Youqi, Inner Mongolia, photographed on 30 September 2017: a later view of the frontier work in another part of its length, far to the north-east of the Yehuling frame; the grass, track and road in the picture are modern.",
+      "dated": "30 September 2017",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/yehuling_1211/jin-boundary-wall-qingzhou.jpg",
+        "width": 1280,
+        "height": 960,
+        "credit": "BabelStone, Wikimedia Commons (resized)",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Jin_earth_wall_at_Qingzhou_2.jpg"
+      },
+      "sourceIds": [
+        "commons_jin_earth_wall_qingzhou_2"
+      ]
+    },
+    {
+      "exhibitId": "obj_jin_bronze_seal_1172",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Jin bronze seal dated 1172: Hedong South Circuit, commander of troops",
+      "caption": "A Jin dynasty bronze seal inscribed \"河東南路兵馬都總管印\", dated on its back to the 12th year of the Dading era (1172): an official seal of the kind a Jin command used, photographed in a museum.",
+      "dated": "1172 (seal); photographed 2 August 2011",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/yehuling_1211/jin-bronze-seal-1172.jpg",
+        "width": 960,
+        "height": 960,
+        "credit": "BabelStone, Wikimedia Commons (resized)",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bronze_seal_of_1172.jpg"
+      },
+      "sourceIds": [
+        "commons_bronze_seal_of_1172"
+      ]
+    },
+    {
+      "exhibitId": "obj_jin_dutong_seal",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Jin seal \"都統之印\" (seal of the dutong)",
+      "caption": "A Jin dynasty seal reading \"都統之印\", photographed on 12 May 2016 at the Liao and Jin City Wall Museum; the record dates it only to the Jin dynasty (1115-1234).",
+      "dated": "Jin dynasty (1115-1234); photographed 12 May 2016",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/yehuling_1211/jin-dutong-seal.jpg",
+        "width": 960,
+        "height": 918,
+        "credit": "三猎, Wikimedia Commons (resized)",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%83%BD%E7%BB%9F%E4%B9%8B%E5%8D%B0.JPG"
+      },
+      "sourceIds": [
+        "commons_jin_dutong_seal"
+      ]
+    },
+    {
+      "exhibitId": "obj_mongol_iron_helmet",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Iron helmet, Mongol Empire (Inner Mongolia Museum)",
+      "caption": "An iron helmet labelled \"Mongol Empire\", on show in the Inner Mongolian History Gallery of the Inner Mongolia Museum, Hohhot, photographed on 14 July 2015; the record gives no date within the Mongol Empire and no find-place, and the cloth lappets are part of the display.",
+      "dated": "Mongol Empire (undated); photographed 14 July 2015",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/yehuling_1211/mongol-iron-helmet.jpg",
+        "width": 1280,
+        "height": 853,
+        "credit": "Gary Todd, Wikimedia Commons (resized)",
+        "license": "CC0 1.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Iron_Helmet,_Mongol_Empire_(19219750434).jpg"
+      },
+      "sourceIds": [
+        "commons_iron_helmet_mongol_empire"
+      ]
+    },
+    {
+      "exhibitId": "obj_mongol_bronze_helmet",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Bronze helmet, Mongol Empire (Inner Mongolia Museum)",
+      "caption": "A bronze helmet labelled \"Mongol Empire\", on show in the Inner Mongolian History Gallery of the Inner Mongolia Museum, Hohhot, photographed on 14 July 2015; the record gives no date within the Mongol Empire and no find-place.",
+      "dated": "Mongol Empire (undated); photographed 14 July 2015",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/yehuling_1211/mongol-bronze-helmet.jpg",
+        "width": 1280,
+        "height": 853,
+        "credit": "Gary Todd, Wikimedia Commons (resized)",
+        "license": "CC0 1.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bronze_Helmet,_Mongol_Empire_(19219793614).jpg"
+      },
+      "sourceIds": [
+        "commons_bronze_helmet_mongol_empire"
+      ]
+    },
+    {
+      "exhibitId": "map_zhili_dhalde_1735",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Province de Pe-tche-li (Beizhili), from Du Halde, 1735",
+      "caption": "Map of the Qing province of Beizhili, now Hebei, Beijing and Tianjin, credited to Jean-Baptiste du Halde and Jean-Baptiste d'Anville and dated 1735 (Bibliothèque nationale de France). A map made more than five centuries after 1211, shown only for the lie of the land between the plateau edge and Peking and for the old names: it is no document of the battle.",
+      "dated": "1735",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/yehuling_1211/zhili-map-1735.jpg",
+        "width": 1920,
+        "height": 2444,
+        "credit": "Jean-Baptiste du Halde; Jean-Baptiste d'Anville. Bibliothèque nationale de France, département Cartes et plans (via Wikimedia Commons)",
+        "license": "Public domain (Commons file page: \"This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.\")",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Province_de_Pe-tche-li_-_(tir%C3%A9e_du_P._Duhalde)_-_btv1b5963042k.jpg"
+      },
+      "georeference": {
+        "lon": [
+          0.003909078674,
+          0.00003503784927,
+          112.9012831
+        ],
+        "lat": [
+          -0.000003974158024,
+          -0.002969932335,
+          41.83374896
+        ],
+        "controlPoints": 15,
+        "rmsMetres": 2007,
+        "neatline": [
+          135,
+          115,
+          1648,
+          2216
+        ]
+      },
+      "sourceIds": [
+        "commons_province_de_pe_tche_li_duhalde_1735"
+      ],
+      "note": "Suits both sides. Georeferenced on 15 towns (RMS 2.0 km, worst 3.2 km); hold-out Yutian 1.3 km, Pinggu 6.8 km, Zhangjiakou gate 9.3 km. Use as an underlay only where the chart is Xuanhua-to-Peking scale; its north edge is the Great Wall at about 41.3 N, so the plateau, Zhangbei and Yehuling are off it."
+    },
+    {
+      "exhibitId": "map_xuanfu_biantu_1558",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Xuanfu frontier map (Xuanfu bian tu), 1558",
+      "caption": "A Ming frontier map of 1558 of this country: the Xuanfu frontier map from Luo Hongxian's Enlarged Atlas (Guang yu tu), vol. 2, in the Library of Congress copy of Hu Song's 1558 revision of Zhu Siben's maps; each square is 100 by 100 li. A picture-map made more than three centuries after 1211, shown whole, not for any distance or any name on it.",
+      "dated": "1558",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/yehuling_1211/xuanfu-bian-tu-1558.jpg",
+        "width": 1920,
+        "height": 2051,
+        "credit": "Zhu Siben, redrafted and revised by Luo Hongxian; Hu Song's 1558 revision. Library of Congress, Geography and Map Division (via Wikimedia Commons)",
+        "license": "Public domain (Commons file page: \"This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.\")",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-9.jpg"
+      },
+      "sourceIds": [
+        "commons_guang_yu_tu_xuanfu_loc_2008623187_9"
+      ],
+      "note": "Suits both sides. Not georeferenced (a picture-map on a nominal 100 li grid). Lettering, read by eye and NOT voted: 野狐 (Yehu), 膳房 (Shanfang), 宣平, 萬全 area names and 京師 / 通州 at the lower right; names need printedOn claims and 3-vote verification before any caption or highlight uses them."
+    },
+    {
+      "exhibitId": "doc_muqali_yuanshi",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Muqali in the Yuan shi",
+      "caption": "Muqali's biography, Yuan shi juan 119 (compiled 1370, under the Mongol dynasty). It dates the siege of Fuzhou and the charge to 1212; other texts date the fight otherwise.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Yuan shi, juan 119: Muqali",
+        "lines": [
+          "Of the Jalair people, living east of the Anan (Onon) river",
+          "1206 (bingyin): the Khan first names Muqali and Bo'orchu commanders of the left and right ten-thousands",
+          "Under 1212 (renshen): he attacks Yunzhong and Jiuyuan, takes them, and advances to besiege Fuzhou",
+          "The Jin army is 號四十萬, \"called 400,000\", drawn up north of Yehuling: a reported name, not a count",
+          "Muqali: \"they are many and we few; unless we fight to the death, they will not easily be broken\""
+        ]
+      },
+      "sourceIds": [
+        "yuan_shi_119"
+      ]
+    },
+    {
+      "exhibitId": "doc_muqali_secret_history",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Muqali in the Secret History",
+      "caption": "The Secret History of the Mongols, section 206, in Igor de Rachewiltz's translation (the Mongol text is of the thirteenth century).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Secret History, section 206",
+        "lines": [
+          "The Khan gives Muqali the title gui ong",
+          "and puts him in charge of the ten thousand men of the left wing, extending eastwards"
+        ]
+      },
+      "sourceIds": [
+        "secret_history_rachewiltz"
+      ]
+    },
+    {
+      "exhibitId": "doc_zhou_boqi",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The road over the ridge, Zhou Boqi 1352",
+      "caption": "Zhou Boqi, Hucong ji, a journey of 1352: how the Yehuling and the road south looked to a Yuan traveller 140 years after 1211. Distances are his, in li.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Zhou Boqi, Hucong ji (1352)",
+        "lines": [
+          "From Xinghe, thirty li to the Yehuling",
+          "The top is \"very high, wind cold\"",
+          "\"A deep ravine in the centre\", with much water in summer and autumn",
+          "The way winds down to Desheng kou, in Xuanping county, 14 li north of Xuanping town",
+          "Fifty li on from Xuanping: Shunning fu, the old Xuande fu",
+          "Then Jiming shan, past the western hills of Langju, to Huailai county"
+        ]
+      },
+      "sourceIds": [
+        "zhou_boqi_hucong_ji"
+      ]
+    },
+    {
+      "exhibitId": "doc_jinshi_geography",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Jin shi geography treatise",
+      "caption": "Jin shi juan 24, the geography treatise (compiled 1344, under the Mongol dynasty), on the Jin counties and the frontier.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Jin shi, juan 24: geography",
+        "lines": [
+          "Xuanping county was set up in Cheng'an 2 (1197) from the town of Daxin",
+          "\"because the army on the northern frontier had been stationed in this place\"",
+          "The Jin boundary ran across the north of Qing, Huan, Fu, Chang and Jing prefectures, out beyond the Tianshan, so as to enclose Dongsheng",
+          "Changzhou was re-established at Gou Lake (狗濼), under Fuzhou"
+        ]
+      },
+      "sourceIds": [
+        "jin_shi_24"
+      ]
+    },
+    {
+      "exhibitId": "doc_chagan_yuanshi",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Chagan in the Yuan shi",
+      "caption": "Chagan's biography, Yuan shi juan 120 (1370). It gives no date for the look at the Jin. The English of his report is the project's gloss of 馬足輕動.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Yuan shi, juan 120: Chagan",
+        "lines": [
+          "Chagan, first named Yide, a Tangut of the Umi clan",
+          "The Jin general Dingxue held Yehuling with a heavy force",
+          "The Khan sent Chagan to look at their strength",
+          "He reported: \"their horses' feet move lightly\" (馬足輕動)",
+          "and they were nothing to fear"
+        ]
+      },
+      "sourceIds": [
+        "yuan_shi_120"
+      ]
+    },
+    {
+      "exhibitId": "doc_shengwu_campaign",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Shengwu qinzheng lu: the campaign",
+      "caption": "The Shengwu qinzheng lu, a Yuan-period text taken from a lost Mongol chronicle, on the year xinwei.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Shengwu qinzheng lu: the xinwei year",
+        "lines": [
+          "Spring: the Khan lay on the Kerulen (怯綠速河)",
+          "He sent the general Hu-cha-er with 2,000 horse to scout the western border",
+          "Autumn: he first swore the army to the southern campaign and took Dashuiluo (大水濼)",
+          "Then he took Wushabao (烏沙堡) and the prefectures Chang, Huan and Fu (昌、桓、撫)"
+        ]
+      },
+      "sourceIds": [
+        "shengwu_qinzheng_lu"
+      ]
+    },
+    {
+      "exhibitId": "doc_yuanshi_march",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Yuan shi on why the Khan marched",
+      "caption": "The Yuan shi (compiled 1370): the annals of Taizu and the biographies of Muqali and Yelü Ahai, each said to its own page.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Yuan shi: annals and biographies",
+        "lines": [
+          "Annals: the Khan wishes to avenge the Jin killing of his kinsman Xianbuhai Han (Ambaghai)",
+          "Annals: Jin captives all speak of the Jin ruler Jing's cruelty",
+          "Muqali: deserters tell how Jing killed his kinsmen and grew daily more dissolute; the Khan says he now has a reason to march",
+          "Annals: he saw Yongji as Jin envoy at Jingzhou and gave him no ceremony",
+          "Annals: once Yongji was emperor, he spat to the south: such a weakling the Emperor of the Central Plain",
+          "Yelü Ahai, grandson of a Jin prefect of Huanzhou, told him the Jin neglected their defences and \"ruin could be awaited\""
+        ]
+      },
+      "sourceIds": [
+        "yuan_shi_1",
+        "yuan_shi_119",
+        "yuan_shi_150"
+      ]
+    },
+    {
+      "exhibitId": "doc_mingan_yuanshi",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Ming'an in the Yuan shi",
+      "caption": "Yuan shi juan 150 (1370), the biography of Shimo Ming'an.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Yuan shi, juan 150: Ming'an",
+        "lines": [
+          "A man of Huanzhou",
+          "In the Mongol attack on Fuzhou, under Jiujin's command",
+          "No Jin office or title is given"
+        ]
+      },
+      "sourceIds": [
+        "yuan_shi_150"
+      ]
+    },
+    {
+      "exhibitId": "doc_shengwu_mingan",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Shengwu qinzheng lu: Jiujin and Ming'an",
+      "caption": "The Shengwu qinzheng lu, a Yuan-period text from a lost Mongol chronicle. Who Jiujin was is disputed.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Shengwu qinzheng lu: the Yehuling line",
+        "lines": [
+          "The Jin place \"Zhaotao Jiujin\" and \"Jianjun Wannu\" in command of a great army to hold the line at Yehuling",
+          "Canzheng Husha follows as the rear echelon",
+          "Jiujin orders Ming'an, who went north before and knew the Khan, to go to the line",
+          "Ask why he had taken up arms, and what grievance the Jin state had given him",
+          "If it is not so, rebuke him",
+          "Ming'an came, did as taught, then rode over",
+          "The Khan had Ming'an bound, saying he would question him when the fight was done"
+        ]
+      },
+      "sourceIds": [
+        "shengwu_qinzheng_lu"
+      ]
+    },
+    {
+      "exhibitId": "doc_rashid",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Rashid al-Din on the two armies",
+      "caption": "Rashid al-Din, Sbornik letopisei vol. 1 book 2, written about 1300-1310, in the Russian translation of 1952 with the translator's notes. His spellings are the translation's.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Rashid al-Din (Russian translation)",
+        "lines": [
+          "The Khan lay besieging the town called Kaun Fu-jiuin (note: Fuzhou); the Jurchen emirs led a great army ahead",
+          "The emirs Gyu-gin and On-nu, emirs of tumens, marched in front with a large army",
+          "They halted in battle order on a hill called Hunegen-daban",
+          "The translator's note: Hunegen dabaan is \"fox pass\"; the Chinese is Ye-hu-lin",
+          "When the Khan was told, his army had cooked its food and was eating",
+          "They poured out the cauldrons, set out in haste and stood in two detachments at Kuan-jiu (note: Huan'erzui)",
+          "The Khan kept both watching for the enemy and drew them up for battle; the Altan Khan's army was \"very numerous\"",
+          "Gyu-gin sent Min-an, who had been among the Mongols: ask what wrong he saw from us; reproach him if he answers roughly",
+          "The Khan ordered Min-an seized and held, to be questioned after the battle"
+        ]
+      },
+      "sourceIds": [
+        "rashid_k2_t8",
+        "vostlit_same_translator_s_notes_to",
+        "secret_history_rachewiltz"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The Jin army is drawn up on Yehuling, and the man Jiujin sent is bound in your camp. Khan, how will you fight it?",
+    "choices": [
+      {
+        "choiceId": "charge",
+        "label": "Charge them now: Muqali leads the dare-to-die riders in, and the whole army follows",
+        "rationale": "Muqali says they are many and we are few, and that unless we fight to the death they will not easily be broken. Chagan has looked at them, and says their horses' feet move lightly and they are not to be feared.",
+        "isHistorical": true,
+        "outcome": "This is what the Khan did, as the Yuan shi biography of Muqali tells it: Muqali led the dare-to-die riders in, spurring with levelled lances and a great shout; the Khan waved all the divisions forward together; and the Jin were beaten and pursued to the Hui river, with corpses lying for a hundred li. Chagan's biography says that on his report the Khan ordered the advance with drums beating and broke the force Dingxue held at Yehuling. The Shengwu qinzheng lu says the Khan beat Jiujin badly, then broke Husha's army at Huihebao, where the Jin's picked troops were all lost; it gives no figure.",
+        "sourceIds": [
+          "shengwu_qinzheng_lu",
+          "yuan_shi_119",
+          "yuan_shi_120"
+        ]
+      },
+      {
+        "choiceId": "go_round",
+        "label": "Leave the Jin army on its ridge, and go south by another road",
+        "rationale": "They are many and we are few, and the ridge is high, with a deep ravine through the middle. The Jin have put their great army on it, with Husha's army behind in support.",
+        "isHistorical": false,
+        "outcome": "None of the sources read for this briefing records the Khan or his commanders weighing any course but the attack: the Muqali biography and the Shengwu qinzheng lu give none, and Gaubil gives none. In 1213, by the Muqali biography, the Mongols found the walls of the Juyong pass too strong to enter, and the Khan sent Jebe round by the Zijing pass; the Shengwu qinzheng lu has Jebe then strike the south mouth of Juyong where the Jin were not prepared. No historian found assesses what going round Yehuling in 1211 would have brought. It is unknowable.",
+        "sourceIds": [
+          "gaubil_1739",
+          "shengwu_qinzheng_lu",
+          "yuan_shi_119",
+          "zhou_boqi_hucong_ji"
+        ]
+      },
+      {
+        "choiceId": "draw_back",
+        "label": "Draw back north across the Jin boundary, and make them come down off the ridge",
+        "rationale": "They are many and we are few. Chang, Huan and Fu are in our hands, and the Jin boundary runs across the north of them. Let the Jin come down off their ridge to us.",
+        "isHistorical": false,
+        "outcome": "This is not recorded as weighed either. By the Shengwu qinzheng lu, a Khitan staff officer had urged Jiujin to strike fast with cavalry while the Mongols, having just broken Fuzhou, had their horses out at grass; Jiujin called it a dangerous road and wanted horse and foot to advance together. The Jin shi says that when the Mongol host reached Yehuling, the Jin commander Chengyu lost heart, dared not fight and fell back to Xuanping. Whether the Jin army would have come out after a Mongol withdrawal is unknowable.",
+        "sourceIds": [
+          "jin_shi_24",
+          "jin_shi_93",
+          "shengwu_qinzheng_lu",
+          "yuan_shi_119"
+        ]
+      }
+    ],
+    "historicalOutcome": "The Khan attacked. The sources tell the fight differently, and do not agree on its year. The Shengwu qinzheng lu tells it under the year 1211, after the taking of Chang, Huan and Fu: the Khan beat Jiujin badly, then broke Husha's army at Huihebao, where the Jin's picked troops were all lost. Rashid al-Din says the battle at Hünegen Daba'an was very great and famous, and that the famous men of the Khitai and the Jurchen were destroyed in it. The Jin shi has its commander Chengyu fall back from Yehuling to Xuanping in the eighth month, march south by night with the Mongols on his heels, and see his army collapse the next day at Huihechuan; he barely escaped into Xuande. Its annals put the defeat at Huihebao in the ninth month, with the Juyong pass lost and Zhongdu put under alert. The Yuan shi annals give a fight at Huihechuan of Xuanping in the eighth month of 1211, and the battle at Huan'erzui in 1212; Tu Ji judged the Muqali biography wrong to date the charge to 1212. After the fight Ming'an told the Khan he had long meant to come over, and had spoken as Jiujin taught him so as not to be suspected. The Jin shi's compilers wrote that at Huihebao the Jin commanders were broken in spirit beyond recovery, and that the Jin's ruin was foretold there. The Shengwu qinzheng lu gives no figure for the losses.",
+    "sourceIds": [
+      "jin_shi_13",
+      "jin_shi_93",
+      "rashid_k2_t8",
+      "shengwu_qinzheng_lu",
+      "tu_ji_mengwuer_3",
+      "yuan_shi_1",
+      "yuan_shi_119",
+      "yuan_shi_150"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Muqali: the Jin army is called four hundred thousand; they are many and we are few.",
+        "actual": "The figures found are all Mongol-side or Song-side, and they disagree: the Yuan shi annals give Jiujin 300,000 and the Muqali biography 'called 400,000'; Zhao Hong's Mengda beilu, which puts it after the fall of the Western Capital, has Hushahu leading 500,000 horse and foot. Howorth (1876) called the 400,000 absurd. Rashid al-Din, who gives no figure for either army, says the Mongols broke the Jin 'in spite of their small number'.",
+        "sourceIds": [
+          "howorth_1876_b",
+          "mengda_beilu",
+          "rashid_k2_t8",
+          "yuan_shi_1",
+          "yuan_shi_119"
+        ]
+      },
+      {
+        "believed": "Chagan: the Jin horses' feet move lightly; they are not to be feared.",
+        "actual": "The Jin shi says that when the Mongol host reached Yehuling in the eighth month, the Jin commander Chengyu lost heart, dared not fight and fell back to Xuanping. Its annals add that in the same month troops of the Henan and Daming circuits had run away, and an edict was sent to call them back.",
+        "sourceIds": [
+          "jin_shi_13",
+          "jin_shi_93",
+          "yuan_shi_120"
+        ]
+      },
+      {
+        "believed": "Ming'an came with Jiujin's message: ask the Khan why he has taken up arms, and if it is not so, rebuke him.",
+        "actual": "Questioned after the battle, Ming'an said he had long meant to come over, and had spoken as Jiujin ordered so as not to be suspected. The Khan freed him, and set him to command Mongol troops in Yunzhong.",
+        "sourceIds": [
+          "shengwu_qinzheng_lu",
+          "yuan_shi_150"
+        ]
+      },
+      {
+        "believed": "The Jin had set Jiujin and the army supervisor Wannu on Yehuling with a great army, and Husha behind them.",
+        "actual": "Who these men were is disputed. The Jin shi names Duji Sizhong and Chengyu, originally named Husha, as the commanders on the frontier; after the Wushabao affair the court blamed Sizhong alone and gave Chengyu the conduct of the war. Tu Ji took Jiujin to be a variant sound of the name Zhizhong of Heshilie Hushahu; Wang Guowei (1926) held that by the Jin shi the commander of the campaign was Sizhong, not Zhizhong.",
+        "sourceIds": [
+          "jin_shi_93",
+          "shengwu_qinzheng_lu",
+          "tu_ji_mengwuer_3",
+          "wang_guowei_qinzhenglu"
+        ]
+      },
+      {
+        "believed": "When word came, the army was at its meal; it poured out the cauldrons, moved off at once and stood in two bodies.",
+        "actual": "On the Jin side, by the Shengwu qinzheng lu, a Khitan staff officer had urged Jiujin to strike fast with cavalry, because the Mongols had just broken Fuzhou, shared out the plunder and put their horses out to graze. Jiujin called it a dangerous road, and wanted horse and foot to advance together. Neither the Shengwu qinzheng lu nor Rashid al-Din says whether the Mongol horses were in fact at grass.",
+        "sourceIds": [
+          "rashid_k2_t8",
+          "shengwu_qinzheng_lu"
+        ]
+      },
+      {
+        "believed": "Beyond the ridge lay Xuanping, a county made where the Jin frontier army used to be stationed.",
+        "actual": "At Xuanping, the Jin shi says, the local magnates offered Chengyu their own troops as a vanguard. He was afraid to use them, asked only for the by-road to Xuande, and they mocked him.",
+        "sourceIds": [
+          "jin_shi_24",
+          "jin_shi_93"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 40.72,
+          "lon": 114.7
+        },
+        "zoom": 1.6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 40.68,
+          "lon": 114.6,
+          "label": "Huihebao"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_jin",
+          "verdict": "AS_PLOTTED",
+          "note": "The Shengwu qinzheng lu has the Jin main army on Yehuling. The Jin shi has its commander fall back from Yehuling to Xuanping without daring to fight there. Crossing Yehuling in 1221, the Daoist Changchun's disciples saw white bones on the battlefield (Bretschneider takes it for the field of 1211).",
+          "sourceIds": [
+            "bretschneider_1888_a",
+            "changchun_xiyouji_1",
+            "jin_shi_93",
+            "shengwu_qinzheng_lu"
+          ]
+        },
+        {
+          "featureId": "site_xuanping",
+          "verdict": "AS_PLOTTED",
+          "note": "The Jin shi annals say the Jin army withdrew from Fuzhou and halted at Xuanping; its commander marched south from there by night.",
+          "sourceIds": [
+            "jin_shi_13",
+            "jin_shi_93"
+          ]
+        },
+        {
+          "featureId": "site_xuande",
+          "verdict": "AS_PLOTTED",
+          "note": "Chengyu barely escaped into Xuande.",
+          "sourceIds": [
+            "jin_shi_93"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_huihebao",
+          "kind": "ZONE",
+          "label": "Huihebao (approximate)",
+          "allegiance": "ENEMY",
+          "confidence": "PROBABLE",
+          "position": {
+            "lat": 40.68,
+            "lon": 114.6
+          },
+          "radiusKm": 8,
+          "overlays": [],
+          "note": "By the Shengwu qinzheng lu, Husha's army was broken here and the Jin's picked troops lost; the Jin shi annals date the defeat at Huihebao to the ninth month. The Ming shi puts a Huihebao west of the old Xuanping.",
+          "sourceIds": [
+            "jin_shi_13",
+            "ming_shi_40",
+            "shengwu_qinzheng_lu"
+          ]
+        },
+        {
+          "featureId": "gt_juyong",
+          "kind": "SITE",
+          "label": "Juyong pass",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 40.2994,
+            "lon": 116.0604
+          },
+          "overlays": [],
+          "note": "The Jin shi annals say the Juyong pass was lost with the defeat at Huihebao; the Yuan shi annals say Jebe entered it in the ninth month and reached Zhongdu.",
+          "sourceIds": [
+            "jin_shi_13",
+            "jin_shi_24",
+            "yuan_shi_1"
+          ]
+        },
+        {
+          "featureId": "gt_western_capital",
+          "kind": "SITE",
+          "label": "Western Capital, abandoned",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 40.0923,
+            "lon": 113.2953
+          },
+          "overlays": [],
+          "note": "The Jin shi annals say Hushahu abandoned the Western Capital in the eleventh month of 1211 and fled to Zhongdu.",
+          "sourceIds": [
+            "jin_shi_13",
+            "jin_shi_24"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The ridge at Yehuling",
+    "otherwise": {
+      "text": "History records a different order from the one you gave. The Khan neither went round the ridge nor drew back across the boundary: he attacked, and Muqali led the dare-to-die riders in. Muqali had said that they were many and the Mongols few, and that unless they fought to the death the Jin would not easily be broken.",
+      "sourceIds": [
+        "yuan_shi_119",
+        "shengwu_qinzheng_lu"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "mg1",
+        "label": "Mongol horse, first body",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.125,
+          "lon": 114.7
+        },
+        "featureId": "zone_ours",
+        "sourceIds": [
+          "rashid_k2_t8",
+          "shengwu_qinzheng_lu"
+        ]
+      },
+      {
+        "forceId": "mg2",
+        "label": "Mongol horse, second body",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.125,
+          "lon": 114.735
+        },
+        "sourceIds": [
+          "rashid_k2_t8",
+          "shengwu_qinzheng_lu"
+        ]
+      },
+      {
+        "forceId": "muqali",
+        "label": "Muqali's dare-to-die riders",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "sourceIds": [
+          "yuan_shi_119",
+          "secret_history_rachewiltz"
+        ]
+      },
+      {
+        "forceId": "jin_horse",
+        "label": "Jin horse (Jiujin)",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.036,
+          "lon": 114.735
+        },
+        "front": [
+          {
+            "lat": 41.036,
+            "lon": 114.76
+          },
+          {
+            "lat": 41.036,
+            "lon": 114.71
+          }
+        ],
+        "sourceIds": [
+          "shengwu_qinzheng_lu",
+          "yuan_shi_1",
+          "yuan_shi_119"
+        ]
+      },
+      {
+        "forceId": "jin_foot",
+        "label": "Jin foot (Jiujin)",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.028,
+          "lon": 114.735
+        },
+        "front": [
+          {
+            "lat": 41.028,
+            "lon": 114.77
+          },
+          {
+            "lat": 41.028,
+            "lon": 114.7
+          }
+        ],
+        "featureId": "zone_jin",
+        "sourceIds": [
+          "shengwu_qinzheng_lu",
+          "yuan_shi_1",
+          "yuan_shi_119"
+        ]
+      },
+      {
+        "forceId": "husha",
+        "label": "Husha's army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 40.684,
+          "lon": 114.605
+        },
+        "front": [
+          {
+            "lat": 40.684,
+            "lon": 114.625
+          },
+          {
+            "lat": 40.684,
+            "lon": 114.585
+          }
+        ],
+        "sourceIds": [
+          "shengwu_qinzheng_lu"
+        ]
+      },
+      {
+        "forceId": "jin_juyong",
+        "label": "Jin troops at the Juyong pass",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 40.306,
+          "lon": 116.045
+        },
+        "sourceIds": [
+          "secret_history_rachewiltz"
+        ]
+      },
+      {
+        "forceId": "jebe",
+        "label": "Jebe's column",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "sourceIds": [
+          "secret_history_rachewiltz",
+          "yuan_shi_1"
+        ]
+      },
+      {
+        "forceId": "chengyu",
+        "label": "Chengyu's army, in the Jin shi",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "jin_shi_93"
+        ]
+      },
+      {
+        "forceId": "mg_js",
+        "label": "The Mongol host, in the Jin shi",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "sourceIds": [
+          "jin_shi_93"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Huan'erzui",
+        "when": "1211, as the Shengwu qinzheng lu has it",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.06,
+            "lon": 114.732
+          },
+          "spanKm": 13
+        },
+        "shots": [
+          {
+            "text": "Jiujin would not send his cavalry ahead; he wanted horse and foot to advance together. His great army held the line at Yehuling, with Husha's army behind it in support.",
+            "caveat": "The Shengwu qinzheng lu: a Khitan staff officer urged a fast cavalry stroke, since the Mongols had just broken Fuzhou and had their horses at grass; Jiujin called it a dangerous road and said it was wholly safe for horse and foot to advance together. Rashid al-Din has the Jurchen commanders draw up on the hill he calls Hünegen Daban; the Muqali biography puts the Jin army north of Yehuling. Where along the ridge it stood is not recorded: it is drawn at the modern Yehuling, which is approximate to about ten kilometres, and its lines are a reconstruction. No source from the Jin side gives its strength.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "jin_horse"
+              },
+              {
+                "kind": "HOLD",
+                "force": "jin_foot"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.0171,
+                  "lon": 114.7333
+                },
+                "text": "Yehuling",
+                "start": 0.3
+              }
+            ],
+            "sourceIds": [
+              "shengwu_qinzheng_lu",
+              "yuan_shi_1",
+              "yuan_shi_119",
+              "rashid_k2_t8",
+              "ming_shi_40"
+            ]
+          },
+          {
+            "text": "When word came, the Mongol army was at its meal. The men poured out the cauldrons, moved off at once, and stood in two bodies to wait for the Jin.",
+            "caveat": "The meal, the cauldrons and the two bodies are Rashid al-Din's, at a place he calls Kuan-jiu; the Shengwu qinzheng lu says the Khan advanced to hold Huan'erzui. That the two are one place is a reading (his Russian translator compares them), not his text. Huan'erzui has no fixed site: Tu Ji takes it for a spur on the north face of the Yehuling, and the two bodies are drawn there, approximately. Neither text says whether the Mongol horses had in fact been out at grass, and no source gives a Mongol strength.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 41.072,
+                  "lon": 114.712
+                },
+                "front": [
+                  {
+                    "lat": 41.072,
+                    "lon": 114.698
+                  },
+                  {
+                    "lat": 41.072,
+                    "lon": 114.726
+                  }
+                ],
+                "start": 0.15
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 41.072,
+                  "lon": 114.748
+                },
+                "front": [
+                  {
+                    "lat": 41.072,
+                    "lon": 114.734
+                  },
+                  {
+                    "lat": 41.072,
+                    "lon": 114.762
+                  }
+                ],
+                "start": 0.2
+              }
+            ],
+            "sourceIds": [
+              "rashid_k2_t8",
+              "shengwu_qinzheng_lu",
+              "tu_ji_mengwuer_3"
+            ]
+          },
+          {
+            "text": "Jiujin sent Ming'an, who knew the Khan, to ask why he had taken up arms. Ming'an said what he had been taught, then spurred across and surrendered; the Khan had him bound until the fight was done.",
+            "caveat": "The Shengwu qinzheng lu. Rashid al-Din tells the same of an emir he calls Min-an, sent by the commander he calls Gyu-gin.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Shimo Ming'an",
+                "fate": "CAPTURED",
+                "force": "mg2"
+              }
+            ],
+            "sourceIds": [
+              "shengwu_qinzheng_lu",
+              "yuan_shi_150",
+              "rashid_k2_t8"
+            ]
+          },
+          {
+            "text": "Muqali said they were many and the Mongols few, and that unless they fought to the death the Jin would not easily be broken. Then he led the dare-to-die riders in, spurring with levelled lances and a great shout.",
+            "caveat": "Muqali's words and his charge are his Yuan shi biography's, and that text dates them to 1212, after a siege of Fuzhou; Tu Ji judged the date wrong. The charge is told in the Muqali biography; the Shengwu qinzheng lu and Rashid al-Din, as read here, do not tell it. The Yuan shi annals put a battle at Huan'erzui in the first month of 1212, and one at Huihechuan of Xuanping in the eighth month of 1211. Muqali held the left wing; which body his riders came from is not recorded.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "muqali",
+                "outOf": "mg1",
+                "to": {
+                  "lat": 41.066,
+                  "lon": 114.712
+                },
+                "end": 0.2
+              },
+              {
+                "kind": "MOVE",
+                "force": "muqali",
+                "to": {
+                  "lat": 41.0395,
+                  "lon": 114.733
+                },
+                "pace": "CHARGE",
+                "start": 0.2,
+                "end": 0.75
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "muqali",
+                  "jin_horse"
+                ],
+                "start": 0.75,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Jin army, as the Yuan shi texts give it",
+                "value": "called 400,000 (Muqali's biography); 300,000 (the annals)",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Mongol army",
+                "value": "no figure in the sources read; 'small' (Rashid al-Din)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "yuan_shi_119",
+              "tu_ji_mengwuer_3",
+              "secret_history_rachewiltz",
+              "yuan_shi_1",
+              "shengwu_qinzheng_lu",
+              "rashid_k2_t8"
+            ]
+          },
+          {
+            "text": "Then the Khan waved all the divisions forward together, and the Jin army broke. Its men and horses were trampled past counting.",
+            "caveat": "The divisions waved forward are the Muqali biography's; that the Khan beat Jiujin badly, with men and horses trampled past counting, is the Shengwu qinzheng lu's. The two bodies are drawn charging side by side: no source gives the form of the attack.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 41.0395,
+                  "lon": 114.7195
+                },
+                "front": [
+                  {
+                    "lat": 41.0395,
+                    "lon": 114.708
+                  },
+                  {
+                    "lat": 41.0395,
+                    "lon": 114.731
+                  }
+                ],
+                "pace": "CHARGE",
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 41.0395,
+                  "lon": 114.75
+                },
+                "front": [
+                  {
+                    "lat": 41.0395,
+                    "lon": 114.738
+                  },
+                  {
+                    "lat": 41.0395,
+                    "lon": 114.762
+                  }
+                ],
+                "pace": "CHARGE",
+                "end": 0.45
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "mg1",
+                  "mg2",
+                  "muqali",
+                  "jin_horse",
+                  "jin_foot"
+                ],
+                "start": 0.45,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "jin_horse",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "jin_foot",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "ROUT",
+                "force": "jin_horse",
+                "to": {
+                  "lat": 40.9594,
+                  "lon": 114.7262
+                },
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "jin_foot",
+                "to": {
+                  "lat": 40.9594,
+                  "lon": 114.7262
+                },
+                "start": 0.78,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "yuan_shi_119",
+              "shengwu_qinzheng_lu"
+            ]
+          },
+          {
+            "text": "Few as they were, the Mongols soon broke the armies of the Khitai, the Qara-Khitai and the Jurchen. So many were killed that all the steppes stank.",
+            "caveat": "Rashid al-Din, who calls it the battle of Hünegen Daban, still famous among the Mongols in his day, and says the famous men of the Khitai and the Jurchen were destroyed in it. He gives no figure.",
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "jin_horse",
+                "severity": "RUINOUS"
+              },
+              {
+                "kind": "LOSS",
+                "force": "jin_foot",
+                "severity": "RUINOUS"
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 41.005,
+                  "lon": 114.725
+                },
+                "pace": "CHARGE",
+                "start": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 41.005,
+                  "lon": 114.745
+                },
+                "pace": "CHARGE",
+                "start": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "muqali",
+                "to": {
+                  "lat": 41.005,
+                  "lon": 114.725
+                },
+                "pace": "CHARGE",
+                "start": 0.35
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_ridge",
+              "said": "They are many, and we are few.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "rashid_k2_t8"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Huihebao",
+        "when": "1211, after the fight on the ridge",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.82,
+            "lon": 114.67
+          },
+          "spanKm": 46
+        },
+        "shots": [
+          {
+            "text": "The Mongols rode after the fugitives, and the dead lay for a hundred li.",
+            "caveat": "A hundred li of dead is the Muqali biography's, which says the Jin were pursued to the Hui river. Rashid al-Din has the Mongols pursue the fugitives until they struck the Jin forward troops at a place he calls Kiu-ke-pu. Which way the pursuit went is not recorded: it is drawn over the ridge on the road Zhou Boqi rode in 1352, towards the Hui river of Xuanping, which the Yuan shi annals name; the tracks are approximate.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "jin_horse",
+                "to": {
+                  "lat": 40.68,
+                  "lon": 114.6
+                },
+                "end": 0.75
+              },
+              {
+                "kind": "LEAVE",
+                "force": "jin_foot",
+                "to": {
+                  "lat": 40.68,
+                  "lon": 114.6
+                },
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 40.708,
+                  "lon": 114.59
+                },
+                "via": [
+                  {
+                    "lat": 40.9594,
+                    "lon": 114.7262
+                  },
+                  {
+                    "lat": 40.8597,
+                    "lon": 114.7318
+                  }
+                ],
+                "front": [
+                  {
+                    "lat": 40.708,
+                    "lon": 114.575
+                  },
+                  {
+                    "lat": 40.708,
+                    "lon": 114.605
+                  }
+                ],
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 40.706,
+                  "lon": 114.627
+                },
+                "via": [
+                  {
+                    "lat": 40.9594,
+                    "lon": 114.7262
+                  },
+                  {
+                    "lat": 40.8597,
+                    "lon": 114.7318
+                  }
+                ],
+                "front": [
+                  {
+                    "lat": 40.706,
+                    "lon": 114.612
+                  },
+                  {
+                    "lat": 40.706,
+                    "lon": 114.642
+                  }
+                ],
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "MOVE",
+                "force": "muqali",
+                "to": {
+                  "lat": 40.712,
+                  "lon": 114.608
+                },
+                "via": [
+                  {
+                    "lat": 40.9594,
+                    "lon": 114.7262
+                  },
+                  {
+                    "lat": 40.8597,
+                    "lon": 114.7318
+                  }
+                ],
+                "pace": "CHARGE"
+              }
+            ],
+            "sourceIds": [
+              "yuan_shi_119",
+              "rashid_k2_t8",
+              "zhou_boqi_hucong_ji",
+              "yuan_shi_1"
+            ]
+          },
+          {
+            "text": "At Huihebao they broke Husha's army too, and there the Jin's picked troops were all lost.",
+            "caveat": "The Shengwu qinzheng lu, which gives no figure. Huihebao has no fixed site: the Ming shi puts a Huihebao fort west of the old Xuanping, and the place is drawn as approximate. The Jin shi annals date the defeat at Huihebao to the ninth month, and say the Juyong pass was lost with it. What arms Husha's army had is not recorded: it is drawn as foot only because the chart must draw it as something, and where its survivors went is not recorded either.",
+            "frame": {
+              "center": {
+                "lat": 40.68,
+                "lon": 114.6
+              },
+              "spanKm": 14
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 40.6905,
+                  "lon": 114.5925
+                },
+                "front": [
+                  {
+                    "lat": 40.6905,
+                    "lon": 114.58
+                  },
+                  {
+                    "lat": 40.6905,
+                    "lon": 114.605
+                  }
+                ],
+                "pace": "CHARGE",
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 40.6915,
+                  "lon": 114.6185
+                },
+                "front": [
+                  {
+                    "lat": 40.6915,
+                    "lon": 114.607
+                  },
+                  {
+                    "lat": 40.6915,
+                    "lon": 114.63
+                  }
+                ],
+                "pace": "CHARGE",
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "mg1",
+                  "mg2",
+                  "husha"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "husha",
+                "severity": "RUINOUS",
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "ROUT",
+                "force": "husha",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Jin losses",
+                "value": "the picked troops all lost; no figure (Shengwu qinzheng lu)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_envoy",
+              "said": "Husha, a participant in the government, comes on behind them with an army in support.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "shengwu_qinzheng_lu",
+              "ming_shi_40",
+              "jin_shi_13"
+            ]
+          },
+          {
+            "text": "After the fight Ming'an told the Khan he had long meant to come over, and had spoken as he was taught so as not to be suspected. The Khan set him free.",
+            "caveat": "The Shengwu qinzheng lu; the Yuan shi biography of Ming'an adds that the Khan gave him Mongol troops to command. Where he was questioned is not recorded. The remnant of Husha's army is taken off the chart here, away from the pursuers: where it went is not recorded.",
+            "frame": {
+              "center": {
+                "lat": 40.68,
+                "lon": 114.6
+              },
+              "spanKm": 14
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "husha",
+                "to": {
+                  "lat": 40.62,
+                  "lon": 114.52
+                },
+                "start": 0,
+                "end": 0.7
+              }
+            ],
+            "sourceIds": [
+              "shengwu_qinzheng_lu",
+              "yuan_shi_150"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Through the passes",
+        "when": "The ninth month of 1211, by the Yuan shi annals, and after",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.2,
+            "lon": 115.8
+          },
+          "spanKm": 140
+        },
+        "shots": [
+          {
+            "text": "Beyond the ridge the Mongols took Xuande and Dexing.",
+            "caveat": "The Secret History has the Khan take Fuzhou, cross Hünegen Daba'an, where it names no battle, and take Söndiivu, which de Rachewiltz identifies as Xuande; the Yuan shi annals put the taking of Dexing in the ninth month of 1211. Neither text gives the order in which the two fell. Xuande and Dexing are placed at Xuanhua and Zhuolu, approximately.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 40.622,
+                  "lon": 115.048
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "muqali",
+                "to": {
+                  "lat": 40.628,
+                  "lon": 115.025
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 40.396,
+                  "lon": 115.168
+                },
+                "start": 0.2
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.6067,
+                  "lon": 115.0722
+                },
+                "text": "Xuande taken",
+                "start": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.3812,
+                  "lon": 115.1905
+                },
+                "text": "Dexing taken",
+                "start": 0.85
+              }
+            ],
+            "sourceIds": [
+              "secret_history_rachewiltz",
+              "yuan_shi_1"
+            ]
+          },
+          {
+            "text": "Jebe rode on to the Juyong pass and found it defended, so he turned back to draw the Jin out.",
+            "caveat": "This is the Secret History's telling: Jebe found the pass it calls Čabčiyal (de Rachewiltz: the Juyong pass) defended, drew the Jin back after him, and turned and routed them on reaching the spur of Söndiivu, which de Rachewiltz identifies as Xuande. The Yuan shi annals say instead that in the ninth month of 1211 the commander of the pass fled, and Jebe went in and reached Zhongdu; the Muqali biography and the Shengwu qinzheng lu tell of the pass found too strong in 1213. The tracks are approximate, and the spur, which has no fix, is drawn east of Xuande on the road from the pass.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "jebe",
+                "outOf": "mg1",
+                "to": {
+                  "lat": 40.335,
+                  "lon": 115.985
+                },
+                "end": 0.55
+              },
+              {
+                "kind": "HOLD",
+                "force": "jin_juyong",
+                "start": 0.4,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "jebe",
+                "to": {
+                  "lat": 40.42,
+                  "lon": 115.62
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "secret_history_rachewiltz",
+              "yuan_shi_1",
+              "yuan_shi_119",
+              "shengwu_qinzheng_lu"
+            ]
+          },
+          {
+            "text": "The Jin came after him, until the valleys and the mountains were covered with them.",
+            "caveat": "The Secret History.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "jebe",
+                "to": {
+                  "lat": 40.592,
+                  "lon": 115.165
+                },
+                "pace": "WITHDRAW",
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "jin_juyong",
+                "to": {
+                  "lat": 40.4,
+                  "lon": 115.78
+                },
+                "end": 0.35
+              },
+              {
+                "kind": "MOVE",
+                "force": "jin_juyong",
+                "to": {
+                  "lat": 40.578,
+                  "lon": 115.215
+                },
+                "start": 0.35,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "secret_history_rachewiltz"
+            ]
+          },
+          {
+            "text": "At the spur by Xuande he turned, rushed upon them as they came on in wave after wave, and routed them.",
+            "caveat": "The Secret History, which calls the place the spur of Söndiivu; where it was is not recorded.",
+            "frame": {
+              "center": {
+                "lat": 40.59,
+                "lon": 115.17
+              },
+              "spanKm": 16
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "jebe",
+                "to": {
+                  "lat": 40.581,
+                  "lon": 115.203
+                },
+                "pace": "CHARGE",
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "jebe",
+                  "jin_juyong"
+                ],
+                "start": 0.35,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "jin_juyong",
+                "severity": "HEAVY",
+                "start": 0.45,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "jin_juyong",
+                "to": {
+                  "lat": 40.2994,
+                  "lon": 116.0604
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "secret_history_rachewiltz"
+            ]
+          },
+          {
+            "text": "Jebe went through the pass to Zhongdu, and the Jin capital was put under alert.",
+            "caveat": "This is a second telling, not the sequel of the Secret History's feint: the Yuan shi annals say that in the ninth month of 1211 the commander of the Juyong pass fled, and Jebe went in and reached Zhongdu; the Jin shi annals say the Mongol van came to Zhongdu and the city was put under alert. No source found locates the Jin city: it is lettered at Beijing.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "jin_juyong",
+                "to": {
+                  "lat": 39.9057,
+                  "lon": 116.3913
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "jebe",
+                "to": {
+                  "lat": 40.02,
+                  "lon": 116.3
+                },
+                "via": [
+                  {
+                    "lat": 40.2994,
+                    "lon": 116.0604
+                  }
+                ],
+                "start": 0.05
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.9057,
+                  "lon": 116.3913
+                },
+                "text": "Zhongdu under alert",
+                "start": 0.75
+              }
+            ],
+            "sourceIds": [
+              "yuan_shi_1",
+              "jin_shi_13"
+            ]
+          },
+          {
+            "text": "In the end the Jin court sued for terms, with a princess, gold and satin. The Khan agreed, called back the troops attacking the towns, and withdrew.",
+            "caveat": "The Secret History, which runs the war on without a break from the Year of the Sheep to this peace. The Yuan shi annals put the peace in the spring of 1214, with a princess, gold and silk, five hundred boys and girls and three thousand horses, and have a Jin chancellor see the Khan out through the Juyong pass. In 1211 itself, by the Jin shi annals, the Western Capital was abandoned in the eleventh month. The road home is not recorded: the forces are drawn leaving to the north.",
+            "frame": {
+              "center": {
+                "lat": 40.62,
+                "lon": 115.55
+              },
+              "spanKm": 150
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "jebe",
+                "to": {
+                  "lat": 41.35,
+                  "lon": 115.25
+                },
+                "start": 0.1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "mg1",
+                "to": {
+                  "lat": 41.35,
+                  "lon": 115.25
+                },
+                "start": 0.15
+              },
+              {
+                "kind": "LEAVE",
+                "force": "mg2",
+                "to": {
+                  "lat": 41.35,
+                  "lon": 115.25
+                },
+                "start": 0.2
+              },
+              {
+                "kind": "LEAVE",
+                "force": "muqali",
+                "to": {
+                  "lat": 41.35,
+                  "lon": 115.25
+                },
+                "start": 0.15
+              }
+            ],
+            "sourceIds": [
+              "secret_history_rachewiltz",
+              "yuan_shi_1",
+              "jin_shi_13"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The Jin history's telling",
+        "when": "The eighth month of 1211, as the Jin shi has it",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.87,
+            "lon": 114.72
+          },
+          "spanKm": 52
+        },
+        "shots": [
+          {
+            "text": "The Jin history tells it differently. In the eighth month, it says, the Mongol host reached Yehuling, and Chengyu lost heart, dared not fight, and fell back to Xuanping.",
+            "caveat": "The Jin shi biography of Chengyu, whose first name was Husha: Wang Guowei takes him for the Husha of the Shengwu qinzheng lu. The Jin shi annals say the commanders withdrew from Fuzhou and halted at Xuanping. Who the Shengwu qinzheng lu's Jiujin was is disputed: Tu Ji took him for Hushahu; Wang Guowei answered that by the Jin shi the commander of the campaign was Duji Sizhong. The Jin shi's forces are drawn afresh, approximately; the route is the road over the ridge.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "chengyu",
+                "to": {
+                  "lat": 41.024,
+                  "lon": 114.735
+                },
+                "end": 0.1
+              },
+              {
+                "kind": "ENTER",
+                "force": "mg_js",
+                "from": {
+                  "lat": 41.1482,
+                  "lon": 114.7163
+                },
+                "to": {
+                  "lat": 41.062,
+                  "lon": 114.728
+                },
+                "start": 0.05,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "chengyu",
+                "to": {
+                  "lat": 40.688,
+                  "lon": 114.702
+                },
+                "via": [
+                  {
+                    "lat": 40.9594,
+                    "lon": 114.7262
+                  },
+                  {
+                    "lat": 40.8597,
+                    "lon": 114.7318
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.35,
+                "end": 1
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_chagan",
+              "said": "In his words, they are not to be feared.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "jin_shi_93",
+              "jin_shi_13",
+              "wang_guowei_qinzhenglu",
+              "tu_ji_mengwuer_3"
+            ]
+          },
+          {
+            "text": "At Xuanping the local magnates offered to lead the van with their own men. Chengyu was afraid to use them and asked only for the by-road to Xuande, and they mocked him.",
+            "caveat": "The Jin shi biography of Chengyu.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.679,
+                  "lon": 114.6966
+                },
+                "text": "The magnates' offer",
+                "start": 0.2
+              }
+            ],
+            "sourceIds": [
+              "jin_shi_93"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The night march",
+        "when": "That night, as the Jin shi has it",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": 40.87,
+            "lon": 114.72
+          },
+          "spanKm": 44
+        },
+        "shots": [
+          {
+            "text": "That night Chengyu marched south, with the Mongols on his heels.",
+            "caveat": "The Jin shi biography of Chengyu. Where the night march went is not recorded beyond 'south': it is drawn a short way south of Xuanping.",
+            "frame": {
+              "center": {
+                "lat": 40.679,
+                "lon": 114.6966
+              },
+              "spanKm": 16
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "chengyu",
+                "to": {
+                  "lat": 40.64,
+                  "lon": 114.712
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "mg_js",
+                "to": {
+                  "lat": 40.66,
+                  "lon": 114.706
+                },
+                "pace": "CHARGE",
+                "start": 0.2
+              }
+            ],
+            "sourceIds": [
+              "jin_shi_93"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Huihechuan",
+        "when": "The next day, as the Jin shi has it",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.64,
+            "lon": 114.92
+          },
+          "spanKm": 38
+        },
+        "shots": [
+          {
+            "text": "Next day at Huihechuan his army broke utterly, and Chengyu barely escaped into Xuande.",
+            "caveat": "The Jin shi biography of Chengyu calls the place Huihechuan; the Jin shi annals say Huihebao, in the ninth month; the Yuan shi annals give a battle at Huihechuan of Xuanping in the eighth month of 1211. Where it was is not fixed: the break is drawn where the night march is drawn to end.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mg_js",
+                "to": {
+                  "lat": 40.646,
+                  "lon": 114.711
+                },
+                "pace": "CHARGE",
+                "end": 0.3
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "mg_js",
+                  "chengyu"
+                ],
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "chengyu",
+                "severity": "RUINOUS",
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "chengyu",
+                "to": {
+                  "lat": 40.6067,
+                  "lon": 115.0722
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.6067,
+                  "lon": 115.0722
+                },
+                "text": "Chengyu escapes",
+                "start": 0.85
+              }
+            ],
+            "sourceIds": [
+              "jin_shi_93",
+              "jin_shi_13",
+              "yuan_shi_1"
+            ]
+          },
+          {
+            "text": "Those who knew judged that the ruin of the Jin was decided in this battle.",
+            "caveat": "The Jin shi biography of Chengyu. Its compilers add that after Huihebao Sizhong and Chengyu were so dispirited that they could not recover, and that the ruin of the Jin foretold itself there.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.64,
+                  "lon": 114.712
+                },
+                "text": "Where the army broke"
+              }
+            ],
+            "sourceIds": [
+              "jin_shi_93"
+            ]
+          },
+          {
+            "text": "Ten years later, crossing Yehuling, the disciple Song Defang pointed to the white bones on the battlefield.",
+            "caveat": "The Changchun xiyou ji, the record of the Daoist master Changchun's journey of 1221; Bretschneider (1888) took the field for the battle of 1211.",
+            "frame": {
+              "center": {
+                "lat": 41.0171,
+                "lon": 114.7333
+              },
+              "spanKm": 16
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.0171,
+                  "lon": 114.7333
+                },
+                "text": "White bones, 1221"
+              }
+            ],
+            "sourceIds": [
+              "changchun_xiyouji_1",
+              "bretschneider_1888_a"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "On the Shengwu qinzheng lu's telling, the Mongols beat the Jin army and then broke Husha's army at Huihebao, where the Jin's picked troops were all lost.",
+      "sourceIds": [
+        "shengwu_qinzheng_lu",
+        "rashid_k2_t8"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions in English. No eyewitness record of the battle is known: the Shengwu qinzheng lu (a Yuan chronicle), the Jin shi (1344), the Yuan shi (1370) and Rashid al-Din (about 1300, in Russian translation) were written later, and every report follows one of them. The ridge report follows Muqali's Yuan shi biography, which dates the siege of Fuzhou and the charge to 1212; the march and Ming'an's message follow the Shengwu qinzheng lu; the cauldrons and the two bodies, Rashid al-Din with his translator's notes; Chagan's look, his own undated biography. The year is disputed (the Yuan shi annals: Yehuling in 1211, Huan'erzui in 1212; the Jin shi: the fall back to Xuanping in the eighth month of 1211), hence the manifest's 'c. 1211'. Nor are they one story: Fuzhou is besieged in Rashid and Muqali's biography but already taken in the Shengwu qinzheng lu, and the Jin general at Yehuling is Dingxue in Chagan's biography, Jiujin and Wannu in the Shengwu qinzheng lu, Gyu-gin and On-nu in Rashid; no source says they were the same men. Who Jiujin was is disputed. Muqali's lines on the Jin numbers and the fight to the death are his biography's; his other lines, and Ming'an's lines on the Jin dispositions, are drawn from documented facts, not from a record of what either said. Of Ming'an the sources record only Jiujin's message and his answer after the fight. Ages are counted back from ages at death, a year either way. Going round the ridge and drawing back are not recorded as considered. The Jin numbers, 300,000 and 'called 400,000', are Mongol-side; no source read gives a Mongol strength or a loss, so the briefing does not repeat 'four to one' or 'annihilated'. Huan'erzui has no fixed place: our army is an approximate zone where Tu Ji puts it. The papers are reconstructions, one fact a line, from the text named on each, rendered by the project. The pictures are archival: a Jin boundary wall photographed in 2017, far north-east of this chart; two Jin seals and two helmets labelled only 'Mongol Empire', museum objects tied to neither army; a Ming frontier map of 1558, shown whole and not read for any name; and the Du Halde map of Zhili, 1735, fitted on 15 towns to about 2 km (hold-outs up to 9 km), which does not reach Yehuling. The Khan's portrait is a posthumous Yuan court painting; Muqali and Ming'an have no portrait. The flag is a modern unofficial Wikimedia Commons design; neither state flew one. Rivers and relief are modern open data; no roads are drawn. The voices, en-MN and en-CN, are a convention, not a record.",
+  "sources": [
+    {
+      "sourceId": "yuan_shi_1",
+      "title": "Yuan shi juan 1, Taizu benji (annals of Taizu), text on Wikisource",
+      "url": "https://zh.wikisource.org/wiki/元史/卷001",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "yuan_shi_119",
+      "title": "Yuan shi juan 119, biography of Muqali",
+      "url": "https://zh.wikisource.org/wiki/元史/卷119",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "yuan_shi_150",
+      "title": "Yuan shi juan 150, biographies of Yelü Ahai and Shimo Ming'an",
+      "url": "https://zh.wikisource.org/wiki/元史/卷150",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "yuan_shi_120",
+      "title": "Yuan shi juan 120, biographies of Chagan and Jabar Khoja",
+      "url": "https://zh.wikisource.org/wiki/元史/卷120",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "yuan_shi_118",
+      "title": "Yuan shi juan 118, biography of Alaqush Tegin Quri",
+      "url": "https://zh.wikisource.org/wiki/元史/卷118",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "shengwu_qinzheng_lu",
+      "title": "Shengwu qinzheng lu (Campaigns of Chinggis Khan)",
+      "url": "https://zh.wikisource.org/wiki/聖武親征錄",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "mengda_beilu",
+      "title": "Mengda beilu by Zhao Hong (1221), in Shuofu",
+      "url": "https://zh.wikisource.org/wiki/蒙韃備錄",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "secret_history_rachewiltz",
+      "title": "The Secret History of the Mongols, translated by Igor de Rachewiltz, shorter version, ed. J. C. Street (2015)",
+      "url": "https://cedar.wwu.edu/do/30042/iiif/b3d95fc5-6daf-4ff5-8af6-4c4de75425f7/full/full/0/_SH_deRachewiltzTransl_Dec_2015b.pdf",
+      "publisher": "Western Washington University (CEDAR/MABEL), open access",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "rashid_k2_t8",
+      "title": "Rashid al-Din, Sbornik letopisei, vol. 1 book 2 (Russian transl. 1952)",
+      "url": "https://vostlit.info/Texts/rus16/Rasidaddin_2/kniga2/text8.phtml",
+      "publisher": "Vostochnaya Literatura (vostlit.info)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "jin_shi_13",
+      "title": "金史 卷十三 本紀第十三 衛紹王 (Jin shi, ch. 13, annals of Wei Shao Wang; compiled 1344)",
+      "url": "https://zh.wikisource.org/wiki/金史/卷13",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "changchun_xiyouji_1",
+      "title": "長春真人西遊記 卷上 (Changchun zhenren xiyou ji, Li Zhichang, journey of 1221)",
+      "url": "https://zh.wikisource.org/wiki/長春真人西遊記/卷上",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "jin_shi_93",
+      "title": "金史 卷93 列傳第三十一 (獨吉思忠, 承裕), Jin shi (compiled 1344)",
+      "url": "https://zh.wikisource.org/wiki/金史/卷93",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "jin_shi_24",
+      "title": "金史 卷24 地理志上 (geography treatise, Jin shi)",
+      "url": "https://zh.wikisource.org/wiki/金史/卷24",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "wang_guowei_qinzhenglu",
+      "title": "聖武親征錄校注 (Wang Guowei, annotated)",
+      "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+      "publisher": "Wikisource",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "tu_ji_mengwuer_3",
+      "title": "蒙兀兒史記 卷3 (Tu Ji, 1934)",
+      "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+      "publisher": "Wikisource",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "zhou_boqi_hucong_ji",
+      "title": "扈從集 (四庫全書本) (Zhou Boqi, Hucong ji; Siku quanshu edition)",
+      "url": "https://zh.wikisource.org/wiki/扈從集_(四庫全書本)",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ming_shi_40",
+      "title": "明史 卷40 志第16 地理一 (Ming shi 40, geography)",
+      "url": "https://zh.wikisource.org/wiki/明史/卷40",
+      "publisher": "Wikisource",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "bretschneider_1888_a",
+      "title": "Bretschneider, Mediaeval Researches from Eastern Asiatic Sources, vol. 1 (1888), full text",
+      "url": "https://archive.org/download/mediaevalresearc0001ebre/mediaevalresearc0001ebre_djvu.txt",
+      "publisher": "Trübner & Co., London (1888)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "gaubil_1739",
+      "title": "Gaubil, Histoire de Gentchiscan et de toute la dinastie des Mongous (1739), full text",
+      "url": "https://archive.org/download/b30410551/b30410551_djvu.txt",
+      "publisher": "Briasson, Paris (1739)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "howorth_1876_b",
+      "title": "Howorth, History of the Mongols, part 1 (1876), Google scan OCR",
+      "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+      "publisher": "Longmans, Green, and Co., London (1876)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "zhai_fei_2024_abstract",
+      "title": "翟飛, 金代西北路招討司駐地考論 (abstract), 中國邊疆史地研究 2024 no. 2",
+      "url": "https://search.napstic.cn/literature/periodical/010zgbjsdyj202402007",
+      "publisher": "Napstic literature search (abstract of a journal paper)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "state_council_2006_sites",
+      "title": "国务院关于核定并公布第六批全国重点文物保护单位的通知",
+      "url": "https://www.gov.cn/zhengce/content/2008-03/28/content_5910.htm",
+      "publisher": "Chinese central government portal (gov.cn)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "vostlit_same_translator_s_notes_to",
+      "title": "Rashid al-Din, Sbornik letopisei, vol. 1 book 2 (Russian transl. 1952): translator's notes to the chronicle of Chinggis Khan (nos. 1092 ff.)",
+      "url": "https://vostlit.info/Texts/rus16/Rasidaddin_2/kniga2/primtext8.phtml",
+      "publisher": "Vostochnaya Literatura (vostlit.info)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "commons_jin_earth_wall_qingzhou_2",
+      "title": "Jin earth wall at Qingzhou 2.jpg: Wikimedia Commons file page (BabelStone, 30 September 2017)",
+      "url": "https://commons.wikimedia.org/wiki/File:Jin_earth_wall_at_Qingzhou_2.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_bronze_seal_of_1172",
+      "title": "Bronze seal of 1172.jpg: Wikimedia Commons file page (BabelStone, 2 August 2011)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_seal_of_1172.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_jin_dutong_seal",
+      "title": "金都统之印.JPG: Wikimedia Commons file page (三猎, 12 May 2016)",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%83%BD%E7%BB%9F%E4%B9%8B%E5%8D%B0.JPG",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_iron_helmet_mongol_empire",
+      "title": "Iron Helmet, Mongol Empire (19219750434).jpg: Wikimedia Commons file page (Gary Todd, 14 July 2015)",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Helmet,_Mongol_Empire_(19219750434).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_bronze_helmet_mongol_empire",
+      "title": "Bronze Helmet, Mongol Empire (19219793614).jpg: Wikimedia Commons file page (Gary Todd, 14 July 2015)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_Helmet,_Mongol_Empire_(19219793614).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_province_de_pe_tche_li_duhalde_1735",
+      "title": "Province de Pe-tche-li - (tirée du P. Duhalde) - btv1b5963042k.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Province_de_Pe-tche-li_-_(tir%C3%A9e_du_P._Duhalde)_-_btv1b5963042k.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_guang_yu_tu_xuanfu_loc_2008623187_9",
+      "title": "Guang yu tu - er juan LOC 2008623187-9.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-9.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_yuanemperoralbumgenghisportrait_cropped_",
+      "title": "YuanEmperorAlbumGenghisPortrait (cropped).jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait_(cropped).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_purputed_banner_of_genghis_khan",
+      "title": "Purputed banner of Genghis Khan.png: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Purputed_banner_of_Genghis_Khan.png",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

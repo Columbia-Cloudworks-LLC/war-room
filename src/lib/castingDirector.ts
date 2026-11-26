@@ -161,6 +161,35 @@ const VOICE_POOL: readonly VoiceProfile[] = [
   { voiceId: 'ru-zhdanko', displayName: 'Zhdanko', accent: 'en-RU', gender: 'MALE', ageBand: 'SENIOR', register: 'LOW', pitch: 0.77, rate: 0.89,
     direction: 'A Soviet marshal or senior commissar in his fifties speaking formal English with a Russian accent: low, heavy and deliberate.',
     webSpeechHints: prefer(['Microsoft Thomas', 'George', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'ballad' } },
+  // Mongol commanders of the thirteenth century, narrated in English: `en-MN` is English spoken with a
+  // Mongolian accent (see the note on `en-FR` above for how Web Speech and hosted TTS treat it).
+  { voiceId: 'mn-batbayar', displayName: 'Batbayar', accent: 'en-MN', gender: 'MALE', ageBand: 'MIDDLE', register: 'LOW', pitch: 0.83, rate: 0.92,
+    direction: 'A Mongol commander in his early forties speaking plain, direct English with a Mongolian accent: deep, sure and sparing of words.',
+    webSpeechHints: prefer(['George', 'Microsoft Thomas', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'onyx' } },
+  { voiceId: 'mn-ganzorig', displayName: 'Ganzorig', accent: 'en-MN', gender: 'MALE', ageBand: 'MIDDLE', register: 'MID', pitch: 0.92, rate: 0.97,
+    direction: 'A Mongol officer of about forty speaking clear English with a Mongolian accent: level, watchful and exact.',
+    webSpeechHints: prefer(['Arthur', 'Microsoft Ryan', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'echo' } },
+  { voiceId: 'mn-temuulen', displayName: 'Temuulen', accent: 'en-MN', gender: 'MALE', ageBand: 'YOUNG', register: 'MID', pitch: 1.0, rate: 1.02,
+    direction: 'A Mongol officer of about thirty speaking quick English with a Mongolian accent: keen and confident.',
+    webSpeechHints: prefer(['Daniel', 'Microsoft Elliot', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'ash' } },
+  { voiceId: 'mn-dorj', displayName: 'Dorj', accent: 'en-MN', gender: 'MALE', ageBand: 'SENIOR', register: 'LOW', pitch: 0.76, rate: 0.88,
+    direction: 'A Mongol elder of about sixty speaking measured English with a Mongolian accent: low, grave and unhurried.',
+    webSpeechHints: prefer(['Microsoft Thomas', 'George', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'ballad' } },
+  // Officers and ministers of the Jurchen Jin state (Jurchen, Khitan and Han), narrated in English:
+  // `en-CN` here is English spoken with a north Chinese accent, a staging convention and not a claim
+  // about the languages they spoke.
+  { voiceId: 'cn-liang', displayName: 'Liang', accent: 'en-CN', gender: 'MALE', ageBand: 'MIDDLE', register: 'LOW', pitch: 0.84, rate: 0.92,
+    direction: 'A senior officer of a north Chinese court in his late forties speaking formal English with a Chinese accent: deep, guarded and deliberate.',
+    webSpeechHints: prefer(['George', 'Microsoft Thomas', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'onyx' } },
+  { voiceId: 'cn-shen', displayName: 'Shen', accent: 'en-CN', gender: 'MALE', ageBand: 'MIDDLE', register: 'MID', pitch: 0.93, rate: 0.97,
+    direction: 'A frontier officer of about forty speaking correct English with a Chinese accent: brisk, blunt and practical.',
+    webSpeechHints: prefer(['Arthur', 'Microsoft Ryan', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'echo' } },
+  { voiceId: 'cn-wei', displayName: 'Wei', accent: 'en-CN', gender: 'MALE', ageBand: 'YOUNG', register: 'MID', pitch: 1.0, rate: 1.02,
+    direction: 'A young officer of about thirty speaking quick English with a Chinese accent: earnest and urgent.',
+    webSpeechHints: prefer(['Daniel', 'Microsoft Elliot', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'ash' } },
+  { voiceId: 'cn-gao', displayName: 'Gao', accent: 'en-CN', gender: 'MALE', ageBand: 'SENIOR', register: 'LOW', pitch: 0.76, rate: 0.88,
+    direction: 'A minister of about sixty speaking formal, careful English with a Chinese accent: low, dry and precise.',
+    webSpeechHints: prefer(['Microsoft Thomas', 'George', 'Google UK English Male'], GB_MALE), providerVoiceIds: { openai: 'ballad' } },
 ];
 
 /** FNV-1a, 32-bit. Stable across runtimes, unlike anything Math.random-based. */

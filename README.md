@@ -28,11 +28,12 @@ account, and no API key is needed to use it.
 
 ## What is in it
 
-38 briefings across 30 decisions, from about 2450 BC to 1944:
+40 briefings across 31 decisions, from about 2450 BC to 1944:
 
 | Era | Decisions |
 | --- | --- |
 | Ancient | Lagash and Umma; Megiddo; the Tollense crossing; Troy (the landing, the wooden horse); Cannae; the Rubicon; Rome abandoned |
+| Medieval | Yehuling (the Mongols and the Jin, c. 1211) |
 | 19th century | Waterloo; Gettysburg; Rorke's Drift |
 | First World War | Verdun (the right bank, the west bank, the reliefs) |
 | Between the wars | The Emu War (sending the guns, calling it off) |

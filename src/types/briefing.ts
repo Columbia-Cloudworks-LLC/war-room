@@ -52,7 +52,7 @@ export const OVERLAY_TYPES = [
 export type OverlayType = (typeof OVERLAY_TYPES)[number];
 
 /** Basemaps a skin knows how to draw. Add an id here when you add geometry. */
-export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST'] as const;
+export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST', 'NORTH_CHINA_FRONTIER'] as const;
 export type TheaterId = (typeof THEATER_IDS)[number];
 
 // ---------------------------------------------------------------------------

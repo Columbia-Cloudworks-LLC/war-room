@@ -1,0 +1,145 @@
+{
+  "comment": "The north-western frontier of the Jin empire in 1211: from the border prefectures on the edge of the Mongolian plateau, over the escarpment at Yehuling, down the Yang valley to Juyong pass and Zhongdu. A frame about 480 km across that briefings also hold at about 40 km round the ridge. ANACHRONISM: relief from AWS Terrain Tiles, taken as unchanged; reservoirs (Guanting, Miyun and others) show as flat water at today's level. No roads are drawn: no source gives a surveyed road of 1211, and the routes are plotted by the briefings from the places the texts name. Streams are MODERN OpenStreetMap channels (extract china-261125) printed under today's names in English; the Yang, Sanggan and Shandian are configured by name, the rest are every named river of the area at least 60 km long, with modern canals and flood channels excluded by name. Reaches now under reservoirs are drawn as OpenStreetMap carries them. Railways, expressways, reservoirs, woods and town footprints are left out.",
+  "theaterId": "NORTH_CHINA_FRONTIER",
+  "bounds": {
+    "west": 112.2,
+    "east": 118.0,
+    "south": 39.6,
+    "north": 42.4
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 6,
+      "interval": 500,
+      "indexEvery": 1000,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 900,
+      "minLength": 30000,
+      "minLevel": 1
+    }
+  },
+  "lineTolerance": 80,
+  "contours": {
+    "tileZoom": 8,
+    "interval": 250,
+    "indexEvery": 1000,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 250,
+    "minLength": 12000,
+    "minLevel": 1
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Fuzhou, Yehuling, Xuanping and Xuande: the ridge and the Yang valley",
+      "bounds": {
+        "west": 114.2,
+        "east": 115.3,
+        "south": 40.45,
+        "north": 41.3
+      },
+      "lineTolerance": 15,
+      "contours": {
+        "tileZoom": 11,
+        "interval": 50,
+        "indexEvery": 1000,
+        "minZoom": 4,
+        "indexMinZoom": 3,
+        "smooth": 1.3,
+        "tolerance": 30,
+        "minLength": 2500,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "Juyong pass",
+      "bounds": {
+        "west": 115.8,
+        "east": 116.4,
+        "south": 40.1,
+        "north": 40.5
+      },
+      "lineTolerance": 15,
+      "contours": {
+        "tileZoom": 11,
+        "interval": 50,
+        "indexEvery": 1000,
+        "minZoom": 4,
+        "indexMinZoom": 3,
+        "smooth": 1.3,
+        "tolerance": 30,
+        "minLength": 2500,
+        "minLevel": 1
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Yang river",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "洋河",
+          "within": [
+            113.8,
+            40.2,
+            115.6,
+            41.0
+          ]
+        }
+      ],
+      "note": "OpenStreetMap 洋河, today's channel. The Ming shi places the Yang river north of the Wanquan Left Guard (the old Xuanping), flowing east into the Sanggan; Tu Ji (1934) takes the Hui river of the 1211 accounts for it."
+    },
+    {
+      "name": "Sanggan river",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "桑乾河"
+        },
+        {
+          "name": "桑干河"
+        }
+      ],
+      "note": "OpenStreetMap 桑乾河 / 桑干河, today's channel; the name is in the Ming shi geography."
+    },
+    {
+      "name": "Shandian river",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "name": "闪电河"
+        }
+      ],
+      "note": "OpenStreetMap 闪电河 (the upper Luan), today's channel, by the Silangcheng site."
+    }
+  ],
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 60,
+    "latin": true,
+    "exclude": [
+      "Northern Canal",
+      "Chaobai New River",
+      "Ziyaxin River",
+      "Duliujian River",
+      "Xinkai River",
+      "Beipai River",
+      "Beipaishui River",
+      "Jiyun",
+      "Xuanhui",
+      "Heilonggang River",
+      "Mengke"
+    ]
+  }
+}

@@ -1,0 +1,775 @@
+{
+ "sources": [
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷13",
+   "title": "金史 卷13 衛紹王本紀 (Jin shi, compiled 1344)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷93",
+   "title": "金史 卷93 (Duji Sizhong, Chengyu)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷99",
+   "title": "金史 卷99 (Tushan Yi)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷132",
+   "title": "金史 卷132 (Heshilie Zhizhong)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷101",
+   "title": "金史 卷101 (Wanyan Chenghui, Li Ying)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷24",
+   "title": "金史 卷24 地理志",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷44",
+   "title": "金史 卷44 兵志",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷14",
+   "title": "金史 卷14 宣宗本紀上",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷103",
+   "title": "金史 卷103 (Aotun Xiang)",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/元史/卷001",
+   "title": "元史 卷1 太祖本紀 (Yuan shi, compiled 1370)",
+   "publisher": "Wikisource (text of Yuan shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/元史/卷150",
+   "title": "元史 卷150 (Shimo Ming'an, Shimo Yexian)",
+   "publisher": "Wikisource (text of Yuan shi)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+   "title": "聖武親征錄校注 (Wang Guowei, annotated)",
+   "publisher": "Wikisource (text of Shengwu qinzheng lu with Wang Guowei notes)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+   "title": "蒙兀兒史記 卷3 (Tu Ji, 1934)",
+   "publisher": "Wikisource (text of Mengwu er shiji)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+   "title": "續資治通鑑 卷159 (Bi Yuan, 18th c.; Siku-copy spellings)",
+   "publisher": "Wikisource (text of Xu zizhi tongjian)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/大金國志/卷二十二",
+   "title": "大金國志 卷22 (Song-side or later compilation)",
+   "publisher": "Wikisource (text of Da Jin guo zhi)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/建炎以來朝野雜記/乙集/卷十九",
+   "title": "建炎以來朝野雜記 乙集 卷19 (Li Xinchuan, Song)",
+   "publisher": "Wikisource (text of Jianyan yilai chaoye zaji)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%A7%AC%E6%AD%B8%E6%BC%A2%E5%9C%96.jpg",
+   "title": "文姬歸漢圖.jpg (Commons file page)",
+   "publisher": "Wikimedia Commons",
+   "kind": "INSTITUTIONAL"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei's note in his edition of the Shengwu qinzheng lu (early 20th century) says the Yuan shi writes the Jin commander as Heshilie Jiujin, 'probably a sound-corruption of' Heshilie Zhizhong, but that by the Jin shi (Weishao Wang annals and Duji Sizhong biography) the commander in this campaign was Sizhong, not Zhizhong.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "《元史》作「紇石烈九斤」，殆即紇石烈執中之音譌。然據《金史‧衞紹王紀》及《獨吉思忠傳》，是役主帥為思忠，非執中也。",
+     "locator": "note on 招討九斤"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei's note on the 'army supervisor Wannu' (監軍万奴) reads 万 as an error for 元/兀 and points to the Jin shi entry of the eighth month of Zhining 1 (1213) naming the Left Chancellor Wanyan Yuannu as guarding the frontier, 'two years after' the campaign; he does not identify him with Puxian Wannu.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "《金史‧衞紹王紀》︰「至寧元年八月，尚書右丞完顏元奴將兵備邊。」乃在此二年後。",
+     "locator": "note on 監軍万奴"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei's note equates 參政胡沙 (the 'participating minister Husha' who followed the vanguard) with Wanyan Chengyu, citing the Jin shi: 'Chengyu was also called Husha; in Da'an 3 he was made participating minister and went with Duji Sizhong to garrison the frontier with the provincial secretariat.'",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "《金史‧承裕傳》︰「承裕一名胡沙。大安三年，拜參知政事，與平章政事獨吉思忠行省戍邊。」",
+     "locator": "note on 參政胡沙"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "The Shengwu qinzheng lu text itself says the Jin set the 'zhaotao Jiujin, army supervisor Wannu and others' to prepare at Yehuling with the main army, and sent the participating minister Husha behind them as a follower force.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "領大軍設備於野狐嶺，又以參政胡沙",
+     "locator": "text after 上之將發撫州也，金人以招討九斤"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji (Mengwu'er shiji, 1934) takes Jiujin to be Heshilie Zhizhong (Hushahu), 'Zhizhong's Chinese name a sound-variant', and 'zhaotao' a temporary added title; he also says Yuannu (Rashid's Wunu) is the 'supervisor Wannu' and that the Jin shi misplaces the Yuannu entry, which really belongs to Da'an 3.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "《亲征录》招讨九斤监军为奴。九斤，即胡沙虎汉名执中之音差，谓之招讨，殆临时加官。",
+     "locator": "footnote [168]"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "录之为奴，乃兀奴之误。但此实大安三年事，而《卫绍纪》误载于至宁三年也。",
+     "locator": "footnote [168]"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji's narrative (8th month 1211) lists the Jin army at Yehuling as Hushahu in command, Yuannu as army supervisor, Dingxue as vanguard and Husha of the Xuande secretariat as rear, 300,000 together; he draws the figures from the Shengwu qinzheng lu and Rashid, not the Jin shi.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "定薛为前锋，宣德行省完颜胡沙为后继，合军三十万，设备野狐岭",
+     "locator": "main text, 本纪第二下"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Yuan shi annals name Dingxue (定薛) as the Jin general beaten at Yehuling in the second month of the 6th year (1211); no Jin text read gives him an office.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "二月，帝自將南伐，敗金將定薛於野狐嶺，取大水濼、豐利等縣。",
+     "locator": "卷1 六年辛未"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "The Xu zizhi tongjian (4th year of Jiading = Jin Da'an 3, second month) writes the Jin general at Yehuling as 鼎蘇 'with heavy troops' and has Chagan spy on him; the page spells names in Siku-copy respellings.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "蒙古伐金。時金將鼎蘇擁重兵守野狐嶺，蒙古主使察罕覘虛實",
+     "locator": "嘉定四年 entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji's note on the pass: 'the Deshengkou, north-west of the present Wanquan county in Xuanhua prefecture, is the mouth of the Yehuling'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "今宣化府属万全县北偏西之得胜口，即野狐岭口也",
+     "locator": "footnote [169]"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji's identifications: Xuanping old town lies fourteen li south-south-east of the present Wanquan county, and the Huihe in Huihebao, called Huihe-pu by the Shengwu qinzheng lu, 'is today called the Yang river'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "宣平故城，在今万全县南偏东十四里。浍河堡《亲征录》作会合堡。浍河，今曰洋河。",
+     "locator": "footnote [176]"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi biography of Shimo Ming'an says that in the year renshen (1212, as the biography dates it) Jiujin told him: 'You once were sent to the north and know the lord of the Mongols; go to the line and ask why he raised an army, or else revile him.'",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷150",
+     "quote": "汝嘗使北方，素識蒙古國主，其往臨陣，問以舉兵之由，不然即詬之。",
+     "locator": "石抹明安傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "The same biography gives Ming'an's account to the Khan: 'I have long meant to come over; I was sent by Jiujin, feared he would suspect me, and so spoke as I did; otherwise how could I look on your face?'",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷150",
+     "quote": "臣素有歸志，向為九斤所使，恐其見疑，故如所言。不爾，何由瞻奉天顏？",
+     "locator": "石抹明安傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi biography says Ming'an was a man of Huanzhou and, in the Mongol attack on Fuzhou, was 'under Jiujin's command'; it gives no Jin office or title and no birth year.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷150",
+     "quote": "石抹明安，桓州人。性寬厚，不拘小節。",
+     "locator": "石抹明安傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷150",
+     "quote": "金主命招討紇石烈九斤來援，時明安在其麾下",
+     "locator": "石抹明安傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji calls Ming'an, Yelü Ahai and Tuhua 'all Khitan former Jin generals' (Khitan old surrendered generals) in a note on the Shengwu qinzheng lu's 'Ming'an taibao brothers'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "三人皆契丹旧降将",
+     "locator": "footnote [274]"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "The Yuan shi biography of Shimo Yexian, a man of the same surname, explains it: Liao people whose clan was 述律, 'the empress's clan', and after Liao fell 'changed 述律 to 石抹'; Ming'an's own biography does not say he was Khitan.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷150",
+     "quote": "遼亡，改述律氏為石抹氏。其祖庫烈兒，誓不食金祿",
+     "locator": "石抹也先傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Xu zizhi tongjian tells of a Khitan, Yelü Ahai (耶律阿哈), whom the Jin sent as envoy to the north; he swore himself to the Khan and was sent back as vanguard against Wushabao, a parallel to the 'sent north' mission of Ming'an; the Jin imprisoned his family when he did not return.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "先是金遣耶律阿哈使於北使，阿哈見蒙古主姿貌異常，歸心焉，陰輸以國事。",
+     "locator": "嘉定四年, later entry"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "金人訝其使久不還，系其家屬",
+     "locator": "same entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi biography of Chengyu (Husha) dates his steps: in Taihe 6 (1206) he was transferred to Shaanxi as deputy army commissioner against the Song, and the emperor wrote to him that 'you are still young and good at your post'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "汝年尚少，善於其職，故命汝與完顏璘同行出界",
+     "locator": "承裕傳, 泰和六年"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi says Chengyu was made Censor-in-chief 'at the beginning of Da'an' and participating minister in Da'an 3 (1211), going with Duji Sizhong to garrison the frontier.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "大安初，召為禦史中丞。三年，拜參知政事，與平章政事獨吉思忠行省戍邊。",
+     "locator": "承裕傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi biography of Duji Sizhong (original name Qianjianu) dates his rise: field-secretariat clerk in Mingchang 6 (1195), Military Commissioner of Xingping in Chengan 3 (1198), then Zhaotao Commissioner of the north-west route.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "獨吉思忠，本名千家奴。明昌六年，為行省都事，累遷同簽樞密院事。承安三年，除興平軍節度使，改西北路招討使。",
+     "locator": "思忠傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi says Sizhong, as north-west zhaotao, repaired the frontier garrison line from Tanshe to Huliemo (nearly 600 li) with 750,000 work-days of garrison soldiers only, 'not falling on the people'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "西自坦舌，東至胡烈麼，幾六百里。",
+     "locator": "思忠傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "思忠增繕，用工七十五萬，止用屯戍軍卒，役不及民。",
+     "locator": "思忠傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi biography of Tushan Yi says that in the 13th year of Dading (1173), in the eighth month, the first Jurchen jinshi examination graduated 'Yi and 27 others'; it gives no age at death in 1214, and says only that he learned Jurchen script at seven (undated).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷99",
+     "quote": "十三年八月，詔策女直進士",
+     "locator": "徒單鎰傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷99",
+     "quote": "鎰等二十七人及第",
+     "locator": "徒單鎰傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi biography of Heshilie Zhizhong (Hushahu) dates early steps: crown prince's guard in Dading 8 (1168), a beating inflicted on a wine officer in Mingchang 4 (1193), Qian-shu of the privy council in Chengan 2 (1197), and later zhaotao of the north-west route.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷132",
+     "quote": "大定八年，充皇太子護衛",
+     "locator": "執中傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷132",
+     "quote": "承安二年，召為簽樞密院事。",
+     "locator": "執中傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷132",
+     "quote": "改西北路招討使",
+     "locator": "執中傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography treatise says Huanzhou's troops were under the Xibei-lu zhaotao office and that Fuzhou, seat at Rouyuan, was Huanzhou's sub-prefecture, raised to a garrison in Chengan 2 (1197) with four meng'an transferred from that office.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "桓州，下，威遠軍節度使。軍兵隸西北路招討司。",
+     "locator": "卷24 西京路"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "為桓州支郡，治柔遠。",
+     "locator": "卷24 撫州"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "撥西北路招討司所管梅堅必剌、王敦必剌、拿憐術花速、宋葛斜忒渾四猛安以隸之",
+     "locator": "卷24 撫州"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi says the south-west zhaotao office was set up at Fengzhou with the Tiande governor holding it.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "豐州，下，天德軍節度使。",
+     "locator": "卷24 豐州"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "置西南路招討司，以天德尹兼領之",
+     "locator": "卷24 豐州"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi military treatise lists 38 border prefectures 'where troops are placed', among them Dongsheng, Jing, Huan and Chang, and 11 'important prefectures' including Feng and Fu.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷44",
+     "quote": "凡邊境置兵之州三十八",
+     "locator": "卷44 兵志"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷44",
+     "quote": "置於要州者十一：南京、東京、益都、京兆、太原、臨洮、臨潢、豐、泰、撫、蓋。",
+     "locator": "卷44 兵志"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi treatise on herds lists the Teman herd office (特滿) 'at Fuzhou' among the seven set up under Shizong; the Yuan shi says in the tenth month of 1211 the Mongols 'raided the Jin herd-office and drove their horses off', without a place.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷44",
+     "quote": "世宗置所七：曰特滿、忒滿在撫州",
+     "locator": "卷44 群牧"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "冬十月，襲金群牧監，驅其馬而還。",
+     "locator": "卷1 六年辛未"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi annals say that in Da'an 3 (1211) the 4th month, Mongol attack came; the Xibei-lu zhaotao Niehe Heda was sent to ask for peace; Duji Qianjianu and Husha were set on the frontier by the provincial secretariat, and Heshilie Husha-hu given the privy council at the Western Capital.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "四月，我大元太祖法天啟運驛武皇帝來征。遣西北路招討使粘合合打乞和。",
+     "locator": "卷13 大安三年"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "平章政事獨吉千家奴，參知政事胡沙行省事備邊。西京留守紇石烈胡沙虎行樞密院事。",
+     "locator": "卷13 大安三年"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi annals say the court ordered a reward-and-penalty code for the front revised in the sixth month, and in the eighth month 'Qianjianu and Husha retreated from Fuzhou and halted at Xuanping'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "六月壬寅，更定軍前賞罰格。",
+     "locator": "卷13 大安三年"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "千家奴、胡沙自撫州退軍，駐于宣平。",
+     "locator": "卷13 大安三年 八月"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The annals say in the ninth month the two 'were defeated at Huihebao and Juyong pass was lost', and in the eleventh month 'Qianjianu and Husha, for losing the whole army' were punished: the first struck off the rolls, the second demoted to commander at Xianping.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "九月，千家奴、胡沙敗績於會河堡，居庸關失守。",
+     "locator": "卷13 大安三年 九月"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "千家奴除名，胡沙責授咸平路兵馬總管",
+     "locator": "卷13 十一月"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Jin shi's own note on its annals of these years says they were assembled in 1262 by Wang E from edicts and the memory of one Dou Xiang aged 89, and that the accounts agree on 'Duji Qianjianu's defeat'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "金部令史竇祥年八十九，耳目聰明，能記憶舊事",
+     "locator": "卷13 贊"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "獨吉千家奴兵敗，紇石烈執中作難",
+     "locator": "卷13 贊"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi biography of Wanyan Chenghui says he was made Left Chancellor and 'conducted the province at Xuande', and that after Chengyu lost at Huihebao he too was struck off.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷101",
+     "quote": "進拜尚書左丞，行省於宣德。參知政事承裕敗績於會河堡，承暉亦坐除名。",
+     "locator": "卷101 承暉傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "In Da'an 3 a council of officers of the third rank and above met on the war; the scholar Li Ying wrote that only Shuhu Gaoqi, Wugusun Wutun, Nalan Tutou and Monian Jinzhong had practised soldiering, and that 'if Shandong and Hebei do not enlarge their support, the capital will be a lone city'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷101",
+     "quote": "大安三年，集三品以上官議兵事",
+     "locator": "卷101 李英傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷101",
+     "quote": "山東、河北不大其聲援，則京師為孤城矣",
+     "locator": "卷101 李英傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Tushan Yi's recorded advice (placed in the autumn of 1211 after Huihebao) was 'they gather and march, we scatter and hold; to attack scattered men with a mass loses surely; better to enter the great cities and defend with united strength', with the three prefectures' people to be moved inside.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷99",
+     "quote": "彼聚而行，我散而守，以聚攻散，其敗必然。不若入保大城，並力備禦。",
+     "locator": "卷99 徒單鎰傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Xu zizhi tongjian puts, in the ninth month of the Song's Jiading 3 (Jin Da'an 2, 1210), the frontier officer 'Nahatamaizhu' (the page's respelling) who 'knew the Mongols would invade and ran to tell the Jin ruler', whose answer was 'how dare they!', and who was jailed for 'making trouble on the frontier on his own'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "先是金納哈塔邁珠守北鄙，知蒙古將侵邊，奔告于金主。",
+     "locator": "卷159 嘉定三年 九月"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "金主以為擅生邊隙，囚之。",
+     "locator": "卷159"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji gives the same story with the name Nahe Maizhu (纳合买住), places it in the reign of Zhangzong, and says Weishao Wang freed him only after the Mongols had taken Dongsheng and Dashuiluo and sent Niehe Heda to sue for peace.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "先是，金将纳合买住守北鄙，知蒙兀并吞漠北诸部，势且南牧，犇告金章宗。章宗责其擅生边衅，囚之。",
+     "locator": "卷3 本纪第二下"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "卫绍王恐，始释买住，遣西北路招讨使粘合合打来议和，不许。",
+     "locator": "same"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "Li Xinchuan (Song) says that in the spring of 1211 Yongji sent heavy troops behind the hills to ambush the Tatar envoys and that men of the Jin 'jun' units told the Tatars of it; the page is a Song-side account with dates (灰河, 大勝甸) that differ from the Jin shi.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/建炎以來朝野雜記/乙集/卷十九",
+     "quote": "會虜之糺軍有詣韃靼告其事者",
+     "locator": "卷19 韃靼款塞"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/建炎以來朝野雜記/乙集/卷十九",
+     "quote": "允濟遣重兵分屯山後，欲就進場襲殺之",
+     "locator": "same"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "The Da Jin guo zhi (an unreliable compilation) says a 'Pingzhang Duji Maochihe' (獨吉毛吃合) met the Mongols below Yehuling, 'held his troops and did not fight', camped at dusk, and was attacked in the flank and rear.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/大金國志/卷二十二",
+     "quote": "上遣平章軍國獨吉毛吃合同烏林答將兵以禦之，相遇于野狐嶺下，喫合按兵不戰。",
+     "locator": "卷22"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/大金國志/卷二十二",
+     "quote": "國兵腹背受敵，大恐，潰散",
+     "locator": "卷22"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "Li Xinchuan's text has the Jin commanders at 'Dasheng dian' and a western-capital marshal 'Heshilie Zhizhong' who 'did not fight hard', then tells Zhizhong's later killing by the commander of a jun unit.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/建炎以來朝野雜記/乙集/卷十九",
+     "quote": "執中者，老將也，知兵善戰，自允濟之立，心常不服，至是不肯力戰",
+     "locator": "same page"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Jin shi 卷13's annals for the tenth month of Da'an 3 say the Jin sent 20,000 men from Shangjing under Wugusun Wutun to defend the capital; and Shuhu Gaoqi, governor of Taizhou, was posted outside Tongxuan gate.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "上京留守徒單鎰遣同知烏古孫兀屯將兵二萬衛中都",
+     "locator": "卷13 十月"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷13",
+     "quote": "泰州刺史朮虎高琪屯通玄門外",
+     "locator": "卷13 十月"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "The Jin shi first shows Puxian Wannu as 'Liaodong xuanfu shi' in the Xuanzong annals of 1215 (an order on the third month to send picked troops to Shen and Guangning) and in an undated-year eleventh-month edict in Aotun Xiang's biography (he died in 1215); the Yuan shi names him as a Jin 'xuanfu' only in 1215; no Jin or Yuan text read gives him an office in 1211.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷14",
+     "quote": "諭遼東宣撫使蒲鮮萬奴選精銳屯沈州、廣寧",
+     "locator": "卷14 貞祐三年 三月"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷103",
+     "quote": "詔諭襄及遼東路宣撫使蒲鮮萬奴",
+     "locator": "卷103 奧屯襄傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "冬十月，金宣撫蒲鮮萬奴據遼東，僭稱天王，國號大真",
+     "locator": "卷1 十年己亥"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Wikimedia Commons record of the scroll 'Wenji's return to Han' names its painter as 金朝張瑀 (Zhang Yu of the Jin dynasty), dates it between 1201 and 1300, tags it 'Art of the Jin Dynasty (1115-1234)' and marks it public domain; the record does not name the holder (the Jilin museum lead was not confirmed), and the file is a poor 1157x968 reproduction.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%A7%AC%E6%AD%B8%E6%BC%A2%E5%9C%96.jpg",
+     "quote": "Peinture de Zhang Yu",
+     "locator": "Commons file page, captions"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "Wanyan/Puxian Wannu as 1211 Jin officer: Jin shi 卷13, 14, 101, 103, 122 and 卷106 give Wannu only from 1214-15 (Liaodong xuanfu); the identification with 'jianjun Wannu' is Wang Guowei's and Tu Ji's guess (they read Yuannu) and no source confirms it.",
+  "Tu Ji's and Wang Guowei's notes on 定薛 and 千家奴: neither explains Dingxue; the Xu zizhi tongjian writes 鼎蘇 and Chagan. Tu Ji's page mentions 千家奴 only as Duji Sizhong's other name (Jin shi 卷93 gives 本名千家奴). Wang Guowei's page was read as one long Wikisource page; his notes on 九斤 and 万奴 were quoted, not every note.",
+  "Shimo Ming'an: no source gives his Jin office, his exact date of going over (Yuan shi 卷150 dates it to 1212 only; the Shengwu qinzheng lu puts it in the Fuzhou campaign), or a source saying that he himself was Khitan beyond Tu Ji (Khitan 'old generals') and the clan origin in the Shimo Yexian biography. His birth year was not found.",
+  "Ages: no Jin shi dates give birth years for Chengyu, Sizhong, Zhizhong or Tushan Yi; the Jin shi treatises on the minimum age for the posts named were not searched out. Tushan Yi's age at his 1214 death: not stated on the page read.",
+  "Jin shi 卷13 does not name Nahe Maizhu; only the Xu zizhi tongjian (respelled) and Tu Ji (as 纳合买住, under Zhangzong) have him. Yuan shi 卷1 does not tell the jailing, contrary to the task's lead.",
+  "Yuan shi 卷1 on the herds (tenth month of 1211): gives no place or officer; Jin shi 卷44 lists herd offices only as of Shizong; nothing found that places the 1211 herds at a named office.",
+  "The Da Jin guo zhi's 獨吉毛吃合 is probably the same person as Duji Sizhong but this was not found stated; the text's dates (the 14th of the ninth month for Fengsheng zhou) differ from the Jin shi.",
+  "A named listing of troops sent to the frontier in 1210-11 and from where: Jin shi 卷13 and the biographies read give none; only the court order of 2 (20,000 from Shangjing, Oct 1211, after the defeat) and Hushahu's request for 20,000.",
+  "Jin shi 卷104-106 biographies (Wanyan Gang, Aotun Xiang, Wugulun Qingshou, Wanyan Bi, Jiagu Qingchen): searched for 野狐 / 會河 / 宣平 / 烏沙 on the pages read (卷101, 103, 104, 106, 122, 132); none puts any of them at those battles beyond Chenghui at Xuande.",
+  "Museum records of Jin costume and armour: only the Commons file of Zhang Yu's scroll (holder not stated) and a Boston MFA fragment of a Song-or-Jin 'Wenji's return' scroll (Commons record, 1127-1279, public domain) were found; no Jin tomb mural or armour catalogue page with holder, date and licence was found. A Commons search for the 'Pictures of Auspicious Omens' cavalry timed out and was not read.",
+  "Dingxue as a Jin office-holder: not in the Jin shi pages read; his rank is not recorded.",
+  "The Jin shi 卷44 on the 乣軍: no passage was found by grep for 乣 or 糺 on the 卷44 or 卷24 pages; the 乣軍 appears only in Li Xinchuan here."
+ ]
+}

@@ -8,6 +8,31 @@ No likeness of any kind was found in a free archive for the people with a brief 
 
 **For every image:** head and shoulders, 4:5 portrait (e.g. 800 × 1000), face centred in the upper half, plain dark neutral background, no text, no frame, no border. Facts marked *(sourced)* come from the briefing's research; anything marked *(not sourced)* is period-typical only, so keep it plain and generic rather than specific.
 
+## Yehuling, 1211: a Mongol general, a Khitan officer in Jin service and the Jin commander
+
+Searched Wikimedia Commons (names in English, pinyin and Chinese; Yuan, Ming and Jin album leaves, steles, officials' portraits) and the National Palace Museum's open-data site: no period or near-period depiction of Muqali, Shimo Ming'an or Jiujin. What exists of Muqali is modern statues (Sukhbaatar Square, Ulaanbaatar), not likenesses. Style: a Chinese album-leaf portrait in ink and colour on silk of the 13th to 14th century, as for the Yuan court portraits.
+
+### Jiujin, the Jin field commander at Yehuling (the player's seat in the Jin briefing)
+- **Save as:** `public/exhibits/yehuling_1211/portraits/jiujin.jpg`
+- **Shown without a portrait in:** `yehuling_1211__jin` (commander)
+- **Who:** man, age not recorded *(nothing is recorded of him beyond the name and the title)*; the Yuan shi annals name the Jin commander at Huan'erzui as 'Heshilie Jiujin' *(sourced: c350)* and its biography of Ming'an calls him Jiujin, holding the title zhaotao (Pacification Commissioner) *(sourced: c215, c213)*; whether he is a man otherwise known to the Jin shi is disputed (Tu Ji took him for Heshilie Zhizhong; Wang Guowei held otherwise) *(sourced: Jin briefing)*. Nothing is recorded of his age, looks or dress, so the portrait is a type: a middle-aged Jin field commander, not a likeness.
+- **Dress:** A Jin commander on the northern frontier, 1211 *(not sourced; no source read describes him or his dress)*: a plain belted robe and a soft cap, no armour, no insignia. Do not draw a rank badge or an emblem.
+- **Prompt:** Ink and colour on silk, Chinese album-leaf portrait in the manner of a 13th-century Jin or Yuan painting, head and shoulders, of a Jurchen man in middle age, heavy-set and stern, a moustache and a short beard, hair in a plain topknot under a soft cap, plain belted robe, grave expression, plain pale silk background, aged paper texture. A type of a frontier commander, not a likeness of a known man.
+
+### Shimo Ming'an, a Khitan of Huanzhou and officer under Jiujin
+- **Save as:** `public/exhibits/yehuling_1211/portraits/shimo-minggan.jpg`
+- **Shown without a portrait in:** `yehuling_1211__jin` (advisor, INTEL: man, 47); `yehuling_1211__mongol` (advisor, INTEL: man, 47)
+- **Who:** man, about 47 in autumn 1211 *(sourced: c153, died aged 53 in 1216, born about 1163 or 1164, inferred)*; a man of Huanzhou, generous in nature and careless of small points *(sourced: c215)*; at this moment an officer under Jiujin's command, no Jin office or title recorded *(sourced: c215)*; his Khitan descent is not stated in his Yuan shi biography *(sourced: c018)*, so the portrait must not assume it: draw a frontier man of the Jin world.
+- **Dress:** A Jin army officer of the northern frontier, 1211 *(not sourced; no source read describes his dress)*: a plain belted robe and a soft cap, no armour, no insignia, no rank badge. The Jin-period painting 'Wenji's return to Han' (attributed to Zhang Yu, Commons record, c243) shows horsemen of the Jin world and is the nearest period picture of such dress; the record does not say what they wear.
+- **Prompt:** Ink and colour on silk, Chinese album-leaf portrait in the manner of a 13th-century Jin or Yuan painting, head and shoulders, of a man of about 47, a frontier officer of the Jin world, lean weathered face, short moustache and a short beard, hair in a plain topknot under a soft cap, plain belted robe, composed and wary expression, plain pale silk background, aged paper texture.
+
+### Muqali, commander of the ten thousand of the left wing
+- **Save as:** `public/exhibits/yehuling_1211/portraits/muqali.jpg`
+- **Shown without a portrait in:** `yehuling_1211__mongol` (advisor, OPS: man, 41)
+- **Who:** man, about 41 in autumn 1211 *(sourced: c396, died aged 54 in 1223, born about 1169 or 1170, inferred)*; Mongol, of the Jalair people living east of the Onon *(sourced: c395, c007)*; commander of the ten thousand of the left wing, with the title gui ong *(sourced: c104, c397)*.
+- **Dress:** A Mongol of rank in 1211 *(not sourced beyond the hair)*: Zhao Hong (1221) says Mongols from Chinggis down shave the head leaving three tufts at the fontanelle and small plaits hanging at the sides to the shoulders *(sourced: mengda_beilu c086)*. Keep the clothes plain, a belted robe, no armour, no decoration, no invented insignia.
+- **Prompt:** Ink and colour on silk, Chinese album-leaf portrait in the manner of the 14th-century Yuan court portraits, head and shoulders, of a Mongol man of about 41, broad-faced, weathered, a short moustache and a thin beard, head shaved with three tufts on the crown and small plaits hanging at the sides, wearing a plain belted robe, calm and watchful expression, plain pale silk background, aged paper texture.
+
 ## Stalingrad, 1942-43: three officers of the German 6th Army
 
 Searched for each: Wikimedia Commons (name, rank, Bundesarchiv picture numbers) and the Library of Congress; nothing openly licensed that shows them before the surrender. Photographs of all three exist from captivity or later, which show the outcome and are not used. Style: a black-and-white studio photograph of the period, as for the other 1942 portraits.

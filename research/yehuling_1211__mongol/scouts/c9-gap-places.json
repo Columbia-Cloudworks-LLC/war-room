@@ -1,0 +1,408 @@
+{
+ "sources": [
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷24",
+   "title": "金史 卷24 志第五 地理上",
+   "publisher": "Wikisource (text of Jin shi)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/元史/卷58",
+   "title": "元史 卷58 志第十 地理一",
+   "publisher": "Wikisource (text of Yuan shi)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/明史/卷40",
+   "title": "明史 卷40 志第十六 地理一",
+   "publisher": "Wikisource (text of Ming shi)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/扈從集_(四庫全書本)",
+   "title": "扈從集 (四庫全書本), Zhou Boqi",
+   "publisher": "Wikisource (text of Hucong ji)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://search.napstic.cn/literature/periodical/010zgbjsdyj202402007",
+   "title": "翟飛, 金代西北路招討司駐地考論 (abstract), 中國邊疆史地研究 2024 no. 2",
+   "publisher": "Napstic literature search (abstract of a journal paper)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://news.ifeng.com/c/8xAOuNelKbM",
+   "title": "四郎城古城遗址：金戈铁马踏梦来",
+   "publisher": "Ifeng news, 12 Oct 2026",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.gov.cn/zhengce/content/2008-03/28/content_5910.htm",
+   "title": "国务院关于核定并公布第六批全国重点文物保护单位的通知",
+   "publisher": "Chinese central government portal (gov.cn)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://travelchinaguide.com/china_great_wall/history/jin",
+   "title": "Great Wall of Jin Dynasty (1115-1234)",
+   "publisher": "Travel China Guide",
+   "kind": "SECONDARY"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Fuzhou's county of Rouyuan: the Jin shi geography (compiled 1344) lists under Rouyuan the Yanzi city (Jurchen Jipulu wan cheng) and also Desheng kou, 'formerly called Beiwangdian, renamed in Dading 20 (1180)'. So the Jin shi puts a place named Desheng kou in the Fuzhou/Rouyuan entry, whereas Zhou Boqi (1352) puts a Desheng kou in Xuanping county south of Yehuling: the two may be different places or a pass renamed; the sources do not say.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "昂吉濼又名鴛鴦濼，得勝口舊名北望澱，大定二十年更",
+     "locator": "Jin shi 卷24, 地理志上, Xijing lu, Fuzhou, entry for Rouyuan county"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi geography (compiled 1370) says the Yuan Xinghe lu was the Jin Fuzhou: the Jin set up the Rouyuan town, which became a county and then Fuzhou, under the Western Capital; in Zhongtong 3 (1262) it was raised to a route with a travelling palace and a seat county named Gaoyuan. This ties the Yuan place name Xinghe to Jin Fuzhou/Rouyuan.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷58",
+     "quote": "金置柔遠鎮，後升為縣，又升撫州，屬西京。元中統三年，以郡為內輔，升隆興路總管府，建行宮",
+     "locator": "Yuan shi 卷58, 地理志一, 興和路"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Zhou Boqi's Hucong ji (journey of 1352) says that going south from Xinghe one passes the Yehuling after thirty li; the same text says Xinghe was the route founded by Shizu (Khubilai). Since the Yuan shi makes Xinghe the successor of Fuzhou/Rouyuan, a distance of about thirty li from Xinghe to the ridge is the only dated, travelled distance found between the Fuzhou town and the pass. The project's own comparison: thirty Yuan li is roughly 15 to 17 km, which fits the straight-line 14 to 15 km between the OSM Zhangbei county-seat node and the Yehuling nodes below (the Yuan li length is not sourced here).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/扈從集_(四庫全書本)",
+     "quote": "由興和行三十里過野狐嶺",
+     "locator": "Hucong ji (Siku ed.), Zhou Boqi, the passage from Xinghe south over Yehuling"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.1482307,
+    "lon": 114.7163136
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "A 2024 paper by Zhai Fei in Zhongguo bianjiang shidi yanjiu (abstract only, on a Chinese abstract aggregator) says the Jin Northwest Circuit Pacification Commission first sat at the Liao Yanzicheng, 'today the old town of Zhangbei county, Hebei', moved in 1168 to the new Huanzhou city, and in 1196 moved back south to Fuzhou city, 'the early Jin Yanzicheng'. This identifies Fuzhou with the Zhangbei old town; the coordinates are the OSM county-seat node (id 2511292494), approximate because the old-town site itself has no OSM object.",
+   "evidence": [
+    {
+     "url": "https://search.napstic.cn/literature/periodical/010zgbjsdyj202402007",
+     "quote": "起初权治于辽代的燕子城(今河北省张北县老城)",
+     "locator": "Abstract of 翟飛, 金代西北路招討司駐地考論, 中國邊疆史地研究 2024 no. 2"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.1482307,
+    "lon": 114.7163136
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The same abstract says that in Jin Mingchang 7 (1196), after the battle at the Woliza river, the Pacification Commission moved from the new Huanzhou city south to Fuzhou, and that the Commission ceased to exist when the Mongol army held its whole area in Chongqing 1 (1212). So by 1211 the Northwest Circuit's seat was Fuzhou, not Huanzhou, on this scholar's reading.",
+   "evidence": [
+    {
+     "url": "https://search.napstic.cn/literature/periodical/010zgbjsdyj202402007",
+     "quote": "金章宗明昌七年(1196),因斡里札河之战对西北路招讨司军队的巨大冲击",
+     "locator": "Abstract of 翟飛 (2024), same paper"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Huanzhou (new Huanzhou, 四郎城): a 2026 Ifeng news report quotes Aohuhe of the Zhenglan Banner heritage centre saying 'Silangcheng is also called Huanzhou city, the new city of the old Jin Huanzhou'; the 1998 ground survey (正藍旗四郎城調查簡報) gave an outer city 1,100 m east-west by 1,165 m north-south. This is a news report quoting a local official, not an excavation report. The coordinates are the OSM village node Silangcheng gacha (id 8448042760), next to the site, approximate to a few km.",
+   "evidence": [
+    {
+     "url": "https://news.ifeng.com/c/8xAOuNelKbM",
+     "quote": "四郎城又被称作“桓州城”，是金朝古桓州城的新城",
+     "locator": "Ifeng, 'Silangcheng guchengyizhi', 12 Oct 2026, quoting Aohuhe"
+    }
+   ],
+   "coordinates": {
+    "lat": 42.2718392,
+    "lon": 115.9835385
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The same report says the Silangcheng site stands 'on the north bank of the Shandian river, south of Silangcheng gacha', north of the Shangdu town seat of the Zhenglan Banner, and is a national key protected site. So the Shandian river (闪电河) is the stream by Huanzhou; the OSM hamlet node Silangcheng hot (id 8448042364, under Shangdu town) is 2 km to the north-east.",
+   "evidence": [
+    {
+     "url": "https://news.ifeng.com/c/8xAOuNelKbM",
+     "quote": "车行至四郎城嘎查南侧，闪电河北岸，一道绵延的土夯城墙轮廓在雨中若隐若现",
+     "locator": "Ifeng, 12 Oct 2026"
+    }
+   ],
+   "coordinates": {
+    "lat": 42.2873625,
+    "lon": 115.9943365
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says Huanzhou was under the Weiyuan army, its troops under the Northwest Circuit Pacification Commission, and that its north reached 'the old border one and a half li': Huanzhou stood on the border line itself. It lists Jinlian chuan (formerly Geliyu east plain, renamed by Shizu) and the Jingming palace 'at Liangjing'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "北至舊界一里半",
+     "locator": "Jin shi 卷24, Xijing lu, Huanzhou"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says Jingzhou was raised from Tianshan county in Dading 18 (1178), was a branch prefecture of Fengzhou, and its north reached 'the boundary eighty li'. Of Jin Jingzhou's place, no modern site is given by the Jin shi; the Yuan Jingzhou route and the hamlet name Chengbuzi (OSM nodes 8462883277 in Shangdu county and 8515920011 in Zhuozi county) are a name match only and no source here ties them to it.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "大定十八年以天山縣升，為豐州支郡，刺史兼權譏察。北至界八十里",
+     "locator": "Jin shi 卷24, Xijing lu, Jingzhou"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says Changzhou was re-established in Mingchang 7 (1196) at Gou lake, as a prefecture under Fuzhou, and that 'north of it more than five hundred li' lay Riyue shan, renamed Mobai shan in Dading 20. Gou lake's modern place is not stated.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "明昌七年以狗濼複置，隸撫州，後來屬",
+     "locator": "Jin shi 卷24, Xijing lu, Changzhou"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi geography (1370) lists under the Xinghe route a prefecture Baochang (宝昌): 'the Jin set up Changzhou; in the early Yuan it was under Xuande; in Yanyou 6 (1319) it was renamed Baochang prefecture', with a salt office. The Yuan name Baochang is carried today by Baochang town, Taibus Banner (OSM node 8451903948). This is one candidate for Changzhou; the other, Jiulian cheng at Guyuan, is in the next claim. Neither is confirmed by an excavation report found online.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷58",
+     "quote": "金置昌州。元初隸宣德府，中統三年隸本路，置鹽使司。延祐六年，改寶昌州",
+     "locator": "Yuan shi 卷58, 興和路, 州一"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.8886092,
+    "lon": 115.2783927
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The State Council's sixth list of national key protected sites (2006, reprinted on gov.cn 2008) names the Jiulian cheng site, dated 'Jin to Yuan', in Guyuan county, Hebei. A Sohu article (non-academic, not cited here as evidence) says this is the Jin Changzhou. The coordinates are the OSM node of Jiulian town, Guyuan (id 4011080482), approximate: the walled site itself has no OSM object found.",
+   "evidence": [
+    {
+     "url": "https://www.gov.cn/zhengce/content/2008-03/28/content_5910.htm",
+     "quote": "九连城城址　　　　金至元　　　　　河北省沽源县",
+     "locator": "State Council notice, 第六批全国重点文物保护单位, list item 17 (Ⅰ-17)"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.5604192,
+    "lon": 114.9879098
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi geography (1370) says Kublai had Liu Bingzhong choose the site of Kaiping (Shangdu) 'east of Huanzhou, north of the Luan water, at Longgang', so Jin Huanzhou lay west of Kaiping/Shangdu on the Luan (the upper Luan is the Shandian river). Shangdu itself is in the Zhenglan Banner; Silangcheng is some 20 km from it by the OSM nodes above (the distance is the project's).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷58",
+     "quote": "世祖命劉秉忠相宅於桓州東、灤水北之龍岡",
+     "locator": "Yuan shi 卷58, 上都路"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Ming shi geography (1739) says the Wanquan Right Guard had Cuiping shan to its north and also the Yehuling, with Shanfangbao and Shangzhuangbao to the north and Zhangjiakou fort east; and the Wanquan Left Guard 'was the Yuan Xuanping county', with the Yang river to its north. The OSM node of the 'Yehuling' interchange on the Hailar-Zhangjiakou expressway (id 5132196299) and the 'Yehuling' tourist stop on the Grassland Sky Road west line (id 14183011848) bracket the ridge at 41.01 to 41.02 N, 114.64 to 114.73 E: the fix is approximate to about 10 km along the ridge, and these are modern names for a ridge with no OSM way for its summit.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/明史/卷40",
+     "quote": "北有翠屏山，又有野狐嶺",
+     "locator": "Ming shi 卷40, 萬全右衛; OSM nodes named in the claim"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.0110045,
+    "lon": 114.6392488
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Ming shi geography (1739) says the Wanquan Left Guard had the Yang river (洋河) to its north, into which the 'Xihaizi' came from the west, and a Huihebao 'to the west'. Another entry (Huai'an guard) says the Shuigoukou river flowed east into the Yang river, and the entry for the Xuanfu garrison says 'to the south the Sanggan river, into which the Yang river flows east'. So on Ming maps the Yang is the river by Wanquan/Xuanping and joins the Sanggan.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/明史/卷40",
+     "quote": "北有洋河，西海子自西來，流入之",
+     "locator": "Ming shi 卷40, 萬全左衛; 懷安衛 (水溝口河，東入於洋河)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Ming shi (1739) says of Baoan department (the Yuan Baoan zhou): 'the Sanggan river in the south-west comes from Weizhou in Shanxi; the Gui river comes in from the east, called Hehekou'. 合和口 is a river mouth by Zhuolu, some 60 km south of Wanquan by the OSM nodes, so on the Ming shi it is a different place from Huihebao (west of Wanquan Left Guard). It is a name-resemblance candidate for the Hui river at best; no source found ties the Yuan shi's Huihechuan to it. Zhuolu county seat OSM node 244082509.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/明史/卷40",
+     "quote": "東有嬀川來入焉，謂之合和口",
+     "locator": "Ming shi 卷40, 保安州"
+    }
+   ],
+   "coordinates": {
+    "lat": 40.3811576,
+    "lon": 115.1905052
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Ming shi (1739) says of Yanqing department (the Yuan Longqing zhou): 'to the north-east the Gui river, commonly called the Qingshui river, flows down into the Sanggan river'. So the Qingshui he (清水河) of the Yanqing basin is the Ming name of the Gui water (媯水/媯川) that a chart of the Juyong approach would print.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/明史/卷40",
+     "quote": "東北有嬀川，俗名清水河，下流注於桑乾河",
+     "locator": "Ming shi 卷40, 延慶州"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi geography (1370) says Longqing zhou was 'the Tang Gui county; in the Jin Jinshan county; in Zhiyuan 5 the Jinshan county was restored; in Yanyou 3 Jinshan was raised to Longqing zhou', with Huailai as its one county; the Ming shi calls Yanqing department 'the Yuan Longqing zhou'. So Jin Jinshan lay at the later Longqing/Yanqing, and Jin Huailai at the Yuan Huailai county.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷58",
+     "quote": "金為縉山縣",
+     "locator": "Yuan shi 卷58, 龍慶州; Ming shi 卷40, 延慶州 (元龍慶州)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Yuan shi geography (1370) says Baoan zhou was 'in the Jin Dexing fu; the old counties Yongxing, Jinshan, Huailai and Fanshan', and the Ming shi says the old Baoan city lay 'at the south-west foot of the hills' before moving to Leijiazhan in 1451. This chain, with Jiming shan in both texts, puts Jin Dexing fu at the Ming Baoan, today's Zhuolu (OSM node 244082509, approximate; the walled site itself is not given).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷58",
+     "quote": "金為（興德）〔德興〕府",
+     "locator": "Yuan shi 卷58, 保安州; Ming shi 卷40, 保安州"
+    }
+   ],
+   "coordinates": {
+    "lat": 40.3811576,
+    "lon": 115.1905052
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says Xuanping county was 'set up in Chengan 2 (1197) from the town of Daxin, because the army on the northern frontier had been stationed in this place'; the Yuan shi geography lists Xuanping, with Xuande and Shunsheng, as a county of Shunning fu (the old Xuande). The Ming shi puts the Yuan Xuanping at the Wanquan Left Guard. OSM node for Wanquan district seat id 6416740084, approximate.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "宣平承安二年以大新鎮置，以北邊用兵嘗駐此地也",
+     "locator": "Jin shi 卷24, Xuande zhou; Yuan shi 卷58, 順寧府"
+    }
+   ],
+   "coordinates": {
+    "lat": 40.7659818,
+    "lon": 114.7315976
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says Fengzhou was raised to Tiande governor-generalship in Huangtong 9 (1149) and 'the Southwest Circuit Pacification Commission was set up, the Tiande governor holding it too': the Southwest Circuit's seat was Fengzhou. Fengzhou's modern site is not given.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "置西南路招討司，以天德尹兼領之",
+     "locator": "Jin shi 卷24, Xijing lu, Fengzhou"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Jin shi geography (1344) says the Northwest Circuit's Huanzhou had under it Fuzhou, with the four meng'an Meijianbila, Wangdunbila, Naliansuhuasu and Songgexietehun 'taken from those under the Northwest Circuit Pacification Commission' and given to Fuzhou in Chengan 2 (1197).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷24",
+     "quote": "撥西北路招討司所管梅堅必剌、王敦必剌、拿憐術花速、宋葛斜忒渾四猛安以隸之",
+     "locator": "Jin shi 卷24, Fuzhou"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "A tourism site (Travel China Guide, secondary and unsourced, so weak) says the Da'an Wall, 'also known as the Wushabao Great Wall', was built 1210 to 1211, ran about 276 km from Caoyuan town in Fengning through Duolun, Xulun Hoh Banner, Taibus Banner, Kangbao County and Huade County to Shangdu, and has 21 fort sites, 'such as Wusha Fort and Wuyue Barrack'. No free scholarly source naming where Wushabao or Wuyueying lay was found; treat the stretch as unplaced.",
+   "evidence": [
+    {
+     "url": "https://travelchinaguide.com/china_great_wall/history/jin",
+     "quote": "21 sites of forts have been found along the wall, such as Wusha Fort and Wuyue Barrack",
+     "locator": "Travel China Guide, Great Wall of Jin Dynasty, section Da'an Great Wall"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Zhou Boqi (1352) says the Yehuling top is 'very high, wind cold', with 'a deep ravine in the centre', and that the route runs down to Desheng kou in Xuanping county; he adds that at Desheng kou 'the land suits trees' and the gardens run together 'like the country south of Yan'. This is the ground on the south side of the ridge as a Yuan traveller saw it, 140 years after the battle.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/扈從集_(四庫全書本)",
+     "quote": "嶺上為巴納地甚髙風寒凛栗不可留山石犖确中央深澗夏秋多水東南盤折而下平地則天氣即暄",
+     "locator": "Hucong ji, Zhou Boqi, passage Xinghe to Xuanping"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "A citable modern site for Wushabao (烏沙堡) and Wuyueying (烏月營): the only statement found is a tourism page (Travel China Guide) listing them among 21 fort sites on the 'Da'an wall'; Baidu Baike, forum papers and CNKI are not allowed or paywalled.",
+  "Coordinates for Jin Jingzhou (淨州): only a name match (城卜子 hamlets in Shangdu and Zhuozi counties, OSM 8462883277, 8515920011) with no source tying either to the Jin prefecture; the Yuan shi Jingzhou route entry was not read.",
+  "An excavation or survey report with coordinates for Fuzhou/Yanzicheng (the Zhangbei old town) or for Changzhou's Gou lake; 九連城 (Guyuan) vs Baochang (Taibus Banner) for Changzhou is unresolved in free sources.",
+  "UNESCO's Site of Xanadu nomination file and page (whc.unesco.org/en/list/1389) answered 403 to the fetch tool, so its statements on Huanzhou and the country round Shangdu and its coordinates were not read.",
+  "Storozum et al. 2021 (Land 10:997): the full PDF was read; it treats the wall system as a whole and names no stretch, fort or coordinates near Huanzhou, Fuzhou, Changzhou or Jingzhou, so no claim was taken from it.",
+  "Which modern river is the 澮河/會河 of the Jin shi and Yuan shi: only the Ming shi's Huihebao (west of Wanquan Left Guard, Yang river to its north) and the Hehekou at Zhuolu (a name resemblance) were found; no scholar's identification is free online.",
+  "The old Huailai town under the Guanting reservoir, and the Juyong pass's north mouth as a surveyed point: no free source with coordinates beyond the Ming shi pointers already in the round-one file.",
+  "Zhang Dehui's 嶺北紀行 and Wang Yun's 中堂事記 (zh.wikisource page names guessed: 404), Yang Yunfu's 灤京雜詠 and Marco Polo on Sindachu in Yule's translation: not opened in this run.",
+  "The Changchun xiyou ji's view north and south from Yehuling (already quoted by round one) was not re-quoted; Bretschneider's and Palladius's Khara balgasun vs Zhangbei debate was not extended beyond round one.",
+  "Overturns a lead: the lead that the Silangcheng is Huanzhou rests on one local official in a 2026 news report; the Jin shi puts Huanzhou 'one and a half li' from the old border, and the 2024 abstract says the Pacification Commission had left Huanzhou for Fuzhou by 1196, which bears on which place was the Jin frontier headquarters in 1211."
+ ]
+}

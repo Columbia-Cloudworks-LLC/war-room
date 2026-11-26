@@ -194,10 +194,23 @@ export async function cachedJson<T>(url: string, o: FetchOptions = {}): Promise<
   return JSON.parse(res.body.toString('utf8')) as T;
 }
 
-/** Old pages often send Windows-1252 without saying so. */
+/**
+ * Old pages often send Windows-1252 without saying so; others name their encoding only in a
+ * `<meta>` tag (vostlit.info is windows-1251). A page that is not valid UTF-8 is read in the
+ * charset it declares, and as Windows-1252 when it declares none.
+ */
 export function decodeText(body: Buffer): string {
   const utf8 = new TextDecoder('utf-8').decode(body);
-  return utf8.includes('�') ? new TextDecoder('windows-1252').decode(body) : utf8;
+  if (!utf8.includes('�')) return utf8;
+  const declared = /charset\s*=\s*["']?([\w-]+)/i.exec(body.subarray(0, 4096).toString('latin1'))?.[1]?.toLowerCase();
+  if (declared && declared !== 'utf-8' && declared !== 'utf8') {
+    try {
+      return new TextDecoder(declared).decode(body);
+    } catch {
+      // an unknown label: fall through
+    }
+  }
+  return new TextDecoder('windows-1252').decode(body);
 }
 
 export function htmlToText(html: string): string {

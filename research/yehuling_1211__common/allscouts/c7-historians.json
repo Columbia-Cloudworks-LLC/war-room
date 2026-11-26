@@ -1,0 +1,696 @@
+{
+ "sources": [
+  {
+   "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+   "title": "d'Ohsson, Histoire des Mongols depuis Tchinguiz-Khan jusqu'à Timour Bey, tome 1 (1834), full text",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/b30410551/b30410551_djvu.txt",
+   "title": "Gaubil, Histoire de Gentchiscan et de toute la dinastie des Mongous (1739), full text",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/histoiregnra09sum/histoiregnra09sum_djvu.txt",
+   "title": "de Mailla, Histoire générale de la Chine, tome 9 (1777), full text",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+   "title": "Howorth, History of the Mongols, part 1 (1876), Google scan OCR",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/mediaevalresearc01bret/mediaevalresearc01bret_djvu.txt",
+   "title": "Bretschneider, Mediaeval Researches from Eastern Asiatic Sources, vol. 1 (1888)",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/lifejenghizkhan00khgoog/lifejenghizkhan00khgoog_djvu.txt",
+   "title": "Douglas, The Life of Jenghiz Khan, translated from the Chinese (1877)",
+   "publisher": "Internet Archive (public domain scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+   "title": "蒙兀兒史記 卷第三 (Tu Ji, published 1934; 20th-century compilation)",
+   "publisher": "Wikisource (text of 蒙兀兒史記)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+   "title": "聖武親征錄校注 (Wang Guowei, 1926)",
+   "publisher": "Wikisource (text of 聖武親征錄校注)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+   "title": "續資治通鑑 卷159 (Bi Yuan, 1801)",
+   "publisher": "Wikisource (text of 續資治通鑑)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/元史/卷001",
+   "title": "元史 卷1 太祖本紀 (compiled 1370)",
+   "publisher": "Wikisource (text of 元史)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/元史/卷119",
+   "title": "元史 卷119 木華黎傳 (compiled 1370)",
+   "publisher": "Wikisource (text of 元史)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://zh.wikisource.org/wiki/金史/卷93",
+   "title": "金史 卷93 獨吉思忠、完顏承裕傳 (compiled 1344)",
+   "publisher": "Wikisource (text of 金史)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://www.xinhuanet.com/politics/2023-01/13/c_1129279282.htm",
+   "title": "一战成名野狐岭，千种惊险百里景 (Xinhua, 13 January 2023, reporter Wang Wenhua)",
+   "publisher": "Xinhua",
+   "kind": "SECONDARY"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Yuan shi annals of Taizu (compiled 1370) enter a Mongol victory over the Jin general Dingxue at Yehuling in the second month of the sixth year (xinwei, 1211), and a battle against the Jin army at Huihechuan of Xuanping in the eighth month of the same year.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "二月，帝自將南伐，敗金將定薛於野狐嶺，取大水濼、豐利等縣。",
+     "locator": "卷1 太祖本紀, under 六年辛未"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "八月，帝及金師戰于宣平之會河川，敗之。",
+     "locator": "卷1 太祖本紀, under 六年辛未"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Yuan shi annals of Taizu (1370) enter a third fight, at Huan'erzui, under the first month of the seventh year (renshen, 1212), against Jin troops they put at 300,000 led by Heshilie Jiujin.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "金將紇石烈九斤等率兵三十萬來援，帝與戰于獾兒觜，大敗之。",
+     "locator": "卷1 太祖本紀, under 七年壬申春正月"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Yuan shi biography of Muqali (1370) dates his charge to renshen (1212) and says the Jin army, 'called 400,000', stood north of Yehuling; he is quoted 'they are many and we are few; unless we fight to the death it will not be easily broken'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷119",
+     "quote": "壬申，攻雲中、九原諸郡，拔之，進圍撫州。金兵號四十萬，陣野狐嶺北。",
+     "locator": "卷119 木華黎傳"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷119",
+     "quote": "彼眾我寡，弗致死力戰，未易破也。",
+     "locator": "卷119 木華黎傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji (1856 to 1921; Mengwu'er shiji, published 1934) judges that the Yuan shi biography of Muqali wrongly dates the charge to renshen (1212).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "《木华黎传》误以为壬申年事。",
+     "locator": "note [172] to 卷3 成吉思可汗本纪第二下 (Wikisource text is in simplified characters)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji says the Jin shi annals also err: the events they enter under Zhining (1213) were in fact of Da'an 3 (1211).",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "但此实大安三年事，而《卫绍纪》误载于至宁三年也。",
+     "locator": "note [168] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji says the Jin shi annals entered the abolition of the Xuande field headquarters twice, in 1210 and 1211, and that the third-year (1211) tenth-month entry is the right one.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "一事误分为二，当以三年十月为是。",
+     "locator": "note [178] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji narrates the whole fight as one campaign of the eighth month of 1211: the Mongol centre and left meet the Jin at Huan'erzui, the Jin break, and the Mongols press on to Huihebao at Xuanping, which he says destroyed the Jin army.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "汗闻警，军中方餐，投箸而起，以中、左二军迎敌貛儿觜",
+     "locator": "卷3, 秋 八月 entry"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "乘胜追完颜胡沙至宣平之浍河堡",
+     "locator": "卷3, 八月 entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei (1926 annotation of the Shengwu qinzheng lu) notes that the Jin shi annals and Wanyan Chengyu's biography write 'Huihebao' where the Yuan shi annals write 'Huihechuan', and the Shengwu qinzheng lu 'Huihebao' (會合堡): he treats them as one place.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "《金史‧衞紹王紀》、《完顏承裕傳》並作「澮河堡」，《元史‧太祖紀》作「會河川」。",
+     "locator": "note to the entry 復破胡沙於會合堡"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Bi Yuan (Xu zizhi tongjian, 1801) enters the Yehuling fight in which Chagan reconnoitred under Jiading 4 (Jin Da'an 3, 1211) and the Huan'erzui battle under Jiading 5 (Jin Chongqing 1, 1212), following the Yuan shi's dating.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "蒙古伐金。時金將鼎蘇擁重兵守野狐嶺，蒙古主使察罕覘虛實，還，言彼馬足輕動，不足畏也。",
+     "locator": "卷159, under heading 嘉定四年（金大安三年，蒙古太祖六年）"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "進取撫州，金命招討使赫舍哩糾堅、監軍完顏萬努等援之。",
+     "locator": "卷159, under heading 嘉定五年（金崇慶元年，蒙古太祖七年）"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Gaubil (1739) remarks that the order of the Mongol conquests in 1211 and 1212 is not the same in the Tongjian gangmu, the Nian-yi-shi and other histories, so the dating of these operations was already disputed.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/b30410551/b30410551_djvu.txt",
+     "quote": "l’ordre des con¬ quêtes des Mongous , les années 1211& 1212, n’eft pas le même dans les hifloires du Tongkienkang- mou j du Nien-yjfe , 6c autres.",
+     "locator": "note (1) to the 1212 paragraph, Histoire de la dynastie des Mongous, p. 18"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "D'Ohsson (1834) says the Yuan shi only lists the chief events in order, the Kang-mou omits most military events of 1212 and puts some of 1213 under that year, and Rashid al-Din gives no dates by which the campaigns of 1211, 1212 and 1213 can be told apart.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "Histoire des Youans ne fait qu'indiquer les princi- paux évènemens, par ordre chronologique.",
+     "locator": "tome 1, livre 1, ch. 4, note, p. 154"
+    },
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "On nV trouve point de dates , en sorte qu'on n'y peut pas distinguer les campagnes de",
+     "locator": "same note, p. 154"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Douglas (1877, 'The Life of Jenghiz Khan, translated from the Chinese') follows the Yuan shi's structure: a march in the second month of 1211 and the spy Chagan sending word of the Jin at the Yehuling pass, then the main Jin army posted near Suenping later in the year.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/lifejenghizkhan00khgoog/lifejenghizkhan00khgoog_djvu.txt",
+     "quote": "In the second month, at the head of his forces, with which were embodied these new recruits, Jenghiz marched once more against the Kins.",
+     "locator": "Jenghiz Khan, p. 60 of the printed book"
+    },
+    {
+     "url": "https://archive.org/download/lifejenghizkhan00khgoog/lifejenghizkhan00khgoog_djvu.txt",
+     "quote": "His report of the inefficiency of both foot and horse being such as to justify an immediate attack, Jenghiz instantly advanced and carried the position by assault.",
+     "locator": "p. 61"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Howorth (1876) tells the campaign as one continuous sequence: the Mongols take Fuzhou, advance to Yehuling, where the Jin army lies, defeat one Jin division, and pursue the main army to Huihebao on the river Hui, where it is cut to pieces.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+     "quote": "The Mongols made the necessary arrangements; attadced and defeated one division of the Kin amy, under the general Kiukien.",
+     "locator": "History of the Mongols, part 1, p. 68 (Google scan OCR; garbled letters as in the text)"
+    },
+    {
+     "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+     "quote": "was pursued to the fortress of Hoi ho pu on die river Hd, where it was attacked and cut to pieces.",
+     "locator": "part 1, p. 68"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Bretschneider (1888) dates Chinghiz's victory over the Kin army at Yehuling to 1211 and says the battle is recorded in the annals of the Yuan shi.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/mediaevalresearc01bret/mediaevalresearc01bret_djvu.txt",
+     "quote": "It was the place where Chinghiz in 121 1 had vanquished the army of the Kin. This battle at Ye-hu ling is recorded in the annals of the Yiian shi.",
+     "locator": "Mediaeval Researches vol. 1, pp. 45-46, note on 'a field of battle covered with bleached human bones' (OCR spaces the year)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The two Yuan shi texts give different Jin strengths for the same battle: the annals say Jiujin came with 300,000 and the Muqali biography says the army was 'called 400,000'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷001",
+     "quote": "金將紇石烈九斤等率兵三十萬來援",
+     "locator": "卷1, 七年壬申"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/元史/卷119",
+     "quote": "金兵號四十萬，陣野狐嶺北。",
+     "locator": "卷119"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Bi Yuan (1801) joins the two figures: 'Jin troops 300,000, called 400,000'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "時金兵三十萬，號四十萬，蒙古穆呼哩曰：「彼眾我寡，弗力戰，未易破也。」",
+     "locator": "卷159, under 嘉定五年"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji gives the combined Jin force at Yehuling as 300,000 (合軍三十萬) and does not repeat the 400,000.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "合军三十万，设备野狐岭",
+     "locator": "卷3, 八月 entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Gaubil (1739), from the Chinese histories, puts the Jin army under Kichelie and Ouanyen at 300,000 men, camped by the mountain Ye-hou.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/b30410551/b30410551_djvu.txt",
+     "quote": "L’Empereur des Kins envoia les Généraux Kichelie (4) 6c Ouanyen à la tête de 3 00000 hommes.",
+     "locator": "Histoire de la dynastie des Mongous, p. 17 (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "De Mailla (1777, translating the Tongjian gangmu) says the Jin army at the foot of Yehuling was one 'they said' numbered 400,000, so he reports it as a claim and not a count.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiregnra09sum/histoiregnra09sum_djvu.txt",
+     "quote": "avec une armée qu'ils difoicnt monter à quatre cents mille hommes",
+     "locator": "Histoire générale de la Chine, t. 9, p. 47 (OCR, long s read as f)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Howorth (1876) calls the figure of 400,000 for the Kin generals' army 'absurd'.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+     "quote": "an army whidi has been calculated at die absurd number of 400,000",
+     "locator": "History of the Mongols, part 1, p. 68 (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The historians give the force left in Mongolia differently: d'Ohsson (1834) says Tougoutchar was left with two thousand men, Howorth (1876) a corps of 3,000.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "à la tête de deux mille hom- mes, de contenir, pendant son absence, les tribus nouvellement soumises",
+     "locator": "tome 1, livre 1, ch. 4, opening of the 1211 campaign"
+    },
+    {
+     "url": "https://archive.org/download/historymongolsm01howogoog/historymongolsm01howogoog_djvu.txt",
+     "quote": "Thugadshar Hoyan, with a corpa of 3,000 men to keep a watdi on the newly conquered tribes",
+     "locator": "part 1, p. 68 (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji identifies the 'Jiujin' of the Shengwu qinzheng lu with Heshilie Zhizhong (Hushahu): 'Jiujin is a variant sound of the Chinese name Zhizhong of Hushahu', and 'Zhaotao' a temporary added title.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "九斤，即胡沙虎汉名执中之音差，谓之招讨，殆临时加官。",
+     "locator": "note [168] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei (1926) doubts that identification: he says the Yuan shi's 'Heshilie Jiujin' may be a sound-error for Zhizhong, but that by the Jin shi annals and Duji Sizhong's biography the commander of this campaign was Sizhong, not Zhizhong.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "然據《金史‧衞紹王紀》及《獨吉思忠傳》，是役主帥為思忠，非執中也。",
+     "locator": "note to the entry 金人以招討九斤"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei (1926) notes that the Jin shi entry on Wanyan Yuannu is dated 1213 (Zhining 1), two years after this campaign, so is later than the Shengwu qinzheng lu's supervisor Wannu at Yehuling; Tu Ji reads the same Jin shi entry as misdated and puts it in 1211.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "《金史‧衞紹王紀》︰「至寧元年八月，尚書右丞完顏元奴將兵備邊。」乃在此二年後。",
+     "locator": "note to the entry 監軍万奴等"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "但此实大安三年事，而《卫绍纪》误载于至宁三年也。",
+     "locator": "note [168] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "D'Ohsson (1834) names the Jin commanders who were sent to take position near the Yehuling mountains as Ouanien Rioukien and Ouanien Ouannou, with Ouanien Hoscho following with the main army.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "Les généraux Ouanien Rioukien et Ouanien Ouannou avaient reçu l'ordre d'aller prendre position, près des monts Yé-hou-ling",
+     "locator": "tome 1, ch. 4, p. 130"
+    },
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "Ouanien Hoscho les suivit avec le gros de l'armée.",
+     "locator": "p. 130"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "De Mailla (1777) records that the Jin officers, judging the Mongol horses worn by their march and the men busy dividing the booty from Fuzhou, wanted to attack at once, and that Wanyan Jiujin (Kieoukin), fearing too great a risk, said it was better to keep back for a general action.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiregnra09sum/histoiregnra09sum_djvu.txt",
+     "quote": "vouloicnt qu'on profitât de ce moment pour les attaquer",
+     "locator": "Histoire générale de la Chine, t. 9, p. 47 (OCR)"
+    },
+    {
+     "url": "https://archive.org/download/histoiregnra09sum/histoiregnra09sum_djvu.txt",
+     "quote": "mais Ouanyen-kieoukin craignant de trop rifquer , dit qu'il valoit mieux fc réfervcr pour une action générale.",
+     "locator": "t. 9, p. 47 (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "Bi Yuan (1801) records the same exchange: someone told Jiujin that the Mongols had just sacked Fuzhou and their horses were at grass, so he should strike at once, and Jiujin answered that it was a perilous course and horse and foot should advance together.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "蒙古新破撫州，方以所得賜其下，馬牧於野，宜乘其不備掩擊之。",
+     "locator": "卷159, under 嘉定五年"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/續資治通鑑/卷159",
+     "quote": "糾堅曰：「此危道也。不若馬步俱進，為計萬全。」",
+     "locator": "卷159"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji names the advisers as two Khitan officers, Bagushi and Gousangchen (from Rashid al-Din), who urged Hushahu to strike with light cavalry because the Mongols were scattered plundering Fuzhou; Hushahu replied that it was a perilous way.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "闻彼新破抚州，方纵兵大掠，马牧于野，若出不虞，轻骑掩之，可以获胜。",
+     "locator": "卷3, 八月 entry; note [170]: 二人名见《辣施持书》"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "胡沙虎曰：“此危道也，不若马步俱进，为计万全。”",
+     "locator": "卷3, 八月 entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "Wang Guowei (1926) notes that Rashid al-Din has 'the Jin general Bagushi Sangchen' speak to Jiujin, i.e. one man where Tu Ji reads two.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/聖武親征錄校注",
+     "quote": "拉施特作「金將巴古失桑臣謂九斤曰」云云。",
+     "locator": "note to the entry 契丹軍師謂九斤曰"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "Gaubil (1739) says that after the Mongols began the siege of Datong and the Jin sent two generals with 300,000 men, Muqali (Moholi) advised Chinghiz to go and meet that army, which was camped by Ye-hou mountain; he gives no other option the Mongols weighed.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/b30410551/b30410551_djvu.txt",
+     "quote": "Moa holi confeilla à Gentchifcan d’aller au-devant de cette ar¬ mée.",
+     "locator": "Histoire de la dynastie des Mongous, p. 17 (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "The Jin shi (1344) says that at Xuanping the local magnates offered to lead as vanguard with the army's province troops behind them, that Chengyu 'feared and did not dare use it', and that he asked only the by-road to Xuande.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "縣中土豪請以土兵為前鋒，以行省兵為聲援，承裕畏怯不敢用，但問此去宣德間道而已。",
+     "locator": "金史 卷93 完顏承裕傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "D'Ohsson (1834) says Wanyan Hoscho (Chengyu) was punished for his pusillanimous conduct only by demotion, which the army thought too light.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "Ouanien Hoscho fut puni de sa conduite pusillanime par la dégra- dation, peine que l'armée trouva trop légère.",
+     "locator": "tome 1, ch. 4, p. 132"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The Jin shi biography of Chengyu (compiled 1344) says that 'those who knew judged that the Jin's ruin was decided in this battle'.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "識者謂金之亡，決於是役。",
+     "locator": "金史 卷93 完顏承裕傳"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The Jin shi compilers' verdict (贊) on Sizhong and Chengyu quotes Cao Gui on morale and says that at Huihebao they were so dispirited that they could not recover, and the ruin of the Jin foretold itself there.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/金史/卷93",
+     "quote": "會河堡之役，獨吉思忠、承裕沮喪不可複振，金之亡國，兆於此焉。",
+     "locator": "金史 卷93, 贊 after 承裕"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji (1934) writes that the Jin's good generals and elite troops were mostly spent in this battle.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "金之良将精兵，大半尽于是役",
+     "locator": "卷3, 八月 entry"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji's note cites the Russian historian Ivanin's study of Temujin's conduct of war to explain why Rashid al-Din has the order to attack the Jin given in the spring and the army setting out in the autumn: the summer was spent among the Onggud.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "避暑汪古惕，据伊瓦林《帖木真用兵论》，以此知《辣施特书》羊年春下令伐金，秋出师之故。",
+     "locator": "note [164] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Tu Ji places the Yehuling pass at the Desheng gate north-west of Wanquan county, and Huan'erzui as the mountain spur on the north face of the Yehuling, south of Fuzhou.",
+   "evidence": [
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "今宣化府属万全县北偏西之得胜口，即野狐岭口也。",
+     "locator": "note [169] to 卷3"
+    },
+    {
+     "url": "https://zh.wikisource.org/wiki/蒙兀兒史記/卷第三",
+     "quote": "在抚州南，即野狐岭北面之山觜。",
+     "locator": "note [171] to 卷3"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Bretschneider (1888) places the Ye-hu defile five li north of the Shanfangpu gate of the Great Wall, next west of Kalgan's gate, and reports that the traveller Chang Te-hui calls it O-hu ling.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/mediaevalresearc01bret/mediaevalresearc01bret_djvu.txt",
+     "quote": "The Ye-hu defile or mountain ridge is situated five li north of the Shan fang p'u k'ou, one of the gates in the great wall",
+     "locator": "Mediaeval Researches vol. 1, p. 45, note on the Ye-hu ling passage"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "D'Ohsson (1834) puts the Yehuling mountains 'a small distance east of Taï-tong-fou' (Datong), while de Mailla's editor (1777) puts them seven or eight leagues west of Xuanhua; the two older historians therefore disagree by more than a hundred kilometres on where the army stood.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/histoiredesmongo01ohss/histoiredesmongo01ohss_djvu.txt",
+     "quote": "situés à une petite distance à l'est de Taï-tong-fou",
+     "locator": "tome 1, ch. 4, p. 130"
+    },
+    {
+     "url": "https://archive.org/download/histoiregnra09sum/histoiregnra09sum_djvu.txt",
+     "quote": "Cette montagne eft fituce vers le couchanc de Sucn-hoa-fou, à fept à huit lieues de diilancc.",
+     "locator": "t. 9, p. 47, note (1) (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "A local historian, Hu Ming, in 'Huan'erzui kao' (as reported by Xinhua in 2023) holds that Huan'erzui is the northern end of a ridge running north ten kilometres from the Tubianba pass south of Chunken village to Dageda village.",
+   "evidence": [
+    {
+     "url": "https://www.xinhuanet.com/politics/2023-01/13/c_1129279282.htm",
+     "quote": "春垦村南土边坝口有一道山梁，向北延伸十公里到大圪垯村突然终止",
+     "locator": "Xinhua feature 一战成名野狐岭，千种惊险百里景, 13 Jan 2023, reporter Wang Wenhua; the paragraph quoting 胡明《獾儿嘴考》"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "No named modern scholar's free full text on whether Yehuling, Huan'erzui and Huihebao were one battle or several. The claim that the Yuan shi split one battle into three and that 'Yehuling should be 1211' appears only in popular Chinese web articles (Sohu, Ifeng, Zhihu) that I did not cite. The scholarly paper they name is Li Ruijie and Xiao Shouku, 蒙金野狐嶺、會河川戰役考, 學術交流 2006 no. 8 (Hebei North University); I found no free copy.",
+  "Modern figures for Jin strength (a claim of only 7,000 to 70,000 men; 'Mongols 90,000 against Hushahu's 7,000') are credited by web articles to Li Zefen, 中外戰爭全史; the book is in copyright and I found no free text, so I cannot attribute or check it.",
+  "H. Desmond Martin, 'Chinghiz Khan's first invasion of the Chin Empire', JRAS 1943 (the standard analysis of the dating, numbers and routes): Cambridge Core page is paywalled, so unread.",
+  "Carl Sverdrup, The Mongol Conquests (Helion 2010), which assesses Jin options and Mongol numbers: only an uploaded scan of an in-copyright book turned up on archive.org, which the brief forbids, so unread.",
+  "No named historian, old or modern, was found who discusses what a Jin cavalry strike at Fuzhou, or holding the passes without battle, would have done. The only record of that road is the sources' own exchange (the officers' advice and Jiujin's reply), which de Mailla, Bi Yuan and Tu Ji retell; none comments on whether it was wrong. The Jin shi's own verdict (morale lost, the dynasty's ruin foretold) is the nearest judgment.",
+  "No source or historian found that records the Mongols weighing alternatives (going round by another pass, waiting, drawing the Jin out); only Muqali's advice to go and meet the army (Gaubil) and Chagan's scouting report (Douglas, Bi Yuan) appear, as in the sources. Nothing on what Ming'an told the Khan beyond d'Ohsson/Howorth's 'all the information they could want about the enemy army'.",
+  "Gaubil and de Mailla: the OCR of the year digits on the relevant pages is garbled ('iiii'), so I could not read from the scan which year each heading gives to the Yehuling fight; I did not claim it. De Mailla (from the Tongjian gangmu) puts the siege of Datong and Hushahu's flight under 1211, per Gaubil's note.",
+  "Russian historians (Ivanin; Palladius/Kafarov on Zhang Dehui and on Ch'ang-ch'un) are cited only at second hand through Tu Ji and Bretschneider; I did not find free full text of Ivanin.",
+  "Qing and Republican annotators who might judge the dating (Qian Daxin, Wei Yuan, Hong Jun, Ke Shaomin's Xin Yuan shi) were not found with their discussion on Wikisource in the time spent; only Wang Guowei and Tu Ji were read.",
+  "Hu Ming's 獾儿嘴考 and Li Ruijie's survey of the battlefield sites are known only through the Xinhua feature; no free text of either."
+ ]
+}

@@ -1421,5 +1421,60 @@
         }
       }
     ]
+  },
+  {
+    "battleId": "yehuling_1211",
+    "title": "Yehuling: the Jin host on the ridge",
+    "date": "1211",
+    "dateApproximate": true,
+    "coordinates": {
+      "lat": 41.0171003,
+      "lon": 114.7332661
+    },
+    "historicalConfidenceTier": "TIER_3_CONTESTED",
+    "availableFactions": [
+      {
+        "factionId": "mongol",
+        "factionName": "Mongol army (Chinggis Khan)",
+        "briefingFile": "yehuling_1211__mongol.json"
+      },
+      {
+        "factionId": "jin",
+        "factionName": "Jin (the Jurchen Jin dynasty's field army at Yehuling)",
+        "briefingFile": "yehuling_1211__jin.json"
+      }
+    ],
+    "sides": [
+      {
+        "name": "Mongol army (Chinggis Khan)",
+        "factionId": "mongol",
+        "flag": {
+          "name": "Modern flag for the Mongol Empire: a purported banner of Genghis Khan, a falcon and nine tails (unofficial design from Wikimedia Commons, filed there as conjectural; the state flew no national flag)",
+          "image": {
+            "file": "exhibits/yehuling_1211/portraits/flag-mongol-banner-genghis.png",
+            "width": 960,
+            "height": 600,
+            "credit": "Paolo Interdonato, after a flag by William G. Crampton. Wikimedia Commons",
+            "license": "CC0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Purputed_banner_of_Genghis_Khan.png"
+          }
+        }
+      },
+      {
+        "name": "Jin (the Jurchen Jin dynasty's field army at Yehuling)",
+        "factionId": "jin",
+        "flag": {
+          "name": "Modern banner for the Jin dynasty (unofficial design from Wikimedia Commons; the state flew no national flag)",
+          "image": {
+            "file": "exhibits/yehuling_1211/portraits/flag-jin-banner.png",
+            "width": 500,
+            "height": 346,
+            "credit": "Unknown author. Wikimedia Commons",
+            "license": "CC0",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Banner_of_the_Jin_(Jurchen)_dynasty.png"
+          }
+        }
+      }
+    ]
   }
 ]
