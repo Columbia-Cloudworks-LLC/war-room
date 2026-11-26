@@ -1,145 +1,152 @@
 # War Room
 
-An interactive historical briefing player. You sit in a commander's chair at one
-decision moment, hear your staff report with only what they knew at the time,
-follow up through keyword links between advisors, then give an order and see
-what was true.
+An interactive way to learn how historical decisions were made. You sit in a
+commander's chair at one moment, hear your staff report with only what they
+knew at the time, follow up by clicking from one advisor to another, and give
+an order. Then you watch what actually happened, played out on the map.
 
-Vertical slice: **Southwick House, 5 June 1944, 0415 hours** (Eisenhower's
-launch decision, Allied side).
+It runs in the browser, on a desktop or laptop. There is no server and no
+account, and no API key is needed to use it.
+
+## What a briefing is
+
+1. **The briefing.** Advisors (operations, intelligence, logistics, weather)
+   report in turn, read aloud by the browser's speech voices. Every sentence
+   shows something on the chart: a plotted unit, a pencil gesture, a period
+   map slid under the plots, an archive photograph, or a weather picture.
+   Enemy positions are shown as the staff believed them, confirmed, probable
+   or only suspected.
+2. **The order.** Three choices, one of which is the order that was given in
+   history. Once given, it cannot be changed.
+3. **The replay.** The historical order is played out to the end of the battle
+   on the same chart: forces moving, firing, breaking and holding, with a
+   narrator, and a note where an advisor's words were borne out or proved
+   wrong. (The five speculative and legendary briefings show a written
+   debrief instead.)
+4. **References and caveats.** Every source cited, every doubt and
+   disagreement, and the credit and licence of every image.
+
+## What is in it
+
+38 briefings across 30 decisions, from about 2450 BC to 1944:
+
+| Era | Decisions |
+| --- | --- |
+| Ancient | Lagash and Umma; Megiddo; the Tollense crossing; Troy (the landing, the wooden horse); Cannae; the Rubicon; Rome abandoned |
+| 19th century | Waterloo; Gettysburg; Rorke's Drift |
+| First World War | Verdun (the right bank, the west bank, the reliefs) |
+| Between the wars | The Emu War (sending the guns, calling it off) |
+| Second World War | Poland 1939; Barbarossa; Operation Blue; Stalingrad (five decisions) and Operation Uranus; Guadalcanal (four decisions); Operation Overlord |
+
+Several can be played from more than one side.
+
+### How far to trust each one
+
+Each scenario card carries a confidence tier. Two tiers are marked apart from
+the rest, and the app says so wherever it matters:
+
+- **Speculative** (Megiddo, Lagash and Umma, Tollense): the record is too thin
+  to brief from. Every statement is either recorded, a named scholar's
+  reading, or this project's own one-step inference, and the last two are
+  underlined on screen. Advisors are unnamed roles; nothing is invented.
+- **Legendary** (the two Troy scenarios): the story as named ancient texts
+  tell it, never asserted as fact.
+
+## The sourcing rule
+
+Every fact in a briefing traces to a **free online source**. Anything that
+cannot be sourced that way is cut, not hedged.
+
+- Each briefing has a dossier, `research/<briefingId>/dossier.json`: its
+  sources, and its claims with verbatim quotes. Risky claims pass a three-vote
+  adversarial check before they may be used.
+- Briefings cite their sources on every element, and the app shows the
+  citations under each report and in the debrief.
+- Images are archive items shown as they are, each with its credit and
+  licence. Nothing is AI-generated except portraits of people for whom no
+  likeness of any kind exists, and those are marked "AI" with the tool named.
+- What no archive holds (the track between two sourced places, the outline of
+  a rain band, where each shell fell) is drawn as a reconstruction, and the
+  app labels it as one.
+
+The briefings are careful, but they are not peer-reviewed history. If you find
+an error, please open an issue with a source.
 
 ## Run it
 
+Needs Node.js 20.19 or later (or 22.12 or later).
+
 ```bash
 npm install
-npm run dev              # http://localhost:5173, no API key needed
-npm run validate:corpus  # checks every briefing and the voice casting
+npm run dev              # http://localhost:5173
+```
+
+Other commands:
+
+```bash
+npm run typecheck        # TypeScript, strict
+npm run validate:corpus  # every briefing, the voice casting, dossier linkage
 npm run build            # typecheck + production build
 ```
+
+Open one briefing directly with `?battle=<battleId>&faction=<factionId>`, and
+its replay with `&replay=1`.
+
+Narration uses the browser's built-in speech synthesis, so the voices depend
+on your browser and operating system. Chrome and Edge on a desktop give the
+widest choice.
 
 ## How it is put together
 
 ```
-public/corpus/
-  manifest.json                  BattleManifest[]: what exists
-  normandy_1944__allied.json     one FactionBriefing (hand-written seed)
+public/corpus/           manifest.json and one JSON file per briefing
+public/exhibits/         archive photographs, period maps, portraits, flags
 src/
-  types/briefing.ts              the data contract; no presentation in here
-  lib/
-    castingDirector.ts           seeded role -> voice assignment
-    validateBriefing.ts          runtime checks shared by app and compiler
-    corpus.ts                    fetch + validate
-    transcript.ts                sentences and keyword-anchor runs
-    sentences.ts                 the sentence splitter everything counts in
-    staging.ts                   resolves a sentence's beat for a skin
-    weather.ts                   where each weather system is between two frames
-  audio/narrator.ts              engine chain: R2/S3 clips, then Web Speech
-  hooks/
-    useBriefingPlayer.ts         navigation state, skin-agnostic
-    useNarration.ts              speaking state and sentence sync
-  components/skins/
-    index.ts                     registry keyed by eraSkinId
-    WWIIPlottingRoom/            map, transcript, decision gate, basemap
-      basemaps/terrain/          generated roads, streams, rail and contours
-      staging/                   gestures, exhibit tray, terrain layer
-public/exhibits/<battleId>/      archive photographs and period-map scans
-scripts/
-  compile-battle.ts              offline compiler (Anthropic SDK)
-  validate-corpus.ts
-  make-terrain.ts                inland terrain from OpenStreetMap + elevation tiles
-  georeference.ts                fits a period-map scan to the ground
-  stage-briefing.ts              merges staging research into a briefing
-  shoot-briefing.ts              screenshots each sentence for review
+  types/briefing.ts      the data contract; no presentation in here
+  lib/                   validation, casting, staging, weather, replay (skin-agnostic)
+  audio/                 narration engines
+  hooks/                 player and narration state
+  components/
+    Timeline.tsx         the scenario screen
+    atlas/               the world chart behind it
+    skins/               look, motion and sound; one skin so far
+research/<briefingId>/   dossier, staging, replay and reports for each briefing
+scripts/                 validation, map and terrain generation, staging, screenshots
+.claude/skills/          the research, fact-check, staging and map workflows
 ```
 
-**Data and presentation are separate.** A briefing JSON holds history: nodes,
-transcripts, coordinates, what was plotted and how firmly it was believed. A
-skin holds look, motion and sound. Nothing in `src/types` or `src/lib` imports
-from a skin, and a skin never contains a fact about a battle.
+**Data and presentation are separate.** A briefing file holds history: what
+was said, what was plotted and how firmly it was believed. A skin holds look,
+motion and sound, and never contains a fact about a battle.
 
-**Fog of war is in the schema.** Transcripts and `mapFeatures` carry only what
-the staff believed (`confidence`: CONFIRMED / PROBABLE / SUSPECTED, and
-`allegiance: NOTIONAL` for deception formations). Hindsight lives only in
-`decisionGate`, which the UI reveals after the order is given.
+**Fog of war is in the schema.** Transcripts and map features carry only what
+the staff believed at the time. Hindsight lives in the decision gate and the
+replay, shown only after the order is given.
 
-**Every sentence shows something.** A staged node carries one `beat` per
-sentence: plotted features to bring forward, a pencil gesture (point, ring,
-sweep, trace, measure), a camera frame, an exhibit to lay on the table, or a
-period map to slide under the plots. Exhibits are either archive items shown
-as they are (public domain, openly licensed or licensed for non-commercial use, credited, cited, and flagged if
-made after the decision moment) or reconstructions the skin draws in pencil
-from sourced facts and labels as such. The skin follows the narration sentence
-by sentence; with the voice off, click any sentence to see what goes with it.
-When a sentence speaks of weather, the beat lays a weather picture over the
-chart, drawn like a rainfall radar in the chart's own colours: banded rain and
-storm cells, cloud, fog, dust, wind arrows, soaked ground, heat, or the outline
-of a fair spell. A forecast of several frames plays as a loop with its time
-label, and the "W" button keeps the last picture up. What the weather was, when
-and where is sourced; its outline is a reconstruction and the legend says so.
-Both Gettysburg briefings are staged. Staging is authored in
-`research/<id>/staging.json` and `exhibits.json` and merged into the briefing
-with `npm run stage`; `npm run shoot` screenshots every sentence for review.
-See the `stage-briefing` skill.
+**The chart is built from open data.** Land from Natural Earth; roads,
+railways, streams and place names from OpenStreetMap, filtered to what existed
+at the time; relief from open elevation tiles; period maps as archive scans
+fitted to the ground with control points.
 
-**The chart is built from sourced layers.** Land is Natural Earth. Roads,
-railways, streams and contours come from OpenStreetMap and open elevation
-tiles (`npm run make:terrain`): modern alignments of roads that existed at the
-time, chosen by name, with later building left out. Period maps are archive
-scans fitted to the ground with control points (`npm run georeference`); the
-map prints how far out the fit is.
+**Casting is deterministic.** Each advisor's gender, accent and age are
+sourced, and the same briefing always gets the same voices.
 
-**Casting is deterministic.** `castingDirector.cast()` hashes `briefingId`
-(FNV-1a), seeds a PRNG, shuffles the voices allowed by `accentPool`, and deals
-one per role. Same briefing, same voices, and never the same voice twice. It
-throws if the pool is too small.
+`CLAUDE.md` is the full guide to the architecture and the commands.
 
-## Audio
+## Adding a battle
 
-With no configuration the browser's Web Speech voices read the reports, one
-utterance per sentence so the transcript highlight stays in step.
+The corpus was researched and written with [Claude Code](https://claude.com/claude-code),
+using the skills in `.claude/skills/`: `research-battle` (dossier, verification,
+briefing), `fact-check-briefing`, `stage-briefing` (visuals for every sentence)
+and `add-theater` (a new map). They are the best description of the standard a
+new briefing has to meet.
 
-To use pre-rendered clips, set `VITE_AUDIO_BASE_URL` to a bucket or CDN and
-upload one file per node per voice:
-
-```
-{VITE_AUDIO_BASE_URL}/{briefingId}/{nodeId}.{voiceId}.mp3
-e.g. .../normandy_1944__allied/wx_forecast.gb-calder.mp3
-```
-
-A missing clip falls back to Web Speech. `VoiceProfile.providerVoiceIds` is
-where each cast voice maps to an ElevenLabs or OpenAI voice for a render
-script; that script is not written yet. To call a TTS API live instead,
-implement `NarrationEngine` and add it to the chain in `createNarrator`.
-
-## Compiling a new briefing
-
-```bash
-cp .env.example .env     # add ANTHROPIC_API_KEY
-npm run compile:battle -- --battle "Operation Overlord" --date 1944-06-05 \
-  --faction "German Seventh Army" --moment "Whether to raise the alert on the night of 5 June"
-npm run compile:battle -- --battle "..." --date ... --faction "..." --dry-run   # show the request only
-```
-
-The script sends a JSON Schema through `output_config.format`, reshapes the
-result into a `FactionBriefing`, validates it, retries with the error list if
-validation fails, then writes the file and updates `manifest.json`.
-
-Two things to know:
-
-- Structured outputs need `additionalProperties: false` on every object, so
-  the `nodes` map travels as an array and is keyed afterwards.
-- The schema guarantees shape, not truth. Treat compiled briefings as drafts
-  and check them against sources.
-
-## Limits of this slice
-
-- One basemap, `ENGLISH_CHANNEL`, with a hand-simplified coastline. A battle
-  elsewhere needs new geometry in `skins/WWIIPlottingRoom/basemaps/` and its id
-  added to `THEATER_IDS`, or a move to tiled maps.
-- Map labels are not de-cluttered beyond a few simple rules.
-- Speeches in the seed file are reconstructions, as its `editorialNote` says.
+Some generation scripts expect files this repository does not carry because
+of their size: the Geofabrik OpenStreetMap extracts (in `tmp/`) and the
+Normandy map scans. The research folders list where each one comes from.
 
 ## Licence
 
-Code and the project's own text: MIT (see `LICENSE`). Archive images, map data and
-quoted sources keep their own licences, some of them non-commercial: see `NOTICE.md`.
+Code and the project's own text: MIT (see `LICENSE`). Archive images, map data
+and quoted sources keep their own licences, some of them non-commercial: see
+`NOTICE.md`. The project is non-commercial and educational.
