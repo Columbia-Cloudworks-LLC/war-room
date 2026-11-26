@@ -2206,6 +2206,773 @@
       ]
     }
   },
+  "replay": {
+    "title": "By the road of Aruna",
+    "otherwise": {
+      "text": "The Annals record another order. The king chose the road by Aruna, and went at the head of his army. If he took another road, he said, the enemies whom Re detests would think that he had begun to be afraid of them.",
+      "sourceIds": [
+        "fordham_megiddo_annals",
+        "nelson_megiddo_1913",
+        "breasted_are2"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "king",
+        "label": "The king, at the head",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 32.368364,
+          "lon": 35.030288
+        },
+        "featureId": "zone_yehem",
+        "sourceIds": [
+          "breasted_are2",
+          "fordham_megiddo_annals"
+        ]
+      },
+      {
+        "forceId": "army",
+        "label": "The army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 32.362,
+          "lon": 35.026
+        },
+        "sourceIds": [
+          "breasted_are2"
+        ]
+      },
+      {
+        "forceId": "south",
+        "label": "Southern wing",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "breasted_are2"
+        ]
+      },
+      {
+        "forceId": "north",
+        "label": "Northern wing",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "breasted_are2"
+        ]
+      },
+      {
+        "forceId": "enemy",
+        "label": "The enemy of Kadesh and the chiefs",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 32.585482,
+          "lon": 35.184072
+        },
+        "featureId": "site_megiddo",
+        "sourceIds": [
+          "breasted_are2"
+        ]
+      },
+      {
+        "forceId": "chiefs",
+        "label": "The chiefs",
+        "allegiance": "ENEMY",
+        "kind": "PEOPLE",
+        "sourceIds": [
+          "breasted_are2"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The oath at Yehem",
+        "when": "Year 23, first month of the third season, day 16 or soon after",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 32.475,
+            "lon": 35.105
+          },
+          "spanKm": 34
+        },
+        "shots": [
+          {
+            "text": "The king swore by Re, and by his father Amon, that he would go by the road of Aruna. Let him who will take the other roads, he said, and let him who will follow me.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.368364,
+                  "lon": 35.030288
+                },
+                "text": "The council"
+              },
+              {
+                "kind": "HOLD",
+                "force": "king"
+              }
+            ],
+            "caveat": "The words are the Annals' in Breasted's translation (1906); \"I swear\" is restored. The Annals were cut on the wall at Karnak some twenty years later, at the king's order. Nelson (1913) doubts that the council need have met on day 16 itself: he reads that date as the arrival at Yehem. Yehem is plotted near the modern Yamma, which Nelson himself calls little more than guesswork.",
+            "sourceIds": [
+              "fordham_megiddo_annals",
+              "nelson_megiddo_1913",
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "The officers answered that they were his following, as the servant is behind his master. He swore that none should go before him, and led the army out himself, horse behind horse.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.482077,
+                  "lon": 35.019416
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.368364,
+                  "lon": 35.030288
+                },
+                "start": 0.3
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; the lines are partly broken. Nelson (1913) suspects that the officers' dismay is heightened to set off the king. That the road by Aruna is the road from Tell el-Asawir up the Wadi 'Arah is Nelson's identification, and the track drawn follows it.",
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_council",
+              "said": "Will not horse come behind horse, and man behind man likewise?",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "fordham_megiddo_annals",
+              "breasted_are2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The road by Aruna",
+        "when": "Days 19 and 20 of the month",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 32.535,
+            "lon": 35.135
+          },
+          "spanKm": 17
+        },
+        "shots": [
+          {
+            "text": "On day nineteen the royal tent stood at the city of Aruna.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.496551,
+                  "lon": 35.095558
+                },
+                "via": [
+                  {
+                    "lat": 32.505951,
+                    "lon": 35.078758
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.4935,
+                  "lon": 35.0885
+                },
+                "via": [
+                  {
+                    "lat": 32.482077,
+                    "lon": 35.019416
+                  },
+                  {
+                    "lat": 32.505951,
+                    "lon": 35.078758
+                  }
+                ]
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.496551,
+                  "lon": 35.095558
+                },
+                "text": "Day 19: the royal tent"
+              }
+            ],
+            "caveat": "The Annals give the day and the place. That Aruna is the modern 'Ar'arah is Nelson's identification (1913).",
+            "sourceIds": [
+              "fordham_megiddo_annals",
+              "breasted_are2",
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "Next day the column stretched as the officers had feared. The rear was still at Aruna when the front came out and filled the opening of the valley.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.5655,
+                  "lon": 35.1715
+                },
+                "via": [
+                  {
+                    "lat": 32.535632,
+                    "lon": 35.146172
+                  }
+                ]
+              },
+              {
+                "kind": "HOLD",
+                "force": "army"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.496551,
+                  "lon": 35.095558
+                },
+                "text": "The rear, still at Aruna"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; the valley's name is lost. Breasted reads the broken lines before this as some encounter with the enemy in the mountains, a reading he says earlier historians missed; five lines are lost there, and nothing of a fight is told here.",
+            "sourceIds": [
+              "breasted_are2",
+              "fordham_megiddo_annals"
+            ]
+          },
+          {
+            "text": "The officers begged the king to guard the rear and let it come up. He halted outside and waited there until the army was out.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.571714,
+                  "lon": 35.176385
+                },
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.5655,
+                  "lon": 35.1715
+                },
+                "via": [
+                  {
+                    "lat": 32.535632,
+                    "lon": 35.146172
+                  }
+                ]
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation. The mouth of the road is plotted at Lejjun, where Nelson (1913) puts it.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "No enemy barred the way out. A southern wing stood at Taanach, where the other road comes out, and the army camped unmolested.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.523658,
+                  "lon": 35.217745
+                },
+                "text": "A southern wing (the enemy's, as Breasted reads it)"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.571714,
+                  "lon": 35.176385
+                },
+                "text": "Enemy said to be waiting: none recorded"
+              },
+              {
+                "kind": "HOLD",
+                "force": "king"
+              }
+            ],
+            "caveat": "A reading, not the record. The Annals' broken lines say only \"The southern wing was in Taanach\". Breasted (1906) argues that the wing was the enemy's, since the Egyptians could not have had a wing there while filing through the Megiddo road, and notes that the army came out safely and camped unmolested. Nelson (1913) concludes that the enemy had expected the Egyptians by the road towards Taanach, with their main body four or five miles off in that direction. Nothing survives from the enemy's side.",
+            "inferred": [
+              {
+                "sentence": 0,
+                "by": "SCHOLAR"
+              },
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": 32.552,
+                "lon": 35.188
+              },
+              "spanKm": 14
+            },
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_council",
+              "said": "It is said that the enemy is there, waiting.",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "breasted_are2",
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "When the front reached the way out, the shadow had turned. The king came to the bank of the brook of Kina, south of Megiddo, as the seventh hour was turning.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.5755,
+                  "lon": 35.179
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.5742,
+                  "lon": 35.1762
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.5755,
+                  "lon": 35.179
+                },
+                "text": "Camp by the Kina (Nelson's placing)"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; he makes the seventh hour about one in the afternoon. The Annals bring the king to the bank of the Kina; where the camp lay on it is Nelson's reading (1913), and the point drawn is approximate. The stream the modern map names Nahal Qeni is taken here, by its name, to be the Kina.",
+            "frame": {
+              "center": {
+                "lat": 32.5815,
+                "lon": 35.181
+              },
+              "spanKm": 6
+            },
+            "sourceIds": [
+              "breasted_are2",
+              "nelson_megiddo_1913"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The feast of the new moon",
+        "when": "Day 21 of the month, the day of the feast of the new moon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 32.5815,
+            "lon": 35.181
+          },
+          "spanKm": 5
+        },
+        "shots": [
+          {
+            "text": "On day twenty-one, the day of the feast of the new moon, the king went out in a chariot of electrum.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.5772,
+                  "lon": 35.1812
+                }
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation.",
+            "sourceIds": [
+              "breasted_are2",
+              "fordham_megiddo_annals"
+            ]
+          },
+          {
+            "text": "His southern wing stood on a hill south of the brook of Kina, and his northern wing at the north-west of Megiddo. The enemy's camp lay on a mound between the army and the town.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "south",
+                "outOf": "army",
+                "to": {
+                  "lat": 32.5715,
+                  "lon": 35.186
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "north",
+                "outOf": "army",
+                "to": {
+                  "lat": 32.595,
+                  "lon": 35.172
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "enemy",
+                "to": {
+                  "lat": 32.581,
+                  "lon": 35.184
+                },
+                "start": 0.5
+              }
+            ],
+            "caveat": "The wings are the Annals' own words; how far from the town each stood is not recorded, and the two points are this project's placing. The enemy's camp is Nelson's inference (1913): the mound just south of Megiddo is easily defended, and the Egyptians stopped to plunder a camp that day. The Annals do not say where it stood, and Nelson adds that of what went on there the Annalist gives no information.",
+            "inferred": [
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "sourceIds": [
+              "breasted_are2",
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "The enemy fled headlong to Megiddo. They left their horses on the field, and their chariots of gold and silver.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.5795,
+                  "lon": 35.1832
+                },
+                "pace": "CHARGE",
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.5772,
+                  "lon": 35.1812
+                },
+                "pace": "CHARGE",
+                "end": 0.7
+              },
+              {
+                "kind": "ROUT",
+                "force": "enemy",
+                "to": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "start": 0.35
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation. They tell the flight and nothing of how the lines met: the advance drawn is a reconstruction.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "The people of the town had shut it against them. They hauled the fugitives up into it by their clothing.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "text": "Hauled up by their clothing"
+              },
+              {
+                "kind": "HOLD",
+                "force": "king"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "The army gave its heart to plunder. But for that, the king's own record says, it would have taken Megiddo at that moment.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.581,
+                  "lon": 35.184
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south",
+                "to": {
+                  "lat": 32.5795,
+                  "lon": 35.1832
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.581,
+                  "lon": 35.184
+                },
+                "text": "The plunder"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; the word \"captured\" is restored by him. That the plunder was of a camp on this mound is Nelson's reading (1913).",
+            "sourceIds": [
+              "breasted_are2",
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "The king told his men that every chief of every country in revolt was inside. To take Megiddo, he said, was to take a thousand cities.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "king",
+                "to": {
+                  "lat": 32.5812,
+                  "lon": 35.185
+                }
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; the passage is damaged and part of the king's words is lost.",
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_enemy",
+              "said": "He has gathered to himself the chiefs of the countries which are on the water of Egypt, and as far as Naharin.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The wall of green timber",
+        "when": "After day 21; the length of the siege is not recorded",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 32.585482,
+            "lon": 35.184072
+          },
+          "spanKm": 3.2
+        },
+        "shots": [
+          {
+            "text": "The army walled the town about with green timber, cut from all their pleasant trees. They named the enclosure Menkheperre is the Surrounder of the Asiatics.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "north",
+                "to": {
+                  "lat": 32.5898,
+                  "lon": 35.1832
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south",
+                "to": {
+                  "lat": 32.5852,
+                  "lon": 35.1893
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "army",
+                "to": {
+                  "lat": 32.5858,
+                  "lon": 35.179
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "text": "Walled about with green timber"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; Menkheperre is the king's throne name. Where the timber wall ran is not recorded, so none is drawn: the army is shown standing round the mound.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "What was done there was written down each day, and then on a roll of leather in the temple of Amon.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "king"
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation; his note says the royal secretary Thaneni apparently kept the record.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "How long the town held out is not recorded. A month would have been ample, and hunger, not thirst, probably ended it.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "army"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "text": "Length of the siege: not recorded"
+              }
+            ],
+            "caveat": "The month and the hunger are Nelson's (1913), who calls his estimate at best conjecture: he reckons back from a feast in Thebes that he takes as the next fixed date.",
+            "inferred": [
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "sourceIds": [
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "The chiefs of the country came out to render their portions: silver and gold, lapis lazuli and malachite, grain, wine and cattle for the army.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "chiefs",
+                "outOf": "enemy",
+                "to": {
+                  "lat": 32.5832,
+                  "lon": 35.1822
+                }
+              }
+            ],
+            "caveat": "The Annals, in Breasted's translation.",
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          },
+          {
+            "text": "The leaders of the allies were not among the prisoners. The delay for plunder had been long enough to let them escape.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "chiefs"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "text": "The leaders: gone (Nelson)"
+              }
+            ],
+            "caveat": "Nelson's reading (1913). The Annals have the king say on the day of the battle that every chief was inside; they do not say who was taken when the town yielded.",
+            "inferred": [
+              {
+                "sentence": 0,
+                "by": "SCHOLAR"
+              },
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "sourceIds": [
+              "nelson_megiddo_1913"
+            ]
+          },
+          {
+            "text": "The scribes counted the spoil of Megiddo: 340 living prisoners and 83 hands, 2,041 mares, 924 chariots, 200 suits of armour and 502 bows.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "king"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 32.585482,
+                  "lon": 35.184072
+                },
+                "text": "Spoil of Megiddo"
+              }
+            ],
+            "caveat": "The Annals' list headed \"Spoil of Megiddo\", in Breasted's translation. Hands were cut from the slain. The chariots are 892 of the army and two of the chiefs, with a gap that Breasted fills with 30 to reach the total of 924 that the list itself gives.",
+            "tally": [
+              {
+                "label": "Living prisoners",
+                "value": "340",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Hands of the slain",
+                "value": "83",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Chariots taken",
+                "value": "924",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Mares taken",
+                "value": "2,041",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "breasted_are2"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The enemy fled into Megiddo, and the town was walled about until its chiefs came out to yield.",
+      "sourceIds": [
+        "breasted_are2"
+      ]
+    }
+  },
   "editorialNote": "This is a speculative reconstruction that keeps three kinds of statement apart. Unmarked sentences and plots say what the ancient record itself says. Those marked as a scholar's reading rest on a named scholar's identification, restoration or interpretation; those marked as this project's inference are one step of our own from sourced facts. The record is the Annals of Thutmose III, on the corridor walls round the sanctuary of Amon's temple at Karnak, badly preserved. Breasted read the account as an excerpt from a daily record of the campaign, made by a priest; Dorman dates the hall to no earlier than Year 42, by counting about twenty years after the march: the king's own monument. The wording follows Breasted's translation of 1906, and Nelson's of 1913, made from Sethe's text, where they differ. Single words the editors supply are followed silently; where a restoration carries the meaning, the sentence is marked. The advisors are unnamed roles with assumed ages; their English voices are a convention. The Annals say only that the king consulted his troops and 'they' answered: 'the officers' is Breasted's heading and Nelson's word. In the Annals the news of the enemy is in the king's own mouth; that it came through messengers sent ahead as spies is Nelson's reading. The Annals name no scribe. All three roads are in the Annals, but what the officers said of the Taanach road is lost; nothing surviving shows them preferring either. The roads on the ground and Aruna at 'Ar'arah are Nelson's identifications; Yehem near Yemma is Petrie's, which Nelson calls little more than guesswork; Maspero, as Nelson reports, placed Yehem and the northern road elsewhere. Each is plotted on the modern place whose name matches (Yamma, Tel Esur, Tel Yokneam), and Gaza on the modern city: matches by name alone, this project's step. The Aruna road's description is the project's inference from Nelson's visits of 1909 and 1912. The year is an estimate. Aston reports that only 1479 BC fits both lunar dates of the reign as its first year; counting on twenty-two years gives 1457 BC for Year 23, this project's arithmetic. The papers in the tray are drawn by the project: each gives a translation's wording of the Annals, restored words in brackets, or modern evidence for a reading, and says which. The archive images are objects and places photographed in modern times: Tel Megiddo from the air, the village of Ara, and a Metropolitan Museum facsimile of a tomb painting of soldiers of the next reign, Amenhotep II's. The roles' portraits are not the individuals: details of two such facsimiles, and a statue of the scribe Ahmose at Bologna, whose Commons page carries Italy's cultural-heritage notice. The emblem is no flag: the king's throne name in a cartouche. The coast, relief, stream channels and place names on the chart are modern open data, the road lines are approximate, and the plotting-room skin is a placeholder for a much later era. Left out, for want of a free online source: the army's standards.",
   "sources": [
     {

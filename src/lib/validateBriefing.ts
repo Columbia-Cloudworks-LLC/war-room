@@ -864,6 +864,18 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
               if (n > 3) err(`${at}.text: ${n} sentences; a shot is one to three, so the map keeps up with the voice`);
             }
             if (sh.caveat !== undefined) str(sh, 'caveat', at);
+            if (sh.inferred !== undefined) {
+              const count = isStr(sh.text) ? splitSentences(sh.text).length : 0;
+              if (!Array.isArray(sh.inferred) || sh.inferred.length === 0) err(`${at}.inferred: expected marks (omit it rather than leave it empty)`);
+              else {
+                sh.inferred.forEach((m, i) => {
+                  if (!isObj(m) || !oneOf(m.by, INFERENCE_SOURCES)) return err(`${at}.inferred[${i}].by: expected one of ${INFERENCE_SOURCES.join(', ')}`);
+                  if (typeof m.sentence !== 'number' || !Number.isInteger(m.sentence) || m.sentence < 0 || m.sentence >= count) err(`${at}.inferred[${i}].sentence: no such sentence (the shot has ${count})`);
+                });
+                if (!isStr(sh.caveat)) err(`${at}.inferred: a shot with a marked sentence says in \`caveat\` whose reading it is, or what it is inferred from`);
+                if (sh.inference !== undefined) err(`${at}: \`inference\` marks the whole shot; give that or \`inferred\`, not both`);
+              }
+            }
             if (sh.tide !== undefined) {
               tide(sh.tide, `${at}.tide`);
               if (shoreIds.size === 0) err(`${at}.tide: the replay has no shores for a tide to stand on`);
@@ -1000,6 +1012,10 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
               } else if (kind === 'NOTE') {
                 geo(e.at, `${eat}.at`);
                 str(e, 'text', eat);
+              } else if (kind === 'FIND') {
+                geo(e.at, `${eat}.at`);
+                str(e, 'text', eat);
+                if (e.radiusKm !== undefined && (typeof e.radiusKm !== 'number' || !(e.radiusKm > 0))) err(`${eat}.radiusKm: expected a positive number`);
               } else if (kind === 'BOMBARD') {
                 if (!oneOf(e.weight, BOMBARD_WEIGHTS)) err(`${eat}.weight: expected one of ${BOMBARD_WEIGHTS.join(', ')}`);
                 if ((e.at === undefined) === (e.front === undefined)) err(`${eat}: give either at (a place) or front (the two ends of a line)`);

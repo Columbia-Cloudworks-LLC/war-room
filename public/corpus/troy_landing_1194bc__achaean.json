@@ -2054,6 +2054,575 @@
       ]
     }
   },
+  "replay": {
+    "title": "The first man ashore",
+    "otherwise": {
+      "text": "The story tells another order. In its earliest tellings the host lands at once, and sends to demand Helen only after the dead are taken up. No telling used here gives a reason, or has Agamemnon give the order.",
+      "inference": {
+        "by": "PROJECT",
+        "note": "None of the tellings records a council off the shore or an order by Agamemnon. Seating him as the one who decides is this project's staging; the course played is the one the Cypria's summary gives the host."
+      },
+      "sourceIds": [
+        "epic_cycle_evelyn_white_theoi",
+        "extra_chs",
+        "apollodorus_epitome_theoi"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "fleet",
+        "label": "The Achaean ships",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": 40.03,
+          "lon": 26.235
+        },
+        "featureId": "zone_fleet",
+        "inference": {
+          "by": "SCHOLAR",
+          "note": "No text says where on the coast the host came in. The landing is drawn where the briefing plots it, following Strabo, who puts the Naval Station near Sigeum, twenty stadia from the Ilium of his day; a University of Delaware report on Kraft's work (2003) says he appears to have reckoned that distance correctly. The rival reading moors the ships at Beşik Bay. The coast drawn is today's: Kraft and colleagues (2001) put a bay where the plain north of Hisarlik now lies, with the shore within about a kilometre of Troy."
+        },
+        "sourceIds": [
+          "hyginus_fabulae_100_theoi",
+          "hyginus_fabulae_topostext",
+          "strabo_topostext",
+          "strabo_13_1_28_lacus",
+          "extra_perseus_39",
+          "udel_kraft_2003",
+          "kraft_et_al_2001_gsa",
+          "sciencenews_2001"
+        ]
+      },
+      {
+        "forceId": "protesilaus",
+        "label": "Protesilaus",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "iliad_2_theoi",
+          "extra_classics",
+          "iliad_2_695_perseus"
+        ]
+      },
+      {
+        "forceId": "myrmidons",
+        "label": "Achilles and the Myrmidons",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "apollodorus_epitome_theoi",
+          "iliad_2_theoi",
+          "extra_perseus_20",
+          "extra_perseus_21"
+        ]
+      },
+      {
+        "forceId": "host",
+        "label": "The Achaean host",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "epic_cycle_evelyn_white_theoi",
+          "extra_chs",
+          "apollodorus_epitome_theoi"
+        ]
+      },
+      {
+        "forceId": "envoys",
+        "label": "The envoys",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "sourceIds": [
+          "epic_cycle_evelyn_white_theoi",
+          "extra_chs",
+          "apollodorus_epitome_theoi"
+        ]
+      },
+      {
+        "forceId": "trojans",
+        "label": "The Trojans in arms",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.9995,
+          "lon": 26.2135
+        },
+        "featureId": "zone_shore",
+        "inference": {
+          "by": "SCHOLAR",
+          "note": "No text says where on the coast the host came in. The landing is drawn where the briefing plots it, following Strabo, who puts the Naval Station near Sigeum, twenty stadia from the Ilium of his day; a University of Delaware report on Kraft's work (2003) says he appears to have reckoned that distance correctly. The rival reading moors the ships at Beşik Bay. The coast drawn is today's: Kraft and colleagues (2001) put a bay where the plain north of Hisarlik now lies, with the shore within about a kilometre of Troy."
+        },
+        "sourceIds": [
+          "apollodorus_epitome_theoi",
+          "extra_perseus_3",
+          "extra_perseus_4",
+          "strabo_topostext",
+          "strabo_13_1_28_lacus",
+          "extra_perseus_39",
+          "kraft_et_al_2001_gsa"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The first ashore",
+        "when": "The day of the landing; no text gives the hour",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.012,
+            "lon": 26.22
+          },
+          "spanKm": 5
+        },
+        "shots": [
+          {
+            "text": "The Achaeans try to land. The Trojans stand in arms at the sea, to prevent them.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "fleet",
+                "to": {
+                  "lat": 40.0125,
+                  "lon": 26.219
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "trojans"
+              }
+            ],
+            "caveat": "Proclus's summary of the Cypria (Evelyn-White); that the Trojans had word of the fleet, marched to the sea and threw stones is Apollodorus. Where on the coast this was is in no text: it is drawn by Strabo's Naval Station, on today's shore, and Kraft and colleagues (2001) hold that the shore then ran within about a kilometre of Troy, across what is now plain.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "apollodorus_epitome_theoi",
+              "extra_perseus_3",
+              "extra_perseus_4",
+              "kraft_et_al_2001_gsa",
+              "strabo_topostext",
+              "strabo_13_1_28_lacus",
+              "extra_perseus_39"
+            ]
+          },
+          {
+            "text": "Protesilaus, leader of the men of Phylace, leaps from his ship, by far the first of the Achaeans.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "protesilaus",
+                "outOf": "fleet",
+                "to": {
+                  "lat": 40.003,
+                  "lon": 26.212
+                }
+              }
+            ],
+            "caveat": "The Iliad (2.698-702, Murray), which knows no oracle. Hyginus has the others delaying, and names him Iolaus, called Protesilaus afterwards because he was the first to die. Ausonius, born about AD 310, adds that Odysseus leapt down upon his own shield, so that his was not the first foot on Trojan soil.",
+            "sourceIds": [
+              "iliad_2_theoi",
+              "extra_classics",
+              "iliad_2_695_perseus",
+              "hyginus_fabulae_100_theoi",
+              "hyginus_fabulae_topostext",
+              "apollodorus_epitome_theoi"
+            ]
+          },
+          {
+            "text": "Hector kills him. His wife is left in Phylace, and his house half built.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "protesilaus",
+                  "trojans"
+                ],
+                "end": 0.6
+              },
+              {
+                "kind": "FALL",
+                "name": "Protesilaus",
+                "fate": "KILLED",
+                "force": "protesilaus"
+              },
+              {
+                "kind": "DESTROY",
+                "force": "protesilaus",
+                "how": "DESTROYED"
+              }
+            ],
+            "caveat": "Hector is the Cypria's, in Proclus's summary. The Iliad, the older poem, says only a Dardanian warrior, and gives the wife and the house. Dictys says Aeneas; Quintus of Smyrna, in Way's translation, Cycnus; Frazer reports Achates and Euphorbus from others. Apollodorus has him kill not a few before he falls. The foretelling is late: Thetis's charge to Achilles is Apollodorus's, and an oracle to the host first appears in Ovid and Hyginus.",
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_shore",
+              "said": "The first to land, she says, will be the first to die.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "iliad_2_theoi",
+              "extra_classics",
+              "apollodorus_epitome_theoi",
+              "extra_perseus_5",
+              "extra_perseus_6",
+              "dictys_2_theoi",
+              "quintus_4_theoi",
+              "apollodorus_epitome_3_30_perseus",
+              "extra_perseus_3",
+              "extra_perseus_4"
+            ]
+          },
+          {
+            "text": "Then Achilles kills Cycnus, the son of Poseidon, and drives the Trojans back.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "myrmidons",
+                "outOf": "fleet",
+                "to": {
+                  "lat": 40.0025,
+                  "lon": 26.2175
+                },
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "myrmidons",
+                  "trojans"
+                ],
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "FALL",
+                "name": "Cycnus",
+                "fate": "KILLED",
+                "force": "trojans"
+              },
+              {
+                "kind": "ROUT",
+                "force": "trojans",
+                "to": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                },
+                "start": 0.7
+              }
+            ],
+            "caveat": "Proclus's summary of the Cypria. Apollodorus has Achilles land with the Myrmidons on Protesilaus's death and kill Cycnus with a stone to the head, and the Trojans flee to the city.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "apollodorus_epitome_theoi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The dead and the envoys",
+        "when": "After the landing",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.985,
+            "lon": 26.218
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "The Achaeans take up their dead, and draw up the ships.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "fleet",
+                "to": {
+                  "lat": 40.003,
+                  "lon": 26.212
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "host",
+                "outOf": "fleet",
+                "to": {
+                  "lat": 39.97812,
+                  "lon": 26.195977
+                },
+                "start": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "myrmidons",
+                "to": {
+                  "lat": 39.98,
+                  "lon": 26.202
+                },
+                "start": 0.3
+              }
+            ],
+            "caveat": "The dead are in Proclus's summary of the Cypria; the ships drawn up are Apollodorus's. The camp is drawn at the centre of the briefing's shore circle, a reading of Strabo.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "extra_chs",
+              "apollodorus_epitome_theoi"
+            ]
+          },
+          {
+            "text": "Only then do they send envoys to the city, to demand Helen and the treasure. The Trojans refuse.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "envoys",
+                "outOf": "host",
+                "to": {
+                  "lat": 39.9582,
+                  "lon": 26.2362
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "RALLY",
+                "force": "trojans",
+                "start": 0.5
+              }
+            ],
+            "caveat": "The order of events is the Cypria's, in Proclus's summary. Apollodorus sends Odysseus and Menelaus before any man lands, and has the Trojans threaten to kill them. The Iliad knows the embassy, and that Antimachus bade the Trojans kill Menelaus, but gives it no date. Dares sends Diomedes and Odysseus from Tenedos; Dictys puts an embassy before the host was gathered at all.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "extra_chs",
+              "apollodorus_epitome_theoi",
+              "extra_perseus_49",
+              "extra_perseus_50",
+              "iliad_3_theoi",
+              "extra_perseus",
+              "extra_perseus_2",
+              "iliad_11_theoi",
+              "dares_theoi",
+              "dictys_1_theoi"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The war",
+        "when": "The years that follow",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.985,
+            "lon": 26.218
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "So the Achaeans first assault the city.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "envoys",
+                "to": {
+                  "lat": 39.97812,
+                  "lon": 26.195977
+                },
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "host",
+                "to": {
+                  "lat": 39.9592,
+                  "lon": 26.234
+                },
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "host",
+                  "trojans"
+                ],
+                "start": 0.7
+              }
+            ],
+            "caveat": "Proclus's summary of the Cypria. How they went from the shore to the walls is not told; the track is a reconstruction.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "extra_chs",
+              "apollodorus_epitome_theoi"
+            ]
+          },
+          {
+            "text": "Then they lay waste the country and the cities round about.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "host",
+                "to": {
+                  "lat": 39.97812,
+                  "lon": 26.195977
+                },
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "MOVE",
+                "force": "myrmidons",
+                "to": {
+                  "lat": 39.93,
+                  "lon": 26.27
+                }
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 39.93,
+                  "lon": 26.27
+                }
+              }
+            ],
+            "caveat": "Proclus's summary of the Cypria, which goes on to name Lyrnessus and Pedasus, sacked by Achilles. No text used here places the raids: the track and the fire stand for the country round, not for any place.",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi",
+              "extra_chs",
+              "apollodorus_epitome_theoi"
+            ]
+          },
+          {
+            "text": "In time the Achaeans wish to go home, and Achilles restrains them.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "myrmidons",
+                "to": {
+                  "lat": 39.98,
+                  "lon": 26.202
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "host"
+              }
+            ],
+            "caveat": "Proclus's summary of the Cypria (Evelyn-White).",
+            "sourceIds": [
+              "epic_cycle_evelyn_white_theoi"
+            ]
+          },
+          {
+            "text": "The story keeps the count that Calchas read from the sign at Aulis: the city is sacked in the tenth year.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                },
+                "text": "Sacked in the tenth year (Iliad 12.15)"
+              },
+              {
+                "kind": "HOLD",
+                "force": "host"
+              }
+            ],
+            "caveat": "The Iliad (12.15 and 2.322-329, Murray). No text found gives the landing a date of its own.",
+            "advice": {
+              "advisorRole": "WEATHER",
+              "nodeId": "omens",
+              "said": "for so many years shall we make war here, and in the tenth we shall take the city.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "iliad_12_1_perseus",
+              "thucydides_1_11_perseus",
+              "extra_classics_3",
+              "extra_classics_4",
+              "extra_theoi",
+              "iliad_2_theoi",
+              "extra_perseus_16",
+              "extra_perseus_17"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What is on the ground",
+        "when": "The fifth century BC, and the excavations",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 40.005,
+            "lon": 26.222
+          },
+          "spanKm": 15
+        },
+        "shots": [
+          {
+            "text": "So the poets tell it. Herodotus, in the fifth century BC, knew a tomb of Protesilaus at Elaeus, across the strait, with a precinct full of treasure.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.054457,
+                  "lon": 26.223326
+                },
+                "text": "Elaeus: the tomb of Protesilaus (Herodotus)"
+              },
+              {
+                "kind": "HOLD",
+                "force": "host"
+              }
+            ],
+            "caveat": "Herodotus (9.116, Godley); Strabo places the sanctuary there, opposite the Sigeian promontory. That is a record of a shrine, eight centuries after the date the Greeks later gave the war, not of a man.",
+            "sourceIds": [
+              "herodotus_9_116_perseus",
+              "strabo_topostext"
+            ]
+          },
+          {
+            "text": "At Hisarlik the excavators found a settlement destroyed by attack about twelve hundred BC, and nothing to say who the attackers were.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                },
+                "text": "Hisarlik: destroyed by attack, c. 1200 BC (Rose)"
+              },
+              {
+                "kind": "HOLD",
+                "force": "host"
+              }
+            ],
+            "caveat": "Rose (2004), who says the destruction level does not give the identity of the attackers; Korfmann (2004) says a lost war about 1180 BC is not thereby the Trojan War. Rose also reports that the mound had been taken for the place of the Trojan War by the seventh century BC.",
+            "inference": {
+              "by": "SCHOLAR",
+              "note": "The excavators' reading of the seventh settlement at Hisarlik: Rose (2004) and Korfmann (2004)."
+            },
+            "sourceIds": [
+              "rose_2004_aia",
+              "extra_archaeology",
+              "korfmann_2004",
+              "jablonka_rose_2004"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "In the story Protesilaus is the first ashore and the first to die, and the war lasts until the tenth year.",
+      "sourceIds": [
+        "iliad_2_theoi",
+        "extra_classics",
+        "iliad_12_1_perseus",
+        "thucydides_1_11_perseus",
+        "extra_classics_3",
+        "extra_classics_4",
+        "extra_theoi"
+      ]
+    }
+  },
   "legend": "The Trojan War as Greek and Roman poets and mythographers told it, centuries after the age they set it in: a legend, not a record of events.",
   "editorialNote": "This is legend, not record. Every unmarked sentence says what a named ancient text says, in the adviser's voice; the citations name the texts. Scholars place the Iliad at the close of the eighth century BC. The Cypria, written down in the seventh, is known from a summary by Proclus, either a grammarian of the Antonine age or the Neoplatonist who died in AD 485. Apollodorus's Library was probably written in the first or second century AD. The Britannica dates Ovid 43 BC to AD 17, and reports that Hyginus's Fabulae may be an abridgment of the later second century. Where they disagree the earliest is followed: the Iliad's ship counts, not Apollodorus's; the Cypria's order, landing first and envoys after; the feast at Tenedos. Later details no earlier text contradicts are kept: the foretelling (Hyginus), Thetis's charge, the killing of Tenes and the eight years (Apollodorus), the talk of Poseidon's walls (Ovid). No telling used records a council off the shore or an order by Agamemnon; seating him to decide is this project's staging. The three choices are courses the tellings give the host; none is recorded as weighed. The advisers' words are reconstructions, worded after Murray, Evelyn-White, Frazer, Grant and More. Ages, voices and accent are staging; Calchas takes the weather seat as reader of omens. The tellings followed give no wind, season or hour; none is stated. The date is ancient chronography's: Eratosthenes' intervals as Clement reports them, 1183 BC for the fall in a modern editor's note, 1184 in Rutter's list; the Parian Marble differs. The landing is set ten years earlier, by the Iliad's tenth year. On the chart Ilios at Hisarlik, the two headlands (unnamed in the Iliad), the bay and the ships' place are scholars' identifications, and marked; the briefing follows Strabo's Naval Station near Sigeum, with Beşik Bay the rival. Coast, relief and river channels are today's; the Bronze Age shore is reconstructed within a kilometre of Troy, so the landing shore lies on today's dry land. This project's inferences: that the host knew of Priam's fifty sons (he states them in the Iliad's tenth year), and the line of the crossing. The tray's papers are drawn by the project: a named translation's wording or, where captioned so, modern evidence. Four archival images are modern photographs: a Roman wall painting from Pompeii of the sacrifice at Aulis (the Naples museum permits photography for educational, non-commercial purposes) and three views of today's ground at Hisarlik. Portraits are ancient artists' imaginings: the Calchas mirror, photographed for the Vatican Museums' site, is public domain on Commons's statement; which krater figure is Nestor is this project's reading. The emblem is the Lion Gate relief, not a flag. The skin is a placeholder drawn for a later era. Cut: the embassy as something already seen, any total of ships or men, and Hector as a known enemy.",
   "sources": [
@@ -2623,6 +3192,139 @@
       "url": "https://commons.wikimedia.org/wiki/File:Akhilleus_Patroklos_Antikensammlung_Berlin_F2278.jpg",
       "publisher": "Wikimedia Commons",
       "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "extra_chs",
+      "title": "https://chs.harvard.edu/primary-source/epic-cycle-sb",
+      "url": "https://chs.harvard.edu/primary-source/epic-cycle-sb",
+      "publisher": "chs.harvard.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_classics",
+      "title": "https://classics.mit.edu/Homer/iliad.2.ii.html",
+      "url": "https://classics.mit.edu/Homer/iliad.2.ii.html",
+      "publisher": "classics.mit.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_classics_3",
+      "title": "https://classics.mit.edu/Homer/iliad.12.xii.html",
+      "url": "https://classics.mit.edu/Homer/iliad.12.xii.html",
+      "publisher": "classics.mit.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_classics_4",
+      "title": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+      "url": "https://classics.mit.edu/Thucydides/pelopwar.1.first.html",
+      "publisher": "classics.mit.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_theoi",
+      "title": "https://theoi.com/Text/HomerIliad12.html",
+      "url": "https://theoi.com/Text/HomerIliad12.html",
+      "publisher": "theoi.com",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_39",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_20",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=681",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=681",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_21",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D681",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D681",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_3",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_4",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D29",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D29",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_5",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=30",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=30",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_6",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D30",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D30",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_49",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=28",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=28",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_50",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.28",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.28",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3:card=191",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3:card=191",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_2",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D3%3Acard%3D191",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D3%3Acard%3D191",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_16",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=301",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=301",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_17",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D301",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D301",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_archaeology",
+      "title": "https://archaeology.org/issues/online/features/was-there-a-trojan-war",
+      "url": "https://archaeology.org/issues/online/features/was-there-a-trojan-war",
+      "publisher": "archaeology.org",
+      "kind": "SECONDARY"
     }
   ]
 }

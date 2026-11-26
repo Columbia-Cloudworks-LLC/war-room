@@ -45,6 +45,9 @@ const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on t
 
 const count = (n: number) => Math.round(n).toLocaleString('en-GB');
 
+/** A find is neither side's: the colour of bone. */
+const FIND_COLOR = '#e9dfc4';
+
 export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound }: Props) {
   // Played on the briefing's own chart, unless the replay names another.
   const theaterId = replay.theaterId ?? briefing.theaterId;
@@ -227,6 +230,14 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     taken.push(textBox(spot.x, spot.y, n.text, 12.5));
     written.push({ key: n.key, ...spot, text: n.text, color: 'var(--color-lamp)' });
   }
+  for (const n of moment.finds) {
+    const [x, y] = at(n.at);
+    const r = Math.max(7, n.radiusKm ? kmToPx(n.radiusKm) : 0);
+    const spot = [{ x: x + r + 5, y: y + 4 }, { x: x + r + 5, y: y - 10 }, { x: x + r + 5, y: y + 18 }, { x: x - r - 5 - n.text.length * 6.4, y: y + 4 }].find((s) => free(textBox(s.x, s.y, n.text, 12), taken) && inside(textBox(s.x, s.y, n.text, 12), w, h));
+    if (!spot) continue;
+    taken.push(textBox(spot.x, spot.y, n.text, 12));
+    written.push({ key: n.key, ...spot, text: n.text, color: FIND_COLOR });
+  }
   for (const f of moment.falls) {
     const [x, y] = at(f.at);
     const text = `${f.name}, ${FATE_WORD[f.fate]}`;
@@ -296,6 +307,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   const path = (points: [number, number][]) => points.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
   const night = moment.light === 'NIGHT';
+  /** Whether anything in this replay is fired with powder: a night before gunpowder is lit by fire alone. */
+  const guns = useMemo(() => replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => (e.kind === 'FIRE' || e.kind === 'BOMBARD') && e.weapon !== 'ARROWS' && e.weapon !== 'SPEARS'))), [replay]);
 
   return (
     <div ref={wrap} className="relative h-full w-full min-w-0 overflow-hidden select-none">
@@ -387,6 +400,17 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             }
             return null;
           })}
+          {moment.finds.map((n) => {
+            const [x, y] = at(n.at);
+            const r = n.radiusKm ? kmToPx(n.radiusKm) : 0;
+            return (
+              <g key={n.key} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} className={n.p < 1 ? 'replay-pop' : undefined} stroke={FIND_COLOR} fill="none">
+                {r > 7 && <circle r={r.toFixed(1)} strokeWidth="1.2" strokeDasharray="2 3" fill={FIND_COLOR} fillOpacity="0.1" />}
+                <path d="M0 -6L6 0L0 6L-6 0Z" stroke="var(--color-sea)" strokeWidth="4.5" />
+                <path d="M0 -6L6 0L0 6L-6 0Z" strokeWidth="1.8" fill="var(--color-ink)" />
+              </g>
+            );
+          })}
           {moment.falls.map((f) => {
             const [x, y] = at(f.at);
             return (
@@ -448,6 +472,14 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             ))}
           </li>
         )}
+        {moment.finds.length > 0 && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="12" aria-hidden="true" fill="none" stroke={FIND_COLOR} strokeWidth="1.6">
+              <path d="M13 1L18 6L13 11L8 6Z" />
+            </svg>
+            A find, where it was excavated
+          </li>
+        )}
         {moment.scars.length > 0 && (
           <li className="flex items-center gap-2">
             <svg width="26" height="10" aria-hidden="true" fill="#0d0f0c" stroke="var(--color-paper-dim)" strokeWidth="0.5">
@@ -485,7 +517,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           </li>
         )}
         {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}.</li>}
-        {night && <li>Night: lit by fire and gun flashes.</li>}
+        {night && <li>{guns ? 'Night: lit by fire and gun flashes.' : 'Night: lit by fire.'}</li>}
         <li className="pt-1 text-[0.62rem] leading-tight opacity-80">
           Forces stand at the places the sources name. Tracks, formations and the look of the fighting are a reconstruction{replay.works ? ', as is where each shell fell' : ''}{replay.shores ? ', and the tide is drawn between the low-water and high-water lines by the heights the sources give' : ''}.{(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
         </li>

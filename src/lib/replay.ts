@@ -149,6 +149,8 @@ export interface ReplayMoment {
   /** Alight until the scene ends. `p` is how long it has burned in the current shot (1 = since an earlier one). */
   burns: { at?: GeoPoint; force?: string; p: number; key: string }[];
   notes: { at: GeoPoint; text: string; key: string }[];
+  /** What was dug up, where it was excavated: each stays to the end of the replay. `p` is how long it has been up in the current shot (1 = since an earlier one). */
+  finds: { at: GeoPoint; text: string; radiusKm?: number; p: number; key: string }[];
   falls: { name: string; fate: ReplayFate; at: GeoPoint; allegiance?: Allegiance; key: string }[];
   /** The running count, up to and including this shot. */
   tally: { label: string; value: string; allegiance: Allegiance }[];
@@ -213,6 +215,7 @@ interface State {
   trails: Trail[];
   burns: ReplayMoment['burns'];
   notes: ReplayMoment['notes'];
+  finds: ReplayMoment['finds'];
   falls: ReplayMoment['falls'];
   tally: ReplayMoment['tally'];
   active: ActiveEvent[];
@@ -235,7 +238,7 @@ function opening(replay: Replay): State {
   }
   const works = new Map<string, WorkMoment>();
   for (const w of replay.works ?? []) works.set(w.workId, { work: w, built: !w.unbuilt, state: w.state ?? 'INTACT', was: w.state ?? 'INTACT', change: 1 });
-  return { forces, trails: [], burns: [], notes: [], falls: [], tally: [], active: [], works, scars: [], gas: [] };
+  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [] };
 }
 
 function copy(s: State): State {
@@ -251,6 +254,7 @@ function copy(s: State): State {
     trails: s.trails.map((t) => ({ ...t, p: 1 })),
     burns: s.burns.map((b) => ({ ...b, p: 1 })),
     notes: [...s.notes],
+    finds: s.finds.map((x) => (x.p === 1 ? x : { ...x, p: 1 })),
     falls: [...s.falls],
     tally: [...s.tally],
     active: [],
@@ -381,6 +385,9 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
       case 'NOTE':
         if (e.at && e.text) s.notes.push({ at: e.at, text: e.text, key: ekey });
         break;
+      case 'FIND':
+        if (e.at && e.text) s.finds.push({ at: e.at, text: e.text, radiusKm: e.radiusKm, p, key: ekey });
+        break;
       case 'BOMBARD': {
         if (!e.at && !e.front) break;
         const radiusKm = e.radiusKm ?? 0.4;
@@ -496,6 +503,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
     trails: s.trails,
     burns: s.burns,
     notes: s.notes,
+    finds: s.finds,
     falls: s.falls,
     tally: s.tally,
     light: fs.scene.light ?? 'DAY',
@@ -510,7 +518,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
 /** The field as the replay opens, before any shot. */
 export function openingMoment(replay: Replay): ReplayMoment {
   const s = opening(replay);
-  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.conditions ?? [], tide: replay.scenes[0]?.tide };
+  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.conditions ?? [], tide: replay.scenes[0]?.tide };
 }
 
 /**

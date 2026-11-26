@@ -84,8 +84,51 @@ looked up in `places`; give each place a `label` and say where its coordinates a
   is text, so "about 350" and "as many as 28,000" are fine.
 - Speech rules apply as in transcripts: clock times as HH:MM, period spoken forms ("Able
   Company"), no bare four-digit times. `npm run validate:corpus` flags hazards.
-- Tier 4 and 5 briefings only: a shot or force that is a reading rather than record carries
-  `inference: { by, note }` exactly as elsewhere in the briefing.
+- Tier 4 and 5 briefings only: see "Speculative and legendary briefings" below.
+
+## Speculative and legendary briefings (tiers 4 and 5; owner's choices, 26 November 2026)
+
+Read a finished one first: `research/megiddo_1457bc__egyptian/make_replay.py` (speculative) or
+`research/troy_horse_1184bc__trojan/make_replay.py` (legendary). Each replay there is written by a
+`make_replay.py` in the briefing's folder: edit it, not `replay.json`.
+
+- **A reading is underlined, and told plainly.** A sentence that is a scholar's or excavator's
+  published reading (`SCHOLAR`) or this project's own one-step inference (`PROJECT`) is listed in
+  the shot's `inferred: [{ "sentence": 0, "by": "SCHOLAR" }]` (0-based, as the app cuts sentences).
+  The narrator reads it like any other sentence; the skin underlines it as a transcript does and
+  prints the key. The shot's `caveat` then says whose reading it is and what the record itself
+  says (the validator requires a caveat on such a shot). A shot that is a reading as a whole
+  carries `inference: { by, note }` instead; so does a force whose place on the chart is an
+  identification (`inference` on the force, the note copied from the briefing's plot).
+- Keep record and reading in separate sentences, so the underline is exact. A sentence that
+  states the record ("A southern wing stood at Taanach") but depends on a reading for its sense
+  (whose wing) is marked.
+- Advice verdicts rest on the record where they can: quote an unmarked sentence of the
+  transcript, and give WRONG or BORNE_OUT on a marked shot only when its caveat carries the doubt.
+- A place nobody records (how far a wing stood from the town, where ships lay off an island) is
+  this project's placing: say so in the caveat and in the place's `from`. A work nobody locates
+  (Megiddo's timber wall) is not drawn; show the forces instead.
+- No strengths, times or weather that the record does not give. A scholar's estimate goes in the
+  caveat, not on the chart.
+- **A legend is framed once, then told.** The skin speaks the briefing's `legend` before the first
+  shot and tags every shot with it, so the telling needs no "the poem says". Tell it in the
+  story's present tense ("The Trojans turn to feasting"), which also sets it apart from a record.
+  Follow the earliest text; where a later text alone supplies something the chart needs (a place
+  for the beacon), use it and name it in the caveat and in the chart's NOTE. Every variant goes in
+  the caveat. `otherwise` and `result` are worded as the story's ("The story tells another order";
+  "In the story Troy is sacked"). End on one shot, in the past tense and marked SCHOLAR, saying
+  what excavation has and has not found.
+- **Finds first, where the finds are all there is** (Tollense: `research/tollense_1250bc__incomers/make_replay.py`).
+  A `FIND` event (`at`, `text`, `radiusKm` for a layer or a scatter) shows something where it was
+  excavated and stays to the end of the replay. Act one lays the finds out one by one, unmarked:
+  what was dug, where, how many. Act two plays the excavators' reading over them: `inference` on
+  every shot and on both forces, and no movement a published reading does not give. Say in the
+  caveats what nobody knows (who attacked, from where, how many). End with the rival reading and
+  the unknowns. `otherwise` and `result` carry `inference` too when the order itself is a reading.
+- Where the only account is one side's own (Lagash), say "the Stele says" once or twice in the
+  telling and in `result`, and close on whose account it is.
+- A briefing on the Troad says, in a caveat, that the coast drawn is today's and the plain north
+  of Hisarlik was a bay.
 
 ## The choreography
 

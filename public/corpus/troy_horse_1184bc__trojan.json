@@ -2007,6 +2007,612 @@
       ]
     }
   },
+  "replay": {
+    "title": "The horse within the walls",
+    "otherwise": {
+      "text": "The story tells another order. In the Odyssey the counsel brought to pass is the third: to let the horse stand, a great offering to the gods. The reason the poem gives is fate, for the Trojans were to perish once their city enclosed the horse.",
+      "sourceIds": [
+        "theoi_homer_odyssey_book",
+        "extra_perseus_30"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "trojans",
+        "label": "The Trojans",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "position": {
+          "lat": 39.9569,
+          "lon": 26.2371
+        },
+        "featureId": "site_ilios",
+        "inference": {
+          "by": "SCHOLAR",
+          "note": "The texts put this on the citadel of the Trojans. That the citadel is the mound of Hisarlik is an identification: Rose (2004) says the site had been taken for the place of the Trojan War by the seventh century BC; Strabo denied that the Ilium of his day was Homer's city."
+        },
+        "sourceIds": [
+          "theoi_epic_cycle_fragments",
+          "extra_archive",
+          "archaeological_c_brian_rose",
+          "ajaonline_peter_jablonka_c",
+          "topostext_strabo_geography_books",
+          "extra_perseus_29"
+        ]
+      },
+      {
+        "forceId": "aeneas",
+        "label": "The followers of Aeneas",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "sourceIds": [
+          "theoi_epic_cycle_fragments",
+          "extra_archive"
+        ]
+      },
+      {
+        "forceId": "fleet",
+        "label": "The Greek fleet",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": 39.85,
+          "lon": 26.1
+        },
+        "sourceIds": [
+          "theoi_epic_cycle_fragments",
+          "theoi_apollodorus_library_epitome",
+          "extra_perseus_4"
+        ]
+      },
+      {
+        "forceId": "horse_men",
+        "label": "The men in the horse",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "theoi_homer_odyssey_book_3",
+          "extra_perseus_33",
+          "theoi_homer_odyssey_book",
+          "extra_perseus_26",
+          "extra_perseus_3",
+          "extra_perseus_27"
+        ]
+      },
+      {
+        "forceId": "greeks",
+        "label": "The Greeks from the ships",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "inference": {
+          "by": "SCHOLAR",
+          "note": "The texts say that the Greeks sailed in from Tenedos, and none says where they came ashore. They are drawn landing where the reading followed in the briefing puts the camp: Strabo's Naval Station near Sigeium, twenty stadia from Ilium, which a University of Delaware report on Kraft's work (2003) says he appears to have reckoned correctly. The coast drawn is today's: Kraft and colleagues (2001) put a bay where the plain north of Hisarlik now lies."
+        },
+        "sourceIds": [
+          "theoi_epic_cycle_fragments",
+          "extra_chs",
+          "topostext_strabo_geography_books",
+          "extra_penelope_2",
+          "extra_perseus_31",
+          "www1_geology_corresponds_with",
+          "gsa_j_c_kraft",
+          "sciencenews_ben_harder_greeks"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The horse stands",
+        "when": "The day the Greek camp was found deserted",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.968,
+            "lon": 26.215
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "The third counsel is the one brought to pass. The horse stands on the citadel, a great offering to the gods.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.9578,
+                  "lon": 26.2389
+                },
+                "text": "The horse"
+              },
+              {
+                "kind": "HOLD",
+                "force": "trojans"
+              }
+            ],
+            "caveat": "The Odyssey (8.509-513, Murray), which gives fate as the reason. None of the texts followed says that Priam chose: in the Odyssey the people can form no resolve, in Proclus's summary of the Sack of Ilium the third opinion prevails, and in Apollodorus most are for sparing the horse. That the citadel is the mound of Hisarlik is an identification, old and disputed.",
+            "sourceIds": [
+              "theoi_homer_odyssey_book",
+              "extra_perseus_30",
+              "theoi_epic_cycle_fragments",
+              "extra_archive"
+            ]
+          },
+          {
+            "text": "Inside it sit the best of the Argives. Odysseus has command of its door.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "horse_men",
+                "to": {
+                  "lat": 39.9578,
+                  "lon": 26.2389
+                }
+              }
+            ],
+            "caveat": "The Odyssey (11.523-525 and 4.271-288, Murray), which gives no number and names Menelaus, Diomedes, Odysseus and Anticlus. The later tellings count differently: Apollodorus says fifty, and reports three thousand from the Little Iliad; Stesichorus, as Eustathius reports, a hundred, and others twelve; Virgil names nine and Quintus of Smyrna thirty.",
+            "frame": {
+              "center": {
+                "lat": 39.957362,
+                "lon": 26.238011
+              },
+              "spanKm": 2.4
+            },
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_cassandra",
+              "said": "I keep saying that there are enemies within, and I am not believed.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "theoi_homer_odyssey_book_3",
+              "extra_perseus_33",
+              "theoi_homer_odyssey_book_2",
+              "extra_perseus_34",
+              "theoi_apollodorus_library_epitome",
+              "extra_perseus_35",
+              "theoi_quintus_smyrnaeus_fall",
+              "theoi_virgil_aeneid_book",
+              "extra_perseus_36",
+              "archive_j_m_edmonds"
+            ]
+          },
+          {
+            "text": "The fleet has gone no further than Tenedos. It lies off the island and waits for night.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "fleet"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.820585,
+                  "lon": 26.035321
+                },
+                "text": "Tenedos"
+              }
+            ],
+            "caveat": "Proclus's summary of the Little Iliad sends the main body to Tenedos; that it puts to sea by night and lies to off the island is Apollodorus; Virgil hides it on the island's barren shore. Dictys of Crete tells it otherwise: his Greeks sail only to Sigeum and wait there. Where off the island the ships lay is in no text, and the point is this project's.",
+            "frame": {
+              "center": {
+                "lat": 39.915,
+                "lon": 26.14
+              },
+              "spanKm": 30
+            },
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_shore",
+              "said": "We thought the Greeks gone before the wind, bound for Mycenae.",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "theoi_apollodorus_library_epitome",
+              "extra_perseus_4",
+              "theoi_virgil_aeneid_book",
+              "extra_perseus_25",
+              "theoi_dictys_cretensis_journal"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The feast",
+        "when": "That day, and on into the night",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": 39.957362,
+            "lon": 26.238011
+          },
+          "spanKm": 3
+        },
+        "shots": [
+          {
+            "text": "The Trojans turn to feasting, believing the war at an end.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "trojans"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.9569,
+                  "lon": 26.2371
+                },
+                "text": "The feast"
+              }
+            ],
+            "caveat": "Proclus's summaries of the Sack of Ilium and of the Little Iliad (Evelyn-White). In the Little Iliad's summary the Trojans pull down part of their own wall to take the horse in.",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_archive"
+            ]
+          },
+          {
+            "text": "As they feast, two serpents appear. They destroy Laocoon and one of his two sons.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Laocoon the seer",
+                "fate": "KILLED",
+                "at": {
+                  "lat": 39.9578,
+                  "lon": 26.2389
+                }
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium, which Frazer calls the oldest authority. In Apollodorus the serpents come after the decision too, a sign from Apollo, and devour the sons and not the father. Virgil brings them from Tenedos before the horse is moved, to kill both sons and Laocoon. In Quintus of Smyrna they kill the two sons and spare him.",
+            "advice": {
+              "advisorRole": "WEATHER",
+              "nodeId": "weather_laocoon",
+              "said": "Men of Troy, do not trust the horse.",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_archive",
+              "theoi_apollodorus_library_epitome",
+              "perseus_apollodorus_epitome_518",
+              "theoi_virgil_aeneid_book",
+              "extra_perseus_11"
+            ]
+          },
+          {
+            "text": "The followers of Aeneas take it for a portent. They withdraw to Ida before the city is taken.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "aeneas",
+                "outOf": "trojans",
+                "to": {
+                  "lat": 39.9555,
+                  "lon": 26.2405
+                },
+                "end": 0.35
+              },
+              {
+                "kind": "LEAVE",
+                "force": "aeneas",
+                "to": {
+                  "lat": 39.704414,
+                  "lon": 26.829193
+                },
+                "start": 0.35
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium. Ida is a range, and no text says where on it they went: they are drawn leaving towards the peak the modern map names Ida.",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_archive"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The fire-signal",
+        "when": "That night",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": 39.915,
+            "lon": 26.14
+          },
+          "spanKm": 30
+        },
+        "shots": [
+          {
+            "text": "In the night Sinon, who got into the city by pretence, raises the fire-signal to the Achaeans.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 40.007837,
+                  "lon": 26.198955
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.007837,
+                  "lon": 26.198955
+                },
+                "text": "Sinon's beacon (Apollodorus)"
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium, which gives the signal no place. The only text used here that does is Apollodorus: Sinon kindles the beacon on the grave of Achilles, and it is drawn there. A line of the Little Iliad, quoted by a scholiast, sets it at midnight with the clear moon rising. Where the grave stood is a reading: Strabo says a monument of Achilles stood near Sigeium, and Burgess reports that the larger of the mounds long shown there, it seems, cannot be dated before the sixth century BC.",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs",
+              "theoi_apollodorus_library_epitome",
+              "extra_perseus_5",
+              "extra_perseus_14",
+              "extra_archive",
+              "topostext_strabo_geography_books",
+              "extra_perseus_28",
+              "classics_jonathan_s_burgess"
+            ]
+          },
+          {
+            "text": "The Greeks sail in from Tenedos.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "fleet",
+                "to": {
+                  "lat": 40.021,
+                  "lon": 26.208
+                },
+                "via": [
+                  {
+                    "lat": 39.95,
+                    "lon": 26.095
+                  },
+                  {
+                    "lat": 40.022,
+                    "lon": 26.15
+                  }
+                ]
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 40.007837,
+                  "lon": 26.198955
+                }
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium; Apollodorus has them come by sea when night falls. No text says where they came ashore. The ships are drawn making for the strand of the Hellespont by the camp of the reading followed, on today's coast: Kraft and colleagues (2001) put the shore within about a kilometre of Troy at the date they give the Iliad, where Leaf (1912) held that the coast had not materially changed.",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs",
+              "theoi_apollodorus_library_epitome",
+              "topostext_strabo_geography_books",
+              "extra_penelope_2",
+              "extra_perseus_31",
+              "www1_geology_corresponds_with",
+              "gsa_j_c_kraft",
+              "sciencenews_ben_harder_greeks",
+              "archive_walter_leaf_troy"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The sack",
+        "when": "That night",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": 39.957362,
+            "lon": 26.238011
+          },
+          "spanKm": 2.6
+        },
+        "shots": [
+          {
+            "text": "The men in the horse come out and fall upon their enemies. The Greeks from the ships storm the city.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "greeks",
+                "outOf": "fleet",
+                "to": {
+                  "lat": 39.97812,
+                  "lon": 26.195977
+                },
+                "end": 0.25
+              },
+              {
+                "kind": "MOVE",
+                "force": "greeks",
+                "to": {
+                  "lat": 39.959,
+                  "lon": 26.2345
+                },
+                "pace": "CHARGE",
+                "start": 0.25
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "horse_men",
+                  "trojans"
+                ],
+                "start": 0.2
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium; the Odyssey (8.514-520) says the Achaeans poured out of the horse and sacked the city. How they came from the shore to the walls is not told, and the track is a reconstruction over ground that Kraft and colleagues (2001) hold was partly water.",
+            "frame": {
+              "center": {
+                "lat": 39.968,
+                "lon": 26.215
+              },
+              "spanKm": 9
+            },
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs",
+              "theoi_homer_odyssey_book",
+              "extra_perseus_26",
+              "extra_perseus_3",
+              "extra_perseus_27"
+            ]
+          },
+          {
+            "text": "Neoptolemus kills Priam, who has fled to the altar of Zeus Herceius.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "King Priam",
+                "fate": "KILLED",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                }
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "greeks",
+                  "trojans"
+                ]
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium (Evelyn-White).",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs"
+            ]
+          },
+          {
+            "text": "Odysseus goes with Menelaus to the house of Deiphobus. Menelaus kills him, and takes Helen to the ships.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Deiphobus",
+                "fate": "KILLED",
+                "at": {
+                  "lat": 39.9555,
+                  "lon": 26.2405
+                }
+              },
+              {
+                "kind": "LOSS",
+                "force": "trojans",
+                "severity": "HEAVY"
+              }
+            ],
+            "caveat": "The house of Deiphobus is the Odyssey's (8.517-520), where Odysseus fights his hardest fight there; the killing and Helen are Proclus's summary of the Sack of Ilium.",
+            "sourceIds": [
+              "theoi_homer_odyssey_book",
+              "extra_perseus_26",
+              "extra_perseus_3",
+              "extra_perseus_27",
+              "theoi_epic_cycle_fragments",
+              "extra_chs"
+            ]
+          },
+          {
+            "text": "Ajax the son of Ileus drags Cassandra away by force, and tears away with her the image of Athena.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Cassandra",
+                "fate": "CAPTURED",
+                "at": {
+                  "lat": 39.9578,
+                  "lon": 26.2389
+                }
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "horse_men",
+                  "trojans"
+                ]
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium (Evelyn-White).",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs"
+            ]
+          },
+          {
+            "text": "The Greeks burn the city.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                }
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 39.9569,
+                  "lon": 26.2371
+                }
+              },
+              {
+                "kind": "LOSS",
+                "force": "trojans",
+                "severity": "RUINOUS"
+              }
+            ],
+            "caveat": "Proclus's summary of the Sack of Ilium, which goes on to the sacrifice of Polyxena at the tomb of Achilles, the murder of Astyanax and the division of the spoils.",
+            "sourceIds": [
+              "theoi_epic_cycle_fragments",
+              "extra_chs"
+            ]
+          },
+          {
+            "text": "So the poets tell it. At Hisarlik the excavators found a settlement destroyed by attack about twelve hundred BC, and nothing to say who the attackers were.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.957362,
+                  "lon": 26.238011
+                },
+                "text": "Hisarlik: destroyed by attack, c. 1200 BC (Rose)"
+              }
+            ],
+            "caveat": "Rose (2004) dates the destruction of the seventh settlement about 1200 BC; Korfmann (2004) puts it around 1180 BC and reads it as probably a war the city lost, which he says is not thereby the Trojan War. Rose says the destruction level does not give the identity of the attackers, and that there is no evidence that a hollow horse played any part in an attack on Troy.",
+            "inferred": [
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "sourceIds": [
+              "archaeological_c_brian_rose",
+              "extra_archaeology",
+              "archive_manfred_korfmann_was"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "In the story Troy is sacked and burnt, Priam is killed at the altar, and Cassandra is dragged away.",
+      "sourceIds": [
+        "theoi_epic_cycle_fragments",
+        "extra_chs"
+      ]
+    }
+  },
   "legend": "The fall of Troy as Greek and Roman poets told it, from the Odyssey to writers a thousand years later: a legend, not a record of events.",
   "editorialNote": "This is legend, not record: the Wooden Horse as named ancient texts tell it, none a witness: the Odyssey, whose emergence Nagy places in the late eighth and early seventh centuries BC; the lost Sack of Ilium, its reputed author put probably about 744 BC, and Little Iliad, known through the summaries of a Proclus of the second century AD or the fifth; Apollodorus, probably of the first or second century AD; Virgil, whose Aeneid was finished by 19 BC; and, for details, Aeschylus, Hyginus, Quintus of Smyrna and Tryphiodorus. Where they disagree the earliest is followed and the debrief gives the rest: the horse already stands on the citadel, as in the Odyssey, not on the shore as in Virgil; the three choices are the Odyssey's counsels; and the serpents that kill Laocoon after the decision in the Sack of Ilium are kept for the debrief. Cassandra's warning and Laocoon's support are Apollodorus's; Laocoon's words, Thymoetes's counsel and the captive Sinon's tale are Virgil's, set on the shore some seven centuries after Homer and reported here in council. No text followed has Priam choose: in the Odyssey the people debate, in Proclus the third opinion prevails, in Apollodorus most are in favour; Hyginus has Priam order the horse in, with no debate. Seating the king as decider is this project's staging, as are the reports of Thymoetes and Antenor, elders in the Iliad. The advisors speak words reconstructed from the translations cited, chiefly Murray's Homer, Evelyn-White's Cycle, Frazer's Apollodorus and Fairclough's Virgil; ages and voices are assumed, and the weather seat is the seer's. The date is ancient chronography: Clement of Alexandria preserves the intervals Eratosthenes counted from the capture of Troy, Cary gives his year as 1183 BC, the Parian Marble counts differently, and the 1911 Britannica calls his method usually conjectural. On the chart, Ilios at Hisarlik, the camp near Sigeum, where Strabo put it and Dörpfeld did not, and the tomb of Achilles are scholars' identifications; the camp circle's centre, the horse's way and the marks for the departed fleet and for Ida are this project's. Coast, relief and river channels are today's; Kraft and colleagues reconstruct the Bronze Age shore within about a kilometre of Troy. The plotting-room skin is a placeholder for a later era. The pictures, from Wikimedia Commons, are modern photographs of later art, a Pompeian fresco and a miniature from the Roman Vergil, and of the excavated ground. The papers in the tray, the project's own, give a translation's wording or, where labelled, modern evidence. The portraits are ancient artists' imaginings, not likenesses; none was found for Thymoetes or Antenor: theirs are AI-generated. The emblem is a coin of the later city, not a flag. Cut for want of a free source: the horse read as an earthquake, and a British Museum brooch said to show the horse on wheels.",
   "sources": [
@@ -2422,6 +3028,146 @@
       "url": "https://commons.wikimedia.org/wiki/File:The_Laocoon_group_the_head_of_Laocoon._(4377718201).jpg",
       "publisher": "Wikimedia Commons",
       "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "extra_perseus_30",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=469",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=469",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_chs",
+      "title": "https://chs.harvard.edu/primary-source/epic-cycle-sb",
+      "url": "https://chs.harvard.edu/primary-source/epic-cycle-sb",
+      "publisher": "chs.harvard.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_archive",
+      "title": "https://archive.org/stream/hesiodhomerichym00hesi/hesiodhomerichym00hesi_djvu.txt",
+      "url": "https://archive.org/stream/hesiodhomerichym00hesi/hesiodhomerichym00hesi_djvu.txt",
+      "publisher": "archive.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_29",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=25",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=25",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_4",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=5:section=15",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=5:section=15",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_33",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11:card=504",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11:card=504",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_26",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D485",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D485",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_3",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D469",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D469",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_27",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D499",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0136%3Abook%3D8%3Acard%3D499",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_penelope_2",
+      "title": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A2*.html",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/13A2*.html",
+      "publisher": "penelope.uchicago.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_31",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_34",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=4:card=265",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=4:card=265",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_35",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=5:section=14",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=5:section=14",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_36",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0054:book=2:card=250",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0054:book=2:card=250",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_25",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0054:book=2:card=21",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0054:book=2:card=21",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_11",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0054%3Abook%3D2%3Acard%3D199",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0054%3Abook%3D2%3Acard%3D199",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_5",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D5%3Asection%3D15",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D5%3Asection%3D15",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_14",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D5%3Asection%3D19",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D5%3Asection%3D19",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_perseus_28",
+      "title": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0198%3Abook%3D13%3Achapter%3D1%3Asection%3D32",
+      "url": "https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0198%3Abook%3D13%3Achapter%3D1%3Asection%3D32",
+      "publisher": "perseus.tufts.edu",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_archaeology",
+      "title": "https://archaeology.org/issues/online/features/was-there-a-trojan-war",
+      "url": "https://archaeology.org/issues/online/features/was-there-a-trojan-war",
+      "publisher": "archaeology.org",
+      "kind": "SECONDARY"
     }
   ]
 }

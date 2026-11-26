@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useStoryteller } from '../../../../hooks/useStoryteller';
 import { otherwiseSentences } from '../../../../lib/replay';
-import type { AdviceVerdict, Casting, DecisionChoice, FactionBriefing, Replay as ReplayData } from '../../../../types/briefing';
-import { Cite, InferenceMark, LegendMark } from '../Citations';
+import { splitSentences } from '../../../../lib/sentences';
+import type { AdviceVerdict, Casting, DecisionChoice, FactionBriefing, Replay as ReplayData, ReplayShot } from '../../../../types/briefing';
+import { Cite, INFERENCE_LABEL, InferenceMark, LegendMark } from '../Citations';
 import { DebriefPapers, verdictLine } from '../DebriefPapers';
 import { Likeness } from '../Likeness';
 import { ROLE_META } from '../roles';
@@ -53,9 +54,10 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   useEffect(() => sound.setMuted(!soundOn), [sound, soundOn]);
 
   const historical = briefing.decisionGate.choices.find((c) => c.isHistorical);
-  const clock = useReplayClock({ replay, prelude: !committed.isHistorical, teller, voiceOn, sound, start, autoplay });
+  const clock = useReplayClock({ replay, prelude: !committed.isHistorical, framing: briefing.legend, teller, voiceOn, sound, start, autoplay });
   const { stage, index, shots } = clock;
-  const current = stage === 'PRELUDE' ? undefined : shots[index];
+  const before = stage === 'PRELUDE' || stage === 'FRAME';
+  const current = before ? undefined : shots[index];
   const prelude = useMemo(() => otherwiseSentences(replay), [replay]);
   const ended = stage === 'END';
   useEffect(() => {
@@ -65,7 +67,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   // The count so far.
   const tally = useMemo(() => {
     const out: { label: string; value: string; allegiance: keyof typeof COLOR }[] = [];
-    if (stage === 'PRELUDE') return out;
+    if (before) return out;
     for (const fs of shots.slice(0, index + 1))
       for (const entry of fs.shot.tally ?? []) {
         const i = out.findIndex((x) => x.label === entry.label);
@@ -93,7 +95,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
         e.preventDefault();
         if (c.playing) c.pause();
         else c.play();
-      } else if (e.key === 'ArrowRight') c.go(c.stage === 'PRELUDE' ? 0 : c.index + 1);
+      } else if (e.key === 'ArrowRight') c.go((c.stage === 'PRELUDE' || c.stage === 'FRAME') ? 0 : c.index + 1);
       else if (e.key === 'ArrowLeft') c.go(c.index - 1);
     };
     window.addEventListener('keydown', onKey);
@@ -106,6 +108,11 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   const firstShotOf = (s: number) => shots.findIndex((fs) => fs.sceneIndex === s);
   const opened = current && current.shotIndex === 0 && clock.t < 3.2 && clock.playing;
   const story = briefing.legend !== undefined;
+  /** The kinds of reading marked in the shots now listed, for the key under them. */
+  const marks = useMemo(
+    () => [...new Set(shots.filter((fs) => fs.sceneIndex === sceneIndex && fs.index <= index).flatMap((fs) => [...(fs.shot.inferred ?? []).map((m) => m.by), ...(fs.shot.inference ? [fs.shot.inference.by] : [])]))].sort(),
+    [shots, sceneIndex, index],
+  );
 
   return (
     <div className="gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink md:flex-row" role="dialog" aria-modal="true" aria-label="What happened">
@@ -120,25 +127,25 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             {verdictLine(briefing, committed)}
           </p>
 
+          {story && (
+            <p className={`mt-3 rounded-sm border px-3.5 py-2.5 font-type leading-relaxed transition-colors duration-500 ${stage === 'FRAME' ? 'border-legendary/70 text-[0.95rem] text-paper' : 'border-rule text-xs text-paper-dim'}`}>
+              <LegendMark legend={briefing.legend} className="mr-2" />
+              {briefing.legend}
+            </p>
+          )}
+
           {!committed.isHistorical && (
             <div className={`mt-3 rounded-sm border px-3.5 py-3 transition-colors duration-500 ${stage === 'PRELUDE' ? 'border-lamp/70 bg-lamp/8' : 'border-rule bg-panel'}`}>
               {historical && <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{story ? 'The order the story tells' : 'The order that was given'}</p>}
               {historical && <p className="mt-0.5 font-slab text-base leading-snug text-paper">{historical.label}</p>}
               <p className={`mt-2 font-type leading-[1.65] ${stage === 'PRELUDE' ? 'text-[0.95rem]' : 'text-sm'}`}>
                 {prelude.map((line, i) => (
-                  <span key={i} className={`transition-colors duration-300 ${stage !== 'PRELUDE' ? 'text-paper-dim' : clock.sentence === i ? 'text-paper' : clock.sentence > i ? 'text-paper-dim' : 'text-paper-dim/60'}`}>
+                  <span key={i} className={`transition-colors duration-300 ${stage === 'FRAME' ? 'text-paper-dim/60' : stage !== 'PRELUDE' ? 'text-paper-dim' : clock.sentence === i ? 'text-paper' : clock.sentence > i ? 'text-paper-dim' : 'text-paper-dim/60'}`}>
                     {line}{' '}
                   </span>
                 ))}
               </p>
             </div>
-          )}
-
-          {story && (
-            <p className="mt-3 font-type text-xs leading-relaxed text-paper-dim">
-              <LegendMark legend={briefing.legend} className="mr-2" />
-              {briefing.legend}
-            </p>
           )}
 
           {/* The acts */}
@@ -148,9 +155,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                 key={i}
                 type="button"
                 onClick={() => clock.go(firstShotOf(i))}
-                aria-current={stage !== 'PRELUDE' && i === sceneIndex ? 'step' : undefined}
+                aria-current={!before && i === sceneIndex ? 'step' : undefined}
                 className={`cursor-pointer rounded-sm border px-2 py-1 font-type text-xs transition-colors ${
-                  stage !== 'PRELUDE' && i === sceneIndex ? 'border-lamp text-lamp' : stage !== 'PRELUDE' && i < sceneIndex ? 'border-rule text-paper-dim hover:text-paper' : 'border-rule text-paper-dim/70 hover:text-paper'
+                  !before && i === sceneIndex ? 'border-lamp text-lamp' : !before && i < sceneIndex ? 'border-rule text-paper-dim hover:text-paper' : 'border-rule text-paper-dim/70 hover:text-paper'
                 }`}
               >
                 <span className="mr-1.5 font-slab">{ROMAN[i] ?? i + 1}</span>
@@ -159,7 +166,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             ))}
           </nav>
 
-          {stage !== 'PRELUDE' && current && (
+          {!before && current && (
             <>
               <h3 className="mt-5 font-slab text-xl leading-tight text-paper">{scene.title}</h3>
               <p className="font-type text-sm text-lamp">{scene.when}</p>
@@ -173,8 +180,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                     return (
                       <li key={fs.index} ref={live ? now : undefined} className={`transition-opacity duration-500 ${live ? '' : 'opacity-45'}`}>
                         <p className={`font-type leading-[1.65] text-paper ${live ? 'text-[1.02rem]' : 'text-sm'}`}>
-                          {fs.shot.text}
+                          <ShotText shot={fs.shot} />
                           <InferenceMark inference={fs.shot.inference} className="ml-2" />
+                          <LegendMark legend={briefing.legend} className="ml-2" />
                         </p>
                         {adv && who && (
                           <figure className="replay-pop mt-2.5 flex gap-3 rounded-sm border border-rule bg-panel p-2.5" style={{ borderLeftColor: VERDICT[adv.verdict].color, borderLeftWidth: 3 }}>
@@ -197,6 +205,15 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                     );
                   })}
               </ol>
+              {marks.length > 0 && (
+                <ul className="mt-3 space-y-1 font-type text-xs leading-relaxed text-paper-dim" aria-label="How inferred sentences are marked">
+                  {marks.map((by) => (
+                    <li key={by}>
+                      <span className={`sentence-inferred inference-${by.toLowerCase()} text-paper`}>Underlined like this</span>: {INFERENCE_LABEL[by].long}
+                    </li>
+                  ))}
+                </ul>
+              )}
             </>
           )}
 
@@ -252,7 +269,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                   <ol className="mt-1.5 space-y-2">
                     {sc.shots.map((sh, hi) => (
                       <li key={hi} className="font-type text-xs leading-relaxed text-paper-dim">
-                        {sh.text}
+                        <ShotText shot={sh} />
                         <Cite briefing={briefing} ids={sh.sourceIds} />
                         <InferenceMark inference={sh.inference} className="ml-2" />
                         {sh.caveat && <span className="mt-0.5 block text-paper">{sh.caveat}</span>}
@@ -299,7 +316,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               <div key={si} className="flex gap-px" style={{ flexGrow: sc.shots.length, flexBasis: 0 }}>
                 {sc.shots.map((_, hi) => {
                   const flat = firstShotOf(si) + hi;
-                  const done = stage !== 'PRELUDE' && (flat < index || ended);
+                  const done = !before && (flat < index || ended);
                   const live = stage === 'SHOW' && flat === index;
                   return (
                     <button key={hi} type="button" onClick={() => clock.go(flat)} aria-label={`${sc.title}, part ${hi + 1}`} className="relative flex-1 cursor-pointer overflow-hidden bg-rule hover:bg-paper-dim/60">
@@ -311,7 +328,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             ))}
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            <button type="button" className="icon-btn" aria-label="Back one step" title="Back one step (←)" onClick={() => clock.go(index - 1)} disabled={stage === 'PRELUDE'}>
+            <button type="button" className="icon-btn" aria-label="Back one step" title="Back one step (←)" onClick={() => clock.go(index - 1)} disabled={before}>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M3 3h2v10H3zM14 3v10L6 8z" />
               </svg>
@@ -319,7 +336,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <button type="button" className="order-btn min-w-28 px-3! py-1.5!" onClick={() => (ended ? clock.again() : clock.playing ? clock.pause() : clock.play())}>
               {ended ? 'Watch again' : clock.playing ? 'Pause' : 'Play'}
             </button>
-            <button type="button" className="icon-btn" aria-label="On one step" title="On one step (→)" onClick={() => clock.go(stage === 'PRELUDE' ? 0 : index + 1)} disabled={ended || (stage === 'SHOW' && index === shots.length - 1)}>
+            <button type="button" className="icon-btn" aria-label="On one step" title="On one step (→)" onClick={() => clock.go(before ? 0 : index + 1)} disabled={ended || (stage === 'SHOW' && index === shots.length - 1)}>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M11 3h2v10h-2zM2 3v10l8-5z" />
               </svg>
@@ -350,13 +367,13 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
       </aside>
 
       <div className="relative min-h-0 min-w-0 basis-[46dvh] md:flex-1 md:basis-0">
-        <ReplayMap briefing={briefing} replay={replay} shot={stage === 'PRELUDE' ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} sound={sound} />
+        <ReplayMap briefing={briefing} replay={replay} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} sound={sound} />
 
         <div className="pointer-events-none absolute top-3 left-3 flex max-w-[70%] items-stretch">
           <div className="hud-panel px-2.5! py-1.5!">
-            <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{stage === 'PRELUDE' ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
-            <div className="font-slab text-sm leading-tight text-paper">{stage === 'PRELUDE' ? replay.title : scene.title}</div>
-            <div className="font-type text-xs text-lamp tabular-nums">{stage === 'PRELUDE' ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
+            <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
+            <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
+            <div className="font-type text-xs text-lamp tabular-nums">{before ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
           </div>
         </div>
 
@@ -384,6 +401,30 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
         )}
       </div>
     </div>
+  );
+}
+
+/**
+ * A shot's words, with each sentence that is a reading rather than record underlined as a transcript
+ * underlines it (dotted for a scholar's, dashed for the project's): all of them when the shot as a
+ * whole is one.
+ */
+function ShotText({ shot }: { shot: ReplayShot }) {
+  if (!shot.inferred && !shot.inference) return <>{shot.text}</>;
+  const by = new Map((shot.inferred ?? []).map((m) => [m.sentence, m.by]));
+  return (
+    <>
+      {splitSentences(shot.text).map((s) => {
+        const mark = shot.inference?.by ?? by.get(s.index);
+        return mark ? (
+          <span key={s.index} className={`sentence-inferred inference-${mark.toLowerCase()}`} title={INFERENCE_LABEL[mark].long}>
+            {s.text}
+          </span>
+        ) : (
+          <span key={s.index}>{s.text}</span>
+        );
+      })}
+    </>
   );
 }
 

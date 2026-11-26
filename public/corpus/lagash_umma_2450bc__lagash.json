@@ -1943,6 +1943,496 @@
       ]
     }
   },
+  "replay": {
+    "title": "The Stele of the Vultures",
+    "otherwise": {
+      "text": "The Stele of the Vultures records another order. Eannatum gave battle for the Gu'edena. The reason it gives is the god's: Ningirsu had claimed the field as his own, and promised in a dream that the corpses of Umma would stretch to the horizon.",
+      "sourceIds": [
+        "cdli_stele"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "lagash",
+        "label": "The men of Lagash",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 31.5636,
+          "lon": 46.1771
+        },
+        "featureId": "site_girsu",
+        "inference": {
+          "by": "PROJECT",
+          "note": "The Gu'edena is not securely located, and no text says where in it the two sides met: Hritz (2021) calls the conflict a spatially floating set of events. The force is drawn inside the zone this project centres midway between the Girsu and Umma points. Which mound was the Umma of the time, Tell Jokha or Umm al-Aqarib, is disputed too."
+        },
+        "sourceIds": [
+          "louvre_stele_vultures",
+          "schrakamp_2010",
+          "penn_lagash_setting"
+        ]
+      },
+      {
+        "forceId": "umma",
+        "label": "The men of Umma",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 31.6245,
+          "lon": 46.013
+        },
+        "featureId": "zone_guedena",
+        "inference": {
+          "by": "PROJECT",
+          "note": "The Gu'edena is not securely located, and no text says where in it the two sides met: Hritz (2021) calls the conflict a spatially floating set of events. The force is drawn inside the zone this project centres midway between the Girsu and Umma points. Which mound was the Umma of the time, Tell Jokha or Umm al-Aqarib, is disputed too."
+        },
+        "sourceIds": [
+          "cdli_stele",
+          "cooper_1983",
+          "hritz_2021"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The field of Ningirsu",
+        "when": "About 2450 BC; no day is recorded",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 31.616,
+            "lon": 46.032
+          },
+          "spanKm": 48
+        },
+        "shots": [
+          {
+            "text": "The men of Lagash and the men of Umma fought for the Gu'edena. Where they met is not recorded.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "lagash",
+                "to": {
+                  "lat": 31.6148,
+                  "lon": 46.036
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "umma",
+                "to": {
+                  "lat": 31.6176,
+                  "lon": 46.0288
+                },
+                "start": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6245,
+                  "lon": 46.04
+                },
+                "text": "The Gu'edena: not located"
+              }
+            ],
+            "caveat": "The Stele of the Vultures, in the translation published by the Cuneiform Digital Library, says only that the two sides fought. Hritz (2021) says few of the places in these texts are securely located. The march from Girsu and the meeting place are drawn by this project inside a zone it centres midway between the two cities.",
+            "sourceIds": [
+              "cdli_stele",
+              "hritz_2021"
+            ]
+          },
+          {
+            "text": "A man shot an arrow at Eannatum, and it pierced him.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "umma",
+                "target": "lagash",
+                "weapon": "ARROWS",
+                "end": 0.6
+              },
+              {
+                "kind": "FALL",
+                "name": "Eannatum",
+                "fate": "WOUNDED",
+                "force": "lagash"
+              }
+            ],
+            "caveat": "The Stele. In Cooper's translation (1983) he was shot through, a word Cooper queries, and had difficulty moving, and the lines that follow are lost. In the Cuneiform Digital Library's he was penetrated by the arrow but broke it off, which its translator also queries; its English prints the name as Enanatum, his brother's, beside a Sumerian line that reads Eannatum.",
+            "frame": {
+              "center": {
+                "lat": 31.6162,
+                "lon": 46.0324
+              },
+              "spanKm": 6
+            },
+            "sourceIds": [
+              "cooper_1983",
+              "cdli_stele"
+            ]
+          },
+          {
+            "text": "Eannatum defeated Umma. He left a deluge there, the Stele says, like a destructive storm of rain.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "lagash",
+                  "umma"
+                ],
+                "end": 0.55
+              },
+              {
+                "kind": "LOSS",
+                "force": "umma",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "ROUT",
+                "force": "umma",
+                "to": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                },
+                "start": 0.55
+              }
+            ],
+            "caveat": "The Stele, in the Cuneiform Digital Library's translation. Cooper's parallel line is partly restored in broken text, and plain only in a boulder inscription of Eannatum. Every word of it is the victor's. How the lines met is not told: the fight drawn is a reconstruction.",
+            "frame": {
+              "center": {
+                "lat": 31.6162,
+                "lon": 46.0324
+              },
+              "spanKm": 6
+            },
+            "sourceIds": [
+              "cdli_stele",
+              "cooper_1983"
+            ]
+          },
+          {
+            "text": "Twenty burial mounds were heaped up for Umma. Its corpses, the Stele says, reached the base of heaven.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                },
+                "text": "Twenty burial mounds (place not recorded)"
+              },
+              {
+                "kind": "HOLD",
+                "force": "lagash"
+              }
+            ],
+            "caveat": "The mounds are in the Stele and in Eannatum's boulder inscription. Sallaberger and Schrakamp (2015) cite the Stele as counting 3,600 corpses; Barton (1929) marks that figure with a query, and King (1910), who allowed 3,600 or 36,000, called even the smaller probably exaggerated.",
+            "tally": [
+              {
+                "label": "Burial mounds heaped for Umma",
+                "value": "20",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Umma's dead, on the Stele",
+                "value": "3,600?",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "cdli_stele",
+              "barton_1929",
+              "sallaberger_schrakamp_2015",
+              "king_1910"
+            ]
+          },
+          {
+            "text": "Hands were raised against the man of Umma, and he was killed in Umma.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "The ruler of Umma",
+                "fate": "KILLED",
+                "at": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                },
+                "text": "Killed in Umma (the Stele)"
+              }
+            ],
+            "caveat": "The Stele, as Sallaberger and Schrakamp (2015) cite it. It names no ruler of Umma. They report that Cooper and Bauer suggest he was the Ush whom the later cone says tore out Mesilim's stele.",
+            "sourceIds": [
+              "sallaberger_schrakamp_2015",
+              "cooper_1983"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The boundary and the oath",
+        "when": "After the battle",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 31.616,
+            "lon": 46.032
+          },
+          "spanKm": 48
+        },
+        "shots": [
+          {
+            "text": "Eannatum marked off the border with Umma. He left a strip of Ningirsu's land under Umma's control, and did not cross into the plain of Umma.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                },
+                "text": "The border (not located)"
+              },
+              {
+                "kind": "RALLY",
+                "force": "umma"
+              }
+            ],
+            "caveat": "The Stele has the border and the strip. The later cone of Enmetena, in Cooper's translation, adds that the border was drawn with Enakale, ruler of Umma, that the strip was 215 nindan wide, which Cooper converts to 1,290 metres, and that Eannatum did not cross into the plain of Umma. Cooper thinks the cone's account a summary conflation of Eannatum's struggles with Umma.",
+            "sourceIds": [
+              "cdli_stele",
+              "cooper_1983",
+              "cdli_cone",
+              "sallaberger_schrakamp_2015"
+            ]
+          },
+          {
+            "text": "He restored the stele of Mesilim, and set up steles of his own on the levee.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "lagash",
+                "to": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                }
+              }
+            ],
+            "caveat": "The cone of Enmetena, in the Cuneiform Digital Library's translation. Where the levee ran is not known.",
+            "sourceIds": [
+              "cdli_cone",
+              "cooper_1983"
+            ]
+          },
+          {
+            "text": "The fighting broke out again, and Umma was beaten a second time.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "umma",
+                "to": {
+                  "lat": 31.6176,
+                  "lon": 46.0288
+                },
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "lagash",
+                  "umma"
+                ],
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "umma",
+                "to": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                },
+                "start": 0.75
+              }
+            ],
+            "caveat": "Cooper's reading (1983) of the order of the Stele's text: a battle, a border, fighting anew, and only then the oaths. He concludes that Eannatum fought at least two wars with Umma and calls his own results meagre and uncertain.",
+            "inference": {
+              "by": "SCHOLAR",
+              "note": "Cooper's reading (1983) of the Stele's damaged sequence; the Stele does not say in so many words that there were two fights."
+            },
+            "sourceIds": [
+              "cooper_1983"
+            ]
+          },
+          {
+            "text": "He gave the ruler of Umma the great casting-net of Enlil, and made him swear by it.",
+            "events": [
+              {
+                "kind": "RALLY",
+                "force": "umma"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                },
+                "text": "The oath by the net of Enlil"
+              }
+            ],
+            "caveat": "The Stele, in the Cuneiform Digital Library's translation.",
+            "sourceIds": [
+              "cdli_stele"
+            ]
+          },
+          {
+            "text": "The oath was to work the fields of Ningirsu only as a loan at interest, never to cross the boundary, never to shift its levees and ditches, never to smash its steles.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "umma"
+              }
+            ],
+            "caveat": "The Stele, in the Cuneiform Digital Library's translation and Cooper's. If the swearer crosses over, the net is to fall on Umma from the sky.",
+            "sourceIds": [
+              "cdli_stele",
+              "cooper_1983"
+            ]
+          },
+          {
+            "text": "He swore it again by Ninhursag, by Enki, by Suen, by Utu and by Ninki.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "umma"
+              }
+            ],
+            "caveat": "The Stele, in the Cuneiform Digital Library's translation.",
+            "sourceIds": [
+              "cdli_stele"
+            ]
+          },
+          {
+            "text": "Eannatum returned the Gu'edena to Ningirsu, and set up a stele for him there.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                },
+                "text": "The stele of the Gu'edena"
+              },
+              {
+                "kind": "MOVE",
+                "force": "lagash",
+                "to": {
+                  "lat": 31.5636,
+                  "lon": 46.1771
+                },
+                "pace": "WITHDRAW"
+              }
+            ],
+            "caveat": "The Stele of the Vultures says so of itself. Its fragments were found at Girsu, and Cooper thinks it stood there, in Ningirsu's temple.",
+            "sourceIds": [
+              "cdli_stele",
+              "cooper_1983",
+              "louvre_stele_vultures"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What the oath was worth",
+        "when": "The reigns that followed",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 31.616,
+            "lon": 46.032
+          },
+          "spanKm": 48
+        },
+        "shots": [
+          {
+            "text": "Two reigns later Urlumma of Umma could not repay the barley. He broke the boundary levees with water, set fire to the steles, and crossed over.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "umma",
+                "to": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                }
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 31.6162,
+                  "lon": 46.0324
+                }
+              }
+            ],
+            "caveat": "The cone of Enmetena, in the Cuneiform Digital Library's translation: Lagash's account again. It goes on to say that Enmetena defeated Urlumma. A tablet of Urukagina's time laments that a later leader of Umma sacked Lagash.",
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_field",
+              "said": "Umma is our upstream neighbour, and whatever is done to the channels there is felt in Lagash.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "cdli_cone",
+              "cooper_1983",
+              "sallaberger_schrakamp_2015"
+            ]
+          },
+          {
+            "text": "Nearly all of this comes from Lagash. What little survives of Umma's account suggests it would be the mirror image.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 31.6687,
+                  "lon": 45.8876
+                },
+                "text": "Umma's account: almost nothing survives"
+              },
+              {
+                "kind": "HOLD",
+                "force": "lagash"
+              }
+            ],
+            "caveat": "Cooper (1983); Hritz (2021) notes that the sources, over about 150 years, give the Lagash side only.",
+            "inferred": [
+              {
+                "sentence": 0,
+                "by": "SCHOLAR"
+              },
+              {
+                "sentence": 1,
+                "by": "SCHOLAR"
+              }
+            ],
+            "sourceIds": [
+              "cooper_1983",
+              "hritz_2021"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "By its own Stele, Lagash defeated Umma, heaped twenty mounds for its dead, and bound its ruler by oath to the boundary.",
+      "sourceIds": [
+        "cdli_stele"
+      ]
+    }
+  },
   "editorialNote": "This is a speculative reconstruction. What an ancient text or an excavated object itself says is unmarked; a named scholar's reading is marked as a scholar's; this project's own one-step inference is marked as the project's. The record comes from one side. The Stele of the Vultures was made for Eannatum afterwards and found in fragments at Girsu, modern Tello. The cone of Enmetena, his nephew, tells the dispute afterwards. The wording follows the translations published by the Cuneiform Digital Library Initiative, credited there to D. A. Foxvog, and, where marked, Jerrold Cooper's of 1983. The texts used here record no council. The advisers are unnamed roles with assumed ages; their English voices are a convention. The dream is the Stele's, told as the ruler's own; that anyone spoke of it to him is our framing, and how the levy was raised is read back from Schrakamp's study of Girsu tablets about a century later. That Eannatum decided at Girsu is our framing too: the Stele was found there. Marching is the only course the Stele records. An appeal to an overlord and a rent in barley are precedents recorded at other times, not options he is known to have weighed. On the sequence the briefing follows Cooper: Ush's trespass in Akurgal's time, at least two wars under Eannatum, the Stele commemorating the later one. King (1910) put Ush in Eannatum's own reign, and Kramer (1963) before Ur-Nanshe. The date is the Louvre's for the stele; Cooper calls such dates approximate, perhaps fifty years too late. On the chart Girsu, Lagash and Nigin are the mounds the Penn Lagash project identifies. Umma is plotted at the mound taken to be Tell Jokha, though Frayne puts it at Umm al-Aqarib. The Gu'edena is a zone drawn by this project between Girsu and Umma. The two channels are Hritz's reconstruction of 2021, drawn as straight strokes, against rival courses by Jacobsen and de Vaumas. The chart is a bare sheet: mound positions are OpenStreetMap's, and no river, relief or coast is drawn, the courses and shoreline of the time being disputed. Five archive images from Wikimedia Commons are shown: two details of the Stele's carving of the army, a cone of Enmetena, Mesilim's mace-head and the mound of Lagash. One is a plate of 1886, cropped to its upper part; the rest are modern photographs of objects and a place. The portraits are cropped carvings: Eannatum is the chariot figure the Louvre names on the Stele; the roles are a spearman of the Stele, an attendant from Ur-Nanshe's earlier relief, and Dudu, a priest of Enmetena's later reign: none is the person who speaks. The emblem is no flag but the lion-headed eagle, which the Louvre calls Ningirsu's emblem. The papers in the tray are drawn by this project, each captioned as a translation's wording, the Louvre's description of the carving, or modern evidence for a marked sentence. Nobody then held them. The plotting-room skin is a placeholder drawn for a later era. Cut: King's conjectured scouts and night in the temple, and studies found only as third-party copies.",
   "sources": [
     {

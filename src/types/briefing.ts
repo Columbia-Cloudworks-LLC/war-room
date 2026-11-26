@@ -834,8 +834,12 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              `force` when a force on the field does the digging
  *   SMOKE      smoke lies round `at` out to `radiusKm`, or along the line `front`, until the scene ends:
  *              a screen laid by `force`, or the smoke of burning grass and buildings
+ *   FIND       something dug up long afterwards is shown where it was excavated, at `at` (with `radiusKm`
+ *              when it is a layer or a scatter, not one object): `text`, a few words. It stays to the end
+ *              of the replay. For a battle known from its finds: the find is the record, and whatever is
+ *              then played over it is a reading
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
@@ -907,7 +911,7 @@ export interface ReplayEvent {
   state?: WorkState;
   /** BOMBARD. */
   weight?: BombardWeight;
-  /** BOMBARD, SMOKE: how far the fire falls (or the smoke lies) from `at`, or to either side of the line `front`. Absent = 0.4. */
+  /** BOMBARD, SMOKE: how far the fire falls (or the smoke lies) from `at`, or to either side of the line `front`. Absent = 0.4. FIND: how far the layer or scatter reaches (absent: one spot). */
   radiusKm?: number;
   /** MOVE. Absent = MARCH. */
   pace?: ReplayPace;
@@ -923,9 +927,9 @@ export interface ReplayEvent {
   name?: string;
   /** FALL. */
   fate?: ReplayFate;
-  /** FIRE (in place of `target`), FALL, BURN, ILLUMINATE, NOTE, BOMBARD and SMOKE (in place of `front`): the place. */
+  /** FIRE (in place of `target`), FALL, BURN, ILLUMINATE, NOTE, FIND, BOMBARD and SMOKE (in place of `front`): the place. */
   at?: GeoPoint;
-  /** NOTE: the words, a handful. */
+  /** NOTE, FIND: the words, a handful. */
   text?: string;
   /**
    * When in the shot it happens, as fractions of the shot from 0 to 1. Absent,
@@ -951,6 +955,13 @@ export interface ReplayShot extends Cited {
   text: string;
   /** Attribution, doubt and disagreement: "Chard's own count; Laband thinks about 600." */
   caveat?: string;
+  /**
+   * Speculative and legendary tiers only: which sentences of `text` (0-based, as `lib/sentences.ts`
+   * cuts them) are a reading or an inference rather than record, and whose. Skins underline them as
+   * they do in a transcript; whose reading it is goes in `caveat`. A shot that is inference as a
+   * whole carries `inference` instead.
+   */
+  inferred?: { sentence: number; by: InferenceSource }[];
   /** Hold the map here. Absent: the scene's `frame`, or else whatever the shot's events involve. */
   frame?: ReplayFrame;
   events: ReplayEvent[];
