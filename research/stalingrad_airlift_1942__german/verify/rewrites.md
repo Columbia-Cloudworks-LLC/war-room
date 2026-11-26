@@ -1,0 +1,18 @@
+# Refuted claims to reword or cut
+
+## c034
+Current: Ziemke and Bauer: on 24 November Göring assured Hitler, over Zeitzler's strenuously expressed doubts, that the air force could fly 600 tons a day into the pocket; Ziemke's later volume says the same.
+- SUPPORT: Both Ziemke & Bauer (HyperWar ch. XXII) and Ziemke's Stalingrad to Berlin (OCR; the latter dates it to the 24 Nov order) carry the 600-ton assurance over Zeitzler's strenuously expressed doubts. Ziemke & Bauer do not date it explicitly to the 24th; Stalingrad to Berlin places it in the context of 24 November.
+- REFUTE: Ziemke & Bauer say Hitler's decision was confirmed by an assurance from Goering accepted over Zeitzler's doubts, and Ziemke's later volume says Goering 'had assured him' (pluperfect); neither dates the assurance to 24 November (24 Nov is the date of Hitler's order). Hayward and HistoryNet put Goering's 'we'll do the job' assurance at the Berghof about 21-22 November, before he left for Paris.
+  Suggested: Ziemke and Bauer: Hitler's decision of 24 November was confirmed by an assurance from Goering, accepted over Zeitzler's strenuously expressed doubts, that the air force could fly 600 tons a day into the pocket; Ziemke's later volume says the same.
+- REFUTE: Both Ziemke and Bauer and Ziemke say only that Goering 'had assured' Hitler (the assurance is undated), and that on 24 November Hitler ordered the army to hold and promised air supply. Neither puts Goering's assurance on 24 November, and Hayward has Goering in Paris from about 22/23 to 27 November. HistoryNet gives a different figure (about 550 tons) for the promise.
+  Suggested: Ziemke and Bauer say Hitler's decision was probably confirmed by an assurance from Goering, accepted over Zeitzler's strenuously expressed doubts, that the air force could fly 600 tons a day into the pocket; Ziemke's later volume says Goering 'had assured him' of the same when Hitler ordered Sixth Army on 24 November to hold and promised air supply.
+
+## c156
+Current: Ziemke says that on 24 November Goering, over Zeitzler's strenuous doubts, assured Hitler that the Air Force could carry 600 tons of supplies a day into the pocket.
+- SUPPORT: The sentence is on the archive.org scan of Ziemke immediately after 'On 24 November he ordered Sixth Army ... He promised to supply the army by air'; Ziemke & Bauer on HyperWar says the same (600 tons, accepted over Zeitzler's strenuously expressed doubts).
+- REFUTE: Ziemke's wording is on the page ('Goering had assured him ... 600 tons'), but it follows 'On 24 November Hitler ordered...' and is pluperfect; it does not say Goering gave the assurance on 24 November. Hayward and HistoryNet put Goering's assurance at the Berghof before he left for Paris on the 22nd.
+  Suggested: Ziemke says that when Hitler ordered Sixth Army to hold on 24 November and promised air supply, Goering had assured him, over Zeitzler's strenuously expressed doubts, that the Air Force could carry 600 tons of supplies a day into the pocket.
+- REFUTE: Ziemke's sentence is 'Goering had assured him', undated; the 24 November date belongs to Hitler's order to Sixth Army and promise of air supply. Ziemke and Bauer (Hyperwar) likewise put the assurance as something that confirmed Hitler's decision, not as an act on 24 November, and Hayward has Goering away in Paris on the 24th.
+  Suggested: Ziemke says that on 24 November Hitler ordered Sixth Army to hold the pocket and promised to supply it by air; over Zeitzler's strenuously expressed doubts, Goering had assured him that the Air Force could transport 600 tons of supplies a day into the pocket.
+

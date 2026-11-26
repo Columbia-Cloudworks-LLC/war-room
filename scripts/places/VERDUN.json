@@ -1,0 +1,281 @@
+{
+  "comment": "Verdun, 1916. A long-settled country: the communes of the Meuse, the Marne and Lorraine are older than the battle, so OpenStreetMap's towns and villages are taken as standing, less any Wikidata dates later. The nine villages destroyed in the battle are on the chart because they stood in February 1916. Forts are the Séré de Rivières works of 1874 to 1914; the Maginot works of the 1930s east and north of the frame are left out by name. Names are those of 1916 in the French form, as the hand-set places have them: Châlons-sur-Marne, Charleville beside Mézières (one commune only since 1966), and the communes merged or renamed since (mostly the fusions of 1965 to 1973) under the name their chief village had then, or dropped where the modern commune has no one village to stand for it. Only the names printed at zoom 3 or below inside the frame were gone through for this, from what is known of the Meuse's and Marne's mergers, each checked on its Wikipedia article; the Wikidata date check does not catch a merged commune (it skips an item that replaces another), so others certainly remain among the villages. The German Festen round Metz and Thionville stood in 1916 and stay, under the names they had then, not the French ones given in 1919 (Yser, Verdun, Driant: all three names are of the war itself). The Saar's towns lose OpenStreetMap's '(Saar)' and '/Saar', which date from the Saar territory of 1920. Far cities come from Natural Earth under English names; those then in Germany or Austria-Hungary whose English name of the time was the German one are printed so (Stettin, Pilsen, Laibach). Zagreb, Karlovac, Trento, Koblenz and Konz are left as they are.",
+  "theaterId": "VERDUN",
+  "year": 1916,
+  "policy": "SETTLED",
+  "areas": [
+    "VERDUN",
+    "VERDUN_WIDE",
+    "VERDUN_CHANTILLY",
+    "VERDUN_AVIZE",
+    "VERDUN_MEZIERES"
+  ],
+  "settlements": [
+    "city",
+    "town",
+    "village"
+  ],
+  "dropPattern": "Maginot|^Ouvrage|^Casemate|^Abri |Blockhaus|^Bunker|^Gros ouvrage|^Petit ouvrage",
+  "far": {
+    "pad": 6,
+    "minPop": 15000
+  },
+  "notPlaces": [
+    "They",
+    "This"
+  ],
+  "drop": [
+    {
+      "name": "Côte de Talou",
+      "why": "The same hill the French briefing plots as 'Côte du Talou', at the same point: one name on the chart, in the French form."
+    },
+    {
+      "name": "La batterie de Duzey",
+      "why": "The emplacement of the German 38 cm naval gun at Duzey (https://fr.wikipedia.org/wiki/Duzey: 'Le site du canon allemand 380 mm'), a memorial site today. A hidden enemy battery is not a place a 1916 chart prints, and on the French briefings it would show what their staff did not know."
+    },
+    {
+      "name": "Caserne Infanterie Sud",
+      "why": "A barracks block of the Feste Obergentringen at Thionville, not a work of its own (https://fr.wikipedia.org/wiki/Fort_de_Guentrange); the fort is printed once, under 'Caserne Infanterie Nord' renamed."
+    },
+    {
+      "name": "Fort de Marival",
+      "why": "A French name given after 1919 to one of the German works south-west of Metz; its name in 1916 was not found in a free source, so it is left off rather than printed under the later name."
+    },
+    {
+      "name": "Val-d'Ornain",
+      "why": "A commune made on 1 January 1973 from three villages (https://fr.wikipedia.org/wiki/Val-d'Ornain); no one village of 1916 stands at its point."
+    },
+    {
+      "name": "Val-de-Vière",
+      "why": "A commune made in 1965 from Doucey and Rosay (https://fr.wikipedia.org/wiki/Val-de-Vière); no village of that name in 1916."
+    },
+    {
+      "name": "Les Charmontois",
+      "why": "A commune made in 1946 from Charmontois-le-Roi and Charmontois-l'Abbé (https://fr.wikipedia.org/wiki/Les_Charmontois); no village of that name in 1916."
+    },
+    {
+      "name": "Freyming-Merlebach",
+      "why": "A town made in 1971 from Freyming and Merlebach (https://fr.wikipedia.org/wiki/Freyming-Merlebach); no town of that name in 1916."
+    },
+    {
+      "name": "Wuppertal",
+      "why": "Formed in 1929 by merging Elberfeld, Barmen and others, named Wuppertal in 1930 (https://en.wikipedia.org/wiki/Wuppertal)."
+    }
+  ],
+  "rename": {
+    "Châlons-en-Champagne": {
+      "name": "Châlons-sur-Marne",
+      "source": "https://fr.wikipedia.org/wiki/Ligne_de_Châlons-en-Champagne_à_Reims-Cérès ('Châlons-sur-Marne (ancien nom de Châlons-en-Champagne)'); the route impériale list of 1811 has 'Paris - Châlons-sur-Marne - Verdun' (https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811)"
+    },
+    "Charleville-Mézières": {
+      "name": "Charleville",
+      "source": "https://fr.wikipedia.org/wiki/Charleville-Mézières (Charleville and Mézières merged in 1966; the gazetteer's point is in Charleville, and Mézières is plotted by a briefing)"
+    },
+    "Bourgogne-Fresne": {
+      "name": "Bourgogne",
+      "source": "https://fr.wikipedia.org/wiki/Bourgogne-Fresne (commune nouvelle of 1 January 2017, of Bourgogne and Fresne-lès-Reims)"
+    },
+    "Les Hauts-de-Chée": {
+      "name": "Condé-en-Barrois",
+      "source": "https://fr.wikipedia.org/wiki/Les_Hauts-de-Chée (Condé-en-Barrois became Les Hauts-de-Chée on 1 July 1972)"
+    },
+    "Seuil-d'Argonne": {
+      "name": "Triaucourt-en-Argonne",
+      "source": "https://fr.wikipedia.org/wiki/Seuil-d'Argonne (Triaucourt-en-Argonne became Seuil-d'Argonne on 1 January 1973)"
+    },
+    "Raival": {
+      "name": "Rosnes",
+      "source": "https://fr.wikipedia.org/wiki/Raival (Rosnes became Raival on 1 January 1973)"
+    },
+    "Charly-Oradour": {
+      "name": "Charly",
+      "source": "https://fr.wikipedia.org/wiki/Charly-Oradour (Charly took the name Charly-Oradour in 1950)"
+    },
+    "Thiaucourt-Regniéville": {
+      "name": "Thiaucourt",
+      "source": "https://fr.wikipedia.org/wiki/Thiaucourt-Regniéville (Thiaucourt took the name Thiaucourt-Regniéville on 22 December 1962)"
+    },
+    "Limey-Remenauville": {
+      "name": "Limey",
+      "source": "https://fr.wikipedia.org/wiki/Limey-Remenauville (Limey became Limey-Remenauville on 22 December 1962)"
+    },
+    "Broussey-Raulecourt": {
+      "name": "Broussey-en-Woëvre",
+      "source": "https://fr.wikipedia.org/wiki/Broussey-Raulecourt (Broussey-en-Woëvre became Broussey-Raulecourt on 1 May 1973)"
+    },
+    "Apremont-la-Forêt": {
+      "name": "Apremont",
+      "source": "https://fr.wikipedia.org/wiki/Apremont-la-Forêt (Apremont was renamed Apremont-la-Forêt on 9 April 1962)"
+    },
+    "Erneville-aux-Bois": {
+      "name": "Ernecourt",
+      "source": "https://fr.wikipedia.org/wiki/Erneville-aux-Bois (Ernecourt became Erneville-aux-Bois on 1 January 1973)"
+    },
+    "Noyers-Auzécourt": {
+      "name": "Noyers",
+      "source": "https://fr.wikipedia.org/wiki/Noyers-Auzécourt (Noyers became Noyers-le-Val by decree in 1919 and Noyers-Auzécourt in 1972)"
+    },
+    "Minaucourt-le-Mesnil-lès-Hurlus": {
+      "name": "Minaucourt",
+      "source": "https://fr.wikipedia.org/wiki/Minaucourt-le-Mesnil-lès-Hurlus (Minaucourt took the longer name in 1950)"
+    },
+    "Wargemoulin-Hurlus": {
+      "name": "Wargemoulin",
+      "source": "https://fr.wikipedia.org/wiki/Wargemoulin-Hurlus (Wargemoulin absorbed Hurlus in 1950)"
+    },
+    "Abaucourt-Hautecourt": {
+      "name": "Abaucourt-lès-Souppleville",
+      "source": "https://fr.wikipedia.org/wiki/Abaucourt-Hautecourt (Abaucourt-lès-Souppleville became Abaucourt-Hautecourt on 1 May 1973)"
+    },
+    "Naives-Rosières": {
+      "name": "Naives-devant-Bar",
+      "source": "https://fr.wikipedia.org/wiki/Naives-Rosières (Naives-devant-Bar and Rosières-devant-Bar merged on 1 January 1973)"
+    },
+    "Dommartin-Varimont": {
+      "name": "Dommartin-sur-Yèvre",
+      "source": "https://fr.wikipedia.org/wiki/Dommartin-Varimont (Dommartin-sur-Yèvre and Varimont merged in 1965)"
+    },
+    "Senoncourt-les-Maujouy": {
+      "name": "Senoncourt",
+      "source": "https://fr.wikipedia.org/wiki/Senoncourt-les-Maujouy (Senoncourt took the name Senoncourt-les-Maujouy in 1919)"
+    },
+    "Saulx-lès-Champlon": {
+      "name": "Saulx-en-Woëvre",
+      "source": "https://fr.wikipedia.org/wiki/Saulx-lès-Champlon (Saulx-en-Woëvre until 1972)"
+    },
+    "Serémange-Erzange": {
+      "name": "Serémange",
+      "source": "https://fr.wikipedia.org/wiki/Serémange-Erzange (the name Serémange-Erzange dates from 1 January 1931)"
+    },
+    "Mont-Villers": {
+      "name": "Mont-sous-les-Côtes",
+      "source": "https://fr.wikipedia.org/wiki/Mont-Villers (Mont-sous-les-Côtes became Mont-Villers on 25 February 1965)"
+    },
+    "Creutzwald": {
+      "name": "Creutzwald-la-Croix",
+      "source": "https://fr.wikipedia.org/wiki/Creutzwald (Creutzwald-la-Croix was renamed Creutzwald on 30 July 1961)"
+    },
+    "Losheim am See": {
+      "name": "Losheim",
+      "source": "https://de.wikipedia.org/wiki/Losheim_am_See (the name was changed from Losheim to Losheim am See on 1 October 1994)"
+    },
+    "Neunkirchen (Saar)": {
+      "name": "Neunkirchen",
+      "source": "https://de.wikipedia.org/wiki/Neunkirchen_(Saar) (the suffix '(Saar)' or '/Saar' stands for the former Saargebiet, the territory of 1920)"
+    },
+    "Groupe Fortifié de l'Yser": {
+      "name": "Feste Prinz Regent Luitpold",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_l'Yser (renamed groupe fortifié l'Yser after 1919)"
+    },
+    "Groupe Fortifié François de Guise": {
+      "name": "Feste Leipzig",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_François-de-Guise (renamed after 1919)"
+    },
+    "Groupe fortifié Verdun": {
+      "name": "Feste Graf Haeseler",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_Verdun (renamed groupe fortifié Verdun after 1919)"
+    },
+    "Groupe Fortifié Jeanne-d'Arc": {
+      "name": "Feste Kaiserin",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_Jeanne-d'Arc (renamed in 1919)"
+    },
+    "Groupe fortifié L'Aisne": {
+      "name": "Feste Wagner",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_l'Aisne (renamed in 1919)"
+    },
+    "Groupe fortifié Driant": {
+      "name": "Feste Kronprinz",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_Driant (renamed groupe fortifié Driant in 1919)"
+    },
+    "Groupe fortifié Lorraine": {
+      "name": "Feste Lothringen",
+      "source": "https://fr.wikipedia.org/wiki/Groupe_fortifié_François-de-Guise ('le Groupe fortifié Lorraine, ou Feste Lothringen')"
+    },
+    "Fort Queuleu": {
+      "name": "Feste Goeben",
+      "source": "https://fr.wikipedia.org/wiki/Fort_de_Queuleu (the fort was renamed Feste Goeben under the annexation)"
+    },
+    "Fort de Saint-Privat": {
+      "name": "Feste Prinz August von Württemberg",
+      "source": "https://fr.wikipedia.org/wiki/Fort_de_Queuleu ('Feste Prinz August von Württemberg/fort Saint-Privat (1872-1875)')"
+    },
+    "Fort Déroulède": {
+      "name": "Feste Kameke",
+      "source": "https://fr.wikipedia.org/wiki/Fort_de_Queuleu ('Feste Kameke/fort Déroulède (1876-1879)')"
+    },
+    "Fort Decaen": {
+      "name": "Feste Schwerin",
+      "source": "https://fr.wikipedia.org/wiki/Fort_de_Queuleu ('Feste Schwerin/fort Decaen (1878-1880)')"
+    },
+    "Caserne Infanterie Nord": {
+      "name": "Feste Obergentringen",
+      "source": "https://fr.wikipedia.org/wiki/Fort_de_Guentrange ('Le fort de Guentrange (Feste Obergentringen en allemand)'; the gazetteer's object is one barracks block of it)"
+    },
+    "Szczecin": {
+      "name": "Stettin",
+      "source": "https://en.wikipedia.org/wiki/Szczecin (the article gives Stettin as the city's German name, the one in use in 1916 when it lay in Germany)"
+    },
+    "Zielona Góra": {
+      "name": "Grünberg",
+      "source": "https://en.wikipedia.org/wiki/Zielona_Góra (the article gives Grünberg as the city's German name, the one in use in 1916 when it lay in Germany)"
+    },
+    "Liberec": {
+      "name": "Reichenberg",
+      "source": "https://en.wikipedia.org/wiki/Liberec (the article gives Reichenberg as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Pizen": {
+      "name": "Pilsen",
+      "source": "https://en.wikipedia.org/wiki/Plzeň (the article gives Pilsen as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Usti Nad Labem": {
+      "name": "Aussig",
+      "source": "https://en.wikipedia.org/wiki/Ústí_nad_Labem (the article gives Aussig as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Hradec Králové": {
+      "name": "Königgrätz",
+      "source": "https://en.wikipedia.org/wiki/Hradec_Králové (the article gives Königgrätz as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Jihlava": {
+      "name": "Iglau",
+      "source": "https://en.wikipedia.org/wiki/Jihlava (the article gives Iglau as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "České Budějovice": {
+      "name": "Budweis",
+      "source": "https://en.wikipedia.org/wiki/České_Budějovice (the article gives Budweis as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Pardubice": {
+      "name": "Pardubitz",
+      "source": "https://en.wikipedia.org/wiki/Pardubice (the article gives Pardubitz as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Ljubljana": {
+      "name": "Laibach",
+      "source": "https://en.wikipedia.org/wiki/Ljubljana (the article gives Laibach as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Maribor": {
+      "name": "Marburg",
+      "source": "https://en.wikipedia.org/wiki/Maribor (the article gives Marburg as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Rijeka": {
+      "name": "Fiume",
+      "source": "https://en.wikipedia.org/wiki/Rijeka (the article gives Fiume as the city's German or Italian name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Pula": {
+      "name": "Pola",
+      "source": "https://en.wikipedia.org/wiki/Pula (the article gives Pola as the city's German or Italian name, the one in use in 1916 when it lay in Austria-Hungary)"
+    },
+    "Bolzano": {
+      "name": "Bozen",
+      "source": "https://en.wikipedia.org/wiki/Bolzano (the article gives Bozen as the city's German name, the one in use in 1916 when it lay in Austria-Hungary)"
+    }
+  },
+  "add": [
+    {
+      "name": "Bois de la Caillette",
+      "lat": 49.2112,
+      "lon": 5.4446,
+      "kind": "NAMED",
+      "minZoom": 3,
+      "source": "research/verdun_reliefs_1916__french/gazetteer.md: OpenStreetMap node 3734462685 (place=locality 'La Caillette'), the lieu-dit standing for the wood the transcript names"
+    }
+  ]
+}

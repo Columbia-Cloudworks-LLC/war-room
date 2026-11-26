@@ -1,0 +1,102 @@
+{
+  "comment": "The Channel coasts, 1944. Long-settled country on both shores: OpenStreetMap's cities and towns are taken as standing, less any Wikidata dates later (the post-war new towns). Villages are left to what the briefings name: at this scale they would only crowd the sheet. In the transcript 'Caumont' is Caumont-l'Éventé (added by hand; the gazetteer match was Caumont-sur-Orne), 'the Vire' is the river (the match was Viré-en-Champagne) and 'Force' is a naval force (the match was the village of Forcé). Redditch, which Wikidata dates by its new-town designation of 1964, was a town long before and is put back by hand.",
+  "theaterId": "ENGLISH_CHANNEL",
+  "year": 1944,
+  "policy": "SETTLED",
+  "areas": [
+    "ENGLISH_CHANNEL"
+  ],
+  "settlements": [
+    "city",
+    "town"
+  ],
+  "far": {
+    "pad": 2,
+    "minPop": 20000
+  },
+  "notPlaces": [
+    "Caumont",
+    "Vire",
+    "Force"
+  ],
+  "add": [
+    {
+      "name": "Caumont",
+      "lat": 49.0908,
+      "lon": -0.806,
+      "kind": "VILLAGE",
+      "source": "OSM node 423927431 (place=village \"Caumont-l'Éventé\"). The Caumont of the transcript ('the St-Lô and Caumont area some twenty miles inland').",
+      "minZoom": 2
+    },
+    {
+      "name": "Isle of Wight",
+      "lat": 50.7,
+      "lon": -1.3,
+      "kind": "ISLAND",
+      "source": "Wikidata Q9679 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/Isle_of_Wight). Named in a transcript."
+    },
+    {
+      "name": "Redditch",
+      "lat": 52.3058,
+      "lon": -1.9417,
+      "kind": "TOWN",
+      "minZoom": 3,
+      "source": "OSM node 27458461 (place=town). Wikidata's inception (1964) is its designation as a new town; 'In the 1800s, it became a centre for the needle and fishing tackle industry' (https://en.wikipedia.org/wiki/Redditch)."
+    }
+  ],
+  "rename": {
+    "Vire Normandie": {
+      "name": "Vire",
+      "source": "https://en.wikipedia.org/wiki/Vire_Normandie (commune 'established on 1 January 2016' by merger of Vire and others); 'Vire' in Harrison, Cross-Channel Attack, ch. V, https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-5.html"
+    },
+    "Château-Gontier-sur-Mayenne": {
+      "name": "Château-Gontier",
+      "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau-Gontier-sur-Mayenne ('established on 1 January 2019 by merger of the former communes of Château-Gontier (the seat), Azé and Saint-Fort')"
+    },
+    "Antwerpen": {
+      "name": "Antwerp",
+      "source": "Pogue, The Supreme Command, ch. XVI, https://www.ibiblio.org/hyperwar/USA/USA-E-Supreme/USA-E-Supreme-16.html (the Allied form: 'the fall of Antwerp')"
+    },
+    "Gent": {
+      "name": "Ghent",
+      "source": "Pogue, The Supreme Command, ch. XVI, https://www.ibiblio.org/hyperwar/USA/USA-E-Supreme/USA-E-Supreme-16.html ('the area of Ghent')"
+    },
+    "Oostende": {
+      "name": "Ostend",
+      "source": "Pogue, The Supreme Command, ch. XVI, https://www.ibiblio.org/hyperwar/USA/USA-E-Supreme/USA-E-Supreme-16.html ('mounted at Ostend')"
+    },
+    "Knokke-Heist": {
+      "name": "Knocke",
+      "source": "Harrison, Cross-Channel Attack, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-E-XChannel/USA-E-XChannel-2.html ('between Cherbourg and Knocke (in the northwest corner of Belgium)'); Knokke-Heist is the merged municipality of today"
+    },
+    "Brugge": {
+      "name": "Bruges",
+      "source": "https://en.wikipedia.org/wiki/Bruges (the English name; last resort, no 1944 document quoted)"
+    }
+  },
+  "drop": [
+    {
+      "name": "Évry-Courcouronnes",
+      "why": "Later than 1944 as a town: the commune 'was established on 1 January 2019' (https://en.wikipedia.org/wiki/%C3%89vry-Courcouronnes) round 'the \"new town\" of Évry Ville Nouvelle, created in the 1960s' (https://en.wikipedia.org/wiki/%C3%89vry,_Essonne); in 1944 the village of Évry-Petit-Bourg."
+    },
+    {
+      "name": "Val-de-Reuil",
+      "why": "Later than 1944: 'Created as the new town of Le Vaudreuil in 1972' (https://en.wikipedia.org/wiki/Val-de-Reuil)."
+    },
+    {
+      "name": "Les Ulis",
+      "why": "Later than 1944: created 'as the 196th commune of the department on 17 February 1977' (https://en.wikipedia.org/wiki/Les_Ulis)."
+    },
+    {
+      "name": "Villeneuve-d'Ascq",
+      "why": "Later than 1944: 'created in 1970 by the amalgamation of the communes of Ascq, Annappes and Flers' (https://en.wikipedia.org/wiki/Villeneuve-d%27Ascq)."
+    },
+    {
+      "name": "Bradley Stoke",
+      "why": "Later than 1944: 'Planned in the late-1970s, building works began in 1987' (https://en.wikipedia.org/wiki/Bradley_Stoke)."
+    }
+  ],
+  "omitKinds": [
+    "PEAK"
+  ]
+}

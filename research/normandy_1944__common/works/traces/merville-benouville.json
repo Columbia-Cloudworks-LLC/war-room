@@ -1,0 +1,791 @@
+{
+ "sheet": {
+  "title": "IGN air photograph, BD ORTHO Historique, layer ORTHOIMAGERY.ORTHOPHOTOS.1950-1965, B\u00e9nouville, Ranville and the Orne (file ign-1947-benouville-ranville-orne.png, 0.98 m per pixel)",
+  "tracedFrom": "IGN BD ORTHO Historique, mission 1947_F 1411-1612_P_25000, acquired 9 to 28 August 1947, orthorectified (WMS GetMap cut, file ign-1947-benouville-ranville-orne.png)",
+  "whose": "AFTER",
+  "image": "research/normandy_1944__common/works/maps/ign-1947-benouville-ranville-orne.png",
+  "pageUrl": "https://cartes.gouv.fr/catalogue/dataset/IGNF_BD-ORTHO-HISTO",
+  "imageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+  "informationDated": "August 1947 (9 to 28 August for this mission); the 1944 ground is only inferred",
+  "fit": {
+   "points": 0,
+   "rmsMetres": null,
+   "worstMetres": null,
+   "holdoutRmsMetres": null,
+   "why": "georeferenced by construction: an exact EPSG:4326 rectangle (sidecar ign-1947-benouville-ranville-orne.bbox.json), pixel to lon/lat linear. The bbox is the IGN service's own; its absolute accuracy was not surveyed, but two bridges read off the sheet (canal bridge, Orne bridge) lie within about 12 m of the OpenStreetMap bridges."
+  },
+  "georeference": {
+   "lon": [
+    1.3427734374999998e-05,
+    0.0,
+    -0.29
+   ],
+   "lat": [
+    0.0,
+    -8.824567596189793e-06,
+    49.255
+   ]
+  },
+  "sheetPx": [
+   4096,
+   2833
+  ],
+  "pixelMetres": 0.974,
+  "note": "Traced only in the strip between the Caen canal bridge and the Orne bridge (x 1100 to 1800, y 1180 to 1700)."
+ },
+ "lines": [
+  {
+   "id": "merville_bv_canal_bridge_west_end",
+   "legend": "canal (Pegasus) bridge, west end (air photograph, no legend)",
+   "means": "the bridge deck where it meets the west bank of the Caen canal, as read off the August 1947 photograph (the bridges stood in 1944 in the same places; the structures seen in 1947 may differ from the 1944 ones)",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "POST",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": "bridge end",
+   "px": [
+    1141,
+    1417
+   ],
+   "position": {
+    "lat": 49.242496,
+    "lon": -0.274679
+   },
+   "note": "Read to about 3 px (3 m). Cross-check: OpenStreetMap places the canal bridge at 49.24238 N, 0.27422 W and the Orne bridge at 49.24030 N, 0.26678 W, within 12 m of this sheet's bridges' middles."
+  },
+  {
+   "id": "merville_bv_canal_bridge_east_end",
+   "legend": "canal (Pegasus) bridge, east end (air photograph, no legend)",
+   "means": "the bridge deck where it meets the east bank of the Caen canal, as read off the August 1947 photograph (the bridges stood in 1944 in the same places; the structures seen in 1947 may differ from the 1944 ones)",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "POST",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": "bridge end",
+   "px": [
+    1187,
+    1435
+   ],
+   "position": {
+    "lat": 49.242337,
+    "lon": -0.274061
+   },
+   "note": "Read to about 3 px (3 m). Cross-check: OpenStreetMap places the canal bridge at 49.24238 N, 0.27422 W and the Orne bridge at 49.24030 N, 0.26678 W, within 12 m of this sheet's bridges' middles."
+  },
+  {
+   "id": "merville_bv_orne_bridge_west_end",
+   "legend": "Orne (Ranville) bridge, west end (air photograph, no legend)",
+   "means": "the bridge deck where it meets the west bank of the Orne, as read off the August 1947 photograph (the bridges stood in 1944 in the same places; the structures seen in 1947 may differ from the 1944 ones)",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "POST",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": "bridge end",
+   "px": [
+    1696,
+    1650
+   ],
+   "position": {
+    "lat": 49.240439,
+    "lon": -0.267227
+   },
+   "note": "Read to about 3 px (3 m). Cross-check: OpenStreetMap places the canal bridge at 49.24238 N, 0.27422 W and the Orne bridge at 49.24030 N, 0.26678 W, within 12 m of this sheet's bridges' middles."
+  },
+  {
+   "id": "merville_bv_orne_bridge_east_end",
+   "legend": "Orne (Ranville) bridge, east end (air photograph, no legend)",
+   "means": "the bridge deck where it meets the east bank of the Orne, as read off the August 1947 photograph (the bridges stood in 1944 in the same places; the structures seen in 1947 may differ from the 1944 ones)",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "POST",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": "bridge end",
+   "px": [
+    1782,
+    1682
+   ],
+   "position": {
+    "lat": 49.240157,
+    "lon": -0.266072
+   },
+   "note": "Read to about 3 px (3 m). Cross-check: OpenStreetMap places the canal bridge at 49.24238 N, 0.27422 W and the Orne bridge at 49.24030 N, 0.26678 W, within 12 m of this sheet's bridges' middles."
+  },
+  {
+   "id": "merville_bv_pond_candidate",
+   "legend": "dark patch beside the road east of the canal bridge (air photograph, no legend)",
+   "means": "a dark, soft-edged patch about 36 m by 54 m on the south side of the road, 70 m east of the canal bridge, in wet-looking ground; it may be a pond, rushes or willow shade",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "INUNDATION",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1247,
+     1521
+    ],
+    [
+     1263,
+     1514
+    ],
+    [
+     1277,
+     1532
+    ],
+    [
+     1277,
+     1554
+    ],
+    [
+     1263,
+     1568
+    ],
+    [
+     1247,
+     1561
+    ],
+    [
+     1241,
+     1536
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.241578,
+     "lon": -0.273256
+    },
+    {
+     "lat": 49.24164,
+     "lon": -0.273041
+    },
+    {
+     "lat": 49.241481,
+     "lon": -0.272853
+    },
+    {
+     "lat": 49.241287,
+     "lon": -0.272853
+    },
+    {
+     "lat": 49.241163,
+     "lon": -0.273041
+    },
+    {
+     "lat": 49.241225,
+     "lon": -0.273256
+    },
+    {
+     "lat": 49.241445,
+     "lon": -0.273336
+    }
+   ],
+   "lengthM": 123,
+   "note": "UNCERTAIN: at 1 m per pixel a pond, a clump of dark vegetation and a shadow cannot be told apart, and the wet wooded strip east of the canal (x 1250 to 1340, y 1410 to 1590) is dark in the same way. Do not draw as open water without another source.",
+   "confidence": "UNCERTAIN"
+  },
+  {
+   "id": "merville_bv_hedge_1",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1362,
+     1309
+    ],
+    [
+     1376,
+     1308
+    ],
+    [
+     1448,
+     1348
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.243449,
+     "lon": -0.271711
+    },
+    {
+     "lat": 49.243457,
+     "lon": -0.271523
+    },
+    {
+     "lat": 49.243104,
+     "lon": -0.270557
+    }
+   ],
+   "lengthM": 94,
+   "note": "hedge, north edge of the northernmost small plot east of the canal bridge. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_2",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1365,
+     1346
+    ],
+    [
+     1429,
+     1380
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.243122,
+     "lon": -0.271671
+    },
+    {
+     "lat": 49.242822,
+     "lon": -0.270812
+    }
+   ],
+   "lengthM": 71,
+   "note": "hedge between the first and second small plots. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_3",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1352,
+     1390
+    ],
+    [
+     1408,
+     1418
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.242734,
+     "lon": -0.271846
+    },
+    {
+     "lat": 49.242487,
+     "lon": -0.271094
+    }
+   ],
+   "lengthM": 61,
+   "note": "hedge between the second and third small plots. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_4",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1370,
+     1305
+    ],
+    [
+     1350,
+     1387
+    ],
+    [
+     1349,
+     1398
+    ],
+    [
+     1353,
+     1411
+    ],
+    [
+     1345,
+     1450
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.243484,
+     "lon": -0.271604
+    },
+    {
+     "lat": 49.24276,
+     "lon": -0.271873
+    },
+    {
+     "lat": 49.242663,
+     "lon": -0.271886
+    },
+    {
+     "lat": 49.242549,
+     "lon": -0.271832
+    },
+    {
+     "lat": 49.242204,
+     "lon": -0.27194
+    }
+   ],
+   "lengthM": 146,
+   "note": "west edge of the three small plots (a hedge or fence line). Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_5",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1505,
+     1249
+    ],
+    [
+     1357,
+     1512
+    ],
+    [
+     1355,
+     1518
+    ],
+    [
+     1359,
+     1526
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.243978,
+     "lon": -0.269791
+    },
+    {
+     "lat": 49.241657,
+     "lon": -0.271779
+    },
+    {
+     "lat": 49.241604,
+     "lon": -0.271805
+    },
+    {
+     "lat": 49.241534,
+     "lon": -0.271752
+    }
+   ],
+   "lengthM": 311,
+   "note": "long straight ditch or fence line running north-east from the road about 180 m east of the canal bridge (a dark and pale double line, not a tree hedge). Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_6",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1599,
+     1318
+    ],
+    [
+     1675,
+     1359
+    ],
+    [
+     1684,
+     1356
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.243369,
+     "lon": -0.268529
+    },
+    {
+     "lat": 49.243007,
+     "lon": -0.267509
+    },
+    {
+     "lat": 49.243034,
+     "lon": -0.267388
+    }
+   ],
+   "lengthM": 94,
+   "note": "hedge in the fields between the ditch and the Orne tree line. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_7",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1786,
+     1190
+    ],
+    [
+     1763,
+     1231
+    ],
+    [
+     1752,
+     1239
+    ],
+    [
+     1717,
+     1308
+    ],
+    [
+     1644,
+     1433
+    ],
+    [
+     1609,
+     1506
+    ],
+    [
+     1595,
+     1546
+    ],
+    [
+     1579,
+     1564
+    ],
+    [
+     1581,
+     1572
+    ],
+    [
+     1576,
+     1582
+    ],
+    [
+     1567,
+     1597
+    ],
+    [
+     1558,
+     1599
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.244499,
+     "lon": -0.266018
+    },
+    {
+     "lat": 49.244137,
+     "lon": -0.266327
+    },
+    {
+     "lat": 49.244066,
+     "lon": -0.266475
+    },
+    {
+     "lat": 49.243457,
+     "lon": -0.266945
+    },
+    {
+     "lat": 49.242354,
+     "lon": -0.267925
+    },
+    {
+     "lat": 49.24171,
+     "lon": -0.268395
+    },
+    {
+     "lat": 49.241357,
+     "lon": -0.268583
+    },
+    {
+     "lat": 49.241198,
+     "lon": -0.268798
+    },
+    {
+     "lat": 49.241128,
+     "lon": -0.268771
+    },
+    {
+     "lat": 49.24104,
+     "lon": -0.268838
+    },
+    {
+     "lat": 49.240907,
+     "lon": -0.268959
+    },
+    {
+     "lat": 49.24089,
+     "lon": -0.26908
+    }
+   ],
+   "lengthM": 467,
+   "note": "the long tree hedge between the fields and the Orne, running down to the road about 130 m west of the Orne bridge. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_8",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1524,
+     1447
+    ],
+    [
+     1601,
+     1490
+    ],
+    [
+     1610,
+     1499
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.242231,
+     "lon": -0.269536
+    },
+    {
+     "lat": 49.241851,
+     "lon": -0.268502
+    },
+    {
+     "lat": 49.241772,
+     "lon": -0.268381
+    }
+   ],
+   "lengthM": 99,
+   "note": "hedge across the large field, east of the ditch. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_9",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1600,
+     1319
+    ],
+    [
+     1526,
+     1448
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.24336,
+     "lon": -0.268516
+    },
+    {
+     "lat": 49.242222,
+     "lon": -0.269509
+    }
+   ],
+   "lengthM": 146,
+   "note": "thin fence or field line (faint, not a tree hedge) from hedge bv8 north-east. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_10a",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1329,
+     1566
+    ],
+    [
+     1418,
+     1597
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.241181,
+     "lon": -0.272155
+    },
+    {
+     "lat": 49.240907,
+     "lon": -0.270959
+    }
+   ],
+   "lengthM": 92,
+   "note": "hedge south of the road, 150 m east of the canal bridge (north edge of a plot). Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_10b",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1327,
+     1568
+    ],
+    [
+     1322,
+     1639
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.241163,
+     "lon": -0.272181
+    },
+    {
+     "lat": 49.240537,
+     "lon": -0.272249
+    }
+   ],
+   "lengthM": 70,
+   "note": "hedge on the west side of that plot. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_10c",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1322,
+     1640
+    ],
+    [
+     1388,
+     1660
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.240528,
+     "lon": -0.272249
+    },
+    {
+     "lat": 49.240351,
+     "lon": -0.271362
+    }
+   ],
+   "lengthM": 67,
+   "note": "hedge on the south side of that plot. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  },
+  {
+   "id": "merville_bv_hedge_10d",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge, fence or ditch line between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1449,
+     1573
+    ],
+    [
+     1427,
+     1607
+    ],
+    [
+     1404,
+     1626
+    ],
+    [
+     1385,
+     1684
+    ],
+    [
+     1379,
+     1688
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.241119,
+     "lon": -0.270543
+    },
+    {
+     "lat": 49.240819,
+     "lon": -0.270839
+    },
+    {
+     "lat": 49.240651,
+     "lon": -0.271147
+    },
+    {
+     "lat": 49.240139,
+     "lon": -0.271403
+    },
+    {
+     "lat": 49.240104,
+     "lon": -0.271483
+    }
+   ],
+   "lengthM": 136,
+   "note": "tree hedge south of the road running south-west. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); 3 to 6 px (3 to 6 m) of error where clear."
+  }
+ ],
+ "shores": [],
+ "fieldsNote": "Glider landing fields: the glider pilots' report (scout u2-british-airborne) names 'field X' at the canal bridge (triangular; No. 91 landed at its apex, No. 93 hit a bank in it) and 'field Y' at the river bridge (Nos. 95 and 96); No. 94 landed on a bridge over the Dives. This sheet cannot say which parcel was which (1947, no markings): the hedges traced are the net of fields between the bridges. By shape, the wedge east of the canal bridge between the road and the lane along the canal (apex at the bridge's east end) is the only triangular parcel at the bridge; in 1947 it is dark wooded wet ground, not a field. Field Y is probably the large field between hedge bv7 and the Orne embankment north of the road, but that is a guess from position alone."
+}

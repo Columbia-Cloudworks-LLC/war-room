@@ -1,0 +1,2535 @@
+{
+ "briefingId": "waterloo_1815__anglo_allied",
+ "places": {
+  "cross": {
+   "lat": 50.680407,
+   "lon": 4.411975,
+   "label": "The crossroads",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (crossroads south of Mont-Saint-Jean, OSM node 243699666)"
+  },
+  "lhs": {
+   "lat": 50.678016,
+   "lon": 4.411623,
+   "label": "La Haye Sainte",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (La Haye Sainte farm, OSM way 105616615)"
+  },
+  "hgm": {
+   "lat": 50.670778,
+   "lon": 4.394438,
+   "label": "Hougoumont",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Hougoumont farm, OSM way 364357193)"
+  },
+  "lba": {
+   "lat": 50.668325,
+   "lon": 4.413453,
+   "label": "La Belle Alliance",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap node/9176230847, the memorial at the inn)"
+  },
+  "vb_w": {
+   "lat": 50.675126,
+   "lon": 4.396365,
+   "label": "Ohain road, above Hougoumont",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/23298935, Chemin des Vertes Bornes, west end)"
+  },
+  "vb_m": {
+   "lat": 50.676877,
+   "lon": 4.400387,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/23298935, Chemin des Vertes Bornes)"
+  },
+  "vb_l": {
+   "lat": 50.679172,
+   "lon": 4.404357,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/23298935, Chemin des Vertes Bornes, east end)"
+  },
+  "vb_e": {
+   "lat": 50.67963,
+   "lon": 4.405373,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/844062060, Chemin des Vertes Bornes)"
+  },
+  "rl_m": {
+   "lat": 50.679767,
+   "lon": 4.407336,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/823146416, Route du Lion)"
+  },
+  "rl_e": {
+   "lat": 50.680235,
+   "lon": 4.411146,
+   "label": "Ohain road, west of the crossroads",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/844062061, Route du Lion)"
+  },
+  "rc_w": {
+   "lat": 50.680564,
+   "lon": 4.412679,
+   "label": "Ohain road, east of the crossroads",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/35428814, Rue de la Croix)"
+  },
+  "rc_m": {
+   "lat": 50.680797,
+   "lon": 4.41601,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/35428814, Rue de la Croix)"
+  },
+  "rc_e": {
+   "lat": 50.681363,
+   "lon": 4.420486,
+   "label": "Ohain road",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap way/35428814, Rue de la Croix, east end)"
+  },
+  "marache": {
+   "lat": 50.680541,
+   "lon": 4.443868,
+   "label": "La Marache",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap node/5469440236)"
+  },
+  "plan": {
+   "lat": 50.660768,
+   "lon": 4.430009,
+   "label": "Plancenoit",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Plancenoit church, OSM way 305817699)"
+  },
+  "caillou": {
+   "lat": 50.646087,
+   "lon": 4.420736,
+   "label": "Le Caillou",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Le Caillou farm, OSM way 72208608)"
+  },
+  "stlam": {
+   "lat": 50.692469,
+   "lon": 4.500052,
+   "label": "Chapelle-Saint-Lambert",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Chapelle-Saint-Lambert church, OSM way 249157199)"
+  },
+  "lasne": {
+   "lat": 50.686004,
+   "lon": 4.484416,
+   "label": "Lasne",
+   "from": "npm run -s gaz -- find BELGIAN_BRABANT (OpenStreetMap node/252664073)"
+  },
+  "ohain": {
+   "lat": 50.694502,
+   "lon": 4.469593,
+   "label": "Ohain",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Ohain church, OSM way 118075224)"
+  },
+  "wavre": {
+   "lat": 50.717109,
+   "lon": 4.611105,
+   "label": "Wavre",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Wavre church, OSM way 615224756)"
+  },
+  "genappe": {
+   "lat": 50.610873,
+   "lon": 4.451073,
+   "label": "Genappe",
+   "from": "the Genappe claim coordinates (scouts/3-positions.json, Nominatim)"
+  },
+  "msj": {
+   "lat": 50.686131,
+   "lon": 4.409776,
+   "label": "Mont-Saint-Jean farm",
+   "from": "research/waterloo_1815__anglo_allied/gazetteer.md (Mont-Saint-Jean farm, OSM way 425517597)"
+  },
+  "bois": {
+   "lat": 50.677764,
+   "lon": 4.466747,
+   "label": "Wood of Paris",
+   "from": "derived: 1890 m north and 2590 m east of Plancenoit (3,500 yards from Plancenoit towards Lasne, claim rp_bulow_debouch); formation and track are approximate"
+  },
+  "hgm_wood": {
+   "lat": 50.66871,
+   "lon": 4.394438,
+   "label": "Wood of Hougoumont",
+   "from": "derived: 230 m south and 0 m east of Hougoumont (the wood south of the buildings, claim rp_hgm_plan); formation and track are approximate"
+  },
+  "hgm_wall": {
+   "lat": 50.670149,
+   "lon": 4.39458,
+   "label": "Before the garden wall",
+   "from": "derived: 70 m south and 10 m east of Hougoumont (the wood ended thirty paces from the buildings, claim rp_hgm_plan); formation and track are approximate"
+  },
+  "hgm_gate": {
+   "lat": 50.671093,
+   "lon": 4.394438,
+   "label": "North gate",
+   "from": "derived: 35 m north and 0 m east of Hougoumont (the gates on the side facing the Allied position, claim rp_hgm_plan); formation and track are approximate"
+  },
+  "w1": {
+   "lat": 50.670418,
+   "lon": 4.39231,
+   "label": "Wood, corner",
+   "from": "derived: 40 m south and 150 m west of Hougoumont (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "w2": {
+   "lat": 50.670418,
+   "lon": 4.396849,
+   "label": "Wood, corner",
+   "from": "derived: 40 m south and 170 m east of Hougoumont (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "w3": {
+   "lat": 50.6679,
+   "lon": 4.396849,
+   "label": "Wood, corner",
+   "from": "derived: 320 m south and 170 m east of Hougoumont (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "w4": {
+   "lat": 50.6679,
+   "lon": 4.39231,
+   "label": "Wood, corner",
+   "from": "derived: 320 m south and 150 m west of Hougoumont (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "g1": {
+   "lat": 50.671405,
+   "lon": 4.394893,
+   "label": "Garden, corner",
+   "from": "derived: 40 m north and 70 m west of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "g2": {
+   "lat": 50.671405,
+   "lon": 4.396879,
+   "label": "Garden, corner",
+   "from": "derived: 40 m north and 70 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "g3": {
+   "lat": 50.670685,
+   "lon": 4.396879,
+   "label": "Garden, corner",
+   "from": "derived: 40 m south and 70 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "g4": {
+   "lat": 50.670685,
+   "lon": 4.394893,
+   "label": "Garden, corner",
+   "from": "derived: 40 m south and 70 m west of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "o1": {
+   "lat": 50.671585,
+   "lon": 4.397021,
+   "label": "Great orchard, corner",
+   "from": "derived: 60 m north and 80 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "o2": {
+   "lat": 50.671585,
+   "lon": 4.399574,
+   "label": "Great orchard, corner",
+   "from": "derived: 60 m north and 260 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "o3": {
+   "lat": 50.670595,
+   "lon": 4.399574,
+   "label": "Great orchard, corner",
+   "from": "derived: 50 m south and 260 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "o4": {
+   "lat": 50.670595,
+   "lon": 4.397021,
+   "label": "Great orchard, corner",
+   "from": "derived: 50 m south and 80 m east of Hougoumont garden (claim rp_hgm_plan); formation and track are approximate"
+  },
+  "lo1": {
+   "lat": 50.677656,
+   "lon": 4.411056,
+   "label": "Orchard, corner",
+   "from": "derived: 40 m south and 40 m west of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lo2": {
+   "lat": 50.677656,
+   "lon": 4.411978,
+   "label": "Orchard, corner",
+   "from": "derived: 40 m south and 25 m east of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lo3": {
+   "lat": 50.676487,
+   "lon": 4.411978,
+   "label": "Orchard, corner",
+   "from": "derived: 170 m south and 25 m east of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lo4": {
+   "lat": 50.676487,
+   "lon": 4.411056,
+   "label": "Orchard, corner",
+   "from": "derived: 170 m south and 40 m west of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lg1": {
+   "lat": 50.678331,
+   "lon": 4.411127,
+   "label": "Kitchen garden, corner",
+   "from": "derived: 35 m north and 35 m west of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lg2": {
+   "lat": 50.678331,
+   "lon": 4.411907,
+   "label": "Kitchen garden, corner",
+   "from": "derived: 35 m north and 20 m east of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lg3": {
+   "lat": 50.678735,
+   "lon": 4.411907,
+   "label": "Kitchen garden, corner",
+   "from": "derived: 80 m north and 20 m east of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lg4": {
+   "lat": 50.678735,
+   "lon": 4.411127,
+   "label": "Kitchen garden, corner",
+   "from": "derived: 80 m north and 35 m west of La Haye Sainte (claim rp_lhs_plan); formation and track are approximate"
+  },
+  "sandpit": {
+   "lat": 50.678645,
+   "lon": 4.412616,
+   "label": "Sand-pit",
+   "from": "derived: 70 m north and 70 m east of La Haye Sainte (across the road from the farm, claim rp_lhs_plan); formation and track are approximate"
+  },
+  "lhs_s": {
+   "lat": 50.677342,
+   "lon": 4.411623,
+   "label": "Before La Haye Sainte",
+   "from": "derived: 75 m south and 0 m east of La Haye Sainte (the orchard side of the farm, claim rp_lhs_plan); formation and track are approximate"
+  },
+  "behind": {
+   "lat": 50.683105,
+   "lon": 4.411833,
+   "label": "Behind the crossroads",
+   "from": "derived: 300 m north and 10 m west of The crossroads (the heavy cavalry in rear near the Charleroi road); formation and track are approximate"
+  },
+  "bat_w": {
+   "lat": 50.675461,
+   "lon": 4.414103,
+   "label": "The great battery, left",
+   "from": "derived: 550 m south and 150 m east of The crossroads (about 600 yards from the Allied position, east of the road, claim rp_battery); formation and track are approximate"
+  },
+  "bat_e": {
+   "lat": 50.676327,
+   "lon": 4.424458,
+   "label": "The great battery, right",
+   "from": "derived: 560 m south and 280 m east of Ohain road (about 600 yards from the Allied position, claim rp_battery); formation and track are approximate"
+  },
+  "bat": {
+   "lat": 50.675506,
+   "lon": 4.419351,
+   "label": "The great battery",
+   "from": "derived: 545 m south and 520 m east of The crossroads (claim rp_battery); formation and track are approximate"
+  },
+  "de0": {
+   "lat": 50.671293,
+   "lon": 4.424091,
+   "label": "D'Erlon's corps",
+   "from": "derived: 330 m north and 750 m east of La Belle Alliance (the right of the French first line, its left on the road at La Belle Alliance); formation and track are approximate"
+  },
+  "de0_w": {
+   "lat": 50.669404,
+   "lon": 4.416574,
+   "label": "D'Erlon's line, left",
+   "from": "derived: 120 m north and 220 m east of La Belle Alliance (left resting on the road near La Belle Alliance); formation and track are approximate"
+  },
+  "de0_e": {
+   "lat": 50.673181,
+   "lon": 4.431609,
+   "label": "D'Erlon's line, right",
+   "from": "derived: 540 m north and 1280 m east of La Belle Alliance (towards the ground opposite Papelotte); formation and track are approximate"
+  },
+  "de1": {
+   "lat": 50.677439,
+   "lon": 4.418784,
+   "label": "D'Erlon's columns in the valley",
+   "from": "derived: 330 m south and 480 m east of The crossroads (between the great battery and the ridge); formation and track are approximate"
+  },
+  "de1_w": {
+   "lat": 50.67717,
+   "lon": 4.414386,
+   "label": "Columns, left",
+   "from": "derived: 360 m south and 170 m east of The crossroads (in the valley); formation and track are approximate"
+  },
+  "de1_e": {
+   "lat": 50.678395,
+   "lon": 4.422188,
+   "label": "Columns, right",
+   "from": "derived: 330 m south and 120 m east of Ohain road (in the valley); formation and track are approximate"
+  },
+  "de2": {
+   "lat": 50.680302,
+   "lon": 4.41601,
+   "label": "D'Erlon's columns at the hedge",
+   "from": "derived: 55 m south and 0 m east of Ohain road (a few tens of metres short of the Ohain road, claim rp_bylandt); formation and track are approximate"
+  },
+  "de2_w": {
+   "lat": 50.680069,
+   "lon": 4.413246,
+   "label": "Columns, left",
+   "from": "derived: 55 m south and 40 m east of Ohain road, east of the crossroads (short of the Ohain road); formation and track are approximate"
+  },
+  "de2_e": {
+   "lat": 50.680868,
+   "lon": 4.420486,
+   "label": "Columns, right",
+   "from": "derived: 55 m south and 0 m east of Ohain road (short of the Ohain road); formation and track are approximate"
+  },
+  "pic": {
+   "lat": 50.680887,
+   "lon": 4.41601,
+   "label": "Picton's division",
+   "from": "derived: 10 m north and 0 m east of Ohain road (on the Ohain road east of the crossroads); formation and track are approximate"
+  },
+  "hv1": {
+   "lat": 50.680572,
+   "lon": 4.416861,
+   "label": "The heavy cavalry at the hedge",
+   "from": "derived: 25 m south and 60 m east of Ohain road (the charge into the columns, claim rp_heavy_charge); formation and track are approximate"
+  },
+  "hv2": {
+   "lat": 50.675911,
+   "lon": 4.4185,
+   "label": "The heavy cavalry among the guns",
+   "from": "derived: 45 m north and 60 m west of The great battery (the charge carried into the great battery, claim rp_heavy_ruin); formation and track are approximate"
+  },
+  "mil0": {
+   "lat": 50.665447,
+   "lon": 4.41941,
+   "label": "Milhaud's cuirassiers",
+   "from": "derived: 320 m south and 420 m east of La Belle Alliance (in reserve behind the first line, east of the road); formation and track are approximate"
+  },
+  "mil1": {
+   "lat": 50.676046,
+   "lon": 4.419067,
+   "label": "French cavalry at the battery",
+   "from": "derived: 60 m north and 20 m west of The great battery (the counter-charge, claim rp_heavy_ruin); formation and track are approximate"
+  },
+  "mil_v": {
+   "lat": 50.674239,
+   "lon": 4.407935,
+   "label": "French cavalry in the valley",
+   "from": "derived: 420 m south and 260 m west of La Haye Sainte (west of the road, between La Haye Sainte and Hougoumont, claim rp_cav_first); formation and track are approximate"
+  },
+  "mil_r": {
+   "lat": 50.679407,
+   "lon": 4.408187,
+   "label": "French cavalry before the squares",
+   "from": "derived: 40 m south and 60 m east of Ohain road (short of the Allied line between the Lion and the crossroads, claim rp_squares); formation and track are approximate"
+  },
+  "kel0": {
+   "lat": 50.665357,
+   "lon": 4.407496,
+   "label": "Kellermann's cuirassiers",
+   "from": "derived: 330 m south and 420 m west of La Belle Alliance (in reserve behind the first line, west of the road); formation and track are approximate"
+  },
+  "kel_v": {
+   "lat": 50.67334,
+   "lon": 4.40368,
+   "label": "Kellermann's cavalry in the valley",
+   "from": "derived: 520 m south and 560 m west of La Haye Sainte (between La Haye Sainte and Hougoumont, claim rp_cav_second); formation and track are approximate"
+  },
+  "kel_r": {
+   "lat": 50.677596,
+   "lon": 4.401735,
+   "label": "Kellermann's cavalry before the squares",
+   "from": "derived: 80 m north and 95 m east of Ohain road (short of the Allied line, claim rp_cav_second); formation and track are approximate"
+  },
+  "rei0": {
+   "lat": 50.665742,
+   "lon": 4.395289,
+   "label": "Reille's corps",
+   "from": "derived: 560 m south and 60 m east of Hougoumont (the French left, facing Hougoumont); formation and track are approximate"
+  },
+  "rei0_w": {
+   "lat": 50.665382,
+   "lon": 4.39075,
+   "label": "Reille's line, left",
+   "from": "derived: 600 m south and 260 m west of Hougoumont (the French left); formation and track are approximate"
+  },
+  "rei0_e": {
+   "lat": 50.666551,
+   "lon": 4.401814,
+   "label": "Reille's line, right",
+   "from": "derived: 470 m south and 520 m east of Hougoumont (towards the Charleroi road); formation and track are approximate"
+  },
+  "alt": {
+   "lat": 50.679992,
+   "lon": 4.408187,
+   "label": "Alten's division",
+   "from": "derived: 25 m north and 60 m east of Ohain road (on the Ohain road between the Lion and the crossroads); formation and track are approximate"
+  },
+  "mai": {
+   "lat": 50.677911,
+   "lon": 4.402373,
+   "label": "Maitland's Guards",
+   "from": "derived: 115 m north and 140 m east of Ohain road (on the Ohain road west of where the Lion now stands); formation and track are approximate"
+  },
+  "adam0": {
+   "lat": 50.679802,
+   "lon": 4.395514,
+   "label": "Adam's brigade",
+   "from": "derived: 520 m north and 60 m west of Ohain road, above Hougoumont (in reserve behind the right of the line); formation and track are approximate"
+  },
+  "adam1": {
+   "lat": 50.676655,
+   "lon": 4.397216,
+   "label": "Adam's brigade",
+   "from": "derived: 170 m north and 60 m east of Ohain road, above Hougoumont (on the right of the Guards, towards Hougoumont); formation and track are approximate"
+  },
+  "adam2": {
+   "lat": 50.677012,
+   "lon": 4.400883,
+   "label": "Adam's brigade on the Guard's flank",
+   "from": "derived: 15 m north and 35 m east of Ohain road (the flank attack, claim rp_maitland); formation and track are approximate"
+  },
+  "gd0": {
+   "lat": 50.657174,
+   "lon": 4.417141,
+   "label": "The Imperial Guard",
+   "from": "derived: 1240 m south and 260 m east of La Belle Alliance (in reserve on the Charleroi road between La Belle Alliance and Le Caillou); formation and track are approximate"
+  },
+  "gd1": {
+   "lat": 50.675048,
+   "lon": 4.408361,
+   "label": "The Guard in the valley",
+   "from": "derived: 330 m south and 230 m west of La Haye Sainte (below La Haye Sainte, west of the road); formation and track are approximate"
+  },
+  "gd2": {
+   "lat": 50.677327,
+   "lon": 4.402515,
+   "label": "The Guard near the crest",
+   "from": "derived: 50 m north and 150 m east of Ohain road (short of the Ohain road in front of Maitland, claim rp_maitland); formation and track are approximate"
+  },
+  "gd3": {
+   "lat": 50.669134,
+   "lon": 4.413169,
+   "label": "Squares of the Old Guard",
+   "from": "derived: 90 m north and 20 m west of La Belle Alliance (on the Charleroi road, claim rp_squares_guard); formation and track are approximate"
+  },
+  "lob0": {
+   "lat": 50.663289,
+   "lon": 4.41473,
+   "label": "Lobau's corps",
+   "from": "derived: 560 m south and 90 m east of La Belle Alliance (in reserve near the Charleroi road); formation and track are approximate"
+  },
+  "lob1": {
+   "lat": 50.669674,
+   "lon": 4.441113,
+   "label": "Lobau's corps",
+   "from": "derived: 150 m north and 1950 m east of La Belle Alliance (about half a league east of the Brussels road, claim rp_lobau); formation and track are approximate"
+  },
+  "lob1_n": {
+   "lat": 50.672821,
+   "lon": 4.441822,
+   "label": "Lobau's line, left",
+   "from": "derived: 500 m north and 2000 m east of La Belle Alliance (claim rp_lobau); formation and track are approximate"
+  },
+  "lob1_s": {
+   "lat": 50.666526,
+   "lon": 4.440403,
+   "label": "Lobau's line, right",
+   "from": "derived: 200 m south and 1900 m east of La Belle Alliance (claim rp_lobau); formation and track are approximate"
+  },
+  "lob2": {
+   "lat": 50.660948,
+   "lon": 4.429442,
+   "label": "The French in Plancenoit",
+   "from": "derived: 20 m north and 40 m west of Plancenoit (claim rp_plancenoit); formation and track are approximate"
+  },
+  "bul1": {
+   "lat": 50.675516,
+   "lon": 4.456109,
+   "label": "Bülow's corps",
+   "from": "derived: 250 m south and 750 m west of Wood of Paris (out of the wood of Paris, claim rp_bulow_debouch); formation and track are approximate"
+  },
+  "bul1_n": {
+   "lat": 50.679113,
+   "lon": 4.456534,
+   "label": "Bülow's line, right",
+   "from": "derived: 150 m north and 720 m west of Wood of Paris (towards Frischermont); formation and track are approximate"
+  },
+  "bul1_s": {
+   "lat": 50.671919,
+   "lon": 4.455683,
+   "label": "Bülow's line, left",
+   "from": "derived: 650 m south and 780 m west of Wood of Paris (towards the Lasne); formation and track are approximate"
+  },
+  "bul2": {
+   "lat": 50.669944,
+   "lon": 4.442248,
+   "label": "Bülow against Lobau",
+   "from": "derived: 30 m north and 80 m east of Lobau's corps (claim rp_lobau); formation and track are approximate"
+  },
+  "bul3": {
+   "lat": 50.660993,
+   "lon": 4.430505,
+   "label": "The Prussians at Plancenoit",
+   "from": "derived: 25 m north and 35 m east of Plancenoit (claim rp_plancenoit); formation and track are approximate"
+  },
+  "bul_back": {
+   "lat": 50.663016,
+   "lon": 4.438803,
+   "label": "The Prussians driven out",
+   "from": "derived: 250 m north and 620 m east of Plancenoit (claim rp_plancenoit); formation and track are approximate"
+  },
+  "zie1": {
+   "lat": 50.680329,
+   "lon": 4.436547,
+   "label": "Zieten's corps",
+   "from": "derived: 20 m north and 170 m east of Papelotte (on the left of the Allied line by Papelotte, claim rp_advance); formation and track are approximate"
+  },
+  "zie2": {
+   "lat": 50.67426,
+   "lon": 4.433737,
+   "label": "Zieten's Prussians breaking in",
+   "from": "derived: 120 m north and 150 m east of D'Erlon's line, right (claim rp_advance); formation and track are approximate"
+  },
+  "adv_mai": {
+   "lat": 50.67298,
+   "lon": 4.404247,
+   "label": "The advance",
+   "from": "derived: 560 m south and 520 m west of La Haye Sainte (the whole line going forward, claim rp_advance); formation and track are approximate"
+  },
+  "adv_alt": {
+   "lat": 50.674149,
+   "lon": 4.409779,
+   "label": "The advance",
+   "from": "derived: 430 m south and 130 m west of La Haye Sainte (claim rp_advance); formation and track are approximate"
+  },
+  "adv_pic": {
+   "lat": 50.674966,
+   "lon": 4.417223,
+   "label": "The advance",
+   "from": "derived: 60 m south and 150 m west of The great battery (claim rp_advance); formation and track are approximate"
+  },
+  "adv_adam": {
+   "lat": 50.671318,
+   "lon": 4.403232,
+   "label": "The advance",
+   "from": "derived: 60 m north and 620 m east of Hougoumont (claim rp_advance); formation and track are approximate"
+  },
+  "meet_w": {
+   "lat": 50.668954,
+   "lon": 4.412176,
+   "label": "Wellington's army halted",
+   "from": "derived: 70 m north and 90 m west of La Belle Alliance (claim rp_meeting); formation and track are approximate"
+  },
+  "meet_p": {
+   "lat": 50.667965,
+   "lon": 4.415723,
+   "label": "The Prussians on the Charleroi road",
+   "from": "derived: 40 m south and 160 m east of La Belle Alliance (claim rp_meeting); formation and track are approximate"
+  },
+  "f_wide": {
+   "lat": 50.674562,
+   "lon": 4.412117,
+   "label": "The field",
+   "from": "derived: 650 m south and 10 m east of The crossroads (between the two armies); formation and track are approximate"
+  },
+  "f_east": {
+   "lat": 50.693896,
+   "lon": 4.511266,
+   "label": "Between the field and Wavre",
+   "from": "derived: 1500 m north and 7000 m east of The crossroads (camera only); formation and track are approximate"
+  },
+  "f_d2": {
+   "lat": 50.677529,
+   "lon": 4.417932,
+   "label": "The left centre",
+   "from": "derived: 320 m south and 420 m east of The crossroads (camera only); formation and track are approximate"
+  },
+  "f_lam": {
+   "lat": 50.683105,
+   "lon": 4.458784,
+   "label": "Towards Saint-Lambert",
+   "from": "derived: 300 m north and 3300 m east of The crossroads (camera only); formation and track are approximate"
+  },
+  "f_cav": {
+   "lat": 50.676307,
+   "lon": 4.406375,
+   "label": "Between Hougoumont and La Haye Sainte",
+   "from": "derived: 190 m south and 370 m west of La Haye Sainte (camera only); formation and track are approximate"
+  },
+  "f_pl": {
+   "lat": 50.669311,
+   "lon": 4.448449,
+   "label": "The French right",
+   "from": "derived: 950 m north and 1300 m east of Plancenoit (camera only); formation and track are approximate"
+  },
+  "f_zie": {
+   "lat": 50.686444,
+   "lon": 4.452576,
+   "label": "The Allied left",
+   "from": "derived: 700 m north and 1300 m east of Papelotte (camera only); formation and track are approximate"
+  },
+  "f_gd": {
+   "lat": 50.676337,
+   "lon": 4.403649,
+   "label": "The right centre",
+   "from": "derived: 60 m south and 230 m east of Ohain road (camera only); formation and track are approximate"
+  },
+  "f_rout": {
+   "lat": 50.671472,
+   "lon": 4.416999,
+   "label": "The field at dusk",
+   "from": "derived: 350 m north and 250 m east of La Belle Alliance (camera only); formation and track are approximate"
+  }
+ },
+ "replay": {
+  "title": "The eighteenth of June",
+  "otherwise": {
+   "text": "History records a different order. In the small hours of 18 June 1815 Wellington resolved to stand and fight in the position at Mont-Saint-Jean. He had told the Prussians he would accept battle there if even one corps came to his help, and Blücher's answer promised him Bülow's corps at daybreak, with more to follow.",
+   "claims": [
+    "c003",
+    "c005",
+    "c001",
+    "c117"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "hougoumont",
+    "label": "Hougoumont garrison",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@hgm",
+    "featureId": "site_hougoumont",
+    "claims": [
+     "c057",
+     "rp_hgm_held"
+    ]
+   },
+   {
+    "forceId": "maitland",
+    "label": "Maitland's Guards",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 2000,
+    "position": "@mai",
+    "front": [
+     "@vb_m",
+     "@vb_l"
+    ],
+    "claims": [
+     "rp_maitland"
+    ]
+   },
+   {
+    "forceId": "alten",
+    "label": "Alten's division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@alt",
+    "front": [
+     "@vb_e",
+     "@rl_e"
+    ],
+    "featureId": "fr_line",
+    "claims": [
+     "c055",
+     "rp_squares"
+    ]
+   },
+   {
+    "forceId": "adam",
+    "label": "Adam's brigade",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@adam0",
+    "claims": [
+     "rp_maitland"
+    ]
+   },
+   {
+    "forceId": "picton",
+    "label": "Picton's division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@pic",
+    "front": [
+     "@rc_w",
+     "@rc_e"
+    ],
+    "claims": [
+     "rp_picton",
+     "c055"
+    ]
+   },
+   {
+    "forceId": "heavies",
+    "label": "Household and Union brigades",
+    "allegiance": "FRIENDLY",
+    "kind": "CAVALRY",
+    "position": "@behind",
+    "claims": [
+     "rp_heavy_charge"
+    ]
+   },
+   {
+    "forceId": "baring",
+    "label": "Baring's battalion",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 400,
+    "position": "@lhs",
+    "featureId": "site_lhs",
+    "claims": [
+     "c058",
+     "rp_lhs_fall"
+    ]
+   },
+   {
+    "forceId": "bulow",
+    "label": "Bülow's corps",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 30000,
+    "featureId": "fr_prussians",
+    "claims": [
+     "rp_lobau",
+     "c094"
+    ]
+   },
+   {
+    "forceId": "zieten",
+    "label": "Zieten's corps",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "claims": [
+     "rp_zieten",
+     "c098"
+    ]
+   },
+   {
+    "forceId": "reille",
+    "label": "Reille's corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 12000,
+    "position": "@rei0",
+    "front": [
+     "@rei0_w",
+     "@rei0_e"
+    ],
+    "claims": [
+     "c041",
+     "rp_reille_strength"
+    ]
+   },
+   {
+    "forceId": "battery",
+    "label": "The great battery",
+    "allegiance": "ENEMY",
+    "kind": "ARTILLERY",
+    "strength": 80,
+    "counted": "guns",
+    "position": "@bat",
+    "front": [
+     "@bat_w",
+     "@bat_e"
+    ],
+    "claims": [
+     "rp_battery"
+    ]
+   },
+   {
+    "forceId": "derlon",
+    "label": "D'Erlon's corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 16885,
+    "position": "@de0",
+    "front": [
+     "@de0_w",
+     "@de0_e"
+    ],
+    "claims": [
+     "c039",
+     "rp_derlon_strength"
+    ]
+   },
+   {
+    "forceId": "milhaud",
+    "label": "Milhaud's cuirassiers",
+    "allegiance": "ENEMY",
+    "kind": "CAVALRY",
+    "strength": 5000,
+    "position": "@mil0",
+    "claims": [
+     "c043",
+     "rp_cav_first"
+    ]
+   },
+   {
+    "forceId": "kellermann",
+    "label": "Kellermann and Guyot",
+    "allegiance": "ENEMY",
+    "kind": "CAVALRY",
+    "position": "@kel0",
+    "claims": [
+     "c043",
+     "rp_cav_second"
+    ]
+   },
+   {
+    "forceId": "lobau",
+    "label": "Lobau's corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 10000,
+    "position": "@lob0",
+    "claims": [
+     "c043",
+     "rp_lobau"
+    ]
+   },
+   {
+    "forceId": "guard",
+    "label": "The Imperial Guard",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@gd0",
+    "claims": [
+     "c043",
+     "rp_guard_attack"
+    ]
+   }
+  ],
+  "ground": {
+   "note": "A reconstruction. The Ohain road is drawn along today's lanes on the crest. Hougoumont's wood, garden and great orchard are laid out after Shaw Kennedy's plan and account, round the buildings and garden that stand today; La Haye Sainte's orchard, kitchen garden and the sand-pit are placed as Ropes, Houssaye, Shaw Kennedy and Siborne describe them. Sizes and outlines are approximate.",
+   "claims": [
+    "rp_hgm_plan",
+    "rp_lhs_plan",
+    "c055"
+   ],
+   "marks": [
+    {
+     "shape": "LINE",
+     "points": [
+      "@vb_w",
+      "@vb_m",
+      "@vb_l",
+      "@vb_e",
+      "@rl_m",
+      "@rl_e",
+      "@cross",
+      "@rc_w",
+      "@rc_m",
+      "@rc_e"
+     ],
+     "label": "Ohain road",
+     "allegiance": "FRIENDLY"
+    },
+    {
+     "shape": "AREA",
+     "points": [
+      "@w1",
+      "@w2",
+      "@w3",
+      "@w4"
+     ],
+     "label": "Wood"
+    },
+    {
+     "shape": "AREA",
+     "points": [
+      "@g1",
+      "@g2",
+      "@g3",
+      "@g4"
+     ],
+     "label": "Walled garden",
+     "allegiance": "FRIENDLY"
+    },
+    {
+     "shape": "AREA",
+     "points": [
+      "@o1",
+      "@o2",
+      "@o3",
+      "@o4"
+     ],
+     "label": "Great orchard"
+    },
+    {
+     "shape": "POINT",
+     "points": [
+      "@hgm_gate"
+     ],
+     "label": "North gate"
+    },
+    {
+     "shape": "AREA",
+     "points": [
+      "@lo1",
+      "@lo2",
+      "@lo3",
+      "@lo4"
+     ],
+     "label": "Orchard"
+    },
+    {
+     "shape": "AREA",
+     "points": [
+      "@lg1",
+      "@lg2",
+      "@lg3",
+      "@lg4"
+     ],
+     "label": "Kitchen garden"
+    },
+    {
+     "shape": "POINT",
+     "points": [
+      "@sandpit"
+     ],
+     "label": "Sand-pit"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "title": "Hougoumont",
+    "when": "18 June, morning to about 13:00",
+    "light": "DAY",
+    "frame": {
+     "center": "@hgm",
+     "spanKm": 1.5
+    },
+    "shots": [
+     {
+      "text": "Wellington stood. On the morning of 18 June his army held the ridge south of Mont-Saint-Jean, 67,661 men and 156 guns, and across the valley Napoleon drew up 71,947 men and 246 guns.",
+      "caveat": "The strengths are Ropes's. He notes that Charras gives Napoleon 72,447 men and 240 guns.",
+      "claims": [
+       "c107",
+       "c108",
+       "c055",
+       "c039"
+      ],
+      "frame": {
+       "center": "@f_wide",
+       "spanKm": 4.6
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@cross",
+        "text": "Wellington's line"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lba",
+        "text": "Napoleon's first line"
+       },
+       {
+        "kind": "HOLD",
+        "force": "alten"
+       },
+       {
+        "kind": "HOLD",
+        "force": "picton"
+       },
+       {
+        "kind": "HOLD",
+        "force": "maitland"
+       },
+       {
+        "kind": "HOLD",
+        "force": "derlon"
+       },
+       {
+        "kind": "HOLD",
+        "force": "reille"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Wellington's army",
+        "value": "67,661 men, 156 guns",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "Napoleon's army",
+        "value": "71,947 men, 246 guns",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "Twelve miles to the east, Bülow's corps left its bivouac at seven and marched for Saint-Lambert. A fire in Wavre, defiles and very poor roads held it back, and it reached Saint-Lambert only at noon.",
+      "caveat": "The hours and the causes of delay are Clausewitz's. The corps had bivouacked at Dion-le-Mont, east of Wavre, and Blücher's order sent it through Wavre towards Chapelle-Saint-Lambert.",
+      "claims": [
+       "c094",
+       "c095",
+       "c074",
+       "c075",
+       "c081"
+      ],
+      "frame": {
+       "center": "@f_east",
+       "spanKm": 13
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "bulow",
+        "to": "@stlam",
+        "from": "@wavre"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@wavre",
+        "text": "Wavre"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@stlam",
+        "text": "Saint-Lambert, noon"
+       }
+      ]
+     },
+     {
+      "text": "At 11:35 the first French gun fired. Jérôme's division of Reille's corps came on against Hougoumont, the post in front of Wellington's right.",
+      "caveat": "The minute is Houssaye's, from the watches of English officers; Shaw Kennedy, who was on the field, says half past eleven.",
+      "claims": [
+       "rp_open",
+       "c057"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "reille",
+        "target": "hougoumont",
+        "weapon": "ARTILLERY",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "reille",
+        "to": "@hgm_wood",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "hougoumont"
+       }
+      ]
+     },
+     {
+      "text": "The French fought through the wood and were stopped by the loopholed walls of the garden and the farm. A party forced the gate into the courtyard, and every man of it was shot down.",
+      "caveat": "Houssaye has a Lieutenant Legros break a panel of the door with an axe, and says not a man escaped. Shaw Kennedy has the Guards shut and barricade the gateway and the French force it, and says only that the intruders were shot down.",
+      "claims": [
+       "rp_hgm_wood",
+       "rp_hgm_gate"
+      ],
+      "frame": {
+       "center": "@hgm",
+       "spanKm": 0.9
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "reille",
+        "to": "@hgm_wall",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "hougoumont",
+        "target": "reille",
+        "weapon": "MUSKETRY",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@hgm_gate",
+        "text": "The gate forced",
+        "start": 0.5
+       },
+       {
+        "kind": "LOSS",
+        "force": "reille",
+        "severity": "LIGHT",
+        "start": 0.4,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "reille",
+        "to": "@hgm_wood",
+        "pace": "WITHDRAW",
+        "start": 0.75,
+        "end": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "D'Erlon's attack",
+    "when": "18 June, about 13:00 to 15:00",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_d2",
+     "spanKm": 2.3
+    },
+    "shots": [
+     {
+      "text": "By one o'clock eighty French guns stood in battery east of the Charleroi road. Before they opened, troops were seen far off on the heights of Saint-Lambert, and a captured Prussian hussar carried a letter from Bülow announcing his arrival there.",
+      "caveat": "Eighty guns is Houssaye's count; Shaw Kennedy says 74 and Ropes seventy-eight. The sighting and the hussar are as Chesney tells them. Napoleon answered by sending the light cavalry of Domon and Subervie to his right, with Lobau's corps to follow.",
+      "claims": [
+       "rp_battery",
+       "c091",
+       "c092",
+       "rp_lobau"
+      ],
+      "frame": {
+       "center": "@f_lam",
+       "spanKm": 8
+      },
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "battery"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@stlam",
+        "text": "Troops seen"
+       },
+       {
+        "kind": "MOVE",
+        "force": "lobau",
+        "to": "@lob1",
+        "front": [
+         "@lob1_n",
+         "@lob1_s"
+        ],
+        "start": 0.4,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "The great battery",
+        "value": "80 guns (Houssaye); 74 (Shaw Kennedy)",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "About half past one the great battery opened, and d'Erlon's corps came down into the valley in heavy columns. Napoleon was coming straight at the position, and the 18,000 men Wellington had left at Hal and Tubize were not on the field.",
+      "caveat": "Half past one is Houssaye's hour for the order and Chesney's for the onset. Ropes, after Charras, gives d'Erlon's four infantry divisions 16,885 men at the opening of the campaign. Chesney writes that no French detachment was made to turn Wellington's right.",
+      "claims": [
+       "rp_battery",
+       "c090",
+       "rp_bylandt",
+       "rp_derlon_strength",
+       "c126",
+       "c128"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "battery",
+        "target": "picton",
+        "weapon": "ARTILLERY",
+        "start": 0,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "derlon",
+        "to": "@de1",
+        "front": [
+         "@de1_w",
+         "@de1_e"
+        ],
+        "start": 0.35,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "picton",
+        "severity": "LIGHT",
+        "start": 0.3,
+        "end": 0.8
+       }
+      ],
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "staff_right",
+       "said": "If the enemy comes straight at this position instead, the troops at Hal will be absent",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "The French took the orchard and garden of La Haye Sainte, but Baring's Germans kept the buildings. East of the road the columns climbed to the hedge on the crest, and Bylandt's Netherlanders, posted in front of it, gave way.",
+      "caveat": "Shaw Kennedy's account. He says Bylandt's brigade retreated through the British line and took no further part.",
+      "claims": [
+       "rp_lhs_first",
+       "rp_bylandt",
+       "c058"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "derlon",
+        "to": "@de2",
+        "front": [
+         "@de2_w",
+         "@de2_e"
+        ],
+        "pace": "CHARGE"
+       },
+       {
+        "kind": "FIRE",
+        "force": "baring",
+        "target": "derlon",
+        "weapon": "RIFLES",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@rc_m",
+        "text": "Bylandt's brigade gives way",
+        "start": 0.5
+       },
+       {
+        "kind": "HOLD",
+        "force": "baring"
+       }
+      ]
+     },
+     {
+      "text": "Picton's division met them at the hedge with fire and the bayonet. Picton fell leading it.",
+      "caveat": "Wellington's dispatch says Picton fell leading his division to a charge with bayonets, by which one of the most serious attacks on the position was repulsed.",
+      "claims": [
+       "rp_picton"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "picton",
+        "target": "derlon",
+        "weapon": "MUSKETRY",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "picton",
+         "derlon"
+        ],
+        "start": 0.4,
+        "end": 1
+       },
+       {
+        "kind": "FALL",
+        "name": "Lieutenant General Sir Thomas Picton",
+        "fate": "KILLED",
+        "force": "picton",
+        "start": 0.6
+       },
+       {
+        "kind": "LOSS",
+        "force": "derlon",
+        "severity": "LIGHT",
+        "start": 0.3,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Then Uxbridge charged with the Household brigade on one side of the road and the Union brigade on the other. The heavy cavalry broke the columns and drove them back down the slope in disorder, taking two eagles and many prisoners.",
+      "caveat": "Two eagles is Ropes's count; Wellington's dispatch speaks of many prisoners and an eagle taken by Ponsonby's brigade. Ropes has the three left columns driven back, not Durutte's on the right.",
+      "claims": [
+       "rp_heavy_charge"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "heavies",
+        "to": "@hv1",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "heavies",
+         "derlon"
+        ],
+        "start": 0.4,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "derlon",
+        "severity": "HEAVY",
+        "start": 0.4,
+        "end": 0.8
+       },
+       {
+        "kind": "ROUT",
+        "force": "derlon",
+        "to": "@de0",
+        "start": 0.65,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "The horsemen rode on too far, across the valley and in among the guns of the great battery. French lancers and cuirassiers caught them there and cut them to pieces, and Sir William Ponsonby was killed.",
+      "caveat": "Shaw Kennedy says the brigade threw the great battery into the utmost disorder before Jacquinot's division and part of Milhaud's cuirassiers attacked it. The map shows the counter-charge as Milhaud's cuirassiers alone.",
+      "claims": [
+       "rp_heavy_ruin"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "heavies",
+        "to": "@hv2",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "LOSS",
+        "force": "battery",
+        "severity": "LIGHT",
+        "start": 0.3,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil1",
+        "pace": "CHARGE",
+        "start": 0.2,
+        "end": 0.55
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "milhaud",
+         "heavies"
+        ],
+        "start": 0.55,
+        "end": 0.8
+       },
+       {
+        "kind": "LOSS",
+        "force": "heavies",
+        "severity": "RUINOUS",
+        "start": 0.55,
+        "end": 0.9
+       },
+       {
+        "kind": "FALL",
+        "name": "Major General Sir William Ponsonby",
+        "fate": "KILLED",
+        "force": "heavies",
+        "start": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "heavies",
+        "to": "@behind",
+        "pace": "WITHDRAW",
+        "start": 0.8,
+        "end": 1
+       },
+       {
+        "kind": "RALLY",
+        "force": "derlon",
+        "start": 0.9
+       }
+      ]
+     },
+     {
+      "text": "At Hougoumont French howitzers set the château and the farm buildings on fire. The Guards went on holding the garden and the farm, and held them all day.",
+      "caveat": "Wellington's dispatch says the post was maintained throughout the day.",
+      "claims": [
+       "rp_hgm_fire",
+       "rp_hgm_held",
+       "c057"
+      ],
+      "frame": {
+       "center": "@hgm",
+       "spanKm": 1.0
+      },
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "MOVE",
+        "force": "reille",
+        "to": "@hgm_wall",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "reille",
+         "hougoumont"
+        ],
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "reille",
+        "severity": "HEAVY",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil0",
+        "start": 0,
+        "end": 0.6
+       }
+      ],
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "staff_position",
+       "said": "Hougoumont is occupied in force",
+       "verdict": "BORNE_OUT"
+      }
+     }
+    ]
+   },
+   {
+    "title": "The cavalry and La Haye Sainte",
+    "when": "18 June, about 16:00 to 18:30",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_cav",
+     "spanKm": 1.9
+    },
+    "shots": [
+     {
+      "text": "About four o'clock the French cannonade grew violent in the extreme. Ney took movements behind the ridge for the start of a retreat, and sent Milhaud's cuirassiers and the light cavalry of the Guard up the slope, some 5,000 horsemen.",
+      "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's.",
+      "claims": [
+       "rp_cav_first"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "FIRE",
+        "force": "battery",
+        "target": "alten",
+        "weapon": "ARTILLERY",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil_v",
+        "via": [
+         "@lba"
+        ],
+        "start": 0.1,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "adam",
+        "to": "@adam1",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "alten",
+        "severity": "LIGHT",
+        "start": 0.2,
+        "end": 0.7
+       }
+      ]
+     },
+     {
+      "text": "The infantry between the two roads formed squares, set like a chessboard. The gunners fired until the horsemen were on them, then ran into the squares.",
+      "caveat": "Houssaye counts twenty battalions in square between the Nivelles and Charleroi roads. Shaw Kennedy, whose division formed oblongs, says the gunners of two batteries sheltered in them.",
+      "claims": [
+       "rp_squares"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "alten",
+        "target": "milhaud",
+        "weapon": "ARTILLERY",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil_r",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "HOLD",
+        "force": "alten"
+       },
+       {
+        "kind": "HOLD",
+        "force": "maitland"
+       },
+       {
+        "kind": "FIRE",
+        "force": "alten",
+        "target": "milhaud",
+        "weapon": "MUSKETRY",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "milhaud",
+        "severity": "LIGHT",
+        "start": 0.3,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "The cuirassiers took the guns and had no means to carry them off or spike them. They rode round the squares and could not break them, and the Allied cavalry drove them back down the slope.",
+      "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful.",
+      "claims": [
+       "rp_squares"
+      ],
+      "events": [
+       {
+        "kind": "CLASH",
+        "forces": [
+         "milhaud",
+         "alten"
+        ],
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "LOSS",
+        "force": "milhaud",
+        "severity": "HEAVY",
+        "start": 0.2,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "alten",
+        "severity": "LIGHT",
+        "start": 0.2,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil_v",
+        "pace": "WITHDRAW",
+        "start": 0.65,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Kellermann's cuirassiers and the heavy cavalry of the Guard came up in support, and the charges began again with thousands more horsemen. They went on until about six o'clock, and the squares stood.",
+      "caveat": "Houssaye counts more than sixty squadrons, eight or nine thousand horsemen; Shaw Kennedy 77 squadrons and about 12,000 men. Houssaye says several squares were shaken and partly broken; Shaw Kennedy says not one was penetrated or overthrown. Houssaye has Napoleon say to Soult: \"This is a premature movement which may produce fatal results in the issue of this day.\"",
+      "claims": [
+       "rp_cav_second"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "kellermann",
+        "to": "@kel_v",
+        "start": 0,
+        "end": 0.3
+       },
+       {
+        "kind": "MOVE",
+        "force": "kellermann",
+        "to": "@kel_r",
+        "pace": "CHARGE",
+        "start": 0.3,
+        "end": 0.55
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil_r",
+        "pace": "CHARGE",
+        "start": 0.3,
+        "end": 0.55
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "kellermann",
+         "maitland"
+        ],
+        "start": 0.55,
+        "end": 0.85
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "milhaud",
+         "alten"
+        ],
+        "start": 0.55,
+        "end": 0.85
+       },
+       {
+        "kind": "LOSS",
+        "force": "kellermann",
+        "severity": "HEAVY",
+        "start": 0.5,
+        "end": 0.9
+       },
+       {
+        "kind": "LOSS",
+        "force": "milhaud",
+        "severity": "HEAVY",
+        "start": 0.5,
+        "end": 0.9
+       },
+       {
+        "kind": "LOSS",
+        "force": "maitland",
+        "severity": "LIGHT",
+        "start": 0.5,
+        "end": 0.9
+       },
+       {
+        "kind": "MOVE",
+        "force": "kellermann",
+        "to": "@kel_v",
+        "pace": "WITHDRAW",
+        "start": 0.86,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "milhaud",
+        "to": "@mil_v",
+        "pace": "WITHDRAW",
+        "start": 0.86,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "French cavalry in the charges",
+        "value": "8,000 to 9,000 (Houssaye); about 12,000 (Shaw Kennedy)",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "About six o'clock the French stormed La Haye Sainte. Baring's Germans had fired their last cartridges, and he came out with forty-two men.",
+      "caveat": "Shaw Kennedy gives Baring's battalion 400 men at the outset and says it was reinforced during the day; forty-two is Houssaye's figure for those who came out with Baring. The hour is the National Army Museum's and Shaw Kennedy's.",
+      "claims": [
+       "rp_lhs_fall",
+       "c058"
+      ],
+      "frame": {
+       "center": "@lhs",
+       "spanKm": 0.7
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "derlon",
+        "to": "@lhs_s",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "baring",
+        "target": "derlon",
+        "weapon": "RIFLES",
+        "start": 0,
+        "end": 0.35
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "derlon",
+         "baring"
+        ],
+        "start": 0.4,
+        "end": 0.8
+       },
+       {
+        "kind": "LOSS",
+        "force": "baring",
+        "remaining": 42,
+        "start": 0.45,
+        "end": 0.8
+       },
+       {
+        "kind": "LEAVE",
+        "force": "baring",
+        "to": "@msj",
+        "start": 0.82,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lhs",
+        "text": "La Haye Sainte taken",
+        "start": 0.85
+       }
+      ]
+     },
+     {
+      "text": "From the farm French guns and skirmishers fired into the centre at close range, and for a time the line stood open between two brigades. Wellington led the Brunswickers into the gap himself. In the middle of the action a cannon-shot struck De Lancey, who had taken up this ground for the army, and he died of it a week later.",
+      "caveat": "Shaw Kennedy carried word of the gap between Halkett's and Kempt's brigades to Wellington. The dispatch of 19 June reports De Lancey killed; the Dictionary of National Biography says he received his mortal wound that day and died a week later. The hour he was hit is not given.",
+      "claims": [
+       "rp_centre_crisis",
+       "rp_delancey",
+       "c018"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "derlon",
+        "to": "@lhs",
+        "start": 0,
+        "end": 0.3
+       },
+       {
+        "kind": "FIRE",
+        "force": "derlon",
+        "target": "alten",
+        "weapon": "ARTILLERY",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "alten",
+        "severity": "HEAVY",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@cross",
+        "text": "The centre open"
+       },
+       {
+        "kind": "HOLD",
+        "force": "alten"
+       },
+       {
+        "kind": "FALL",
+        "name": "Colonel Sir William De Lancey",
+        "fate": "MORTALLY_WOUNDED",
+        "at": "@cross",
+        "start": 0.7
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Plancenoit",
+    "when": "18 June, 16:30 to about 19:00",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_pl",
+     "spanKm": 4.4
+    },
+    "shots": [
+     {
+      "text": "At half past four Bülow's leading brigades came out of the wood of Paris against Napoleon's right. Lobau's corps turned to face them, 10,000 men against what grew to 30,000. Müffling had declined to name the hour Bülow would reach the field, and it was five hours after the first gun.",
+      "caveat": "Half past four is Clausewitz's hour for Blücher's order and Shaw Kennedy's for the debouch. The odds are Houssaye's; Shaw Kennedy gives Blücher 29,000 men and 64 guns in presence by six o'clock.",
+      "claims": [
+       "c097",
+       "rp_bulow_debouch",
+       "rp_lobau",
+       "rp_open"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@bul1",
+        "via": [
+         "@lasne",
+         "@bois"
+        ],
+        "front": [
+         "@bul1_n",
+         "@bul1_s"
+        ],
+        "start": 0,
+        "end": 0.55
+       },
+       {
+        "kind": "NOTE",
+        "at": "@bois",
+        "text": "Wood of Paris"
+       },
+       {
+        "kind": "FIRE",
+        "force": "bulow",
+        "target": "lobau",
+        "weapon": "ARTILLERY",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@bul2",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "lobau"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Prussians against the French right",
+        "value": "30,000 (Houssaye)",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "Lobau's corps",
+        "value": "10,000 (Houssaye)",
+        "allegiance": "ENEMY"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_prussians",
+       "said": "But I will not tell you the hour at which General Bülow will reach the field.",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "Lobau fell back fighting and the Prussians took Plancenoit, behind the French right. Napoleon sent in the Young Guard, eight battalions, and they drove the Prussians out.",
+      "caveat": "The map shows Lobau's corps and the Young Guard in Plancenoit as one body.",
+      "claims": [
+       "rp_plancenoit"
+      ],
+      "events": [
+       {
+        "kind": "CLASH",
+        "forces": [
+         "bulow",
+         "lobau"
+        ],
+        "start": 0,
+        "end": 0.3
+       },
+       {
+        "kind": "LOSS",
+        "force": "lobau",
+        "severity": "LIGHT",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "lobau",
+        "to": "@lob2",
+        "pace": "WITHDRAW",
+        "start": 0.3,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@bul3",
+        "start": 0.35,
+        "end": 0.7
+       },
+       {
+        "kind": "NOTE",
+        "at": "@plan",
+        "text": "The Young Guard",
+        "start": 0.6
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "bulow",
+         "lobau"
+        ],
+        "start": 0.7,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "bulow",
+        "severity": "LIGHT",
+        "start": 0.7,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "The Prussians took the village a second time. Two battalions of the Old Guard went in and cleared it.",
+      "caveat": "Houssaye puts the two battalions under Morand and Pelet and says they swept the village in twenty minutes; Shaw Kennedy and Siborne put them under Morand, with Pelet bringing another battalion afterwards. The map shows the French in Plancenoit as one body.",
+      "claims": [
+       "rp_plancenoit"
+      ],
+      "events": [
+       {
+        "kind": "CLASH",
+        "forces": [
+         "bulow",
+         "lobau"
+        ],
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "NOTE",
+        "at": "@plan",
+        "text": "Old Guard, two battalions",
+        "start": 0.4
+       },
+       {
+        "kind": "LOSS",
+        "force": "bulow",
+        "severity": "LIGHT",
+        "start": 0.3,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "lobau",
+        "severity": "HEAVY",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@bul_back",
+        "pace": "WITHDRAW",
+        "start": 0.55,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Towards six Zieten's corps reached Ohain, and on a false report that the English were in retreat it turned away. Müffling rode after it. \"The battle is lost,\" he told Zieten, \"if the first corps does not go to the Duke's rescue,\" and Zieten came on to Wellington's left.",
+      "caveat": "This is Houssaye's account; Müffling's own memoir places him at Papelotte when Zieten's advanced guard appeared. Clausewitz has Zieten reach Wellington's left wing around six.",
+      "claims": [
+       "rp_zieten",
+       "c098"
+      ],
+      "frame": {
+       "center": "@f_zie",
+       "spanKm": 4.2
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "zieten",
+        "to": "@ohain",
+        "from": "@wavre",
+        "start": 0,
+        "end": 0.35
+       },
+       {
+        "kind": "NOTE",
+        "at": "@ohain",
+        "text": "Ohain, towards six"
+       },
+       {
+        "kind": "MOVE",
+        "force": "zieten",
+        "to": "@zie1",
+        "via": [
+         "@marache"
+        ],
+        "start": 0.5,
+        "end": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Guard",
+    "when": "18 June, after 19:00",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_gd",
+     "spanKm": 1.5
+    },
+    "shots": [
+     {
+      "text": "Past seven, with two hours of daylight left, Napoleon brought forward the Imperial Guard. Ney led its battalions up the slope between Hougoumont and La Haye Sainte.",
+      "caveat": "Houssaye has five battalions of the Middle Guard make the attack; Shaw Kennedy says ten battalions attacked Maitland's and Adam's brigades. Houssaye puts it past seven, Shaw Kennedy about half past seven, Clausewitz towards eight.",
+      "claims": [
+       "rp_guard_attack",
+       "c100"
+      ],
+      "frame": {
+       "center": "@f_cav",
+       "spanKm": 2.6
+      },
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "MOVE",
+        "force": "guard",
+        "to": "@gd1",
+        "via": [
+         "@lba"
+        ],
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "guard",
+        "to": "@gd2",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "alten",
+        "target": "guard",
+        "weapon": "ARTILLERY",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "kellermann",
+        "to": "@kel0",
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "HOLD",
+        "force": "maitland"
+       }
+      ]
+     },
+     {
+      "text": "Maitland's Guards, 2,000 men, lay hidden in the corn behind the crest. They rose at twenty paces and fired, and the column in front of them stopped.",
+      "caveat": "The number and the distance are Houssaye's.",
+      "claims": [
+       "rp_maitland"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "FIRE",
+        "force": "maitland",
+        "target": "guard",
+        "weapon": "MUSKETRY",
+        "start": 0.1,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "guard",
+        "severity": "HEAVY",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "maitland"
+       }
+      ]
+     },
+     {
+      "text": "Adam's brigade swung down on the flank of the Guard, the Fifty-second leading, and fired into it. The Guard gave way.",
+      "caveat": "Adam's brigade was the 52nd, 71st and 95th; Houssaye has Colborne lead the 52nd. The National Army Museum says the Guard halted, wavered and finally broke.",
+      "claims": [
+       "rp_maitland"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "MOVE",
+        "force": "adam",
+        "to": "@adam2",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "adam",
+        "target": "guard",
+        "weapon": "MUSKETRY",
+        "start": 0.4,
+        "end": 0.8
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "maitland",
+         "guard"
+        ],
+        "start": 0.5,
+        "end": 0.8
+       },
+       {
+        "kind": "LOSS",
+        "force": "guard",
+        "severity": "HEAVY",
+        "start": 0.4,
+        "end": 0.9
+       },
+       {
+        "kind": "ROUT",
+        "force": "guard",
+        "to": "@gd3",
+        "start": 0.75,
+        "end": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The rout",
+    "when": "18 June, twilight to after 21:00",
+    "light": "DUSK",
+    "frame": {
+     "center": "@f_rout",
+     "spanKm": 3.6
+    },
+    "shots": [
+     {
+      "text": "The French line saw the Guard fall back, and it gave way too. Wellington rode to the edge of the ridge and waved his hat, and his whole line went forward in the twilight, while Zieten's Prussians broke in at Papelotte.",
+      "caveat": "The hat and the twilight are Houssaye's. Wellington's dispatch says he advanced the whole line of infantry, supported by the cavalry and artillery, and that the attack succeeded in every point.",
+      "claims": [
+       "rp_advance"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@hgm"
+       },
+       {
+        "kind": "MOVE",
+        "force": "maitland",
+        "to": "@adv_mai",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "alten",
+        "to": "@adv_alt",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "picton",
+        "to": "@adv_pic",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "adam",
+        "to": "@adv_adam",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "zieten",
+        "to": "@zie2",
+        "pace": "CHARGE",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "ROUT",
+        "force": "derlon",
+        "to": "@lba",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "ROUT",
+        "force": "reille",
+        "to": "@kel0",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "ROUT",
+        "force": "milhaud",
+        "to": "@lba",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "ROUT",
+        "force": "kellermann",
+        "to": "@gd0",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "ROUT",
+        "force": "battery",
+        "to": "@lba",
+        "start": 0.5,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Squares of the Old Guard covered the flight, falling back step by step along the Charleroi road. In Plancenoit, set on fire by the Prussian guns, the Prussians took the village house by house.",
+      "caveat": "Houssaye's account of the squares. Shaw Kennedy says the Prussians did not take Plancenoit until after the last attack on Wellington's line had failed; Houssaye says night was beginning to fall, at nearly nine.",
+      "claims": [
+       "rp_squares_guard",
+       "rp_plancenoit_fall"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@plan"
+       },
+       {
+        "kind": "RALLY",
+        "force": "guard",
+        "start": 0
+       },
+       {
+        "kind": "HOLD",
+        "force": "guard",
+        "start": 0.1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@gd3",
+        "text": "Squares of the Old Guard"
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@bul3",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "bulow",
+         "lobau"
+        ],
+        "start": 0.4,
+        "end": 0.8
+       },
+       {
+        "kind": "LOSS",
+        "force": "lobau",
+        "severity": "RUINOUS",
+        "start": 0.4,
+        "end": 0.9
+       },
+       {
+        "kind": "ROUT",
+        "force": "lobau",
+        "to": "@caillou",
+        "start": 0.8,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "derlon",
+        "to": "@genappe",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "reille",
+        "to": "@genappe",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "milhaud",
+        "to": "@genappe",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "kellermann",
+        "to": "@genappe",
+        "start": 0.3,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "About a quarter past nine Wellington and Blücher met in front of La Belle Alliance. Wellington's army halted, and the Prussians took up the pursuit and kept it up through the night. Uxbridge had come through the day unhurt until almost the last shot fired, which cost him a leg.",
+      "caveat": "The hour and the place are Houssaye's. Wellington's dispatch says only that he found himself on the same road with Blücher, who assured him he would follow the enemy throughout the night.",
+      "claims": [
+       "rp_meeting",
+       "c103",
+       "c104",
+       "rp_uxbridge"
+      ],
+      "frame": {
+       "center": "@lba",
+       "spanKm": 2.4
+      },
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@plan"
+       },
+       {
+        "kind": "LEAVE",
+        "force": "guard",
+        "to": "@genappe",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "LEAVE",
+        "force": "lobau",
+        "to": "@genappe",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "alten",
+        "to": "@meet_w",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@meet_p",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lba",
+        "text": "Wellington and Blücher meet",
+        "start": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "bulow",
+        "to": "@caillou",
+        "start": 0.65,
+        "end": 1
+       },
+       {
+        "kind": "FALL",
+        "name": "Lieutenant General the Earl of Uxbridge",
+        "fate": "WOUNDED",
+        "force": "heavies",
+        "start": 0.2
+       }
+      ]
+     },
+     {
+      "text": "Wellington judged that 150 French guns were left on the field. The Allies lost 22,000 men and Napoleon nearly 40,000, and on 22 June he abdicated.",
+      "caveat": "The guns are from Wellington's dispatch, which adds that Blücher reported taking 60 more of the Imperial Guard's at Genappe. The losses are the National Army Museum's figures; the date of the abdication is Chesney's.",
+      "claims": [
+       "rp_guns",
+       "c112",
+       "c113",
+       "c129"
+      ],
+      "frame": {
+       "center": "@f_wide",
+       "spanKm": 5
+      },
+      "events": [
+       {
+        "kind": "DESTROY",
+        "force": "battery",
+        "how": "CAPTURED",
+        "start": 0.1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lba",
+        "text": "About 150 guns left on the field"
+       }
+      ],
+      "tally": [
+       {
+        "label": "French guns left on the field",
+        "value": "about 150",
+        "allegiance": "ENEMY"
+       },
+       {
+        "label": "French losses",
+        "value": "nearly 40,000",
+        "allegiance": "ENEMY"
+       },
+       {
+        "label": "Allied losses",
+        "value": "22,000",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Napoleon's army was routed, and four days later he abdicated.",
+   "claims": [
+    "rp_advance",
+    "c112",
+    "c129"
+   ]
+  }
+ }
+}

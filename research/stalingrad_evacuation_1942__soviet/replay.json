@@ -1,0 +1,376 @@
+{
+ "briefingId": "stalingrad_evacuation_1942__soviet",
+ "places": {
+  "tractor": { "lat": 48.802034, "lon": 44.606518, "label": "Tractor Works", "from": "gazetteer.md" },
+  "barrikady": { "lat": 48.776872, "lon": 44.575399, "label": "Barrikady gun factory", "from": "gazetteer.md" },
+  "red_october": { "lat": 48.763022, "lon": 44.56007, "label": "Red October steel works", "from": "gazetteer.md" },
+  "centre": { "lat": 48.708191, "lon": 44.515335, "label": "Stalingrad", "from": "gazetteer.md" },
+  "mamai": { "lat": 48.742416, "lon": 44.536936, "label": "Mamai Hill", "from": "npm run -s gaz -- find STALINGRAD \"Мамаев курган\" (OpenStreetMap node/3201500614)" },
+  "wedge": { "lat": 48.866, "lon": 44.648, "label": "Rynok", "from": "gazetteer.md (the Latoshinka to Rynok stretch, approximate: neither village is in OpenStreetMap)" },
+  "wedge_w": { "lat": 48.872, "lon": 44.612, "label": "Rynok, west", "from": "drawing point: west end of the German line by the gazetteer's Latoshinka to Rynok point" },
+  "wedge_e": { "lat": 48.86, "lon": 44.672, "label": "Rynok, on the Volga", "from": "drawing point: east end of the same line, on the river" },
+  "xiv_fwd": { "lat": 48.8425, "lon": 44.633, "label": "Before the Mechetka", "from": "drawing point 450 m north of the Sukhaya Mechetka line" },
+  "xiv_fwd_w": { "lat": 48.853, "lon": 44.62, "label": "Before the Mechetka", "from": "drawing point, as xiv_fwd" },
+  "xiv_fwd_e": { "lat": 48.831, "lon": 44.646, "label": "Before the Mechetka", "from": "drawing point, as xiv_fwd" },
+  "mech_w": { "lat": 48.8495, "lon": 44.6154, "label": "Sukhaya Mechetka", "from": "upper end of the stream 'Sukhaya Mechetka' in the STALINGRAD terrain file (OpenStreetMap)" },
+  "mech_e": { "lat": 48.8265, "lon": 44.6412, "label": "Sukhaya Mechetka", "from": "the stream's fork in the STALINGRAD terrain file (OpenStreetMap)" },
+  "mech_mid": { "lat": 48.838, "lon": 44.6283, "label": "Sukhaya Mechetka", "from": "midpoint of mech_w and mech_e, for drawing" },
+  "push": { "lat": 48.8515, "lon": 44.6375, "label": "North of the Mechetka", "from": "drawing point about 1.6 km north of the stream; rp_02 gives two kilometres and no place" },
+  "push_w": { "lat": 48.862, "lon": 44.6245, "label": "North of the Mechetka", "from": "drawing point, as push" },
+  "push_e": { "lat": 48.84, "lon": 44.6505, "label": "North of the Mechetka", "from": "drawing point, as push" },
+  "spartanovka": { "lat": 48.818777, "lon": 44.606923, "label": "Spartakovka", "from": "npm run -s gaz -- find STALINGRAD \"Спартановка\" (OpenStreetMap node/2492812434, the railway station)" },
+  "aa_pos": { "lat": 48.824, "lon": 44.622, "label": "Anti-aircraft positions", "from": "drawing point between the Tractor Works and the Mechetka; rp_01 says only that the guns stood to cover the works" },
+  "tank_rear": { "lat": 48.8325, "lon": 44.6215, "label": "Behind the Mechetka", "from": "drawing point 700 m behind the Sukhaya Mechetka line" },
+  "militia_pos": { "lat": 48.843, "lon": 44.6135, "label": "Mechetka, left", "from": "drawing point at the west end of the Sukhaya Mechetka line" },
+  "settlements": { "lat": 48.789, "lon": 44.588, "label": "Factory districts", "from": "drawing point between the Tractor Works and Barrikady (gazetteer.md); the sources name the factory districts, not a spot" },
+  "bank_north": { "lat": 48.8, "lon": 44.628, "label": "The bank at the Tractor Works", "from": "drawing point on the right bank east of the Tractor Works" },
+  "left_north": { "lat": 48.8, "lon": 44.672, "label": "Left bank", "from": "drawing point 3.2 km east of bank_north: c101 gives the bridge's length, over three kilometres, and no far end" },
+  "bank_centre": { "lat": 48.708, "lon": 44.531, "label": "City landings", "from": "drawing point on the right bank opposite Krasnoslobodsk; the 28 crossings of c088 are not placed by any source" },
+  "krasnoslobodsk": { "lat": 48.703905, "lon": 44.555795, "label": "Left bank", "from": "npm run -s gaz -- find STALINGRAD \"Краснослободск\" (OpenStreetMap node/356772564)" },
+  "oil": { "lat": 48.747, "lon": 44.554, "label": "Oil stores", "from": "drawing point on the bank; c236 says only 'on the bank of the Volga'" },
+  "air_from": { "lat": 48.76, "lon": 44.25, "label": "From the west", "from": "drawing point; the sources give no course for the bombers" },
+  "air_over": { "lat": 48.722, "lon": 44.522, "label": "Over the city", "from": "drawing point 1.5 km north of the city centre point" },
+  "east_guns": { "lat": 48.77, "lon": 44.68, "label": "East of the Volga", "from": "research/stalingrad_city_1942__german/gazetteer.md (derived point: the source says only 'east of the Volga')" },
+  "line62": { "lat": 48.783, "lon": 44.573, "label": "Before the works", "from": "drawing point west of the three works; the sources used here give no line for September" },
+  "line62_n": { "lat": 48.806, "lon": 44.593, "label": "Before the works", "from": "drawing point, as line62" },
+  "line62_s": { "lat": 48.76, "lon": 44.553, "label": "Before the works", "from": "drawing point, as line62" },
+  "ger_west": { "lat": 48.808, "lon": 44.548, "label": "West of the works", "from": "drawing point; rp_city_c153 gives no line of approach" },
+  "tractor_w": { "lat": 48.8035, "lon": 44.6, "label": "Tractor Works", "from": "drawing point 450 m west of the gazetteer point, so the tanks do not lie on the defenders" },
+  "barr_n": { "lat": 48.781, "lon": 44.581, "label": "Barrikady", "from": "drawing point 600 m north-east of the gazetteer point" },
+  "ger_sw": { "lat": 48.766, "lon": 44.522, "label": "West of Red October", "from": "drawing point; rp_city_c161 gives no line of approach" },
+  "red_w": { "lat": 48.7645, "lon": 44.5535, "label": "Red October", "from": "drawing point 500 m west of the gazetteer point" },
+  "hold62": { "lat": 48.766, "lon": 44.574, "label": "Sixty-Second Army's strip", "from": "drawing point on the bank between Red October and Barrikady (rp_city_c127 names the works, not a line)" },
+  "hold62_n": { "lat": 48.775, "lon": 44.586, "label": "The bank", "from": "drawing point, as hold62" },
+  "hold62_s": { "lat": 48.757, "lon": 44.563, "label": "The bank", "from": "drawing point, as hold62" },
+  "nb": { "lat": 48.826, "lon": 44.628, "label": "Rynok and Spartakovka", "from": "drawing point between Spartanovka station (gaz) and the gazetteer's Rynok point" },
+  "nb_w": { "lat": 48.82, "lon": 44.612, "label": "Spartakovka", "from": "drawing point, as nb" },
+  "nb_e": { "lat": 48.835, "lon": 44.645, "label": "Rynok", "from": "drawing point, as nb" },
+  "kalach": { "lat": 48.681876, "lon": 43.538, "label": "Kalach", "from": "research/stalingrad_city_1942__german/gazetteer.md (basemap; OpenStreetMap node/286982957)" },
+  "serafimovich": { "lat": 49.58353, "lon": 42.732782, "label": "Serafimovich", "from": "research/stalingrad_city_1942__german/gazetteer.md (OpenStreetMap node/356772279)" },
+  "city_frame": { "lat": 48.775, "lon": 44.59, "label": "Stalingrad", "from": "camera only" },
+  "north_frame": { "lat": 48.834, "lon": 44.628, "label": "The northern edge", "from": "camera only" },
+  "river_frame": { "lat": 48.752, "lon": 44.57, "label": "The crossings", "from": "camera only" },
+  "works_frame": { "lat": 48.79, "lon": 44.595, "label": "The works", "from": "camera only" },
+  "wide_frame": { "lat": 49.1, "lon": 43.65, "label": "Don and Volga", "from": "camera only" }
+ },
+ "replay": {
+  "title": "The city that was not emptied",
+  "otherwise": {
+   "text": "History records a different order. In the night of the twenty-third of August 1942 Stalin forbade both the evacuation of the factories and their mining. He held that either would be understood as a decision to surrender Stalingrad.",
+   "claims": ["c105", "c069"]
+  },
+  "forces": [
+   { "forceId": "xiv", "label": "XIV Panzer Corps", "allegiance": "ENEMY", "kind": "ARMOUR", "position": "@wedge", "front": ["@wedge_w", "@wedge_e"], "featureId": "zone_wedge", "claims": ["c210", "c207"] },
+   { "forceId": "feklenko", "label": "Feklenko's sector", "allegiance": "FRIENDLY", "kind": "INFANTRY", "strength": 2000, "position": "@mech_mid", "front": ["@mech_w", "@mech_e"], "featureId": "unit_mechetka", "claims": ["c065", "rp_02"] },
+   { "forceId": "aa", "label": "Anti-aircraft guns", "allegiance": "FRIENDLY", "kind": "ARTILLERY", "position": "@aa_pos", "claims": ["rp_01"] },
+   { "forceId": "workers", "label": "Workers of the three works", "allegiance": "FRIENDLY", "kind": "PEOPLE", "strength": 33000, "counted": "workers", "position": "@tractor", "featureId": "site_tractor", "claims": ["c125"] },
+   { "forceId": "civ_north", "label": "Women and children", "allegiance": "FRIENDLY", "kind": "PEOPLE", "position": "@settlements", "claims": ["c027", "c088"] },
+   { "forceId": "civ_centre", "label": "Townspeople", "allegiance": "FRIENDLY", "kind": "PEOPLE", "position": "@centre", "claims": ["c230", "c088"] },
+   { "forceId": "ferries", "label": "Volga ferries", "allegiance": "FRIENDLY", "kind": "TRANSPORT", "position": "@bank_centre", "claims": ["c088"] },
+   { "forceId": "factory_tanks", "label": "Tanks from the works", "allegiance": "FRIENDLY", "kind": "ARMOUR", "strength": 30, "counted": "tanks", "claims": ["rp_03", "rp_02", "c026"] },
+   { "forceId": "militia", "label": "Workers' battalions", "allegiance": "FRIENDLY", "kind": "INFANTRY", "claims": ["rp_03", "c125"] },
+   { "forceId": "new_tanks", "label": "New and repaired tanks", "allegiance": "FRIENDLY", "kind": "ARMOUR", "claims": ["c222"] },
+   { "forceId": "barges", "label": "Factory plant", "allegiance": "FRIENDLY", "kind": "TRANSPORT", "claims": ["c291", "c121"] },
+   { "forceId": "bombers", "label": "German bombers", "allegiance": "ENEMY", "kind": "AIRCRAFT", "claims": ["c176", "c293"] },
+   { "forceId": "army62", "label": "Sixty-Second Army", "allegiance": "FRIENDLY", "kind": "INFANTRY", "claims": ["rp_city_c154", "rp_city_c127"] },
+   { "forceId": "east_guns", "label": "Guns east of the Volga", "allegiance": "FRIENDLY", "kind": "ARTILLERY", "claims": ["rp_city_c131", "rp_city_c167"] },
+   { "forceId": "pz14", "label": "14th Panzer Division", "allegiance": "ENEMY", "kind": "ARMOUR", "claims": ["rp_city_c153", "rp_city_c124"] },
+   { "forceId": "inf79", "label": "79th Infantry Division", "allegiance": "ENEMY", "kind": "INFANTRY", "claims": ["rp_city_c161"] },
+   { "forceId": "reliefs", "label": "Replacements crossing", "allegiance": "FRIENDLY", "kind": "TRANSPORT", "claims": ["rp_city_c167"] },
+   { "forceId": "tank26", "label": "Twenty-Sixth Tank Corps", "allegiance": "FRIENDLY", "kind": "ARMOUR", "claims": ["rp_city_c147", "rp_city_c144"] }
+  ],
+  "ground": {
+   "note": "The three works are marked at their charted points, in the order along the river that Ziemke and Bauer give; no outline of any works is drawn, for none is sourced. The floating bridge is drawn from the bank at the Tractor Works straight across, at Yeremenko's length of over three kilometres: its true line is not recorded. The Mechetka line follows the modern course of the Sukhaya Mechetka. The 28 crossings are not placed by any source and are not drawn.",
+   "claims": ["rp_city_c129", "c163", "c101", "rp_02"],
+   "marks": [
+    { "shape": "POINT", "points": ["@tractor"], "label": "Tractor Works", "allegiance": "FRIENDLY" },
+    { "shape": "POINT", "points": ["@barrikady"], "label": "Barrikady gun factory", "allegiance": "FRIENDLY" },
+    { "shape": "POINT", "points": ["@red_october"], "label": "Red October steel works", "allegiance": "FRIENDLY" },
+    { "shape": "POINT", "points": ["@mamai"], "label": "Mamai Hill" },
+    { "shape": "LINE", "points": ["@bank_north", "@left_north"], "label": "Floating bridge, destroyed 23 August", "allegiance": "FRIENDLY" },
+    { "shape": "LINE", "points": ["@mech_w", "@mech_e"], "label": "Sukhaya Mechetka line", "allegiance": "FRIENDLY" }
+   ]
+  },
+  "scenes": [
+   {
+    "title": "The night of the order",
+    "when": "Night of 23 to 24 August 1942",
+    "light": "NIGHT",
+    "frame": { "center": "@city_frame", "spanKm": 24 },
+    "shots": [
+     {
+      "text": "Stalin forbade it. Nothing was to be moved across the Volga and nothing mined: the factories would work on, and be defended.",
+      "caveat": "Yeremenko's memoir of 1961 is the only account found of this call, and he gives Stalin's words only 'approximately'. No document of the ban has been found online.",
+      "claims": ["c105"],
+      "events": [
+       { "kind": "NOTE", "at": "@tractor", "text": "Nothing moved, nothing mined" },
+       { "kind": "HOLD", "force": "workers" }
+      ]
+     },
+     {
+      "text": "The city he ruled on was already burning. That afternoon the bombers had come in mass; oil stores on the bank were holed, and burning oil spread across the river.",
+      "caveat": "Samsonov for the fires, the piers and the steamers. He starts the raid at 16:18 Moscow time, Yeremenko at 18:00. The 1,000 tons is Ziemke and Bauer's figure for the day, for the ground ahead of the armour and the northern quarter of the city together. Where the oil stores stood is not given: the fire is drawn on the bank.",
+      "claims": ["c236", "c235", "c287", "c237"],
+      "events": [
+       { "kind": "BURN", "at": "@oil" },
+       { "kind": "BURN", "at": "@bank_centre" },
+       { "kind": "BURN", "at": "@centre" }
+      ],
+      "tally": [{ "label": "Bombs dropped, 23 August", "value": "1,000 tons", "allegiance": "ENEMY" }]
+     },
+     {
+      "text": "Hundreds of civilians died in the fires and under the rubble. How many, no record settles.",
+      "caveat": "'Hundreds' is Samsonov's word for 23 August. A City Defence Committee resolution cited by Naked Science records 1,017 killed on 24 to 27 August; local air-defence returns cited by a WarHistory essay give over 1,815 dead and 2,698 badly hurt in six days of raids; History Today repeats the old figure of some 40,000 by the end of 23 August. General Krivosheyev is quoted that no accurate data exist.",
+      "claims": ["c236", "c293", "c181"],
+      "events": [
+       { "kind": "BURN", "at": "@centre" },
+       { "kind": "BURN", "at": "@oil" },
+       { "kind": "LOSS", "force": "civ_centre", "severity": "LIGHT" }
+      ],
+      "tally": [{ "label": "Civilians killed in the raids", "value": "hundreds at least; estimates run from about 1,000 to 40,000", "allegiance": "FRIENDLY" }]
+     },
+     {
+      "text": "North of the Tractor Works, German tanks stood on the Volga at Rynok and shelled the shops. Anti-aircraft gunners posted to shield the works from the air had turned their guns on them.",
+      "caveat": "Samsonov: the Sixteenth Panzer Division led to the river, tanks came within 1 to 1.5 km of the shops, and the second battalion of the 1077th Anti-Aircraft Regiment took the blow together with the Twenty-Third Tank Corps. The unit names rest on him alone, and the guns' place is drawn.",
+      "claims": ["c207", "c209", "rp_01"],
+      "frame": { "center": "@north_frame", "spanKm": 12 },
+      "events": [
+       { "kind": "FIRE", "force": "xiv", "at": "@tractor", "weapon": "ARTILLERY" },
+       { "kind": "FIRE", "force": "aa", "target": "xiv", "weapon": "ARTILLERY" },
+       { "kind": "HOLD", "force": "feklenko" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The northern edge",
+    "when": "24 to 26 August 1942",
+    "light": "DAY",
+    "frame": { "center": "@north_frame", "spanKm": 10 },
+    "shots": [
+     {
+      "text": "The works sent what they had. Workers climbed onto tanks as they came off the line and rode them into the fight.",
+      "caveat": "Saraev's account of 1943, as Samsonov quotes it, of the first to meet the enemy by the works; the committee's resolution of 23 August had ordered out not fewer than fifty or sixty tanks. Where they stood is drawn.",
+      "claims": ["rp_03", "c026"],
+      "events": [
+       { "kind": "ENTER", "force": "factory_tanks", "from": "@tractor", "to": "@tank_rear" },
+       { "kind": "ENTER", "force": "militia", "from": "@tractor", "to": "@militia_pos", "start": 0.2, "end": 1 }
+      ],
+      "advice": { "advisorRole": "LOGISTICS", "nodeId": "log_factories", "said": "On the twenty-third our City Defence Committee ordered every working tank at the Tractor Factory sent to the front, not fewer than fifty or sixty.", "verdict": "BORNE_OUT" }
+     },
+     {
+      "text": "On the twenty-fourth cadets, air-defence crews and workers' battalions fought along the Sukhaya Mechetka under General Feklenko. Some thirty tanks backed them, several fresh from the repair shop.",
+      "caveat": "Yeremenko's memoir. He also puts a regiment of the Tenth Division and the 124th Rifle Brigade there that day; Samsonov has the regiment arrive in the night to the 25th and the brigade cross the Volga only on the 27th, so they are left out. Feklenko's two thousand men are his own report of the 23rd.",
+      "claims": ["rp_02", "c065"],
+      "events": [
+       { "kind": "MOVE", "force": "xiv", "to": "@xiv_fwd", "front": ["@xiv_fwd_w", "@xiv_fwd_e"], "pace": "CHARGE", "start": 0, "end": 0.5 },
+       { "kind": "FIRE", "force": "factory_tanks", "target": "xiv", "weapon": "ARTILLERY", "start": 0.3, "end": 1 },
+       { "kind": "FIRE", "force": "feklenko", "target": "xiv", "weapon": "RIFLES", "start": 0.4, "end": 1 },
+       { "kind": "FIRE", "force": "xiv", "target": "feklenko", "weapon": "ARTILLERY", "start": 0.5, "end": 1 },
+       { "kind": "HOLD", "force": "militia" }
+      ],
+      "tally": [{ "label": "Feklenko's sector", "value": "up to 2,000 men, about 30 tanks", "allegiance": "FRIENDLY" }]
+     },
+     {
+      "text": "In the afternoon they counter-attacked. By evening the Germans were two kilometres further back.",
+      "caveat": "Yeremenko's memoir. Samsonov tells of a counter-attack on the 25th that threw the enemy back three kilometres.",
+      "claims": ["rp_02"],
+      "events": [
+       { "kind": "MOVE", "force": "xiv", "to": "@push", "front": ["@push_w", "@push_e"], "pace": "WITHDRAW", "start": 0.3, "end": 1 },
+       { "kind": "FIRE", "force": "feklenko", "target": "xiv", "weapon": "RIFLES", "start": 0, "end": 0.6 },
+       { "kind": "FIRE", "force": "factory_tanks", "target": "xiv", "weapon": "ARTILLERY", "start": 0, "end": 0.6 }
+      ],
+      "advice": { "advisorRole": "OPS", "nodeId": "ops_cut", "said": "The enemy came right up to the northern outskirts of Stalingrad, where he was stopped", "verdict": "BORNE_OUT" }
+     },
+     {
+      "text": "On the twenty-sixth a counter-attack tore three miles out of the panzer corps' front. Its commander radioed that he could not stay on the Volga. Paulus answered: Do not retreat.",
+      "caveat": "Ziemke and Bauer, from German records. They do not say which Soviet force attacked or where, so no attacker is shown.",
+      "claims": ["c213", "c197"],
+      "events": [
+       { "kind": "MOVE", "force": "xiv", "to": "@wedge", "front": ["@wedge_w", "@wedge_e"], "pace": "WITHDRAW", "start": 0, "end": 0.5 },
+       { "kind": "LOSS", "force": "xiv", "severity": "LIGHT" },
+       { "kind": "NOTE", "at": "@wedge", "text": "26 August: Do not retreat" }
+      ]
+     },
+     {
+      "text": "The Tractor Works went on. In the last week of August it handed the front tanks in large number, repaired others, and built tractors and diesel engines besides.",
+      "caveat": "Samsonov, who gives no count of the tanks.",
+      "claims": ["c222"],
+      "events": [
+       { "kind": "ENTER", "force": "new_tanks", "from": "@tractor", "to": "@spartanovka" },
+       { "kind": "HOLD", "force": "workers" },
+       { "kind": "NOTE", "at": "@tractor", "text": "23 August to 1 September: still building" }
+      ],
+      "tally": [{ "label": "Tractor Works, 23 August to 1 September", "value": "tanks uncounted; 24 tractors, 55 diesel engines", "allegiance": "FRIENDLY" }]
+     },
+     {
+      "text": "Yet its most valuable machinery was already going over the river, while the lines still ran.",
+      "caveat": "Vasilevsky's memoir, undated within the days after 23 August; it sits badly with the ban as Yeremenko tells it. The Soviet general history says much of the factory equipment crossed between 24 August and 14 September. How it was carried is not said: the craft are drawn.",
+      "claims": ["c291", "c121"],
+      "frame": { "center": "@tractor", "spanKm": 9 },
+      "events": [
+       { "kind": "ENTER", "force": "barges", "from": "@bank_north", "to": "@left_north" },
+       { "kind": "HOLD", "force": "workers" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The crossings",
+    "when": "24 August to 14 September 1942",
+    "light": "DAY",
+    "frame": { "center": "@river_frame", "spanKm": 20 },
+    "shots": [
+     {
+      "text": "And the people? On the twenty-fourth the city's own committee resolved to take women and children across the Volga. Nothing was organised until the twenty-sixth.",
+      "caveat": "Resolution No. 404-a in the archive extract; Stelnik (2025), from the committee's files, for the two days' delay. She finds no ban by Stalin on evacuating civilians: that story she calls a legend.",
+      "claims": ["c027", "c171", "c198"],
+      "events": [
+       { "kind": "NOTE", "at": "@centre", "text": "24 August: women and children to cross" },
+       { "kind": "MOVE", "force": "civ_north", "to": "@bank_north" },
+       { "kind": "LEAVE", "force": "barges", "to": "@left_north", "start": 0, "end": 0.2 }
+      ]
+     },
+     {
+      "text": "The bombers kept coming. Only on the evening of the second of September, after another mass raid, did an organised evacuation begin.",
+      "caveat": "Stelnik, from the committee's files; resolution 418-a of 3 September ordered women and children moved 'without delay'. Ziemke and Bauer have the city authorities begin evacuating non-workers on 23 August. The bombers' course is drawn.",
+      "claims": ["c176", "c293"],
+      "events": [
+       { "kind": "ENTER", "force": "bombers", "from": "@air_from", "to": "@air_over", "start": 0, "end": 0.45 },
+       { "kind": "FIRE", "force": "bombers", "at": "@centre", "weapon": "BOMBS", "start": 0.4, "end": 0.75 },
+       { "kind": "BURN", "at": "@centre", "start": 0.5 },
+       { "kind": "LEAVE", "force": "bombers", "to": "@air_from", "start": 0.75, "end": 1 },
+       { "kind": "NOTE", "at": "@bank_centre", "text": "2 September: organised evacuation" }
+      ]
+     },
+     {
+      "text": "Twenty-eight crossings worked the river. People from the factory districts went quickly; many others had to be persuaded to go.",
+      "caveat": "Vodolagin, then a secretary of the regional committee, in a memoir. No source places the crossings: two are drawn.",
+      "claims": ["c088"],
+      "events": [
+       { "kind": "MOVE", "force": "civ_centre", "to": "@bank_centre", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "ferries", "to": "@krasnoslobodsk", "start": 0.5, "end": 1 },
+       { "kind": "LEAVE", "force": "civ_north", "to": "@left_north" },
+       { "kind": "BURN", "at": "@centre" }
+      ],
+      "tally": [{ "label": "Volga crossings at work", "value": "28", "allegiance": "FRIENDLY" }]
+     },
+     {
+      "text": "By the middle of September about three hundred thousand had been ferried over. Some two hundred and fifty thousand were still in the districts the enemy took.",
+      "caveat": "The 300,000 is the postwar Soviet general history's figure for 24 August to 14 September, and Vodolagin's; it is not a document, and Stelnik criticises how the evacuation was run. The 250,000 is NKVD operational data as Stelnik cites it.",
+      "claims": ["c121", "c088", "c177"],
+      "events": [
+       { "kind": "LEAVE", "force": "civ_centre", "to": "@krasnoslobodsk", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "ferries", "to": "@bank_centre", "start": 0.5, "end": 1 },
+       { "kind": "BURN", "at": "@centre" }
+      ],
+      "tally": [
+       { "label": "Ferried across, 24 August to 14 September", "value": "about 300,000", "allegiance": "FRIENDLY" },
+       { "label": "Civilians left in districts the enemy took", "value": "about 250,000", "allegiance": "FRIENDLY" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The works as fortresses",
+    "when": "September to the end of October 1942",
+    "light": "DAY",
+    "frame": { "center": "@works_frame", "spanKm": 11 },
+    "shots": [
+     {
+      "text": "Into September the Tractor Works still built and mended tanks. From the eighth of October, heavy guns massed east of the Volga fired over the river into the city.",
+      "caveat": "Samsonov for September, without a count; Ziemke and Bauer for the guns. Sixty-Second Army's line before the works is drawn, not sourced.",
+      "claims": ["c222", "rp_city_c131"],
+      "events": [
+       { "kind": "ENTER", "force": "army62", "to": "@line62", "front": ["@line62_n", "@line62_s"], "start": 0, "end": 0.1 },
+       { "kind": "ENTER", "force": "east_guns", "to": "@east_guns", "start": 0.3, "end": 0.5 },
+       { "kind": "FIRE", "force": "east_guns", "at": "@ger_west", "weapon": "ARTILLERY", "start": 0.5, "end": 1 },
+       { "kind": "MOVE", "force": "feklenko", "to": "@nb", "front": ["@nb_w", "@nb_e"], "start": 0, "end": 0.3 },
+       { "kind": "NOTE", "at": "@east_guns", "text": "8 October: the guns open" }
+      ]
+     },
+     {
+      "text": "On the fourteenth of October the blow fell on the works themselves. By 10:00 German tanks were inside the Tractor Works.",
+      "caveat": "Ziemke and Bauer, with the German army's situation report. The approach is drawn. The fight inside the works is told from the German room in the briefing on the October city fight.",
+      "claims": ["rp_city_c153"],
+      "events": [
+       { "kind": "ENTER", "force": "pz14", "from": "@ger_west", "to": "@tractor_w", "start": 0, "end": 0.7 },
+       { "kind": "FIRE", "force": "army62", "target": "pz14", "weapon": "RIFLES", "start": 0.3, "end": 1 },
+       { "kind": "LEAVE", "force": "workers", "to": "@bank_north", "start": 0, "end": 0.2 },
+       { "kind": "NOTE", "at": "@tractor", "text": "14 October, 10:00" }
+      ]
+     },
+     {
+      "text": "Next morning they reached the Volga behind it and cut Sixty-Second Army in two.",
+      "caveat": "Ziemke and Bauer: a panzer grenadier regiment on the river by 07:00 on 15 October. The German report of the 16th claims the whole northern part of the city with the Tractor Works and the brickworks.",
+      "claims": ["rp_city_c154", "rp_city_c205"],
+      "events": [
+       { "kind": "MOVE", "force": "pz14", "to": "@bank_north", "pace": "CHARGE" },
+       { "kind": "MOVE", "force": "army62", "to": "@hold62", "front": ["@barr_n", "@hold62_s"], "pace": "WITHDRAW" },
+       { "kind": "HOLD", "force": "feklenko" }
+      ]
+     },
+     {
+      "text": "The gun factory went on the seventeenth. On the twenty-third the Germans had half the steel works, and a spearhead on the river.",
+      "caveat": "Ziemke and Bauer: the Fourteenth Panzer and 305th Infantry Divisions at the gun factory, the Seventy-Ninth Infantry Division leading at the steel works.",
+      "claims": ["rp_city_c124", "rp_city_c161"],
+      "events": [
+       { "kind": "MOVE", "force": "pz14", "to": "@barr_n", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "army62", "to": "@hold62", "front": ["@hold62_n", "@hold62_s"], "pace": "WITHDRAW", "start": 0, "end": 0.5 },
+       { "kind": "ENTER", "force": "inf79", "from": "@ger_sw", "to": "@red_w", "start": 0.4, "end": 1 },
+       { "kind": "NOTE", "at": "@barrikady", "text": "17 October" },
+       { "kind": "NOTE", "at": "@red_october", "text": "23 October" }
+      ]
+     },
+     {
+      "text": "At the end of October Sixty-Second Army still held two strips of bank, half a mile deep. One lay round Rynok and Spartakovka; the other still reached into the steel works.",
+      "caveat": "Ziemke and Bauer. Both strips are drawn from the places they name, not from a surveyed line.",
+      "claims": ["rp_city_c127"],
+      "events": [
+       { "kind": "CLASH", "forces": ["inf79", "army62"] },
+       { "kind": "HOLD", "force": "army62" },
+       { "kind": "HOLD", "force": "feklenko" },
+       { "kind": "FIRE", "force": "xiv", "target": "feklenko", "weapon": "ARTILLERY" }
+      ],
+      "tally": [{ "label": "Sixty-Second Army on the west bank", "value": "two bridgeheads, about half a mile deep", "allegiance": "FRIENDLY" }]
+     },
+     {
+      "text": "Fresh men kept crossing the river to them, as many as the ground could take, under the guns of the far bank.",
+      "caveat": "Ziemke and Bauer, from Chuikov, who call the east-bank artillery's part prominent, perhaps decisive. The crossing drawn is not a sourced one.",
+      "claims": ["rp_city_c167"],
+      "events": [
+       { "kind": "ENTER", "force": "reliefs", "from": "@east_guns", "to": "@hold62_n" },
+       { "kind": "FIRE", "force": "east_guns", "target": "pz14", "weapon": "ARTILLERY" },
+       { "kind": "HOLD", "force": "army62" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The counter-offensive",
+    "when": "19 to 23 November 1942",
+    "light": "DAY",
+    "frame": { "center": "@wide_frame", "spanKm": 190 },
+    "shots": [
+     {
+      "text": "On the nineteenth of November the guns opened on the Don, and that night the Germans were ordered to halt every attack in the city. Four days later the ring closed behind them. Stalingrad had been held.",
+      "caveat": "Ziemke and Bauer: the bombardment from the Serafimovich bridgehead, the halt order from the army group, a battalion of the Twenty-Sixth Tank Corps on the Kalach bridge early on the 22nd, the ring closed at Sovetskiy late on the 23rd. The corps' track is drawn. The story stops here because the order governed whether the city and its works would be fought for or given up, and that was now settled.",
+      "claims": ["rp_city_c144", "rp_city_c145", "rp_city_c147"],
+      "events": [
+       { "kind": "ENTER", "force": "tank26", "from": "@serafimovich", "to": "@kalach", "pace": "CHARGE" },
+       { "kind": "NOTE", "at": "@serafimovich", "text": "19 November" },
+       { "kind": "NOTE", "at": "@kalach", "text": "22 November: the bridge" },
+       { "kind": "NOTE", "at": "@centre", "text": "19 November: attacks halted" },
+       { "kind": "HOLD", "force": "army62" }
+      ],
+      "advice": { "advisorRole": "INTEL", "nodeId": "intel_line", "said": "Stalingrad will stay in our hands.", "verdict": "BORNE_OUT" }
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "The Tractor Works and the gun factory fell in October, but the city did not: its attackers were halted on 19 November and surrounded four days later.",
+   "claims": ["rp_city_c205", "rp_city_c124", "rp_city_c127", "rp_city_c145", "rp_city_c147"]
+  }
+ }
+}

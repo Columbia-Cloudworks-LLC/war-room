@@ -1,0 +1,608 @@
+{
+ "sources": [
+  {
+   "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+   "title": "Guadalcanal: The First Offensive, Chapter VII: Decision at Sea",
+   "publisher": "US Army Center of Military History (HyperWar copy)",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-1.html",
+   "title": "The Battle of Guadalcanal, 11-15 November 1942 (Combat Narratives VI), Part 1",
+   "publisher": "Office of Naval Intelligence / Naval Historical Center (HyperWar copy)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+   "title": "The Battle of Guadalcanal, 11-15 November 1942 (Combat Narratives VI), Part 2",
+   "publisher": "Office of Naval Intelligence / Naval Historical Center (HyperWar copy)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+   "title": "The Battle of Guadalcanal, 11-15 November 1942 (Combat Narratives VI), Part 3",
+   "publisher": "Office of Naval Intelligence / Naval Historical Center (HyperWar copy)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+   "title": "Japanese Monograph No. 45, History of Imperial General Headquarters, Army Section",
+   "publisher": "US Army Far East Command, Military History Section (HyperWar copy)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/28884745",
+   "title": "OpenStreetMap way 28884745 (Savo Island)",
+   "publisher": "OpenStreetMap (via Overpass API)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/790807065",
+   "title": "OpenStreetMap node 790807065 (Tulagi)",
+   "publisher": "OpenStreetMap (via Overpass API)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/292043846",
+   "title": "OpenStreetMap node 292043846 (Rabaul)",
+   "publisher": "OpenStreetMap (via Overpass API)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/2260044",
+   "title": "OpenStreetMap relation 2260044 (Espiritu Santo)",
+   "publisher": "OpenStreetMap (via Overpass API)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/20579452",
+   "title": "OpenStreetMap relation 20579452 (Russell Islands)",
+   "publisher": "OpenStreetMap (via Overpass API)",
+   "kind": "SECONDARY"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Gazetteer position of Savo Island (modern OpenStreetMap object, not a wartime source).",
+   "evidence": [
+    {
+     "url": "https://www.openstreetmap.org/way/28884745",
+     "quote": "name=Savo Island; natural=coastline; place=island",
+     "locator": "coords: Overpass API name='Savo Island' in a bounding box -> OSM way 28884745 (center -9.1323207, 159.8118968); the quote field holds the OSM tags, not page prose."
+    }
+   ],
+   "coordinates": {
+    "lat": -9.1323207,
+    "lon": 159.8118968
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Gazetteer position of Tulagi (modern OpenStreetMap object, not a wartime source).",
+   "evidence": [
+    {
+     "url": "https://www.openstreetmap.org/node/790807065",
+     "quote": "name=Tulagi; place=town",
+     "locator": "coords: Overpass API name='Tulagi' in a bounding box -> OSM node 790807065 (center -9.1015203, 160.1501398); the quote field holds the OSM tags, not page prose."
+    }
+   ],
+   "coordinates": {
+    "lat": -9.1015203,
+    "lon": 160.1501398
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Gazetteer position of Rabaul (modern OpenStreetMap object, not a wartime source).",
+   "evidence": [
+    {
+     "url": "https://www.openstreetmap.org/node/292043846",
+     "quote": "name=Rabaul; name:en=Rabaul; place=city",
+     "locator": "coords: Overpass API name='Rabaul' in a bounding box -> OSM node 292043846 (center -4.1984592, 152.1728287); the quote field holds the OSM tags, not page prose."
+    }
+   ],
+   "coordinates": {
+    "lat": -4.1984592,
+    "lon": 152.1728287
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Gazetteer position of Espiritu Santo (modern OpenStreetMap object, not a wartime source).",
+   "evidence": [
+    {
+     "url": "https://www.openstreetmap.org/relation/2260044",
+     "quote": "name=Espiritu Santo; name:en=Espiritu Santo; place=island",
+     "locator": "coords: Overpass API name='Espiritu Santo' in a bounding box -> OSM relation 2260044 (center -15.1562826, 166.9006974); the quote field holds the OSM tags, not page prose."
+    }
+   ],
+   "coordinates": {
+    "lat": -15.1562826,
+    "lon": 166.9006974
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Gazetteer position of Russell Islands (modern OpenStreetMap object, not a wartime source).",
+   "evidence": [
+    {
+     "url": "https://www.openstreetmap.org/relation/20579452",
+     "quote": "name=Russell Islands; place=archipelago",
+     "locator": "coords: Overpass API name='Russell Islands' in a bounding box -> OSM relation 20579452 (center -9.0616009, 159.1982514); the quote field holds the OSM tags, not page prose."
+    }
+   ],
+   "coordinates": {
+    "lat": -9.0616009,
+    "lon": 159.1982514
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: Halsey, as Commander South Pacific, had his flagship Argonne in Noumea Harbor (Miller records the flagship there at the October conference).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "Vandegrift had reported in person to Admiral Halsey aboard the flagship Argonne in Noumea Harbor.",
+     "locator": "Miller ch. VII, 'Decision at Sea', second paragraph (about 20 October 1942)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: by 12 November Allied aircraft had reported a large Japanese force gathering at Buin-Faisi-Tonolei, and the US estimate counted two carriers among it.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-1.html",
+     "quote": "By 12 November these were estimated to include 2 carriers, 4 battleships, 5 heavy cruisers, about 30 destroyers, and the transports necessary for a decisive invasion attempt.",
+     "locator": "ONI Combat Narrative VI, Part 1, introduction"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: Allied aircraft counted at least 60 Japanese ships in the Buin-Faisi-Tonolei anchorages before the battle (aircraft report as given by ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-1.html",
+     "quote": "Our aircraft noted at least 60 --3-- ships in the Buin-Faisi-Tonolei anchorages, including 4 probable battleships, 6 cruisers, and 33 destroyers.",
+     "locator": "ONI Combat Narrative VI, Part 1, introduction (the '--3--' is the printed page marker)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: Task Force KING (Enterprise, Washington, South Dakota) was ordered out of Noumea by Halsey and did not get under way until noon on Wednesday 11 November.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "Task Force KING did not get underway from Noumea till Wednesday noon.",
+     "locator": "ONI Part 2, preliminary section (Wed 11 Nov)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: at noon on Thursday 12 November Task Force KING, carrying the two battleships, was at 19 deg 48.4 min S, 163 deg 35.1 min E (the ONI log).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "Thursday, 12 November 1200 Task Force KING reaches latitude 19°48.4' S., longitude 163°35.1' E.",
+     "locator": "ONI Part 2, preliminary chronology"
+    }
+   ],
+   "coordinates": {
+    "lat": -19.8067,
+    "lon": 163.585
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: on the morning of Friday 13 November the Enterprise, with Task Force KING, was at 14 deg 44 min S, 161 deg 28 min E, about 270 miles south of Guadalcanal (ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "At 0615 on Friday, the Enterprise, which was now at latitude 14°44' S., longitude 161°28' E. (about 270 miles south of Guadalcanal), began launching the dawn search.",
+     "locator": "ONI Part 2, 'Action on Friday, the 13th'"
+    }
+   ],
+   "coordinates": {
+    "lat": -14.7333,
+    "lon": 161.4667
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: on Friday 13 November Guadalcanal reported an enemy carrier east of Malaita, and a later search plane sighted one 'resembling the Saratoga'; ONI says later reports suggested the first may have been a seaplane tender.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "a report was received from Guadalcanal which indicated that an enemy carrier was operating east of Malaita Island. Later reports suggested that this vessel may have been a seaplane tender.",
+     "locator": "ONI Part 2, Friday 13 Nov, about 1358"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "At 0850 an Army search plane sighted an enemy carrier, resembling the Saratoga, with an Ise-class battleship and three destroyers at latitude 05°45' S., longitude 161°20' E., on course 000° T.",
+     "locator": "ONI Part 2, Friday 13 Nov 0850"
+    }
+   ],
+   "coordinates": {
+    "lat": -5.75,
+    "lon": 161.3333
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: on the morning of 13 November a B-17 from Espiritu Santo found 12 Japanese transports with 4 light cruisers and 6 destroyers withdrawing, at 7 deg 30 min S, 156 deg 30 min E, off Vella Lavella (ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "a B-17 search plane from Espiritu Santo located 12 transports escorted by 4 light cruisers and 6 destroyers still withdrawing slowly on course 330° T. in latitude 07°30' S., longitude 156°30' E. (off the northwestern tip of Vella Lavella Island).",
+     "locator": "ONI Part 2, 'Action on Friday', transport paragraph"
+    }
+   ],
+   "coordinates": {
+    "lat": -7.5,
+    "lon": 156.5
+   }
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "US side: COMSOPAC (Halsey) constituted the two battleships and four destroyers a separate striking unit under Rear Admiral Lee on 13 November, to operate east of Savo and intercept bombardment forces that night; the ONI log times it at 1653.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "COMSOPAC directed that the battleships and four destroyers of Task Force KING be constituted a separate striking unit under Rear Admiral Willis A. Lee, Jr., to operate east of Savo Island and intercept enemy bombardment forces which might arrive that night.",
+     "locator": "ONI Part 2, Friday 13 Nov (about three hours after 1358)"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "1653 Washington, South Dakota, four DD's are constituted separate striking force under Admiral Lee.",
+     "locator": "ONI Part 2, chronology box 'Action on Friday, the 13th'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: Lee's force, detached on the evening of 13 November, was too far south to reach Guadalcanal before 0800 next morning, so it could not meet the night bombardment of 13-14 November (ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "Task Force KING had remained too far south for Admiral Lee to be able to arrive at Guadalcanal before 0800 the next morning",
+     "locator": "ONI Part 2, Friday 13 Nov evening, after the 1929 detachment"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: Halsey then ordered Task Force KING to a daylight position at 11 deg 30 min S, 158 deg 30 min E, about 125 miles southwest of Guadalcanal (ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "Later Admiral Halsey ordered Task Force KING to reach an approximate daylight position of latitude 11°30' S., longitude 158°30' E. (about 125 miles southwest of Guadalcanal).",
+     "locator": "ONI Part 2, Friday 13 Nov night"
+    }
+   ],
+   "coordinates": {
+    "lat": -11.5,
+    "lon": 158.5
+   }
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: at 0518 on 14 November COMSOPAC told the Enterprise group, then about 200 miles southwest of Guadalcanal, to go northwest and attack the convoy while keeping about 100 miles from the Solomons chain.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "At 0518 on the 14th COMSOPAC directed Task Force KING (the Enterprise), which was then about 200 miles southwest of Guadalcanal, to proceed northwest to attack the convoy, remaining about 100 miles from the Solomon chain.",
+     "locator": "ONI Part 2, Saturday 14 Nov"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: the battleship group (Task Force LOVE) was ordered to follow the same northwesterly course about 50 miles from the islands, and by noon on 14 November was about 50 miles southwest of Guadalcanal.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "Task Force LOVE (the Washington and South Dakota) was ordered to operate along the same general northwesterly course, staying about 50 miles from the islands.",
+     "locator": "ONI Part 2, Saturday 14 Nov"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+     "quote": "reached a point about 50 miles southwest of Guadalcanal before noon on Saturday, 14 November.",
+     "locator": "ONI Part 3, 'Approach of Task Force LOVE'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: Miller has Lee's two battleships and four destroyers passing the southeastern tip of Guadalcanal about noon on 14 November and entering the channel shortly before midnight.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "the two battleships and four destroyers passed the southeastern tip of Guadalcanal about noon on 14 November. Shortly before midnight, they entered the channel.",
+     "locator": "Miller ch. VII, 'Night Battleship Action, 14-15 November'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: on 14 November Task Force LOVE rounded Savo Island clockwise, steering 090 degrees (east) with Savo 11 miles to starboard, then 150 degrees between Savo and Florida Island; PT boats reported it as an enemy at 2317.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+     "quote": "2130 Course changed to 090° T. to round Savo, 11 miles to starboard. 2249 Course changed to 150° T. to pass between Savo and Florida Island. 2317 Task Force reported as enemy by PT boats.",
+     "locator": "ONI Part 3, chronology box 'Approach of Task Force LOVE'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: at midnight (0000, 15 November) Task Force LOVE was 13.5 miles southeast of the southernmost point of Savo, the position Halsey had set for midnight.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+     "quote": "By 0000 Task Force LOVE was 13.5 miles southeast of the southernmost point of Savo, in the location set for midnight by Admiral Halsey.",
+     "locator": "ONI Part 3, battleship night action"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Japanese side (Army General Staff view): the convoy of eleven fast transports was meant to strengthen the 17th Army after its failed 24 October offensive.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+     "quote": "In an effort to strengthen the 17th Army, whose offensive on 24 October had failed, the Army General Staff attempted to send a convoy of eleven fast transports with reinforcements and supplies to this area.",
+     "locator": "Monograph 45, 'Southeast Area Operations (November - December 1942)', p. 108"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: after the night action of 12-13 November the transport group retired toward Buin; the Americans placed it, on the morning of 13 November, off the northwest tip of Vella Lavella (see the B-17 report).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "the enemy transport group which had originally been scheduled to make a landing the next night retired toward Buin.",
+     "locator": "ONI Part 2, 'Action on Friday, the 13th'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: Miller says the convoy left the waters near northern New Georgia, where it had stood by since 13 November, and sailed down the Slot on 14 November; the ONI places the Allied sighting at 0830 about 20 miles north of New Georgia.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "On 14 November it left the waters near northern New Georgia, where it had been standing by since 13 November, to sail southward down the Slot.",
+     "locator": "Miller ch. VII, 'Bombing the Japanese Transports, 14 November'"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "At 0830 COMSOWESPAC reported that 12 transports had been sighted at latitude 07°55' S., longitude 157°45' E., about 20 miles north of the central portion of New Georgia.",
+     "locator": "ONI Part 2, 'Attacks on the Transports', Saturday 14 Nov"
+    }
+   ],
+   "coordinates": {
+    "lat": -7.9167,
+    "lon": 157.75
+   }
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "US side: a Southwest Pacific patrol plane discovered the Japanese convoy at 0830 on 14 November, Miller giving about 150 miles from Guadalcanal.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "A Southwest Pacific patrol plane, lending support to the South Pacific, discovered the convoy at 0830, 14 November, about 150 miles from Guadalcanal.",
+     "locator": "Miller ch. VII, 'Bombing the Japanese Transports, 14 November'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: ONI records the transports 'milling around' about 60 miles northwest of Savo Island by 1800 on 14 November.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "By 1800 the transports were milling around about 60 miles northwest of Savo Island.",
+     "locator": "ONI Part 2, 'Attacks on the Transports', Saturday 14 Nov"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: the Army General Staff history places the attack on the convoy on 14 November in the waters northwest of Russell Island.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+     "quote": "On 14 November the convoy was attacked by a strong enemy air force in the waters northwest of Russell Island.",
+     "locator": "Monograph 45, p. 108"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: on the morning of 15 November the four surviving transports lay at Tassafaronga, three beached and unloading and one pulling north toward Doma Reef (Miller).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "When day broke on 15 November the Americans saw, lying at Tassafaronga in plain view, the four surviving transports of the force which had been hit the day before.",
+     "locator": "Miller ch. VII, after 'Night Battleship Action'"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "Three were beached and unloading, while the fourth was slowly pulling northward toward Doma Reef.",
+     "locator": "Miller ch. VII, same paragraph"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: the bombardment group that fought on the night of 14-15 November (Kirishima, two heavy and two light cruisers, nine destroyers) had turned back toward Guadalcanal to cover the transports (Miller).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "the heavy bombardment force which had fought the American cruisers on the night of 12-13 November turned back toward Guadalcanal to cover the approach of the transports.",
+     "locator": "Miller ch. VII, 'Night Battleship Action, 14-15 November'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: the Americans sighted a Japanese force of two battleships, one light cruiser and 11 destroyers at 8 deg 09 min S, 157 deg 55 min E early on 14 November, heading 130 degrees at 25 knots ahead of the transports.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+     "quote": "an enemy force of 2 battleships, 1 light cruiser, and 11 destroyers had been sighted early that morning (latitude 08°09' S., longitude 157°55' E., course 130°, speed 25) preceding the transport group.",
+     "locator": "ONI Part 3, 'Approach of Task Force LOVE'"
+    }
+   ],
+   "coordinates": {
+    "lat": -8.15,
+    "lon": 157.9167
+   }
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side (Mikawa's 8th Fleet cruisers): Miller says a second force of three heavy and two light cruisers and four destroyers entered Sealark Channel early on 14 November, then retired.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "These ships belonged to a second Japanese force which, consisting of three heavy and two light cruisers and four destroyers from the Outer South Seas Supporting Unit of the 8th Fleet, had entered Sealark Channel early on the morning of 14 November.",
+     "locator": "Miller ch. VII, 'Bombing the Japanese Transports, 14 November'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: at dawn on 13 November the American air search found the damaged Hiei northwest of Savo Island, with a destroyer circling her.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "dawn found the damaged Japanese battleship Hiyei lying northwest of Savo Island.",
+     "locator": "ONI Part 2, 'Action on Friday, the 13th'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: ONI locates Hiei at 0923 on 13 November north of Savo, heading west, with a light cruiser that seemed out of control.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "At 0923 she was located north of Savo, heading west, with a light cruiser which was apparently out of control.",
+     "locator": "ONI Part 2, 'Action on Friday, the 13th'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: in the afternoon of 13 November Hiei lay about 10 miles north of Savo, nearly dead in the water with her bow headed north (ONI).",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+     "quote": "which lay about 10 miles north of Savo and was practically dead in the water with her bow headed north.",
+     "locator": "ONI Part 2, 'Action on Friday', Guadalcanal-based strike"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: Miller says Hiei was struck 85 times in the night action and was scuttled by her crew on the night of 14 November.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "The Hiei, the principal American target, had been struck eighty-five times in the battle, and was out of control.",
+     "locator": "Miller ch. VII, 'Cruisers Versus Battleships'"
+    },
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+     "quote": "Planes from Henderson Field attacked her steadily all day, and on the night of 14 November she was scuttled by her crew.",
+     "locator": "Miller ch. VII, same paragraph"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Japanese side: ONI counted 44 ships in the Shortland Island harbors on 12 November and only 9 on the morning of 15 November.",
+   "evidence": [
+    {
+     "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+     "quote": "On the morning of the 15th only 9 ships were sighted in the Shortland Island harbors, as against the 44 which were there on the 12th.",
+     "locator": "ONI Part 3, 'Observations'"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "Coordinates for Cape Esperance, Tassafaronga, Lunga Point, Henderson Field, Shortland Islands, Faisi, Truk (Chuuk), Noumea, Ontong Java, New Georgia and Santa Isabel: Nominatim returned HTTP 429 for this IP and the Overpass API timed out or errored; GeoNames needs an account. Only Savo, Tulagi, Rabaul, Espiritu Santo and the Russell Islands were resolved.",
+  "Where Tanaka's transports turned back on 13 November and the convoy's track from the Shortlands: no free page opened gives it. Miller says only that it stood by near northern New Georgia; ONI gives the B-17 sighting off Vella Lavella.",
+  "Kondo's and Mikawa's routes and Kondo's waiting area (Ontong Java): not in any HyperWar page opened (Miller ch. VII, ONI parts 1-3, Hough et al. ch. 4-7). combinedfleet.com TROM pages were unreachable at the URLs tried; history.navy.mil failed a certificate check here.",
+  "Truk and Combined Fleet headquarters aboard Yamato: no page opened placed Yamamoto at Truk on 13 November.",
+  "Lee about 350 miles away: not found; ONI gives the Enterprise group about 270 miles south of Guadalcanal at 0615 on 13 November and about 125 miles southwest at the next daylight position.",
+  "Exact hour of Halsey's decision: ONI gives COMSOPAC's order about three hours after 1358 and the log entry 1653; no page opened says where Halsey was that afternoon beyond the Argonne at Noumea in October."
+ ]
+}

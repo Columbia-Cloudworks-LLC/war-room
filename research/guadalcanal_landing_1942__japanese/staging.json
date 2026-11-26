@@ -1,0 +1,664 @@
+{
+ "briefingId": "guadalcanal_landing_1942__japanese",
+ "places": {
+  "truk": {
+   "lat": 7.4169,
+   "lon": 151.7819,
+   "label": "Truk"
+  },
+  "guam": {
+   "lat": 13.45,
+   "lon": 144.7652,
+   "label": "Guam"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_orders",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Tokyo’s orders and the forces to hand",
+   "caption": "The orders of 13 August and the forces available, from the Marine and Army official histories.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The orders of the 13th",
+    "lines": [
+     "13 August: Tokyo orders the Seventeenth Army to take over the ground action on Guadalcanal",
+     "Not enough troops under Seventeenth Army command to send strong forces at once",
+     "South Seas Detachment committed: Buna, the Kokoda trail, Port Moresby",
+     "Ichiki Detachment: ordered from Guam to Truk on 10 August, landed at Truk on the 12th, attached to the 35th Brigade",
+     "A combat team of about 2,000 men, built on the 2d Battalion, 28th Infantry; formed to land at Midway",
+     "The 35th (Kawaguchi) Brigade is in the Palau Islands",
+     "The plan: part of the 28th Infantry and the Yokosuka naval landing force first, the 35th Brigade afterwards: about 6,000 men"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_pearl_harbor_guadalcanal",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_japanese_monograph_no"
+   ]
+  },
+  {
+   "exhibitId": "doc_enemy_ashore",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What Rabaul knows of the enemy",
+   "caption": "The signals and estimates of 7 to 13 August, from the Marine and Army official histories.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The enemy ashore",
+    "lines": [
+     "7 August, morning: Tulagi tells the 25th Air Flotilla it is under attack, landings have begun, equipment is being destroyed",
+     "Last message, about 08:10: enemy strength overwhelming; the garrison will defend to the last man",
+     "Judgment at Rabaul: a reconnaissance in force, perhaps 2,000 men",
+     "Some estimate only 1,000 Americans ashore",
+     "A modest force sent quickly can overwhelm them",
+     "In Tokyo, no means of ascertaining the actual extent of the enemy’s counter-offensive",
+     "If only the spearhead of a large counter-offensive, victory or defeat hangs in the balance"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_history_usmc_operations",
+    "ibiblio_first_offensive_marine",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_guadalcanal_first_offensive_3"
+   ]
+  },
+  {
+   "exhibitId": "doc_savo_report",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The night action off Savo",
+   "caption": "The Eighth Fleet’s reports of 8 to 10 August, from the Marine and Army official histories.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Savo, 8 August",
+    "lines": [
+     "Noon, 8 August, floatplane: 18 transports, 6 cruisers, 19 destroyers and a battleship off Guadalcanal, divided by Savo Island",
+     "Reported: 8 cruisers and 6 destroyers sunk, no enemy warship left afloat",
+     "Mikawa withdrew: unwilling to risk further action, fearing aircraft at daylight",
+     "Another report: ten transports and most of the escorting forces destroyed",
+     "Chokai returned to Rabaul on 10 August; Mikawa’s flag ashore"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_disaster_at_savo",
+    "ibiblio_japanese_monograph_no",
+    "ibiblio_guadalcanal_first_offensive_2",
+    "combinedfleet_ijn_chokai_tabular"
+   ]
+  },
+  {
+   "exhibitId": "doc_shipping",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What can be carried",
+   "caption": "The shipping position and the estimates behind the plan, from the Army official history and Miller’s account.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Ships and estimates",
+    "lines": [
+     "First intention: the Kawaguchi Force first; a shortage of ships prevents it",
+     "Can go at once: one infantry battalion and one engineer company of the Ichiki Detachment, under Ichiki, in six destroyers from Truk",
+     "The remainder of the detachment, and the 35th Brigade, to follow",
+     "The Army’s planning for the force needed apparently rested on its experience in China and Malaya",
+     "The estimate of the enemy: a small force, some say only 1,000 men",
+     "About 6,000 men proposed in all"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_japanese_monograph_no"
+   ]
+  },
+  {
+   "exhibitId": "doc_moresby",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The Port Moresby commitment",
+   "caption": "The Army’s orders for Port Moresby, from the Marine and Army official histories.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Port Moresby",
+    "lines": [
+     "18 July: the South Seas Detachment ordered to land at Buna, cross the Kokoda trail and capture Port Moresby",
+     "28 July: Army-Navy agreement for the overland attack published, after Hyakutake recommended suspending the sea-borne attack",
+     "7 August: the Americans land just as the main force of the South Seas Detachment begins the Port Moresby invasion",
+     "Not enough troops under Seventeenth Army command to send strong forces to Guadalcanal"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_japanese_monograph_no",
+    "ibiblio_guadalcanal_first_offensive"
+   ]
+  }
+ ],
+ "beats": {
+  "ops_orders": [
+   {
+    "gesture": {
+     "kind": "SIGNAL",
+     "refs": [
+      {
+       "featureId": "site_rabaul"
+      }
+     ],
+     "note": "orders from Tokyo, the thirteenth"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "route_kokoda"
+      }
+     ]
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      "@guam",
+      "@truk"
+     ],
+     "earlier": "the twelfth",
+     "note": "Ichiki Detachment landed at Truk"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      6
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_rabaul"
+      },
+      {
+       "featureId": "zone_lunga"
+      }
+     ],
+     "note": "how soon, and with how many"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   }
+  ],
+  "intel_enemy": [
+   {
+    "focus": [
+     "site_tulagi"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SIGNAL",
+     "refs": [
+      {
+       "featureId": "site_tulagi"
+      },
+      {
+       "featureId": "site_rabaul"
+      }
+     ],
+     "earlier": "the morning of the seventh",
+     "note": "Tulagi: under attack"
+    },
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tulagi"
+      }
+     ],
+     "earlier": "about ten minutes past eight",
+     "note": "will defend to the last man"
+    },
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy_ashore",
+     "highlight": [
+      6
+     ]
+    }
+   }
+  ],
+  "intel_savo": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_savo"
+      }
+     ],
+     "earlier": "the night of the eighth",
+     "note": "Eighth Fleet cruisers and a destroyer"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_savo"
+      }
+     ],
+     "earlier": "noon that day",
+     "note": "the ships divided by Savo Island"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_savo"
+      }
+     ],
+     "earlier": "after dark",
+     "note": "engaged"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_savo"
+      }
+     ],
+     "earlier": "the night of the eighth",
+     "note": "reported: eight cruisers and six destroyers sunk"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_savo"
+      }
+     ],
+     "earlier": "the night of the eighth",
+     "note": "led northward, away from Savo"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_savo"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_rabaul"
+      }
+     ],
+     "earlier": "the tenth",
+     "note": "Chokai returned to Rabaul"
+    },
+    "exhibit": {
+     "exhibitId": "doc_savo_report",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_savo"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_savo_report"
+    }
+   }
+  ],
+  "ops_shipping": [
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      "@truk",
+      {
+       "featureId": "zone_lunga"
+      }
+     ],
+     "note": "six destroyers from Truk"
+    },
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping"
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_lunga"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_shipping",
+     "highlight": [
+      5
+     ]
+    }
+   }
+  ],
+  "ops_moresby": [
+   {
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "route_kokoda"
+      }
+     ],
+     "note": "Buna, Kokoda trail, Port Moresby"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "route_kokoda"
+      }
+     ],
+     "note": "ordered: Buna, Kokoda trail, Port Moresby",
+     "earlier": "the eighteenth of July"
+    },
+    "exhibit": {
+     "exhibitId": "doc_moresby",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "route_kokoda"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_moresby",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "route_kokoda"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_moresby",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tulagi"
+      },
+      {
+       "featureId": "zone_lunga"
+      }
+     ],
+     "note": "landings of 7 August",
+     "earlier": "the seventh of August"
+    },
+    "exhibit": {
+     "exhibitId": "doc_moresby",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_rabaul"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_moresby",
+     "highlight": [
+      3
+     ]
+    }
+   }
+  ]
+ }
+}

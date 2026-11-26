@@ -1,0 +1,611 @@
+{
+ "sheet": {
+  "title": "First Wave Landings (Infantry)",
+  "tracedFrom": "Historical Division, War Department, \"Omaha Beachhead\" (American Forces in Action series, 1945), Map V \"First Wave Landings (Infantry)\", bar 0-1000 yards, as scanned on HyperWar; drawn after the landings; the sheet notes \"Armored units cannot be accurately placed\"",
+  "whose": "AFTER",
+  "image": "research/normandy_1944__common/works/maps/hyperwar-cmh-omaha-V-first-wave.jpg",
+  "pageUrl": "https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/index.html",
+  "imageUrl": "https://www.ibiblio.org/hyperwar/USA/USA-A-Omaha/maps/USA-A-Omaha-V.jpg",
+  "informationDated": "6 June 1944 (first wave, H-hour 06:30; Company L, 16th Infantry at 07:00 as printed); drawn after the landings",
+  "fit": {
+   "points": 10,
+   "rmsMetres": 16.6,
+   "worstMetres": 29.2,
+   "holdoutPoints": 3,
+   "holdoutRmsMetres": 15.9
+  },
+  "georeference": {
+   "lon": [
+    8.062285890923817e-05,
+    -3.5096688219429346e-05,
+    -0.9062990526016539
+   ],
+   "lat": [
+    -2.4517624414302395e-05,
+    -5.502298406482674e-05,
+    49.40257637065531
+   ]
+  },
+  "fitNote": "Same base drawing as Omaha Beachhead Map II but redrawn at another aspect: fitted to the beach strip only (two road junctions read from OpenStreetMap and eleven strongpoint crescents whose coordinates come from the fit of Map II). South of the bluffs the sheet departs from the ground by up to about 100 m, so nothing south of the strongpoints is traced from it."
+ },
+ "lines": [
+  {
+   "id": "omahaV_land_c2rn",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with an arrow to the water line",
+   "label": "C Co, 2d Ranger Battalion (printed \"C\" and \"2 Rn\")",
+   "note": "landing: C Co, 2d Ranger Battalion (printed \"C\" and \"2 Rn\"); an arrow to the water line, no bracket",
+   "date": "1944-06-06",
+   "px": [
+    143.2,
+    276.4
+   ],
+   "position": {
+    "lat": 49.383857,
+    "lon": -0.904455
+   },
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_a",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "A Co (printed \"A\")",
+   "note": "landing: A Co (printed \"A\"); bracket from x 173 to x 294 on the sheet; the symbol carries no regiment number",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     173.4,
+     280.5
+    ],
+    [
+     294.3,
+     292.7
+    ]
+   ],
+   "px": [
+    234,
+    286.6
+   ],
+   "position": {
+    "lat": 49.38107,
+    "lon": -0.897492
+   },
+   "span": [
+    {
+     "lat": 49.382891,
+     "lon": -0.902164
+    },
+    {
+     "lat": 49.379256,
+     "lon": -0.892845
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_f",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "F Co (printed \"F\")",
+   "note": "landing: F Co (printed \"F\"); bracket on the water line; the symbol carries no regiment number",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     447,
+     307.7
+    ],
+    [
+     526.6,
+     313.2
+    ]
+   ],
+   "px": [
+    487,
+    310.5
+   ],
+   "position": {
+    "lat": 49.373552,
+    "lon": -0.877933
+   },
+   "span": [
+    {
+     "lat": 49.374686,
+     "lon": -0.88106
+    },
+    {
+     "lat": 49.372432,
+     "lon": -0.874835
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_g4sec",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "G Co, 4 sections (printed \"G (4 sec)\")",
+   "note": "landing: G Co, 4 sections (printed \"G (4 sec)\"); drawn as a second row seaward of the water line; its arrows stop short of the line, so the span is as printed, not on the beach",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     478.9,
+     281.6
+    ],
+    [
+     538.4,
+     285.5
+    ]
+   ],
+   "px": [
+    508.7,
+    283.5
+   ],
+   "position": {
+    "lat": 49.374505,
+    "lon": -0.875236
+   },
+   "span": [
+    {
+     "lat": 49.37534,
+     "lon": -0.877572
+    },
+    {
+     "lat": 49.373667,
+     "lon": -0.872912
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_g2sec",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "G Co, 2 sections (printed \"G (2 sec)\")",
+   "note": "landing: G Co, 2 sections (printed \"G (2 sec)\"); bracket on the water line",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     551.6,
+     313.2
+    ],
+    [
+     590.7,
+     315
+    ]
+   ],
+   "px": [
+    571.2,
+    314
+   ],
+   "position": {
+    "lat": 49.371295,
+    "lon": -0.871268
+   },
+   "span": [
+    {
+     "lat": 49.371819,
+     "lon": -0.87282
+    },
+    {
+     "lat": 49.370762,
+     "lon": -0.869731
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_e2sec_116",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with an arrow to the water line",
+   "label": "E Co, 2 sections, 116th (printed \"E (2 sec)\" and \"116\")",
+   "note": "landing: E Co, 2 sections, 116th (printed \"E (2 sec)\" and \"116\"); an arrow to the water line, no bracket",
+   "date": "1944-06-06",
+   "px": [
+    787,
+    319
+   ],
+   "position": {
+    "lat": 49.365729,
+    "lon": -0.854045
+   },
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_e_16",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with an arrow to the water line",
+   "label": "E Co, 16th (printed \"E\" and \"16\")",
+   "note": "landing: E Co, 16th (printed \"E\" and \"16\"); an arrow to the water line, no bracket",
+   "date": "1944-06-06",
+   "px": [
+    818.6,
+    319
+   ],
+   "position": {
+    "lat": 49.364954,
+    "lon": -0.851497
+   },
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_f_minus_16",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "F Co less one part, 16th (printed \"F (-)\")",
+   "note": "landing: F Co less one part, 16th (printed \"F (-)\"); bracket on the water line; the symbol carries no regiment number",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     840.6,
+     319
+    ],
+    [
+     893.9,
+     309.4
+    ]
+   ],
+   "px": [
+    867,
+    314
+   ],
+   "position": {
+    "lat": 49.364042,
+    "lon": -0.847419
+   },
+   "span": [
+    {
+     "lat": 49.364415,
+     "lon": -0.849723
+    },
+    {
+     "lat": 49.363636,
+     "lon": -0.845089
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_intermingled",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "Intermingled E (5 sec) 16th, E (4 sec) 116th and F (3 sec) 16th (printed \"(intermingled)\")",
+   "note": "landing: Intermingled E (5 sec) 16th, E (4 sec) 116th and F (3 sec) 16th (printed \"(intermingled)\"); one bracket on the water line under three stacked unit symbols: \"E (5 sec) 16\", \"E (4 sec) 116\", \"F (3 sec) 16\"",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     900,
+     310
+    ],
+    [
+     1010.8,
+     301.7
+    ]
+   ],
+   "px": [
+    955.4,
+    306
+   ],
+   "position": {
+    "lat": 49.362315,
+    "lon": -0.840012
+   },
+   "span": [
+    {
+     "lat": 49.363453,
+     "lon": -0.844618
+    },
+    {
+     "lat": 49.361194,
+     "lon": -0.835394
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_land_l_0700",
+   "kind": "POST",
+   "legend": "Actual landings",
+   "means": "where the first wave of this unit came ashore, as the sheet draws it",
+   "printedAs": "blue unit symbol with a bracket on the water line",
+   "label": "L Co (printed \"L (0700)\")",
+   "note": "landing: L Co (printed \"L (0700)\"); the sheet prints the time 0700 beside the symbol; bracket on the water line",
+   "date": "1944-06-06",
+   "spanPx": [
+    [
+     1042.8,
+     292.8
+    ],
+    [
+     1088.6,
+     285.8
+    ]
+   ],
+   "px": [
+    1065.7,
+    289.3
+   ],
+   "position": {
+    "lat": 49.36053,
+    "lon": -0.830533
+   },
+   "span": [
+    {
+     "lat": 49.360899,
+     "lon": -0.832502
+    },
+    {
+     "lat": 49.360161,
+     "lon": -0.828564
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gap_dogwhite_1",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "one of a pair of marks 12 px apart at the Dog White / Dog Red boundary; each is a vertical bar across the beach",
+   "date": "1944-06-06",
+   "px": [
+    [
+     387.5,
+     309
+    ],
+    [
+     387.5,
+     338
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.376074,
+     "lon": -0.885903
+    },
+    {
+     "lat": 49.374478,
+     "lon": -0.88692
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gap_dogwhite_2",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "the second of that pair",
+   "date": "1944-06-06",
+   "px": [
+    [
+     399,
+     309
+    ],
+    [
+     399,
+     338
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.375792,
+     "lon": -0.884975
+    },
+    {
+     "lat": 49.374196,
+     "lon": -0.885993
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gap_easygreen_1",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "one of a pair of marks 11 px apart in Easy Green",
+   "date": "1944-06-06",
+   "px": [
+    [
+     566.5,
+     318.5
+    ],
+    [
+     566.5,
+     344.5
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.371162,
+     "lon": -0.871804
+    },
+    {
+     "lat": 49.369732,
+     "lon": -0.872717
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gap_easygreen_2",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "the second of that pair",
+   "date": "1944-06-06",
+   "px": [
+    [
+     577.5,
+     319.5
+    ],
+    [
+     577.5,
+     344.5
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.370838,
+     "lon": -0.870953
+    },
+    {
+     "lat": 49.369462,
+     "lon": -0.87183
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gaps4_west_bar",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "west end of the stretch labelled \"4 gaps in obstacles\"",
+   "date": "1944-06-06",
+   "px": [
+    [
+     696,
+     323
+    ],
+    [
+     696,
+     353.6
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.36774,
+     "lon": -0.861522
+    },
+    {
+     "lat": 49.366056,
+     "lon": -0.862596
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gaps4_east_bar",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "east end of the stretch labelled \"4 gaps in obstacles\"",
+   "date": "1944-06-06",
+   "px": [
+    [
+     839,
+     323
+    ],
+    [
+     839,
+     351
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.364234,
+     "lon": -0.849993
+    },
+    {
+     "lat": 49.362693,
+     "lon": -0.850975
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  },
+  {
+   "id": "omahaV_gaps4_span",
+   "kind": "OBSTACLES",
+   "obstacle": null,
+   "gap": true,
+   "legend": "Gaps cleared in obstacles",
+   "means": "a gap cleared in the beach obstacles, as the sheet marks it",
+   "printedAs": "red hatched bar with a blue bracket",
+   "label": null,
+   "note": "the sheet prints \"4 gaps in obstacles\" on a double arrow between the two bars; it does not place the four gaps singly",
+   "date": "1944-06-06",
+   "px": [
+    [
+     696,
+     338.9
+    ],
+    [
+     839,
+     338.9
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.366865,
+     "lon": -0.86208
+    },
+    {
+     "lat": 49.363359,
+     "lon": -0.850551
+    }
+   ],
+   "side": "GERMAN",
+   "sheetKey": "omahaV"
+  }
+ ]
+}

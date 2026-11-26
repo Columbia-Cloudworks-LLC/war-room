@@ -1,0 +1,11 @@
+# Research report: waterloo_1815__french
+
+- **Decision moment:** Napoleon at Le Caillou, about 8 am, 18 June 1815.
+- **Advisors:** Soult (LOGISTICS), Reille (OPS), Drouot (WEATHER), Jérôme Bonaparte (INTEL).
+- **Counts:** 20 dossier sources, 154 claims (46 verified by 3 votes, 107 sourced only, 1 cut). The briefing cites 18 sources across 5 nodes and 7 map features.
+- **Method (lean, shared with the other Waterloo briefing):** 2 side-specific scouts plus 3 shared scouts (positions, outcome, counterfactuals); 3-vote verification of only the HIGH claims the briefing uses, shared claims verified once and applied to both dossiers; one independent fact-check (see fact-check.md). All subagents ran on Sonnet.
+- **Source-kind decision (needs the owner's sign-off):** Houssaye, Ropes, Siborne and Chesney were classed ACADEMIC rather than SECONDARY. There is no official history of Waterloo, and under the rule that a HIGH claim needs a strong-kind source or two secondary publishers, most verified claims rest on one of these documented standard histories. If they should count only as SECONDARY, most of the briefing is unusable until second sources are found.
+- **Attributed assessments** (the counterfactual outcomes: "Clausewitz judges...", "Ropes argues...") were treated as LOW risk when the quote was machine-found on the page, and not sent to verifiers.
+- **Skin and map:** placeholder `wwii-plotting-room` skin; new `BELGIAN_BRABANT` theater (inland, so the basemap is plain land with place names). Coordinates are modern Nominatim centroids for the places the sources name (gazetteer.md).
+- **Gutenberg was down** during the run, so texts were read from archive.org full-text copies (OCR). `check:sources` gained a hyphen-tolerant fallback for OCR line breaks.
+- **Notable cuts and caveats:** the French order of battle and the first-line map plot (not formed until later that morning: a hindsight leak caught in fact-check); Napoleon's "ninety chances in a hundred" (Gourgaud gives eighty; not used); Haxo's reconnaissance (after the conference); Milhaud's evening report (refuted as worded); the 10 am letter to Grouchy appears only in the debrief. Reille's remark is disputed (Houssaye records a version in which he said nothing to the Emperor); the editorial note says so. The whole breakfast scene rests on Houssaye's relay of memoirs, not on a minute.

@@ -1,0 +1,60 @@
+{
+  "comment": "The Tollense valley, about 1250 BC. ANACHRONISM: relief only (AWS Terrain Tiles), taken as unchanged; the valley mire lay about a metre lower in the Bronze Age. The river is NOT drawn here: the briefing plots it as a feature on today's OpenStreetMap channel, marked as approximate (the excavators say the Bronze Age river was shallower and presumably broader, ran about 60 metres east of today's bed at the crossing, and cannot be reconstructed exactly), and two copies of the line at different simplifications read as a doubled river. No roads are drawn: the one sourced Bronze Age track is the causeway, which the briefing plots. Railways, ditches, canals, woods and village footprints are left out.",
+  "theaterId": "TOLLENSE_VALLEY",
+  "bounds": {
+    "west": 13.1,
+    "east": 13.52,
+    "south": 53.68,
+    "north": 53.84
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 2,
+    "contours": {
+      "tileZoom": 10,
+      "interval": 25,
+      "indexEvery": 50,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 70,
+      "minLength": 3000
+    }
+  },
+  "lineTolerance": 12,
+  "contours": {
+    "tileZoom": 12,
+    "interval": 10,
+    "indexEvery": 50,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.4,
+    "tolerance": 20,
+    "minLength": 1500
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "The crossing and the find sites",
+      "bounds": {
+        "west": 13.27,
+        "east": 13.35,
+        "south": 53.725,
+        "north": 53.785
+      },
+      "lineTolerance": 4,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 50,
+        "minZoom": 4,
+        "indexMinZoom": 3,
+        "smooth": 1.6,
+        "tolerance": 6,
+        "minLength": 400
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": []
+}

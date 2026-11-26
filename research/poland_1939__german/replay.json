@@ -1,0 +1,1763 @@
+{
+ "briefingId": "poland_1939__german",
+ "places": {
+  "london": {
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "label": "London",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "paris": {
+   "lat": 48.8535,
+   "lon": 2.3484,
+   "label": "Paris",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "warsaw": {
+   "lat": 52.232,
+   "lon": 21.0067,
+   "label": "Warsaw",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "krakow": {
+   "lat": 50.0619,
+   "lon": 19.9369,
+   "label": "Kraków",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "lodz": {
+   "lat": 51.7687,
+   "lon": 19.457,
+   "label": "Łódź",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "brest": {
+   "lat": 52.0938,
+   "lon": 23.6852,
+   "label": "Brest-Litovsk",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "breslau": {
+   "lat": 51.109,
+   "lon": 17.0327,
+   "label": "Breslau",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "saarbruecken": {
+   "lat": 49.2344,
+   "lon": 6.9964,
+   "label": "Saarbrücken",
+   "from": "theater basemap (src/components/skins/WWIIPlottingRoom/basemaps/centralEurope.ts)"
+  },
+  "westerplatte": {
+   "lat": 54.4093,
+   "lon": 18.67,
+   "label": "Westerplatte",
+   "from": "claim c109 (coordinates)"
+  },
+  "allenstein": {
+   "lat": 53.77258,
+   "lon": 20.48556,
+   "label": "Allenstein",
+   "from": "generated places of the theater (basemaps/places/CENTRAL_EUROPE.json)"
+  },
+  "jastrow": {
+   "lat": 53.4205,
+   "lon": 16.815,
+   "label": "Jastrow",
+   "from": "briefing plot unit_4a"
+  },
+  "oppeln": {
+   "lat": 50.6788,
+   "lon": 17.9299,
+   "label": "Oppeln",
+   "from": "briefing plot unit_10a"
+  },
+  "neutitschein": {
+   "lat": 49.5949,
+   "lon": 18.0103,
+   "label": "Neutitschein",
+   "from": "briefing plot unit_14a"
+  },
+  "eighth_0": {
+   "lat": 51.1263,
+   "lon": 16.9782,
+   "label": "Breslau",
+   "from": "briefing plot unit_8a"
+  },
+  "kutno": {
+   "lat": 52.2333,
+   "lon": 19.3667,
+   "label": "Kutno",
+   "from": "Wikidata coordinate location (P625) of Kutno (Q202160)"
+  },
+  "radom": {
+   "lat": 51.4167,
+   "lon": 21.15,
+   "label": "Radom",
+   "from": "Wikidata coordinate location (P625) of Radom (Q104740)"
+  },
+  "modlin": {
+   "lat": 52.4383,
+   "lon": 20.6819,
+   "label": "Modlin",
+   "from": "Wikidata coordinate location (P625) of Modlin Fortress (Q47796)"
+  },
+  "hel": {
+   "lat": 54.6167,
+   "lon": 18.7833,
+   "label": "Hel",
+   "from": "Wikidata coordinate location (P625) of Hel (Q848973)"
+  },
+  "kock": {
+   "lat": 51.6413,
+   "lon": 22.448,
+   "label": "Kock",
+   "from": "Wikidata coordinate location (P625) of Kock (Q991819)"
+  },
+  "nowe": {
+   "lat": 53.6494,
+   "lon": 18.7256,
+   "label": "Neuenburg (Nowe)",
+   "from": "Wikidata coordinate location (P625) of Nowe (Q164023)"
+  },
+  "c_poland": {
+   "lat": 52.2,
+   "lon": 19.6,
+   "label": "c_poland",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_west": {
+   "lat": 50.3,
+   "lon": 4.2,
+   "label": "c_west",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_saar": {
+   "lat": 49.3,
+   "lon": 6.9,
+   "label": "c_saar",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_north": {
+   "lat": 53.6,
+   "lon": 18.6,
+   "label": "c_north",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_centre": {
+   "lat": 51.9,
+   "lon": 20.2,
+   "label": "c_centre",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_bzura": {
+   "lat": 52.2,
+   "lon": 19.8,
+   "label": "c_bzura",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_east": {
+   "lat": 51.7,
+   "lon": 23.4,
+   "label": "c_east",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "c_coast": {
+   "lat": 53.6,
+   "lon": 19.6,
+   "label": "c_coast",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "sh_berth": {
+   "lat": 54.4042,
+   "lon": 18.6635,
+   "label": "Schleswig-Holstein",
+   "from": "computed: in the harbour channel a few hundred yards from Westerplatte (claim c109); approximate"
+  },
+  "sh_hel": {
+   "lat": 54.555,
+   "lon": 18.9,
+   "label": "sh_hel",
+   "from": "computed: in Danzig Bay off Hel; approximate"
+  },
+  "a3_0": {
+   "lat": 53.6,
+   "lon": 20.45,
+   "label": "a3_0",
+   "from": "computed: inside East Prussia, north of Mława; approximate"
+  },
+  "a3_1": {
+   "lat": 53.25,
+   "lon": 20.4,
+   "label": "a3_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a3_2": {
+   "lat": 52.75,
+   "lon": 20.95,
+   "label": "a3_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a3_3": {
+   "lat": 52.42,
+   "lon": 21.12,
+   "label": "a3_3",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a4_1": {
+   "lat": 53.5,
+   "lon": 17.7,
+   "label": "a4_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a4_2": {
+   "lat": 53.5,
+   "lon": 18.35,
+   "label": "a4_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xix_1": {
+   "lat": 53.66,
+   "lon": 18.55,
+   "label": "xix_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xix_3": {
+   "lat": 52.12,
+   "lon": 22.9,
+   "label": "xix_3",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xix_4": {
+   "lat": 52.3,
+   "lon": 21.9,
+   "label": "xix_4",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pom_0": {
+   "lat": 53.55,
+   "lon": 18.1,
+   "label": "Pomorze Army",
+   "from": "computed: in the Corridor between Bromberg and Graudenz; approximate"
+  },
+  "poz_0": {
+   "lat": 52.38,
+   "lon": 17.15,
+   "label": "Poznań Army",
+   "from": "computed: beside Posen (claim c104); approximate"
+  },
+  "krk_0": {
+   "lat": 50.12,
+   "lon": 19.75,
+   "label": "Kraków Army",
+   "from": "computed: beside Kraków (claim c105); approximate"
+  },
+  "a8_1": {
+   "lat": 51.4,
+   "lon": 18.3,
+   "label": "a8_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_2": {
+   "lat": 51.95,
+   "lon": 19.5,
+   "label": "a8_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_2w": {
+   "lat": 51.88,
+   "lon": 19.25,
+   "label": "a8_2w",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_2e": {
+   "lat": 52.02,
+   "lon": 19.78,
+   "label": "a8_2e",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_3": {
+   "lat": 52.08,
+   "lon": 19.55,
+   "label": "a8_3",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_3w": {
+   "lat": 52.1,
+   "lon": 19.2,
+   "label": "a8_3w",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_3e": {
+   "lat": 52.06,
+   "lon": 19.9,
+   "label": "a8_3e",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a8_4": {
+   "lat": 52.14,
+   "lon": 20.8,
+   "label": "a8_4",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a10_1": {
+   "lat": 50.85,
+   "lon": 19.0,
+   "label": "a10_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a10_2": {
+   "lat": 51.3,
+   "lon": 20.3,
+   "label": "a10_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a10_3": {
+   "lat": 51.42,
+   "lon": 20.9,
+   "label": "a10_3",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a10_4": {
+   "lat": 52.06,
+   "lon": 21.1,
+   "label": "a10_4",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a10_5": {
+   "lat": 51.63,
+   "lon": 22.25,
+   "label": "a10_5",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a14_1": {
+   "lat": 49.85,
+   "lon": 19.2,
+   "label": "a14_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a14_2": {
+   "lat": 49.95,
+   "lon": 19.85,
+   "label": "a14_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xvi_0": {
+   "lat": 51.45,
+   "lon": 20.1,
+   "label": "xvi_0",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xvi_1": {
+   "lat": 52.17,
+   "lon": 20.86,
+   "label": "xvi_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xvi_2": {
+   "lat": 52.14,
+   "lon": 20.55,
+   "label": "xvi_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "xvi_3": {
+   "lat": 52.24,
+   "lon": 20.2,
+   "label": "xvi_3",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "poz_1": {
+   "lat": 52.2,
+   "lon": 19.42,
+   "label": "poz_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "poz_2": {
+   "lat": 52.07,
+   "lon": 19.5,
+   "label": "poz_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "poz_2w": {
+   "lat": 52.03,
+   "lon": 19.28,
+   "label": "poz_2w",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "poz_2e": {
+   "lat": 52.11,
+   "lon": 19.74,
+   "label": "poz_2e",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pocket": {
+   "lat": 52.3,
+   "lon": 19.72,
+   "label": "Kutno pocket",
+   "from": "computed: between the Vistula and the Bzura, east of Kutno; approximate"
+  },
+  "agc_0": {
+   "lat": 49.575,
+   "lon": 7.2,
+   "label": "Army Group C",
+   "from": "computed: on the frontier behind Saarbrücken (briefing plot zone_agc); approximate"
+  },
+  "agc_s": {
+   "lat": 49.05,
+   "lon": 8.1,
+   "label": "agc_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "agc_n": {
+   "lat": 50.1,
+   "lon": 6.3,
+   "label": "agc_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "fr_0": {
+   "lat": 49.2,
+   "lon": 6.5,
+   "label": "French and British",
+   "from": "computed: on the French side of the frontier facing the West Wall; approximate"
+  },
+  "fr_n": {
+   "lat": 49.6,
+   "lon": 5.9,
+   "label": "fr_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "fr_s": {
+   "lat": 48.8,
+   "lon": 7.4,
+   "label": "fr_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_from": {
+   "lat": 52.3,
+   "lon": 27.6,
+   "label": "red_from",
+   "from": "computed: beyond the eastern frontier; approximate"
+  },
+  "red_1": {
+   "lat": 51.7,
+   "lon": 25.7,
+   "label": "Red Army",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_1n": {
+   "lat": 53.6,
+   "lon": 25.6,
+   "label": "red_1n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_1s": {
+   "lat": 49.7,
+   "lon": 25.8,
+   "label": "red_1s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_2": {
+   "lat": 52.1,
+   "lon": 24.0,
+   "label": "red_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_2n": {
+   "lat": 53.3,
+   "lon": 23.7,
+   "label": "red_2n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "red_2s": {
+   "lat": 50.2,
+   "lon": 24.3,
+   "label": "red_2s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "line": {
+   "lat": 51.55,
+   "lon": 21.85,
+   "label": "Vistula",
+   "from": "computed: on the Vistula between Warsaw and the San; approximate"
+  }
+ },
+ "replay": {
+  "title": "Thirty-six days",
+  "otherwise": {
+   "text": "History records a different order. On the thirty-first of August 1939 Hitler let the order stand, and the attack on Poland went in on the first of September. He expected France and England not to act, having told Ciano he was absolutely convinced the Western democracies would recoil from a general war.",
+   "claims": [
+    "c166",
+    "c115",
+    "c168",
+    "c145"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "sh",
+    "label": "Schleswig-Holstein",
+    "allegiance": "FRIENDLY",
+    "kind": "WARSHIP",
+    "position": "@sh_berth",
+    "claims": [
+     "c109"
+    ]
+   },
+   {
+    "forceId": "luft",
+    "label": "Luftwaffe",
+    "allegiance": "FRIENDLY",
+    "kind": "AIRCRAFT",
+    "claims": [
+     "rp_open",
+     "c115"
+    ]
+   },
+   {
+    "forceId": "a3",
+    "label": "Third Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@a3_0",
+    "featureId": "zone_3a",
+    "claims": [
+     "c094",
+     "rp_axes"
+    ]
+   },
+   {
+    "forceId": "a4",
+    "label": "Fourth Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@jastrow",
+    "featureId": "unit_4a",
+    "claims": [
+     "c093",
+     "c094",
+     "rp_axes"
+    ]
+   },
+   {
+    "forceId": "xix",
+    "label": "XIX Corps (Guderian)",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "claims": [
+     "rp_xix"
+    ]
+   },
+   {
+    "forceId": "a8",
+    "label": "Eighth Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@eighth_0",
+    "featureId": "unit_8a",
+    "claims": [
+     "c099",
+     "rp_axes"
+    ]
+   },
+   {
+    "forceId": "a10",
+    "label": "Tenth Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@oppeln",
+    "featureId": "unit_10a",
+    "claims": [
+     "c099",
+     "rp_axes"
+    ]
+   },
+   {
+    "forceId": "xvi",
+    "label": "XVI Corps (4th Panzer)",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "claims": [
+     "rp_warsaw8"
+    ]
+   },
+   {
+    "forceId": "a14",
+    "label": "Fourteenth Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@neutitschein",
+    "featureId": "unit_14a",
+    "claims": [
+     "c099",
+     "rp_axes"
+    ]
+   },
+   {
+    "forceId": "agc",
+    "label": "Army Group C",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 23,
+    "counted": "divisions",
+    "position": "@agc_0",
+    "front": [
+     "@agc_s",
+     "@agc_n"
+    ],
+    "featureId": "zone_agc",
+    "claims": [
+     "c205"
+    ]
+   },
+   {
+    "forceId": "french",
+    "label": "French and British",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 110,
+    "counted": "divisions",
+    "position": "@fr_0",
+    "front": [
+     "@fr_n",
+     "@fr_s"
+    ],
+    "claims": [
+     "c205"
+    ]
+   },
+   {
+    "forceId": "p_pom",
+    "label": "Pomorze Army",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@pom_0",
+    "claims": [
+     "rp_corridor"
+    ]
+   },
+   {
+    "forceId": "p_poz",
+    "label": "Poznań Army",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@poz_0",
+    "claims": [
+     "c104"
+    ]
+   },
+   {
+    "forceId": "p_krk",
+    "label": "Kraków Army",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@krk_0",
+    "claims": [
+     "c105"
+    ]
+   },
+   {
+    "forceId": "p_waw",
+    "label": "Warsaw garrison",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 140000,
+    "position": "@warsaw",
+    "claims": [
+     "c107",
+     "c124"
+    ]
+   },
+   {
+    "forceId": "red",
+    "label": "Red Army",
+    "allegiance": "NEUTRAL",
+    "kind": "INFANTRY",
+    "claims": [
+     "c125"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "title": "04:45",
+    "when": "1 September 1939, before sunrise",
+    "light": "DUSK",
+    "frame": {
+     "center": "@westerplatte",
+     "spanKm": 9
+    },
+    "shots": [
+     {
+      "text": "The order stood. At 04:40 on the first of September the Luftwaffe opened the war, bombing Polish air bases from Graudenz to Kraków.",
+      "caveat": "The hour is Kennedy's (U.S. Army study, 1956); Directive No. 1 had fixed the attack for 04:45. The Luftwaffe is drawn as one force: it struck widely separated bases at once, Warsaw, Graudenz, Toruń, Łódź, Częstochowa, Radom, Katowice and Kraków among them.",
+      "claims": [
+       "rp_open",
+       "c115",
+       "c002"
+      ],
+      "frame": {
+       "center": "@c_poland",
+       "spanKm": 780
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "luft",
+        "to": "@lodz",
+        "start": 0,
+        "end": 0.45,
+        "from": "@breslau"
+       },
+       {
+        "kind": "FIRE",
+        "force": "luft",
+        "at": "@warsaw",
+        "weapon": "BOMBS",
+        "start": 0.4,
+        "end": 0.7
+       },
+       {
+        "kind": "FIRE",
+        "force": "luft",
+        "at": "@krakow",
+        "weapon": "BOMBS",
+        "start": 0.6,
+        "end": 0.9
+       },
+       {
+        "kind": "NOTE",
+        "at": "@warsaw",
+        "text": "04:40: air bases bombed",
+        "start": 0.4
+       },
+       {
+        "kind": "LEAVE",
+        "force": "luft",
+        "to": "@breslau",
+        "start": 0.9,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Minutes later the battleship Schleswig-Holstein opened fire on the Polish fortress of Westerplatte, in Danzig harbour, from a few hundred yards.",
+      "caveat": "Kennedy. Where the ship lay in the harbour channel is approximate.",
+      "claims": [
+       "c109",
+       "rp_open"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "sh",
+        "at": "@westerplatte",
+        "weapon": "NAVAL_GUNS"
+       }
+      ]
+     },
+     {
+      "text": "A landing party followed the shells, and the Poles drove it straight back. Westerplatte held.",
+      "caveat": "Kennedy: the fortress was still in Polish hands, under constant attack, on 3 September. He does not say when it fell.",
+      "claims": [
+       "rp_open",
+       "c109"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "sh",
+        "at": "@westerplatte",
+        "weapon": "NAVAL_GUNS",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "NOTE",
+        "at": "@westerplatte",
+        "text": "Landing driven off",
+        "start": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Across the frontier",
+    "when": "1 to 3 September",
+    "light": "DAY",
+    "frame": {
+     "center": "@c_poland",
+     "spanKm": 780
+    },
+    "shots": [
+     {
+      "text": "In the north Third Army drove south out of East Prussia toward Warsaw, and Fourth Army struck east from Pomerania across the Corridor.",
+      "caveat": "Kennedy. The strength is his figure for Army Group North's ground forces. Tracks are approximate.",
+      "claims": [
+       "rp_axes",
+       "c094",
+       "rp_strength"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a3",
+        "to": "@a3_1"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a4",
+        "to": "@a4_1"
+       },
+       {
+        "kind": "HOLD",
+        "force": "p_pom"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Army Group North",
+        "value": "630,000 men",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "In the south Eighth Army made for Łódź and Fourteenth Army, out of Silesia and Slovakia, for Kraków. Between them Tenth Army, with the heaviest armour of all, struck for Warsaw.",
+      "caveat": "Kennedy: Tenth Army had the strongest concentration of armour in either army group.",
+      "claims": [
+       "rp_axes",
+       "c099",
+       "rp_strength"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a8",
+        "to": "@a8_1"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a10",
+        "to": "@a10_1"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a14",
+        "to": "@a14_1"
+       },
+       {
+        "kind": "HOLD",
+        "force": "p_krk"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Army Group South",
+        "value": "886,000 men",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Poland was not ready. General mobilisation had been ordered only on the thirtieth, and many reservists were still on their way to their units.",
+      "caveat": "Kennedy. The mobilisation had been postponed on the night of 29 August at London's plea (the U.S. ambassador's report of 30 August).",
+      "claims": [
+       "c086",
+       "c127"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "p_poz"
+       },
+       {
+        "kind": "HOLD",
+        "force": "p_waw"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@warsaw",
+        "text": "Mobilisation ordered 30 Aug"
+       }
+      ]
+     },
+     {
+      "text": "By the third of September the two northern armies had joined hands across the Corridor. The Polish force that held it was destroyed, and fifteen thousand of its men were prisoners.",
+      "caveat": "Kennedy: the Corridor was cut at base and centre; its northern end still held. He names Neuenburg (Nowe) as where Fourth Army met Third. XIX Corps crossed the Corridor; its track is approximate.",
+      "claims": [
+       "rp_corridor",
+       "rp_xix"
+      ],
+      "frame": {
+       "center": "@c_north",
+       "spanKm": 300
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "xix",
+        "to": "@xix_1",
+        "start": 0,
+        "end": 0.55,
+        "from": "@jastrow"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a4",
+        "to": "@a4_2",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "a4",
+         "p_pom"
+        ],
+        "start": 0.5,
+        "end": 0.8
+       },
+       {
+        "kind": "DESTROY",
+        "force": "p_pom",
+        "how": "DESTROYED",
+        "start": 0.8,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@nowe",
+        "text": "Corridor cut, 3 Sept",
+        "start": 0.6
+       }
+      ],
+      "tally": [
+       {
+        "label": "Prisoners in the Corridor",
+        "value": "15,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A European war",
+    "when": "3 to 21 September",
+    "light": "DAY",
+    "frame": {
+     "center": "@c_west",
+     "spanKm": 640
+    },
+    "shots": [
+     {
+      "text": "That same day Britain's ultimatum ran out at 11:00, and France was at war from 17:00. This was no longer the limited war Hitler had intended.",
+      "caveat": "The British hour is British Summer Time. The last sentence is the judgment of the British Foreign Office's historians.",
+      "claims": [
+       "c116",
+       "c117",
+       "c119",
+       "c120",
+       "c074"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@london",
+        "text": "At war: 3 Sept, 11:00"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@paris",
+        "text": "At war: 3 Sept, 17:00",
+        "start": 0.4
+       },
+       {
+        "kind": "HOLD",
+        "force": "agc"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_london",
+       "said": "Mr Chamberlain wrote to leave no misunderstanding that Britain would employ all her forces",
+       "verdict": "UNHEEDED"
+      }
+     },
+     {
+      "text": "Twenty-three German divisions held the West against about a hundred and ten French and British. Keitel said afterwards that a French attack would have met only a screen.",
+      "caveat": "Jodl's count and Keitel's testimony, both at Nuremberg in 1946. The count is for the whole Western front; the two lines are drawn only where the frontier faces the Saar, and their places are approximate.",
+      "claims": [
+       "c205",
+       "c203"
+      ],
+      "frame": {
+       "center": "@c_saar",
+       "spanKm": 230
+      },
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "agc"
+       },
+       {
+        "kind": "HOLD",
+        "force": "french"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@agc_0",
+        "text": "West Wall"
+       }
+      ],
+      "tally": [
+       {
+        "label": "German divisions in the West",
+        "value": "23",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "French and British divisions",
+        "value": "about 110",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "No attack came while Poland fought. The Army's planners had judged the Allies rightly: they declared war, and they stayed where they were.",
+      "caveat": "Jodl: the Allied divisions 'were held completely inactive'. Kennedy for what the planners expected.",
+      "claims": [
+       "c205",
+       "c019",
+       "c069"
+      ],
+      "frame": {
+       "center": "@c_saar",
+       "spanKm": 230
+      },
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "french"
+       },
+       {
+        "kind": "HOLD",
+        "force": "agc"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@fr_0",
+        "text": "Held inactive"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_west",
+       "said": "They expect the Allies to be hesitant to attack",
+       "verdict": "BORNE_OUT"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Warsaw and the Bzura",
+    "when": "5 to 17 September",
+    "light": "DAY",
+    "frame": {
+     "center": "@c_centre",
+     "spanKm": 360
+    },
+    "shots": [
+     {
+      "text": "Tenth Army was over the Pilica by the fifth, and the plain lay open to the capital. On the eighth the Fourth Panzer Division reached the suburbs of Warsaw.",
+      "caveat": "Kennedy. The division belonged to XVI Corps. The Polish withdrawals are drawn from his account; their tracks are approximate.",
+      "claims": [
+       "rp_pilica",
+       "rp_warsaw8",
+       "rp_radom",
+       "rp_bzura"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a10",
+        "to": "@a10_2",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "a8",
+        "to": "@a8_2",
+        "front": [
+         "@a8_2w",
+         "@a8_2e"
+        ],
+        "start": 0,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "a3",
+        "to": "@a3_2",
+        "start": 0,
+        "end": 0.8
+       },
+       {
+        "kind": "MOVE",
+        "force": "a14",
+        "to": "@a14_2",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "p_krk",
+        "to": "@radom",
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "p_poz",
+        "to": "@poz_1",
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.8
+       },
+       {
+        "kind": "ENTER",
+        "force": "xvi",
+        "to": "@xvi_1",
+        "start": 0.4,
+        "end": 1,
+        "from": "@xvi_0"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@warsaw",
+        "text": "4th Panzer Division, 8 Sept",
+        "start": 0.8
+       }
+      ]
+     },
+     {
+      "text": "Army Group South reported the city taken. It was not: one division had reached Warsaw, and it was forced to withdraw.",
+      "caveat": "Kennedy, from Army Group North's journal, which had noted that 'The drama is approaching its finale.'",
+      "claims": [
+       "rp_warsaw8"
+      ],
+      "frame": {
+       "center": "@warsaw",
+       "spanKm": 110
+      },
+      "events": [
+       {
+        "kind": "CLASH",
+        "forces": [
+         "xvi",
+         "p_waw"
+        ],
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "xvi",
+        "to": "@xvi_2",
+        "pace": "WITHDRAW",
+        "start": 0.5,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Behind the armour, Tenth Army closed on the Polish divisions gathered at Radom. By the eleventh it had destroyed them and taken sixty thousand prisoners.",
+      "caveat": "Kennedy. The force at Radom was remnants of the Kraków Army with divisions of the general reserve; it is drawn as the Kraków Army.",
+      "claims": [
+       "rp_radom"
+      ],
+      "frame": {
+       "center": "@radom",
+       "spanKm": 170
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a10",
+        "to": "@a10_3",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "a10",
+         "p_krk"
+        ],
+        "start": 0.4,
+        "end": 0.8
+       },
+       {
+        "kind": "DESTROY",
+        "force": "p_krk",
+        "how": "CAPTURED",
+        "start": 0.8,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "Prisoners at Radom",
+        "value": "60,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "West of Warsaw the Poznań Army was still in the field. At noon on the tenth it struck from the north into Eighth Army's Thirtieth Division, strung out along an open flank for more than twenty miles.",
+      "caveat": "Kennedy's date and hour, from the German division's own report, which put the attackers at two or three infantry divisions and two cavalry brigades. Where the lines stood is approximate.",
+      "claims": [
+       "rp_bzura"
+      ],
+      "frame": {
+       "center": "@c_bzura",
+       "spanKm": 170
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "p_poz",
+        "to": "@poz_2",
+        "front": [
+         "@poz_2e",
+         "@poz_2w"
+        ],
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "p_poz",
+         "a8"
+        ],
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "a8",
+        "severity": "HEAVY",
+        "start": 0.6,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "The division gave ground, but the Poles were driven west of the Bzura, away from Warsaw. Six German corps closed a ring round twelve Polish divisions between the Vistula and the Bzura.",
+      "caveat": "Kennedy. XVI Corps, lent to Eighth Army, closed the eastern side; the other corps are not drawn one by one.",
+      "claims": [
+       "rp_bzura",
+       "rp_ring"
+      ],
+      "frame": {
+       "center": "@c_bzura",
+       "spanKm": 170
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "p_poz",
+        "to": "@pocket",
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "a8",
+        "to": "@a8_3",
+        "front": [
+         "@a8_3w",
+         "@a8_3e"
+        ],
+        "start": 0.1,
+        "end": 0.8
+       },
+       {
+        "kind": "MOVE",
+        "force": "xvi",
+        "to": "@xvi_3",
+        "start": 0.1,
+        "end": 0.8
+       },
+       {
+        "kind": "NOTE",
+        "at": "@pocket",
+        "text": "12 divisions encircled",
+        "start": 0.7
+       }
+      ]
+     },
+     {
+      "text": "On the seventeenth the bombers attacking Warsaw were turned on the pocket. The defence collapsed and forty thousand men surrendered; those who broke out toward Modlin were destroyed.",
+      "caveat": "Kennedy. Tenth Army took twelve thousand more prisoners from the units that escaped east of the Bzura. He gives no total for the battle.",
+      "claims": [
+       "rp_kutno"
+      ],
+      "frame": {
+       "center": "@c_bzura",
+       "spanKm": 170
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "luft",
+        "to": "@pocket",
+        "start": 0,
+        "end": 0.35,
+        "from": "@lodz"
+       },
+       {
+        "kind": "FIRE",
+        "force": "luft",
+        "target": "p_poz",
+        "weapon": "BOMBS",
+        "start": 0.3,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "p_poz",
+        "severity": "RUINOUS",
+        "start": 0.4,
+        "end": 0.75
+       },
+       {
+        "kind": "DESTROY",
+        "force": "p_poz",
+        "how": "SURRENDERED",
+        "start": 0.75,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "luft",
+        "to": "@warsaw",
+        "start": 0.75,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@kutno",
+        "text": "Collapsed, 17 Sept",
+        "start": 0.75
+       }
+      ],
+      "tally": [
+       {
+        "label": "Prisoners on the Bzura",
+        "value": "40,000, then 12,000 more",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "From the east",
+    "when": "17 to 22 September",
+    "light": "DAY",
+    "frame": {
+     "center": "@c_east",
+     "spanKm": 560
+    },
+    "shots": [
+     {
+      "text": "That same day the Red Army crossed Poland's eastern frontier. Ribbentrop had been right about Moscow: the Russians did not come in on Poland's side.",
+      "caveat": "Kennedy. The Red Army is drawn as one line; where it stood day by day is approximate.",
+      "claims": [
+       "c125",
+       "c081",
+       "c080"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "red",
+        "to": "@red_1",
+        "front": [
+         "@red_1s",
+         "@red_1n"
+        ],
+        "from": "@red_from"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@red_1",
+        "text": "Red Army, 17 Sept",
+        "start": 0.5
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_london",
+       "said": "The pact with Moscow means the Russians will not intervene on Poland's side",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "Guderian's armoured corps had come two hundred miles from East Prussia in ten days and stormed the citadel of Brest-Litovsk. On the twenty-second it handed the town to the Red Army, with a parade.",
+      "caveat": "Kennedy, who writes Brzesc. The citadel fell on 17 September. The corps's track is approximate.",
+      "claims": [
+       "rp_xix",
+       "rp_handover"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "xix",
+        "to": "@brest",
+        "via": [
+         "@allenstein"
+        ],
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "NOTE",
+        "at": "@brest",
+        "text": "Citadel taken 17 Sept; handed over 22 Sept",
+        "start": 0.45
+       },
+       {
+        "kind": "MOVE",
+        "force": "red",
+        "to": "@red_2",
+        "front": [
+         "@red_2s",
+         "@red_2n"
+        ],
+        "start": 0.45,
+        "end": 0.85
+       },
+       {
+        "kind": "MOVE",
+        "force": "xix",
+        "to": "@xix_3",
+        "pace": "WITHDRAW",
+        "start": 0.8,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "Hitler ordered his armies back behind the line agreed with Moscow: the Narew, the Vistula and the San.",
+      "caveat": "Kennedy: the order reached the army groups on 20 September.",
+      "claims": [
+       "rp_withdraw",
+       "c114",
+       "c080"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "xix",
+        "to": "@xix_4",
+        "pace": "WITHDRAW"
+       },
+       {
+        "kind": "HOLD",
+        "force": "red"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@line",
+        "text": "Demarcation: Narew, Vistula, San"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The end",
+    "when": "18 September to 6 October",
+    "light": "DAY",
+    "frame": {
+     "center": "@warsaw",
+     "spanKm": 120
+    },
+    "shots": [
+     {
+      "text": "Warsaw fought on. From the eighteenth two German armies shelled the city, and on the twentieth dive-bombers struck its waterworks.",
+      "caveat": "Kennedy: Third and Tenth Armies. Where their guns stood is approximate.",
+      "claims": [
+       "rp_siege"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a3",
+        "to": "@a3_3",
+        "start": 0,
+        "end": 0.35
+       },
+       {
+        "kind": "MOVE",
+        "force": "a10",
+        "to": "@a10_4",
+        "start": 0,
+        "end": 0.35
+       },
+       {
+        "kind": "FIRE",
+        "force": "a3",
+        "target": "p_waw",
+        "weapon": "ARTILLERY",
+        "start": 0.35,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "a10",
+        "target": "p_waw",
+        "weapon": "ARTILLERY",
+        "start": 0.35,
+        "end": 1
+       },
+       {
+        "kind": "ENTER",
+        "force": "luft",
+        "to": "@warsaw",
+        "start": 0.5,
+        "end": 0.75,
+        "from": "@lodz"
+       },
+       {
+        "kind": "FIRE",
+        "force": "luft",
+        "at": "@warsaw",
+        "weapon": "BOMBS",
+        "start": 0.7,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "p_waw"
+       }
+      ]
+     },
+     {
+      "text": "On the twenty-sixth Eighth Army assaulted from the south. At 14:00 on the twenty-seventh the firing stopped, and 140,000 Polish soldiers laid down their arms.",
+      "caveat": "Kennedy. The figure includes the garrison of Praga, east of the Vistula.",
+      "claims": [
+       "rp_siege",
+       "c124"
+      ],
+      "events": [
+       {
+        "kind": "LEAVE",
+        "force": "luft",
+        "to": "@lodz",
+        "start": 0,
+        "end": 0.2
+       },
+       {
+        "kind": "MOVE",
+        "force": "a8",
+        "to": "@a8_4",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "a8",
+         "p_waw"
+        ],
+        "start": 0.4,
+        "end": 0.75
+       },
+       {
+        "kind": "DESTROY",
+        "force": "p_waw",
+        "how": "SURRENDERED",
+        "start": 0.75,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@warsaw",
+        "text": "Surrendered 27 Sept, 14:00",
+        "start": 0.75
+       }
+      ],
+      "tally": [
+       {
+        "label": "Laid down arms at Warsaw",
+        "value": "140,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "Modlin gave in two days later, with twenty-four thousand men. Hel, shelled by the Schleswig-Holstein, held out until the first of October.",
+      "caveat": "Kennedy, who writes Hela: the surrender was accepted at 17:00, and 5,000 prisoners were taken there. The Schlesien joined the bombardment on 24 September. Where the ship lay is approximate.",
+      "claims": [
+       "rp_modlin",
+       "rp_hel"
+      ],
+      "frame": {
+       "center": "@c_coast",
+       "spanKm": 330
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@modlin",
+        "text": "Modlin: 24,000 surrender, 29 Sept"
+       },
+       {
+        "kind": "MOVE",
+        "force": "sh",
+        "to": "@sh_hel",
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "FIRE",
+        "force": "sh",
+        "at": "@hel",
+        "weapon": "NAVAL_GUNS",
+        "start": 0.45,
+        "end": 0.85
+       },
+       {
+        "kind": "NOTE",
+        "at": "@hel",
+        "text": "Surrendered 1 Oct, 17:00",
+        "start": 0.8
+       }
+      ],
+      "tally": [
+       {
+        "label": "Surrendered at Modlin",
+        "value": "24,000",
+        "allegiance": "ENEMY"
+       },
+       {
+        "label": "Prisoners at Hel",
+        "value": "5,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "The last organised stand was at Kock, from the fourth to the sixth of October. Tenth Army's tanks and motorised infantry ended it, and seventeen thousand more men surrendered.",
+      "caveat": "Kennedy. The Kock force is not drawn; the marker is Tenth Army's units, on an approximate track.",
+      "claims": [
+       "rp_kock"
+      ],
+      "frame": {
+       "center": "@kock",
+       "spanKm": 190
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a10",
+        "to": "@a10_5",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "FIRE",
+        "force": "a10",
+        "at": "@kock",
+        "weapon": "ARTILLERY",
+        "start": 0.5,
+        "end": 0.85
+       },
+       {
+        "kind": "NOTE",
+        "at": "@kock",
+        "text": "Last stand: surrendered 6 Oct",
+        "start": 0.8
+       }
+      ],
+      "tally": [
+       {
+        "label": "Surrendered at Kock",
+        "value": "17,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "The campaign had lasted thirty-six days and cost the German Army 8,082 dead. The quick victory the generals expected was real. The limited war was not.",
+      "caveat": "Kennedy's figures for the Army alone: 27,278 wounded and 5,029 missing besides. The 694,000 prisoners are the German claim.",
+      "claims": [
+       "c121",
+       "rp_prisoners",
+       "c069",
+       "c120"
+      ],
+      "frame": {
+       "center": "@c_poland",
+       "spanKm": 780
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@kock",
+        "text": "Campaign over, 6 Oct"
+       }
+      ],
+      "tally": [
+       {
+        "label": "German Army killed",
+        "value": "8,082",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "German Army wounded",
+        "value": "27,278",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "German Army missing",
+        "value": "5,029",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "Polish prisoners (German claim)",
+        "value": "694,000",
+        "allegiance": "ENEMY"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_plan",
+       "said": "they expect a quick victory in Poland",
+       "verdict": "BORNE_OUT"
+      }
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Poland's last organised force surrendered at Kock on 6 October 1939. Germany had its quick victory, and with it a war against Britain and France.",
+   "claims": [
+    "rp_kock",
+    "c116",
+    "c119"
+   ]
+  }
+ }
+}

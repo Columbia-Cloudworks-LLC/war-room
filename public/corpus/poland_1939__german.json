@@ -1,0 +1,3793 @@
+{
+  "briefingId": "poland_1939__german",
+  "battleId": "poland_1939",
+  "factionName": "German high command (Hitler, at the Reich Chancellery)",
+  "commanderTitle": "Führer and Supreme Commander of the Wehrmacht",
+  "commander": {
+    "rank": "Führer",
+    "name": "Adolf Hitler",
+    "sourceIds": [
+      "ibiblio_kennedy_german_campaign_2",
+      "commons_ba_183_s33882"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/poland_1939/portraits/hitler.jpg",
+        "width": 506,
+        "height": 800,
+        "credit": "Photographer unknown. Bundesarchiv, Bild 183-S33882",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg"
+      },
+      "dated": "20 April 1937",
+      "crop": {
+        "x": 0.237,
+        "y": 0,
+        "w": 0.672,
+        "h": 0.531
+      },
+      "sourceIds": [
+        "commons_ba_183_s33882"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "Reich Chancellery, Berlin",
+    "localTime": "Early afternoon, before the 15:00 deadline",
+    "dateLabel": "31 August 1939"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "CENTRAL_EUROPE",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Generaloberst",
+      "name": "Walther von Brauchitsch",
+      "post": "Commander-in-Chief of the Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 57
+      },
+      "sourceIds": [
+        "avalon_imt_proceedings_4",
+        "deutsche_deutsche_biographie_brauchitsch",
+        "dhm_lemo_biografie_walther",
+        "ibiblio_kennedy_german_campaign_2"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/poland_1939/portraits/brauchitsch.jpg",
+          "width": 598,
+          "height": 798,
+          "credit": "Photographer unknown. Bundesarchiv, Bild 183-E00780",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch.jpg"
+        },
+        "dated": "January 1939",
+        "crop": {
+          "x": 0.134,
+          "y": 0.025,
+          "w": 0.803,
+          "h": 0.752
+        },
+        "sourceIds": [
+          "commons_ba_183_e00780"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Reich Minister",
+      "name": "Joachim von Ribbentrop",
+      "post": "Reich Foreign Minister",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 46
+      },
+      "sourceIds": [
+        "avalon_judgment_ribbentrop_imt",
+        "dhm_lemo_biografie_joachim"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/poland_1939/portraits/ribbentrop.jpg",
+          "width": 519,
+          "height": 639,
+          "credit": "Photographer unknown. Bundesarchiv, Bild 183-H04810",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped).jpg"
+        },
+        "dated": "April 1938",
+        "crop": {
+          "x": 0.077,
+          "y": 0,
+          "w": 0.771,
+          "h": 0.782
+        },
+        "sourceIds": [
+          "commons_ba_183_h04810"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Generalmajor",
+      "name": "Georg Thomas",
+      "post": "Chief of the War Economy Staff, Armed Forces High Command",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 49
+      },
+      "sourceIds": [
+        "gdw_georg_thomas_biography",
+        "nuremberg_ps_2353_thomas",
+        "www_thomas_georg_general"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/poland_1939/portraits/thomas.jpg",
+          "width": 400,
+          "height": 500,
+          "credit": "Photographer unknown. German Resistance Memorial Center, via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:General_Tomas.jpg"
+        },
+        "dated": "1943",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        },
+        "identification": "Commons describes the photograph only as \"General Tomas\" (sic), naming the Georg Thomas biography of the German Resistance Memorial Center as its source and categorising it under Georg Thomas; taken in 1943, later than the briefing date.",
+        "sourceIds": [
+          "commons_general_tomas",
+          "gdw_georg_thomas"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_order",
+  "nodes": {
+    "ops_order": {
+      "nodeId": "ops_order",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The order is out, and it can be stopped until 15:00",
+      "summaryText": "The jump-off order for 1 September went out this morning. The Army can still be halted, or put back one day to 2 September. After the second it will not attack at all this year.",
+      "transcript": "My Führer, the jump-off order for the first of September went out from this building early this morning. The time of attack is fixed at 04:45 tomorrow. Fifty-five divisions stand against Poland. I must repeat what the Army has laid down. The attack can be put back by one day, to the second of September, if the talks with London require it, and the Army must then have word before 15:00 this afternoon. After the second we will not attack. The planning window for a campaign in Poland this year closes on that day, and you told Count Ciano yourself that the further the autumn advances, the more the rains will bog down motorised forces. For the moment the weather is warm and dry, with no immediate prospect of the heavy rains. You will remember the evening of the twenty-fifth. The order to stop went out at half past seven, officers had to intercept the attack forces in person, and a few small units crossed the frontier before they could be recalled. In the West only infantry divisions hold the West Wall, and General Thomas has told General Keitel what he thinks of a long war.",
+      "mapState": {
+        "center": {
+          "lat": 51.6,
+          "lon": 16.5
+        },
+        "zoom": 1.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 52.5109,
+          "lon": 13.3795,
+          "label": "Reich Chancellery"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_order_0",
+          "triggerTerm": "Fifty-five divisions stand against Poland",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_ops_order_1",
+          "triggerTerm": "the talks with London",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_london"
+        },
+        {
+          "anchorId": "a_ops_order_2",
+          "triggerTerm": "hold the West Wall",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_west"
+        },
+        {
+          "anchorId": "a_ops_order_3",
+          "triggerTerm": "a long war",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_economy"
+        }
+      ],
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "ibiblio_kennedy_german_campaign",
+        "nuremberg_ps_2353_thomas"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "photo_chancellery"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "jump-off order",
+            "earlier": "early this morning",
+            "refs": [
+              {
+                "featureId": "site_chancellery"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_brauchitsch"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              4,
+              6
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_autumn"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_timetable",
+            "highlight": [
+              7
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_dry"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_25_august",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_25_august",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_agc"
+          ]
+        }
+      ]
+    },
+    "ops_plan": {
+      "nodeId": "ops_plan",
+      "parentId": "ops_order",
+      "advisorRole": "OPS",
+      "title": "Two army groups against Poland",
+      "summaryText": "Army Group North from Pomerania and East Prussia, Army Group South from Silesia and Slovakia, with all the armour. The Polish forces are believed to stand close to the frontier.",
+      "transcript": "Army Group North has its headquarters at Bad Polzin in Pomerania and controls the Third and Fourth Armies. Third Army attacks from East Prussia. Fourth Army attacks from Pomerania, with its headquarters at Jastrow. Army Group South, under Rundstedt, has its headquarters at Neisse in Silesia. Eighth Army assembled at Breslau and Tenth Army at Oppeln, and they attack from northern Silesia. Fourteenth Army assembled at Neutitschein and attacks from southern Silesia and Slovakia. All our panzer, motorised and light divisions are concentrated here in the East. As to the enemy, intelligence received on the twenty-fourth showed most of the mobilised Polish forces in position in the border areas, opposite Slovakia, the Reich and East Prussia. Tenth Army's intelligence officer sees nine infantry divisions and one cavalry brigade opposite it, as Army Group South's order of yesterday records. We calculate Poland's mobilisation capacity at the equivalent of sixty infantry divisions. News of a general mobilisation in Poland reached you at seven yesterday evening. The planners at Army High Command do not share every hope about the Western Powers, but they expect a quick victory in Poland.",
+      "mapState": {
+        "center": {
+          "lat": 51.8,
+          "lon": 18.5
+        },
+        "zoom": 2.6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 50.6788,
+          "lon": 17.9299,
+          "label": "Oppeln: Tenth Army"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_plan_0",
+          "triggerTerm": "hope about the Western Powers",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_london"
+        },
+        {
+          "anchorId": "a_ops_plan_1",
+          "triggerTerm": "concentrated here in the East",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_west"
+        }
+      ],
+      "sourceIds": [
+        "avalon_imt_proceedings_1",
+        "ibiblio_kennedy_german_campaign",
+        "vhu_koress_d_key"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "hq_north"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Third Army, from East Prussia",
+            "refs": [
+              {
+                "featureId": "zone_3a"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_4a"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "hq_south"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_8a",
+            "unit_10a"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_14a"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "focus": [
+            "hq_north",
+            "hq_south"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_armies"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_polish_estimate",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_pol_10a"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_polish_estimate",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_polish_estimate",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_polish_estimate",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "general mobilisation",
+            "earlier": "seven yesterday evening",
+            "refs": [
+              {
+                "featureId": "site_warsaw"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_polish_estimate",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "ops_west": {
+      "nodeId": "ops_west",
+      "parentId": "ops_order",
+      "advisorRole": "OPS",
+      "title": "What is left in the West",
+      "summaryText": "Army Group C holds the West Wall with infantry only. The Army's planners are convinced Britain and France will declare war, and count on them being slow to attack.",
+      "transcript": "In the West, Army Group C under Generaloberst von Leeb holds the West Wall. It has twelve active divisions, six of the second wave, twelve of the third and three of the fourth. They are infantry divisions only. The directive expected from the Armed Forces High Command for the West is that the other side must fire the first shot, and that neutrality is to be respected. I will not conceal that the planners at Army High Command are convinced France and Britain will declare war if we attack Poland. They expect the Allies to be hesitant to attack, and the West Wall to discourage an offensive until troops can be shifted from Poland to the West. On the twenty-second you told the commanders that Britain and France were unlikely to intervene, and were in no position to give Poland material aid of any consequence.",
+      "mapState": {
+        "center": {
+          "lat": 50.3,
+          "lon": 8.5
+        },
+        "zoom": 2.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 49.6,
+          "lon": 7.5,
+          "label": "West Wall"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_west_0",
+          "triggerTerm": "unlikely to intervene",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_london"
+        },
+        {
+          "anchorId": "a_ops_west_1",
+          "triggerTerm": "shifted from Poland",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        }
+      ],
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "ibiblio_kennedy_german_campaign",
+        "ibiblio_kennedy_german_campaign_2"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "zone_agc"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_west"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_west",
+            "highlight": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_west",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_west_directive",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "expected to declare war",
+            "refs": [
+              {
+                "lat": 48.8535,
+                "lon": 2.3484,
+                "label": "Paris"
+              },
+              {
+                "featureId": "site_london"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_west_beliefs",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_agc"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_west_beliefs",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "unlikely to intervene",
+            "earlier": "the twenty-second",
+            "refs": [
+              {
+                "lat": 48.8535,
+                "lon": 2.3484,
+                "label": "Paris"
+              },
+              {
+                "featureId": "site_london"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_west_beliefs",
+            "highlight": [
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "intel_london": {
+      "nodeId": "intel_london",
+      "parentId": "ops_order",
+      "advisorRole": "INTEL",
+      "title": "London: soft, or in earnest?",
+      "summaryText": "No Polish negotiator came. Henderson asks Berlin to hold off. The reading in Berlin is that England is soft, yet Chamberlain has written and the Anglo-Polish agreement has been ratified.",
+      "transcript": "My Führer, our answer to the British note required a Polish emissary with full powers in Berlin during the following day. Last night I read Sir Nevile Henderson the proposals you dictated and told him it was too late: no Polish representative had arrived by midnight. This morning at a quarter past ten he telephoned the State Secretary, asking us to refrain from precipitate action until the result of his démarche in Warsaw is known. Jodl's general impression on the twenty-ninth was that England is soft on the issue of a major war. The pact with Moscow means the Russians will not intervene on Poland's side, and its secret provision divides our spheres at the Narew, the Vistula and the San. Against that, Mr Chamberlain wrote to leave no misunderstanding that Britain would employ all her forces, and on hearing on the twenty-fifth that the Anglo-Polish agreement was ratified, I came to you at once and suggested withdrawing the military measures. You told Ciano on the twelfth of August that you were absolutely convinced the Western democracies would, in the last resort, recoil from unleashing a general war.",
+      "mapState": {
+        "center": {
+          "lat": 51.6,
+          "lon": 12
+        },
+        "zoom": 1,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 51.5074,
+          "lon": -0.1278,
+          "label": "London"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_london_0",
+          "triggerTerm": "his démarche in Warsaw",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_mediation"
+        },
+        {
+          "anchorId": "a_intel_london_1",
+          "triggerTerm": "unleashing a general war",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_economy"
+        },
+        {
+          "anchorId": "a_intel_london_2",
+          "triggerTerm": "soft on the issue of a major war",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_west"
+        }
+      ],
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "avalon_british_blue_book",
+        "avalon_british_blue_book_4",
+        "avalon_british_war_bluebook",
+        "avalon_imt_proceedings_1",
+        "ibiblio_kennedy_german_campaign_2"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "Polish emissary with full powers",
+            "refs": [
+              {
+                "featureId": "site_warsaw"
+              },
+              {
+                "featureId": "site_chancellery"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "tab_diplomacy",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_diplomacy",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "\"too late\"",
+            "earlier": "last night",
+            "refs": [
+              {
+                "featureId": "site_chancellery"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_warsaw"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_diplomacy",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_london_reading",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_pact"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_london_reading",
+            "highlight": [
+              3,
+              4,
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "agreement ratified",
+            "earlier": "the twenty-fifth",
+            "refs": [
+              {
+                "featureId": "site_london"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_london_reading",
+            "highlight": [
+              6
+            ]
+          }
+        }
+      ]
+    },
+    "intel_mediation": {
+      "nodeId": "intel_mediation",
+      "parentId": "intel_london",
+      "advisorRole": "INTEL",
+      "title": "Rome will not march, and offers a way out",
+      "summaryText": "Mussolini has declined to move without supplies. This morning he offered a last mediation: Danzig ceded at once, the rest by direct talks with Warsaw.",
+      "transcript": "On the twenty-fifth the Duce wrote that it would be better if he did not take the initiative in military activities. He made Italian intervention depend on our delivering at once the military supplies and raw materials to resist a French and English attack on Italy. At half past eleven this morning Ambassador Attolico brought a further message. The Duce can do nothing more for peace unless a new factor arises. He names it: the immediate cession of Danzig, after which the rest could be settled by direct negotiation between Berlin and Warsaw. Field Marshal Göring has used the Swede Dahlerus as his go-between to the British, with your knowledge. The British ask us to hold our hand until they have the result from Warsaw. By the record of your address to the commanders on the twenty-second, you feared only that someone would submit a mediation plan at the last moment. The Army's last day is the second of September.",
+      "mapState": {
+        "center": {
+          "lat": 52.6,
+          "lon": 17.5
+        },
+        "zoom": 1.8,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 54.3483,
+          "lon": 18.654,
+          "label": "Danzig"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_mediation_0",
+          "triggerTerm": "military supplies and raw materials",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_economy"
+        },
+        {
+          "anchorId": "a_intel_mediation_1",
+          "triggerTerm": "The Army's last day",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        }
+      ],
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "avalon_judgment_goering_imt",
+        "avalon_letter_from_mussolini",
+        "dhm_lemo_biografie_hermann",
+        "germanhistorydocs_hitlers_speech_command"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "immediate cession of Danzig",
+            "refs": [
+              {
+                "featureId": "site_danzig"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Dahlerus, Goering's go-between",
+            "refs": [
+              {
+                "featureId": "site_london"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "result of the demarche in Warsaw",
+            "refs": [
+              {
+                "featureId": "site_warsaw"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_rome",
+            "highlight": [
+              7
+            ]
+          }
+        }
+      ]
+    },
+    "log_economy": {
+      "nodeId": "log_economy",
+      "parentId": "ops_order",
+      "advisorRole": "LOGISTICS",
+      "title": "Poland, yes. A long world war, no",
+      "summaryText": "Thomas: a war with Poland is no problem, but the economy is too weak for a long world war. The planners had judged Germany prepared only for a limited war of short duration.",
+      "transcript": "My Führer, I have held one point of view in every discussion with General Keitel this month. A war with Poland would present no problem for us. For a great world war of long duration, our economic structure would be too weak. The Supreme Command is of the opinion that a war with Poland does not necessitate a general mobilisation. My staff objected to a divided mobilisation as late as the twenty-fourth, and the Chief of the High Command overrode the objection. As the planners judged it in March, Germany was prepared only for a limited war of short duration. Reserves of gasoline and ammunition, they found, would not suffice for large-scale operations in the East and the West at the same time. By the record of your address to the commanders on the twenty-second, you said that if Britain and France did intervene, Germany would be able to carry on a long war if necessary. My judgment of our economic structure is the opposite.",
+      "mapState": {
+        "center": {
+          "lat": 51.6,
+          "lon": 14.5
+        },
+        "zoom": 1,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 52.5109,
+          "lon": 13.3795,
+          "label": "Berlin"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_economy_0",
+          "triggerTerm": "A war with Poland would present no problem",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_log_economy_1",
+          "triggerTerm": "if Britain and France did intervene",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_london"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign_2",
+        "nuremberg_ps_2353_thomas"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_chancellery"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_thomas",
+            "highlight": [
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_chancellery",
+      "kind": "SITE",
+      "label": "Reich Chancellery",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 52.5109,
+        "lon": 13.3795
+      },
+      "overlays": [],
+      "sourceIds": [
+        "avalon_imt_proceedings_4",
+        "dhm_lemo_die_neue"
+      ]
+    },
+    {
+      "featureId": "hq_north",
+      "kind": "UNIT",
+      "label": "Army Group North",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 53.7649,
+        "lon": 16.0953
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "unit_4a",
+      "kind": "UNIT",
+      "label": "Fourth Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 53.4205,
+        "lon": 16.815
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "zone_3a",
+      "kind": "ZONE",
+      "label": "Third Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 53.8,
+        "lon": 20.6
+      },
+      "radiusKm": 70,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "hq_south",
+      "kind": "UNIT",
+      "label": "Army Group South",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.4738,
+        "lon": 17.3325
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "unit_8a",
+      "kind": "UNIT",
+      "label": "Eighth Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 51.1263,
+        "lon": 16.9782
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "unit_10a",
+      "kind": "UNIT",
+      "label": "Tenth Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.6788,
+        "lon": 17.9299
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "unit_14a",
+      "kind": "UNIT",
+      "label": "Fourteenth Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 49.5949,
+        "lon": 18.0103
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "zone_agc",
+      "kind": "ZONE",
+      "label": "Army Group C: West Wall",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 49.6,
+        "lon": 7.5
+      },
+      "radiusKm": 160,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "featureId": "zone_pol_10a",
+      "kind": "ZONE",
+      "label": "Polish: 9 divisions, 1 cavalry brigade (estimate)",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 50.95,
+        "lon": 18.95
+      },
+      "radiusKm": 45,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "vhu_koress_d_key"
+      ]
+    },
+    {
+      "featureId": "site_danzig",
+      "kind": "SITE",
+      "label": "Danzig",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.3483,
+        "lon": 18.654
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_documents_german_foreign"
+      ]
+    },
+    {
+      "featureId": "site_warsaw",
+      "kind": "SITE",
+      "label": "Warsaw",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 52.232,
+        "lon": 21.0067
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_documents_german_foreign"
+      ]
+    },
+    {
+      "featureId": "site_london",
+      "kind": "SITE",
+      "label": "London",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 51.5074,
+        "lon": -0.1278
+      },
+      "overlays": [],
+      "sourceIds": [
+        "avalon_british_war_bluebook"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_brauchitsch",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Generaloberst Walther von Brauchitsch, January 1939",
+      "caption": "Portrait of the Army's Commander-in-Chief, captioned in the Bundesarchiv record as 'Generaloberst Walther von Brauchitsch, Oberbefehlshaber des Heeres', January 1939.",
+      "dated": "January 1939",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/poland_1939/brauchitsch-1939.jpg",
+        "width": 598,
+        "height": 798,
+        "credit": "Bundesarchiv, Bild 183-E00780 / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 DE",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch.jpg"
+      },
+      "sourceIds": [
+        "commons_bild_183_e00780"
+      ]
+    },
+    {
+      "exhibitId": "photo_chancellery",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The New Reich Chancellery, Voßstrasse, January 1939",
+      "caption": "The Reich Chancellery in the Voßstrasse, Berlin, in a Bundesarchiv print dated January 1939 (acquired by the archive on 10 January 1939).",
+      "dated": "January 1939",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/poland_1939/reichskanzlei-voss-1939.jpg",
+        "width": 800,
+        "height": 550,
+        "credit": "Bundesarchiv, Bild 146-2005-0073 / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 DE",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0073,_Berlin,_Neue_Reichskanzlei.jpg"
+      },
+      "sourceIds": [
+        "commons_bild_146_2005_0073"
+      ]
+    },
+    {
+      "exhibitId": "photo_pact",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Stalin and Ribbentrop in the Kremlin, 23 August 1939",
+      "caption": "Stalin and Ribbentrop in conversation after the German-Soviet non-aggression treaty was signed in the Kremlin on 23 August 1939. The Bundesarchiv keeps the original agency caption.",
+      "dated": "23 August 1939",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/poland_1939/stalin-ribbentrop-1939-08-23.jpg",
+        "width": 1185,
+        "height": 1562,
+        "credit": "Bundesarchiv, Bild 183-H27337 / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 DE",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg"
+      },
+      "sourceIds": [
+        "commons_bild_183_h27337"
+      ]
+    },
+    {
+      "exhibitId": "doc_timetable",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Army timetable, 30 to 31 August",
+      "caption": "Set out for this briefing from Halder's notes, the German foreign-policy documents and the U.S. Army history of the campaign. Each line names its source.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Army timetable",
+        "lines": [
+          "06:30, 31 August: word from the Reich Chancellery that the jump-off order for 1 September has been given (Halder)",
+          "Attack time: 04:45 on 1 September (Halder: told of it at about 13:50)",
+          "Postponement to 2 September only if the London talks require it, with word given before 15:00 on 31 August (Halder, 30 August)",
+          "\"After the 2nd we will not attack.\" (Halder, 30 August)",
+          "Planning window for a campaign in Poland that year: 24 August to 2 September, set by logistics and the risk of wet weather (editors of the German foreign-policy documents)",
+          "55 German divisions against Poland on 31 August (Kennedy)",
+          "12 August, Hitler to Ciano: the further autumn advances, the more rains will bog down motorised forces",
+          "Late August: weather warm and dry, no immediate prospect of the heavy rains (Kennedy)"
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "exhibitId": "doc_25_august",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The halt of 25 August",
+      "caption": "Drawn from Halder's notebook entry and the U.S. Army history of the campaign.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The evening of 25 August",
+        "lines": [
+          "1930: the Army's Commander-in-Chief orders no opening of hostilities and all troop movements stopped, even near the frontier; mobilisation and build-up continue (Halder)",
+          "Some units were already moving to assembly areas; officers had to intercept them to relay the halt order (Kennedy)",
+          "A few small units crossed the frontier and clashed with Polish border guards (Kennedy)"
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "exhibitId": "tab_armies",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Armies and headquarters, East",
+      "caption": "Drawn from the U.S. Army history of the campaign (Kennedy). The Third Army's headquarters is not named in the passage used, so none is shown.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Command",
+          "Headquarters",
+          "Attacks from"
+        ],
+        "rows": [
+          [
+            "Army Group North",
+            "Bad Polzin, Pomerania",
+            "Third and Fourth Armies"
+          ],
+          [
+            "Third Army",
+            "not stated",
+            "East Prussia"
+          ],
+          [
+            "Fourth Army",
+            "Jastrow",
+            "Pomerania"
+          ],
+          [
+            "Army Group South (Rundstedt)",
+            "Neisse, Silesia",
+            "Silesia and Slovakia"
+          ],
+          [
+            "Eighth Army",
+            "Breslau",
+            "northern Silesia"
+          ],
+          [
+            "Tenth Army",
+            "Oppeln",
+            "northern Silesia"
+          ],
+          [
+            "Fourteenth Army",
+            "Neutitschein",
+            "southern Silesia and Slovakia"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "exhibitId": "doc_polish_estimate",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What was believed of the Polish army",
+      "caption": "German beliefs of the time, from Brauchitsch's telegram as cited by Koress, Ribbentrop's testimony and the U.S. Army history.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The Polish army, as estimated",
+        "lines": [
+          "Telegram, 24-25 Aug (Brauchitsch): by intelligence of 24 Aug, most mobilised Polish forces in the border areas",
+          "Mobilisation capacity calculated at the equivalent of 60 infantry divisions",
+          "Tenth Army's intelligence officer: 9 infantry divisions and 1 cavalry brigade opposite (Army Group South order, 30 Aug)",
+          "7 p.m., 30 Aug: news of Polish general mobilisation reaches Hitler (Ribbentrop's testimony)",
+          "OKH planners expected a quick victory, though they did not share Hitler's optimism about the West (Kennedy)"
+        ]
+      },
+      "sourceIds": [
+        "avalon_imt_proceedings_1",
+        "ibiblio_kennedy_german_campaign",
+        "vhu_koress_d_key"
+      ]
+    },
+    {
+      "exhibitId": "tab_west",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Army Group C, the West Wall",
+      "caption": "Drawn from the U.S. Army history of the campaign (Kennedy).",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Army Group C (Leeb)",
+          "Divisions"
+        ],
+        "rows": [
+          [
+            "Active",
+            "12"
+          ],
+          [
+            "Second wave",
+            "6"
+          ],
+          [
+            "Third wave",
+            "12"
+          ],
+          [
+            "Fourth wave",
+            "3"
+          ],
+          [
+            "Panzer, motorised, light",
+            "all in the East"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    },
+    {
+      "exhibitId": "doc_west_directive",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Instructions for the West",
+      "caption": "Drawn from Halder's note of 29 August.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The West",
+        "lines": [
+          "The other side must fire the first shot, and neutrality is to be respected (OKW's expected directive, Halder, 29 August)"
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign"
+      ]
+    },
+    {
+      "exhibitId": "doc_west_beliefs",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What was expected of the Western Powers",
+      "caption": "Drawn from the U.S. Army history of the campaign. These are German beliefs of the time.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The Western Powers, as expected",
+        "lines": [
+          "OKH planners: convinced Britain and France would declare war if Poland were attacked (Kennedy)",
+          "They expected the Allies to be hesitant to attack (Kennedy)",
+          "The West Wall expected to discourage a British and French offensive until troops could be shifted from Poland (Kennedy)",
+          "22 August: Hitler judged intervention unlikely, and held that Britain and France could give Poland no material aid of any consequence (Kennedy)"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign",
+        "ibiblio_kennedy_german_campaign_2"
+      ]
+    },
+    {
+      "exhibitId": "tab_diplomacy",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Notes and calls, 30 to 31 August",
+      "caption": "Drawn from the British Blue Book and the German foreign-policy documents.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "When",
+          "What"
+        ],
+        "rows": [
+          [
+            "German reply",
+            "A Polish emissary with full powers to arrive in Berlin during the following day"
+          ],
+          [
+            "About midnight, 30 to 31 Aug",
+            "Ribbentrop reads out the German proposals to Henderson, and says it is too late: no Polish representative has arrived"
+          ],
+          [
+            "10:15, 31 Aug",
+            "Henderson telephones Weizsaecker: refrain from precipitate action until the result of his demarche in Warsaw is known"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "avalon_british_blue_book",
+        "avalon_british_blue_book_4"
+      ]
+    },
+    {
+      "exhibitId": "doc_london_reading",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Reading London",
+      "caption": "Each line names whom it is drawn from. These are statements and beliefs of the time.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "London, as read in Berlin",
+        "lines": [
+          "28 August, Halder's note of the plan: demand Danzig, a corridor through the Corridor and a Saar-style plebiscite; \"England will perhaps accept, Poland probably not. Wedge between them!\"",
+          "29 August, 1800 (Halder, from Jodl): general impression that England is soft on the issue of a major war",
+          "1 May 1939: minutes (D-738) record Ribbentrop saying that in a military clash the British would coldly leave the Poles in the lurch",
+          "23 August, Chamberlain: Britain's message was to leave no misunderstanding that she would employ all her forces",
+          "25 August: Anglo-Polish agreement ratified; Ribbentrop heard of it about 4 or 5 p.m. (his testimony)",
+          "Ribbentrop's account: he went to Hitler at once and suggested withdrawing the military measures",
+          "12 August, Hitler to Ciano: absolutely convinced the Western democracies would, in the last resort, recoil from unleashing a general war"
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "avalon_british_war_bluebook",
+        "avalon_imt_proceedings_1"
+      ]
+    },
+    {
+      "exhibitId": "doc_rome",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Rome and the go-betweens",
+      "caption": "Drawn from Mussolini's letter, the German foreign-policy documents, the IMT judgment and the 22 August speech record.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Mediation",
+        "lines": [
+          "25 Aug, Mussolini to Hitler: better if he did not take the initiative in military activities",
+          "Italian action tied to immediate German delivery of military supplies and raw materials",
+          "11:30, 31 Aug: Attolico delivers a message; nothing more for peace unless a new factor arises",
+          "The factor: immediate cession of Danzig, the rest by direct Berlin-Warsaw talks",
+          "Goering used the Swede Dahlerus as go-between to the British, with Hitler's connivance (IMT judgment)",
+          "10:15, 31 Aug: Henderson asks Germany to refrain from precipitate action pending his demarche in Warsaw",
+          "22 Aug, Hitler to the commanders: feared only a mediation plan at the last moment",
+          "The Army's last day: 2 September (Halder)"
+        ]
+      },
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "avalon_judgment_goering_imt",
+        "avalon_letter_from_mussolini",
+        "germanhistorydocs_hitlers_speech_command"
+      ]
+    },
+    {
+      "exhibitId": "doc_thomas",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Thomas on the economy",
+      "caption": "Drawn from Thomas's 1944 account and the U.S. Army history of the campaign. Thomas wrote that he made his warning to Keitel.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The war economy",
+        "lines": [
+          "A war with Poland would present no problem (Thomas to Keitel, August 1939, by his 1944 account)",
+          "A great world war of long duration: economic structure too weak (same account)",
+          "Supreme Command: a war with Poland needs no general mobilisation (Thomas)",
+          "24 Aug: War Economy Staff's objection to divided mobilisation overridden by the Chief of OKW (Thomas)",
+          "March 1939, German planners: prepared only for a limited war of short duration (Kennedy)",
+          "Gasoline and ammunition reserves inadequate for large simultaneous operations East and West (Kennedy)",
+          "22 Aug, Hitler to the commanders: Germany could carry on a long war if necessary (Kennedy)"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign_2",
+        "nuremberg_ps_2353_thomas"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_autumn",
+      "title": "The rains as autumn advances",
+      "basis": "SEASONAL",
+      "frames": [
+        {
+          "label": "Later in the autumn",
+          "systems": [
+            {
+              "systemId": "autumn_rain",
+              "kind": "RAIN",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 52,
+                "lon": 20
+              },
+              "radiusKm": 330,
+              "label": "Autumn rains"
+            },
+            {
+              "systemId": "autumn_mud",
+              "kind": "MUD",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 51.9,
+                "lon": 20.2
+              },
+              "radiusKm": 290,
+              "label": "Motorised forces bogged"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "archive_documents_german_foreign"
+      ]
+    },
+    {
+      "weatherId": "wx_dry",
+      "title": "Warm and dry",
+      "basis": "OBSERVED",
+      "frames": [
+        {
+          "label": "Late August",
+          "systems": [
+            {
+              "systemId": "dry_spell",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 52,
+                "lon": 19.6
+              },
+              "radiusKm": 380,
+              "label": "Warm and dry"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_kennedy_german_campaign"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The order for tomorrow is out, and the Army must have any counter-order before 15:00. My Führer, does the attack on Poland go in at 04:45?",
+    "choices": [
+      {
+        "choiceId": "attack",
+        "label": "Let the order stand: attack on 1 September at 04:45",
+        "rationale": "The Army is deployed and the weather holds. No Polish negotiator has come. Moscow is squared, and you told Count Ciano you were absolutely convinced the Western democracies would in the last resort recoil from a general war.",
+        "isHistorical": true,
+        "outcome": "This is what Hitler did. Halder was told at about 13:50 that the time had been fixed at 04:45 and that Hitler had decided to attack although Western intervention was said to be unavoidable. The High Command's order for the attack came at 16:00, and at seven that evening Hitler told Attolico he would not accept Mussolini's mediation. The Wehrmacht crossed the Polish frontier on 1 September. The British ultimatum expired at 11 a.m. on 3 September, and the French ambassador gave notice that from 5 p.m. the same day France would fulfil her obligations towards Poland. Hostilities at Warsaw ceased on 27 September. The U.S. Army's study gives the German Army's losses in 36 days as 8,082 killed, 27,278 wounded and 5,029 missing.",
+        "sourceIds": [
+          "archive_documents_german_foreign",
+          "avalon_british_war_blue",
+          "avalon_french_yellow_book",
+          "ibiblio_german_campaign_poland",
+          "ibiblio_german_campaign_poland_2",
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_kennedy_german_campaign_2"
+        ]
+      },
+      {
+        "choiceId": "postpone",
+        "label": "Take the one day left: put the attack back to 2 September and wait for Warsaw",
+        "rationale": "The Army itself allows one more day. Henderson asks Berlin to refrain from precipitate action until the result of his démarche in Warsaw is known, and the Army's notes of the plan have England perhaps accepting and Poland probably not.",
+        "isHistorical": false,
+        "outcome": "Keitel later recalled that the attack day was put back 24 hours once already, on 30 August, because a Polish plenipotentiary was expected. Halder's notes give the limit: the first or second of September, and all off after the second. That evening the British ambassador in Warsaw reported that Beck would instruct Lipski to say that Poland accepted the British proposals, but that Lipski would not be authorised to accept the German proposals as a document. No source consulted assesses what one more day would have brought; it is unknowable.",
+        "sourceIds": [
+          "archive_documents_german_foreign",
+          "avalon_british_blue_book_2",
+          "avalon_imt_proceedings_4"
+        ]
+      },
+      {
+        "choiceId": "stand_down",
+        "label": "Call it off: take the Duce's mediation and Danzig by negotiation",
+        "rationale": "Mussolini names the immediate cession of Danzig as the new factor, with the rest to be settled by direct talks. The Army's planners are convinced Britain and France will declare war, and Thomas has told Keitel that the economy would be too weak for a long world war.",
+        "isHistorical": false,
+        "outcome": "The Army's timetable allowed a campaign that year only up to 2 September: 'After the 2nd we will not attack.' Hitler refused it. At seven that evening he told Attolico he would not accept Mussolini's mediation, and when asked whether everything was now at an end he said yes. On 2 September, with the attack under way, Italy told Berlin it could still bring France, Britain and Poland to a conference on the basis of an armistice. No source consulted assesses where a stand-down on 31 August would have led; it is unknowable.",
+        "sourceIds": [
+          "archive_documents_german_foreign",
+          "ibiblio_kennedy_german_campaign",
+          "nuremberg_ps_2353_thomas"
+        ]
+      }
+    ],
+    "historicalOutcome": "Hitler let the order stand. At 18:00 the Army's commander-in-chief told Halder that the Führer was calm and had slept well, and that his decision against evacuating the frontier zone showed he expected France and England not to act. Directive No. 1 fixed the attack for 1 September at 4:45 a.m. and said that Britain and France should bear the responsibility for opening hostilities in the West. Germany attacked Poland on 1 September. Two days later Britain and France were at war with Germany: in the words of the British Foreign Office's historians, 'not the limited war Hitler had intended at this stage against an Eastern neighbour'.",
+    "sourceIds": [
+      "archive_documents_german_foreign",
+      "avalon_british_war_blue",
+      "avalon_directive_no_1",
+      "avalon_french_yellow_book",
+      "history_diplomatic_countdown_war",
+      "ibiblio_german_campaign_poland_2"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Hitler was 'absolutely convinced' that the Western democracies would, in the last resort, recoil from unleashing a general war, and on 31 August he was still taken to expect France and England not to act.",
+        "actual": "Britain's ultimatum, sent on 3 September, expired at 11 a.m. that day, and France gave notice that from 5 p.m. she would fulfil her obligations towards Poland. It was a European war, 'not the limited war Hitler had intended'.",
+        "sourceIds": [
+          "archive_documents_german_foreign",
+          "avalon_british_war_blue",
+          "avalon_french_yellow_book",
+          "history_diplomatic_countdown_war"
+        ]
+      },
+      {
+        "believed": "The Army's planners were convinced Britain and France would declare war, but expected them to be hesitant to attack, and the West Wall to hold until troops could be shifted from Poland.",
+        "actual": "The Allies did stay inactive. Jodl testified at Nuremberg that the approximately 110 French and British divisions in the West 'were held completely inactive against the 23 German divisions', and that the West Wall forces were so weak that not all the pillboxes could be manned. Keitel testified that a French attack would have met only a screen.",
+        "sourceIds": [
+          "avalon_imt_proceedings_4",
+          "avalon_imt_proceedings_4_2",
+          "avalon_imt_proceedings_5",
+          "ibiblio_kennedy_german_campaign"
+        ]
+      },
+      {
+        "believed": "The Army expected a quick victory in Poland.",
+        "actual": "Hostilities at Warsaw ceased at 14:00 on 27 September, and 140,000 Polish troops laid down their arms there. The Red Army moved into eastern Poland on 17 September. The U.S. Army's study gives German Army losses in 36 days as 8,082 killed, 27,278 wounded and 5,029 missing.",
+        "sourceIds": [
+          "ibiblio_german_campaign_poland",
+          "ibiblio_german_campaign_poland_2",
+          "ibiblio_kennedy_german_campaign"
+        ]
+      },
+      {
+        "believed": "Intelligence showed most of the mobilised Polish forces already in position near the frontier, and news of a Polish general mobilisation had come on the evening of 30 August.",
+        "actual": "Poland's general mobilisation had been postponed on the night of 29 August at London's plea. It was ordered on 30 August, and many reservists were still on their way to their units when the attack began.",
+        "sourceIds": [
+          "avalon_imt_proceedings_1",
+          "history_frus_1939_vol",
+          "ibiblio_german_campaign_poland",
+          "vhu_koress_d_key"
+        ]
+      },
+      {
+        "believed": "Hitler had told the commanders that if Britain and France did intervene, Germany could carry on a long war if necessary. Thomas held that the economic structure was too weak for one.",
+        "actual": "Jodl testified at Nuremberg that Germany entered the war with some 75 divisions and that its supplies of ammunition and bombs were 'ridiculously low'. Thomas wrote in 1944 that his objections had been ignored.",
+        "sourceIds": [
+          "avalon_imt_proceedings_4_2",
+          "ibiblio_kennedy_german_campaign_2",
+          "nuremberg_ps_2353_thomas"
+        ]
+      },
+      {
+        "believed": "Ribbentrop is recorded as saying in May 1939 that in a military clash the British would coldly leave the Poles in the lurch.",
+        "actual": "The U.S. Army's study concludes that Ribbentrop completely underestimated the British and their determination to honour their obligation to Poland. At Nuremberg he testified that he had told Hitler England would march to Poland's aid.",
+        "sourceIds": [
+          "avalon_imt_proceedings_1",
+          "ibiblio_kennedy_german_campaign_2"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 51.6,
+          "lon": 14.5
+        },
+        "zoom": 1,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 52.232,
+          "lon": 21.0067,
+          "label": "Warsaw"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_pol_10a",
+          "verdict": "AS_PLOTTED",
+          "note": "A recent study of the German planning describes the Tenth Army intelligence officer's figure of nine infantry divisions and a cavalry brigade as a 'realistic' estimate; an earlier German report had put the force at five or six divisions.",
+          "sourceIds": [
+            "vhu_koress_d_key"
+          ]
+        },
+        {
+          "featureId": "zone_agc",
+          "verdict": "AS_PLOTTED",
+          "note": "The West Wall was never tested. Jodl testified that the forces on it were so weak that not all the pillboxes could be manned.",
+          "sourceIds": [
+            "avalon_imt_proceedings_5",
+            "ibiblio_kennedy_german_campaign"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_modlin",
+          "kind": "UNIT",
+          "label": "Modlin Army: Mława and the direct route to Warsaw",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 53.1116,
+            "lon": 20.3832
+          },
+          "overlays": [],
+          "note": "The Modlin Army was assigned the defence of the Mława area and the direct route to Warsaw.",
+          "sourceIds": [
+            "ibiblio_kennedy_german_campaign"
+          ]
+        },
+        {
+          "featureId": "gt_poznan",
+          "kind": "UNIT",
+          "label": "Poznań Army: four infantry divisions, two cavalry brigades",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 52.4083,
+            "lon": 16.9335
+          },
+          "overlays": [],
+          "note": "The Poznań Army under Kutrzeba defended the Poznań salient.",
+          "sourceIds": [
+            "ibiblio_kennedy_german_campaign"
+          ]
+        },
+        {
+          "featureId": "gt_lodz",
+          "kind": "UNIT",
+          "label": "Łódź Army",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 51.7728,
+            "lon": 19.4785
+          },
+          "overlays": [],
+          "note": "The Łódź Army held the Łódź area; the Kraków Army held the Kraków region to its south.",
+          "sourceIds": [
+            "ibiblio_kennedy_german_campaign"
+          ]
+        },
+        {
+          "featureId": "gt_reserve",
+          "kind": "ZONE",
+          "label": "Polish general reserve, about Warsaw",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 52.232,
+            "lon": 21.0067
+          },
+          "radiusKm": 40,
+          "overlays": [],
+          "note": "The Polish general reserve was centred about Warsaw.",
+          "sourceIds": [
+            "ibiblio_kennedy_german_campaign"
+          ]
+        },
+        {
+          "featureId": "gt_westerplatte",
+          "kind": "SITE",
+          "label": "Westerplatte: shelled on 1 September, held for the first days",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 54.4093,
+            "lon": 18.67
+          },
+          "overlays": [],
+          "note": "The Westerplatte fortress in Danzig harbour was shelled at close range on 1 September and stayed in Polish hands in the first days.",
+          "sourceIds": [
+            "ibiblio_german_campaign_poland"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Thirty-six days",
+    "otherwise": {
+      "text": "History records a different order. On the thirty-first of August 1939 Hitler let the order stand, and the attack on Poland went in on the first of September. He expected France and England not to act, having told Ciano he was absolutely convinced the Western democracies would recoil from a general war.",
+      "sourceIds": [
+        "archive_documents_german_foreign",
+        "ibiblio_german_campaign_poland_2"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "sh",
+        "label": "Schleswig-Holstein",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": 54.4042,
+          "lon": 18.6635
+        },
+        "sourceIds": [
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "luft",
+        "label": "Luftwaffe",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "sourceIds": [
+          "ibiblio_german_campaign_poland",
+          "ibiblio_german_campaign_poland_2"
+        ]
+      },
+      {
+        "forceId": "a3",
+        "label": "Third Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 53.6,
+          "lon": 20.45
+        },
+        "featureId": "zone_3a",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "a4",
+        "label": "Fourth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 53.4205,
+          "lon": 16.815
+        },
+        "featureId": "unit_4a",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "xix",
+        "label": "XIX Corps (Guderian)",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "a8",
+        "label": "Eighth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 51.1263,
+          "lon": 16.9782
+        },
+        "featureId": "unit_8a",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "a10",
+        "label": "Tenth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.6788,
+          "lon": 17.9299
+        },
+        "featureId": "unit_10a",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "xvi",
+        "label": "XVI Corps (4th Panzer)",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "a14",
+        "label": "Fourteenth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 49.5949,
+          "lon": 18.0103
+        },
+        "featureId": "unit_14a",
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "agc",
+        "label": "Army Group C",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 23,
+        "counted": "divisions",
+        "position": {
+          "lat": 49.575,
+          "lon": 7.2
+        },
+        "front": [
+          {
+            "lat": 49.05,
+            "lon": 8.1
+          },
+          {
+            "lat": 50.1,
+            "lon": 6.3
+          }
+        ],
+        "featureId": "zone_agc",
+        "sourceIds": [
+          "avalon_imt_proceedings_4_2"
+        ]
+      },
+      {
+        "forceId": "french",
+        "label": "French and British",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 110,
+        "counted": "divisions",
+        "position": {
+          "lat": 49.2,
+          "lon": 6.5
+        },
+        "front": [
+          {
+            "lat": 49.6,
+            "lon": 5.9
+          },
+          {
+            "lat": 48.8,
+            "lon": 7.4
+          }
+        ],
+        "sourceIds": [
+          "avalon_imt_proceedings_4_2"
+        ]
+      },
+      {
+        "forceId": "p_pom",
+        "label": "Pomorze Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 53.55,
+          "lon": 18.1
+        },
+        "sourceIds": [
+          "ibiblio_german_campaign_poland",
+          "ibiblio_german_campaign_poland_2"
+        ]
+      },
+      {
+        "forceId": "p_poz",
+        "label": "Poznań Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 52.38,
+          "lon": 17.15
+        },
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign"
+        ]
+      },
+      {
+        "forceId": "p_krk",
+        "label": "Kraków Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.12,
+          "lon": 19.75
+        },
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign"
+        ]
+      },
+      {
+        "forceId": "p_waw",
+        "label": "Warsaw garrison",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 140000,
+        "position": {
+          "lat": 52.232,
+          "lon": 21.0067
+        },
+        "sourceIds": [
+          "ibiblio_kennedy_german_campaign",
+          "ibiblio_german_campaign_poland"
+        ]
+      },
+      {
+        "forceId": "red",
+        "label": "Red Army",
+        "allegiance": "NEUTRAL",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_german_campaign_poland",
+          "ibiblio_german_campaign_poland_2"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "04:45",
+        "when": "1 September 1939, before sunrise",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": 54.4093,
+            "lon": 18.67
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "The order stood. At 04:40 on the first of September the Luftwaffe opened the war, bombing Polish air bases from Graudenz to Kraków.",
+            "caveat": "The hour is Kennedy's (U.S. Army study, 1956); Directive No. 1 had fixed the attack for 04:45. The Luftwaffe is drawn as one force: it struck widely separated bases at once, Warsaw, Graudenz, Toruń, Łódź, Częstochowa, Radom, Katowice and Kraków among them.",
+            "frame": {
+              "center": {
+                "lat": 52.2,
+                "lon": 19.6
+              },
+              "spanKm": 780
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "luft",
+                "to": {
+                  "lat": 51.7687,
+                  "lon": 19.457
+                },
+                "start": 0,
+                "end": 0.45,
+                "from": {
+                  "lat": 51.109,
+                  "lon": 17.0327
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "luft",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "weapon": "BOMBS",
+                "start": 0.4,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "luft",
+                "at": {
+                  "lat": 50.0619,
+                  "lon": 19.9369
+                },
+                "weapon": "BOMBS",
+                "start": 0.6,
+                "end": 0.9
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "text": "04:40: air bases bombed",
+                "start": 0.4
+              },
+              {
+                "kind": "LEAVE",
+                "force": "luft",
+                "to": {
+                  "lat": 51.109,
+                  "lon": 17.0327
+                },
+                "start": 0.9,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_german_campaign_poland_2",
+              "avalon_directive_no_1"
+            ]
+          },
+          {
+            "text": "Minutes later the battleship Schleswig-Holstein opened fire on the Polish fortress of Westerplatte, in Danzig harbour, from a few hundred yards.",
+            "caveat": "Kennedy. Where the ship lay in the harbour channel is approximate.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "sh",
+                "at": {
+                  "lat": 54.4093,
+                  "lon": 18.67
+                },
+                "weapon": "NAVAL_GUNS"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "A landing party followed the shells, and the Poles drove it straight back. Westerplatte held.",
+            "caveat": "Kennedy: the fortress was still in Polish hands, under constant attack, on 3 September. He does not say when it fell.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "sh",
+                "at": {
+                  "lat": 54.4093,
+                  "lon": 18.67
+                },
+                "weapon": "NAVAL_GUNS",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 54.4093,
+                  "lon": 18.67
+                },
+                "text": "Landing driven off",
+                "start": 0.4
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Across the frontier",
+        "when": "1 to 3 September",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 52.2,
+            "lon": 19.6
+          },
+          "spanKm": 780
+        },
+        "shots": [
+          {
+            "text": "In the north Third Army drove south out of East Prussia toward Warsaw, and Fourth Army struck east from Pomerania across the Corridor.",
+            "caveat": "Kennedy. The strength is his figure for Army Group North's ground forces. Tracks are approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a3",
+                "to": {
+                  "lat": 53.25,
+                  "lon": 20.4
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "a4",
+                "to": {
+                  "lat": 53.5,
+                  "lon": 17.7
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_pom"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Army Group North",
+                "value": "630,000 men",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_kennedy_german_campaign"
+            ]
+          },
+          {
+            "text": "In the south Eighth Army made for Łódź and Fourteenth Army, out of Silesia and Slovakia, for Kraków. Between them Tenth Army, with the heaviest armour of all, struck for Warsaw.",
+            "caveat": "Kennedy: Tenth Army had the strongest concentration of armour in either army group.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a8",
+                "to": {
+                  "lat": 51.4,
+                  "lon": 18.3
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "a10",
+                "to": {
+                  "lat": 50.85,
+                  "lon": 19
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "a14",
+                "to": {
+                  "lat": 49.85,
+                  "lon": 19.2
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_krk"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Army Group South",
+                "value": "886,000 men",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_kennedy_german_campaign"
+            ]
+          },
+          {
+            "text": "Poland was not ready. General mobilisation had been ordered only on the thirtieth, and many reservists were still on their way to their units.",
+            "caveat": "Kennedy. The mobilisation had been postponed on the night of 29 August at London's plea (the U.S. ambassador's report of 30 August).",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "p_poz"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_waw"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "text": "Mobilisation ordered 30 Aug"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "history_frus_1939_vol"
+            ]
+          },
+          {
+            "text": "By the third of September the two northern armies had joined hands across the Corridor. The Polish force that held it was destroyed, and fifteen thousand of its men were prisoners.",
+            "caveat": "Kennedy: the Corridor was cut at base and centre; its northern end still held. He names Neuenburg (Nowe) as where Fourth Army met Third. XIX Corps crossed the Corridor; its track is approximate.",
+            "frame": {
+              "center": {
+                "lat": 53.6,
+                "lon": 18.6
+              },
+              "spanKm": 300
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "xix",
+                "to": {
+                  "lat": 53.66,
+                  "lon": 18.55
+                },
+                "start": 0,
+                "end": 0.55,
+                "from": {
+                  "lat": 53.4205,
+                  "lon": 16.815
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "a4",
+                "to": {
+                  "lat": 53.5,
+                  "lon": 18.35
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "a4",
+                  "p_pom"
+                ],
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_pom",
+                "how": "DESTROYED",
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 53.6494,
+                  "lon": 18.7256
+                },
+                "text": "Corridor cut, 3 Sept",
+                "start": 0.6
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners in the Corridor",
+                "value": "15,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_german_campaign_poland_2",
+              "ibiblio_kennedy_german_campaign"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A European war",
+        "when": "3 to 21 September",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.3,
+            "lon": 4.2
+          },
+          "spanKm": 640
+        },
+        "shots": [
+          {
+            "text": "That same day Britain's ultimatum ran out at 11:00, and France was at war from 17:00. This was no longer the limited war Hitler had intended.",
+            "caveat": "The British hour is British Summer Time. The last sentence is the judgment of the British Foreign Office's historians.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.5074,
+                  "lon": -0.1278
+                },
+                "text": "At war: 3 Sept, 11:00"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.8535,
+                  "lon": 2.3484
+                },
+                "text": "At war: 3 Sept, 17:00",
+                "start": 0.4
+              },
+              {
+                "kind": "HOLD",
+                "force": "agc"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_london",
+              "said": "Mr Chamberlain wrote to leave no misunderstanding that Britain would employ all her forces",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "avalon_british_war_blue",
+              "avalon_french_yellow_book",
+              "history_diplomatic_countdown_war",
+              "avalon_british_war_bluebook"
+            ]
+          },
+          {
+            "text": "Twenty-three German divisions held the West against about a hundred and ten French and British. Keitel said afterwards that a French attack would have met only a screen.",
+            "caveat": "Jodl's count and Keitel's testimony, both at Nuremberg in 1946. The count is for the whole Western front; the two lines are drawn only where the frontier faces the Saar, and their places are approximate.",
+            "frame": {
+              "center": {
+                "lat": 49.3,
+                "lon": 6.9
+              },
+              "spanKm": 230
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "agc"
+              },
+              {
+                "kind": "HOLD",
+                "force": "french"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 49.575,
+                  "lon": 7.2
+                },
+                "text": "West Wall"
+              }
+            ],
+            "tally": [
+              {
+                "label": "German divisions in the West",
+                "value": "23",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "French and British divisions",
+                "value": "about 110",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "avalon_imt_proceedings_4_2",
+              "avalon_imt_proceedings_4"
+            ]
+          },
+          {
+            "text": "No attack came while Poland fought. The Army's planners had judged the Allies rightly: they declared war, and they stayed where they were.",
+            "caveat": "Jodl: the Allied divisions 'were held completely inactive'. Kennedy for what the planners expected.",
+            "frame": {
+              "center": {
+                "lat": 49.3,
+                "lon": 6.9
+              },
+              "spanKm": 230
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "french"
+              },
+              {
+                "kind": "HOLD",
+                "force": "agc"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 49.2,
+                  "lon": 6.5
+                },
+                "text": "Held inactive"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_west",
+              "said": "They expect the Allies to be hesitant to attack",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "avalon_imt_proceedings_4_2",
+              "ibiblio_kennedy_german_campaign"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Warsaw and the Bzura",
+        "when": "5 to 17 September",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 51.9,
+            "lon": 20.2
+          },
+          "spanKm": 360
+        },
+        "shots": [
+          {
+            "text": "Tenth Army was over the Pilica by the fifth, and the plain lay open to the capital. On the eighth the Fourth Panzer Division reached the suburbs of Warsaw.",
+            "caveat": "Kennedy. The division belonged to XVI Corps. The Polish withdrawals are drawn from his account; their tracks are approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a10",
+                "to": {
+                  "lat": 51.3,
+                  "lon": 20.3
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "a8",
+                "to": {
+                  "lat": 51.95,
+                  "lon": 19.5
+                },
+                "front": [
+                  {
+                    "lat": 51.88,
+                    "lon": 19.25
+                  },
+                  {
+                    "lat": 52.02,
+                    "lon": 19.78
+                  }
+                ],
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "a3",
+                "to": {
+                  "lat": 52.75,
+                  "lon": 20.95
+                },
+                "start": 0,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "a14",
+                "to": {
+                  "lat": 49.95,
+                  "lon": 19.85
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_krk",
+                "to": {
+                  "lat": 51.4167,
+                  "lon": 21.15
+                },
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_poz",
+                "to": {
+                  "lat": 52.2,
+                  "lon": 19.42
+                },
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.8
+              },
+              {
+                "kind": "ENTER",
+                "force": "xvi",
+                "to": {
+                  "lat": 52.17,
+                  "lon": 20.86
+                },
+                "start": 0.4,
+                "end": 1,
+                "from": {
+                  "lat": 51.45,
+                  "lon": 20.1
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "text": "4th Panzer Division, 8 Sept",
+                "start": 0.8
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "Army Group South reported the city taken. It was not: one division had reached Warsaw, and it was forced to withdraw.",
+            "caveat": "Kennedy, from Army Group North's journal, which had noted that 'The drama is approaching its finale.'",
+            "frame": {
+              "center": {
+                "lat": 52.232,
+                "lon": 21.0067
+              },
+              "spanKm": 110
+            },
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "xvi",
+                  "p_waw"
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "xvi",
+                "to": {
+                  "lat": 52.14,
+                  "lon": 20.55
+                },
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "Behind the armour, Tenth Army closed on the Polish divisions gathered at Radom. By the eleventh it had destroyed them and taken sixty thousand prisoners.",
+            "caveat": "Kennedy. The force at Radom was remnants of the Kraków Army with divisions of the general reserve; it is drawn as the Kraków Army.",
+            "frame": {
+              "center": {
+                "lat": 51.4167,
+                "lon": 21.15
+              },
+              "spanKm": 170
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a10",
+                "to": {
+                  "lat": 51.42,
+                  "lon": 20.9
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "a10",
+                  "p_krk"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_krk",
+                "how": "CAPTURED",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners at Radom",
+                "value": "60,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "West of Warsaw the Poznań Army was still in the field. At noon on the tenth it struck from the north into Eighth Army's Thirtieth Division, strung out along an open flank for more than twenty miles.",
+            "caveat": "Kennedy's date and hour, from the German division's own report, which put the attackers at two or three infantry divisions and two cavalry brigades. Where the lines stood is approximate.",
+            "frame": {
+              "center": {
+                "lat": 52.2,
+                "lon": 19.8
+              },
+              "spanKm": 170
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "p_poz",
+                "to": {
+                  "lat": 52.07,
+                  "lon": 19.5
+                },
+                "front": [
+                  {
+                    "lat": 52.11,
+                    "lon": 19.74
+                  },
+                  {
+                    "lat": 52.03,
+                    "lon": 19.28
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "p_poz",
+                  "a8"
+                ],
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "a8",
+                "severity": "HEAVY",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "The division gave ground, but the Poles were driven west of the Bzura, away from Warsaw. Six German corps closed a ring round twelve Polish divisions between the Vistula and the Bzura.",
+            "caveat": "Kennedy. XVI Corps, lent to Eighth Army, closed the eastern side; the other corps are not drawn one by one.",
+            "frame": {
+              "center": {
+                "lat": 52.2,
+                "lon": 19.8
+              },
+              "spanKm": 170
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "p_poz",
+                "to": {
+                  "lat": 52.3,
+                  "lon": 19.72
+                },
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "a8",
+                "to": {
+                  "lat": 52.08,
+                  "lon": 19.55
+                },
+                "front": [
+                  {
+                    "lat": 52.1,
+                    "lon": 19.2
+                  },
+                  {
+                    "lat": 52.06,
+                    "lon": 19.9
+                  }
+                ],
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "xvi",
+                "to": {
+                  "lat": 52.24,
+                  "lon": 20.2
+                },
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.3,
+                  "lon": 19.72
+                },
+                "text": "12 divisions encircled",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "On the seventeenth the bombers attacking Warsaw were turned on the pocket. The defence collapsed and forty thousand men surrendered; those who broke out toward Modlin were destroyed.",
+            "caveat": "Kennedy. Tenth Army took twelve thousand more prisoners from the units that escaped east of the Bzura. He gives no total for the battle.",
+            "frame": {
+              "center": {
+                "lat": 52.2,
+                "lon": 19.8
+              },
+              "spanKm": 170
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "luft",
+                "to": {
+                  "lat": 52.3,
+                  "lon": 19.72
+                },
+                "start": 0,
+                "end": 0.35,
+                "from": {
+                  "lat": 51.7687,
+                  "lon": 19.457
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "luft",
+                "target": "p_poz",
+                "weapon": "BOMBS",
+                "start": 0.3,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "p_poz",
+                "severity": "RUINOUS",
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_poz",
+                "how": "SURRENDERED",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "luft",
+                "to": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.2333,
+                  "lon": 19.3667
+                },
+                "text": "Collapsed, 17 Sept",
+                "start": 0.75
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners on the Bzura",
+                "value": "40,000, then 12,000 more",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "From the east",
+        "when": "17 to 22 September",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 51.7,
+            "lon": 23.4
+          },
+          "spanKm": 560
+        },
+        "shots": [
+          {
+            "text": "That same day the Red Army crossed Poland's eastern frontier. Ribbentrop had been right about Moscow: the Russians did not come in on Poland's side.",
+            "caveat": "Kennedy. The Red Army is drawn as one line; where it stood day by day is approximate.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "red",
+                "to": {
+                  "lat": 51.7,
+                  "lon": 25.7
+                },
+                "front": [
+                  {
+                    "lat": 49.7,
+                    "lon": 25.8
+                  },
+                  {
+                    "lat": 53.6,
+                    "lon": 25.6
+                  }
+                ],
+                "from": {
+                  "lat": 52.3,
+                  "lon": 27.6
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.7,
+                  "lon": 25.7
+                },
+                "text": "Red Army, 17 Sept",
+                "start": 0.5
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_london",
+              "said": "The pact with Moscow means the Russians will not intervene on Poland's side",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_german_campaign_poland_2",
+              "ibiblio_kennedy_german_campaign_2"
+            ]
+          },
+          {
+            "text": "Guderian's armoured corps had come two hundred miles from East Prussia in ten days and stormed the citadel of Brest-Litovsk. On the twenty-second it handed the town to the Red Army, with a parade.",
+            "caveat": "Kennedy, who writes Brzesc. The citadel fell on 17 September. The corps's track is approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "xix",
+                "to": {
+                  "lat": 52.0938,
+                  "lon": 23.6852
+                },
+                "via": [
+                  {
+                    "lat": 53.77258,
+                    "lon": 20.48556
+                  }
+                ],
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.0938,
+                  "lon": 23.6852
+                },
+                "text": "Citadel taken 17 Sept; handed over 22 Sept",
+                "start": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "red",
+                "to": {
+                  "lat": 52.1,
+                  "lon": 24
+                },
+                "front": [
+                  {
+                    "lat": 50.2,
+                    "lon": 24.3
+                  },
+                  {
+                    "lat": 53.3,
+                    "lon": 23.7
+                  }
+                ],
+                "start": 0.45,
+                "end": 0.85
+              },
+              {
+                "kind": "MOVE",
+                "force": "xix",
+                "to": {
+                  "lat": 52.12,
+                  "lon": 22.9
+                },
+                "pace": "WITHDRAW",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_kennedy_german_campaign",
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "Hitler ordered his armies back behind the line agreed with Moscow: the Narew, the Vistula and the San.",
+            "caveat": "Kennedy: the order reached the army groups on 20 September.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "xix",
+                "to": {
+                  "lat": 52.3,
+                  "lon": 21.9
+                },
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "HOLD",
+                "force": "red"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.55,
+                  "lon": 21.85
+                },
+                "text": "Demarcation: Narew, Vistula, San"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_kennedy_german_campaign_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The end",
+        "when": "18 September to 6 October",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 52.232,
+            "lon": 21.0067
+          },
+          "spanKm": 120
+        },
+        "shots": [
+          {
+            "text": "Warsaw fought on. From the eighteenth two German armies shelled the city, and on the twentieth dive-bombers struck its waterworks.",
+            "caveat": "Kennedy: Third and Tenth Armies. Where their guns stood is approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a3",
+                "to": {
+                  "lat": 52.42,
+                  "lon": 21.12
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "MOVE",
+                "force": "a10",
+                "to": {
+                  "lat": 52.06,
+                  "lon": 21.1
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "FIRE",
+                "force": "a3",
+                "target": "p_waw",
+                "weapon": "ARTILLERY",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "a10",
+                "target": "p_waw",
+                "weapon": "ARTILLERY",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "ENTER",
+                "force": "luft",
+                "to": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "start": 0.5,
+                "end": 0.75,
+                "from": {
+                  "lat": 51.7687,
+                  "lon": 19.457
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "luft",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "weapon": "BOMBS",
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_waw"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "On the twenty-sixth Eighth Army assaulted from the south. At 14:00 on the twenty-seventh the firing stopped, and 140,000 Polish soldiers laid down their arms.",
+            "caveat": "Kennedy. The figure includes the garrison of Praga, east of the Vistula.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "luft",
+                "to": {
+                  "lat": 51.7687,
+                  "lon": 19.457
+                },
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "kind": "MOVE",
+                "force": "a8",
+                "to": {
+                  "lat": 52.14,
+                  "lon": 20.8
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "a8",
+                  "p_waw"
+                ],
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_waw",
+                "how": "SURRENDERED",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.232,
+                  "lon": 21.0067
+                },
+                "text": "Surrendered 27 Sept, 14:00",
+                "start": 0.75
+              }
+            ],
+            "tally": [
+              {
+                "label": "Laid down arms at Warsaw",
+                "value": "140,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "Modlin gave in two days later, with twenty-four thousand men. Hel, shelled by the Schleswig-Holstein, held out until the first of October.",
+            "caveat": "Kennedy, who writes Hela: the surrender was accepted at 17:00, and 5,000 prisoners were taken there. The Schlesien joined the bombardment on 24 September. Where the ship lay is approximate.",
+            "frame": {
+              "center": {
+                "lat": 53.6,
+                "lon": 19.6
+              },
+              "spanKm": 330
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 52.4383,
+                  "lon": 20.6819
+                },
+                "text": "Modlin: 24,000 surrender, 29 Sept"
+              },
+              {
+                "kind": "MOVE",
+                "force": "sh",
+                "to": {
+                  "lat": 54.555,
+                  "lon": 18.9
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "sh",
+                "at": {
+                  "lat": 54.6167,
+                  "lon": 18.7833
+                },
+                "weapon": "NAVAL_GUNS",
+                "start": 0.45,
+                "end": 0.85
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 54.6167,
+                  "lon": 18.7833
+                },
+                "text": "Surrendered 1 Oct, 17:00",
+                "start": 0.8
+              }
+            ],
+            "tally": [
+              {
+                "label": "Surrendered at Modlin",
+                "value": "24,000",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Prisoners at Hel",
+                "value": "5,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland"
+            ]
+          },
+          {
+            "text": "The last organised stand was at Kock, from the fourth to the sixth of October. Tenth Army's tanks and motorised infantry ended it, and seventeen thousand more men surrendered.",
+            "caveat": "Kennedy. The Kock force is not drawn; the marker is Tenth Army's units, on an approximate track.",
+            "frame": {
+              "center": {
+                "lat": 51.6413,
+                "lon": 22.448
+              },
+              "spanKm": 190
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a10",
+                "to": {
+                  "lat": 51.63,
+                  "lon": 22.25
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "a10",
+                "at": {
+                  "lat": 51.6413,
+                  "lon": 22.448
+                },
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.6413,
+                  "lon": 22.448
+                },
+                "text": "Last stand: surrendered 6 Oct",
+                "start": 0.8
+              }
+            ],
+            "tally": [
+              {
+                "label": "Surrendered at Kock",
+                "value": "17,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_german_campaign_poland_2"
+            ]
+          },
+          {
+            "text": "The campaign had lasted thirty-six days and cost the German Army 8,082 dead. The quick victory the generals expected was real. The limited war was not.",
+            "caveat": "Kennedy's figures for the Army alone: 27,278 wounded and 5,029 missing besides. The 694,000 prisoners are the German claim.",
+            "frame": {
+              "center": {
+                "lat": 52.2,
+                "lon": 19.6
+              },
+              "spanKm": 780
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.6413,
+                  "lon": 22.448
+                },
+                "text": "Campaign over, 6 Oct"
+              }
+            ],
+            "tally": [
+              {
+                "label": "German Army killed",
+                "value": "8,082",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "German Army wounded",
+                "value": "27,278",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "German Army missing",
+                "value": "5,029",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Polish prisoners (German claim)",
+                "value": "694,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_plan",
+              "said": "they expect a quick victory in Poland",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_german_campaign_poland",
+              "ibiblio_kennedy_german_campaign",
+              "history_diplomatic_countdown_war"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Poland's last organised force surrendered at Kock on 6 October 1939. Germany had its quick victory, and with it a war against Britain and France.",
+      "sourceIds": [
+        "ibiblio_german_campaign_poland",
+        "ibiblio_german_campaign_poland_2",
+        "avalon_british_war_blue",
+        "avalon_french_yellow_book"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions: no minutes of what was said to Hitler on 31 August survive online, and the advisers' words are drawn from Halder's notebook, the Nuremberg record, the diplomatic documents and the U.S. Army's study of the campaign. Brauchitsch is not recorded as saying any of his lines to Hitler on 31 August: they put into his mouth the Army's position as Halder noted it and as the U.S. Army history describes it, including the weather remark, which is that history's later summary and not a report anyone made that day. Georg Thomas made his warning to Keitel, by his own 1944 account, not to Hitler in person, and the lines on the planners' March estimate are the U.S. Army history's. Ribbentrop's accounts of 30 August rest on Henderson's report of what he said, those of 25 August on his Nuremberg testimony, his words of 1 May on minutes read to him there, and the Jodl impression and the Army's plan of 28 August on Halder's notes, which he is not recorded as having seen. Neither Ribbentrop nor Thomas is recorded in the sources as present at Hitler's address to the commanders of 22 August; their lines on it are drawn from the record of that address. No source gives the hour at which Hitler signed Directive No. 1, so its text is kept back until the decision gate; the attack time of 04:45 comes from Halder, who was told of it at about 13:50, and the moment is set before the Army's 15:00 deadline, which Halder records. The shaded areas for the Third Army, Army Group C and the Polish estimate before the Tenth Army are approximate: the sources name regions, not lines. The three photographs are archival, from the German Federal Archives (Bundesarchiv, CC BY-SA 3.0 DE, via Wikimedia Commons): Brauchitsch in January 1939, the New Reich Chancellery in January 1939, and Stalin and Ribbentrop in the Kremlin on 23 August 1939; none was made after the moment. The papers on the table (timetable, army list, notes on London, Rome and the economy) are reconstructions set out from the cited sources, each line naming its author. No photograph of Thomas and no pre-war situation map with an open licence was found, so there are no period maps or underlays. The map shows modern coasts and river courses, and army positions are their headquarters towns. Cut for want of a free source: Göring's reported plea to stop the 'va banque' game, the Lochner version of the 22 August speech, which the Nuremberg tribunal did not rely on, and Richard Overy's assessment of a postponement, which rests on a single essay.",
+  "sources": [
+    {
+      "sourceId": "avalon_directive_no_1",
+      "title": "Directive No. 1 for the Conduct of the War (31 August 1939)",
+      "url": "https://avalon.law.yale.edu/imt/wardir1.asp",
+      "publisher": "Avalon Project, Yale Law School (Nazi Conspiracy and Aggression)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_kennedy_german_campaign",
+      "title": "Kennedy, The German Campaign in Poland (1939), Part Two (DA Pam 20-255)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html",
+      "publisher": "U.S. Department of the Army, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_kennedy_german_campaign_2",
+      "title": "Kennedy, The German Campaign in Poland (1939), Part One (DA Pam 20-255)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html",
+      "publisher": "U.S. Department of the Army, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "germanhistorydocs_hitlers_speech_command",
+      "title": "Hitler's Speech to the Commanders in Chief, August 22, 1939 (Document 798-PS)",
+      "url": "https://germanhistorydocs.org/en/nazi-germany-1933-1945/hitler-s-speech-to-the-commanders-in-chief-august-22-1939",
+      "publisher": "German History in Documents and Images (GHI)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "avalon_imt_proceedings_1",
+      "title": "IMT proceedings, 1 April 1946 (Ribbentrop cross-examination)",
+      "url": "https://avalon.law.yale.edu/imt/04-01-46.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_imt_proceedings_4",
+      "title": "IMT proceedings, 4 April 1946 (Keitel direct examination)",
+      "url": "https://avalon.law.yale.edu/imt/04-04-46.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_imt_proceedings_5",
+      "title": "IMT proceedings, 5 June 1946 (Jodl direct examination)",
+      "url": "https://avalon.law.yale.edu/imt/06-05-46.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_british_blue_book",
+      "title": "British Blue Book No. 92: Henderson to Halifax, Berlin, 30 August 1939",
+      "url": "https://avalon.law.yale.edu/wwii/blbk92.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_british_blue_book_2",
+      "title": "British Blue Book No. 96: Kennard to Halifax, Warsaw, 31 August 1939",
+      "url": "https://avalon.law.yale.edu/wwii/blbk96.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_british_blue_book_4",
+      "title": "British Blue Book No. 104: Explanatory Note upon the actual Course of Events",
+      "url": "https://avalon.law.yale.edu/wwii/blbk104.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "dhm_lemo_biografie_walther",
+      "title": "LeMO Biografie: Walther von Brauchitsch",
+      "url": "https://www.dhm.de/lemo/biografie/walther-von-brauchitsch",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "dhm_lemo_biografie_joachim",
+      "title": "LeMO Biografie: Joachim von Ribbentrop",
+      "url": "https://www.dhm.de/lemo/biografie/joachim-von-ribbentrop",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "deutsche_deutsche_biographie_brauchitsch",
+      "title": "Deutsche Biographie: Brauchitsch, Walther von",
+      "url": "https://www.deutsche-biographie.de/gnd116414855.html",
+      "publisher": "Bayerische Staatsbibliothek / Historische Kommission",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "www_thomas_georg_general",
+      "title": "Thomas, Georg (General der Infanterie) (Bestand N 872)",
+      "url": "https://www-p.archivportal-d.de/item/KEBBCMAOHV6SJT7PKBK2SYSRF62CSOEP",
+      "publisher": "Bundesarchiv via Archivportal-D",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "gdw_georg_thomas_biography",
+      "title": "Georg Thomas (biography)",
+      "url": "https://www.gdw-berlin.de/en/recess/biographies/index-of-persons/biographie/view-bio/t/georg-thomas",
+      "publisher": "Gedenkstaette Deutscher Widerstand",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "avalon_judgment_ribbentrop_imt",
+      "title": "Judgment: Ribbentrop (IMT)",
+      "url": "https://avalon.law.yale.edu/imt/judribb.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_judgment_goering_imt",
+      "title": "Judgment: Goering (IMT)",
+      "url": "https://avalon.law.yale.edu/imt/judgoeri.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nuremberg_ps_2353_thomas",
+      "title": "PS-2353: Thomas, Basic Facts for a History of German War and Armaments Economy (extracts)",
+      "url": "https://nuremberg.law.harvard.edu/documents/1012-extracts-from-a-manuscript?mode=text",
+      "publisher": "Harvard Law School Nuremberg Trials Project",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_letter_from_mussolini",
+      "title": "Letter from Mussolini to Hitler, 25 August 1939 (Nazi-Soviet Relations 1939-1941)",
+      "url": "https://avalon.law.yale.edu/20th_Century/ns058.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_german_campaign_poland",
+      "title": "The German Campaign in Poland (1939), DA Pam 20-255, chapters 6-11 (HyperWar transcription)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-III.html",
+      "publisher": "US Department of the Army / HyperWar Foundation",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "avalon_british_war_bluebook",
+      "title": "British War Bluebook No. 64: Speech by the Prime Minister in the House of Commons, 24 August 1939",
+      "url": "https://avalon.law.yale.edu/wwii/blbk64.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_imt_proceedings_4_2",
+      "title": "IMT proceedings, 4 June 1946 (Jodl direct examination)",
+      "url": "https://avalon.law.yale.edu/imt/06-04-46.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_german_campaign_poland_2",
+      "title": "The German Campaign in Poland (1939), Chronology of Events",
+      "url": "https://ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-Chron.html",
+      "publisher": "US Department of the Army (HyperWar Foundation transcription)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "avalon_british_war_blue",
+      "title": "British War Blue Book, British ultimatum of 3 September 1939",
+      "url": "https://avalon.law.yale.edu/wwii/blbk118.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_french_yellow_book",
+      "title": "French Yellow Book, Coulondre to Georges Bonnet, 3 September 1939",
+      "url": "https://avalon.law.yale.edu/wwii/ylbk367.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "history_frus_1939_vol",
+      "title": "FRUS 1939 vol. I, doc. 387, telegram from the Ambassador in Poland, 30 August 1939",
+      "url": "https://history.state.gov/historicaldocuments/frus1939v01/d387",
+      "publisher": "US Department of State, Office of the Historian",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "history_diplomatic_countdown_war",
+      "title": "Diplomatic countdown to war",
+      "url": "https://history.blog.gov.uk/2019/09/03/diplomatic-countdown-to-war",
+      "publisher": "Foreign and Commonwealth Office historians' blog (UK government)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "archive_documents_german_foreign",
+      "title": "Documents on German Foreign Policy 1918-1945, Series D, Vol. VII (9 Aug - 3 Sep 1939), incl. Appendix I Halder notebook 14 Aug - 3 Sep 1939 (archive.org full-text OCR)",
+      "url": "https://archive.org/stream/DocumentsOnGermanForeignPolicy-SeriesD-VolumeVii-August9-/DocumentsOnGermanForeignPolicy-SeriesD-VolumeVii-August9-September31939_djvu.txt",
+      "publisher": "Her Majesty's Stationery Office / US Dept of State (DGFP), via archive.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "dhm_lemo_die_neue",
+      "title": "LeMO: Die Neue Reichskanzlei",
+      "url": "https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/neue-reichskanzlei",
+      "publisher": "Deutsches Historisches Museum (LeMO)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "dhm_lemo_biografie_hermann",
+      "title": "LeMO Biografie: Hermann Goering",
+      "url": "https://www.dhm.de/lemo/biografie/hermann-goering",
+      "publisher": "Deutsches Historisches Museum (LeMO)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "vhu_koress_d_key",
+      "title": "Koress, D.: The key to victory - the battle west of the Vistula river bend. The operational role of the German 10th Army in the first phase of the Polish campaign of 1939. Vojenska historia 3/29 (2025), pp 22-50",
+      "url": "https://www.vhu.sk/data/att/ed5/22595.f464e1.pdf",
+      "publisher": "Vojensky historicky ustav Bratislava (open access)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "commons_bild_183_e00780",
+      "title": "Bundesarchiv Bild 183-E00780, Walther von Brauchitsch (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch.jpg",
+      "publisher": "Wikimedia Commons, hosting the Bundesarchiv (German Federal Archives) record",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_bild_146_2005_0073",
+      "title": "Bundesarchiv Bild 146-2005-0073, Berlin, Neue Reichskanzlei (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0073,_Berlin,_Neue_Reichskanzlei.jpg",
+      "publisher": "Wikimedia Commons, hosting the Bundesarchiv (German Federal Archives) record",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_bild_183_h27337",
+      "title": "Bundesarchiv Bild 183-H27337, Moskau, Stalin und Ribbentrop im Kreml (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg",
+      "publisher": "Wikimedia Commons, hosting the Bundesarchiv (German Federal Archives) record",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_183_s33882",
+      "title": "File:Bundesarchiv Bild 183-S33882, Adolf Hitler.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_183_e00780",
+      "title": "File:Bundesarchiv Bild 183-E00780, Walther von Brauchitsch.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E00780,_Walther_von_Brauchitsch.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_183_h04810",
+      "title": "File:Bundesarchiv Bild 183-H04810, Joachim von Ribbentrop (cropped).jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_general_tomas",
+      "title": "File:General Tomas.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:General_Tomas.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "gdw_georg_thomas",
+      "title": "Georg Thomas (biography), German Resistance Memorial Center",
+      "url": "https://www.gdw-berlin.de/en/recess/biographies/index_of_persons/biographie/view-bio/georg-thomas/?no_cache=1",
+      "publisher": "German Resistance Memorial Center (GDW Berlin)",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

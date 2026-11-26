@@ -1,0 +1,660 @@
+{
+  "briefingId": "emu_war_deployment_1932__australian",
+  "places": {
+    "murchison": {
+      "lat": -27.4242648,
+      "lon": 117.8971651,
+      "label": "Murchison pastoral country (Cue)"
+    }
+  },
+  "exhibits": [
+    {
+      "exhibitId": "note_deputation",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The settlers' case, October 1932",
+      "caption": "A summary set out for this briefing of what the deputation of soldier settlers put to the Minister, from the accounts cited.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Deputation of soldier settlers, W.A.",
+        "lines": [
+          "Soldier settlers, Western Australian wheat country",
+          "Took up farms after the war, often on marginal land",
+          "Wheat prices fallen since 1929",
+          "Promised subsidies not paid",
+          "Threaten not to deliver the harvest",
+          "Emus: about 20,000",
+          "Ask: machine guns against the emus",
+          "Bounty on the birds: said to be to no avail",
+          "Said to be unable to get the ammunition they need",
+          "Worst hit: Campion, more than a quarter of farmers abandoning"
+        ]
+      },
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "wiki_emu_war",
+        "harbour_trust_meredith",
+        "ausgeo_emu_wars",
+        "sciam_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "table_party",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The party proposed",
+      "caption": "A return of the party as the accounts cited give it: Major Meredith of the Seventh Heavy Battery and two other soldiers, two Lewis guns, ammunition, and a newsreel cameraman.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Proposed"
+        ],
+        "rows": [
+          [
+            "Commanding",
+            "Maj. G. P. W. Meredith, 7th Heavy Bty, RAA"
+          ],
+          [
+            "Sergeant",
+            "S. McMurray"
+          ],
+          [
+            "Gunner",
+            "J. O'Halloran"
+          ],
+          [
+            "Guns",
+            "2 Lewis"
+          ],
+          [
+            "Ammunition",
+            "10,000 rounds"
+          ],
+          [
+            "Film",
+            "Fox Movietone cinematographer"
+          ],
+          [
+            "Emus reported",
+            "about 20,000"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "collector_emu_war",
+        "wiki_emu_war",
+        "ausgeo_emu_wars",
+        "harbour_trust_meredith"
+      ]
+    },
+    {
+      "exhibitId": "note_terms",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Terms proposed",
+      "caption": "The conditions on which the guns would go, as the accounts cited give them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Terms",
+        "lines": [
+          "Guns to be used by military personnel only",
+          "W.A. Government to pay the troops' transport",
+          "Farmers to find food and accommodation",
+          "Farmers to pay for the ammunition"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "note_vermin",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Measures already in being",
+      "caption": "What the State already does about the emu, as the accounts cited give it.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The emu: measures in being",
+        "lines": [
+          "Classed as vermin since 1922",
+          "A bounty on the birds",
+          "Bounties said to be to no avail",
+          "Settlers said to lack ammunition, hence the appeal to the Army"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "sciam_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "note_options",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "For decision",
+      "caption": "The three courses open, as put in this briefing.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "For the Minister's decision",
+        "lines": [
+          "Send the guns, on these terms",
+          "Leave the matter to the bounty",
+          "See the settlers get ammunition; they shoot"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "sciam_emu_war"
+      ]
+    }
+  ],
+  "beats": {
+    "ops_request": [
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "soldier settlers' farms"
+        },
+        "exhibit": {
+          "exhibitId": "note_deputation",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "took up farms",
+          "earlier": "after the war"
+        },
+        "exhibit": {
+          "exhibitId": "photo_macquarie_vale_homestead_1921"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "photo_wubin_bagged_wheat_1922"
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_deputation",
+          "highlight": [
+            5
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "photo_lewis_gunner_magdhaba_1916"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "herd_emus"
+            }
+          ],
+          "radiusKm": 30,
+          "note": "machine guns against the emus"
+        },
+        "exhibit": {
+          "exhibitId": "note_deputation",
+          "highlight": [
+            6
+          ]
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_deputation",
+          "highlight": [
+            7,
+            8
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            }
+          ],
+          "radiusKm": 12,
+          "note": "over a quarter abandoning"
+        },
+        "exhibit": {
+          "exhibitId": "map_campion_townsite_1929"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "herd_emus"
+            }
+          ],
+          "note": "send the guns? on what terms?"
+        },
+        "exhibit": {
+          "exhibitId": "photo_george_pearce_1927"
+        }
+      }
+    ],
+    "ops_plan": [
+      {
+        "exhibit": {
+          "exhibitId": "table_party"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "table_party",
+          "highlight": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "table_party",
+          "highlight": [
+            3,
+            4
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "old soldiers"
+        },
+        "exhibit": {
+          "exhibitId": "photo_oban_carting_posts_1921"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "photo_lewis_gunner_magdhaba_1916"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "herd_emus"
+            }
+          ],
+          "radiusKm": 30,
+          "note": "\"good target practice\""
+        },
+        "exhibit": {
+          "exhibitId": "photo_george_pearce_1927"
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_emu_whiteman_park"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "photo_movietone_camera_1929"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "herd_emus"
+            }
+          ],
+          "radiusKm": 30,
+          "note": "about 20,000 birds"
+        },
+        "exhibit": {
+          "exhibitId": "table_party",
+          "highlight": [
+            3,
+            4,
+            6
+          ]
+        }
+      }
+    ],
+    "ops_terms": [
+      {
+        "exhibit": {
+          "exhibitId": "note_terms"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "note_terms",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "focus": [
+          "site_perth"
+        ],
+        "exhibit": {
+          "exhibitId": "note_terms",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "food, quarters, ammunition"
+        },
+        "exhibit": {
+          "exhibitId": "note_terms",
+          "highlight": [
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_vermin"
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_vermin",
+          "highlight": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_vermin",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "no ammunition"
+        },
+        "exhibit": {
+          "exhibitId": "note_vermin",
+          "highlight": [
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_options",
+          "highlight": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    ],
+    "ops_enemy": [
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_emu_fence_coomalbidgup"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "MIGRATE",
+          "refs": [],
+          "flows": [
+            [
+              "@murchison",
+              {
+                "featureId": "site_perth"
+              }
+            ]
+          ],
+          "note": "after breeding: inland → coast"
+        },
+        "frame": {
+          "center": {
+            "lat": -29.4,
+            "lon": 117.3
+          },
+          "zoom": 0.8
+        }
+      },
+      {
+        "gesture": {
+          "kind": "MIGRATE",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            }
+          ],
+          "flows": [
+            [
+              "@murchison",
+              {
+                "featureId": "site_campion"
+              }
+            ]
+          ],
+          "note": "this year: onto the farms"
+        },
+        "frame": {
+          "center": {
+            "lat": -29.4,
+            "lon": 117.3
+          },
+          "zoom": 0.8
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_water_bore_dam_1902"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "about 20,000 birds"
+        },
+        "focus": [
+          "herd_emus"
+        ],
+        "underlay": [
+          "map_railway_wa_1931"
+        ]
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_perth"
+            },
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_kalgoorlie"
+            }
+          ],
+          "note": "about halfway"
+        },
+        "exhibit": {
+          "exhibitId": "photo_wubin_wheat_train_1922"
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_wheat_fields_dowerin"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "site_campion"
+            },
+            {
+              "featureId": "site_chandler"
+            },
+            {
+              "featureId": "site_walgoolan"
+            }
+          ],
+          "note": "gaps in the fences"
+        },
+        "exhibit": {
+          "exhibitId": "photo_rabbit_proof_fence_1926"
+        }
+      },
+      {
+        "focus": [
+          "herd_emus"
+        ],
+        "exhibit": {
+          "exhibitId": "note_vermin",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "herd_emus"
+            }
+          ],
+          "radiusKm": 30,
+          "note": "as reported to us"
+        }
+      }
+    ]
+  }
+}

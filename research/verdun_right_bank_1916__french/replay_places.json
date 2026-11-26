@@ -1,0 +1,290 @@
+{
+ "plateau": {
+  "lat": 49.222,
+  "lon": 5.385,
+  "label": "The right bank north of Verdun",
+  "from": "camera only: midway between the Côte du Talou and Fort Douaumont (gazetteer.md)"
+ },
+ "verdun": {
+  "lat": 49.1589,
+  "lon": 5.3867,
+  "label": "Verdun",
+  "from": "gazetteer.md"
+ },
+ "dugny": {
+  "lat": 49.1075,
+  "lon": 5.3859,
+  "label": "Dugny",
+  "from": "gazetteer.md"
+ },
+ "souilly": {
+  "lat": 49.0277,
+  "lon": 5.2858,
+  "label": "Souilly",
+  "from": "gazetteer.md"
+ },
+ "barleduc": {
+  "lat": 48.7713,
+  "lon": 5.1624,
+  "label": "Bar-le-Duc",
+  "from": "gazetteer.md"
+ },
+ "regret": {
+  "lat": 49.137834,
+  "lon": 5.337751,
+  "label": "Fort de Regret",
+  "from": "gazetteer.md"
+ },
+ "samogneux": {
+  "lat": 49.25438,
+  "lon": 5.33782,
+  "label": "Samogneux",
+  "from": "gazetteer.md"
+ },
+ "talou": {
+  "lat": 49.23399,
+  "lon": 5.353889,
+  "label": "Côte du Talou",
+  "from": "gazetteer.md"
+ },
+ "talou_n": {
+  "lat": 49.2405,
+  "lon": 5.3495,
+  "label": "North slope of the Côte du Talou",
+  "from": "approximate: 700 m north of the gazetteer's Côte du Talou, on the way from Samogneux (rp_talou_flank)"
+ },
+ "louvemont": {
+  "lat": 49.238106,
+  "lon": 5.397626,
+  "label": "Louvemont",
+  "from": "gazetteer.md"
+ },
+ "left0": {
+  "lat": 49.236,
+  "lon": 5.3758,
+  "label": "Between the Côte du Talou and Louvemont",
+  "from": "midpoint of the two gazetteer points (c320)"
+ },
+ "louvemont_n": {
+  "lat": 49.2425,
+  "lon": 5.399,
+  "label": "North of Louvemont",
+  "from": "approximate: 500 m north of the gazetteer's Louvemont (rp_louvemont)"
+ },
+ "poivre_ne": {
+  "lat": 49.2335,
+  "lon": 5.4,
+  "label": "North-eastern slopes of the Côte du Poivre",
+  "from": "approximate: north-east of the gazetteer's Côte du Poivre (c140)"
+ },
+ "south_louvemont": {
+  "lat": 49.2245,
+  "lon": 5.3985,
+  "label": "South of Louvemont",
+  "from": "approximate: the Crown Prince's 'south of Louvemont' (rp_cp_26), 1.5 km south of the gazetteer's village"
+ },
+ "bras": {
+  "lat": 49.20958,
+  "lon": 5.37561,
+  "label": "Bras",
+  "from": "gazetteer.md"
+ },
+ "bras_n": {
+  "lat": 49.2125,
+  "lon": 5.3775,
+  "label": "North of Bras",
+  "from": "approximate: 350 m north of the gazetteer's Bras"
+ },
+ "left1": {
+  "lat": 49.2185,
+  "lon": 5.388,
+  "label": "Between Bras and Louvemont",
+  "from": "midpoint of bras_n and south_louvemont"
+ },
+ "charny": {
+  "lat": 49.20715,
+  "lon": 5.36177,
+  "label": "Charny",
+  "from": "npm run -s gaz -- find VERDUN Charny (node/1708015697)"
+ },
+ "bras_road": {
+  "lat": 49.211,
+  "lon": 5.405,
+  "label": "South of the Bras to Douaumont road",
+  "from": "approximate: c290 gives 'south of the road from Bras to Douaumont'"
+ },
+ "beaumont": {
+  "lat": 49.25843,
+  "lon": 5.40671,
+  "label": "Beaumont",
+  "from": "gazetteer.md"
+ },
+ "fosses": {
+  "lat": 49.250034,
+  "lon": 5.429588,
+  "label": "Fosses wood",
+  "from": "gazetteer.md"
+ },
+ "fort": {
+  "lat": 49.2168,
+  "lon": 5.4388,
+  "label": "Fort Douaumont",
+  "from": "gazetteer.md"
+ },
+ "north_of_fort": {
+  "lat": 49.226,
+  "lon": 5.434,
+  "label": "North of Fort Douaumont",
+  "from": "approximate: 1 km north of the gazetteer's fort"
+ },
+ "village_s": {
+  "lat": 49.2175,
+  "lon": 5.429,
+  "label": "Douaumont village",
+  "from": "npm run -s gaz -- find VERDUN Douaumont: the chapel on the site of the destroyed village (way/457907650, 49.2199 N 5.4315 E); the line's end is set 300 m south-west of it so that it does not run through the fort"
+ },
+ "fort_vaux": {
+  "lat": 49.200492,
+  "lon": 5.470162,
+  "label": "Fort Vaux",
+  "from": "npm run -s gaz -- find VERDUN \"Fort de Vaux\" (way/246015001)"
+ },
+ "xx_mid": {
+  "lat": 49.2075,
+  "lon": 5.4496,
+  "label": "Between Douaumont village and Fort Vaux",
+  "from": "midpoint of village_s and fort_vaux, set back 150 m (rp_units_in_line)"
+ },
+ "xx_fwd": {
+  "lat": 49.2105,
+  "lon": 5.4496,
+  "label": "Between Douaumont village and Fort Vaux",
+  "from": "the same line carried 300 m forward (c215)"
+ },
+ "hardaumont": {
+  "lat": 49.212403,
+  "lon": 5.461193,
+  "label": "Hardaumont",
+  "from": "npm run -s gaz -- find VERDUN Hardaumont (node/6043531289, Bois d'Hardaumont)"
+ },
+ "ornes": {
+  "lat": 49.252814,
+  "lon": 5.471827,
+  "label": "Ornes",
+  "from": "gazetteer.md"
+ },
+ "vacherauville": {
+  "lat": 49.22068,
+  "lon": 5.35964,
+  "label": "Vacherauville",
+  "from": "gazetteer.md"
+ },
+ "cumieres": {
+  "lat": 49.2321,
+  "lon": 5.2805,
+  "label": "Cumières",
+  "from": "npm run -s gaz -- find VERDUN Cumières (node/1708015706)"
+ },
+ "chattancourt": {
+  "lat": 49.217652,
+  "lon": 5.269412,
+  "label": "Chattancourt",
+  "from": "npm run -s gaz -- find VERDUN Chattancourt (node/1133123764)"
+ },
+ "left_guns": {
+  "lat": 49.2249,
+  "lon": 5.275,
+  "label": "Between Cumières and Chattancourt",
+  "from": "midpoint of the two gazetteer points (rp_talou_flank)"
+ },
+ "marre": {
+  "lat": 49.195732,
+  "lon": 5.314753,
+  "label": "Fort de Marre",
+  "from": "npm run -s gaz -- find VERDUN \"Fort de Marre\" (way/417167495)"
+ },
+ "gremilly": {
+  "lat": 49.277147,
+  "lon": 5.477431,
+  "label": "Gremilly",
+  "from": "gazetteer.md"
+ },
+ "woevre": {
+  "lat": 49.13,
+  "lon": 5.62,
+  "label": "Woëvre lowlands",
+  "from": "gazetteer.md (approximate: the sources name a region)"
+ },
+ "eix": {
+  "lat": 49.17894,
+  "lon": 5.496132,
+  "label": "Eix",
+  "from": "npm run -s gaz -- find VERDUN Eix (node/230318690)"
+ },
+ "damloup": {
+  "lat": 49.200568,
+  "lon": 5.492332,
+  "label": "Damloup",
+  "from": "npm run -s gaz -- find VERDUN Damloup (node/263739730)"
+ },
+ "foot": {
+  "lat": 49.1897,
+  "lon": 5.4942,
+  "label": "Foot of the Meuse Heights",
+  "from": "midpoint of Damloup and Eix (rp_cp_endline)"
+ },
+ "woevre_view": {
+  "lat": 49.17,
+  "lon": 5.53,
+  "label": "The Woëvre below the heights",
+  "from": "camera only"
+ },
+ "command_view": {
+  "lat": 49.1,
+  "lon": 5.36,
+  "label": "Souilly to Verdun",
+  "from": "camera only"
+ },
+ "road_view": {
+  "lat": 48.965,
+  "lon": 5.275,
+  "label": "The road from Bar-le-Duc",
+  "from": "camera only"
+ },
+ "naives": {
+  "lat": 48.794695,
+  "lon": 5.216722,
+  "label": "Naives",
+  "from": "npm run -s gaz -- find VERDUN Naives (node/411745527)"
+ },
+ "erize": {
+  "lat": 48.849683,
+  "lon": 5.282315,
+  "label": "Érize-la-Brûlée",
+  "from": "npm run -s gaz -- find VERDUN Erize (node/1424679057)"
+ },
+ "chaumont": {
+  "lat": 48.927781,
+  "lon": 5.256217,
+  "label": "Chaumont-sur-Aire",
+  "from": "npm run -s gaz -- find VERDUN Chaumont-sur-Aire (node/1131662453)"
+ },
+ "issoncourt": {
+  "lat": 48.967148,
+  "lon": 5.286146,
+  "label": "Issoncourt",
+  "from": "npm run -s gaz -- find VERDUN Issoncourt (node/1131662711)"
+ },
+ "heippes": {
+  "lat": 48.993997,
+  "lon": 5.293798,
+  "label": "Heippes",
+  "from": "npm run -s gaz -- find VERDUN Heippes (node/1590064954)"
+ },
+ "lemmes": {
+  "lat": 49.066454,
+  "lon": 5.285635,
+  "label": "Lemmes",
+  "from": "npm run -s gaz -- find VERDUN Lemmes (node/294112446)"
+ }
+}

@@ -1,0 +1,1080 @@
+{
+  "comment": "Waterloo campaign, June 1815. ANACHRONISM: every line is the MODERN OpenStreetMap alignment of a paved road (chaussée) or river that existed in 1815, chosen by ref/name; printed names are the 1815 names. There were no railways in 1815, so none are drawn. Motorways, ring roads, bypasses, canals, woods and town footprints are deliberately left out. Relief (AWS Terrain Tiles) is taken as unchanged, except the Lion's Mound (built 1823-26), which is flattened. Each 'note' records the modern alignment used.",
+  "theaterId": "BELGIAN_BRABANT",
+  "bounds": {
+    "west": 3.95,
+    "east": 5.05,
+    "south": 50.33,
+    "north": 50.95
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 9,
+      "interval": 50,
+      "indexEvery": 100,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 130,
+      "minLength": 5000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 12,
+    "strip": "^([Ll]a |[Ll]e |[Ll]es |[Ll]['’] ?)"
+  },
+  "lineTolerance": 40,
+  "contours": {
+    "tileZoom": 11,
+    "interval": 25,
+    "indexEvery": 100,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1,
+    "tolerance": 45,
+    "minLength": 1500
+  },
+  "modernRelief": [
+    {
+      "name": "Lion's Mound (Butte du Lion), built 1823-26",
+      "bounds": {
+        "west": 4.401,
+        "east": 4.407,
+        "south": 50.6765,
+        "north": 50.681
+      },
+      "mound": true
+    }
+  ],
+  "details": [
+    {
+      "name": "Waterloo battlefield",
+      "bounds": {
+        "west": 4.36,
+        "east": 4.46,
+        "south": 50.655,
+        "north": 50.725
+      },
+      "lineTolerance": 4,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 4,
+        "smooth": 1.2,
+        "tolerance": 5,
+        "minLength": 150
+      }
+    }
+  ],
+  "roads": [
+    {
+      "name": "Charleroi road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "N5"
+        }
+      ],
+      "route": [
+        [
+          4.345,
+          50.8268
+        ],
+        [
+          4.3991,
+          50.7147
+        ],
+        [
+          4.4121,
+          50.6797
+        ],
+        [
+          4.4539,
+          50.5712
+        ],
+        [
+          4.4367,
+          50.412
+        ]
+      ],
+      "note": "N5 (Chaussée de Waterloo, Chaussée de Bruxelles, Chaussée de Charleroi) from the Brussels edge through the Forest of Soignes, Waterloo, Mont-Saint-Jean and Quatre-Bras to the northern edge of Charleroi."
+    },
+    {
+      "name": "Mons road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N6"
+        },
+        {
+          "way": 221123698
+        },
+        {
+          "way": 432721467
+        },
+        {
+          "way": 221123694
+        },
+        {
+          "way": 8242623
+        },
+        {
+          "way": 514257148
+        },
+        {
+          "way": 357981134
+        },
+        {
+          "way": 514257146
+        },
+        {
+          "way": 1082382951
+        },
+        {
+          "way": 314950580
+        },
+        {
+          "way": 1033201868
+        },
+        {
+          "way": 942610147
+        },
+        {
+          "way": 692798242
+        },
+        {
+          "way": 848944029
+        },
+        {
+          "way": 895711449
+        },
+        {
+          "way": 895707237
+        }
+      ],
+      "route": [
+        [
+          4.3391365,
+          50.8449059
+        ],
+        [
+          4.295467,
+          50.8235105
+        ],
+        [
+          4.2801983,
+          50.7895435
+        ],
+        [
+          4.2517941,
+          50.7600596
+        ],
+        [
+          4.2288309,
+          50.7287992
+        ],
+        [
+          4.2052226,
+          50.6969478
+        ],
+        [
+          4.1790196,
+          50.6655657
+        ],
+        [
+          4.1498961,
+          50.6344835
+        ],
+        [
+          4.1273974,
+          50.6021105
+        ]
+      ],
+      "note": "Drawn in several pieces of the same name: the local extract lacks the unnamed, unnumbered roundabout and junction ways that join them (gaps of 10 to 50 m). N6 from the Brussels edge through Hal, Tubize, Braine-le-Comte (through the town: Rue de Bruxelles, Grand Place, Rue de Mons) and Soignies to Mons, where the road ended in the fortress; carried on from Hal to Mons in the margin work. Source that it was a high road in 1815: Siborne, History of the War in France and Belgium in 1815, vol. 1 (Soignies 'on the high road from Brussels to Mons'), https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt ; Ropes names Braine-le-Comte and Hal as 'towns on the road from Mons to Brussels', https://archive.org/download/thecampaignofwat56995gut/56995-0.txt . The unnumbered ways are roundabout and junction pieces of the N6. Not carried past Mons: no source checked for the road beyond."
+    },
+    {
+      "name": "Mons road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N6"
+        },
+        {
+          "way": 221123698
+        },
+        {
+          "way": 432721467
+        },
+        {
+          "way": 221123694
+        },
+        {
+          "way": 8242623
+        },
+        {
+          "way": 514257148
+        },
+        {
+          "way": 357981134
+        },
+        {
+          "way": 514257146
+        },
+        {
+          "way": 1082382951
+        },
+        {
+          "way": 314950580
+        },
+        {
+          "way": 1033201868
+        },
+        {
+          "way": 942610147
+        },
+        {
+          "way": 692798242
+        },
+        {
+          "way": 848944029
+        },
+        {
+          "way": 895711449
+        },
+        {
+          "way": 895707237
+        }
+      ],
+      "route": [
+        [
+          4.1271784,
+          50.6020353
+        ],
+        [
+          4.0767137,
+          50.5850445
+        ],
+        [
+          4.0535119,
+          50.5538118
+        ],
+        [
+          4.0221347,
+          50.5229541
+        ],
+        [
+          3.9828068,
+          50.4971485
+        ],
+        [
+          3.9562298,
+          50.4736826
+        ],
+        [
+          3.9563967,
+          50.4607657
+        ]
+      ],
+      "note": "Continuation of the Mons road (see its first entry)."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.3283509,
+          50.5952989
+        ],
+        [
+          4.352476,
+          50.5988113
+        ]
+      ],
+      "note": "Drawn in several pieces of the same name: the local extract lacks the unnamed, unnumbered roundabout and junction ways that join them (gaps of 10 to 50 m). N93 (Chaussée de Namur, Chaussée de Nivelles) from Nivelles through Quatre-Bras and past Sombreffe to the N4 at Belgrade, then N4 (Chaussée de Waterloo) down into Namur. Source that it was a paved high road in 1815: Siborne vol. 1 ('the high road connecting Namur with Nivelles, by Quatre-Bras'), https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt ; Ropes ('the paved road ... the Namur-Quatre-Bras turnpike'), https://archive.org/download/thecampaignofwat56995gut/56995-0.txt ."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.3527317,
+          50.5987393
+        ],
+        [
+          4.3759144,
+          50.5925052
+        ]
+      ],
+      "note": "Continuation of the Namur road (see its first entry)."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.37773,
+          50.5918323
+        ],
+        [
+          4.4367856,
+          50.5762707
+        ],
+        [
+          4.4876618,
+          50.5578655
+        ],
+        [
+          4.5322668,
+          50.5402407
+        ]
+      ],
+      "note": "Continuation of the Namur road (see its first entry)."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.5326278,
+          50.5401286
+        ],
+        [
+          4.5882955,
+          50.5287297
+        ],
+        [
+          4.6441987,
+          50.5214209
+        ],
+        [
+          4.6964419,
+          50.506084
+        ],
+        [
+          4.7124114,
+          50.5006824
+        ]
+      ],
+      "note": "Continuation of the Namur road (see its first entry)."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.712789,
+          50.5005352
+        ],
+        [
+          4.7626376,
+          50.4838647
+        ],
+        [
+          4.8149383,
+          50.4726731
+        ],
+        [
+          4.8554387,
+          50.4696071
+        ]
+      ],
+      "note": "Continuation of the Namur road (see its first entry)."
+    },
+    {
+      "name": "Namur road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N93"
+        },
+        {
+          "ref": "N4",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        },
+        {
+          "ref": "N904",
+          "within": [
+            4.79,
+            50.45,
+            4.9,
+            50.49
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.8554702,
+          50.4696764
+        ],
+        [
+          4.8574893,
+          50.467919
+        ]
+      ],
+      "note": "Continuation of the Namur road (see its first entry)."
+    },
+    {
+      "name": "Nivelles road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N27"
+        }
+      ],
+      "route": [
+        [
+          4.3283509,
+          50.5952989
+        ],
+        [
+          4.3516425,
+          50.6285168
+        ],
+        [
+          4.3797852,
+          50.6597431
+        ],
+        [
+          4.4070286,
+          50.6894751
+        ]
+      ],
+      "note": "N27 (Chaussée de Nivelles, Chaussée de Bruxelles) from Nivelles to its junction with the Charleroi road at Mont-Saint-Jean, where it ended. Source: Siborne vol. 1 ('the junction of the high roads leading from Charleroi and Nivelles'; 'the Nivelles chaussee'), https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt ."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          4.2304747,
+          50.7311875
+        ],
+        [
+          4.1803263,
+          50.7142844
+        ],
+        [
+          4.1282007,
+          50.6978405
+        ],
+        [
+          4.0720487,
+          50.6901713
+        ],
+        [
+          4.0268332,
+          50.6893549
+        ],
+        [
+          3.9734056,
+          50.6771949
+        ],
+        [
+          3.9129862,
+          50.6625851
+        ],
+        [
+          3.8611377,
+          50.6499177
+        ]
+      ],
+      "note": "Drawn in several pieces of the same name: the local extract lacks the unnamed, unnumbered roundabout and junction ways that join them (gaps of 10 to 50 m). N7 from its fork with the Mons road at Hal through Enghien and past Ath and Leuze to the edge of Tournai. The N7 skirts Ath on the north; the 1815 road went through the town. Source that it was a high road in 1815: Siborne vol. 1 (Ath 'upon the high road leading from Brussels to Tournai'), https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt ; built under Austrian rule in the eighteenth century according to https://fr.wikipedia.org/wiki/Route_nationale_7_(Belgique) ."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          3.8605165,
+          50.6497662
+        ],
+        [
+          3.80637,
+          50.6366888
+        ],
+        [
+          3.7966957,
+          50.6361754
+        ]
+      ],
+      "note": "Continuation of the Tournai road (see its first entry)."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          3.7964748,
+          50.6362009
+        ],
+        [
+          3.7869345,
+          50.6378598
+        ]
+      ],
+      "note": "Continuation of the Tournai road (see its first entry)."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          3.7864774,
+          50.6378082
+        ],
+        [
+          3.7633118,
+          50.6364241
+        ]
+      ],
+      "note": "Continuation of the Tournai road (see its first entry)."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          3.7630498,
+          50.6361501
+        ],
+        [
+          3.7581106,
+          50.6314452
+        ]
+      ],
+      "note": "Continuation of the Tournai road (see its first entry)."
+    },
+    {
+      "name": "Tournai road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N7"
+        },
+        {
+          "way": 1225058309
+        },
+        {
+          "way": 27219024
+        },
+        {
+          "way": 315668366
+        },
+        {
+          "way": 28215875
+        },
+        {
+          "way": 523791797
+        }
+      ],
+      "route": [
+        [
+          3.757991,
+          50.6313426
+        ],
+        [
+          3.7039788,
+          50.6178458
+        ],
+        [
+          3.6505489,
+          50.6044739
+        ],
+        [
+          3.6012274,
+          50.5966481
+        ],
+        [
+          3.5460513,
+          50.5926775
+        ],
+        [
+          3.4896152,
+          50.5959652
+        ],
+        [
+          3.433191,
+          50.6016598
+        ],
+        [
+          3.4040546,
+          50.606024
+        ]
+      ],
+      "note": "Continuation of the Tournai road (see its first entry)."
+    },
+    {
+      "name": "Louvain road",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "N2"
+        }
+      ],
+      "route": [
+        [
+          4.3703899,
+          50.8499555
+        ],
+        [
+          4.4234316,
+          50.8613015
+        ],
+        [
+          4.4774293,
+          50.8720172
+        ],
+        [
+          4.5308531,
+          50.8846846
+        ],
+        [
+          4.5864874,
+          50.893172
+        ],
+        [
+          4.6434575,
+          50.8919951
+        ],
+        [
+          4.6840085,
+          50.8829482
+        ]
+      ],
+      "note": "N2 (Chaussée de Louvain, Leuvensesteenweg, Brusselsesteenweg) from the Brussels edge (Porte de Louvain) to the edge of Louvain. Source: built 1704-1718 according to https://fr.wikipedia.org/wiki/Route_nationale_2_(Belgique) ; 'the Louvain road' of Wellington's orders of 15 June 1815 in Siborne vol. 1, https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt . Not carried past Louvain."
+    }
+  ],
+  "streams": [
+    {
+      "name": "Meuse",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Meuse"
+        },
+        {
+          "name": "La Meuse"
+        },
+        {
+          "name": "Maas"
+        }
+      ],
+      "note": "'Maas' is the same river below Visé, where OpenStreetMap carries its Dutch name."
+    },
+    {
+      "name": "Sambre",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Sambre",
+          "within": [
+            3.29,
+            49.96,
+            4.95,
+            50.52
+          ]
+        },
+        {
+          "name": "La Sambre",
+          "within": [
+            3.29,
+            49.96,
+            4.95,
+            50.52
+          ]
+        }
+      ],
+      "note": "Pinned to the Sambre valley: a brook of the same name west of Brussels (about 4.15 E, 50.84 N) was being merged in."
+    },
+    {
+      "name": "Dyle",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Dyle"
+        },
+        {
+          "name": "Dijle"
+        },
+        {
+          "name": "Dyle - Dijle"
+        },
+        {
+          "name": "La Dyle"
+        }
+      ]
+    },
+    {
+      "name": "Senne",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Senne"
+        },
+        {
+          "name": "Zenne"
+        },
+        {
+          "name": "Senne - Zenne"
+        },
+        {
+          "name": "Zenne - Senne"
+        },
+        {
+          "name": "La Senne"
+        }
+      ]
+    },
+    {
+      "name": "Lasne",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Lasne"
+        },
+        {
+          "name": "La Lasne"
+        }
+      ]
+    },
+    {
+      "name": "Thyle",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Thyle"
+        },
+        {
+          "name": "La Thyle"
+        }
+      ]
+    },
+    {
+      "name": "Scheldt",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Schelde"
+        },
+        {
+          "name": "Bovenschelde"
+        },
+        {
+          "name": "Bovenschelde / Escaut"
+        },
+        {
+          "name": "Escaut"
+        },
+        {
+          "name": "L'Escaut"
+        },
+        {
+          "name": "L'Escaut Canalisé"
+        },
+        {
+          "name": "L'Escaut Canalisée"
+        },
+        {
+          "name": "L'Escaut canalisé"
+        },
+        {
+          "name": "Rivière Escaut"
+        }
+      ],
+      "note": "One river under its Flemish and French OpenStreetMap names, printed in the English form the briefings' source uses (Siborne vol. 1: 'between the Scheldt and the Lys'). Modern, partly canalised channel; stretches tagged as canal in OpenStreetMap are not drawn."
+    },
+    {
+      "name": "Lys",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Leie"
+        },
+        {
+          "name": "Lys"
+        },
+        {
+          "name": "La Lys"
+        }
+      ],
+      "note": "OpenStreetMap 'Leie'; printed as Siborne has it ('between the Scheldt and the Lys')."
+    },
+    {
+      "name": "Dender",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Dender"
+        },
+        {
+          "name": "Dendre"
+        },
+        {
+          "name": "Dender - Dendre"
+        }
+      ],
+      "note": "One river, 'Dendre' above Lessines and 'Dender' below in OpenStreetMap; printed as Siborne has it ('Ath, on the Dender')."
+    },
+    {
+      "name": "L'Homme",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La L' Homme"
+        }
+      ],
+      "note": "OpenStreetMap spells it 'La L' Homme'."
+    }
+  ]
+}

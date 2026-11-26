@@ -1,0 +1,762 @@
+{
+  "briefingId": "cannae_216bc__carthaginian",
+  "places": {
+    "vultur": {
+      "lat": 40.9506693,
+      "lon": 15.6356387,
+      "label": "Mount Vultur"
+    },
+    "light_front": {
+      "lat": 41.29817,
+      "lon": 16.19363,
+      "label": "Stationed in front"
+    }
+  },
+  "exhibits": [
+    {
+      "exhibitId": "doc_roman_seen",
+      "title": "The Roman line, as it forms",
+      "caption": "The Roman order as Polybius (3.113) and Livy (22.45) describe it.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Place",
+          "Troops"
+        ],
+        "rows": [
+          [
+            "Their right, close to the river",
+            "Roman cavalry"
+          ],
+          [
+            "Centre",
+            "The foot: maniples closer together, each many times deeper than its front"
+          ],
+          [
+            "Their extreme left",
+            "Cavalry of the allies"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_gisco",
+      "title": "The number of the enemy",
+      "caption": "The exchange with Gisco as Plutarch tells it (Fabius 15), in Perrin's translation.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Before the battle (Plutarch)",
+        "lines": [
+          "The Roman army: “more than double their own”",
+          "Gisco: “the number of the enemy amazed him”",
+          "Hannibal: “in all this multitude there is no one who is called Gisco”"
+        ]
+      },
+      "sourceIds": [
+        "plutarch_fabius"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_punic_line",
+      "title": "Hannibal's line of battle",
+      "caption": "The order of battle as Polybius (3.113-114) and Livy (22.46) give it. Polybius names Hanno on the right wing and Livy Maharbal, so no name is entered there.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Place",
+          "Troops",
+          "Command"
+        ],
+        "rows": [
+          [
+            "Left, close to the river",
+            "Spanish and Celtic horse",
+            "Hasdrubal"
+          ],
+          [
+            "Next",
+            "Half the heavy-armed Africans, armed in the Roman fashion",
+            ""
+          ],
+          [
+            "Centre, advanced in a crescent",
+            "Spanish and Celtic infantry",
+            "Hannibal and Mago"
+          ],
+          [
+            "Next",
+            "The other half of the Africans",
+            ""
+          ],
+          [
+            "Right wing",
+            "Numidian horse",
+            ""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_punic_strength",
+      "title": "The strength of the army",
+      "caption": "The figures are those of Polybius (3.114); Livy (22.46) gives 40,000 infantry and 10,000 cavalry.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The army (Polybius)",
+        "lines": [
+          "Cavalry: “about ten thousand”",
+          "Infantry, “including the Celts, did not much exceed forty thousand”"
+        ]
+      },
+      "sourceIds": [
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_address",
+      "title": "Hannibal's address to the army",
+      "caption": "Phrases from the speech Polybius gives Hannibal before the battle (3.111), in Paton's translation.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "To the army (Polybius)",
+        "lines": [
+          "“to fight the decisive battle on such ground”",
+          "“greatly superior as they were to the enemy in cavalry”",
+          "“beaten the Romans consecutively in three great battles”",
+          "“compelling them to fight, a thing they can no longer avoid”"
+        ]
+      },
+      "sourceIds": [
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_supply",
+      "title": "Corn, pay and the enemy camp",
+      "caption": "The supply of the army and the state of the Roman camp as Polybius (3.107, 3.112) and Livy (22.40-45) tell them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Supply",
+        "lines": [
+          "Out of the camp near Geronium only when the year's crops could supply the army",
+          "Before the move: nothing left to seize, the corn stored in the cities",
+          "Before the move: the men “demanded their arrears of pay”; complaints of starvation",
+          "Cannae citadel: the Romans' “corn and other supplies from the country round Canusium”",
+          "The Roman camp, as known before the move: “differences and quarrels between the commanders”; “two-thirds of the army consisted of recruits”",
+          "Yesterday: no one came out; the Numidians sent against the water-bearers of the lesser camp"
+        ]
+      },
+      "sourceIds": [
+        "livy_22_40",
+        "livy_22_41",
+        "livy_22_43",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_vulturnus",
+      "title": "The wind from Mount Vultur",
+      "basis": "SEASONAL",
+      "frames": [
+        {
+          "label": "The wind",
+          "systems": [
+            {
+              "systemId": "vultur_wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": 40.9507,
+                  "lon": 15.6356
+                },
+                {
+                  "lat": 41.2966,
+                  "lon": 16.1513
+                }
+              ],
+              "widthKm": 26,
+              "headingDeg": 48,
+              "label": "Wind from Mount Vultur"
+            }
+          ]
+        },
+        {
+          "label": "The wind and its dust",
+          "systems": [
+            {
+              "systemId": "vultur_wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": 40.9507,
+                  "lon": 15.6356
+                },
+                {
+                  "lat": 41.2966,
+                  "lon": 16.1513
+                }
+              ],
+              "widthKm": 26,
+              "headingDeg": 48,
+              "label": "Wind from Mount Vultur"
+            },
+            {
+              "systemId": "plain_dust",
+              "kind": "DUST",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 41.3,
+                "lon": 16.15
+              },
+              "radiusKm": 15,
+              "headingDeg": 48,
+              "label": "Clouds of dust"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "livy_22_43",
+        "livy_22_york"
+      ]
+    }
+  ],
+  "beats": {
+    "ops_crossing": [
+      {
+        "focus": [
+          "route_crossing"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_ofanto_park"
+        }
+      },
+      {
+        "gesture": {
+          "kind": "MOVE",
+          "leg": "BOUND",
+          "side": "ENEMY",
+          "refs": [
+            {
+              "featureId": "camp_large"
+            },
+            {
+              "featureId": "route_crossing"
+            }
+          ],
+          "earlier": "just after sunrise",
+          "note": "out of both camps"
+        },
+        "exhibit": {
+          "exhibitId": "photo_ofanto_park"
+        }
+      },
+      {
+        "focus": [
+          "front_roman_cav",
+          "front_roman_inf",
+          "front_allied_cav"
+        ],
+        "gesture": {
+          "kind": "MOVE",
+          "side": "ENEMY",
+          "refs": [
+            {
+              "featureId": "camp_large"
+            },
+            {
+              "featureId": "route_crossing"
+            }
+          ],
+          "note": "the larger camp crosses and forms at once"
+        },
+        "exhibit": {
+          "exhibitId": "doc_roman_seen"
+        }
+      },
+      {
+        "focus": [
+          "front_roman_cav"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_roman_seen",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_roman_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_roman_seen",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_allied_cav"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_roman_seen",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_roman_cav",
+          "front_roman_inf",
+          "front_allied_cav"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_gisco",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_roman_cav",
+          "front_roman_inf",
+          "front_allied_cav"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_gisco",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_gisco",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_gisco",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "MOVE",
+          "refs": [
+            {
+              "featureId": "camp_hannibal"
+            },
+            "@light_front"
+          ],
+          "note": "slingers and pikemen, over the river"
+        }
+      }
+    ],
+    "ops_line": [
+      {
+        "focus": [
+          "front_punic_cav",
+          "front_punic_inf",
+          "front_numidians"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line"
+        }
+      },
+      {
+        "focus": [
+          "front_punic_cav"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_numidians"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            4
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_inf"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_line",
+          "highlight": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "front_punic_cav",
+          "front_punic_inf",
+          "front_numidians"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_punic_strength",
+          "highlight": [
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "ops_ground": [
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "site_cannae"
+            }
+          ],
+          "radiusKm": 4,
+          "note": "the ground you hoped for"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_address",
+          "highlight": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_address",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_address",
+          "highlight": [
+            3
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "CIRCLE",
+          "refs": [
+            {
+              "featureId": "site_cannae"
+            }
+          ],
+          "radiusKm": 4,
+          "note": "ground for cavalry"
+        }
+      },
+      {
+        "focus": [
+          "front_roman_inf",
+          "front_punic_inf"
+        ],
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            {
+              "featureId": "front_roman_inf"
+            },
+            {
+              "featureId": "front_punic_inf"
+            }
+          ],
+          "note": "Romans face south, we face north"
+        }
+      },
+      {
+        "focus": [
+          "site_cannae"
+        ],
+        "gesture": {
+          "kind": "SWEEP",
+          "refs": [
+            "@vultur",
+            {
+              "featureId": "site_cannae"
+            }
+          ],
+          "note": "the wind from Mount Vultur"
+        },
+        "exhibit": {
+          "exhibitId": "photo_monte_vulture"
+        },
+        "weather": {
+          "weatherId": "wx_vulturnus",
+          "frame": 0
+        }
+      },
+      {
+        "focus": [
+          "site_cannae"
+        ],
+        "gesture": {
+          "kind": "POINT",
+          "refs": [
+            "@vultur"
+          ],
+          "note": "whence the wind blows"
+        },
+        "exhibit": {
+          "exhibitId": "photo_monte_vulture"
+        },
+        "weather": {
+          "weatherId": "wx_vulturnus",
+          "frame": 1
+        }
+      }
+    ],
+    "ops_supply": [
+      {
+        "focus": [
+          "camp_hannibal"
+        ],
+        "exhibit": {
+          "exhibitId": "photo_ofanto_canosa"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            0
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            1
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            2
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "SWEEP",
+          "refs": [
+            {
+              "featureId": "site_canusium"
+            },
+            {
+              "featureId": "site_cannae"
+            }
+          ],
+          "note": "corn and supplies",
+          "earlier": "the days before"
+        },
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            3
+          ]
+        }
+      },
+      {
+        "focus": [
+          "site_cannae"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_supply"
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            4
+          ]
+        }
+      },
+      {
+        "focus": [
+          "camp_large",
+          "camp_small"
+        ],
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            4
+          ]
+        }
+      },
+      {
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            5
+          ]
+        }
+      },
+      {
+        "gesture": {
+          "kind": "MOVE",
+          "refs": [
+            {
+              "featureId": "camp_hannibal"
+            },
+            {
+              "featureId": "camp_small"
+            }
+          ],
+          "earlier": "yesterday",
+          "note": "the Numidians, to the palisade"
+        },
+        "exhibit": {
+          "exhibitId": "doc_supply",
+          "highlight": [
+            5
+          ]
+        },
+        "frame": {
+          "center": {
+            "lat": 41.315,
+            "lon": 16.165
+          },
+          "zoom": 8
+        }
+      }
+    ]
+  }
+}

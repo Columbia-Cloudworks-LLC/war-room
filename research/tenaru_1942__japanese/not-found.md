@@ -1,0 +1,41 @@
+# Not found online by the scouts
+
+- (1-setting-staff) Ichiki's exact written orders from 17th Army (the 'retake at once if possible, otherwise occupy and await the second echelon' wording): not in Miller, Hough or Zimmerman online; Japanese Monographs not located.
+- (1-setting-staff) Rations carried by the first echelon (the 'seven days' figure appears only in search snippets, never on a page I opened).
+- (1-setting-staff) Captain Shibuya Yoshimi by name: not in Miller or Hough; only in search snippets of Wikipedia-derived pages.
+- (1-setting-staff) Named staff of the detachment beyond Major Kuramoto (birth year and place): none found; adjutant, company commanders and surgeon unnamed.
+- (1-setting-staff) Ichiki's birthplace town (only prefecture: Shizuoka) and Tanaka's birthplace (Yamaguchi appears only in a search snippet).
+- (1-setting-staff) Ichiki's pre-written diary entry ('18 August landing, 20 August march by night and battle...') seen only in a search snippet; no free page opened.
+- (1-setting-staff) Ichiki messages to 17th Army before the attack; Hyakutake/Futami wording.
+- (1-setting-staff) Pwencycl and ww2db and USNI pages could not be fetched (certificate error, 403). Note that WebFetch returns model-summarised text, so every quote above should be re-checked by check:sources; the Marco Polo and Kuramoto claims are weakest.
+- (2-picture) Ichiki's own stated estimate of American strength (e.g. 'about 2,000' or 'withdrawing to Tulagi'): no free source quoted here gives it; Miller gives only headquarters-level estimates (1,000 to a 'small force')
+- (2-picture) Whether Ichiki expected defences at the river, or knew a sandbar closed the river mouth: the sources describe the assault, not his prior belief; no Japanese-side source found
+- (2-picture) Support beliefs: second echelon arrival date, naval gunfire, air support, Kawaguchi brigade coordination as Ichiki understood them
+- (2-picture) Coconut plantation as Japanese terrain belief: Zimmerman mentions only a Marine patrol seeking fruit trees
+- (2-picture) Ichiki's reputation and any recorded contempt for American infantry (Miller implies it only counterfactually); Ichiki birth year/place
+- (2-picture) Japanese Monographs, Reports of General MacArthur vol. II and USSBS were not reached; they are the most likely free sources for Japanese-side belief
+- (2-picture) Caveat for the merge step: page text was read through a summarising fetch tool, so every quote must be re-checked verbatim by check:sources; the Zimmerman 'passed down to me island' quote was dropped as unreliable
+- (3-positions) Nominatim returned no place for Taivu Point, Koli Point, Lunga Point, or the Tetere village (only a palm-oil mill and a WWII museum named Tetere, not the place); Nominatim then rate-limited (HTTP 429), so GeoNames and an Overpass geometry lookup for the creek mouth were not completed. No coordinates are given for these.
+- (3-positions) Exact river-mouth coordinates for the Ilu/Alligator Creek and the Tenaru proper: only the OSM way centre point was obtained.
+- (3-positions) Hough, Zimmerman and Miller name no coconut grove at the Tenaru fight; Zimmerman mentions only 'coconut groves' generally along the coastal plain. Not placed.
+- (3-positions) Location of Vandegrift's command post on 20 August: the Hough chapter does not state it.
+- (3-positions) No opened source gave the location of the tank crossing beyond 'across the sandspit' (Hough) and 'across the bar' (Zimmerman, Miller).
+- (3-positions) The Japanese belief about Marine positions at the time (what Ichiki thought lay east of the Tenaru) is not stated in these sources; Miller only infers 'defective intelligence work, or sublime confidence'.
+- (4-outcome) Vandegrift's remark on the Japanese refusing to surrender: not found in Hough, Miller, Zimmerman or Shaw HyperWar texts (only Goettge-patrol white-flag treachery and 'darndest people' letter quote). Possibly in Vandegrift's memoir or Marine accounts; not located free online.
+- (4-outcome) A specific 11,000 figure for Marines on Guadalcanal: Hough gives about 10,000 on Guadalcanal (16,075 incl. Tulagi).
+- (4-outcome) Japanese reaction at Rabaul to the Tenaru defeat itself: Miller says the text does not describe it beyond Hyakutake's plans; a Japanese Monograph or Reports of MacArthur passage was not checked.
+- (4-outcome) Ichiki's birth year and birthplace: Pacific Wrecks does not give them; no reference biography fetched.
+- (4-outcome) Whether Ichiki's belief about Marine strength is recorded in his own words: only historians' inferences found.
+- (4-outcome) Quotes came via a summarising fetcher limited to short excerpts; several marked 're-verify' were not seen as raw page text and must be checked by check:sources.
+- (5-counterfactuals) No free source found that assesses an inland (upstream) approach by Ichiki as an alternative to the sandbar; only the Marine side's own upstream crossing by 1/1 is recorded.
+- (5-counterfactuals) No explicit assessment by a named historian of what waiting for the second echelon would have achieved; only Tanaka's and Hough's remarks that 900-1,000 men were too few, and the second echelon's postponement and fate.
+- (5-counterfactuals) Historian assessments of Vandegrift's choice to stay in the perimeter are limited to the official histories' account of his reasoning; independent academic critique (and Griffith, Frank, Vandegrift memoir) not free online.
+- (5-counterfactuals) Tanaka's quoted remarks come via Hough et al., citing the Tanaka article in the US Naval Institute volume (Tanaka Article, I, 690-691); the original was not found free online.
+- (5-counterfactuals) Japanese Monograph No. 45 gives only a short summary of the Tenaru; no free Japanese-side account of Ichiki's own reasoning was found.
+- (5-counterfactuals) history.army.mil copies (Army campaign pamphlet, MacArthur Reports) not fetched because of the site's bot blocking.
+- (6-bio) Birthplace (prefecture) of Futami Akisaburo, Mikawa Gunichi, Tsukahara Nishizo, Ichiki Kiyonao, Oka Akinosuke (search results gave Wakayama only via Wikipedia mirrors, not cited), Kimura Susumu, Hashimoto Shintaro, Kuroshima Kameto, Kusaka Jinichi; NDL Portraits holds only Yamamoto among these officers
+- (6-bio) Birth year, birthplace and rank of Watanabe Yasuji, Miwa Yoshitake, Kuroshima Kameto (only a stock-photo site gave 1893/Hiroshima, not cited), and of any named 17th Army staff officer (Matsumoto Hiroshi), 8th Fleet staff (Ohmae, Kami), Ichiki Detachment officers, Kawaguchi battalion commanders (Kokusho, Tamura, Watanabe, Mizuno) and brigade staff
+- (6-bio) Whether Futami, Mikawa, Tsukahara or Tanaka were physically with Hyakutake at Rabaul on 13 Aug 1942: not stated in any page opened (Mikawa's flag was ashore at Rabaul on 10 Aug per the Chokai record; Tanaka's location on 13 Aug not found)
+- (6-bio) Whether Ugaki, Kuroshima, Watanabe and Miwa were physically aboard Yamato with Yamamoto at Truk on 13 Nov 1942: Yamato was Combined Fleet flagship at Truk from 28 Aug but no page opened names the staff aboard on that date
+- (6-bio) generals.dk gave no entry for Futami or Tsukahara; pwencycl pages for Ichiki, Oka and Kuroshima do not exist; combinedfleet.com officer pages are absent; generals.dk and pwencycl give no birthplaces for army colonels
+- (6-bio) Tsukahara's 11 Air Fleet service record (to 1 Dec 1942) and Kusaka's (from 1 Oct 1942) overlap in the encyclopedia: unresolved

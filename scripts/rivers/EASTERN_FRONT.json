@@ -1,0 +1,226 @@
+{
+  "comment": "Big rivers for the EASTERN_FRONT basemap (Rastenburg to Rostov, 1941). Natural Earth 10m centerlines (public domain): modern courses. Where a river now runs through a reservoir built after 1941 (Dnieper: Kiev, Kremenchug, Dneprodzerzhinsk, Kakhovka; Volga: Uglich and Rybinsk only half-filled in 1941, Kuibyshev, Saratov, Volgograd, Cheboksary, Gorky; lower Don: Tsimlyansk) the line is the reservoir centerline, an approximation of the drowned channel; the reservoirs themselves are not drawn. The Neva and Volkhov skip Lakes Ladoga and Ilmen, which the basemap draws. Printed names are the English forms of a 1941 map. No contours, roads or railways at this scale.",
+  "theaterId": "EASTERN_FRONT",
+  "bounds": {
+    "west": 8.1,
+    "east": 52.7,
+    "south": 43.8,
+    "north": 61.2
+  },
+  "pad": 0.6,
+  "tolerance": 150,
+  "fill": true,
+  "rivers": [
+    {
+      "name": "Dnieper",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Dnieper"
+        },
+        {
+          "name": "Dnepre"
+        }
+      ],
+      "note": "World layer reaches labelled Dnipro (River and Lake Centerline through the modern reservoirs) plus the upper course labelled Dnepre."
+    },
+    {
+      "name": "Western Dvina",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Zapadnaya Dvina"
+        },
+        {
+          "layer": "europe",
+          "name": "Daugava",
+          "within": [
+            31.5,
+            56.5,
+            32.5,
+            57.5
+          ]
+        }
+      ],
+      "note": "World layer course plus the europe layer's headwater reach."
+    },
+    {
+      "name": "Don",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Don",
+          "within": [
+            37,
+            46.5,
+            45,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volga",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Volga"
+        }
+      ],
+      "note": "Whole course inside the frame, source to Astrakhan; reservoir centerlines on most of it."
+    },
+    {
+      "name": "Dniester",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Dniester"
+        }
+      ]
+    },
+    {
+      "name": "Niemen",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Nemunas"
+        },
+        {
+          "layer": "europe",
+          "rivernum": 403383,
+          "within": [
+            23.5,
+            53,
+            27.5,
+            55
+          ]
+        }
+      ],
+      "note": "Below Kaunas from the world layer; the upper course (Grodno, Stolbtsy) is the europe layer's rivernum 403383, which Natural Earth mislabels 'Usha' (a tributary)."
+    },
+    {
+      "name": "Vistula",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Vistula"
+        }
+      ]
+    },
+    {
+      "name": "Desna",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Desna"
+        }
+      ]
+    },
+    {
+      "name": "Berezina",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Berezina",
+          "within": [
+            27.5,
+            52.5,
+            30.5,
+            55.5
+          ]
+        }
+      ],
+      "note": "The Dnieper Berezina (Borisov, Bobruisk), not the Niemen tributary of the same name."
+    },
+    {
+      "name": "Pripyat",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Pripyat"
+        }
+      ]
+    },
+    {
+      "name": "Southern Bug",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Southern Bug"
+        }
+      ]
+    },
+    {
+      "name": "Donets",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Donets"
+        }
+      ]
+    },
+    {
+      "name": "Bug",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Bug",
+          "within": [
+            20,
+            49.5,
+            25.5,
+            53
+          ]
+        }
+      ],
+      "note": "The Western Bug, the 1939-41 demarcation line."
+    },
+    {
+      "name": "Neva",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Neva",
+          "riverOnly": true
+        }
+      ]
+    },
+    {
+      "name": "Volkhov",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Volkhov",
+          "riverOnly": true
+        }
+      ]
+    },
+    {
+      "name": "Luga",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Luga"
+        }
+      ]
+    }
+  ]
+}

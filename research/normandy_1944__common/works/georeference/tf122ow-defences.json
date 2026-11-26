@@ -1,0 +1,109 @@
+{
+ "image": "research/normandy_1944__common/works/maps/loc-nara-nara-tf122-omaha-west-defences-map-21apr44-info-may44.jpg",
+ "width": 7159,
+ "height": 5697,
+ "points": [
+  {
+   "name": "Vierville village: road down the draw meets the D514 (OSM junction)",
+   "x": 3020,
+   "y": 1243,
+   "lon": -0.9043777,
+   "lat": 49.3744266,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Hamel au Pretre: D514 x north-south road (OSM junction)",
+   "x": 2765,
+   "y": 1300,
+   "lon": -0.9020345,
+   "lat": 49.3739577,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Vierville east: D514 x north-south road (OSM junction)",
+   "x": 3495,
+   "y": 1097,
+   "lon": -0.9088464,
+   "lat": 49.3750743,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Route de Gruchy meets D514 (OSM junction)",
+   "x": 5765,
+   "y": 1355,
+   "lon": -0.9259911,
+   "lat": 49.3832397,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Route de Gruchy x Route des Delles corner (OSM junction)",
+   "x": 5388,
+   "y": 575,
+   "lon": -0.9263133,
+   "lat": 49.3780608,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Crossroads north of Vierville (OSM junction, thick road x N-S road)",
+   "x": 3452,
+   "y": 492,
+   "lon": -0.9113031,
+   "lat": 49.3717049,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Track x D514 at le Haut Chemin (OSM junction)",
+   "x": 6215,
+   "y": 1472,
+   "lon": -0.929221,
+   "lat": 49.385181,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Track x D514 east of the Gruchy road (OSM junction)",
+   "x": 5048,
+   "y": 1378,
+   "lon": -0.920194,
+   "lat": 49.381022,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Lane meets D514 (OSM junction Route de Grandcamp x service)",
+   "x": 4695,
+   "y": 1253,
+   "lon": -0.9177699,
+   "lat": 49.3794468,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Vierville draw foot: draw road meets the beach road (OSM junction, checked on IGN 1947)",
+   "x": 3268,
+   "y": 1990,
+   "lon": -0.903425,
+   "lat": 49.378976,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Road corner at the west, the N-S road turns east (OSM junction)",
+   "x": 1168,
+   "y": 1368,
+   "lon": -0.8887339,
+   "lat": 49.3695558,
+   "source": "OSM junction (local extract)"
+  },
+  {
+   "name": "Draw road x N-S road at (3948,1602) (OSM junction)",
+   "x": 3948,
+   "y": 1602,
+   "lon": -0.9103015,
+   "lat": 49.3789293,
+   "source": "OSM junction (local extract)"
+  }
+ ],
+ "validationHoldouts": [
+  "Hamel au Pretre: D514 x north-south road (OSM junction)",
+  "Crossroads north of Vierville (OSM junction, thick road x N-S road)",
+  "Lane meets D514 (OSM junction Route de Grandcamp x service)"
+ ],
+ "note": "Final fit uses all 12 points. Validation: the 9-point fit with Hamel au Pretre, the north crossroads and the lane left out gave hold-out RMS 19.2 m (worst 33 m, the north crossroads); leave-one-out RMS over the 12 is 16.7 m. The sheet's printed 1 km grid (fitted line by line, spacing 1,480 px) agrees with this fit in scale and rotation to within 1 percent; see README-tf122ow.md."
+}

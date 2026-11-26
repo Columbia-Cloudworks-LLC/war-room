@@ -1,0 +1,83 @@
+{
+  "comment": "The Natal and Zululand border, 1879. Nearly every settlement OpenStreetMap holds here is later than the war, so only what the briefings name, and peaks, are printed. The towns of colonial Natal that stood in January 1879 and that the official Narrative names as depots are added by hand, each from its OpenStreetMap node; Dundee (1882), Vryheid, Nqutu, Babanango, Melmoth, Kranskop (1894) and the modern town of Ulundi are later and stay off.",
+  "theaterId": "ZULULAND_BORDER",
+  "year": 1879,
+  "policy": "ATTESTED",
+  "areas": [
+    "ZULULAND_BORDER",
+    "ZULULAND_BORDER_WIDE"
+  ],
+  "notPlaces": [
+    "Nqutu",
+    "Ulundi"
+  ],
+  "drop": [
+    {
+      "name": "MAINS NEW",
+      "why": "A trigonometrical beacon's name in capitals (OSM node 7208645118), not a hill's name."
+    },
+    {
+      "name": "CHILDES HILL",
+      "why": "A trigonometrical beacon's name in capitals (OSM node 7208645189), not a period hill name."
+    },
+    {
+      "name": "WINTERBURN",
+      "why": "A trigonometrical beacon's name in capitals (OSM node 7208645258), a farm name, not a hill's."
+    },
+    {
+      "name": "Railway Hill",
+      "why": "Named for the Natal railway, which reached Ladysmith only in 1886 (https://en.wikipedia.org/wiki/Natal_Government_Railways: 'After the line reached Ladysmith in 1886'); the name is of the 1900 Tugela Heights fighting, not of 1879."
+    }
+  ],
+  "add": [
+    {
+      "name": "Greytown",
+      "lat": -29.0606,
+      "lon": 30.5889,
+      "kind": "TOWN",
+      "source": "OSM node 95771891 (place=town). A depot of the centre column in January 1879: Narrative of the Field Operations connected with the Zulu War of 1879, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt ('Greytown, Ladysmith, and Helpmakaar for the centre'). Established 1854 (https://en.wikipedia.org/wiki/Greytown,_KwaZulu-Natal)."
+    },
+    {
+      "name": "Ladysmith",
+      "lat": -28.558,
+      "lon": 29.7817,
+      "kind": "TOWN",
+      "source": "OSM node 51745922 (place=city, name uMnambithi, name:en Ladysmith). A depot of the centre column in January 1879: Narrative of the Field Operations connected with the Zulu War of 1879, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt. Proclaimed 1850 (https://en.wikipedia.org/wiki/Ladysmith,_KwaZulu-Natal)."
+    },
+    {
+      "name": "Newcastle",
+      "lat": -27.7545,
+      "lon": 29.9326,
+      "kind": "TOWN",
+      "source": "OSM node 30670039 (place=city). A depot of the left column in January 1879: Narrative of the Field Operations connected with the Zulu War of 1879, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt ('Newcastle and Utrecht for the left'). Founded 1864 (https://en.wikipedia.org/wiki/Newcastle,_KwaZulu-Natal)."
+    },
+    {
+      "name": "Estcourt",
+      "lat": -29.0103,
+      "lon": 29.8686,
+      "kind": "TOWN",
+      "source": "OSM node 95831525 (place=town). Military post of 1847, named Estcourt in 1863 (https://en.wikipedia.org/wiki/Estcourt); on the 1879 line of supply 'by Estcourt and Ladysmith' (Narrative of the Field Operations connected with the Zulu War of 1879, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt)."
+    },
+    {
+      "name": "Weenen",
+      "lat": -28.8508,
+      "lon": 30.0883,
+      "kind": "VILLAGE",
+      "source": "OSM node 262718595 (place=village). Established 1839 (https://en.wikipedia.org/wiki/Weenen)."
+    },
+    {
+      "name": "Colenso",
+      "lat": -28.7403,
+      "lon": 29.825,
+      "kind": "VILLAGE",
+      "source": "OSM node 262704719 (place=village). 'The settlement was established in 1855 at a Commando Drift' on the Tugela (https://en.wikipedia.org/wiki/Colenso,_KwaZulu-Natal)."
+    },
+    {
+      "name": "Etshowe (Eshowe)",
+      "lat": -28.8892,
+      "lon": 31.4704,
+      "kind": "NAMED",
+      "source": "OSM node 60034814 (place=town Eshowe); the Norwegian mission station of 1861 stood about 2.6 km east of this point (https://en.wikipedia.org/wiki/Siege_of_Eshowe, https://en.wikipedia.org/wiki/Eshowe). Spelling of 1879: Narrative of the Field Operations connected with the Zulu War of 1879, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt ('an advanced depot at Etshowe', note 'Or Ekowe'; 'the Mission Station of Etshowe')."
+    }
+  ]
+}

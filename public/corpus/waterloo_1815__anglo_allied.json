@@ -1,0 +1,4633 @@
+{
+  "briefingId": "waterloo_1815__anglo_allied",
+  "battleId": "waterloo_1815",
+  "factionName": "Anglo-Allied Army (Wellington)",
+  "commanderTitle": "Field Marshal the Duke of Wellington",
+  "commander": {
+    "rank": "Field Marshal",
+    "name": "the Duke of Wellington",
+    "sourceIds": [
+      "commons_wellington_lawrence"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/waterloo_1815/portraits/wellington.jpg",
+        "width": 960,
+        "height": 1312,
+        "credit": "Thomas Lawrence. Apsley House, Wellington Collection (English Heritage)",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley,_1st_Duke_of_Wellington.jpg"
+      },
+      "dated": "c. 1815-1816",
+      "crop": {
+        "x": 0.156,
+        "y": 0.099,
+        "w": 0.656,
+        "h": 0.6
+      },
+      "sourceIds": [
+        "commons_wellington_lawrence"
+      ]
+    }
+  },
+  "flag": {
+    "name": "Union Flag of the United Kingdom of Great Britain and Ireland (the 1801 design, in use in June 1815)",
+    "image": {
+      "file": "exhibits/waterloo_1815/portraits/flag-uk-1801.png",
+      "width": 250,
+      "height": 125,
+      "credit": "Vector drawing by Zscout370 after the Acts of Union 1800, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg"
+    },
+    "sourceIds": [
+      "commons_flag_uk_1801",
+      "wikipedia_union_jack"
+    ]
+  },
+  "setting": {
+    "location": "Headquarters, Waterloo village",
+    "localTime": "about three o'clock in the morning",
+    "dateLabel": "18 June 1815"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "BELGIAN_BRABANT",
+  "accentPool": [
+    "en-GB",
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "INTEL",
+      "rank": "Baron",
+      "name": "Karl von Müffling",
+      "post": "Prussian liaison officer at Wellington's headquarters",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 40
+      },
+      "sourceIds": [
+        "adb_muffling"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/waterloo_1815/portraits/muffling.jpg",
+          "width": 960,
+          "height": 1241,
+          "credit": "Friedrich Julius Ludwig Sebbers. Deutsche Fotothek",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:WP_Karl_von_Muffling.jpg"
+        },
+        "dated": "before 1837",
+        "crop": {
+          "x": 0.167,
+          "y": 0.008,
+          "w": 0.667,
+          "h": 0.645
+        },
+        "sourceIds": [
+          "commons_muffling_sebbers"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Colonel",
+      "name": "Sir William Howe De Lancey",
+      "post": "Deputy Quartermaster-General",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-GB",
+        "age": 34
+      },
+      "sourceIds": [
+        "delancey_week_intro",
+        "dnb_de_lancey"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/waterloo_1815/portraits/delancey.jpg",
+          "width": 330,
+          "height": 416,
+          "credit": "Sketch c. 1813, possibly by Magdalene De Lancey; published in A Week at Waterloo in 1815 (John Murray, 1908)",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Howe_DeLancey.jpg"
+        },
+        "dated": "c. 1813",
+        "sourceIds": [
+          "commons_delancey_sketch"
+        ]
+      }
+    },
+    {
+      "role": "OPS",
+      "rank": "Lord",
+      "name": "Uxbridge (Henry William Paget)",
+      "post": "Commanding the cavalry and horse artillery",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-GB",
+        "age": 47
+      },
+      "sourceIds": [
+        "dnb_paget"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/waterloo_1815/portraits/uxbridge2.jpg",
+          "width": 500,
+          "height": 823,
+          "credit": "Thomas Lawrence. National Trust (Plas Newydd), via Art UK",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_(1769-1830)_-_Field_Marshal_Sir_Henry_William_Paget_(1768%E2%80%931854),_2nd_Earl_of_Uxbridge_and_1st_Marquess_of_Anglesey,_KG,_GCB_-_1175933_-_National_Trust.jpg"
+        },
+        "dated": "c. 1816-1817",
+        "crop": {
+          "x": 0.2,
+          "y": 0.097,
+          "w": 0.48,
+          "h": 0.3645
+        },
+        "sourceIds": [
+          "commons_uxbridge_lawrence"
+        ],
+        "identification": "Painted shortly after Waterloo, when he was already Marquess of Anglesey; shown in the hussar uniform he wore as Lord Uxbridge."
+      }
+    }
+  ],
+  "rootNodeId": "intel_answer",
+  "nodes": {
+    "intel_answer": {
+      "nodeId": "intel_answer",
+      "parentId": null,
+      "advisorRole": "INTEL",
+      "title": "The answer from Wavre",
+      "summaryText": "Blücher's answer, sent from Wavre about midnight: Bülow's corps at daybreak by Saint-Lambert, more behind it.",
+      "transcript": "Your Grace, yesterday morning you told the officer from Wavre that you would accept a battle in the position of Mont St. Jean, if the Field Marshal were inclined to come to your assistance even with one corps only. Without Prussian support, your message ran, you would be obliged to fall back to Brussels. The Field Marshal's answer was written at Wavre by General Grolmann and sent off about midnight. He promises you General Bülow's corps, which is to march at daybreak by way of Saint-Lambert. The Second Corps is to support it, and the First and Third are to hold themselves in readiness. You know how the Prussian army came to be at Wavre. Sir Alexander Gordon's patrol brought you word at Quatre Bras yesterday, at about half past seven, that the Prussians had retreated in that direction. I must be exact about what is promised. It is a corps that begins its march at daybreak, and Wavre is some twelve miles from Waterloo. Colonel De Lancey can show you the ground the army has taken up, and what has been done for the right.",
+      "mapState": {
+        "center": {
+          "lat": 50.7,
+          "lon": 4.5
+        },
+        "zoom": 2.4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 50.717,
+          "lon": 4.6104,
+          "label": "Blücher's headquarters, Wavre"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ans_march",
+          "triggerTerm": "march at daybreak by way of Saint-Lambert",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_prussians"
+        },
+        {
+          "anchorId": "a_ans_ground",
+          "triggerTerm": "the ground the army has taken up",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_position"
+        },
+        {
+          "anchorId": "a_ans_right",
+          "triggerTerm": "what has been done for the right",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_right"
+        },
+        {
+          "anchorId": "a_ans_qb",
+          "triggerTerm": "at Quatre Bras yesterday",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_retreat"
+        }
+      ],
+      "sourceIds": [
+        "houssaye_1815",
+        "muffling_passages",
+        "ropes_campaign",
+        "ropes_campaign_1892",
+        "siborne_history_v1",
+        "wellington_dispatches_june"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "yesterday morning",
+            "note": "by the officer from Wavre",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "earlier": "yesterday morning",
+              "note": "the position of Mont St. Jean",
+              "refs": [
+                {
+                  "featureId": "fr_line"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_message_to_wavre",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_brussels"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "without Prussian support",
+            "refs": [
+              {
+                "featureId": "site_brussels"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_message_to_wavre",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "about midnight",
+            "note": "written at Wavre by General Grolmann",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              },
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "Bülow's corps, at daybreak, by St. Lambert",
+            "refs": [
+              {
+                "lat": 50.6837,
+                "lon": 4.4831,
+                "label": "Saint-Lambert"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              2
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles",
+            "map_capitaine_perwez"
+          ]
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "yesterday, about half past seven",
+            "note": "Gordon's patrol",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "earlier": "yesterday",
+              "note": "the Prussians had retreated in that direction",
+              "refs": [
+                {
+                  "featureId": "fr_prussians"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SPAN",
+            "note": "some twelve miles",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              },
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              2
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles",
+            "map_capitaine_perwez"
+          ]
+        },
+        {
+          "focus": [
+            "fr_line",
+            "fr_hal"
+          ]
+        }
+      ]
+    },
+    "intel_prussians": {
+      "nodeId": "intel_prussians",
+      "parentId": "intel_answer",
+      "advisorRole": "INTEL",
+      "title": "How far to count on the Prussians",
+      "summaryText": "Müffling on the Prussian army: fallen back to Wavre, promised for the morning, with twelve miles to cover.",
+      "transcript": "Your Grace, I will tell you how I see my own army, since you must weigh its promise. When Lieutenant Massow rode back to Wavre yesterday he carried your word that you would fall back to the position of Mont St. Jean and give battle there, if you were supported by one Prussian corps. At that hour I did not yet know how things stood with the Field Marshal. My own first opinion had been that you must retreat to a point on a line with Wavre. The answer that has now come offers you more than you asked: Bülow's corps with the Second in support, and two more in readiness. You have yourself written tonight that the Prussians will be ready again in the morning for anything, and I believe it. But I will not tell you the hour at which General Bülow will reach the field. You write also that the weather is terrible and the roads detestable, and Wavre is twelve miles away. How long the army can hold this ground until he comes is a question for Colonel De Lancey and for Lord Uxbridge.",
+      "mapState": {
+        "center": {
+          "lat": 50.7,
+          "lon": 4.52
+        },
+        "zoom": 3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 50.6837,
+          "lon": 4.4831,
+          "label": "Chapelle-Saint-Lambert"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_pr_ground",
+          "triggerTerm": "hold this ground",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_position"
+        },
+        {
+          "anchorId": "a_pr_ux",
+          "triggerTerm": "for Lord Uxbridge",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_retreat"
+        }
+      ],
+      "sourceIds": [
+        "houssaye_1815",
+        "muffling_passages",
+        "ropes_campaign_1892",
+        "wellington_dispatches_june"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "fr_prussians"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "yesterday",
+            "note": "Lieutenant Massow rode back to Wavre",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "earlier": "yesterday",
+              "note": "the position of Mont St. Jean",
+              "refs": [
+                {
+                  "featureId": "fr_line"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_message_to_wavre",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_message_to_wavre"
+          }
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_message_to_wavre",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "the answer that has now come",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              },
+              {
+                "featureId": "site_hq"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "Bülow's corps, by St. Lambert",
+              "refs": [
+                {
+                  "lat": 50.6837,
+                  "lon": 4.4831,
+                  "label": "Saint-Lambert"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              2,
+              3,
+              4
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles",
+            "map_capitaine_perwez"
+          ]
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "to march at daybreak",
+            "refs": [
+              {
+                "lat": 50.6837,
+                "lon": 4.4831,
+                "label": "Saint-Lambert"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_answer_from_wavre",
+            "highlight": [
+              2
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles",
+            "map_capitaine_perwez"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "SPAN",
+            "note": "some twelve miles",
+            "refs": [
+              {
+                "featureId": "fr_prussians"
+              },
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles",
+            "map_capitaine_perwez"
+          ],
+          "weather": {
+            "weatherId": "wx_roads"
+          }
+        },
+        {
+          "focus": [
+            "fr_line"
+          ]
+        }
+      ]
+    },
+    "staff_position": {
+      "nodeId": "staff_position",
+      "parentId": "intel_answer",
+      "advisorRole": "LOGISTICS",
+      "title": "The position at Mont St. Jean",
+      "summaryText": "The army holds the line across the Charleroi road, with Hougoumont, La Haye Sainte and Papelotte occupied in front.",
+      "transcript": "Your Grace gave me the sketches of this ground yesterday morning, with orders to take it up, and the army now stands upon it. The main line crosses the road from Charleroi to Brussels at right angles, at the point where the road from Ohain and Wavre meets it, south of the hamlet of Mont St. Jean. In front of the line, at its extreme right, Hougoumont is occupied in force. Beside the Charleroi road, in front of the line, the farmhouse of La Haye Sainte is held by a battalion of the King's German Legion under Major Baring. In front of our left, the villages of Smohain, Papelotte and La Haye are occupied. The troops have had a wretched night. The rain has poured down in torrents on the bivouacs, with loud and frequent peals of thunder. Lord Uxbridge brought the cavalry back into this position yesterday and can speak to the enemy's advance. There remains the right. A part of this army is not on this ground at all, by your orders of yesterday, and you should have the detachment at Hal before you when you decide.",
+      "mapState": {
+        "center": {
+          "lat": 50.682,
+          "lon": 4.41
+        },
+        "zoom": 6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 50.6895,
+          "lon": 4.4074,
+          "label": "The line at Mont St. Jean"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_pos_right",
+          "triggerTerm": "the detachment at Hal",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_right"
+        },
+        {
+          "anchorId": "a_pos_ux",
+          "triggerTerm": "the enemy's advance",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_retreat"
+        },
+        {
+          "anchorId": "a_pos_wavre",
+          "triggerTerm": "the road from Ohain and Wavre",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_prussians"
+        }
+      ],
+      "sourceIds": [
+        "ropes_campaign",
+        "ropes_campaign_1892",
+        "siborne_history_v1"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_position",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles_field"
+          ]
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the road from Ohain and Wavre",
+            "refs": [
+              {
+                "lat": 50.6804066,
+                "lon": 4.4119755,
+                "label": "Where the Ohain road meets the Charleroi road"
+              },
+              {
+                "lat": 50.6951,
+                "lon": 4.4506,
+                "label": "Ohain"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_position",
+            "highlight": [
+              1
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles_field"
+          ]
+        },
+        {
+          "focus": [
+            "site_hougoumont"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_position",
+            "highlight": [
+              2
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles_field"
+          ]
+        },
+        {
+          "focus": [
+            "site_lhs"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_position",
+            "highlight": [
+              3
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles_field"
+          ]
+        },
+        {
+          "focus": [
+            "site_papelotte"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_position",
+            "highlight": [
+              4
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles_field"
+          ]
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_night"
+          },
+          "weather": {
+            "weatherId": "wx_night"
+          }
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_night",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_night"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              3,
+              4
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "yesterday",
+            "note": "the cavalry brought back into this position",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              },
+              {
+                "featureId": "fr_line"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 50.645,
+              "lon": 4.43
+            },
+            "zoom": 3
+          }
+        },
+        {
+          "focus": [
+            "fr_line",
+            "fr_hal"
+          ]
+        },
+        {
+          "focus": [
+            "fr_hal"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the detachment at Hal",
+            "refs": [
+              {
+                "featureId": "fr_hal"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "staff_right": {
+      "nodeId": "staff_right",
+      "parentId": "intel_answer",
+      "advisorRole": "LOGISTICS",
+      "title": "The right, and the road by Hal",
+      "summaryText": "Prince Frederick's corps and part of the Fourth Division are ordered to Hal against a turning move. Antwerp is warned.",
+      "transcript": "By Your Grace's orders of yesterday, Prince Frederick's corps was to move from Enghien last evening and take up a position in front of Hal, occupying Braine-le-Château with two battalions. The brigades of the Fourth Division at Braine-le-Comte are to retire upon Hal at daylight this morning. Sir Charles Colville has been told that the army will probably continue in its position in front of Waterloo today. Those troops are placed there because the enemy may turn us by Hal, though the weather is terrible and the roads detestable. Your letters of this hour provide for that case. The Duc de Berri is asked, if it happens, to march on Antwerp. The Governor of Antwerp is to consider the place in a state of siege and to form the inundations. Sir Charles Stuart is to keep the English quiet, and to let them prepare to move without flurry or fright. You call a turning movement the only risk we run. If the enemy comes straight at this position instead, the troops at Hal will be absent, and Baron Müffling can tell you who is to make up the numbers.",
+      "mapState": {
+        "center": {
+          "lat": 50.72,
+          "lon": 4.32
+        },
+        "zoom": 3.2,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 50.7336,
+          "lon": 4.2377,
+          "label": "Hal"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_rt_pr",
+          "triggerTerm": "Baron Müffling can tell you",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_prussians"
+        },
+        {
+          "anchorId": "a_rt_pos",
+          "triggerTerm": "this position",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_position"
+        }
+      ],
+      "sourceIds": [
+        "siborne_history_v1",
+        "wellington_dispatches_june"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "last evening",
+            "note": "from Enghien, to a position in front of Hal",
+            "refs": [
+              {
+                "lat": 50.6957066,
+                "lon": 4.0411928,
+                "label": "Enghien"
+              },
+              {
+                "featureId": "fr_hal"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "earlier": "last evening",
+              "note": "two battalions",
+              "refs": [
+                {
+                  "lat": 50.6827864,
+                  "lon": 4.2669864,
+                  "label": "Braine-le-Château"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders_right",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ]
+        },
+        {
+          "focus": [
+            "fr_hal"
+          ],
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "to retire upon Hal at daylight",
+            "refs": [
+              {
+                "lat": 50.6107057,
+                "lon": 4.1360702,
+                "label": "Braine-le-Comte"
+              },
+              {
+                "featureId": "fr_hal"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders_right",
+            "highlight": [
+              1
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_orders_right",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "yesterday",
+            "note": "Sir Charles Colville has been told",
+            "refs": [
+              {
+                "lat": 50.6107057,
+                "lon": 4.1360702,
+                "label": "Braine-le-Comte"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "probably in its position in front of Waterloo today",
+              "refs": [
+                {
+                  "featureId": "fr_line"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "focus": [
+            "en_turn",
+            "fr_hal"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              0
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_roads"
+          }
+        },
+        {
+          "focus": [
+            "site_hq"
+          ],
+          "exhibit": {
+            "exhibitId": "print_wellington_hq"
+          }
+        },
+        {
+          "focus": [
+            "site_hq"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "a state of siege; form the inundations",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              },
+              {
+                "lat": 51.2211,
+                "lon": 4.3997,
+                "label": "Antwerp"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_hq"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "en_turn"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_letters_3am",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_line",
+            "fr_hal",
+            "fr_prussians"
+          ]
+        }
+      ]
+    },
+    "ops_retreat": {
+      "nodeId": "ops_retreat",
+      "parentId": "intel_answer",
+      "advisorRole": "OPS",
+      "title": "The retreat from Quatre Bras",
+      "summaryText": "Uxbridge covered the retreat from Quatre Bras with the cavalry; the French followed but did not close.",
+      "transcript": "Your Grace, I can tell you how the cavalry came off yesterday. You will recall that in the morning at Quatre Bras the French were so still that you wondered whether they might be retiring too. I remained there until one o'clock, and then retired in a leisurely way before the French advance. The light cavalry covered the retreat, with the Household brigade and the horse artillery to protect it, guns and rockets both, and we retired slowly into this position in front of Waterloo. The enemy followed, but he did not close with us. Then the storm broke, and it has not left us since. The rain has come down in torrents all night upon the bivouacs, and you have heard the thunder. So it is the enemy who followed us from Quatre Bras that we must reckon with. I cannot say what he intends. Whether he will come straight at us, or by the right, is the question Colonel De Lancey has put to you about Hal. Whether we are to be alone when he comes is Baron Müffling's affair.",
+      "mapState": {
+        "center": {
+          "lat": 50.63,
+          "lon": 4.43
+        },
+        "zoom": 3.2,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 50.5714,
+          "lon": 4.4533,
+          "label": "Quatre Bras"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ux_hal",
+          "triggerTerm": "about Hal",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "staff_right"
+        },
+        {
+          "anchorId": "a_ux_pr",
+          "triggerTerm": "Baron Müffling's affair",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_answer"
+        }
+      ],
+      "sourceIds": [
+        "dnb_paget",
+        "siborne_history_v1"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_hq"
+          ],
+          "exhibit": {
+            "exhibitId": "print_waterloo_chapel"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "\"What if they should be also retiring?\"",
+            "earlier": "yesterday morning",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              1
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "until one o'clock",
+            "note": "till 1 P.M.",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              }
+            ],
+            "then": {
+              "kind": "MOVE",
+              "earlier": "after one o'clock",
+              "note": "retired before the French advance",
+              "refs": [
+                {
+                  "lat": 50.5714372,
+                  "lon": 4.4533151,
+                  "label": "Quatre Bras"
+                },
+                {
+                  "featureId": "fr_line"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              2
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ],
+          "frame": {
+            "center": {
+              "lat": 50.645,
+              "lon": 4.43
+            },
+            "zoom": 3
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "yesterday",
+            "note": "slowly retired into the position in front of Waterloo",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              },
+              {
+                "featureId": "fr_line"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              3,
+              4
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ],
+          "frame": {
+            "center": {
+              "lat": 50.645,
+              "lon": 4.43
+            },
+            "zoom": 3
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_night",
+            "highlight": [
+              1
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_night"
+          }
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_night",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_night"
+          }
+        },
+        {
+          "focus": [
+            "fr_line"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the French advance",
+            "refs": [
+              {
+                "lat": 50.5714372,
+                "lon": 4.4533151,
+                "label": "Quatre Bras"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_quatre_bras",
+            "highlight": [
+              5
+            ]
+          },
+          "underlay": [
+            "map_capitaine_nivelles"
+          ]
+        },
+        {
+          "focus": [
+            "fr_line",
+            "en_turn"
+          ]
+        },
+        {
+          "focus": [
+            "en_turn",
+            "fr_hal"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "straight at us, or by the right?",
+            "refs": [
+              {
+                "featureId": "fr_line"
+              },
+              {
+                "featureId": "fr_hal"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "fr_prussians"
+          ]
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_hq",
+      "kind": "SITE",
+      "label": "Headquarters, Waterloo",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.7175,
+        "lon": 4.3978
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign_1892",
+        "wellington_dispatches_june"
+      ]
+    },
+    {
+      "featureId": "fr_line",
+      "kind": "UNIT",
+      "label": "The army, across the Charleroi road",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.6895,
+        "lon": 4.4074
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign",
+        "ropes_campaign_1892"
+      ]
+    },
+    {
+      "featureId": "site_hougoumont",
+      "kind": "SITE",
+      "label": "Hougoumont",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.6711,
+        "lon": 4.3959
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign"
+      ]
+    },
+    {
+      "featureId": "site_lhs",
+      "kind": "SITE",
+      "label": "La Haye Sainte",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.678,
+        "lon": 4.4116
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign"
+      ]
+    },
+    {
+      "featureId": "site_papelotte",
+      "kind": "SITE",
+      "label": "Papelotte and La Haye",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.6801,
+        "lon": 4.4341
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign"
+      ]
+    },
+    {
+      "featureId": "fr_hal",
+      "kind": "UNIT",
+      "label": "Prince Frederick and Colville, Hal",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 50.7336,
+        "lon": 4.2377
+      },
+      "overlays": [],
+      "sourceIds": [
+        "siborne_history_v1"
+      ]
+    },
+    {
+      "featureId": "fr_prussians",
+      "kind": "UNIT",
+      "label": "Blücher's army, Wavre",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 50.717,
+        "lon": 4.6104
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ropes_campaign_1892",
+        "siborne_history_v1"
+      ]
+    },
+    {
+      "featureId": "site_brussels",
+      "kind": "SITE",
+      "label": "Brussels",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.8467,
+        "lon": 4.3525
+      },
+      "overlays": [],
+      "sourceIds": [
+        "houssaye_1815",
+        "muffling_passages",
+        "ropes_campaign",
+        "ropes_campaign_1892"
+      ]
+    },
+    {
+      "featureId": "en_turn",
+      "kind": "ZONE",
+      "label": "Enemy turning move by Hal (feared)",
+      "allegiance": "ENEMY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": 50.7336,
+        "lon": 4.2377
+      },
+      "radiusKm": 6,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "wellington_dispatches_june"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "map_capitaine_nivelles",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Capitaine's map of Belgium after Ferraris, sheet 36: Nivelles, Hal, Braine-l'Alleud and Genappe",
+      "caption": "Sheet 36 of the Carte chorographique de la Belgique in 69 sheets, Capitaine's map drawn after Ferraris's, dated about 1795 by the Stuttgart archive; it runs from Enghien and Hal to Nivelles, Genappe and the Forest of Soignes. The scan shows the copy in four mounted sections.",
+      "dated": "about 1795",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/waterloo_1815/capitaine-sheet-nivelles.jpg",
+        "width": 2807,
+        "height": 1792,
+        "credit": "L. Capitaine after J.-J.-F. de Ferraris; engraved by Bellanger. Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart, N 100 Nr. 386",
+        "license": "CC BY 4.0 (Landesarchiv Baden-Württemberg)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_chorographique_de_la_Belgique_en_Soixante_Neuf_Feuilles_dress%C3%A9e_d%27apr%C3%A8s_celle_de_Ferraris,_augment%C3%A9e_et_publi%C3%A9e_par_L._Capitaine_1er_ing%C3%A9nieur_-_LABW_-_Hauptstaatsarchiv_Stuttgart_N_100_Nr._386_-36.jpg"
+      },
+      "georeference": {
+        "lon": [
+          0.0001942370543,
+          -0.00001835070452,
+          3.99828389
+        ],
+        "lat": [
+          -0.00001025530896,
+          -0.000122208203,
+          50.79179444
+        ],
+        "controlPoints": 11,
+        "rmsMetres": 334
+      },
+      "sourceIds": [
+        "commons_capitaine_sheet36"
+      ]
+    },
+    {
+      "exhibitId": "map_capitaine_nivelles_field",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Capitaine's map after Ferraris, sheet 36, north-east section: Waterloo, Mont-Saint-Jean and Ohain",
+      "caption": "The north-east mounted section of sheet 36 of Capitaine's Carte chorographique de la Belgique after Ferraris, dated about 1795, with Waterloo, Mont-Saint-Jean, Braine-l'Alleud, Plancenoit, Ohain and the southern Forest of Soignes.",
+      "dated": "about 1795",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/waterloo_1815/capitaine-sheet-nivelles-field.jpg",
+        "width": 1364,
+        "height": 884,
+        "credit": "L. Capitaine after J.-J.-F. de Ferraris; engraved by Bellanger. Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart, N 100 Nr. 386",
+        "license": "CC BY 4.0 (Landesarchiv Baden-Württemberg)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_chorographique_de_la_Belgique_en_Soixante_Neuf_Feuilles_dress%C3%A9e_d%27apr%C3%A8s_celle_de_Ferraris,_augment%C3%A9e_et_publi%C3%A9e_par_L._Capitaine_1er_ing%C3%A9nieur_-_LABW_-_Hauptstaatsarchiv_Stuttgart_N_100_Nr._386_-36.jpg"
+      },
+      "georeference": {
+        "lon": [
+          0.0002041886268,
+          -0.000009819042708,
+          4.257725036
+        ],
+        "lat": [
+          -9.289539939e-7,
+          -0.0001226932663,
+          50.7698185
+        ],
+        "controlPoints": 13,
+        "rmsMetres": 243
+      },
+      "sourceIds": [
+        "commons_capitaine_sheet36"
+      ]
+    },
+    {
+      "exhibitId": "map_capitaine_perwez",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Capitaine's map of Belgium after Ferraris, sheet 37: Wavre, Gembloux, Perwez and Jodoigne",
+      "caption": "Sheet 37 (Pervez le Marchez) of the Carte chorographique de la Belgique in 69 sheets, Capitaine's map drawn after Ferraris's, dated about 1795 by the Stuttgart archive; it shows Wavre, Gembloux, Perwez and Jodoigne. The scan shows the copy in four mounted sections.",
+      "dated": "about 1795",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/waterloo_1815/capitaine-sheet-perwez.jpg",
+        "width": 2801,
+        "height": 1799,
+        "credit": "L. Capitaine after J.-J.-F. de Ferraris; engraved by Bellanger. Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart, N 100 Nr. 386",
+        "license": "CC BY 4.0 (Landesarchiv Baden-Württemberg)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Carte_chorographique_de_la_Belgique_en_Soixante_Neuf_Feuilles_dress%C3%A9e_d%27apr%C3%A8s_celle_de_Ferraris,_augment%C3%A9e_et_publi%C3%A9e_par_L._Capitaine_1er_ing%C3%A9nieur_-_LABW_-_Hauptstaatsarchiv_Stuttgart_N_100_Nr._386_-37.jpg"
+      },
+      "georeference": {
+        "lon": [
+          0.0002037639546,
+          -0.000008896377148,
+          4.516041138
+        ],
+        "lat": [
+          -0.00000775107451,
+          -0.0001274382372,
+          50.77406311
+        ],
+        "controlPoints": 8,
+        "rmsMetres": 190
+      },
+      "sourceIds": [
+        "commons_capitaine_sheet37"
+      ]
+    },
+    {
+      "exhibitId": "print_wellington_hq",
+      "kind": "DOCUMENT",
+      "provenance": "ARCHIVAL",
+      "title": "The house at Waterloo where Wellington stayed",
+      "caption": "An anonymous hand-coloured etching of the building in Waterloo where, the Rijksmuseum records, the Duke of Wellington stayed; one of a series of seven views of Waterloo and its surroundings, dated 1815 to 1825.",
+      "dated": "1815-1825",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/waterloo_1815/wellington-headquarters-waterloo-print.jpg",
+        "width": 1600,
+        "height": 1242,
+        "credit": "Anonymous printmaker. Rijksmuseum, Amsterdam (RP-P-OB-87.238)",
+        "license": "Public domain (CC0 1.0, Rijksmuseum)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoofdkwartier_van_Wellington_Zeven_platen_van_Waterloo_en_omgeving_(serietitel),_RP-P-OB-87.238.jpg"
+      },
+      "sourceIds": [
+        "rijks_wellington_hq"
+      ]
+    },
+    {
+      "exhibitId": "print_waterloo_chapel",
+      "kind": "DOCUMENT",
+      "provenance": "ARCHIVAL",
+      "title": "The domed church of Saint Joseph at Waterloo",
+      "caption": "An anonymous hand-coloured etching of the church of Saint Joseph at Waterloo and the village street, one of a series of seven views of Waterloo and its surroundings dated 1815 to 1825.",
+      "dated": "1815-1825",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/waterloo_1815/waterloo-chapel-print.jpg",
+        "width": 1600,
+        "height": 1241,
+        "credit": "Anonymous printmaker. Rijksmuseum, Amsterdam (RP-P-OB-87.236)",
+        "license": "Public domain (CC0 1.0, Rijksmuseum)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Sint-Jozefskerk_te_Waterloo_Zeven_platen_van_Waterloo_en_omgeving_(serietitel),_RP-P-OB-87.236.jpg"
+      },
+      "sourceIds": [
+        "rijks_waterloo_chapel"
+      ]
+    },
+    {
+      "exhibitId": "doc_message_to_wavre",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Duke's message to Wavre, 17 June",
+      "caption": "Wellington's spoken message of 17 June to Marshal Blücher, in the words of Müffling's memoir and of Ropes's history. It was a verbal message: this slip is redrawn, not a paper of the day.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Message to the Field Marshal, 17 June",
+        "lines": [
+          "Nine o'clock: \"an officer arrived from Wavre, with verbal messages\" (Müffling)",
+          "The Duke \"would accept a battle in the position of Mont St. Jean, if the Field-Marshal were inclined to come to his assistance even with one corps only\" (Müffling)",
+          "\"without Prussian support he would be obliged to fall back to Brussels\" (Ropes)",
+          "By Lieutenant Massow, to Wavre: \"he would fall back to the position of Mont St. Jean where he would give battle, if he were supported by one Prussian corps\" (Ropes)",
+          "Müffling's own opinion that day: \"the Duke must retreat to a point on a line with Wavre\""
+        ]
+      },
+      "sourceIds": [
+        "muffling_passages",
+        "ropes_campaign_1892"
+      ]
+    },
+    {
+      "exhibitId": "doc_answer_from_wavre",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The answer from Wavre",
+      "caption": "Marshal Blücher's answer as Ropes gives it. When it reached the Duke is disputed: Siborne has it arriving on the evening of the 17th, Ropes holds that it could not have reached him until the morning of the 18th.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The Field Marshal's answer",
+        "lines": [
+          "Written at Wavre by General Grolmann, to Baron Müffling",
+          "Sent off about midnight of the 17th",
+          "Bülow's corps to march at daybreak, by St. Lambert",
+          "The Second Corps to support it",
+          "The First and Third Corps to be in readiness"
+        ]
+      },
+      "sourceIds": [
+        "ropes_campaign_1892"
+      ]
+    },
+    {
+      "exhibitId": "doc_position",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The position taken up",
+      "caption": "The ground the army holds, set out from Ropes's description of the Duke's line and of the orders given to De Lancey on the 17th.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The position in front of Waterloo",
+        "lines": [
+          "17 June, morning: the sketches of the ground given to Sir William De Lancey, with orders to take it up",
+          "The main line crosses the Charleroi-Brussels road at right angles, where the road from Ohain and Wavre strikes into it, south of the hamlet of Mont St. Jean",
+          "Hougoumont: in front of the main line, at its extreme right; \"occupied in force\"",
+          "La Haye Sainte: the farmhouse beside the Charleroi road, in front of the line; a battalion of the King's German Legion, Major Baring",
+          "Smohain, Papelotte and La Haye, in front of the left: occupied"
+        ]
+      },
+      "sourceIds": [
+        "ropes_campaign",
+        "ropes_campaign_1892"
+      ]
+    },
+    {
+      "exhibitId": "doc_night",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The night of the 17th",
+      "caption": "The weather of the night, in the words of Siborne's history.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The night in the bivouacs",
+        "lines": [
+          "\"the rain, pouring down in torrents, imparted the utmost gloom and discomfort to the bivouacs\"",
+          "\"loud and frequent peals of thunder\""
+        ]
+      },
+      "sourceIds": [
+        "siborne_history_v1"
+      ]
+    },
+    {
+      "exhibitId": "doc_orders_right",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Orders of 17 June for the right",
+      "caption": "The Duke's instructions of 17 June for Prince Frederick's corps and for Sir Charles Colville's brigades, in the words Siborne prints. The sheet is redrawn.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Instructions, 17 June",
+        "lines": [
+          "\"The corps under the command of Prince Frederick of Orange will move from Enghien this evening, and take up a position in front of Hal, occupying Braine-le-Chateau with two battalions.\"",
+          "\"The brigades of the 4th division, at Braine-le-Comte, are to retire at daylight to-morrow morning upon Hal.\"",
+          "\"The army will probably continue in its position in front of Waterloo to-morrow.\""
+        ]
+      },
+      "sourceIds": [
+        "siborne_history_v1"
+      ]
+    },
+    {
+      "exhibitId": "doc_letters_3am",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Duke's letters, 3 a.m.",
+      "caption": "Wellington's three letters headed Waterloo, 18 June, 3 a.m., from his printed dispatches. Those to the Duc de Berri and the Governor of Antwerp are in French and are given here in English; the words to Sir Charles Stuart are his own.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Waterloo, 18 June 1815, 3 o'clock in the morning",
+        "lines": [
+          "To the Duc de Berri: it may be that the enemy will turn us by Hal, although the weather is terrible and the roads detestable",
+          "If that happens, I beg your Royal Highness to march on Antwerp",
+          "To the Governor of Antwerp: consider Antwerp as in a state of siege, and form the inundations at once",
+          "To Sir Charles Stuart: \"Pray keep the English quiet if you can. Let them all prepare to move, but neither be in a flurry or a fright\"",
+          "\"You will see in the letter to the Duc de Berri the real state of our case and the only risk we run.\"",
+          "\"The Prussians will be ready again in the morning for any thing.\""
+        ]
+      },
+      "sourceIds": [
+        "wellington_dispatches_june"
+      ]
+    },
+    {
+      "exhibitId": "doc_quatre_bras",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Quatre Bras, 17 June",
+      "caption": "The morning at Quatre Bras and the cavalry's retreat on 17 June, in the words of Siborne's history and of the Dictionary of National Biography on Lord Uxbridge.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Quatre Bras and the retreat, 17 June",
+        "lines": [
+          "About half past seven: Sir Alexander Gordon's patrol back at Quatre Bras; he reported to the Duke \"that the Prussians had retreated towards Wavre\"",
+          "The Duke, of the French: \"What if they should be also retiring? It is not at all impossible\"",
+          "Lord Uxbridge \"remained there till 1 P.M., and then retired in a leisurely way before the French advance\"",
+          "The retreat covered by the light cavalry, protected by the Household brigade and the horse artillery",
+          "\"slowly retired into the chosen position in front of Waterloo\"",
+          "The French advance never closing"
+        ]
+      },
+      "sourceIds": [
+        "dnb_paget",
+        "siborne_history_v1"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_night",
+      "title": "The storm on the bivouacs",
+      "basis": "OBSERVED",
+      "frames": [
+        {
+          "label": "The night of 17 June",
+          "systems": [
+            {
+              "systemId": "night_storm",
+              "kind": "STORM",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 50.683,
+                "lon": 4.412
+              },
+              "radiusKm": 9,
+              "label": "Thunderstorm, rain in torrents"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "siborne_history_v1"
+      ]
+    },
+    {
+      "weatherId": "wx_roads",
+      "title": "Weather terrible, roads detestable",
+      "basis": "OBSERVED",
+      "frames": [
+        {
+          "label": "Three o'clock this morning",
+          "systems": [
+            {
+              "systemId": "country_rain",
+              "kind": "RAIN",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 50.72,
+                "lon": 4.42
+              },
+              "radiusKm": 26,
+              "label": "Weather terrible"
+            },
+            {
+              "systemId": "bad_roads",
+              "kind": "MUD",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 50.72,
+                "lon": 4.42
+              },
+              "radiusKm": 22,
+              "label": "Roads detestable"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "wellington_dispatches_june"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Blücher promises Bülow's corps at daybreak, with more behind it. The right is watched from Hal, and Antwerp is warned. Do you stand on this ground, Your Grace?",
+    "choices": [
+      {
+        "choiceId": "stand",
+        "label": "Stand and fight in the position at Mont St. Jean.",
+        "rationale": "The Field Marshal promises Bülow's corps with the Second in support, and two more in readiness. The ground is taken up, and the troops at Hal guard against the only risk you see.",
+        "isHistorical": true,
+        "outcome": "This is what Wellington did. Clausewitz writes that Bülow's corps left its bivouac at seven and reached Saint-Lambert at noon, and that Blücher ordered it to attack at half past four; Zieten's corps reached Wellington's left wing only around six, and the last attack of the Guard came towards eight. The National Army Museum gives 22,000 Allied casualties and nearly 40,000 French. Ropes judges that by standing at Waterloo Wellington ran a very great risk of being beaten before Prussian help arrived.",
+        "sourceIds": [
+          "clausewitz_1815",
+          "nam_waterloo",
+          "ropes_campaign_1892"
+        ]
+      },
+      {
+        "choiceId": "fall_back",
+        "label": "Fall back toward Brussels.",
+        "rationale": "You told Blücher that without Prussian support you would be obliged to fall back to Brussels. What is promised is a corps that starts at daybreak, some twelve miles away.",
+        "isHistorical": false,
+        "outcome": "It cannot be known. Siborne describes the retreat Wellington would have made had he declined battle: the forces at Tubize and Hal falling back on Brussels and joining the rest of the army at Uccle, between the capital and the forest of Soignes. Jomini observes that Blücher, on the Wavre road, could then have joined him only in rear of that forest. Whether the forest would have covered a retreat was itself disputed: Shaw Kennedy reports Napoleon's opinion that a defeated Wellington must have been destroyed with it at his back, Clausewitz judges it less dangerous than the critics supposed, and Ropes declines to decide.",
+        "sourceIds": [
+          "clausewitz_1815",
+          "houssaye_1815",
+          "jomini_waterloo",
+          "kennedy_notes",
+          "muffling_passages",
+          "ropes_campaign",
+          "ropes_campaign_1892",
+          "siborne_history_v1"
+        ]
+      },
+      {
+        "choiceId": "call_in_hal",
+        "label": "Stand, and call in the troops from Hal.",
+        "rationale": "The troops at Hal and on the march to it will be absent if the enemy comes straight at this position. But you believe he may turn you by Hal, and you have written to Antwerp against it.",
+        "isHistorical": false,
+        "outcome": "Later critics thought he should have. Shaw Kennedy argues that Wellington certainly ought to have had Colville's force on the field. Chesney calls leaving 18,000 men at Hal and Tubize a strategical error, while allowing one possible excuse: troops at Hal could have covered a right wing cut off if the centre were forced. Clausewitz judges that the men left near Hal could certainly have taken part in the battle. Wellington's 1842 memorandum says he believed up to the last moment that the French would try to turn his position by a march on Hal. What those troops would have changed on the day cannot be known.",
+        "sourceIds": [
+          "chesney_lectures_b",
+          "clausewitz_1815",
+          "kennedy_notes",
+          "wellington_dispatches_june",
+          "wellington_memo_1842"
+        ]
+      }
+    ],
+    "historicalOutcome": "Wellington stood. His dispatch says Blücher had promised to support him with one or more corps if he were attacked. Clausewitz has Bülow ordered into the attack at half past four, Zieten reaching the Allied left around six, and the last attack of the Guard towards eight. Wellington's dispatch says Blücher undertook to follow the enemy throughout the night. Chesney writes that Napoleon was forced to abdicate on the 22nd.",
+    "sourceIds": [
+      "chesney_lectures",
+      "clausewitz_1815",
+      "ropes_campaign_1892",
+      "wellington_dispatch"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The enemy may turn us by Hal.",
+        "actual": "Chesney writes that no French detachment was made to turn Wellington's right. Ropes writes that some 18,000 men were kept at Hal and Tubize throughout the day of the battle. Wellington's 1842 memorandum says he believed up to the last moment that the French would try it.",
+        "sourceIds": [
+          "chesney_lectures",
+          "ropes_campaign",
+          "wellington_dispatches_june",
+          "wellington_memo_1842"
+        ]
+      },
+      {
+        "believed": "Bülow's corps marches at daybreak by Saint-Lambert. The Prussians will be ready again in the morning.",
+        "actual": "Clausewitz writes that Bülow's corps left its bivouac at seven, reached Saint-Lambert at noon and Frischermont only at three. He blames several defiles, a fire at Wavre, repeated concentrations and very poor roads. Blücher ordered it to attack at half past four, and Zieten's corps reached Wellington's left wing only around six.",
+        "sourceIds": [
+          "clausewitz_1815",
+          "ropes_campaign_1892",
+          "wellington_dispatches_june"
+        ]
+      },
+      {
+        "believed": "The Field Marshal promises Bülow's corps with the Second in support, and two more in readiness.",
+        "actual": "The promise was kept, though Gneisenau had his doubts of the English. Ropes writes that Gneisenau, who had ordered the retreat on Wavre on his own responsibility, had been gravely disappointed by the non-arrival of English support at Ligny and feared the Anglo-Dutch army might march off to Antwerp or Ostend.",
+        "sourceIds": [
+          "clausewitz_1815",
+          "ropes_campaign",
+          "ropes_campaign_1892"
+        ]
+      },
+      {
+        "believed": "The enemy who followed us from Quatre Bras is the one we must reckon with.",
+        "actual": "Not all of him. Grouchy had been sent after the Prussians with 33,000 men and 96 guns. Ropes gives Napoleon 71,947 men and 246 guns on the field, against Wellington's 67,661 men and 156 guns.",
+        "sourceIds": [
+          "chesney_lectures",
+          "ropes_campaign",
+          "siborne_history_v1"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 50.67,
+          "lon": 4.47
+        },
+        "zoom": 1.9,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 50.7336,
+          "lon": 4.2377,
+          "label": "Hal"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "en_turn",
+          "verdict": "GHOST",
+          "note": "Chesney writes that no French detachment was made toward Wellington's right, and that the story of one was not borne out.",
+          "sourceIds": [
+            "chesney_lectures"
+          ]
+        },
+        {
+          "featureId": "fr_hal",
+          "verdict": "AS_PLOTTED",
+          "note": "At Hal and Tubize, as ordered. Ropes puts the detachment at some 18,000 men, kept there throughout the day of the battle.",
+          "sourceIds": [
+            "ropes_campaign",
+            "siborne_history_v1"
+          ]
+        },
+        {
+          "featureId": "fr_prussians",
+          "verdict": "AS_PLOTTED",
+          "note": "At Wavre. Ropes writes that Blücher had collected about 90,000 men there by the evening of the 17th.",
+          "sourceIds": [
+            "ropes_campaign"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_french_line",
+          "kind": "UNIT",
+          "label": "French first line, La Belle Alliance",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 50.6684,
+            "lon": 4.4135
+          },
+          "overlays": [],
+          "sourceIds": [
+            "ropes_campaign"
+          ],
+          "note": "Reille's corps formed the first line west of the Charleroi road and d'Erlon's the right, its left resting on the road near La Belle Alliance. Lobau's corps and the Guard were in reserve."
+        },
+        {
+          "featureId": "gt_caillou",
+          "kind": "SITE",
+          "label": "Napoleon's headquarters, Le Caillou",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 50.6461,
+            "lon": 4.4207
+          },
+          "overlays": [],
+          "sourceIds": [
+            "chesney_lectures"
+          ],
+          "note": "Le Caillou, the farm on the Charleroi road where Napoleon's headquarters were established on the night of the 17th."
+        },
+        {
+          "featureId": "gt_grouchy",
+          "kind": "UNIT",
+          "label": "Grouchy, 33,000, at Gembloux",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 50.5597,
+            "lon": 4.6943
+          },
+          "overlays": [],
+          "sourceIds": [
+            "chesney_lectures",
+            "ropes_campaign",
+            "siborne_history_v1"
+          ],
+          "note": "Grouchy's wing, sent after the Prussians with 33,000 men and 96 guns, was at Gembloux on the night of the 17th."
+        },
+        {
+          "featureId": "gt_bulow",
+          "kind": "ROUTE",
+          "label": "Bülow's IV Corps: Dion-le-Mont, Wavre, Saint-Lambert",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "path": [
+            {
+              "lat": 50.6977,
+              "lon": 4.6597
+            },
+            {
+              "lat": 50.717,
+              "lon": 4.6104
+            },
+            {
+              "lat": 50.6837,
+              "lon": 4.4831
+            }
+          ],
+          "overlays": [],
+          "sourceIds": [
+            "clausewitz_1815",
+            "ropes_campaign",
+            "siborne_history_v1"
+          ],
+          "note": "Bülow's corps bivouacked at Dion-le-Mont, beyond Wavre, and was ordered to march at daybreak through Wavre toward Chapelle-Saint-Lambert. Clausewitz says it reached Saint-Lambert at noon."
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The eighteenth of June",
+    "otherwise": {
+      "text": "History records a different order. In the small hours of 18 June 1815 Wellington resolved to stand and fight in the position at Mont-Saint-Jean. He had told the Prussians he would accept battle there if even one corps came to his help, and Blücher's answer promised him Bülow's corps at daybreak, with more to follow.",
+      "sourceIds": [
+        "muffling_passages",
+        "ropes_campaign_1892",
+        "wellington_dispatches_june",
+        "wellington_dispatch"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "hougoumont",
+        "label": "Hougoumont garrison",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.670778,
+          "lon": 4.394438
+        },
+        "featureId": "site_hougoumont",
+        "sourceIds": [
+          "ropes_campaign",
+          "wellington_dispatch"
+        ]
+      },
+      {
+        "forceId": "maitland",
+        "label": "Maitland's Guards",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 2000,
+        "position": {
+          "lat": 50.677911,
+          "lon": 4.402373
+        },
+        "front": [
+          {
+            "lat": 50.676877,
+            "lon": 4.400387
+          },
+          {
+            "lat": 50.679172,
+            "lon": 4.404357
+          }
+        ],
+        "sourceIds": [
+          "houssaye_1815",
+          "nam_waterloo",
+          "kennedy_notes"
+        ]
+      },
+      {
+        "forceId": "alten",
+        "label": "Alten's division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.679992,
+          "lon": 4.408187
+        },
+        "front": [
+          {
+            "lat": 50.67963,
+            "lon": 4.405373
+          },
+          {
+            "lat": 50.680235,
+            "lon": 4.411146
+          }
+        ],
+        "featureId": "fr_line",
+        "sourceIds": [
+          "ropes_campaign",
+          "houssaye_1815",
+          "kennedy_notes",
+          "wellington_dispatch"
+        ]
+      },
+      {
+        "forceId": "adam",
+        "label": "Adam's brigade",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.679802,
+          "lon": 4.395514
+        },
+        "sourceIds": [
+          "houssaye_1815",
+          "nam_waterloo",
+          "kennedy_notes"
+        ]
+      },
+      {
+        "forceId": "picton",
+        "label": "Picton's division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.680887,
+          "lon": 4.41601
+        },
+        "front": [
+          {
+            "lat": 50.680564,
+            "lon": 4.412679
+          },
+          {
+            "lat": 50.681363,
+            "lon": 4.420486
+          }
+        ],
+        "sourceIds": [
+          "wellington_dispatch",
+          "kennedy_notes",
+          "ropes_campaign"
+        ]
+      },
+      {
+        "forceId": "heavies",
+        "label": "Household and Union brigades",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 50.683105,
+          "lon": 4.411833
+        },
+        "sourceIds": [
+          "ropes_campaign",
+          "kennedy_notes",
+          "nam_waterloo",
+          "wellington_dispatch"
+        ]
+      },
+      {
+        "forceId": "baring",
+        "label": "Baring's battalion",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 400,
+        "position": {
+          "lat": 50.678016,
+          "lon": 4.411623
+        },
+        "featureId": "site_lhs",
+        "sourceIds": [
+          "ropes_campaign",
+          "nam_waterloo",
+          "wellington_dispatch",
+          "houssaye_1815",
+          "kennedy_notes"
+        ]
+      },
+      {
+        "forceId": "bulow",
+        "label": "Bülow's corps",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 30000,
+        "featureId": "fr_prussians",
+        "sourceIds": [
+          "houssaye_1815",
+          "kennedy_notes",
+          "clausewitz_1815"
+        ]
+      },
+      {
+        "forceId": "zieten",
+        "label": "Zieten's corps",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "houssaye_1815",
+          "muffling_passages",
+          "kennedy_notes",
+          "clausewitz_1815"
+        ]
+      },
+      {
+        "forceId": "reille",
+        "label": "Reille's corps",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 12000,
+        "position": {
+          "lat": 50.665742,
+          "lon": 4.395289
+        },
+        "front": [
+          {
+            "lat": 50.665382,
+            "lon": 4.39075
+          },
+          {
+            "lat": 50.666551,
+            "lon": 4.401814
+          }
+        ],
+        "sourceIds": [
+          "ropes_campaign"
+        ]
+      },
+      {
+        "forceId": "battery",
+        "label": "The great battery",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "strength": 80,
+        "counted": "guns",
+        "position": {
+          "lat": 50.675506,
+          "lon": 4.419351
+        },
+        "front": [
+          {
+            "lat": 50.675461,
+            "lon": 4.414103
+          },
+          {
+            "lat": 50.676327,
+            "lon": 4.424458
+          }
+        ],
+        "sourceIds": [
+          "houssaye_1815",
+          "kennedy_notes",
+          "ropes_campaign"
+        ]
+      },
+      {
+        "forceId": "derlon",
+        "label": "D'Erlon's corps",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 16885,
+        "position": {
+          "lat": 50.671293,
+          "lon": 4.424091
+        },
+        "front": [
+          {
+            "lat": 50.669404,
+            "lon": 4.416574
+          },
+          {
+            "lat": 50.673181,
+            "lon": 4.431609
+          }
+        ],
+        "sourceIds": [
+          "ropes_campaign"
+        ]
+      },
+      {
+        "forceId": "milhaud",
+        "label": "Milhaud's cuirassiers",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "strength": 5000,
+        "position": {
+          "lat": 50.665447,
+          "lon": 4.41941
+        },
+        "sourceIds": [
+          "ropes_campaign",
+          "houssaye_1815",
+          "kennedy_notes",
+          "nam_waterloo"
+        ]
+      },
+      {
+        "forceId": "kellermann",
+        "label": "Kellermann and Guyot",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 50.665357,
+          "lon": 4.407496
+        },
+        "sourceIds": [
+          "ropes_campaign",
+          "houssaye_1815",
+          "kennedy_notes"
+        ]
+      },
+      {
+        "forceId": "lobau",
+        "label": "Lobau's corps",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 10000,
+        "position": {
+          "lat": 50.663289,
+          "lon": 4.41473
+        },
+        "sourceIds": [
+          "ropes_campaign",
+          "houssaye_1815",
+          "kennedy_notes"
+        ]
+      },
+      {
+        "forceId": "guard",
+        "label": "The Imperial Guard",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.657174,
+          "lon": 4.417141
+        },
+        "sourceIds": [
+          "ropes_campaign",
+          "houssaye_1815",
+          "kennedy_notes",
+          "nam_waterloo"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "A reconstruction. The Ohain road is drawn along today's lanes on the crest. Hougoumont's wood, garden and great orchard are laid out after Shaw Kennedy's plan and account, round the buildings and garden that stand today; La Haye Sainte's orchard, kitchen garden and the sand-pit are placed as Ropes, Houssaye, Shaw Kennedy and Siborne describe them. Sizes and outlines are approximate.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": 50.675126,
+              "lon": 4.396365
+            },
+            {
+              "lat": 50.676877,
+              "lon": 4.400387
+            },
+            {
+              "lat": 50.679172,
+              "lon": 4.404357
+            },
+            {
+              "lat": 50.67963,
+              "lon": 4.405373
+            },
+            {
+              "lat": 50.679767,
+              "lon": 4.407336
+            },
+            {
+              "lat": 50.680235,
+              "lon": 4.411146
+            },
+            {
+              "lat": 50.680407,
+              "lon": 4.411975
+            },
+            {
+              "lat": 50.680564,
+              "lon": 4.412679
+            },
+            {
+              "lat": 50.680797,
+              "lon": 4.41601
+            },
+            {
+              "lat": 50.681363,
+              "lon": 4.420486
+            }
+          ],
+          "label": "Ohain road",
+          "allegiance": "FRIENDLY"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": 50.670418,
+              "lon": 4.39231
+            },
+            {
+              "lat": 50.670418,
+              "lon": 4.396849
+            },
+            {
+              "lat": 50.6679,
+              "lon": 4.396849
+            },
+            {
+              "lat": 50.6679,
+              "lon": 4.39231
+            }
+          ],
+          "label": "Wood"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": 50.671405,
+              "lon": 4.394893
+            },
+            {
+              "lat": 50.671405,
+              "lon": 4.396879
+            },
+            {
+              "lat": 50.670685,
+              "lon": 4.396879
+            },
+            {
+              "lat": 50.670685,
+              "lon": 4.394893
+            }
+          ],
+          "label": "Walled garden",
+          "allegiance": "FRIENDLY"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": 50.671585,
+              "lon": 4.397021
+            },
+            {
+              "lat": 50.671585,
+              "lon": 4.399574
+            },
+            {
+              "lat": 50.670595,
+              "lon": 4.399574
+            },
+            {
+              "lat": 50.670595,
+              "lon": 4.397021
+            }
+          ],
+          "label": "Great orchard"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 50.671093,
+              "lon": 4.394438
+            }
+          ],
+          "label": "North gate"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": 50.677656,
+              "lon": 4.411056
+            },
+            {
+              "lat": 50.677656,
+              "lon": 4.411978
+            },
+            {
+              "lat": 50.676487,
+              "lon": 4.411978
+            },
+            {
+              "lat": 50.676487,
+              "lon": 4.411056
+            }
+          ],
+          "label": "Orchard"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": 50.678331,
+              "lon": 4.411127
+            },
+            {
+              "lat": 50.678331,
+              "lon": 4.411907
+            },
+            {
+              "lat": 50.678735,
+              "lon": 4.411907
+            },
+            {
+              "lat": 50.678735,
+              "lon": 4.411127
+            }
+          ],
+          "label": "Kitchen garden"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 50.678645,
+              "lon": 4.412616
+            }
+          ],
+          "label": "Sand-pit"
+        }
+      ],
+      "sourceIds": [
+        "kennedy_notes",
+        "houssaye_1815",
+        "ropes_campaign",
+        "siborne_history_v1"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "Hougoumont",
+        "when": "18 June, morning to about 13:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.670778,
+            "lon": 4.394438
+          },
+          "spanKm": 1.5
+        },
+        "shots": [
+          {
+            "text": "Wellington stood. On the morning of 18 June his army held the ridge south of Mont-Saint-Jean, 67,661 men and 156 guns, and across the valley Napoleon drew up 71,947 men and 246 guns.",
+            "caveat": "The strengths are Ropes's. He notes that Charras gives Napoleon 72,447 men and 240 guns.",
+            "frame": {
+              "center": {
+                "lat": 50.674562,
+                "lon": 4.412117
+              },
+              "spanKm": 4.6
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.680407,
+                  "lon": 4.411975
+                },
+                "text": "Wellington's line"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "text": "Napoleon's first line"
+              },
+              {
+                "kind": "HOLD",
+                "force": "alten"
+              },
+              {
+                "kind": "HOLD",
+                "force": "picton"
+              },
+              {
+                "kind": "HOLD",
+                "force": "maitland"
+              },
+              {
+                "kind": "HOLD",
+                "force": "derlon"
+              },
+              {
+                "kind": "HOLD",
+                "force": "reille"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Wellington's army",
+                "value": "67,661 men, 156 guns",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Napoleon's army",
+                "value": "71,947 men, 246 guns",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ropes_campaign"
+            ]
+          },
+          {
+            "text": "Twelve miles to the east, Bülow's corps left its bivouac at seven and marched for Saint-Lambert. A fire in Wavre, defiles and very poor roads held it back, and it reached Saint-Lambert only at noon.",
+            "caveat": "The hours and the causes of delay are Clausewitz's. The corps had bivouacked at Dion-le-Mont, east of Wavre, and Blücher's order sent it through Wavre towards Chapelle-Saint-Lambert.",
+            "frame": {
+              "center": {
+                "lat": 50.693896,
+                "lon": 4.511266
+              },
+              "spanKm": 13
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.692469,
+                  "lon": 4.500052
+                },
+                "from": {
+                  "lat": 50.717109,
+                  "lon": 4.611105
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.717109,
+                  "lon": 4.611105
+                },
+                "text": "Wavre"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.692469,
+                  "lon": 4.500052
+                },
+                "text": "Saint-Lambert, noon"
+              }
+            ],
+            "sourceIds": [
+              "clausewitz_1815",
+              "ropes_campaign",
+              "siborne_history_v1"
+            ]
+          },
+          {
+            "text": "At 11:35 the first French gun fired. Jérôme's division of Reille's corps came on against Hougoumont, the post in front of Wellington's right.",
+            "caveat": "The minute is Houssaye's, from the watches of English officers; Shaw Kennedy, who was on the field, says half past eleven.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "reille",
+                "target": "hougoumont",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "reille",
+                "to": {
+                  "lat": 50.66871,
+                  "lon": 4.394438
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "hougoumont"
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "ropes_campaign"
+            ]
+          },
+          {
+            "text": "The French fought through the wood and were stopped by the loopholed walls of the garden and the farm. A party forced the gate into the courtyard, and every man of it was shot down.",
+            "caveat": "Houssaye has a Lieutenant Legros break a panel of the door with an axe, and says not a man escaped. Shaw Kennedy has the Guards shut and barricade the gateway and the French force it, and says only that the intruders were shot down.",
+            "frame": {
+              "center": {
+                "lat": 50.670778,
+                "lon": 4.394438
+              },
+              "spanKm": 0.9
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "reille",
+                "to": {
+                  "lat": 50.670149,
+                  "lon": 4.39458
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "hougoumont",
+                "target": "reille",
+                "weapon": "MUSKETRY",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.671093,
+                  "lon": 4.394438
+                },
+                "text": "The gate forced",
+                "start": 0.5
+              },
+              {
+                "kind": "LOSS",
+                "force": "reille",
+                "severity": "LIGHT",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "reille",
+                "to": {
+                  "lat": 50.66871,
+                  "lon": 4.394438
+                },
+                "pace": "WITHDRAW",
+                "start": 0.75,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "nam_waterloo"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "D'Erlon's attack",
+        "when": "18 June, about 13:00 to 15:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.677529,
+            "lon": 4.417932
+          },
+          "spanKm": 2.3
+        },
+        "shots": [
+          {
+            "text": "By one o'clock eighty French guns stood in battery east of the Charleroi road. Before they opened, troops were seen far off on the heights of Saint-Lambert, and a captured Prussian hussar carried a letter from Bülow announcing his arrival there.",
+            "caveat": "Eighty guns is Houssaye's count; Shaw Kennedy says 74 and Ropes seventy-eight. The sighting and the hussar are as Chesney tells them. Napoleon answered by sending the light cavalry of Domon and Subervie to his right, with Lobau's corps to follow.",
+            "frame": {
+              "center": {
+                "lat": 50.683105,
+                "lon": 4.458784
+              },
+              "spanKm": 8
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "battery"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.692469,
+                  "lon": 4.500052
+                },
+                "text": "Troops seen"
+              },
+              {
+                "kind": "MOVE",
+                "force": "lobau",
+                "to": {
+                  "lat": 50.669674,
+                  "lon": 4.441113
+                },
+                "front": [
+                  {
+                    "lat": 50.672821,
+                    "lon": 4.441822
+                  },
+                  {
+                    "lat": 50.666526,
+                    "lon": 4.440403
+                  }
+                ],
+                "start": 0.4,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "The great battery",
+                "value": "80 guns (Houssaye); 74 (Shaw Kennedy)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "ropes_campaign",
+              "chesney_lectures"
+            ]
+          },
+          {
+            "text": "About half past one the great battery opened, and d'Erlon's corps came down into the valley in heavy columns. Napoleon was coming straight at the position, and the 18,000 men Wellington had left at Hal and Tubize were not on the field.",
+            "caveat": "Half past one is Houssaye's hour for the order and Chesney's for the onset. Ropes, after Charras, gives d'Erlon's four infantry divisions 16,885 men at the opening of the campaign. Chesney writes that no French detachment was made to turn Wellington's right.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "battery",
+                "target": "picton",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.677439,
+                  "lon": 4.418784
+                },
+                "front": [
+                  {
+                    "lat": 50.67717,
+                    "lon": 4.414386
+                  },
+                  {
+                    "lat": 50.678395,
+                    "lon": 4.422188
+                  }
+                ],
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "picton",
+                "severity": "LIGHT",
+                "start": 0.3,
+                "end": 0.8
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "staff_right",
+              "said": "If the enemy comes straight at this position instead, the troops at Hal will be absent",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "ropes_campaign",
+              "chesney_lectures",
+              "nam_waterloo"
+            ]
+          },
+          {
+            "text": "The French took the orchard and garden of La Haye Sainte, but Baring's Germans kept the buildings. East of the road the columns climbed to the hedge on the crest, and Bylandt's Netherlanders, posted in front of it, gave way.",
+            "caveat": "Shaw Kennedy's account. He says Bylandt's brigade retreated through the British line and took no further part.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.680302,
+                  "lon": 4.41601
+                },
+                "front": [
+                  {
+                    "lat": 50.680069,
+                    "lon": 4.413246
+                  },
+                  {
+                    "lat": 50.680868,
+                    "lon": 4.420486
+                  }
+                ],
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "FIRE",
+                "force": "baring",
+                "target": "derlon",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.680797,
+                  "lon": 4.41601
+                },
+                "text": "Bylandt's brigade gives way",
+                "start": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "baring"
+              }
+            ],
+            "sourceIds": [
+              "kennedy_notes",
+              "nam_waterloo",
+              "ropes_campaign"
+            ]
+          },
+          {
+            "text": "Picton's division met them at the hedge with fire and the bayonet. Picton fell leading it.",
+            "caveat": "Wellington's dispatch says Picton fell leading his division to a charge with bayonets, by which one of the most serious attacks on the position was repulsed.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "picton",
+                "target": "derlon",
+                "weapon": "MUSKETRY",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "picton",
+                  "derlon"
+                ],
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "FALL",
+                "name": "Lieutenant General Sir Thomas Picton",
+                "fate": "KILLED",
+                "force": "picton",
+                "start": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "derlon",
+                "severity": "LIGHT",
+                "start": 0.3,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wellington_dispatch",
+              "kennedy_notes"
+            ]
+          },
+          {
+            "text": "Then Uxbridge charged with the Household brigade on one side of the road and the Union brigade on the other. The heavy cavalry broke the columns and drove them back down the slope in disorder, taking two eagles and many prisoners.",
+            "caveat": "Two eagles is Ropes's count; Wellington's dispatch speaks of many prisoners and an eagle taken by Ponsonby's brigade. Ropes has the three left columns driven back, not Durutte's on the right.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "heavies",
+                "to": {
+                  "lat": 50.680572,
+                  "lon": 4.416861
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "heavies",
+                  "derlon"
+                ],
+                "start": 0.4,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "derlon",
+                "severity": "HEAVY",
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.671293,
+                  "lon": 4.424091
+                },
+                "start": 0.65,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ropes_campaign",
+              "kennedy_notes",
+              "nam_waterloo",
+              "wellington_dispatch"
+            ]
+          },
+          {
+            "text": "The horsemen rode on too far, across the valley and in among the guns of the great battery. French lancers and cuirassiers caught them there and cut them to pieces, and Sir William Ponsonby was killed.",
+            "caveat": "Shaw Kennedy says the brigade threw the great battery into the utmost disorder before Jacquinot's division and part of Milhaud's cuirassiers attacked it. The map shows the counter-charge as Milhaud's cuirassiers alone.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "heavies",
+                "to": {
+                  "lat": 50.675911,
+                  "lon": 4.4185
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "LOSS",
+                "force": "battery",
+                "severity": "LIGHT",
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.676046,
+                  "lon": 4.419067
+                },
+                "pace": "CHARGE",
+                "start": 0.2,
+                "end": 0.55
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "milhaud",
+                  "heavies"
+                ],
+                "start": 0.55,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "heavies",
+                "severity": "RUINOUS",
+                "start": 0.55,
+                "end": 0.9
+              },
+              {
+                "kind": "FALL",
+                "name": "Major General Sir William Ponsonby",
+                "fate": "KILLED",
+                "force": "heavies",
+                "start": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "heavies",
+                "to": {
+                  "lat": 50.683105,
+                  "lon": 4.411833
+                },
+                "pace": "WITHDRAW",
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "RALLY",
+                "force": "derlon",
+                "start": 0.9
+              }
+            ],
+            "sourceIds": [
+              "kennedy_notes",
+              "nam_waterloo",
+              "wellington_dispatch"
+            ]
+          },
+          {
+            "text": "At Hougoumont French howitzers set the château and the farm buildings on fire. The Guards went on holding the garden and the farm, and held them all day.",
+            "caveat": "Wellington's dispatch says the post was maintained throughout the day.",
+            "frame": {
+              "center": {
+                "lat": 50.670778,
+                "lon": 4.394438
+              },
+              "spanKm": 1
+            },
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "reille",
+                "to": {
+                  "lat": 50.670149,
+                  "lon": 4.39458
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "reille",
+                  "hougoumont"
+                ],
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "reille",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.665447,
+                  "lon": 4.41941
+                },
+                "start": 0,
+                "end": 0.6
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "staff_position",
+              "said": "Hougoumont is occupied in force",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "houssaye_1815",
+              "wellington_dispatch",
+              "ropes_campaign"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The cavalry and La Haye Sainte",
+        "when": "18 June, about 16:00 to 18:30",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.676307,
+            "lon": 4.406375
+          },
+          "spanKm": 1.9
+        },
+        "shots": [
+          {
+            "text": "About four o'clock the French cannonade grew violent in the extreme. Ney took movements behind the ridge for the start of a retreat, and sent Milhaud's cuirassiers and the light cavalry of the Guard up the slope, some 5,000 horsemen.",
+            "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "battery",
+                "target": "alten",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.674239,
+                  "lon": 4.407935
+                },
+                "via": [
+                  {
+                    "lat": 50.668325,
+                    "lon": 4.413453
+                  }
+                ],
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "adam",
+                "to": {
+                  "lat": 50.676655,
+                  "lon": 4.397216
+                },
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "alten",
+                "severity": "LIGHT",
+                "start": 0.2,
+                "end": 0.7
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "nam_waterloo"
+            ]
+          },
+          {
+            "text": "The infantry between the two roads formed squares, set like a chessboard. The gunners fired until the horsemen were on them, then ran into the squares.",
+            "caveat": "Houssaye counts twenty battalions in square between the Nivelles and Charleroi roads. Shaw Kennedy, whose division formed oblongs, says the gunners of two batteries sheltered in them.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "alten",
+                "target": "milhaud",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.679407,
+                  "lon": 4.408187
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "alten"
+              },
+              {
+                "kind": "HOLD",
+                "force": "maitland"
+              },
+              {
+                "kind": "FIRE",
+                "force": "alten",
+                "target": "milhaud",
+                "weapon": "MUSKETRY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "milhaud",
+                "severity": "LIGHT",
+                "start": 0.3,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "wellington_dispatch"
+            ]
+          },
+          {
+            "text": "The cuirassiers took the guns and had no means to carry them off or spike them. They rode round the squares and could not break them, and the Allied cavalry drove them back down the slope.",
+            "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "milhaud",
+                  "alten"
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "milhaud",
+                "severity": "HEAVY",
+                "start": 0.2,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "alten",
+                "severity": "LIGHT",
+                "start": 0.2,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.674239,
+                  "lon": 4.407935
+                },
+                "pace": "WITHDRAW",
+                "start": 0.65,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "wellington_dispatch"
+            ]
+          },
+          {
+            "text": "Kellermann's cuirassiers and the heavy cavalry of the Guard came up in support, and the charges began again with thousands more horsemen. They went on until about six o'clock, and the squares stood.",
+            "caveat": "Houssaye counts more than sixty squadrons, eight or nine thousand horsemen; Shaw Kennedy 77 squadrons and about 12,000 men. Houssaye says several squares were shaken and partly broken; Shaw Kennedy says not one was penetrated or overthrown. Houssaye has Napoleon say to Soult: \"This is a premature movement which may produce fatal results in the issue of this day.\"",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.67334,
+                  "lon": 4.40368
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.677596,
+                  "lon": 4.401735
+                },
+                "pace": "CHARGE",
+                "start": 0.3,
+                "end": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.679407,
+                  "lon": 4.408187
+                },
+                "pace": "CHARGE",
+                "start": 0.3,
+                "end": 0.55
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "kellermann",
+                  "maitland"
+                ],
+                "start": 0.55,
+                "end": 0.85
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "milhaud",
+                  "alten"
+                ],
+                "start": 0.55,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "kellermann",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "LOSS",
+                "force": "milhaud",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "LOSS",
+                "force": "maitland",
+                "severity": "LIGHT",
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.67334,
+                  "lon": 4.40368
+                },
+                "pace": "WITHDRAW",
+                "start": 0.86,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.674239,
+                  "lon": 4.407935
+                },
+                "pace": "WITHDRAW",
+                "start": 0.86,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "French cavalry in the charges",
+                "value": "8,000 to 9,000 (Houssaye); about 12,000 (Shaw Kennedy)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes"
+            ]
+          },
+          {
+            "text": "About six o'clock the French stormed La Haye Sainte. Baring's Germans had fired their last cartridges, and he came out with forty-two men.",
+            "caveat": "Shaw Kennedy gives Baring's battalion 400 men at the outset and says it was reinforced during the day; forty-two is Houssaye's figure for those who came out with Baring. The hour is the National Army Museum's and Shaw Kennedy's.",
+            "frame": {
+              "center": {
+                "lat": 50.678016,
+                "lon": 4.411623
+              },
+              "spanKm": 0.7
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.677342,
+                  "lon": 4.411623
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "baring",
+                "target": "derlon",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "derlon",
+                  "baring"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "baring",
+                "remaining": 42,
+                "start": 0.45,
+                "end": 0.8
+              },
+              {
+                "kind": "LEAVE",
+                "force": "baring",
+                "to": {
+                  "lat": 50.686131,
+                  "lon": 4.409776
+                },
+                "start": 0.82,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.678016,
+                  "lon": 4.411623
+                },
+                "text": "La Haye Sainte taken",
+                "start": 0.85
+              }
+            ],
+            "sourceIds": [
+              "nam_waterloo",
+              "wellington_dispatch",
+              "houssaye_1815",
+              "kennedy_notes",
+              "ropes_campaign"
+            ]
+          },
+          {
+            "text": "From the farm French guns and skirmishers fired into the centre at close range, and for a time the line stood open between two brigades. Wellington led the Brunswickers into the gap himself. In the middle of the action a cannon-shot struck De Lancey, who had taken up this ground for the army, and he died of it a week later.",
+            "caveat": "Shaw Kennedy carried word of the gap between Halkett's and Kempt's brigades to Wellington. The dispatch of 19 June reports De Lancey killed; the Dictionary of National Biography says he received his mortal wound that day and died a week later. The hour he was hit is not given.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.678016,
+                  "lon": 4.411623
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "derlon",
+                "target": "alten",
+                "weapon": "ARTILLERY",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "alten",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.680407,
+                  "lon": 4.411975
+                },
+                "text": "The centre open"
+              },
+              {
+                "kind": "HOLD",
+                "force": "alten"
+              },
+              {
+                "kind": "FALL",
+                "name": "Colonel Sir William De Lancey",
+                "fate": "MORTALLY_WOUNDED",
+                "at": {
+                  "lat": 50.680407,
+                  "lon": 4.411975
+                },
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "kennedy_notes",
+              "houssaye_1815",
+              "wellington_dispatch",
+              "dnb_de_lancey",
+              "ropes_campaign_1892"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Plancenoit",
+        "when": "18 June, 16:30 to about 19:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.669311,
+            "lon": 4.448449
+          },
+          "spanKm": 4.4
+        },
+        "shots": [
+          {
+            "text": "At half past four Bülow's leading brigades came out of the wood of Paris against Napoleon's right. Lobau's corps turned to face them, 10,000 men against what grew to 30,000. Müffling had declined to name the hour Bülow would reach the field, and it was five hours after the first gun.",
+            "caveat": "Half past four is Clausewitz's hour for Blücher's order and Shaw Kennedy's for the debouch. The odds are Houssaye's; Shaw Kennedy gives Blücher 29,000 men and 64 guns in presence by six o'clock.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.675516,
+                  "lon": 4.456109
+                },
+                "via": [
+                  {
+                    "lat": 50.686004,
+                    "lon": 4.484416
+                  },
+                  {
+                    "lat": 50.677764,
+                    "lon": 4.466747
+                  }
+                ],
+                "front": [
+                  {
+                    "lat": 50.679113,
+                    "lon": 4.456534
+                  },
+                  {
+                    "lat": 50.671919,
+                    "lon": 4.455683
+                  }
+                ],
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.677764,
+                  "lon": 4.466747
+                },
+                "text": "Wood of Paris"
+              },
+              {
+                "kind": "FIRE",
+                "force": "bulow",
+                "target": "lobau",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.669944,
+                  "lon": 4.442248
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "lobau"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prussians against the French right",
+                "value": "30,000 (Houssaye)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Lobau's corps",
+                "value": "10,000 (Houssaye)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_prussians",
+              "said": "But I will not tell you the hour at which General Bülow will reach the field.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "clausewitz_1815",
+              "kennedy_notes",
+              "houssaye_1815"
+            ]
+          },
+          {
+            "text": "Lobau fell back fighting and the Prussians took Plancenoit, behind the French right. Napoleon sent in the Young Guard, eight battalions, and they drove the Prussians out.",
+            "caveat": "The map shows Lobau's corps and the Young Guard in Plancenoit as one body.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "bulow",
+                  "lobau"
+                ],
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "LOSS",
+                "force": "lobau",
+                "severity": "LIGHT",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "lobau",
+                "to": {
+                  "lat": 50.660948,
+                  "lon": 4.429442
+                },
+                "pace": "WITHDRAW",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.660993,
+                  "lon": 4.430505
+                },
+                "start": 0.35,
+                "end": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.660768,
+                  "lon": 4.430009
+                },
+                "text": "The Young Guard",
+                "start": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "bulow",
+                  "lobau"
+                ],
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "bulow",
+                "severity": "LIGHT",
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "siborne_history_v2",
+              "siborne_history_v1"
+            ]
+          },
+          {
+            "text": "The Prussians took the village a second time. Two battalions of the Old Guard went in and cleared it.",
+            "caveat": "Houssaye puts the two battalions under Morand and Pelet and says they swept the village in twenty minutes; Shaw Kennedy and Siborne put them under Morand, with Pelet bringing another battalion afterwards. The map shows the French in Plancenoit as one body.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "bulow",
+                  "lobau"
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.660768,
+                  "lon": 4.430009
+                },
+                "text": "Old Guard, two battalions",
+                "start": 0.4
+              },
+              {
+                "kind": "LOSS",
+                "force": "bulow",
+                "severity": "LIGHT",
+                "start": 0.3,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "lobau",
+                "severity": "HEAVY",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.663016,
+                  "lon": 4.438803
+                },
+                "pace": "WITHDRAW",
+                "start": 0.55,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "siborne_history_v2",
+              "siborne_history_v1"
+            ]
+          },
+          {
+            "text": "Towards six Zieten's corps reached Ohain, and on a false report that the English were in retreat it turned away. Müffling rode after it. \"The battle is lost,\" he told Zieten, \"if the first corps does not go to the Duke's rescue,\" and Zieten came on to Wellington's left.",
+            "caveat": "This is Houssaye's account; Müffling's own memoir places him at Papelotte when Zieten's advanced guard appeared. Clausewitz has Zieten reach Wellington's left wing around six.",
+            "frame": {
+              "center": {
+                "lat": 50.686444,
+                "lon": 4.452576
+              },
+              "spanKm": 4.2
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "zieten",
+                "to": {
+                  "lat": 50.694502,
+                  "lon": 4.469593
+                },
+                "from": {
+                  "lat": 50.717109,
+                  "lon": 4.611105
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.694502,
+                  "lon": 4.469593
+                },
+                "text": "Ohain, towards six"
+              },
+              {
+                "kind": "MOVE",
+                "force": "zieten",
+                "to": {
+                  "lat": 50.680329,
+                  "lon": 4.436547
+                },
+                "via": [
+                  {
+                    "lat": 50.680541,
+                    "lon": 4.443868
+                  }
+                ],
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "muffling_passages",
+              "kennedy_notes",
+              "clausewitz_1815"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The Guard",
+        "when": "18 June, after 19:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 50.676337,
+            "lon": 4.403649
+          },
+          "spanKm": 1.5
+        },
+        "shots": [
+          {
+            "text": "Past seven, with two hours of daylight left, Napoleon brought forward the Imperial Guard. Ney led its battalions up the slope between Hougoumont and La Haye Sainte.",
+            "caveat": "Houssaye has five battalions of the Middle Guard make the attack; Shaw Kennedy says ten battalions attacked Maitland's and Adam's brigades. Houssaye puts it past seven, Shaw Kennedy about half past seven, Clausewitz towards eight.",
+            "frame": {
+              "center": {
+                "lat": 50.676307,
+                "lon": 4.406375
+              },
+              "spanKm": 2.6
+            },
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "guard",
+                "to": {
+                  "lat": 50.675048,
+                  "lon": 4.408361
+                },
+                "via": [
+                  {
+                    "lat": 50.668325,
+                    "lon": 4.413453
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "guard",
+                "to": {
+                  "lat": 50.677327,
+                  "lon": 4.402515
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "alten",
+                "target": "guard",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.665357,
+                  "lon": 4.407496
+                },
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "maitland"
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "kennedy_notes",
+              "nam_waterloo",
+              "clausewitz_1815"
+            ]
+          },
+          {
+            "text": "Maitland's Guards, 2,000 men, lay hidden in the corn behind the crest. They rose at twenty paces and fired, and the column in front of them stopped.",
+            "caveat": "The number and the distance are Houssaye's.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "maitland",
+                "target": "guard",
+                "weapon": "MUSKETRY",
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "guard",
+                "severity": "HEAVY",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "maitland"
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "nam_waterloo",
+              "kennedy_notes"
+            ]
+          },
+          {
+            "text": "Adam's brigade swung down on the flank of the Guard, the Fifty-second leading, and fired into it. The Guard gave way.",
+            "caveat": "Adam's brigade was the 52nd, 71st and 95th; Houssaye has Colborne lead the 52nd. The National Army Museum says the Guard halted, wavered and finally broke.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "adam",
+                "to": {
+                  "lat": 50.677012,
+                  "lon": 4.400883
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "adam",
+                "target": "guard",
+                "weapon": "MUSKETRY",
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "maitland",
+                  "guard"
+                ],
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "guard",
+                "severity": "HEAVY",
+                "start": 0.4,
+                "end": 0.9
+              },
+              {
+                "kind": "ROUT",
+                "force": "guard",
+                "to": {
+                  "lat": 50.669134,
+                  "lon": 4.413169
+                },
+                "start": 0.75,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "nam_waterloo",
+              "kennedy_notes"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The rout",
+        "when": "18 June, twilight to after 21:00",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": 50.671472,
+            "lon": 4.416999
+          },
+          "spanKm": 3.6
+        },
+        "shots": [
+          {
+            "text": "The French line saw the Guard fall back, and it gave way too. Wellington rode to the edge of the ridge and waved his hat, and his whole line went forward in the twilight, while Zieten's Prussians broke in at Papelotte.",
+            "caveat": "The hat and the twilight are Houssaye's. Wellington's dispatch says he advanced the whole line of infantry, supported by the cavalry and artillery, and that the attack succeeded in every point.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.670778,
+                  "lon": 4.394438
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "maitland",
+                "to": {
+                  "lat": 50.67298,
+                  "lon": 4.404247
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "alten",
+                "to": {
+                  "lat": 50.674149,
+                  "lon": 4.409779
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "picton",
+                "to": {
+                  "lat": 50.674966,
+                  "lon": 4.417223
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "adam",
+                "to": {
+                  "lat": 50.671318,
+                  "lon": 4.403232
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "zieten",
+                "to": {
+                  "lat": 50.67426,
+                  "lon": 4.433737
+                },
+                "pace": "CHARGE",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "reille",
+                "to": {
+                  "lat": 50.665357,
+                  "lon": 4.407496
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.657174,
+                  "lon": 4.417141
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "battery",
+                "to": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wellington_dispatch",
+              "houssaye_1815"
+            ]
+          },
+          {
+            "text": "Squares of the Old Guard covered the flight, falling back step by step along the Charleroi road. In Plancenoit, set on fire by the Prussian guns, the Prussians took the village house by house.",
+            "caveat": "Houssaye's account of the squares. Shaw Kennedy says the Prussians did not take Plancenoit until after the last attack on Wellington's line had failed; Houssaye says night was beginning to fall, at nearly nine.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.660768,
+                  "lon": 4.430009
+                }
+              },
+              {
+                "kind": "RALLY",
+                "force": "guard",
+                "start": 0
+              },
+              {
+                "kind": "HOLD",
+                "force": "guard",
+                "start": 0.1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.669134,
+                  "lon": 4.413169
+                },
+                "text": "Squares of the Old Guard"
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.660993,
+                  "lon": 4.430505
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "bulow",
+                  "lobau"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "lobau",
+                "severity": "RUINOUS",
+                "start": 0.4,
+                "end": 0.9
+              },
+              {
+                "kind": "ROUT",
+                "force": "lobau",
+                "to": {
+                  "lat": 50.646087,
+                  "lon": 4.420736
+                },
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "derlon",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "reille",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "milhaud",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "kellermann",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0.3,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "siborne_history_v2",
+              "kennedy_notes"
+            ]
+          },
+          {
+            "text": "About a quarter past nine Wellington and Blücher met in front of La Belle Alliance. Wellington's army halted, and the Prussians took up the pursuit and kept it up through the night. Uxbridge had come through the day unhurt until almost the last shot fired, which cost him a leg.",
+            "caveat": "The hour and the place are Houssaye's. Wellington's dispatch says only that he found himself on the same road with Blücher, who assured him he would follow the enemy throughout the night.",
+            "frame": {
+              "center": {
+                "lat": 50.668325,
+                "lon": 4.413453
+              },
+              "spanKm": 2.4
+            },
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": 50.660768,
+                  "lon": 4.430009
+                }
+              },
+              {
+                "kind": "LEAVE",
+                "force": "guard",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "LEAVE",
+                "force": "lobau",
+                "to": {
+                  "lat": 50.610873,
+                  "lon": 4.451073
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "alten",
+                "to": {
+                  "lat": 50.668954,
+                  "lon": 4.412176
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.667965,
+                  "lon": 4.415723
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "text": "Wellington and Blücher meet",
+                "start": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "bulow",
+                "to": {
+                  "lat": 50.646087,
+                  "lon": 4.420736
+                },
+                "start": 0.65,
+                "end": 1
+              },
+              {
+                "kind": "FALL",
+                "name": "Lieutenant General the Earl of Uxbridge",
+                "fate": "WOUNDED",
+                "force": "heavies",
+                "start": 0.2
+              }
+            ],
+            "sourceIds": [
+              "houssaye_1815",
+              "wellington_dispatch",
+              "siborne_history_v2",
+              "nam_waterloo",
+              "dnb_paget"
+            ]
+          },
+          {
+            "text": "Wellington judged that 150 French guns were left on the field. The Allies lost 22,000 men and Napoleon nearly 40,000, and on 22 June he abdicated.",
+            "caveat": "The guns are from Wellington's dispatch, which adds that Blücher reported taking 60 more of the Imperial Guard's at Genappe. The losses are the National Army Museum's figures; the date of the abdication is Chesney's.",
+            "frame": {
+              "center": {
+                "lat": 50.674562,
+                "lon": 4.412117
+              },
+              "spanKm": 5
+            },
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "battery",
+                "how": "CAPTURED",
+                "start": 0.1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.668325,
+                  "lon": 4.413453
+                },
+                "text": "About 150 guns left on the field"
+              }
+            ],
+            "tally": [
+              {
+                "label": "French guns left on the field",
+                "value": "about 150",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "French losses",
+                "value": "nearly 40,000",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Allied losses",
+                "value": "22,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "wellington_dispatch",
+              "nam_waterloo",
+              "chesney_lectures"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Napoleon's army was routed, and four days later he abdicated.",
+      "sourceIds": [
+        "wellington_dispatch",
+        "houssaye_1815",
+        "nam_waterloo",
+        "chesney_lectures"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions. No source used here records a conference at this hour: the officers' words are drawn from Wellington's own letters dated Waterloo, 3 a.m., his orders of 17 June, and Müffling's memoir. Sources disagree on when Blücher's promise reached Wellington: Siborne has it arriving on the evening of the 17th, while Ropes holds that it was sent from Wavre about midnight and could not have arrived before the small hours. De Lancey's birth year is uncertain (about 1781). The chart is drawn in the Second World War plotting-room style, with positions at the places the sources name; its roads, rivers and relief are modern open data: the present-day line of the Charleroi and Mons roads and of the rivers, with the Lion's Mound (raised in 1820-26) taken out. The period maps are two sheets of Capitaine's map of Belgium drawn after Ferraris's (about 1795), Wikimedia Commons scans from the Landesarchiv Baden-Württemberg (CC BY 4.0) fitted to the ground with a root-mean-square error of about 190 to 330 metres at their control points, and more in places. The prints are from the Rijksmuseum (CC0); views made after the battle are marked as after the fact and show the places only. Papers and sketches marked as reconstructions are drawn for this briefing from the cited sources and are not surviving documents.",
+  "sources": [
+    {
+      "sourceId": "wellington_dispatches_june",
+      "title": "Wellington's Dispatches, 15-18 June 1815 (from Gurwood, vol. 12)",
+      "url": "https://wtj.com/archives/wellington/1815_06e.htm",
+      "publisher": "The War Times Journal",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "muffling_passages",
+      "title": "Baron von Müffling, Passages from My Life (English translation, 1853), full text",
+      "url": "https://archive.org/stream/passagesfrommyli00muffiala/passagesfrommyli00muffiala_djvu.txt",
+      "publisher": "Internet Archive (Müffling, Passages from My Life)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ropes_campaign_1892",
+      "title": "John Codman Ropes, The Campaign of Waterloo: A Military History (1892), full text",
+      "url": "https://archive.org/stream/campaignofwaterl00roperich/campaignofwaterl00roperich_djvu.txt",
+      "publisher": "Internet Archive (Ropes, The Campaign of Waterloo)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "siborne_history_v1",
+      "title": "William Siborne, History of the War in France and Belgium in 1815, vol. 1, full text",
+      "url": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt",
+      "publisher": "Internet Archive (Siborne, History of the War in France and Belgium)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "dnb_paget",
+      "title": "\"Paget, Henry William\", Dictionary of National Biography, 1885-1900",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Paget,_Henry_William",
+      "publisher": "Wikisource (Dictionary of National Biography)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "dnb_de_lancey",
+      "title": "\"De Lancey, William Howe\", Dictionary of National Biography, 1885-1900",
+      "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/De_Lancey,_William_Howe",
+      "publisher": "Wikisource (Dictionary of National Biography)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "adb_muffling",
+      "title": "\"Müffling, Karl Freiherr von\", Allgemeine Deutsche Biographie",
+      "url": "https://de.wikisource.org/wiki/ADB:M%C3%BCffling,_Karl_Freiherr_von",
+      "publisher": "Wikisource (Allgemeine Deutsche Biographie)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ropes_campaign",
+      "title": "John Codman Ropes, The Campaign of Waterloo: A Military History (3rd ed.), Project Gutenberg text",
+      "url": "https://archive.org/download/thecampaignofwat56995gut/56995-0.txt",
+      "publisher": "Internet Archive (Ropes, The Campaign of Waterloo)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "chesney_lectures",
+      "title": "Charles C. Chesney, Waterloo Lectures: A Study of the Campaign of 1815, full text",
+      "url": "https://archive.org/stream/cu31924024320214/cu31924024320214_djvu.txt",
+      "publisher": "Internet Archive (Chesney, Waterloo Lectures)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "clausewitz_1815",
+      "title": "Carl von Clausewitz, The Campaign of 1815 (trans. Bassford, Moran and Pedlow), in On Waterloo",
+      "url": "https://clausewitzstudies.org/readings/1815/five.htm",
+      "publisher": "ClausewitzStudies.org",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "wellington_dispatch",
+      "title": "The Waterloo Dispatch: Wellington to Earl Bathurst, 19 June 1815, in On Waterloo",
+      "url": "https://clausewitzstudies.org/readings/1815/two.htm",
+      "publisher": "ClausewitzStudies.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nam_waterloo",
+      "title": "Battle of Waterloo",
+      "url": "https://nam.ac.uk/explore/battle-waterloo",
+      "publisher": "National Army Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "chesney_lectures_b",
+      "title": "Charles C. Chesney, Waterloo Lectures: A Study of the Campaign of 1815, second Cornell copy, full text",
+      "url": "https://archive.org/stream/cu31924024320180/cu31924024320180_djvu.txt",
+      "publisher": "Internet Archive (Chesney, Waterloo Lectures)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "kennedy_notes",
+      "title": "General Sir James Shaw Kennedy, Notes on the Battle of Waterloo (1865), full text",
+      "url": "https://archive.org/stream/cu31924024320065/cu31924024320065_djvu.txt",
+      "publisher": "Internet Archive (Shaw Kennedy, Notes on the Battle of Waterloo)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "jomini_waterloo",
+      "title": "Baron de Jomini, The Political and Military History of the Campaign of Waterloo (trans. Benet), full text",
+      "url": "https://archive.org/stream/politicalmilitar00jomiuoft/politicalmilitar00jomiuoft_djvu.txt",
+      "publisher": "Internet Archive (Jomini, Campaign of Waterloo)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "houssaye_1815",
+      "title": "Henry Houssaye, 1815: Waterloo (English translation, 1900), full text",
+      "url": "https://archive.org/stream/1815waterloo00housuoft/1815waterloo00housuoft_djvu.txt",
+      "publisher": "Internet Archive (Houssaye, 1815: Waterloo)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "wellington_memo_1842",
+      "title": "Wellington, Memorandum on the Battle of Waterloo (1842), in On Waterloo",
+      "url": "https://clausewitzstudies.org/readings/1815/six.htm",
+      "publisher": "ClausewitzStudies.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "delancey_week_intro",
+      "title": "Lady De Lancey, A Week at Waterloo in 1815 (ed. B. R. Ward, 1906), introduction, Project Gutenberg text",
+      "url": "https://archive.org/download/aweekatwaterlooi31517gut/31517-8.txt",
+      "publisher": "Internet Archive (De Lancey, A Week at Waterloo)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_capitaine_sheet36",
+      "title": "Capitaine, Carte chorographique de la Belgique en soixante-neuf feuilles (after Ferraris), sheet 36 (Nivelles): HStAS N 100 Nr. 386, catalogue record and scan",
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_chorographique_de_la_Belgique_en_Soixante_Neuf_Feuilles_dress%C3%A9e_d%27apr%C3%A8s_celle_de_Ferraris,_augment%C3%A9e_et_publi%C3%A9e_par_L._Capitaine_1er_ing%C3%A9nieur_-_LABW_-_Hauptstaatsarchiv_Stuttgart_N_100_Nr._386_-36.jpg",
+      "publisher": "Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart (Wikimedia Commons)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_capitaine_sheet37",
+      "title": "Capitaine, Carte chorographique de la Belgique en soixante-neuf feuilles (after Ferraris), sheet 37 (Perwez): HStAS N 100 Nr. 386, catalogue record and scan",
+      "url": "https://commons.wikimedia.org/wiki/File:Carte_chorographique_de_la_Belgique_en_Soixante_Neuf_Feuilles_dress%C3%A9e_d%27apr%C3%A8s_celle_de_Ferraris,_augment%C3%A9e_et_publi%C3%A9e_par_L._Capitaine_1er_ing%C3%A9nieur_-_LABW_-_Hauptstaatsarchiv_Stuttgart_N_100_Nr._386_-37.jpg",
+      "publisher": "Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart (Wikimedia Commons)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "rijks_wellington_hq",
+      "title": "Hoofdkwartier van Wellington (Zeven platen van Waterloo en omgeving), print, Rijksmuseum RP-P-OB-87.238: catalogue record and scan",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoofdkwartier_van_Wellington_Zeven_platen_van_Waterloo_en_omgeving_(serietitel),_RP-P-OB-87.238.jpg",
+      "publisher": "Rijksmuseum Amsterdam (Wikimedia Commons)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "rijks_waterloo_chapel",
+      "title": "Sint-Jozefskerk te Waterloo (Zeven platen van Waterloo en omgeving), print, Rijksmuseum RP-P-OB-87.236: catalogue record and scan",
+      "url": "https://commons.wikimedia.org/wiki/File:Sint-Jozefskerk_te_Waterloo_Zeven_platen_van_Waterloo_en_omgeving_(serietitel),_RP-P-OB-87.236.jpg",
+      "publisher": "Rijksmuseum Amsterdam (Wikimedia Commons)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_wellington_lawrence",
+      "title": "Sir Arthur Wellesley, 1st Duke of Wellington.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley,_1st_Duke_of_Wellington.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_uk_1801",
+      "title": "Flag of the United Kingdom (1-2).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "wikipedia_union_jack",
+      "title": "Union Jack (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Union_Jack",
+      "publisher": "Wikipedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_muffling_sebbers",
+      "title": "WP Karl von Muffling.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:WP_Karl_von_Muffling.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_delancey_sketch",
+      "title": "William Howe DeLancey.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:William_Howe_DeLancey.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_uxbridge_lawrence",
+      "title": "Lawrence, Field Marshal Sir Henry William Paget (National Trust): Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_(1769-1830)_-_Field_Marshal_Sir_Henry_William_Paget_(1768%E2%80%931854),_2nd_Earl_of_Uxbridge_and_1st_Marquess_of_Anglesey,_KG,_GCB_-_1175933_-_National_Trust.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "siborne_history_v2",
+      "title": "William Siborne, History of the War in France and Belgium in 1815, vol. 2, full text",
+      "url": "https://archive.org/stream/historyofwarinfr02sibouoft/historyofwarinfr02sibouoft_djvu.txt",
+      "publisher": "Internet Archive (Siborne, History of the War in France and Belgium)",
+      "kind": "ACADEMIC"
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "briefingId": "emu_war_recall_1932__australian",
+  "places": {
+    "campion": {
+      "lat": -31.0261112,
+      "lon": 118.5049693,
+      "label": "Campion",
+      "from": "c43"
+    },
+    "herd": {
+      "lat": -31.2032,
+      "lon": 118.5349,
+      "label": "Emus on the wheat",
+      "from": "the briefing's herd_emus plot (c05: the farms round Campion, Chandler and Walgoolan)"
+    },
+    "f_wheat": {
+      "lat": -31.2,
+      "lon": 118.5,
+      "label": "Campion to Walgoolan",
+      "from": "frame"
+    },
+    "f_wide": {
+      "lat": -31.1,
+      "lon": 118.62,
+      "label": "The wheat country and the inland",
+      "from": "frame"
+    },
+    "field": {
+      "lat": -31.085,
+      "lon": 118.52,
+      "label": "The party in the field",
+      "from": "no source says where the party was on 10 December: drawn"
+    },
+    "mob_campion": {
+      "lat": -31.05,
+      "lon": 118.54,
+      "label": "Farms round Campion",
+      "from": "c05, c43; drawn beside the locality"
+    },
+    "mob_chandler": {
+      "lat": -31.07,
+      "lon": 118.42,
+      "label": "Farms round Chandler",
+      "from": "c05, c45; drawn beside the locality"
+    },
+    "mob_walgoolan": {
+      "lat": -31.355,
+      "lon": 118.585,
+      "label": "Farms round Walgoolan",
+      "from": "c05, c44; drawn beside the locality"
+    },
+    "farmers_at": {
+      "lat": -31.034,
+      "lon": 118.512,
+      "label": "Farmers, Campion district",
+      "from": "c43; drawn beside the locality"
+    },
+    "inland": {
+      "lat": -30.72,
+      "lon": 119.0,
+      "label": "Towards the inland",
+      "from": "c05: the birds come from the inland; the direction is drawn"
+    }
+  },
+  "replay": {
+    "title": "The guns come home",
+    "otherwise": {
+      "text": "History records a different order. Pearce recalled Major Meredith's party on the tenth of December and ended the military operation. The number of rounds fired for every emu killed had the operation judged too inefficient to continue.",
+      "claims": [
+        "rp_d32",
+        "rp_d33",
+        "rp_over"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "herd",
+        "label": "Emus, put at 20,000",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "strength": 20000,
+        "counted": "birds",
+        "position": "@herd",
+        "featureId": "herd_emus",
+        "claims": [
+          "rp_d04",
+          "c05"
+        ]
+      },
+      {
+        "forceId": "party",
+        "label": "Meredith's party",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 3,
+        "position": "@field",
+        "claims": [
+          "c11",
+          "rp_d12"
+        ]
+      },
+      {
+        "forceId": "mob_c",
+        "label": "Emus round Campion",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "claims": [
+          "c05",
+          "c36"
+        ]
+      },
+      {
+        "forceId": "mob_ch",
+        "label": "Emus round Chandler",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "claims": [
+          "c05",
+          "c36"
+        ]
+      },
+      {
+        "forceId": "mob_w",
+        "label": "Emus round Walgoolan",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "claims": [
+          "c05",
+          "c36"
+        ]
+      },
+      {
+        "forceId": "farmers",
+        "label": "Farmers",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "claims": [
+          "rp_d37",
+          "rp_boost",
+          "c39"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The recall",
+        "when": "10 December 1932",
+        "light": "DAY",
+        "frame": {
+          "center": "@f_wheat",
+          "spanKm": 70
+        },
+        "shots": [
+          {
+            "text": "Meredith's party had been back in the field since the thirteenth of November, and by early December was killing about a hundred emus a week.",
+            "caveat": "Wikipedia and the Pickering Brook account give the rate at 2 December; TheCollector calls it a claim. The Harbour Trust dates Meredith's tally from 12 November, the day the return was approved. Where the party was shooting is not recorded: the spot is drawn.",
+            "claims": [
+              "rp_31"
+            ],
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "party",
+                "target": "herd",
+                "weapon": "MACHINE_GUNS",
+                "start": 0,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "herd",
+                "severity": "LIGHT"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Rate claimed by 2 December",
+                "value": "about 100 emus a week",
+                "allegiance": "ENEMY"
+              }
+            ]
+          },
+          {
+            "text": "On the tenth of December Pearce recalled it. Major Meredith, Sergeant McMurray and Gunner O'Halloran left the wheat country with their two Lewis guns, and the military operation was over.",
+            "caveat": "Wikipedia, the Pickering Brook account and TheCollector for the date. Where the party was that day and the way it went are not recorded: the spot is drawn.",
+            "claims": [
+              "rp_d32",
+              "c11",
+              "rp_d12",
+              "rp_over"
+            ],
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": "@campion",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": "@campion",
+                "text": "10 December: the party recalled"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "party",
+                "start": 0.6,
+                "end": 1
+              }
+            ]
+          },
+          {
+            "text": "Meredith's report claimed nine hundred and eighty-six emus killed with nine thousand eight hundred and sixty rounds: exactly ten rounds a bird.",
+            "caveat": "His own figures, as given by Wikipedia, the Pickering Brook account (\"very neatly\") and TheCollector.",
+            "claims": [
+              "rp_d32"
+            ],
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": "@herd",
+                "text": "986 claimed for 9,860 rounds"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Meredith's claim: emus killed",
+                "value": "986",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Rounds fired, by his report",
+                "value": "9,860",
+                "allegiance": "FRIENDLY"
+              }
+            ]
+          },
+          {
+            "text": "He added that twenty-five hundred wounded birds had died of their injuries. His men had no casualties, and he reported the greatest satisfaction with the Lewis guns.",
+            "caveat": "The 2,500 is his claim, in TheCollector and the Pickering Brook account; the Pickering Brook account alone gives the report's remarks on casualties and the guns.",
+            "claims": [
+              "rp_d32",
+              "c28"
+            ],
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "herd"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Meredith's claim: dead of wounds",
+                "value": "2,500 more",
+                "allegiance": "ENEMY"
+              }
+            ]
+          },
+          {
+            "text": "The figures are disputed, and likely inflated. Even on his own count, fewer than a thousand of some twenty thousand birds were dead.",
+            "caveat": "Greg Beyer in TheCollector calls the figure highly disputed and likely to be very inflated; the Harbour Trust says its accuracy was disputed. The twenty thousand is the number reported before the guns came.",
+            "claims": [
+              "rp_d33",
+              "rp_d32",
+              "rp_d04"
+            ],
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "herd"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Emus, as reported in October",
+                "value": "about 20,000",
+                "allegiance": "ENEMY"
+              }
+            ]
+          },
+          {
+            "text": "The ornithologist Dominic Serventy summed it up. The emus had split into innumerable small units that made the military equipment uneconomic, and \"a crestfallen field force therefore withdrew from the combat area after about a month.\"",
+            "caveat": "Serventy as quoted in Wikipedia and TheCollector; the Harbour Trust says the birds scattered at the first sign of danger, so that no more than one or two could be targeted at a time. The three mobs drawn stand for the farms the birds were reported on; their number and places are a drawing.",
+            "claims": [
+              "c34",
+              "rp_month",
+              "c35",
+              "c05"
+            ],
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "mob_c",
+                "from": "@herd",
+                "to": "@mob_campion"
+              },
+              {
+                "kind": "ENTER",
+                "force": "mob_ch",
+                "from": "@herd",
+                "to": "@mob_chandler"
+              },
+              {
+                "kind": "ENTER",
+                "force": "mob_w",
+                "from": "@herd",
+                "to": "@mob_walgoolan"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_enemy",
+              "said": "The emu does not stand to be shot.",
+              "verdict": "BORNE_OUT"
+            }
+          }
+        ]
+      },
+      {
+        "title": "After the soldiers",
+        "when": "1933 and 1934",
+        "light": "DAY",
+        "frame": {
+          "center": "@f_wheat",
+          "spanKm": 70
+        },
+        "shots": [
+          {
+            "text": "The emus went on destroying the crops.",
+            "caveat": "Beyer in TheCollector: \"Despite the claimed success of the cull, the emus continued to destroy crops.\"",
+            "claims": [
+              "c36",
+              "c05"
+            ],
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": "@mob_walgoolan",
+                "text": "Crops still being destroyed"
+              },
+              {
+                "kind": "HOLD",
+                "force": "mob_c"
+              },
+              {
+                "kind": "HOLD",
+                "force": "mob_ch"
+              },
+              {
+                "kind": "HOLD",
+                "force": "mob_w"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_farms",
+              "said": "When your guns were withdrawn in November, the emus went on attacking the crops.",
+              "verdict": "BORNE_OUT"
+            }
+          },
+          {
+            "text": "In 1934 the farmers asked for soldiers again, and the government turned them down.",
+            "caveat": "All three accounts used here agree on 1934.",
+            "claims": [
+              "rp_d37"
+            ],
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "farmers",
+                "to": "@farmers_at"
+              },
+              {
+                "kind": "NOTE",
+                "at": "@campion",
+                "text": "1934: soldiers asked for, and refused"
+              }
+            ]
+          },
+          {
+            "text": "What they got was the bounty, with more money behind it, and ammunition to do the shooting themselves.",
+            "caveat": "The Pickering Brook account says the existing bounty was financially boosted; Bec Crew in Scientific American says the government decided to provide the ammunition the locals needed. Wikipedia dates the bounty system to 1923. The farmers are drawn at Campion; no source says where the shooting was done.",
+            "claims": [
+              "rp_d38",
+              "rp_boost",
+              "c39"
+            ],
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "farmers",
+                "target": "mob_c",
+                "weapon": "RIFLES"
+              }
+            ]
+          },
+          {
+            "text": "In six months of 1934, fifty-seven thousand and thirty-four bounties were claimed.",
+            "caveat": "Wikipedia and the Pickering Brook account. No source used here says over what country the bounties were claimed; it was far more than the birds reported round Campion in 1932, so no count is taken off the mobs drawn.",
+            "claims": [
+              "rp_d38"
+            ],
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "farmers",
+                "target": "mob_c",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "mob_c",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "mob_ch",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "mob_w",
+                "severity": "HEAVY"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Bounties claimed, six months of 1934",
+                "value": "57,034",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_state",
+              "said": "If the soldiers go, the bounty remains.",
+              "verdict": "BORNE_OUT"
+            }
+          }
+        ]
+      },
+      {
+        "title": "Bounties and fences",
+        "when": "1934 to 1948",
+        "light": "DAY",
+        "frame": {
+          "center": "@f_wide",
+          "spanKm": 120
+        },
+        "shots": [
+          {
+            "text": "The farmers asked for soldiers twice more in the years that followed, and were refused each time.",
+            "caveat": "Wikipedia and TheCollector give the requests as 1934, 1943 and 1948; the Pickering Brook account gives 1934, 1938 and 1943.",
+            "claims": [
+              "rp_d37"
+            ],
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": "@campion",
+                "text": "Soldiers asked for again, and refused"
+              },
+              {
+                "kind": "HOLD",
+                "force": "farmers"
+              }
+            ]
+          },
+          {
+            "text": "Barrier fences went up to keep the emus out of the farming country. The bounty and the fences did what the Lewis guns had not.",
+            "caveat": "Australian Geographic says the bounty proved most effective; the Harbour Trust says the only truly effective defence proved to be the expansion of fencing, and TheCollector that the problem was slowly solved with barrier fencing. Western Australia's agriculture department says the State Barrier Fence came to play a major role against emu migrations. No fence line is drawn: no source used here gives one near Campion. The birds' way out is a drawing.",
+            "claims": [
+              "rp_fence",
+              "rp_d40",
+              "rp_d67",
+              "rp_d68"
+            ],
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "mob_c",
+                "to": "@inland"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "mob_ch",
+                "to": "@inland"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "mob_w",
+                "to": "@inland"
+              },
+              {
+                "kind": "HOLD",
+                "force": "farmers"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Meredith's party was recalled on 10 December 1932 and the military operation ended; later requests for soldiers were refused, and the bounty and the fences took over.",
+      "claims": [
+        "rp_d32",
+        "rp_over",
+        "rp_d37",
+        "rp_d38",
+        "rp_d40"
+      ]
+    }
+  }
+}

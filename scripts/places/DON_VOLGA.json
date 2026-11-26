@@ -1,0 +1,312 @@
+{
+  "comment": "The Don bend to the Volga, 1942. OpenStreetMap's cities and towns under their Latin-script names, villages only where a briefing names them; beyond the gazetteer, Natural Earth's places one frame out (not three: the names further off were not checked against 1942). Names as English accounts of 1942 have them: stanitsas that became towns later under their stanitsa names, Ukrainian towns of the Donbas edge under their Soviet names, and the small mining settlements of that edge left off because their 1942 names are not sourced. Each rename and drop carries its source. dropPattern: OpenStreetMap peaks named \"Балка …\" are gullies, not heights.",
+  "theaterId": "DON_VOLGA",
+  "year": 1942,
+  "policy": "SETTLED",
+  "areas": [
+    "DON_VOLGA"
+  ],
+  "settlements": [
+    "city",
+    "town"
+  ],
+  "latin": true,
+  "far": {
+    "pad": 1,
+    "minPop": 20000
+  },
+  "notPlaces": [
+    "Sarpa",
+    "Krylov",
+    "Aksay"
+  ],
+  "dropPattern": "^Балка ",
+  "add": [
+    {
+      "name": "Gundorovka",
+      "lat": 48.338286,
+      "lon": 39.950949,
+      "kind": "TOWN",
+      "source": "OpenStreetMap node/1224164975 (Донецк; alt names Гундоровка, Гундоровская) via gaz DON_VOLGA; https://en.wikipedia.org/wiki/Donetsk,_Russia (known as Gundorovka until 1955)",
+      "minZoom": 1.5
+    },
+    {
+      "name": "Verkhne-Kumsky",
+      "lat": 48.09,
+      "lon": 43.4386,
+      "kind": "VILLAGE",
+      "source": "research/winter_storm_1942__german/gazetteer.md: OpenStreetMap node/913612817 (Верхнекумский), gaz DON_VOLGA"
+    },
+    {
+      "name": "Starobelsk",
+      "lat": 49.2822,
+      "lon": 38.8974,
+      "kind": "TOWN",
+      "source": "research/stalingrad_airlift_1942__german/gazetteer.md: OpenStreetMap relation/12636384 (Starobilsk)",
+      "minZoom": 1
+    },
+    {
+      "name": "Pitomnik",
+      "lat": 48.734157,
+      "lon": 44.2085,
+      "kind": "VILLAGE",
+      "minZoom": 2,
+      "source": "OpenStreetMap node/2981308272 (урочище Питомник, the former settlement; the airfield lay beside it), as the STALINGRAD basemap's hand-set place"
+    }
+  ],
+  "rename": {
+    "Aksay": {
+      "name": "Aksayskaya",
+      "source": "https://en.wikipedia.org/wiki/Aksay,_Rostov_Oblast (stanitsa Aksayskaya until 1957)"
+    },
+    "Apsheronsk": {
+      "name": "Apsheronskaya",
+      "source": "https://en.wikipedia.org/wiki/Apsheronsk"
+    },
+    "Atyrau": {
+      "name": "Guryev",
+      "source": "https://en.wikipedia.org/wiki/Atyrau"
+    },
+    "Bagayevsky": {
+      "name": "Bagayevskaya",
+      "source": "https://en.wikipedia.org/wiki/Bagayevskaya (a stanitsa)"
+    },
+    "Barysaw": {
+      "name": "Borisov",
+      "source": "https://en.wikipedia.org/wiki/Barysaw"
+    },
+    "Berdyansk": {
+      "name": "Osipenko",
+      "source": "https://en.wikipedia.org/wiki/Berdiansk"
+    },
+    "Blagodarnyy": {
+      "name": "Blagodarnoye",
+      "source": "https://en.wikipedia.org/wiki/Blagodarny,_Stavropol_Krai"
+    },
+    "Chaltyr'": {
+      "name": "Chaltyr",
+      "source": "https://en.wikipedia.org/wiki/Chaltyr"
+    },
+    "Dnipro": {
+      "name": "Dnepropetrovsk",
+      "source": "https://en.wikipedia.org/wiki/Dnipro"
+    },
+    "Donetsk": {
+      "name": "Stalino",
+      "source": "https://en.wikipedia.org/wiki/Donetsk"
+    },
+    "Dovzhansk": {
+      "name": "Sverdlovsk",
+      "source": "https://en.wikipedia.org/wiki/Dovzhansk (Sverdlovsk from 1938 to 2016)"
+    },
+    "Gorodische": {
+      "name": "Gorodishche",
+      "source": "https://en.wikipedia.org/wiki/Gorodishche,_Volgograd_Oblast (as the STALINGRAD basemap prints it)"
+    },
+    "Horlivka": {
+      "name": "Gorlovka",
+      "source": "https://en.wikipedia.org/wiki/Horlivka"
+    },
+    "Ilovlya": {
+      "name": "Ilovlinskaya",
+      "source": "https://ru.wikipedia.org/wiki/Иловля_(Волгоградская_область) (до 1961 — Иловлинская)"
+    },
+    "Kharkiv": {
+      "name": "Kharkov",
+      "source": "https://en.wikipedia.org/wiki/Kharkiv"
+    },
+    "Konstantinovsk": {
+      "name": "Konstantinovskaya",
+      "source": "https://ru.wikipedia.org/wiki/Константиновск (станица Константиновская; город с 1967); research/blau_split_1942__german/gazetteer.md"
+    },
+    "Koszalin": {
+      "name": "Köslin",
+      "source": "https://en.wikipedia.org/wiki/Koszalin"
+    },
+    "Kremenchuk": {
+      "name": "Kremenchug",
+      "source": "https://en.wikipedia.org/wiki/Kremenchuk"
+    },
+    "Kryvyy Rih": {
+      "name": "Krivoy Rog",
+      "source": "https://en.wikipedia.org/wiki/Kryvyi_Rih"
+    },
+    "Labinsk": {
+      "name": "Labinskaya",
+      "source": "https://en.wikipedia.org/wiki/Labinsk"
+    },
+    "Liberec": {
+      "name": "Reichenberg",
+      "source": "https://en.wikipedia.org/wiki/Liberec"
+    },
+    "Luhansk": {
+      "name": "Voroshilovgrad",
+      "source": "https://en.wikipedia.org/wiki/Luhansk"
+    },
+    "Lysychansk": {
+      "name": "Lisichansk",
+      "source": "https://en.wikipedia.org/wiki/Lysychansk"
+    },
+    "Mahilyow": {
+      "name": "Mogilev",
+      "source": "https://en.wikipedia.org/wiki/Mogilev"
+    },
+    "Makiyivka": {
+      "name": "Makeyevka",
+      "source": "https://en.wikipedia.org/wiki/Makiivka"
+    },
+    "Markivka": {
+      "name": "Markovka",
+      "source": "https://en.wikipedia.org/wiki/Markivka (Russian: Markovka)"
+    },
+    "Maykop": {
+      "name": "Maikop",
+      "source": "https://en.wikipedia.org/wiki/Maykop"
+    },
+    "O'lkhovka": {
+      "name": "Olkhovka",
+      "source": "https://en.wikipedia.org/wiki/Olkhovka,_Volgograd_Oblast"
+    },
+    "Oktyabrsky": {
+      "name": "Kruglyakov",
+      "source": "https://ru.wikipedia.org/wiki/Октябрьский_(Октябрьский_район,_Волгоградская_область) (до 1957 — Кругляков, станция Жутово)"
+    },
+    "Oral": {
+      "name": "Uralsk",
+      "source": "https://en.wikipedia.org/wiki/Oral,_Kazakhstan"
+    },
+    "Polatsk": {
+      "name": "Polotsk",
+      "source": "https://en.wikipedia.org/wiki/Polotsk"
+    },
+    "Semikarakorsk": {
+      "name": "Semikarakorskaya",
+      "source": "https://en.wikipedia.org/wiki/Semikarakorsk (the stanitsa of Semikarakorskaya; town status 1972)"
+    },
+    "Sorokyne": {
+      "name": "Krasnodon",
+      "source": "https://en.wikipedia.org/wiki/Sorokyne (Krasnodon from 1938 to 2016)"
+    },
+    "Starsy Oskol": {
+      "name": "Stary Oskol",
+      "source": "https://en.wikipedia.org/wiki/Stary_Oskol"
+    },
+    "Stavropol": {
+      "name": "Voroshilovsk",
+      "source": "https://en.wikipedia.org/wiki/Stavropol"
+    },
+    "Svetlyy Yar": {
+      "name": "Svetly Yar",
+      "source": "https://en.wikipedia.org/wiki/Svetly_Yar ; research/uranus_1942__soviet/gazetteer.md"
+    },
+    "Szczecin": {
+      "name": "Stettin",
+      "source": "https://en.wikipedia.org/wiki/Szczecin"
+    },
+    "Timashevsk": {
+      "name": "Timashevskaya",
+      "source": "https://ru.wikipedia.org/wiki/Тимашёвск"
+    },
+    "Usti Nad Labem": {
+      "name": "Aussig",
+      "source": "https://en.wikipedia.org/wiki/%C3%9Ast%C3%AD_nad_Labem"
+    },
+    "Zaporizhzhya": {
+      "name": "Zaporozhye",
+      "source": "https://en.wikipedia.org/wiki/Zaporizhzhia"
+    },
+    "Zelenokumsk": {
+      "name": "Vorontsovo-Aleksandrovskoye",
+      "source": "https://ru.wikipedia.org/wiki/Зеленокумск"
+    },
+    "Zielona Góra": {
+      "name": "Grünberg",
+      "source": "https://en.wikipedia.org/wiki/Zielona_G%C3%B3ra"
+    }
+  },
+  "drop": [
+    {
+      "name": "Zheleznogorsk",
+      "why": "Not there in 1942: founded 1957 (https://en.wikipedia.org/wiki/Zheleznogorsk,_Kursk_Oblast)"
+    },
+    {
+      "name": "Донецк",
+      "why": "Donetsk in Rostov Oblast was Gundorovka until 1955 (https://en.wikipedia.org/wiki/Donetsk,_Russia); added under that name, since a rename of \"Donetsk\" would also catch Natural Earth's Donetsk (Stalino)"
+    },
+    {
+      "name": "Усть-Донецкий",
+      "why": "Not there in 1942: the khutor Khresttsy until the river-port settlement of 1958-61 (https://ru.wikipedia.org/wiki/Усть-Донецкий)"
+    },
+    {
+      "name": "Суходільськ",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Новосвітлівка",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Павлівка",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Великий Лог",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Шахтарське",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Сімейчине",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Новоолександрівка",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Сєверний",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Ізварине",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Вознесенівка",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Талове",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Урало-Кавказ",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Сєверо-Гундорівський",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Мирне",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Гірне",
+      "why": "A small settlement of the Krasnodon-Sverdlovsk coalfield printed under its present Ukrainian name; its 1942 name and standing were not sourced, so it is left off"
+    },
+    {
+      "name": "Гора Шихан",
+      "why": "OpenStreetMap node/12323651386: its only Latin-script name is \"pereval\" (Russian for a pass), a tagging slip, not a name to print"
+    },
+    {
+      "name": "Александровский грбен",
+      "why": "OpenStreetMap node/12323651387: its only Latin-script name is \"pereval\" (Russian for a pass), a tagging slip, not a name to print"
+    }
+  ],
+  "omitKinds": [
+    "PEAK"
+  ]
+}

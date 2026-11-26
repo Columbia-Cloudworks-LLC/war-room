@@ -1,0 +1,4283 @@
+{
+  "briefingId": "rorkes_drift_1879__zulu",
+  "battleId": "rorkes_drift_1879",
+  "factionName": "Zulu reserve at the Mzinyathi (Prince Dabulamanzi kaMpande)",
+  "commanderTitle": "Zulu prince with the army's reserve, half-brother of King Cetshwayo",
+  "commander": {
+    "rank": "Prince",
+    "name": "Dabulamanzi kaMpande",
+    "sourceIds": [
+      "archive_narrative_field_operations",
+      "commons_dabulamanzi_kampande_with_warriors",
+      "sahistory_historical_dictionary_zulu"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/rorkes_drift_1879/portraits/dabulamanzi.jpg",
+        "width": 960,
+        "height": 1152,
+        "credit": "Photographer unknown (crop of a group photograph with warriors). Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Dabulamanzi_KaMpande_cropped.jpg"
+      },
+      "dated": "before 1886",
+      "crop": {
+        "x": 0.104,
+        "y": 0.035,
+        "w": 0.729,
+        "h": 0.7595
+      },
+      "sourceIds": [
+        "commons_dabulamanzi_kampande_with_warriors",
+        "commons_filedabulamanzi_kampande_cropped"
+      ],
+      "identification": "Identified only by the Wikimedia Commons description of a group photograph of him with warriors, whose source is an image on a weblog; no archive record of it was found. The catalogue dates it only 'before 1886', so it may be later than January 1879. The file is an enlarged crop of the group photograph, so it is grainy."
+    }
+  },
+  "flag": {
+    "name": "Modern flag for the Zulu people (an unofficial Wikimedia Commons design; no flag of the Zulu kingdom of 1879 was found)",
+    "image": {
+      "file": "exhibits/rorkes_drift_1879/portraits/flag-zulu-modern.png",
+      "width": 500,
+      "height": 333,
+      "credit": "Alegri4B, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zulu.png"
+    },
+    "sourceIds": [
+      "commons_flag_of_zulu"
+    ]
+  },
+  "setting": {
+    "location": "The Zulu bank of the Mzinyathi (Buffalo) river, between Sothondose's drift and the mouth of the Batshe",
+    "localTime": "Afternoon, after the camp at Isandlwana has been carried",
+    "dateLabel": "22 January 1879"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "ZULULAND_BORDER",
+  "accentPool": [
+    "en-ZA"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "inKosi",
+      "name": "Mavumengwana kaNdlela",
+      "post": "Joint commander of the army; principal induna of the uThulwana. Recorded with the reserve as it moved round Isandlwana, not at the river",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-ZA",
+        "age": 49
+      },
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "sahistory_historical_dictionary_zulu"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/rorkes_drift_1879/portraits/mavumengwana.jpg",
+          "width": 896,
+          "height": 1200,
+          "credit": "AI-generated image",
+          "license": "Generated for this project"
+        },
+        "generated": {
+          "model": "Gemini (Google)",
+          "basis": "A Zulu man of about 49 (born about 1830), principal inDuna of the uThulwana and joint commander of the army (Laband). He wears the head-ring of a married man, and chiefs often carried a staff (Knight). No likeness of him was found. The face, build, beard and bead necklace are not from any source. The picture imitates a photograph of the period: it is not one."
+        },
+        "dated": "2026 (AI-generated)",
+        "crop": {
+          "x": 0.1897,
+          "y": 0.125,
+          "w": 0.625,
+          "h": 0.5833
+        },
+        "sourceIds": [
+          "sahistory_historical_dictionary_zulu",
+          "sahistory_zulus_i_knight"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "inDuna",
+      "name": "Vumandaba kaNtati",
+      "post": "The king's attendant (inceku); senior induna of the uMcijo; the induna heard at the river, by Bishop Colenso's inference",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-ZA",
+        "age": 61
+      },
+      "sourceIds": [
+        "archive_cetshwayos_dutchman_cornelius",
+        "sahistory_historical_dictionary_zulu"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/rorkes_drift_1879/portraits/vumandaba.jpg",
+          "width": 1408,
+          "height": 768,
+          "credit": "AI-generated image",
+          "license": "Generated for this project"
+        },
+        "generated": {
+          "model": "Gemini (Google)",
+          "basis": "A Zulu man of about 61 (born about 1818), personal attendant of the king and senior inDuna of the uMcijo (Laband), whom Mitford's book of 1883 describes as a tall, thin old man with grizzled hair and beard and a rugged countenance. He wears the head-ring of a married man (Knight). No likeness of him was found. The features in detail, the necklaces and the pendant are not from any source. The picture imitates a photograph of the period: it is not one."
+        },
+        "dated": "2026 (AI-generated)",
+        "crop": {
+          "x": 0.3267,
+          "y": 0.1042,
+          "w": 0.3409,
+          "h": 0.7812
+        },
+        "sourceIds": [
+          "sahistory_historical_dictionary_zulu",
+          "archive_through_zulu_country",
+          "sahistory_zulus_i_knight"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_river",
+  "nodes": {
+    "ops_river": {
+      "nodeId": "ops_river",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The reserve has reached the river without fighting",
+      "summaryText": "The camp is carried. The Undi and the uDloko, held back in a circle and led round the north of Isandlwana, have not fought. They are following the fugitives to the Mzinyathi, and Natal lies beyond it. Mavumengwana is recorded with the reserve as it moved round Isandlwana, not at the river.",
+      "transcript": "Prince, the camp under Isandlwana is carried. This morning no attack was intended, on account of the state of the moon. When the other regiments sprang up and charged, the Undi and the uDloko formed a circle and remained where they were. Ntshingwayo and I were with them, and several of the king's brothers. With those two corps we bore away to the north-west, keeping on the northern side of Isandlwana, unseen by the white men. The regiments are mixed up: a portion is pursuing the fugitives down to the Mzinyathi, and the remainder is plundering the camp. The men of the Undi have come up fresh and are driving the fugitives to Sothondose's drift. The other reserve regiments, meaning to cut them off, are making for the point where the Batshe flows into the river. There is a long line of stragglers making, as we suppose, for Jim's house. The river is in spate. The men of the reserve complain that they have had no opportunity of taking part in the battle. Across the water is Natal: hear first what the king said of crossing it.",
+      "mapState": {
+        "center": {
+          "lat": -28.368,
+          "lon": 30.594
+        },
+        "zoom": 7,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -28.3883,
+          "lon": 30.615,
+          "label": "Sothondose's drift"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_river_0",
+          "triggerTerm": "Jim's house",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_jim"
+        },
+        {
+          "anchorId": "a_ops_river_1",
+          "triggerTerm": "what the king said of crossing it",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_ops_river_2",
+          "triggerTerm": "no opportunity of taking part in the battle",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_regiments"
+        },
+        {
+          "anchorId": "a_ops_river_3",
+          "triggerTerm": "no attack was intended",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        }
+      ],
+      "sourceIds": [
+        "anglozuluwar_zulu_old_school",
+        "archive_history_zulu_war",
+        "archive_narrative_field_operations",
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu",
+        "samilitaryhistory_battle_isandhlwana_def"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_camp"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_isandwahla_alexander"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morning",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "this morning",
+            "note": "the Undi and the uDloko form a circle",
+            "refs": [
+              {
+                "featureId": "zone_bivouac"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_reserve_turn",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_reserve_turn",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "today",
+            "note": "north-west, by the northern side of Isandlwana, unseen",
+            "refs": [
+              {
+                "featureId": "zone_bivouac"
+              },
+              {
+                "featureId": "site_camp"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_reserve_turn",
+            "highlight": [
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_camp",
+            "front_river"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_camp_carried",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_undi"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "note": "the Undi, fresh, behind the fugitives",
+            "refs": [
+              {
+                "featureId": "site_camp"
+              },
+              {
+                "featureId": "zone_undi"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_reserve"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "note": "to cut them off",
+            "refs": [
+              {
+                "featureId": "site_camp"
+              },
+              {
+                "featureId": "zone_reserve"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_stragglers",
+            "site_kwajim"
+          ],
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "as we suppose",
+            "refs": [
+              {
+                "featureId": "zone_stragglers"
+              },
+              {
+                "featureId": "site_kwajim"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "in spate",
+            "refs": [
+              {
+                "featureId": "front_river"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_river",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_undi",
+            "zone_reserve"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_river"
+          ]
+        }
+      ]
+    },
+    "intel_orders": {
+      "nodeId": "intel_orders",
+      "parentId": "ops_river",
+      "advisorRole": "INTEL",
+      "title": "The king's word, and how the army carries it",
+      "summaryText": "An induna at the river called his men back: the king is not invading, only defending the land of the Zulus. That he was Vumandaba is Bishop Colenso's inference from a second-hand report. One account of the king's address at Nodwengu has him give leave to follow the column into Natal if the river allowed.",
+      "transcript": "Prince, I am the king's attendant, and have called my men back from the water. I shouted to them: has he said you were to cross? He is not invading. He is only defending the land of the Zulus. When the young warriors talked of crossing into Natal, before the war, the king had no wish to invade it and would not allow them. He wished it plain that the English are the aggressors, and told Ntshingwayo to engage them, if he could, in a way that showed it. He instructed his commanders to let the English fire first. Yet his words at Nodwengu on the seventeenth are also carried in another form. As it is repeated, he said: go against the column at Rorke's Drift and drive it back into Natal, and, if the state of the river will allow, follow it up through Natal, right up to the Drakensberg. Nor did he hamper his generals with particular instructions: they were to drive back the columns and act as they thought best. But he warned them against the entrenched positions of the white men, which are to be passed by.",
+      "mapState": {
+        "center": {
+          "lat": -28.372,
+          "lon": 30.575
+        },
+        "zoom": 5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -28.3883,
+          "lon": 30.615,
+          "label": "The Mzinyathi: Natal beyond"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_orders_0",
+          "triggerTerm": "the entrenched positions of the white men",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_jim"
+        },
+        {
+          "anchorId": "a_intel_orders_1",
+          "triggerTerm": "his words at Nodwengu on the seventeenth",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        },
+        {
+          "anchorId": "a_intel_orders_2",
+          "triggerTerm": "drive back the columns",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_river"
+        }
+      ],
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "anglozuluwar_zulu_old_school",
+        "archive_cetshwayos_dutchman_cornelius",
+        "archive_history_zulu_war",
+        "archive_macmillans_magazine_vol",
+        "sahistory_historical_dictionary_zulu",
+        "scientiamilitaria_zulu_strategic_tactica"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "front_river"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_wagon_drivers",
+            "highlight": [
+              0,
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wagon_drivers",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wagon_drivers",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wagon_drivers",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_vijn",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_historians",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_historians",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_king_deserter",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "\"if the state of the river will allow\"",
+            "refs": [
+              {
+                "featureId": "front_river"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_king_deserter",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_king_poole",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_historians",
+            "highlight": [
+              0,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "ops_regiments": {
+      "nodeId": "ops_regiments",
+      "parentId": "ops_river",
+      "advisorRole": "OPS",
+      "title": "Four regiments of ringed men",
+      "summaryText": "The reserve is the Undi corps (the uThulwana with the iNdlondlo and iNdluyengwe) and the uDloko. One reckoning of the army as it marched gives an 'Ulundi corps' of about three thousand and the uDloko about one thousand. They are men with rings, and fresh.",
+      "transcript": "The reserve is the Undi corps and the uDloko. The Undi is the uThulwana, with the iNdlondlo and the iNdluyengwe, which Mpande incorporated into it. The king himself was enrolled in the uThulwana, as you were, Prince, and I am its principal induna. Its men are about forty-five years old, and carry white shields with small red spots. The iNdlondlo are some three years younger. The iNdluyengwe are the youngest, men of about thirty-three, and their shields are black with white spots on the lower half. The uDloko are of an age with the iNdlondlo, and carry red shields with white patches, or plain white. When the army left Nodwengu the Ulundi corps was reckoned at about three thousand strong and the uDloko at about one thousand. These are men with rings. They came up fresh when the camp was taken. The regiments that fought at Isandlwana are as tired as the Englishmen. The reserve complains that it has had no opportunity of taking part in the battle.",
+      "mapState": {
+        "center": {
+          "lat": -28.37,
+          "lon": 30.594
+        },
+        "zoom": 9,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -28.3517,
+          "lon": 30.5718,
+          "label": "Mouth of the Batshe: reserve regiments"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_regiments_0",
+          "triggerTerm": "When the army left Nodwengu",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        },
+        {
+          "anchorId": "a_ops_regiments_1",
+          "triggerTerm": "The king himself",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_ops_regiments_2",
+          "triggerTerm": "are as tired as the Englishmen",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_river"
+        }
+      ],
+      "sourceIds": [
+        "anglozuluwar_zulu_old_school",
+        "archive_history_zulu_war",
+        "archive_story_zulu_campaign",
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "zone_undi",
+            "zone_reserve"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_zulu_soldiers_kraal_1882"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_undi",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_undi",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_regiments",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_regiments",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_regiments",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_regiments",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strengths",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_undi",
+            "zone_reserve"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "when the camp was taken",
+            "note": "came up fresh",
+            "refs": [
+              {
+                "featureId": "site_camp"
+              },
+              {
+                "featureId": "zone_undi"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "as tired as the Englishmen",
+            "refs": [
+              {
+                "featureId": "site_camp"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_undi",
+            "zone_reserve"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "ops_march": {
+      "nodeId": "ops_march",
+      "parentId": "ops_river",
+      "advisorRole": "OPS",
+      "title": "Five days from Nodwengu",
+      "summaryText": "The army left Nodwengu on the 17th under orders to march slowly, moved in two columns from the 19th, and lay last night under the Nqutu hill about four miles from Isandlwana, the reserve on the left.",
+      "transcript": "The army left Nodwengu late on the afternoon of the seventeenth, after the king had addressed it. He told us to march slowly, so as not to tire ourselves. That night we lay on the west bank of the White Mfolozi, about six miles on, and the next day we marched about nine miles more. On the nineteenth the army divided into two columns, marching within sight of each other. Ntshingwayo had the left column, and I commanded the other. On the twentieth we slept by the Isipezi hill. Yesterday, keeping away to the eastward, we occupied a valley under the spurs of the Nqutu hill, about four miles from Isandlwana. The Undi corps and the uDloko had the left of that encampment. We have been well fed during the whole march, the scouts driving in cattle and goats. Today the ceremonies that go before an action had not been performed when the fighting began. The reserve was held back in its circle.",
+      "mapState": {
+        "center": {
+          "lat": -28.37,
+          "lon": 31.03
+        },
+        "zoom": 1.3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -28.325,
+          "lon": 30.728,
+          "label": "Bivouac of the 21st"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_march_0",
+          "triggerTerm": "after the king had addressed it",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_ops_march_1",
+          "triggerTerm": "The Undi corps and the uDloko",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_regiments"
+        },
+        {
+          "anchorId": "a_ops_march_2",
+          "triggerTerm": "held back in its circle",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_river"
+        }
+      ],
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_history_zulu_war_2",
+        "archive_narrative_field_operations"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "the seventeenth",
+            "note": "left late in the afternoon",
+            "refs": [
+              {
+                "featureId": "zone_nodwengu"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_march",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_king_deserter",
+            "highlight": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_march",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_march",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_march",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "the twentieth",
+            "note": "slept by the Isipezi hill",
+            "refs": [
+              {
+                "featureId": "zone_nodwengu"
+              },
+              {
+                "featureId": "site_isipezi"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_march",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "yesterday",
+            "note": "a valley under the Nqutu hill",
+            "refs": [
+              {
+                "featureId": "site_isipezi"
+              },
+              {
+                "featureId": "zone_bivouac"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_bivouac",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "yesterday",
+            "note": "the Undi and the uDloko on the left",
+            "refs": [
+              {
+                "featureId": "zone_bivouac"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_bivouac",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bivouac",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morning",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "today",
+            "note": "held back in its circle",
+            "refs": [
+              {
+                "featureId": "zone_bivouac"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_reserve_turn",
+            "highlight": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "intel_jim": {
+      "nodeId": "intel_jim",
+      "parentId": "ops_river",
+      "advisorRole": "INTEL",
+      "title": "Jim's house and the white men's crossing",
+      "summaryText": "Across the river is kwa Jim, the old store of the trader Rorke, at the principal crossing on the Mzinyathi. The English column crossed there; the king's spies called it the strongest, with their general.",
+      "transcript": "The place beyond the river is kwa Jim, Jim's, after the trader Rorke who lived there. His store stood at the drift across the Mzinyathi, and since January of last year it has been a Swedish mission station. His farm commands the principal crossing on the river. Sihayo's people in the Batshe valley have watched all the traffic entering Zululand by that drift, and reported to the king. At that drift this column of the English crossed the border, and on the twelfth it destroyed Sihayo's homestead, further up the Batshe valley. The king's spies told him that the column working out of Rorke's Drift was the strongest, and that the English general was with it. For that reason he sent the main army against it. I was of the delegation that heard the demands of the English in December. We hold that we can win against white men with firearms if we force them to give battle in the open field, outside their defences. The stragglers from the camp are thought to be making for that house.",
+      "mapState": {
+        "center": {
+          "lat": -28.34,
+          "lon": 30.562
+        },
+        "zoom": 8,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -28.3579,
+          "lon": 30.5365,
+          "label": "kwa Jim"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_jim_0",
+          "triggerTerm": "reported to the king",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_intel_jim_1",
+          "triggerTerm": "stragglers from the camp",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_river"
+        },
+        {
+          "anchorId": "a_intel_jim_2",
+          "triggerTerm": "the main army",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_march"
+        }
+      ],
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "anglozuluwar_zulu_old_school",
+        "archive_narrative_field_operations",
+        "archive_through_zulu_country_2",
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu",
+        "scientiamilitaria_zulu_strategic_tactica"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_kwajim"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_kwajim",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_kwajim",
+            "zone_drift"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_kwajim",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_drift"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_kwajim",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "all the traffic by that drift, watched",
+            "refs": [
+              {
+                "featureId": "zone_batshe"
+              },
+              {
+                "featureId": "zone_drift"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_kwajim",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "side": "ENEMY",
+            "earlier": "the twelfth",
+            "note": "Sihayo's homestead destroyed",
+            "refs": [
+              {
+                "featureId": "zone_drift"
+              },
+              {
+                "featureId": "zone_batshe"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_column",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_column",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "since the seventeenth",
+            "note": "the main army, against this column",
+            "refs": [
+              {
+                "featureId": "zone_nodwengu"
+              },
+              {
+                "featureId": "site_isipezi"
+              },
+              {
+                "featureId": "zone_bivouac"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_column",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_delegation",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_delegation",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_stragglers",
+            "site_kwajim"
+          ],
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "thought to be making for that house",
+            "refs": [
+              {
+                "featureId": "zone_stragglers"
+              },
+              {
+                "featureId": "site_kwajim"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_mehlokazulu",
+            "highlight": [
+              3
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_camp",
+      "kind": "SITE",
+      "label": "Isandlwana: the camp, carried",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3517,
+        "lon": 30.6517
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_zululand_with_british"
+      ]
+    },
+    {
+      "featureId": "zone_undi",
+      "kind": "ZONE",
+      "label": "The Undi, behind the fugitives",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -28.3883,
+        "lon": 30.615
+      },
+      "radiusKm": 1.5,
+      "overlays": [],
+      "sourceIds": [
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    {
+      "featureId": "zone_reserve",
+      "kind": "ZONE",
+      "label": "Other reserve regiments",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -28.3517,
+        "lon": 30.5718
+      },
+      "radiusKm": 2,
+      "overlays": [],
+      "sourceIds": [
+        "archive_zululand_with_british"
+      ]
+    },
+    {
+      "featureId": "site_kwajim",
+      "kind": "SITE",
+      "label": "kwa Jim (Jim's house)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3579,
+        "lon": 30.5365
+      },
+      "overlays": [],
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "archive_through_zulu_country_2",
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu",
+        "scientiamilitaria_zulu_strategic_tactica"
+      ]
+    },
+    {
+      "featureId": "front_river",
+      "kind": "FRONT",
+      "label": "The Mzinyathi: Natal beyond",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": -28.2932,
+          "lon": 30.5224
+        },
+        {
+          "lat": -28.309,
+          "lon": 30.5309
+        },
+        {
+          "lat": -28.3164,
+          "lon": 30.5122
+        },
+        {
+          "lat": -28.3225,
+          "lon": 30.5002
+        },
+        {
+          "lat": -28.3314,
+          "lon": 30.5043
+        },
+        {
+          "lat": -28.3324,
+          "lon": 30.517
+        },
+        {
+          "lat": -28.3344,
+          "lon": 30.5308
+        },
+        {
+          "lat": -28.3408,
+          "lon": 30.5344
+        },
+        {
+          "lat": -28.3458,
+          "lon": 30.5385
+        },
+        {
+          "lat": -28.3486,
+          "lon": 30.5415
+        },
+        {
+          "lat": -28.3466,
+          "lon": 30.549
+        },
+        {
+          "lat": -28.3408,
+          "lon": 30.5605
+        },
+        {
+          "lat": -28.3396,
+          "lon": 30.5665
+        },
+        {
+          "lat": -28.3411,
+          "lon": 30.5685
+        },
+        {
+          "lat": -28.3517,
+          "lon": 30.5718
+        },
+        {
+          "lat": -28.3572,
+          "lon": 30.575
+        },
+        {
+          "lat": -28.3643,
+          "lon": 30.5842
+        },
+        {
+          "lat": -28.3705,
+          "lon": 30.5866
+        },
+        {
+          "lat": -28.3807,
+          "lon": 30.5812
+        },
+        {
+          "lat": -28.3827,
+          "lon": 30.5853
+        },
+        {
+          "lat": -28.3811,
+          "lon": 30.5941
+        },
+        {
+          "lat": -28.3792,
+          "lon": 30.5995
+        },
+        {
+          "lat": -28.3829,
+          "lon": 30.6059
+        },
+        {
+          "lat": -28.3883,
+          "lon": 30.615
+        },
+        {
+          "lat": -28.3889,
+          "lon": 30.6234
+        },
+        {
+          "lat": -28.3951,
+          "lon": 30.6281
+        },
+        {
+          "lat": -28.4046,
+          "lon": 30.6293
+        },
+        {
+          "lat": -28.408,
+          "lon": 30.6362
+        },
+        {
+          "lat": -28.4147,
+          "lon": 30.6355
+        },
+        {
+          "lat": -28.4137,
+          "lon": 30.6194
+        },
+        {
+          "lat": -28.42,
+          "lon": 30.6053
+        },
+        {
+          "lat": -28.4276,
+          "lon": 30.5939
+        },
+        {
+          "lat": -28.4368,
+          "lon": 30.5915
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "archive_cetshwayos_dutchman_cornelius",
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "featureId": "zone_stragglers",
+      "kind": "ZONE",
+      "label": "Stragglers, making for Jim's house (supposed)",
+      "allegiance": "ENEMY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": -28.374,
+        "lon": 30.577
+      },
+      "radiusKm": 2.5,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_zululand_with_british"
+      ]
+    },
+    {
+      "featureId": "zone_drift",
+      "kind": "ZONE",
+      "label": "The white men's crossing",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3463,
+        "lon": 30.5378
+      },
+      "radiusKm": 1,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "anglozuluwar_zulu_old_school"
+      ]
+    },
+    {
+      "featureId": "zone_batshe",
+      "kind": "ZONE",
+      "label": "Batshe valley: Sihayo's people",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3095,
+        "lon": 30.5946
+      },
+      "radiusKm": 3,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "anglozuluwar_zulu_old_school",
+        "archive_narrative_field_operations"
+      ]
+    },
+    {
+      "featureId": "zone_bivouac",
+      "kind": "ZONE",
+      "label": "Bivouac of the 21st, under the Nqutu hill",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.325,
+        "lon": 30.728
+      },
+      "radiusKm": 4,
+      "overlays": [],
+      "sourceIds": [
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "featureId": "site_isipezi",
+      "kind": "SITE",
+      "label": "Isipezi hill: night of the 20th",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3917,
+        "lon": 30.8567
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_narrative_field_operations"
+      ]
+    },
+    {
+      "featureId": "zone_nodwengu",
+      "kind": "ZONE",
+      "label": "Nodwengu, near oNdini",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -28.3253,
+        "lon": 31.4603
+      },
+      "radiusKm": 4,
+      "overlays": [],
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_narrative_field_operations"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_isandwahla_alexander",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Zululand-Isandwahla (print, Rijksmuseum album)",
+      "caption": "A photomechanical print captioned \"Zululand-Isandwahla\", the upper of two prints on a Rijksmuseum album page, photographer possibly Sam Alexander; dated ca. 1870 to in or before 1880, so it cannot be tied to any day.",
+      "dated": "ca. 1870 - in or before 1880",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/rorkes_drift_1879/rijks-alexander-isandwahla.jpg",
+        "width": 1384,
+        "height": 990,
+        "credit": "Sam Alexander (possibly), photomechanical print, Rijksmuseum, Amsterdam, RP-F-2001-7-425-13",
+        "license": "CC0 1.0; the Rijksmuseum record states \"Copyright: Publiek domein\"",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Isandlwana_en_Fort_Pearson_te_Zoeloeland_Zululand-Isandwahla_(titel_op_object)_Zululand-Fort_Pearson_(titel_op_object),_RP-F-2001-7-425-13.jpg"
+      },
+      "sourceIds": [
+        "commons_rijks_425_13"
+      ]
+    },
+    {
+      "exhibitId": "photo_zulu_soldiers_kraal_1882",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Zulu soldiers and kraal (plate, 1882)",
+      "caption": "A plate captioned \"ZULU SOLDIERS AND KRAAL\" from page 279 of Ralph Watts Leyland's A Holiday in South Africa (1882), digitised by the British Library.",
+      "dated": "1882",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/rorkes_drift_1879/ll1882-zulu-soldiers-and-kraal.jpg",
+        "width": 1600,
+        "height": 1142,
+        "credit": "Plate from R. W. Leyland, A Holiday in South Africa (1882), p. 279; digitised by the British Library (Mechanical Curator)",
+        "license": "Public domain (British Library Mechanical Curator; Public Domain Mark 1.0)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:LL1882_pg279_ZULU_SOLDIERS_AND_KRAAL.jpg"
+      },
+      "sourceIds": [
+        "commons_ll1882_pg279"
+      ]
+    },
+    {
+      "exhibitId": "doc_morning",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The morning of the 22nd",
+      "caption": "Why no attack was meant this morning, in three accounts all taken down after this day: the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880); Mehlokazulu kaSihayo's statement after his capture in 1879, as Norris-Newman prints it (1880); and the War Office Narrative (1881).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "No attack intended",
+        "lines": [
+          "Deserter: \"no intention whatever of making any attack\"",
+          "Deserter: \"on account of a superstition regarding the state of the moon\"",
+          "Mehlokazulu: \"it being the new moon we did not intend to fight.\"",
+          "Narrative: \"the ceremonies which usually precede an action had not been performed\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_narrative_field_operations",
+        "archive_zululand_with_british"
+      ]
+    },
+    {
+      "exhibitId": "doc_reserve_turn",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The reserve on the 22nd, as a deserter told it",
+      "caption": "From the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880). It was taken down after this day, and the speaker was not in the reserve; only what it says of the hours before this moment is shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The Undi Corps and the Udhloko",
+        "lines": [
+          "\"the Undi Corps and the Udhloko formed a circle ... and remained where they were.\"",
+          "With them: \"two commanding officers, Mavumingwana and Tyingwayo, and several of the king's brothers\"",
+          "who \"with these two corps bore away to the\" north-west",
+          "\"keeping on the northern side of the Isandlana\"",
+          "The whites \"could not see them\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "exhibitId": "doc_camp_carried",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The camp carried, as a deserter told it",
+      "caption": "From the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880). It was taken down after this day; only what it says of the hours before this moment is shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "When the camp was carried",
+        "lines": [
+          "\"When we at last carried the camp, our regiments became mixed up\"",
+          "\"a portion pursued the fugitives down to the Buffalo River, and the remainder plundered the camp\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "exhibitId": "doc_mehlokazulu",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The reserve, as Mehlokazulu told it",
+      "caption": "From the statement of Mehlokazulu kaSihayo of the iNgobamakhosi, made after his capture in 1879, as Norris-Newman prints it (1880). He was not with the reserve, and it was taken down after this day; only what it says of this afternoon before the river is shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Mehlokazulu kaSihayo",
+        "lines": [
+          "\"These were men with rings.\"",
+          "When the camp had been taken \"these men came up fresh and pursued the\" fugitives",
+          "The other reserve regiments, \"intending to cut them off\": \"the point where the Bashee flows into it\"",
+          "\"There was a long line of stragglers, as we supposed, making for Jim's house.\"",
+          "\"We who had fought at Isandwhlana were as tired as the\" Englishmen",
+          "They \"complained that they had had no opportunity of taking part in the battle of Isandwhlana\""
+        ]
+      },
+      "sourceIds": [
+        "archive_zululand_with_british"
+      ]
+    },
+    {
+      "exhibitId": "doc_river",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The state of the river",
+      "caption": "No account from the day was found. These are modern statements, John Laband's Historical Dictionary (2009) and G. A. Chadwick's tour notes (1978), and both speak of the fugitives' crossing at Sothondose's drift, not of where the reserve stood.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The Mzinyathi, 22 January",
+        "lines": [
+          "Laband: survivors \"tried to cross the swollen river on the afternoon of 22\" January",
+          "Chadwick: \"On the day of the battle the river was in spate\"",
+          "Chadwick: \"the Zululand banks were more heavily grassed than they are at present\""
+        ]
+      },
+      "sourceIds": [
+        "sahistory_historical_dictionary_zulu",
+        "samilitaryhistory_battle_isandhlwana_def"
+      ]
+    },
+    {
+      "exhibitId": "doc_wagon_drivers",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The words shouted at the river",
+      "caption": "Reported at second hand by Bishop Colenso: what four wagon-drivers who had escaped from Isandlwana stated about a week after the battle, as he prints it in Note 10 to Vijn's journal (1880). The drivers name no induna; that he was Vumandaba is the Bishop's inference (\"it appears\").",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Four wagon-drivers, about a week later",
+        "lines": [
+          "\"a Zulu Induna on horseback on the other side\" shouted to his men",
+          "\"Has he said you were to cross?\"",
+          "\"He is not invading!\"",
+          "\"He is only defending the land of the Zulus!\"",
+          "\"Come back!\"",
+          "Bishop Colenso: \"This Induna, it appears, was Vumandaba\""
+        ]
+      },
+      "sourceIds": [
+        "archive_cetshwayos_dutchman_cornelius"
+      ]
+    },
+    {
+      "exhibitId": "doc_vijn",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Vijn's journal: the king and Natal",
+      "caption": "From the journal of Cornelius Vijn, a Dutch trader, entry for about 1 to 2 November 1878, before the war; published in 1880 with Bishop Colenso's notes.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Cornelius Vijn, about 1 to 2 November 1878",
+        "lines": [
+          "Young warriors talk of crossing into Natal",
+          "\"But the King had no wish to invade Natal,\"",
+          "\"and would not allow them to do so\""
+        ]
+      },
+      "sourceIds": [
+        "archive_cetshwayos_dutchman_cornelius"
+      ]
+    },
+    {
+      "exhibitId": "doc_historians",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The king's instructions, as historians sum them up",
+      "caption": "Not testimony: the summaries of two modern historians, Ian Knight (Anglo Zulu War Historical Society Journal) and John Laband (Scientia Militaria, 1998). Knight notes that the king's own statement of his instruction to Ntshingwayo was made in captivity after the war and has \"a decidedly artless air\".",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Knight and Laband",
+        "lines": [
+          "Knight: no \"detailed instructions beyond a general admonishing to be wary of entrenched British positions\"",
+          "Knight: Ntshingwayo, if he could, to engage the British in a way that showed they were the aggressors",
+          "Knight: \"the king had instructed his commanders to let the British fire the first shots\"",
+          "Laband: he \"categorically forbade his departing armies to attack any form of entrenchment\"",
+          "Laband: \"he ordered his generals to bypass all prepared\" enemy positions"
+        ]
+      },
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "anglozuluwar_zulu_old_school",
+        "scientiamilitaria_zulu_strategic_tactica"
+      ]
+    },
+    {
+      "exhibitId": "doc_king_deserter",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The king's address at Nodwengu, as a deserter gave it",
+      "caption": "The king's words to the army on 17 January as given in the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880). One man's recollection, taken down after this day.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Nodwengu, 17 January: the king to the army",
+        "lines": [
+          "Addressed by the king before it \"left the military kraal of Nodwengu on the afternoon of the 17th of January\"",
+          "\"You are to go against the column at Rorke's Drift, and drive it back into Natal\"",
+          "\"and, if the state of the river will allow, follow it up through Natal, right up to the Draakensburg.\"",
+          "\"and you will march slowly, so as not to tire yourselves.\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "exhibitId": "doc_king_poole",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The king's orders, as Cetshwayo told them",
+      "caption": "From the narrative taken down from Cetshwayo in Cape Town by Captain Poole, through the interpreter Mr Longcast, and printed in Macmillan's Magazine in February 1880. Taken down after this day; only what it says of the orders the armies marched with is shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Cetshwayo, through Mr Longcast, to Captain Poole",
+        "lines": [
+          "\"They had orders to drive back the columns,\"",
+          "\"and were not hampered with any particular instructions,\"",
+          "\"but were left to act independently as they thought best.\""
+        ]
+      },
+      "sourceIds": [
+        "archive_macmillans_magazine_vol"
+      ]
+    },
+    {
+      "exhibitId": "doc_undi",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Undi corps and the uDloko",
+      "caption": "Who makes up the reserve. The deserter's statement was taken by Mr Drummond (The Times, 22 March 1879); Uguku's account was taken by the interpreter of a column commander. Both are as the History of Frances Colenso and Edward Durnford prints them (1880), and both were taken down after this day. Laband is a modern historian (2009). Spellings are each source's own.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The reserve",
+        "lines": [
+          "Deserter, camp of the 21st: \"the left, of the Undi Corps and the Udhloko\"",
+          "Uguku of the uMcijo: \"Undi (which comprises the Tulwana, Ndhlondhlo, and Indhluyengwe)\"",
+          "Laband: Mpande incorporated the iNdlondlo and the iNdluyengwe \"into the uThulwana iButho\"",
+          "Laband: \"Like his half-brother Cetshwayo kaMpande, umNtwana Dabulamanzi was enrolled in the uThulwana iButho.\"",
+          "Laband: Mavumengwana, \"principal inDuna of the uThulwana\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    {
+      "exhibitId": "doc_regiments",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The four regiments, as Laband gives them",
+      "caption": "Year of formation, birth year of the men and shield for each regiment, from the entries of John Laband's Historical Dictionary of the Zulu Wars (2009), a modern historian's work. He gives no shield for the iNdlondlo. Ages follow from his approximate birth years.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Regiment",
+          "Formed",
+          "Men born",
+          "Shield"
+        ],
+        "rows": [
+          [
+            "uThulwana",
+            "about 1854",
+            "about 1834",
+            "\"white with small red spots\""
+          ],
+          [
+            "iNdlondlo",
+            "about 1857",
+            "about 1837",
+            "none given"
+          ],
+          [
+            "iNdluyengwe",
+            "about 1866",
+            "about 1846",
+            "\"black with white spots on the lower half\""
+          ],
+          [
+            "uDloko",
+            "about 1858",
+            "about 1838",
+            "\"red with white patches or plain white\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    {
+      "exhibitId": "doc_strengths",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Strengths, as a deserter gave them",
+      "caption": "No count made by the Zulu army itself was found. Both rows are from the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880); \"Ulundi corps\" is that statement's name for the body. It was taken down after this day, and the figures are one man's reckoning of the army as it left Nodwengu.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Source",
+          "Body, as printed",
+          "Strength"
+        ],
+        "rows": [
+          [
+            "Deserter (The Times, 22 March 1879)",
+            "\"Ulundi corps\"",
+            "\"about 3000 strong\""
+          ],
+          [
+            "Deserter",
+            "\"Udhloko\"",
+            "\"about 1000 strong\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war"
+      ]
+    },
+    {
+      "exhibitId": "doc_march",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The march from Nodwengu, stage by stage",
+      "caption": "The stages to the 20th, each line with its source: the statement of a Zulu deserter of the Nokenke regiment, taken by Mr Drummond of the headquarters staff and printed in The Times of 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it (1880), and the War Office Narrative (1881), compiled from statements of Zulus present. Both were taken down after this day. The distances are the deserter's own estimates; his \"Isipezi military kraal\" of the 18th and the Isipezi hill of the 20th are entered as each source prints them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "From Nodwengu",
+        "lines": [
+          "17th, deserter: \"left the military kraal of Nodwengu on the afternoon\"",
+          "17th, deserter: \"to the west bank of the White Umfolosi, about six miles distant\"",
+          "18th, deserter: \"to the Isipezi military kraal, about nine miles\"",
+          "19th, deserter: two columns, within sight of each other",
+          "19th, deserter: the left \"under the command of Tyingwayo, the other commanded by Mavumingwana.\"",
+          "20th, Narrative: \"the army had reached the Isipezi hill\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_history_zulu_war_2",
+        "archive_narrative_field_operations"
+      ]
+    },
+    {
+      "exhibitId": "doc_bivouac",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The bivouac of the 21st",
+      "caption": "Where the army lay last night. The deserter's statement (taken by Mr Drummond; The Times, 22 March 1879, as the History of Frances Colenso and Edward Durnford reprints it, 1880) and the War Office Narrative (1881) do not agree on how far it was from Isandlwana, and are kept on separate lines. Both were taken down after this day.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "21 January",
+        "lines": [
+          "Deserter: \"a valley running north and south under the spurs of the Ngutu hill\"",
+          "Deserter: about four miles from Isandlwana",
+          "Narrative: \"halted under the 'Ngutu hill, about 7 miles to the north-east of the camp\"",
+          "Deserter, order of encampment: \"the left, of the Undi Corps and the Udhloko\"",
+          "Deserter: well fed on the march, scouts \"driving in cattle and goats\""
+        ]
+      },
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "archive_history_zulu_war_2",
+        "archive_narrative_field_operations"
+      ]
+    },
+    {
+      "exhibitId": "doc_kwajim",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "kwa Jim, and the drift",
+      "caption": "What the place is, from writers after the war: Bertram Mitford, in a book of 1883, and the modern historians John Laband (2009) and Ian Knight. Spellings are theirs.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "kwa Jim: \"at Jim's\"",
+        "lines": [
+          "Mitford: \"Literally, 'at Jim's.' Rorke's Drift is so called by the Zulus\"",
+          "Laband: Rorke's \"trading store at the drift across the Mzinyathi River\"",
+          "Laband: \"a Swedish mission station in January 1878.\"",
+          "Knight: \"his farm which commanded the principle crossing on the Mzinyathi\"",
+          "Knight: the amaQungebeni, Sihayo's people, could \"monitor all the traffic entering Zululand by way of Rorke's Drift, and send detailed reports to the king\""
+        ]
+      },
+      "sourceIds": [
+        "anglozuluwar_zulu_old_school",
+        "archive_through_zulu_country_2",
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    {
+      "exhibitId": "doc_column",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The column out of Rorke's Drift",
+      "caption": "The English column and why the main army was sent against it, as the War Office Narrative (1881) and the modern historians Ian Knight and John Laband (1998) give it. All written after this day; only what they say of the days before it is shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The centre column",
+        "lines": [
+          "Knight: the centre column \"had crossed the\" border at Rorke's Drift",
+          "Knight: it \"had attacked and destroyed Sihayo's homestead on\" 12 January",
+          "Narrative: \"Sirayo's kraal, which lay further up the Bashee valley, was burnt later in the day\"",
+          "Laband: \"His spies told him that the British Centre Column operating out of Rorke's Drift was the strongest column,\"",
+          "Laband: \"and that Chelmsford himself was accompanying it.\"",
+          "Knight: \"it was decided to direct the main response against the centre column\""
+        ]
+      },
+      "sourceIds": [
+        "anglozuluwar_guided_rather_by",
+        "archive_narrative_field_operations",
+        "scientiamilitaria_zulu_strategic_tactica"
+      ]
+    },
+    {
+      "exhibitId": "doc_delegation",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Vumandaba kaNtati, and what the Zulu held",
+      "caption": "From the entries of John Laband's Historical Dictionary of the Zulu Wars (2009), a modern historian's work: the induna's standing with the king, and the belief about fighting men with firearms.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Laband",
+        "lines": [
+          "Vumandaba: Cetshwayo \"confirmed him as iNceku on his accession in 1873.\"",
+          "\"prominent in the Zulu delegation that heard the British ultimatum on 11 December 1878.\"",
+          "\"the Zulu believed they could win against whites carrying firearms\"",
+          "\"if they could force them to give battle in the open field outside their defenses\""
+        ]
+      },
+      "sourceIds": [
+        "sahistory_historical_dictionary_zulu"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The reserve stands at the Mzinyathi with the fugitives going over in front of it, Jim's house beyond, and two readings of the king's word. Prince, do the regiments cross?",
+    "choices": [
+      {
+        "choiceId": "attack",
+        "label": "Cross, and lead the regiments against Jim's house",
+        "rationale": "Four regiments have not fought, and their men complain that they had no part in the battle. They are fresh, where the regiments that fought are tired. A line of stragglers is making, as is supposed, for Jim's house. As the king's words at Nodwengu are also carried, the army was to drive the column back into Natal and, if the river allowed, follow it up.",
+        "isHistorical": true,
+        "outcome": "This was done. Laband says Dabulamanzi held no official command and asserted his royal status to lead the assault; the War Office Narrative says the regiments were commanded by him. Laband writes that fugitives reported 3,000 to 4,000 of the reserve crossing the Mzinyathi in two columns. Chard reports 500 or 600 coming round the hill south of the post at about 16:30 and running at its south wall, and the main body lining a ledge of rock and caves above it. Chard, who had the news at the ponts at about 15:15 and reached the post at about 15:30, found its two buildings being joined by walls of mealie bags and wagons. The hospital roof was fired after about 18:00; firing ceased about 04:00. Chard reckoned about 350 Zulu killed; the War Office Narrative counts about 400 bodies round the post; Laband says probably about 600 died; Mehlokazulu heard about 300. Laband gives the defenders as eight officers and 131 men, 35 of them sick, and 17 dead.",
+        "sourceIds": [
+          "anglozuluwar_zulu_old_school",
+          "archive_cetshwayos_dutchman_cornelius",
+          "archive_history_zulu_war",
+          "archive_narrative_field_operations",
+          "archive_zululand_with_british",
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "choiceId": "turn_back",
+        "label": "Turn back at the river, as Vumandaba has turned his men",
+        "rationale": "Vumandaba has called his own men back with the words that the king is not invading, only defending the land of the Zulus. The king wished the English to be seen as the aggressors, and warned his commanders against the entrenched positions of the white men. The camp is carried.",
+        "isHistorical": false,
+        "outcome": "Part of the army did this. Bishop Colenso's note reports, at second hand, four wagon-drivers who heard an induna call his men back at the river; they name nobody, and 'it appears' Vumandaba is the Bishop's inference. In the note the drivers say they 'were saved by that alone'. The History of the Zulu War by Frances Colenso and Edward Durnford has the Zulus who crossed at Rorke's Drift called back by their officers with the words 'Against the orders of your king!', and names no witness. The deserter whose statement Mr Drummond took says the whole force moved back to its bivouac towards sunset, hastened by the sight of another English force, and that next morning the greater part dispersed to their homes with their plunder; the same statement has the Undi and the uDloko fighting all that night. No source consulted says how the king would have received regiments that came home without fighting; it is unknowable.",
+        "sourceIds": [
+          "anglozuluwar_guided_rather_by",
+          "archive_cetshwayos_dutchman_cornelius",
+          "archive_history_zulu_war",
+          "scientiamilitaria_zulu_strategic_tactica"
+        ]
+      },
+      {
+        "choiceId": "raid",
+        "label": "Cross, pass Jim's house by, and raid the Natal bank",
+        "rationale": "The king's warning is against entrenched positions, which are to be passed by, not attacked. As his words at Nodwengu are also carried, the army may follow the column into Natal if the river allows. The men of the reserve want their part.",
+        "isHistorical": false,
+        "outcome": "No source consulted records this course being weighed. Laband gives the reserve's objectives as to ravage the plain between the river and the Helpmekaar heights, as well as to snatch the depot. Norris-Newman, riding with Chelmsford's column on the morning of the 23rd, saw 'numerous evidences of burning kraals bordering the Buffalo river itself' and concluded that the Zulu force in sight had attacked the post and was on its way back 'after raiding the Border'; the inference is his, and he names no kraal or farm. The War Office Narrative has Major Spalding, coming from Helpmekaar with two companies, meet a body of Zulus at sunset about three miles from the post. Knight calls a strike across the border something the king's instructions prohibited. No source consulted assesses what a raid that left the post alone would have brought, or how the king would have judged it; it is unknowable.",
+        "sourceIds": [
+          "anglozuluwar_guided_rather_by",
+          "anglozuluwar_zulu_old_school",
+          "archive_history_zulu_war",
+          "archive_narrative_field_operations",
+          "archive_zululand_with_british",
+          "sahistory_historical_dictionary_zulu",
+          "scientiamilitaria_zulu_strategic_tactica"
+        ]
+      }
+    ],
+    "historicalOutcome": "The reserve crossed and attacked the post, and failed. The deserter whose statement Mr Drummond took says the Undi and the uDloko went to plunder it and 'lost very heavily, after fighting all the afternoon and night'. Chard reports a large body of the enemy on the hills to the south-west at about 07:00 on the 23rd, falling back as Chelmsford's column came up at about 08:00. Bishop Schreuder passed on the Zulu version that Dabulamanzi, among the horsemen that morning, said his men were so tired that they would have bolted if attacked. The relieving troops killed the Zulu wounded they found round the post, as Knight and Laband both write. The narrative Captain Poole took down from Cetshwayo says the king had 'most imperfect news' of the fight: Dabulamanzi reported that he had stormed and taken 'the house', and admitted that he had suffered heavily. Laband says Dabulamanzi retired in disgrace to eZuluwini; Mthethwa says he was never reprimanded. Mehlokazulu's verdict in 1879 was: 'not a good general; he is too hasty'. Laband's own assessment is that the failure to take the depot did not change the strategic picture. Dabulamanzi was shot by Boers on 22 September 1886.",
+    "sourceIds": [
+      "anglozuluwar_ian_knight_theres",
+      "anglozuluwar_we_children_isandlwana",
+      "archive_history_zulu_war",
+      "archive_macmillans_magazine_vol",
+      "archive_narrative_field_operations",
+      "archive_zululand_with_british",
+      "sahistory_historical_dictionary_zulu"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The king's word, as Vumandaba gave it, was that he was not invading and only defending the land of the Zulus; as it was also repeated, the army might follow the column into Natal if the river allowed.",
+        "actual": "The words at the river come from four wagon-drivers, whose statement of about a week later the Bishop of Natal reports at second hand. They name no induna: 'it appears' Vumandaba is the Bishop's inference. They are evidence that some men were turned back at the river, not of any exchange with Dabulamanzi. On the king's orders the sources still disagree. The deserter whose statement Mr Drummond took has the king say to follow the column through Natal. The narrative Captain Poole took down from Cetshwayo says his armies were not hampered with particular instructions, and that raids into Natal were not his programme. Bishop Colenso held that the king's principle from the first was to defend himself and not to invade Natal. Laband writes that the king insisted his armies were not to follow a victory with an invasion, and Knight that a strike across the border was prohibited by his instructions.",
+        "sourceIds": [
+          "anglozuluwar_guided_rather_by",
+          "archive_cetshwayos_dutchman_cornelius",
+          "archive_history_zulu_war",
+          "archive_macmillans_magazine_vol",
+          "scientiamilitaria_zulu_strategic_tactica"
+        ]
+      },
+      {
+        "believed": "The king had warned his commanders against the entrenched positions of the white men, which were to be passed by.",
+        "actual": "Jim's house was such a position by the time the reserve reached it: Chard found the buildings being loopholed and joined by walls of mealie bags and two wagons. The historians differ on how strong the warning was: Laband says the king categorically forbade attacks on any form of entrenchment, Knight that he gave a general admonishment to be wary of them. Mehlokazulu, speaking of Khambula two months later, gave the king's orders as 'not to attack the entrenchments, but pass them by', and said the king was very angry when the army attacked that laager.",
+        "sourceIds": [
+          "anglozuluwar_guided_rather_by",
+          "archive_zululand_with_british",
+          "samilitaryhistory_re_report_defence",
+          "scientiamilitaria_zulu_strategic_tactica"
+        ]
+      },
+      {
+        "believed": "A long line of stragglers was making, as the Zulus supposed, for Jim's house.",
+        "actual": "Laband gives the garrison as eight officers and 131 men, 35 of them sick in the hospital. Chard had the news of Isandlwana at the ponts at about 15:15, an hour and a quarter before the first Zulus came in sight, and reports that about a hundred mounted men and the detachment of the Natal Native Contingent left the post before the attack.",
+        "sourceIds": [
+          "archive_zululand_with_british",
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "believed": "The Ulundi corps was reckoned at about three thousand and the uDloko at about one thousand when the army left Nodwengu.",
+        "actual": "Those are the deserter's figures, and 'Ulundi corps' is his statement's name for the body. The War Office Narrative gives the Tulwana as 2,450 and a second corps, which it prints as 'Qikazi', as 1,220. Poole's note to Cetshwayo's account says fifty companies of the Undi, supported by part of the uDloko, crossed the Buffalo and attacked the post. Chard considered that about 3,000 attacked him; Laband has the fugitives report 3,000 to 4,000 crossing.",
+        "sourceIds": [
+          "archive_macmillans_magazine_vol",
+          "archive_narrative_field_operations",
+          "archive_story_zulu_campaign",
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "believed": "The reserve was fresh, and complained that it had had no part in the battle.",
+        "actual": "By the next morning, in the Zulu version Bishop Schreuder passed on, Dabulamanzi said his men were so tired that they would have bolted if Glyn's column had attacked them. Chard reckoned about 350 of them killed, the War Office Narrative says about 400 bodies were found, Laband says probably about 600 died, and Mehlokazulu heard about 300.",
+        "sourceIds": [
+          "anglozuluwar_zulu_old_school",
+          "archive_cetshwayos_dutchman_cornelius",
+          "archive_history_zulu_war",
+          "archive_narrative_field_operations",
+          "archive_zululand_with_british",
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "believed": "Mavumengwana and Ntshingwayo were with the reserve when it left the bivouac, and the decision at the river was put to the prince.",
+        "actual": "Who led the reserve across is disputed. The War Office Narrative says the regiments 'were commanded by Dabulamanzi'. Mitford, who visited him after the war, wrote in a book of 1883 that he 'never held an actual command at all', only a precedence by virtue of his rank. Laband says he held no official command and asserted his royal status to lead the assault. Mehlokazulu says the attack was led by Dabulamanzi and a second man whose name is printed 'Yumangwana' and whom no source consulted identifies. Laband says Mavumengwana returned to his chiefdom after Isandlwana.",
+        "sourceIds": [
+          "archive_history_zulu_war",
+          "archive_narrative_field_operations",
+          "archive_through_zulu_country",
+          "archive_zululand_with_british",
+          "sahistory_historical_dictionary_zulu"
+        ]
+      },
+      {
+        "believed": "The Undi was following the fugitives to Sothondose's drift, and the other reserve regiments were making for the mouth of the Batshe.",
+        "actual": "That is Mehlokazulu's account, and he was not with the reserve. The War Office Narrative says only that the enemy crossed 'below Rorke's Drift'. Chadwick's tour notes of 1978 put the crossing about two miles downstream of Rorke's Drift, without a source. A Military History Journal article of 1979 reconstructs it differently, without footnotes: the uThulwana and the uDloko (it prints 'uDlobo') crossing at a bend of the river with linked arms, and the iNdluyengwe crossing in the wake of the fugitives. The accounts are not reconciled.",
+        "sourceIds": [
+          "archive_narrative_field_operations",
+          "archive_zululand_with_british",
+          "samilitaryhistory_anglo_zulu_war",
+          "samilitaryhistory_battle_isandhlwana_def"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -28.395,
+          "lon": 30.595
+        },
+        "zoom": 3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -28.3579,
+          "lon": 30.5365,
+          "label": "kwa Jim: Rorke's Drift"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "site_kwajim",
+          "verdict": "AS_PLOTTED",
+          "note": "Jim's house was where the Zulus knew it to be, but it was a barricaded post: Laband gives eight officers and 131 men, 35 of them sick, and Chard reports the two buildings loopholed and joined by walls of mealie bags and wagons.",
+          "sourceIds": [
+            "sahistory_historical_dictionary_zulu",
+            "samilitaryhistory_re_report_defence"
+          ]
+        },
+        {
+          "featureId": "site_camp",
+          "verdict": "AS_PLOTTED",
+          "note": "The camp was plundered and then left. The deserter whose statement Mr Drummond took says the whole force moved back to the bivouac of the night before towards sunset, and the War Office Narrative has Chelmsford's column halt on the neck beside the camp at 20:30.",
+          "sourceIds": [
+            "archive_history_zulu_war",
+            "archive_narrative_field_operations"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_chelmsford",
+          "kind": "ZONE",
+          "label": "Chelmsford's force, Mangeni valley, about 13:00",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -28.4621,
+            "lon": 30.767
+          },
+          "radiusKm": 3,
+          "overlays": [],
+          "note": "The War Office Narrative puts Chelmsford at the site of a new camp in the Mangeni valley at about 13:00. His column bivouacked by Isandlwana at 20:30 and reached Rorke's Drift the next morning.",
+          "sourceIds": [
+            "archive_narrative_field_operations"
+          ]
+        },
+        {
+          "featureId": "gt_shiyane",
+          "kind": "SITE",
+          "label": "Shiyane: the ledges the riflemen fired from",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -28.3569,
+            "lon": 30.5481
+          },
+          "overlays": [],
+          "note": "Laband says Zulu sharpshooters took position on the rocky ledges of Shiyane overlooking the post; Chard reports the main body lining a ledge of rock and caves, its fire badly directed but taking the post in reverse.",
+          "sourceIds": [
+            "archive_narrative_field_operations",
+            "sahistory_historical_dictionary_zulu",
+            "samilitaryhistory_re_report_defence"
+          ]
+        },
+        {
+          "featureId": "gt_helpmekaar",
+          "kind": "SITE",
+          "label": "Helpmekaar: the relief that turned back",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -28.4461,
+            "lon": 30.4203
+          },
+          "overlays": [],
+          "note": "The War Office Narrative says Major Spalding set out from Helpmekaar with two companies, met a body of Zulus at sunset about three miles from the post, saw the mission house on fire and marched back.",
+          "sourceIds": [
+            "archive_narrative_field_operations"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The battle of kwa Jim",
+    "otherwise": {
+      "text": "That is not the order history records. The reserve crossed the Mzinyathi, and Dabulamanzi led its regiments against Jim's house. They had taken no part in the fighting at Isandlwana, and they crossed to ravage the plain below the Helpmekaar heights, to seize the supplies in the depot and to prove their prowess.",
+      "sourceIds": [
+        "archive_macmillans_magazine_vol",
+        "archive_narrative_field_operations",
+        "archive_zululand_with_british",
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "z_indlu",
+        "label": "iNdluyengwe",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 600,
+        "position": {
+          "lat": -28.385,
+          "lon": 30.6165
+        },
+        "featureId": "zone_undi",
+        "sourceIds": [
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_anglo_zulu_war",
+          "samilitaryhistory_re_report_defence",
+          "archive_narrative_field_operations"
+        ]
+      },
+      {
+        "forceId": "z_main",
+        "label": "uThulwana, iNdlondlo, uDloko",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 3000,
+        "position": {
+          "lat": -28.3517,
+          "lon": 30.5775
+        },
+        "featureId": "zone_reserve",
+        "sourceIds": [
+          "sahistory_historical_dictionary_zulu",
+          "samilitaryhistory_anglo_zulu_war",
+          "samilitaryhistory_re_report_defence",
+          "samilitaryhistory_battle_isandhlwana_def"
+        ]
+      },
+      {
+        "forceId": "z_ovens",
+        "label": "Men behind the cook-house",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence",
+          "archive_further_correspondence_respectin"
+        ]
+      },
+      {
+        "forceId": "z_ledge",
+        "label": "Riflemen on the ledge",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "archive_narrative_field_operations",
+          "samilitaryhistory_re_report_defence",
+          "sahistory_historical_dictionary_zulu"
+        ]
+      },
+      {
+        "forceId": "z_road",
+        "label": "Zulus on the Helpmekaar road",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "archive_narrative_field_operations"
+        ]
+      },
+      {
+        "forceId": "north_wall",
+        "label": "North wall",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -28.357823,
+          "lon": 30.536417
+        },
+        "front": [
+          {
+            "lat": -28.357689,
+            "lon": 30.536619
+          },
+          {
+            "lat": -28.358072,
+            "lon": 30.536248
+          }
+        ],
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence",
+          "archive_narrative_field_operations"
+        ]
+      },
+      {
+        "forceId": "south_wall",
+        "label": "South wall",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -28.357936,
+          "lon": 30.536556
+        },
+        "front": [
+          {
+            "lat": -28.357858,
+            "lon": 30.536653
+          },
+          {
+            "lat": -28.358016,
+            "lon": 30.53646
+          }
+        ],
+        "sourceIds": [
+          "archive_paton_glennie_penn",
+          "archive_holiday_south_africa",
+          "samilitaryhistory_re_report_defence",
+          "archive_narrative_field_operations"
+        ]
+      },
+      {
+        "forceId": "hospital",
+        "label": "Hospital garrison",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -28.358022,
+          "lon": 30.536374
+        },
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "forceId": "kraal",
+        "label": "Kraal",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -28.357584,
+          "lon": 30.53678
+        },
+        "front": [
+          {
+            "lat": -28.357597,
+            "lon": 30.536811
+          },
+          {
+            "lat": -28.357563,
+            "lon": 30.536756
+          }
+        ],
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence"
+        ]
+      },
+      {
+        "forceId": "durnford",
+        "label": "Durnford's Horse",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "strength": 100,
+        "position": {
+          "lat": -28.3478,
+          "lon": 30.5398
+        },
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence",
+          "archive_further_correspondence_respectin",
+          "archive_paton_glennie_penn"
+        ]
+      },
+      {
+        "forceId": "upcher",
+        "label": "Two companies from Helpmekaar",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -28.4461,
+          "lon": 30.4203
+        },
+        "sourceIds": [
+          "archive_narrative_field_operations"
+        ]
+      },
+      {
+        "forceId": "chelmsford",
+        "label": "Chelmsford's column",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "samilitaryhistory_re_report_defence",
+          "archive_further_correspondence_respectin",
+          "archive_narrative_field_operations"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "Drawn after the plan 'Rorke's Drift Post' in Whitworth Porter's History of the Corps of Royal Engineers (1889), with Chard's report and the official Narrative for what each work was. The plan prints no scale: it is sized by the Narrative's thirty yards between the nearest points of the store and the hospital. It is laid round the charted position of the mission and turned so that the side Chard calls south faces the slope of Shiyane (the Oscarberg); 'north', 'south', 'east' and 'west' in the telling are Chard's own bearings, not the chart's. The ledge is put at his four hundred yards. The place of the mealie-bag heaps in the yard, the middle wall of the kraal and every outline are a reconstruction.",
+      "marks": [
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -28.357783,
+              "lon": 30.536819
+            },
+            {
+              "lat": -28.357894,
+              "lon": 30.536731
+            },
+            {
+              "lat": -28.357856,
+              "lon": 30.53667
+            },
+            {
+              "lat": -28.357716,
+              "lon": 30.536781
+            },
+            {
+              "lat": -28.357731,
+              "lon": 30.536805
+            },
+            {
+              "lat": -28.35776,
+              "lon": 30.536783
+            }
+          ],
+          "label": "Storehouse",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -28.358032,
+              "lon": 30.536473
+            },
+            {
+              "lat": -28.358055,
+              "lon": 30.536454
+            },
+            {
+              "lat": -28.358031,
+              "lon": 30.536416
+            },
+            {
+              "lat": -28.358151,
+              "lon": 30.536321
+            },
+            {
+              "lat": -28.358107,
+              "lon": 30.536249
+            },
+            {
+              "lat": -28.357964,
+              "lon": 30.536363
+            }
+          ],
+          "label": "Hospital",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -28.357595,
+              "lon": 30.536821
+            },
+            {
+              "lat": -28.357686,
+              "lon": 30.536749
+            },
+            {
+              "lat": -28.357645,
+              "lon": 30.536683
+            },
+            {
+              "lat": -28.357554,
+              "lon": 30.536755
+            }
+          ],
+          "label": "Cattle kraal"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.357656,
+              "lon": 30.536773
+            },
+            {
+              "lat": -28.357615,
+              "lon": 30.536707
+            }
+          ]
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -28.357696,
+              "lon": 30.536762
+            },
+            {
+              "lat": -28.357748,
+              "lon": 30.536722
+            },
+            {
+              "lat": -28.357703,
+              "lon": 30.536649
+            },
+            {
+              "lat": -28.357651,
+              "lon": 30.536689
+            }
+          ]
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.357856,
+              "lon": 30.53667
+            },
+            {
+              "lat": -28.357886,
+              "lon": 30.536649
+            },
+            {
+              "lat": -28.357937,
+              "lon": 30.536601
+            },
+            {
+              "lat": -28.357989,
+              "lon": 30.536521
+            },
+            {
+              "lat": -28.358026,
+              "lon": 30.536463
+            }
+          ],
+          "label": "South wall: mealie bags and two wagons",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.357647,
+              "lon": 30.536686
+            },
+            {
+              "lat": -28.35768,
+              "lon": 30.536612
+            },
+            {
+              "lat": -28.357704,
+              "lon": 30.536554
+            },
+            {
+              "lat": -28.357745,
+              "lon": 30.536483
+            },
+            {
+              "lat": -28.357814,
+              "lon": 30.536402
+            },
+            {
+              "lat": -28.357867,
+              "lon": 30.536351
+            },
+            {
+              "lat": -28.357903,
+              "lon": 30.536339
+            },
+            {
+              "lat": -28.357936,
+              "lon": 30.536338
+            },
+            {
+              "lat": -28.357971,
+              "lon": 30.536298
+            },
+            {
+              "lat": -28.358028,
+              "lon": 30.536252
+            },
+            {
+              "lat": -28.358071,
+              "lon": 30.536239
+            },
+            {
+              "lat": -28.358101,
+              "lon": 30.536254
+            }
+          ],
+          "label": "North wall: mealie bags",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.357854,
+              "lon": 30.536666
+            },
+            {
+              "lat": -28.357704,
+              "lon": 30.536554
+            }
+          ],
+          "label": "Biscuit boxes",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -28.357764,
+              "lon": 30.536651
+            }
+          ],
+          "label": "Mealie-bag heaps, later the redoubt",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.35778,
+              "lon": 30.536381
+            },
+            {
+              "lat": -28.358101,
+              "lon": 30.536124
+            }
+          ],
+          "label": "Wall"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.357973,
+              "lon": 30.536604
+            },
+            {
+              "lat": -28.358259,
+              "lon": 30.536399
+            }
+          ],
+          "label": "Bank and ditch"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -28.357965,
+              "lon": 30.536805
+            }
+          ],
+          "label": "Cook-house and ovens"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -28.357683,
+              "lon": 30.536465
+            }
+          ],
+          "label": "Bush and trees"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -28.357915,
+              "lon": 30.536208
+            }
+          ],
+          "label": "Garden"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -28.35898,
+              "lon": 30.540205
+            },
+            {
+              "lat": -28.359793,
+              "lon": 30.539561
+            },
+            {
+              "lat": -28.360605,
+              "lon": 30.538916
+            }
+          ],
+          "label": "Ledge of rock and caves",
+          "allegiance": "FRIENDLY"
+        }
+      ],
+      "sourceIds": [
+        "commons_filerorkesdriftpostjpg_whitworth",
+        "samilitaryhistory_re_report_defence",
+        "archive_narrative_field_operations",
+        "archive_paton_glennie_penn",
+        "archive_holiday_south_africa",
+        "archive_further_correspondence_respectin",
+        "samilitaryhistory_anglo_zulu_war",
+        "sahistory_historical_dictionary_zulu"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The crossing",
+        "when": "22 January, afternoon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -28.37,
+            "lon": 30.58
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "The reserve went down to the Mzinyathi, and Dabulamanzi led it. It was four regiments that had not fought at Isandlwana: the uThulwana, the iNdlondlo, the uDloko and the iNdluyengwe.",
+            "caveat": "Who led is disputed. The official Narrative says the regiments 'were commanded by Dabulamanzi'; Mehlokazulu says the attack was led by Dabulamanzi and a man printed 'Yumangwana'; Laband says he held no official command and asserted his royal status; Mitford wrote in 1883 that he 'never held an actual command at all'. The four regiments are Laband's.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.3883,
+                  "lon": 30.615
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.3517,
+                  "lon": 30.5718
+                }
+              }
+            ],
+            "sourceIds": [
+              "sahistory_historical_dictionary_zulu",
+              "archive_narrative_field_operations",
+              "archive_zululand_with_british",
+              "archive_through_zulu_country"
+            ]
+          },
+          {
+            "text": "The iNdluyengwe crossed in the wake of the fugitives and turned north. The uThulwana and the uDloko crossed at a bend of the river, in a chain of linked arms.",
+            "caveat": "This is a Military History Journal article of 1979, a reconstruction without footnotes. The official Narrative says only that they crossed 'below Rorke's Drift'; Chadwick's tour notes of 1978 say about two miles downstream, and the upper crossing is drawn there. Laband has fugitives report 3,000 to 4,000 of the reserve crossing in two columns; Captain Poole's note says fifty companies of the Undi, supported by part of the uDloko, crossed.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.392,
+                  "lon": 30.613
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.3525,
+                  "lon": 30.5665
+                }
+              }
+            ],
+            "tally": [
+              {
+                "label": "The reserve crossing",
+                "value": "3,000 to 4,000 (fugitives' report)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_anglo_zulu_war",
+              "archive_narrative_field_operations",
+              "samilitaryhistory_battle_isandhlwana_def",
+              "sahistory_historical_dictionary_zulu",
+              "archive_macmillans_magazine_vol"
+            ]
+          },
+          {
+            "text": "Not all who came to the river went on. Officers called their men back with the words: \"Against the orders of your king!\"",
+            "caveat": "Colenso and Durnford (1880), who name no witness and write of Zulus who had crossed at Rorke's Drift. In Bishop Colenso's note four wagon-drivers, reported at second hand, say an induna's words at the river saved them. Where on the river this happened is not recorded.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.3705,
+                  "lon": 30.5866
+                },
+                "text": "Some were called back"
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.386,
+                  "lon": 30.58
+                }
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_orders",
+              "said": "has he said you were to cross?",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "archive_history_zulu_war",
+              "archive_cetshwayos_dutchman_cornelius"
+            ]
+          },
+          {
+            "text": "The two bodies met on a small knoll on the Natal side and went on together against Jim's house. They had crossed to ravage the plain below the Helpmekaar heights, to seize the supplies in the depot and to prove their prowess.",
+            "caveat": "The knoll is the Military History Journal's (1979), which gives it no place: it is drawn between the crossings and the post. The three objectives are John Laband's summary; he quotes no Zulu statement for them.",
+            "frame": {
+              "center": {
+                "lat": -28.3665,
+                "lon": 30.561
+              },
+              "spanKm": 6
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.3682,
+                  "lon": 30.5622
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.365,
+                  "lon": 30.5598
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.3665,
+                  "lon": 30.561
+                },
+                "text": "A small knoll (place not recorded)"
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_anglo_zulu_war",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Jim's house, and the first rush",
+        "when": "22 January, 15:15 to about 16:30",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -28.358148,
+            "lon": 30.536989
+          },
+          "spanKm": 1
+        },
+        "shots": [
+          {
+            "text": "Jim's house was no longer an open mission. Its garrison had had the news since 15:15, and had loopholed the two stone buildings and joined them with walls of mealie bags and two wagons.",
+            "caveat": "Chard's report for the hour and the works; the chaplain George Smith for the wall the wagons stood in. The garrison's numbers are Laband's.",
+            "frame": {
+              "center": {
+                "lat": -28.3579,
+                "lon": 30.5365
+              },
+              "spanKm": 0.165
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "north_wall"
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_wall"
+              },
+              {
+                "kind": "HOLD",
+                "force": "kraal"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hospital"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.357939,
+                  "lon": 30.536604
+                },
+                "text": "Two wagons in this wall"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Garrison",
+                "value": "139, of whom 35 sick",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_orders",
+              "said": "he warned them against the entrenched positions of the white men, which are to be passed by",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_paton_glennie_penn",
+              "archive_holiday_south_africa",
+              "sahistory_historical_dictionary_zulu",
+              "archive_narrative_field_operations",
+              "archive_further_correspondence_respectin"
+            ]
+          },
+          {
+            "text": "About a hundred horsemen had been sent to watch the drifts and check the advance. About 16:20, with the regiments close, they rode off towards Helpmekaar.",
+            "caveat": "Chard's report: the men of Durnford's Horse would not obey their officer, and were 'apparently about 100 in number'. The 24th's Historical Records print 16:15.",
+            "frame": {
+              "center": {
+                "lat": -28.3485,
+                "lon": 30.5415
+              },
+              "spanKm": 3.2
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "durnford",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "LEAVE",
+                "force": "durnford",
+                "to": {
+                  "lat": -28.3531,
+                  "lon": 30.4811
+                },
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.3645,
+                  "lon": 30.547
+                },
+                "via": [
+                  {
+                    "lat": -28.3662,
+                    "lon": 30.5535
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.3662,
+                  "lon": 30.5535
+                }
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "archive_paton_glennie_penn"
+            ]
+          },
+          {
+            "text": "About 16:30 the iNdluyengwe came round the southern side of Shiyane and ran at the south wall of the post, five or six hundred men.",
+            "caveat": "The hour, the number and the wall are Chard's, who names no regiment. The regiments are John Laband's, who says the iNdluyengwe was first to attack; the official Narrative names the Tulwana and 'Qikazi' under Dabulamanzi, and Captain Poole's note to Cetshwayo's account fifty companies of the Undi with part of the uDloko.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.361889,
+                  "lon": 30.537076
+                },
+                "start": 0,
+                "end": 0.25
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.358148,
+                  "lon": 30.536989
+                },
+                "front": [
+                  {
+                    "lat": -28.358022,
+                    "lon": 30.537089
+                  },
+                  {
+                    "lat": -28.358273,
+                    "lon": 30.53689
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.25,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "south_wall",
+                "target": "z_indlu",
+                "weapon": "RIFLES",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "The first rush",
+                "value": "500 or 600 (Chard)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_narrative_field_operations",
+              "sahistory_historical_dictionary_zulu",
+              "archive_macmillans_magazine_vol"
+            ]
+          },
+          {
+            "text": "Rifle fire from the wall and from the loopholed storehouse stopped them fifty yards short, with heavy loss. Some went to ground behind the cook-house and the ovens and fired from there.",
+            "frame": {
+              "center": {
+                "lat": -28.3579,
+                "lon": 30.5365
+              },
+              "spanKm": 0.193
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "south_wall",
+                "target": "z_indlu",
+                "weapon": "RIFLES"
+              },
+              {
+                "kind": "LOSS",
+                "force": "z_indlu",
+                "severity": "HEAVY",
+                "start": 0.1,
+                "end": 0.5
+              },
+              {
+                "kind": "ENTER",
+                "force": "z_ovens",
+                "to": {
+                  "lat": -28.357981,
+                  "lon": 30.536816
+                },
+                "from": {
+                  "lat": -28.358148,
+                  "lon": 30.536989
+                },
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "z_ovens",
+                "target": "south_wall",
+                "weapon": "RIFLES",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_narrative_field_operations",
+              "archive_further_correspondence_respectin"
+            ]
+          },
+          {
+            "text": "Most of them never stopped. They swung to their left round the hospital and rushed the mealie bags on the north-west, and were driven back into the bush.",
+            "frame": {
+              "center": {
+                "lat": -28.3579,
+                "lon": 30.5365
+              },
+              "spanKm": 0.193
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.358,
+                  "lon": 30.536228
+                },
+                "via": [
+                  {
+                    "lat": -28.358276,
+                    "lon": 30.536337
+                  },
+                  {
+                    "lat": -28.358169,
+                    "lon": 30.536152
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_indlu",
+                  "north_wall"
+                ],
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "z_indlu",
+                "severity": "HEAVY",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.357983,
+                  "lon": 30.536097
+                },
+                "pace": "WITHDRAW",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_narrative_field_operations"
+            ]
+          },
+          {
+            "text": "The main body came up close behind. Its riflemen lined a ledge of rocks and caves on Shiyane, about four hundred yards off, and fired into the post from the rear.",
+            "caveat": "Chard's distance. Laband writes of sharpshooters on the rocky ledges of Shiyane.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "z_ledge",
+                "to": {
+                  "lat": -28.359793,
+                  "lon": 30.539561
+                },
+                "front": [
+                  {
+                    "lat": -28.35898,
+                    "lon": 30.540205
+                  },
+                  {
+                    "lat": -28.360605,
+                    "lon": 30.538916
+                  }
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "z_ledge",
+                "target": "north_wall",
+                "weapon": "RIFLES",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.361889,
+                  "lon": 30.537076
+                },
+                "via": [
+                  {
+                    "lat": -28.3645,
+                    "lon": 30.547
+                  }
+                ],
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.359793,
+                  "lon": 30.539561
+                },
+                "text": "About 400 yards"
+              }
+            ],
+            "sourceIds": [
+              "archive_narrative_field_operations",
+              "samilitaryhistory_re_report_defence",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "The rest bore further to the left than the first rush. They filled the garden, the hollow road and the bush in great force.",
+            "caveat": "Chard's report; he put all who attacked at about 3,000, and Chadwick's tour notes give the Undi corps as some 3,000 strong. The figure shown beside the main body is that total, which includes the first rush.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.357852,
+                  "lon": 30.536244
+                },
+                "via": [
+                  {
+                    "lat": -28.358285,
+                    "lon": 30.536214
+                  }
+                ],
+                "front": [
+                  {
+                    "lat": -28.357671,
+                    "lon": 30.536542
+                  },
+                  {
+                    "lat": -28.357937,
+                    "lon": 30.536271
+                  }
+                ],
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "FIRE",
+                "force": "z_ledge",
+                "target": "north_wall",
+                "weapon": "RIFLES"
+              }
+            ],
+            "tally": [
+              {
+                "label": "All who attacked",
+                "value": "about 3,000 (Chard)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "samilitaryhistory_battle_isandhlwana_def"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The wall of mealie bags",
+        "when": "22 January, 16:30 to 18:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -28.3579,
+            "lon": 30.5365
+          },
+          "spanKm": 0.165
+        },
+        "shots": [
+          {
+            "text": "The bush had not been cut. Under its cover the regiments came close up to the wall, until they held one side of the mealie bags and the soldiers the other.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.357799,
+                  "lon": 30.536378
+                },
+                "front": [
+                  {
+                    "lat": -28.357671,
+                    "lon": 30.536542
+                  },
+                  {
+                    "lat": -28.357937,
+                    "lon": 30.536271
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_main",
+                  "north_wall"
+                ],
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence"
+            ]
+          },
+          {
+            "text": "Rush after rush went in, from the hospital along the wall as far as the bush reached. Each was met with the bayonet and thrown back.",
+            "caveat": "Chard's report. Laband calls the Zulu assault poorly coordinated.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_main",
+                  "north_wall"
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.358126,
+                  "lon": 30.536205
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_indlu",
+                  "hospital"
+                ],
+                "start": 0.4,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "The fire from the ledge was badly aimed, but it was heavy and it struck the defenders from behind. About 18:00 it drove them from the outer wall, back behind a line of biscuit boxes before the storehouse.",
+            "caveat": "'Badly directed' is Chard's phrase, and the fire from the rocks is the reason he gives for withdrawing. Laband says the withdrawal came as dusk fell.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "z_ledge",
+                "target": "north_wall",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "north_wall",
+                "severity": "LIGHT",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "north_wall",
+                "to": {
+                  "lat": -28.35777,
+                  "lon": 30.536617
+                },
+                "front": [
+                  {
+                    "lat": -28.357838,
+                    "lon": 30.536663
+                  },
+                  {
+                    "lat": -28.357707,
+                    "lon": 30.536571
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_wall",
+                "to": {
+                  "lat": -28.357691,
+                  "lon": 30.536623
+                },
+                "front": [
+                  {
+                    "lat": -28.357662,
+                    "lon": 30.536677
+                  },
+                  {
+                    "lat": -28.357709,
+                    "lon": 30.536574
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_narrative_field_operations",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The hospital",
+        "when": "22 January, after 18:00, towards sunset",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": -28.357935,
+            "lon": 30.536433
+          },
+          "spanKm": 0.138
+        },
+        "shots": [
+          {
+            "text": "The hospital now stood outside the soldiers' line. The regiments had been trying to force it all this time, and now they set its thatch alight.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_indlu",
+                  "hospital"
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.357825,
+                  "lon": 30.53655
+                },
+                "front": [
+                  {
+                    "lat": -28.357872,
+                    "lon": 30.536623
+                  },
+                  {
+                    "lat": -28.357737,
+                    "lon": 30.536514
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "archive_narrative_field_operations",
+              "samilitaryhistory_re_report_defence",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "The soldiers inside fought from room to room and brought out the sick who could be moved. The regiments took the house as it burned.",
+            "caveat": "Chard's report for the defence of the rooms; that the Zulus occupied the hospital as its garrison fell back is Laband's.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                }
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_indlu",
+                  "hospital"
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "hospital",
+                "to": {
+                  "lat": -28.357764,
+                  "lon": 30.536651
+                },
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.358022,
+                  "lon": 30.536374
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "At sunset a body of Zulus stood across the Helpmekaar road, about three miles from the post. A major riding ahead of two companies met them, saw the mission house on fire and marched the companies back.",
+            "caveat": "The official Narrative: Major Spalding, with two companies of the 24th under Major Upcher, took the fugitives' word that the post had fallen. The marker shows how far Spalding himself came; the companies were behind him. Which Zulus these were is not recorded.",
+            "frame": {
+              "center": {
+                "lat": -28.402,
+                "lon": 30.479
+              },
+              "spanKm": 17
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "z_road",
+                "to": {
+                  "lat": -28.3838,
+                  "lon": 30.5022
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "upcher",
+                "to": {
+                  "lat": -28.3861,
+                  "lon": 30.4993
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.3838,
+                  "lon": 30.5022
+                },
+                "text": "Zulus across the road"
+              },
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.3579,
+                  "lon": 30.5365
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "upcher",
+                "to": {
+                  "lat": -28.4461,
+                  "lon": 30.4203
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "archive_narrative_field_operations"
+            ]
+          },
+          {
+            "text": "With the hospital burning, the regiments tried hard to fire the roof of the storehouse as well. In the yard the soldiers made two heaps of mealie bags into a redoubt.",
+            "caveat": "Chard's report. That the heaps stood before the store is the Military History Journal's (1979); Laband has the redoubt overlooking the kraal.",
+            "frame": {
+              "center": {
+                "lat": -28.357764,
+                "lon": 30.536651
+              },
+              "spanKm": 0.11
+            },
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -28.357764,
+                  "lon": 30.536651
+                },
+                "text": "The redoubt"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hospital"
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_main",
+                  "north_wall"
+                ]
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "samilitaryhistory_anglo_zulu_war",
+              "sahistory_historical_dictionary_zulu",
+              "archive_further_correspondence_respectin"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The night",
+        "when": "22 to 23 January, dark to about 04:00",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -28.357812,
+            "lon": 30.536661
+          },
+          "spanKm": 0.121
+        },
+        "shots": [
+          {
+            "text": "As darkness came on the post was surrounded. Rushes at the stone cattle kraal on the east drove the soldiers from its outer wall and then from its middle wall, and there they held.",
+            "caveat": "Chard's report for the walls given up; Laband says the Zulus attacked the stone kraal on the eastern side.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_ovens",
+                "to": {
+                  "lat": -28.357549,
+                  "lon": 30.536807
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "z_ovens",
+                  "kraal"
+                ],
+                "start": 0.35,
+                "end": 0.65
+              },
+              {
+                "kind": "MOVE",
+                "force": "kraal",
+                "to": {
+                  "lat": -28.357673,
+                  "lon": 30.536709
+                },
+                "front": [
+                  {
+                    "lat": -28.357688,
+                    "lon": 30.536739
+                  },
+                  {
+                    "lat": -28.357654,
+                    "lon": 30.536684
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.65,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_ovens",
+                "to": {
+                  "lat": -28.357607,
+                  "lon": 30.536762
+                },
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "sahistory_historical_dictionary_zulu",
+              "archive_further_correspondence_respectin"
+            ]
+          },
+          {
+            "text": "The burning hospital lit the ground for the soldiers' rifles. Unsettled by their heavy losses and by night fighting they did not know, the regiments held back from further full assaults.",
+            "caveat": "The second sentence is Laband's judgement. Chard reports several assaults attempted and repulsed in the night.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "north_wall",
+                "target": "z_main",
+                "weapon": "RIFLES"
+              },
+              {
+                "kind": "FIRE",
+                "force": "kraal",
+                "target": "z_ovens",
+                "weapon": "RIFLES"
+              },
+              {
+                "kind": "LOSS",
+                "force": "z_main",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.357799,
+                  "lon": 30.536378
+                },
+                "front": [
+                  {
+                    "lat": -28.357671,
+                    "lon": 30.536542
+                  },
+                  {
+                    "lat": -28.357937,
+                    "lon": 30.536271
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_wall"
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "They kept up a heavy fire until around midnight. Then it died away, and about 04:00 it ceased.",
+            "caveat": "'Around midnight' is Laband's; Chard's report as printed for Parliament says the attack kept its vigour until after midnight. The hour the firing ceased is Chard's.",
+            "events": [
+              {
+                "kind": "BURN",
+                "at": {
+                  "lat": -28.358152,
+                  "lon": 30.536267
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "z_main",
+                "target": "north_wall",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "z_ledge",
+                "target": "north_wall",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.357852,
+                  "lon": 30.536244
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.357983,
+                  "lon": 30.536097
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_ovens",
+                "to": {
+                  "lat": -28.357981,
+                  "lon": 30.536816
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "sahistory_historical_dictionary_zulu",
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The morning",
+        "when": "23 January, daybreak to about 08:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -28.3579,
+            "lon": 30.5365
+          },
+          "spanKm": 1.6
+        },
+        "shots": [
+          {
+            "text": "By daybreak the regiments were out of sight, over the hill to the south-west. About 07:00 a large body showed again on the hills there and came slowly on.",
+            "caveat": "Chard's report, his hours and his bearings.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "z_indlu",
+                "to": {
+                  "lat": -28.364519,
+                  "lon": 30.537235
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "LEAVE",
+                "force": "z_ovens",
+                "to": {
+                  "lat": -28.364519,
+                  "lon": 30.537235
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "LEAVE",
+                "force": "z_ledge",
+                "to": {
+                  "lat": -28.364519,
+                  "lon": 30.537235
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.364519,
+                  "lon": 30.537235
+                },
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.362561,
+                  "lon": 30.536917
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin"
+            ]
+          },
+          {
+            "text": "About 08:00 Chelmsford's column came in sight, marching from Isandlwana. The regiments knew it was coming, and they fell back before it.",
+            "caveat": "Chard writes 'the third column'; the official Narrative has Chelmsford's force leave Isandlwana about 04:00. That the Zulus withdrew because they knew of its approach is Laband's. Where the column first showed is not recorded.",
+            "frame": {
+              "center": {
+                "lat": -28.3485,
+                "lon": 30.5415
+              },
+              "spanKm": 5.5
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "chelmsford",
+                "to": {
+                  "lat": -28.3352,
+                  "lon": 30.5517
+                },
+                "from": {
+                  "lat": -28.3244,
+                  "lon": 30.5666
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "z_main",
+                "to": {
+                  "lat": -28.364519,
+                  "lon": 30.537235
+                },
+                "pace": "WITHDRAW",
+                "start": 0.4,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "archive_narrative_field_operations",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "Dabulamanzi was among the horsemen as they went. He said his men were so tired that they were glad the column did not attack them.",
+            "caveat": "A Zulu version passed on by Bishop Schreuder in a letter of 3 March 1879, as Colenso and Durnford quote it. Norris-Newman, riding with the column, saw a Zulu force going back and burning kraals along the Buffalo, and concluded that it had raided the border; the inference is his. Which way the regiments went is not recorded, and none is drawn.",
+            "frame": {
+              "center": {
+                "lat": -28.3485,
+                "lon": 30.5415
+              },
+              "spanKm": 5.5
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "z_main",
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "chelmsford"
+              }
+            ],
+            "sourceIds": [
+              "archive_history_zulu_war",
+              "archive_zululand_with_british"
+            ]
+          },
+          {
+            "text": "The column marched in to a post the soldiers still held. Its men killed the wounded and exhausted Zulus they found round it.",
+            "caveat": "Ian Knight and John Laband both write of the killing of the wounded.",
+            "frame": {
+              "center": {
+                "lat": -28.3485,
+                "lon": 30.5415
+              },
+              "spanKm": 5.5
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "chelmsford",
+                "to": {
+                  "lat": -28.357732,
+                  "lon": 30.536325
+                },
+                "via": [
+                  {
+                    "lat": -28.3489,
+                    "lon": 30.5355
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "archive_narrative_field_operations",
+              "samilitaryhistory_re_report_defence",
+              "archive_further_correspondence_respectin",
+              "anglozuluwar_ian_knight_theres",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "The reserve had failed, and had lost very heavily after fighting all the afternoon and night. It had met the white men behind their defences, not in the open field. Its dead are put at from three hundred to six hundred, and the garrison's at seventeen.",
+            "caveat": "The first sentence is the Zulu deserter's, whose statement Mr Drummond took. Mehlokazulu heard that about 300 were killed; Chard reckoned about 350; the official Narrative says about 400 bodies were found round the post; Laband thinks about 600 probably died, and gives the garrison's dead.",
+            "frame": {
+              "center": {
+                "lat": -28.3579,
+                "lon": 30.5365
+              },
+              "spanKm": 0.193
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "north_wall"
+              },
+              {
+                "kind": "HOLD",
+                "force": "chelmsford"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Zulu dead (Mehlokazulu heard)",
+                "value": "about 300",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Zulu dead (Chard)",
+                "value": "about 350",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Zulu bodies found (Narrative)",
+                "value": "about 400",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Zulu dead (Laband)",
+                "value": "probably about 600",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Garrison dead",
+                "value": "17",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_jim",
+              "said": "we can win against white men with firearms if we force them to give battle in the open field, outside their defences",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "archive_history_zulu_war",
+              "archive_cetshwayos_dutchman_cornelius",
+              "samilitaryhistory_re_report_defence",
+              "archive_narrative_field_operations",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          },
+          {
+            "text": "Dabulamanzi told the king that he had stormed and taken the house, and admitted that he had suffered heavily. Mehlokazulu said of him that year: \"not a good general; he is too hasty\".",
+            "caveat": "The first is from the narrative Captain Poole took down from Cetshwayo, which says the king had 'most imperfect news' of the fight. Mehlokazulu spoke after his capture in 1879 and was not with the reserve. Laband says Dabulamanzi retired in disgrace to eZuluwini.",
+            "frame": {
+              "center": {
+                "lat": -28.3579,
+                "lon": 30.5365
+              },
+              "spanKm": 0.193
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "north_wall"
+              }
+            ],
+            "sourceIds": [
+              "archive_macmillans_magazine_vol",
+              "archive_zululand_with_british",
+              "sahistory_historical_dictionary_zulu"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The attack on Jim's house failed with heavy loss; the reserve fell back on the morning of 23 January as Chelmsford's column came in sight.",
+      "sourceIds": [
+        "archive_history_zulu_war",
+        "samilitaryhistory_re_report_defence",
+        "archive_further_correspondence_respectin"
+      ]
+    }
+  },
+  "editorialNote": "The dialogue is reconstructed. No account of any discussion at the river is in the sources, and nearly everything known of the Zulu side was taken down by Europeans afterwards: a deserter's statement taken by a Mr Drummond and printed in The Times; Mehlokazulu's statement after his capture, printed by Norris-Newman; four wagon-drivers' words in Bishop Colenso's notes to Vijn's journal; Cetshwayo's account taken down by Captain Poole; Mitford's book of 1883; and the histories of Laband and Knight. The decision is put to Dabulamanzi, more than the sources establish: the Narrative says the regiments were commanded by him, Mitford that he never held a command, Laband that he held none officially. The words given to Vumandaba were stated by wagon-drivers who named no one and are reported by Bishop Colenso at second hand; that he was Vumandaba is the Bishop's inference ('it appears'), and the words show only that some men were turned back, not that anyone argued with Dabulamanzi. He was induna of the uMcijo, not of the reserve. Mavumengwana is recorded with the reserve as it moved round Isandlwana, not at the river. The rest of both reports is drawn from documented facts. Zibhebhu is left out: nothing verified puts him at the river. Both ages rest on Laband's approximate birth years. Zulu speakers are narrated in South African English, by convention. None of the three options is recorded as weighed. Turning back was done by part of the army; the raid is posed from Laband's summary of the reserve's aims and Norris-Newman's burning kraals. Where the reserve crossed is plotted as zones after Mehlokazulu, who was not with it. Regimental ages and shields are Laband's; strengths are the deserter's, who speaks of an 'Ulundi corps'. Left out as unsourced: the washing of spears, a horn formation at the post, captured rifles, a dawn salute, and what the reserve knew of the garrison. Archival: Dabulamanzi's portrait, cropped from a group photograph dated only 'before 1886' and identified only by its Wikimedia Commons description; a Rijksmuseum print of Isandlwana (CC0); and a British Library plate of 1882 of Zulu soldiers (public domain), not these regiments. Both prints are marked as made afterwards. Mavumengwana's and Vumandaba's portraits are AI-generated and marked so; no likeness was found. The flag is a modern, unofficial Wikimedia Commons design chosen by the project's owner: no flag of the kingdom of 1879 was found. The eighteen papers are redrawn in the sources' words, captioned with who took each down and when; later statements are quoted only for earlier things. No period map or weather picture is shown. Coordinates, roads, rivers and relief are modern open data. The plotting-room skin is a placeholder drawn for a later era.",
+  "sources": [
+    {
+      "sourceId": "archive_history_zulu_war",
+      "title": "History of the Zulu War and Its Origin (Frances Colenso and Edward Durnford, 1880), full text",
+      "url": "https://archive.org/download/historyofzuluwar00colerich/historyofzuluwar00colerich_djvu.txt",
+      "publisher": "Chapman and Hall, London, 1880 (Internet Archive scan)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_narrative_field_operations",
+      "title": "Narrative of the Field Operations connected with the Zulu War of 1879",
+      "url": "https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt",
+      "publisher": "War Office, Intelligence Branch, 1881 (Internet Archive scan)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_macmillans_magazine_vol",
+      "title": "Macmillan's Magazine vol. XLI (Nov 1879-Apr 1880), incl. 'Cetywayo's Story of the Zulu Nation and the War'",
+      "url": "https://archive.org/download/macmillansmagazi41macmuoft/macmillansmagazi41macmuoft_djvu.txt",
+      "publisher": "Macmillan's Magazine, February 1880 (Internet Archive scan)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_cetshwayos_dutchman_cornelius",
+      "title": "Cetshwayo's Dutchman (Cornelius Vijn, with Bishop Colenso's notes, 1880)",
+      "url": "https://archive.org/download/cetshwayosdutchm00cornrich/cetshwayosdutchm00cornrich_djvu.txt",
+      "publisher": "Longmans, Green, London, 1880 (Internet Archive scan)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_through_zulu_country",
+      "title": "Through the Zulu Country: Its Battlefields and Its People (Bertram Mitford, 1883)",
+      "url": "https://archive.org/download/throughzulucount00mitfrich/throughzulucount00mitfrich_djvu.txt",
+      "publisher": "Kegan Paul, Trench, London, 1883 (Internet Archive scan)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "sahistory_historical_dictionary_zulu",
+      "title": "Historical Dictionary of the Zulu Wars (John Laband, 2009), PDF hosted by South African History Online (an unofficial scan; hosting provenance unclear)",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files/john_laband_historical_dictionary_of_the_zulu_wabook4me.org_.pdf",
+      "publisher": "Scarecrow Press, 2009 (PDF hosted by South African History Online)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "anglozuluwar_we_children_isandlwana",
+      "title": "We, 'The children of Isandlwana': Isandlwana and Rorke's Drift revisited (Themba Mthethwa)",
+      "url": "https://www.anglozuluwar.com/images/Journal_9/Metetwas_article_1.pdf",
+      "publisher": "Anglo Zulu War Historical Society Journal 9",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "samilitaryhistory_re_report_defence",
+      "title": "RE report on the defence of Rorke's Drift (Chard's report, enclosed by the Commanding Royal Engineer, 12 Feb 1879)",
+      "url": "https://samilitaryhistory.org/misc/rorke.html",
+      "publisher": "South African Military History Society",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_history_zulu_war_2",
+      "title": "History of the Zulu War and its Origin (F. E. Colenso and E. Durnford, 1880)",
+      "url": "https://archive.org/download/historyzuluwara01colegoog/historyzuluwara01colegoog_djvu.txt",
+      "publisher": "Chapman and Hall, London, 1880 (Internet Archive, Google scan)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_story_zulu_campaign",
+      "title": "The Story of the Zulu Campaign (Ashe and Wyatt-Edgell, 1880)",
+      "url": "https://archive.org/download/storyzulucampai00edgegoog/storyzulucampai00edgegoog_djvu.txt",
+      "publisher": "Sampson Low, London, 1880 (Internet Archive, Google scan)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_through_zulu_country_2",
+      "title": "Through the Zulu Country: its battlefields and its people (Bertram Mitford, 1883)",
+      "url": "https://archive.org/stream/throughzulucount00mitfrich/throughzulucount00mitfrich_djvu.txt",
+      "publisher": "Kegan Paul, Trench, London, 1883 (Internet Archive scan)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "samilitaryhistory_anglo_zulu_war",
+      "title": "The Anglo-Zulu War of 1879: Isandlwana and Rorke's Drift (Military History Journal Vol 4 No 4, Zulu War Centenary Issue, January 1979)",
+      "url": "http://samilitaryhistory.org/vol044gc.html",
+      "publisher": "South African Military History Society",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "anglozuluwar_ian_knight_theres",
+      "title": "Ian Knight, 'There's A Lot of People Who Say They Were At Rorke's Drift', Anglo Zulu War Historical Society Journal 33",
+      "url": "https://www.anglozuluwar.com/images/Journal_33/Theres_A_Lot_of_People_Who_Say_They_Were_At_Rorkes_Drift.pdf",
+      "publisher": "Anglo Zulu War Historical Society",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_zululand_with_british",
+      "title": "In Zululand with the British Throughout the War of 1879 (Charles L. Norris-Newman, 1880), full-text OCR; prints on pp. 79-86 the long statement of Mehlokazulu kaSihayo (Meshla Kwa Zulu), taken after his surrender in August 1879",
+      "url": "https://archive.org/download/inzululandwithb00newmgoog/inzululandwithb00newmgoog_djvu.txt",
+      "publisher": "W. H. Allen, London, 1880 (Internet Archive, Google scan)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "scientiamilitaria_zulu_strategic_tactica",
+      "title": "Zulu strategic and tactical options in the face of the British invasion of January 1879 (John Laband), Scientia Militaria 28(1), 1998",
+      "url": "https://scientiamilitaria.journals.ac.za/pub/article/download/198/244",
+      "publisher": "Scientia Militaria, South African Journal of Military Studies (Stellenbosch), open access",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "anglozuluwar_guided_rather_by",
+      "title": "'Guided Rather By Accident'; The Opening Zulu Movements at Isandlwana (Ian Knight), Journal of the Anglo Zulu War Historical Society no. 29",
+      "url": "https://www.anglozuluwar.com/images/Journal_29/Initial_Zulu_Movements.pdf",
+      "publisher": "Anglo Zulu War Historical Society (free PDF)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "anglozuluwar_zulu_old_school",
+      "title": "'A Zulu of the Old School'; The Life and Death of Mehlokazulu kaSihayo (Ian Knight), Journal of the Anglo Zulu War Historical Society no. 39",
+      "url": "https://www.anglozuluwar.com/images/Journal_39/A_Zulu_Of_The_Old_School.pdf",
+      "publisher": "Anglo Zulu War Historical Society (free PDF)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "samilitaryhistory_battle_isandhlwana_def",
+      "title": "The Battle of Isandhlwana and the Defence of Rorke's Drift (G. A. Chadwick), Military History Society tour notes, May 1978, National Monuments Council",
+      "url": "http://samilitaryhistory.org/misc/isangc.html",
+      "publisher": "South African Military History Society (G. A. Chadwick)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "commons_rijks_425_13",
+      "title": "Rijksmuseum RP-F-2001-7-425-13 (Zululand-Isandwahla): Wikimedia Commons file page carrying the museum's record",
+      "url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Isandlwana_en_Fort_Pearson_te_Zoeloeland_Zululand-Isandwahla_(titel_op_object)_Zululand-Fort_Pearson_(titel_op_object),_RP-F-2001-7-425-13.jpg",
+      "publisher": "Rijksmuseum Amsterdam, via Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ll1882_pg279",
+      "title": "LL1882 pg279 ZULU SOLDIERS AND KRAAL.jpg: Wikimedia Commons file page (British Library Mechanical Curator, from Leyland's A Holiday in South Africa)",
+      "url": "https://commons.wikimedia.org/wiki/File:LL1882_pg279_ZULU_SOLDIERS_AND_KRAAL.jpg",
+      "publisher": "British Library, via Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_dabulamanzi_kampande_with_warriors",
+      "title": "File:Dabulamanzi KaMpande with warriors.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Dabulamanzi_KaMpande_with_warriors.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_filedabulamanzi_kampande_cropped",
+      "title": "File:Dabulamanzi KaMpande cropped.jpg (photograph, unknown author, before 1886)",
+      "url": "https://commons.wikimedia.org/wiki/File:Dabulamanzi_KaMpande_cropped.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_of_zulu",
+      "title": "Flag of Zulu.png: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Zulu.png",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "sahistory_zulus_i_knight",
+      "title": "The Zulus (I. Knight, Osprey Men-at-Arms, hosted by South African History Online)",
+      "url": "https://sahistory.org.za/sites/default/files/archive-files3/ian_knight_angus_mcbride_the_zulusbookos.org_.pdf",
+      "publisher": "Osprey Publishing (PDF hosted by South African History Online)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_further_correspondence_respectin",
+      "title": "Further Correspondence respecting the Affairs of South Africa (in continuation of C-2252 of March 1879): Chard's report (printed twice), Spalding's report, Gardner's statement, Schermbrucker's letter",
+      "url": "https://archive.org/download/india.history.resource.106724/106724_djvu.txt",
+      "publisher": "Parliamentary Paper 1879, scan on archive.org (India Office collection); likely C.2260 but the OCR title page does not give the number",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "commons_filerorkesdriftpostjpg_whitworth",
+      "title": "File:Rorke's.Drift.Post.jpg (Whitworth Porter, History of the Corps of Royal Engineers, Vol. II, 1889)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rorke%27s.Drift.Post.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "archive_paton_glennie_penn",
+      "title": "Paton, Glennie and Penn Symons, Historical Records of the 24th Regiment (1892), full-text djvu",
+      "url": "https://archive.org/download/historicalrecor00symogoog/historicalrecor00symogoog_djvu.txt",
+      "publisher": "Simpkin, Marshall, London, 1892 (Internet Archive, Google scan)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_holiday_south_africa",
+      "title": "A Holiday in South Africa (1882), chapter XII 'The Defence of Rorke's Drift', reprinting 'an eyewitness' from the Natal Mercury Press",
+      "url": "https://archive.org/download/holidayinsouthaf00leyl/holidayinsouthaf00leyl_djvu.txt",
+      "publisher": "A Holiday in South Africa, 1882, reprinting the Natal Mercury's narrative (archive.org full text)",
+      "kind": "SECONDARY"
+    }
+  ]
+}

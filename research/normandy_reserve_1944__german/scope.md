@@ -1,0 +1,8 @@
+# Scope: normandy_reserve_1944__german
+
+- **Battle:** Normandy: the corps reserve
+- **Date:** 1944-06-06
+- **Faction:** German LXXXIV Corps (General der Artillerie Erich Marcks, at St-Lô)
+- **Decision moment:** Headquarters of LXXXIV Corps at St-Lô, about 04:00 on 6 June 1944 (hours as the US Army history gives them, in British Double Summer Time; say so). Since about 01:30 reports of parachutists have come in from both ends of the corps front, east of the Orne and round Ste-Mère-Église; Seventh Army has ordered the highest alert; the chief of staff of Seventh Army holds that the invasion has begun, a minority view. No landing from the sea has been reported. The corps reserve is Kampfgruppe Meyer (the 915th Grenadier Regiment and the Fusilier battalion of the 352nd Division), near Bayeux. Marcks decides whether to send it west toward Carentan and Isigny against the reported airborne landings (what was done, at 04:00 by Harrison; the report that prompted it proved unfounded), to hold it where it is behind the coast, or to send it east toward the Orne. The scouts corrected the hour from 03:10 to 04:00. No free copy of the corps or army telephone log was found; the hours rest on the official histories that quote them, and they conflict on the alert (01:40 or 02:15).
+- **Theater:** NORMANDY_COAST (built November 2026). **Skin:** wwii-plotting-room.
+- **Campaign:** one of five D-Day decision briefings; shared briefs, helpers, scouts, period maps and traces in `research/normandy_1944__common/`. The scout files in `scouts/` are copies of the shared ones that bear on this decision (several are shared with the other D-Day briefings: a claim verified in one dossier may be copied with its ballots to another, `copyclaim.py`).

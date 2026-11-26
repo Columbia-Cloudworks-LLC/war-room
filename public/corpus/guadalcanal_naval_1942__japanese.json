@@ -1,0 +1,3006 @@
+{
+  "briefingId": "guadalcanal_naval_1942__japanese",
+  "battleId": "guadalcanal_naval_1942",
+  "factionName": "Japanese Combined Fleet (Yamamoto)",
+  "commanderTitle": "Commander-in-Chief, Combined Fleet",
+  "commander": {
+    "rank": "Admiral",
+    "name": "Yamamoto Isoroku",
+    "sourceIds": [
+      "pwencycl_yamamoto_isoroku",
+      "commons_yamamoto_portrait"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/portraits/yamamoto.jpg",
+        "width": 915,
+        "height": 1297,
+        "credit": "Unknown photographer. Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg"
+      },
+      "dated": "by 1943",
+      "crop": {
+        "x": 0.183,
+        "y": 0.04,
+        "w": 0.635,
+        "h": 0.56
+      },
+      "sourceIds": [
+        "commons_yamamoto_portrait"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National flag of Japan (Hinomaru, the sun disc flag), the de facto national flag throughout the Meiji era to 1999",
+    "image": {
+      "file": "exhibits/guadalcanal_landing_1942/portraits/flag-japan.png",
+      "width": 250,
+      "height": 167,
+      "credit": "Vector drawing, Wikimedia Commons (Flag of Japan.svg)",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+    },
+    "sourceIds": [
+      "wikipedia_flag_of_japan"
+    ]
+  },
+  "setting": {
+    "location": "Combined Fleet headquarters",
+    "localTime": "Evening",
+    "dateLabel": "13 November 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "SOLOMON_ISLANDS",
+  "accentPool": [
+    "en-JP"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Vice Admiral",
+      "name": "Ugaki Matome",
+      "post": "Chief of Staff, Combined Fleet",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 52
+      },
+      "sourceIds": [
+        "pacificwrecks_vice_admiral_matome",
+        "pwencycl_pacific_war_online_4"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_naval_1942/portraits/ugaki.jpg",
+          "width": 864,
+          "height": 1348,
+          "credit": "Unknown photographer. Wikimedia Commons",
+          "license": "Public domain (PD-Japan-oldphoto)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Matome_Ugaki.jpg"
+        },
+        "dated": "before 1946",
+        "crop": {
+          "x": 0.285,
+          "y": 0.05,
+          "w": 0.45,
+          "h": 0.36
+        },
+        "sourceIds": [
+          "commons_ugaki_portrait"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Rear Admiral",
+      "name": "Tanaka Raizo",
+      "post": "Commander, Destroyer Squadron 2 and the transport convoy, by signal",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 50
+      },
+      "sourceIds": [
+        "pwencycl_pacific_war_online"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/tenaru_1942/portraits/tanaka.jpg",
+          "width": 960,
+          "height": 1194,
+          "credit": "Unknown photographer; US Naval History and Heritage Command photo NH 63429. Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Raizo_Tanaka.jpg"
+        },
+        "dated": "1939-1945",
+        "crop": {
+          "x": 0.216,
+          "y": 0.06,
+          "w": 0.547,
+          "h": 0.55
+        },
+        "sourceIds": [
+          "commons_tanaka_portrait"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_plan",
+  "nodes": {
+    "ops_plan": {
+      "nodeId": "ops_plan",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The plan, and where it stands",
+      "summaryText": "The bombardment that was to silence the airfield did not happen. Hiei is crippled off Savo; the convoy was turned back and has sailed again.",
+      "transcript": "Admiral, your orders were that the bombardment forces hammer Henderson Field while Admiral Tanaka lands the soldiers. The bombardment group was to enter the channel and reduce the airfield and the fighter strip to uselessness, so that the enemy's aircraft could not trouble the reinforcements on their way. That is what Haruna and Kongo did in October, when they shelled the field for eighty minutes. Last night it was not done. The bombardment force met enemy ships off Guadalcanal; Hiei was hit by more than eighty shells, and she retired with the rest of the bombardment force. At daylight the enemy's aircraft found Hiei near Savo, crippled and on fire, cruising slowly in circles. During the night battle Admiral Tanaka was ordered to lead the convoy back to the Shortlands; he headed south again this afternoon. The American airfields on Guadalcanal are still in operation.",
+      "mapState": {
+        "center": {
+          "lat": -8,
+          "lon": 158.5
+        },
+        "zoom": 2.2,
+        "overlayType": "SEA_LANES",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "Henderson Field"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_plan_0",
+          "triggerTerm": "The bombardment force met enemy ships",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "intel_night"
+        },
+        {
+          "anchorId": "a_ops_plan_1",
+          "triggerTerm": "lead the convoy back to the Shortlands",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_convoy"
+        },
+        {
+          "anchorId": "a_ops_plan_2",
+          "triggerTerm": "still in operation",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_guadalcanal_first_offensive_2",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the airfield to be hammered",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ],
+            "then": {
+              "kind": "SWEEP",
+              "note": "Tanaka lands the soldiers",
+              "refs": [
+                {
+                  "lat": -7.0728,
+                  "lon": 155.8803,
+                  "label": "Shortlands (Faisi)"
+                },
+                {
+                  "lat": -7.9625,
+                  "lon": 158,
+                  "label": "The Slot"
+                },
+                {
+                  "lat": -9.62,
+                  "lon": 160.2,
+                  "label": "Guadalcanal"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 5,
+            "note": "the airfield and the fighter strip",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "October",
+            "note": "Haruna and Kongo: shelled for eighty minutes",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "last night",
+            "note": "not done",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "last night",
+            "note": "Hiei hit by more than eighty shells",
+            "refs": [
+              {
+                "lat": -9.1308,
+                "lon": 159.8125,
+                "label": "Savo Island"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_hiei"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "side": "ENEMY",
+            "earlier": "at daylight",
+            "note": "found by the enemy's aircraft",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "unit_hiei"
+              }
+            ],
+            "then": {
+              "kind": "CIRCLE",
+              "radiusKm": 20,
+              "note": "crippled and on fire, cruising in circles",
+              "refs": [
+                {
+                  "lat": -9.1308,
+                  "lon": 159.8125,
+                  "label": "Savo Island"
+                }
+              ]
+            }
+          },
+          "frame": {
+            "center": {
+              "lat": -9.2,
+              "lon": 159.9
+            },
+            "zoom": 5.5
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "RECALLED",
+            "earlier": "last night",
+            "note": "the convoy ordered back to the Shortlands",
+            "refs": [
+              {
+                "featureId": "site_shortland"
+              },
+              {
+                "lat": -7.9625,
+                "lon": 158,
+                "label": "The Slot"
+              },
+              {
+                "lat": -9.62,
+                "lon": 160.2,
+                "label": "Guadalcanal"
+              }
+            ],
+            "then": {
+              "kind": "MOVE",
+              "leg": "BOUND",
+              "note": "south again this afternoon",
+              "refs": [
+                {
+                  "featureId": "site_shortland"
+                },
+                {
+                  "lat": -7.9625,
+                  "lon": 158,
+                  "label": "The Slot"
+                },
+                {
+                  "lat": -9.62,
+                  "lon": 160.2,
+                  "label": "Guadalcanal"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "still in operation",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "intel_night": {
+      "nodeId": "intel_night",
+      "parentId": "ops_plan",
+      "advisorRole": "OPS",
+      "title": "The bombardment force's account",
+      "summaryText": "They fired on the enemy's ships instead of the airfield and think they sank several, but are not sure. Hiei took more than eighty hits and is crippled near Savo under air attack.",
+      "transcript": "Admiral, Hiei and Kirishima had planned to bombard the airfield on Guadalcanal while the transports unloaded their men. Hiei was leading Kirishima in to do it. When they saw the enemy's ships, they bombarded them instead. Their officers think they sank several, but the guns were loaded with the special ammunition for the airfield, and they are not sure. Their fire control was visual; they had no radar fire control. Hiei was hit by more than eighty shells, and she retired with the rest of the force. At daylight the enemy's aircraft found her near Savo, crippled and on fire, cruising slowly in circles. They have bombed and strafed her through the day.",
+      "mapState": {
+        "center": {
+          "lat": -9.05,
+          "lon": 159.85
+        },
+        "zoom": 5.5,
+        "overlayType": "SEA_LANES",
+        "crosshairTarget": {
+          "lat": -9.1308,
+          "lon": 159.8125,
+          "label": "Near Savo Island"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_night_0",
+          "triggerTerm": "think they sank several",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        },
+        {
+          "anchorId": "a_intel_night_1",
+          "triggerTerm": "the transports unloaded their men",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_convoy"
+        },
+        {
+          "anchorId": "a_intel_night_2",
+          "triggerTerm": "the enemy's aircraft found her",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_ussbs_interrogations_japanese",
+        "ibiblio_ussbs_interrogations_japanese_2"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "last night",
+            "note": "the airfield to be bombarded",
+            "refs": [
+              {
+                "lat": -9.4281,
+                "lon": 160.0547,
+                "label": "Henderson Field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_hiei_jul1942"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_hiei_jul1942"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hiei_night",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hiei_night",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hiei_night"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hiei_night",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_hiei"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "side": "ENEMY",
+            "earlier": "at daylight",
+            "note": "found by the enemy's aircraft",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "unit_hiei"
+              }
+            ],
+            "then": {
+              "kind": "CIRCLE",
+              "radiusKm": 20,
+              "note": "crippled and on fire, cruising in circles",
+              "refs": [
+                {
+                  "lat": -9.1308,
+                  "lon": 159.8125,
+                  "label": "Savo Island"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_hiei_night",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_hiei"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "side": "ENEMY",
+            "note": "bombed and strafed through the day",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "unit_hiei"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_hiei_night",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "log_convoy": {
+      "nodeId": "log_convoy",
+      "parentId": "ops_plan",
+      "advisorRole": "LOGISTICS",
+      "title": "The convoy",
+      "summaryText": "Eleven transports and twelve destroyers, about 10,000 troops and 10,000 tons: the largest convoy yet. No carriers in close support; air cover is weak. The men are critically needed.",
+      "transcript": "Admiral, I have eleven transports and cargo ships and twelve destroyers, the largest convoy we have yet used in the Solomons. They carry about ten thousand troops, of the Two Hundred and Twenty-ninth and Two Hundred and Thirtieth Regiments of the Thirty-eighth Division and other units, and ten thousand tons of supplies. My flagship Hayashio led them out of the Shortlands at 18:00 on the twelfth. During the night battle I was ordered back, and I have headed south again this afternoon. No aircraft carriers are committed to the close support of this operation, and the convoy's air cover is weak. After the October defeat I suggested that our defenses be pulled back closer to Rabaul. But these men are critically needed on Guadalcanal.",
+      "mapState": {
+        "center": {
+          "lat": -7.8,
+          "lon": 157.6
+        },
+        "zoom": 3,
+        "overlayType": "SEA_LANES",
+        "crosshairTarget": {
+          "lat": -7.0728,
+          "lon": 155.8803,
+          "label": "Shortland anchorage"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_convoy_0",
+          "triggerTerm": "the convoy's air cover is weak",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        },
+        {
+          "anchorId": "a_log_convoy_1",
+          "triggerTerm": "ordered back",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_shortland"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_convoy",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_shortland"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_convoy",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "earlier": "18:00, the twelfth",
+            "note": "Hayashio leading the convoy out",
+            "refs": [
+              {
+                "featureId": "site_shortland"
+              },
+              {
+                "lat": -7.9625,
+                "lon": 158,
+                "label": "The Slot"
+              },
+              {
+                "lat": -9.62,
+                "lon": 160.2,
+                "label": "Guadalcanal"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_convoy",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "RECALLED",
+            "earlier": "last night",
+            "note": "ordered back",
+            "refs": [
+              {
+                "featureId": "site_shortland"
+              },
+              {
+                "lat": -7.9625,
+                "lon": 158,
+                "label": "The Slot"
+              },
+              {
+                "lat": -9.62,
+                "lon": 160.2,
+                "label": "Guadalcanal"
+              }
+            ],
+            "then": {
+              "kind": "MOVE",
+              "leg": "BOUND",
+              "note": "south again this afternoon",
+              "refs": [
+                {
+                  "featureId": "site_shortland"
+                },
+                {
+                  "lat": -7.9625,
+                  "lon": 158,
+                  "label": "The Slot"
+                },
+                {
+                  "lat": -9.62,
+                  "lon": 160.2,
+                  "label": "Guadalcanal"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_convoy",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_shortland"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_convoy",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "after October",
+            "note": "defenses pulled back closer to Rabaul",
+            "refs": [
+              {
+                "lat": -4.2003,
+                "lon": 152.1631,
+                "label": "Rabaul"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_convoy"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "these men critically needed",
+            "refs": [
+              {
+                "lat": -9.62,
+                "lon": 160.2,
+                "label": "Guadalcanal"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_convoy"
+          }
+        }
+      ]
+    },
+    "ops_enemy": {
+      "nodeId": "ops_enemy",
+      "parentId": "ops_plan",
+      "advisorRole": "OPS",
+      "title": "What we believe of the enemy",
+      "summaryText": "The carrier battle of 26 October is believed to have dealt American carrier strength a heavy blow. The plan assumed the airfield would be knocked out; it still operates.",
+      "transcript": "Admiral, the reports of the battle of the twenty-sixth of October claimed a heavy blow to the enemy's carrier strength. It was thought that this would make it easier to move large-scale reinforcements to Guadalcanal. The plan assumed that our bombardment ships and our fliers would knock out Henderson Field once and for all. Once enough aircraft and supplies were destroyed and the airfield pitted, the troops could be carried to Guadalcanal in safety. Then the army could land more troops and finish off a garrison which would have no air support. As of this evening the airfield has not been bombarded, and it is still in operation. Officers of the bombardment force believe that they sank several of the ships they met last night.",
+      "mapState": {
+        "center": {
+          "lat": -9.3,
+          "lon": 160
+        },
+        "zoom": 4,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "Henderson Field"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_enemy_0",
+          "triggerTerm": "they sank several of the ships",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "intel_night"
+        },
+        {
+          "anchorId": "a_ops_enemy_1",
+          "triggerTerm": "land more troops",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_convoy"
+        }
+      ],
+      "sourceIds": [
+        "archive_reports_general_macarthur",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_ussbs_interrogations_japanese"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "the troops carried in safety",
+            "refs": [
+              {
+                "lat": -7.0728,
+                "lon": 155.8803,
+                "label": "Shortlands (Faisi)"
+              },
+              {
+                "lat": -7.9625,
+                "lon": 158,
+                "label": "The Slot"
+              },
+              {
+                "lat": -9.62,
+                "lon": 160.2,
+                "label": "Guadalcanal"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "last night",
+            "note": "several believed sunk",
+            "refs": [
+              {
+                "lat": -9.1308,
+                "lon": 159.8125,
+                "label": "Savo Island"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_assumptions",
+            "highlight": [
+              6
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_field",
+      "kind": "SITE",
+      "label": "Henderson Field: still operating",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4281,
+        "lon": 160.0547
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "featureId": "unit_hiei",
+      "kind": "UNIT",
+      "label": "Hiei, crippled near Savo",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.1308,
+        "lon": 159.8125
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    {
+      "featureId": "site_shortland",
+      "kind": "SITE",
+      "label": "Shortlands: the convoy sailed again this afternoon",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -7.0728,
+        "lon": 155.8803
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "featureId": "site_rabaul",
+      "kind": "SITE",
+      "label": "Rabaul",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -4.2003,
+        "lon": 152.1631
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_hiei_jul1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Hiei underway in Tokyo Bay, July 1942",
+      "caption": "The battleship Hiei, photographed in Tokyo Bay four months before this night, whole and underway. Photographer unknown.",
+      "dated": "11 July 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/hiei-tokyo-bay-jul-1942.jpg",
+        "width": 740,
+        "height": 236,
+        "credit": "U.S. Naval History and Heritage Command photograph NH 73075, via Wikimedia Commons (author unknown)",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Hiei_underway_in_Tokyo_Bay_on_11_July_1942_(NH_73075).jpg"
+      },
+      "sourceIds": [
+        "commons_hiei_tokyo_bay_jul1942"
+      ]
+    },
+    {
+      "exhibitId": "doc_plan",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The plan as ordered",
+      "caption": "Set out for this briefing from the Marine Corps and Army histories of the operation and the October precedent.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The plan",
+        "lines": [
+          "Two bombardment forces to hammer Henderson Field while Tanaka lands the troops",
+          "Bombardment group: reduce the airfield and the fighter strip to uselessness, so the enemy's aircraft cannot interfere with the reinforcements",
+          "Precedent, 13-14 October: Haruna and Kongo shelled the field for eighty minutes",
+          "Premise: once aircraft and supplies are destroyed and the airfield pitted, the troops can be carried to Guadalcanal in safety"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_guadalcanal_first_offensive_2",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "exhibitId": "doc_hiei_night",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Hiei, night of 12-13 November",
+      "caption": "Set out for this briefing from the accounts of the bombardment force's officers and the histories; what the officers thought, they thought that night.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Hiei's night",
+        "lines": [
+          "Planned: bombard the airfield while the transports unload their men",
+          "Met American ships: bombarded them instead",
+          "Several thought sunk, but not sure: the guns had bombardment ammunition",
+          "More than eighty shells hit Hiei; she retired with the rest of the force",
+          "Daylight: American aircraft found her near Savo, crippled and on fire",
+          "Bombed and strafed by Henderson Field aircraft on 13 November"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_ussbs_interrogations_japanese",
+        "ibiblio_ussbs_interrogations_japanese_2"
+      ]
+    },
+    {
+      "exhibitId": "doc_convoy",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The convoy",
+      "caption": "Set out for this briefing from the Army and Marine Corps histories.",
+      "sketch": {
+        "form": "TABLE",
+        "heading": "Reinforcement convoy",
+        "columns": [
+          "Item",
+          "Strength"
+        ],
+        "rows": [
+          [
+            "Ships",
+            "11 transports and cargo ships, 12 destroyers"
+          ],
+          [
+            "Troops",
+            "About 10,000: 229th and 230th Regiments, 38th Division, and others"
+          ],
+          [
+            "Supplies",
+            "10,000 tons"
+          ],
+          [
+            "Sailed",
+            "1800, 12 November, from the Shortlands (flagship Hayashio)"
+          ],
+          [
+            "Cover",
+            "No carriers in close support; air cover weak"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "exhibitId": "doc_assumptions",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What the plan assumed",
+      "caption": "Set out for this briefing from Capt. Ohmae's statement and the Army and Marine Corps histories.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Assumptions",
+        "lines": [
+          "26 October: Japanese headquarters believed a heavy blow dealt to American carrier strength",
+          "That would make large-scale reinforcement of Guadalcanal easier",
+          "Bombardment ships and aircraft to knock out Henderson Field once and for all",
+          "Airfield pitted, aircraft and supplies destroyed: the troops carried in safely",
+          "Then Hyakutake lands more troops against a garrison without air support",
+          "This evening: the airfield has not been bombarded and is still operating",
+          "The bombardment force's officers believe they sank several of the ships they met"
+        ]
+      },
+      "sourceIds": [
+        "archive_reports_general_macarthur",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_ussbs_interrogations_japanese"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Hiei is crippled off Savo, the airfield has not been touched, and the convoy is at sea again. Admiral Yamamoto, what are your orders?",
+    "choices": [
+      {
+        "choiceId": "kondo_bombard",
+        "label": "Bring the convoy on, and send Kondo to shell the airfield tomorrow night",
+        "rationale": "The army's men are critically needed and the convoy is already moving. The October bombardment shows what battleship guns can do to that airfield. Give Admiral Kondo the task that was not done last night.",
+        "isHistorical": true,
+        "outcome": "This is what happened, though the sources consulted do not put the order in Yamamoto's hand: the Marine history says that on the 14th 'headquarters at Rabaul' ordered Vice Admiral Kondo to hurry down and complete the knockout of Henderson Field. Shortly after midnight that morning Japanese cruisers and destroyers had shelled the field for about half an hour, without serious damage: it was operating at dawn. That day American aircraft hit nine of the transports and sank seven. That night the Japanese officers, who had expected cruisers, found they were up against American battleships for the first time in the Pacific war; Kirishima took nine 16-inch hits and was abandoned. On the morning of the 15th the four surviving transports lay at Tassafaronga, three beached and unloading according to the U.S. Army history. The U.S. Army history says about 4,000 of the 10,000 troops and five tons of supplies got ashore; Tanaka wrote that all the troops were landed.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_guadalcanal_first_offensive_2",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "choiceId": "commit_carriers",
+        "label": "Commit the carriers: give the convoy fleet air cover",
+        "rationale": "No carrier is committed to the close support of this operation and the convoy's air cover is weak, while the enemy's airfield is in operation. Bring the carriers forward to cover the last day's run.",
+        "isHistorical": false,
+        "outcome": "No historian consulted says what this would have achieved, so the outcome is unknowable. What the sources record is that it was not done: the U.S. Army history notes that the Japanese did not commit their carriers to the November operation, and the U.S. Strategic Bombing Survey concluded that no fleet air support was available for the convoy, which had to rely on a limited number of shore-based fighters.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_ussbs_campaigns_pacific"
+        ]
+      },
+      {
+        "choiceId": "recall",
+        "label": "Recall the convoy until the airfield is silenced",
+        "rationale": "The whole plan rests on an airfield that cannot fly. It is flying. Turn the eleven transports back until a bombardment has actually succeeded.",
+        "isHistorical": false,
+        "outcome": "No historian consulted assesses this, so the outcome is unknowable. The sources show the pressures on either side of it: the U.S. Army history says the Japanese determined to bring the convoy on 'disregarding the fact that the American airfields on Guadalcanal were still in operation', and that the attempt was decided by the local commanders rather than Imperial General Headquarters; and by December the army on the island was on low rations with its ammunition nearly exhausted.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_guadalcanal_first_offensive_3",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_pearl_harbor_guadalcanal_2"
+        ]
+      }
+    ],
+    "historicalOutcome": "The convoy was brought on. On the 14th headquarters at Rabaul ordered Kondo down to complete the knockout of Henderson Field, which was still operating at dawn that day. American aircraft hit nine of the transports and sank seven. That night the Japanese found American battleships against them and Kirishima was abandoned. The Marine history says the Japanese had to scuttle Hiei on the 14th.",
+    "sourceIds": [
+      "ibiblio_guadalcanal_first_offensive",
+      "ibiblio_pearl_harbor_guadalcanal"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Bombardment ships and aircraft would knock out Henderson Field once and for all.",
+        "actual": "The cruiser bombardment after midnight on 14 November lasted about half an hour and did no serious damage, and the field was operating at dawn.",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "believed": "The carrier battle of 26 October had dealt American carrier strength a heavy blow.",
+        "actual": "The carrier Enterprise was about 270 miles south of Guadalcanal on the morning of the 13th, and on the 14th she was ordered north-west to attack the convoy.",
+        "sourceIds": [
+          "archive_reports_general_macarthur",
+          "ibiblio_battle_guadalcanal_11_2"
+        ]
+      },
+      {
+        "believed": "Hiei's fire-control officer thought they had sunk several ships; one of Kirishima's officers thought they had badly damaged or sunk the battleship South Dakota.",
+        "actual": "The American force on the night of the 12th had cruisers and destroyers and no battleship. Washington and South Dakota were with the Enterprise group to the south; they were formed into a striking force under Rear Admiral Lee on the 13th.",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_2",
+          "ibiblio_guadalcanal_campaign_ch",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_ussbs_interrogations_japanese",
+          "ibiblio_ussbs_interrogations_japanese_2"
+        ]
+      },
+      {
+        "believed": "On the 14th Japanese intelligence put the American force waiting at Guadalcanal at four cruisers and four destroyers.",
+        "actual": "It was two battleships and four destroyers. The Japanese officers found they were up against battleships only in the action itself.",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_2",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "believed": "The convoy would land about 10,000 troops and 10,000 tons of supplies.",
+        "actual": "Seven transports were sunk on the 14th and some 5,000 men were rescued from them; four survived to reach Tassafaronga, three of them beached and unloading on the morning of the 15th. The accounts of what reached the shore run from 'all troops' (Tanaka) to about 4,000 men and five tons of supplies (the U.S. Army history).",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -9,
+          "lon": 159.6
+        },
+        "zoom": 3.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.1308,
+          "lon": 159.8125,
+          "label": "Savo Island"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "site_field",
+          "verdict": "AS_PLOTTED",
+          "note": "Still operating at dawn on the 14th, after the cruiser bombardment.",
+          "sourceIds": [
+            "ibiblio_pearl_harbor_guadalcanal"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "unit_enterprise",
+          "kind": "UNIT",
+          "label": "Enterprise task force, morning of 13 November",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -14.7333,
+            "lon": 161.4667
+          },
+          "overlays": [],
+          "note": "About 270 miles south of Guadalcanal, with the battleships Washington and South Dakota.",
+          "sourceIds": [
+            "ibiblio_battle_guadalcanal_11_2"
+          ]
+        },
+        {
+          "featureId": "site_tassafaronga",
+          "kind": "SITE",
+          "label": "Tassafaronga: the four surviving transports, 15 November",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.3681,
+            "lon": 159.8642
+          },
+          "overlays": [],
+          "note": "Three beached and unloading, the fourth pulling north toward Doma Reef.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive",
+            "ibiblio_pearl_harbor_guadalcanal"
+          ]
+        },
+        {
+          "featureId": "unit_lee",
+          "kind": "UNIT",
+          "label": "American battleships, midnight 14-15 November",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.33,
+            "lon": 159.97
+          },
+          "overlays": [],
+          "note": "13.5 miles south-east of the southernmost point of Savo.",
+          "sourceIds": [
+            "ibiblio_battle_guadalcanal_11_2",
+            "ibiblio_battle_guadalcanal_11_3"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Three days in November",
+    "otherwise": {
+      "text": "History records a different order. The convoy was brought on although the airfield was still in operation, and on 14 November headquarters at Rabaul ordered Vice Admiral Kondo south to complete the knockout of Henderson Field. The soldiers were critically needed on Guadalcanal, and the whole plan rested on ships' guns putting the airfield out of action.",
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "convoy",
+        "label": "Tanaka's transports",
+        "allegiance": "FRIENDLY",
+        "kind": "TRANSPORT",
+        "strength": 11,
+        "counted": "transports",
+        "position": {
+          "lat": -7.0728,
+          "lon": 155.8803
+        },
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "hiei",
+        "label": "Hiei",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": -9.06,
+          "lon": 159.8
+        },
+        "featureId": "unit_hiei",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "jp_cruisers",
+        "label": "Cruisers and destroyers",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "sendai",
+        "label": "Sendai",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_guadalcanal_first_offensive",
+          "extra_ibiblio_2"
+        ]
+      },
+      {
+        "forceId": "nagara",
+        "label": "Nagara and destroyers",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_ayanami_tabular"
+        ]
+      },
+      {
+        "forceId": "ayanami",
+        "label": "Ayanami",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "combinedfleet_ijn_ayanami_tabular",
+          "combinedfleet_ijn_battleship_kirishima"
+        ]
+      },
+      {
+        "forceId": "atago_takao",
+        "label": "Atago and Takao",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "extra_ibiblio"
+        ]
+      },
+      {
+        "forceId": "kirishima",
+        "label": "Kirishima",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "extra_ibiblio",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "washington",
+        "label": "Washington",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_guadalcanal_first_offensive",
+          "extra_ibiblio_2"
+        ]
+      },
+      {
+        "forceId": "south_dakota",
+        "label": "South Dakota",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_guadalcanal_first_offensive",
+          "extra_ibiblio_2"
+        ]
+      },
+      {
+        "forceId": "walke",
+        "label": "Walke",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3"
+        ]
+      },
+      {
+        "forceId": "benham",
+        "label": "Benham",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3"
+        ]
+      },
+      {
+        "forceId": "preston",
+        "label": "Preston",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3"
+        ]
+      },
+      {
+        "forceId": "gwin",
+        "label": "Gwin",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_3"
+        ]
+      },
+      {
+        "forceId": "henderson_air",
+        "label": "Henderson Field aircraft",
+        "allegiance": "ENEMY",
+        "kind": "AIRCRAFT",
+        "position": {
+          "lat": -9.4281,
+          "lon": 160.0547
+        },
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_2",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "enterprise_air",
+        "label": "Enterprise aircraft",
+        "allegiance": "ENEMY",
+        "kind": "AIRCRAFT",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11_2",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The cruisers' turn",
+        "when": "Night of 13 to 14 November",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.3,
+            "lon": 160
+          },
+          "spanKm": 70
+        },
+        "shots": [
+          {
+            "text": "The convoy came on, and the airfield had still to be silenced. After midnight cruisers and destroyers stood into the channel and shelled Henderson Field for about half an hour.",
+            "caveat": "The Marine history's account. Which ships they were and where they lay are not given by a verified source: they are drawn off Lunga Point. Hiei is drawn where the room had her plotted; no source used here says where she was by this hour.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "jp_cruisers",
+                "to": {
+                  "lat": -9.33,
+                  "lon": 160.04
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "FIRE",
+                "force": "jp_cruisers",
+                "weapon": "NAVAL_GUNS",
+                "at": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.35,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "It was not October over again. The shells did no serious damage, and at dawn the field was still in operation, as the staff had reported it the evening before.",
+            "caveat": "In October two battleships had shelled the field for eighty minutes. The Marine history says the fliers found the field still operational at dawn on the 14th.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "jp_cruisers",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "text": "In operation at dawn"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_plan",
+              "said": "The American airfields on Guadalcanal are still in operation",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The convoy in the Slot",
+        "when": "14 November, daylight",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -8.6,
+            "lon": 158.4
+          },
+          "spanKm": 420
+        },
+        "shots": [
+          {
+            "text": "By morning Tanaka was north of New Georgia and heading down the Slot. He had eleven transports and twelve destroyers, with about ten thousand soldiers on board.",
+            "caveat": "Miller's figures. The position is where an American search plane reported the convoy at 08:30; the track from the Shortlands is approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -7.9167,
+                  "lon": 157.75
+                }
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "11",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_battle_guadalcanal_11_2"
+            ]
+          },
+          {
+            "text": "No carrier covered him. The convoy had only a limited number of shore-based fighters overhead, as Tanaka had warned.",
+            "caveat": "The Strategic Bombing Survey's conclusion; Miller says no carriers were committed to close support and the air cover was weak.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "convoy"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -7.9167,
+                  "lon": 157.75
+                },
+                "text": "No carrier cover"
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_convoy",
+              "said": "No aircraft carriers are committed to the close support of this operation, and the convoy's air cover is weak",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "ibiblio_ussbs_campaigns_pacific",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Soon after noon the American planes came up from Henderson Field with bombs and torpedoes. They came back all afternoon, and a strike flew in from the carrier Enterprise.",
+            "caveat": "The Office of Naval Intelligence timeline puts the first of these attacks at 12:50, the convoy at about 08 degrees 30 minutes south, 158 degrees 40 minutes east at 13:00, and the Enterprise group's attack at about 16:30. Enterprise is placed where she was at 05:18, about 200 miles south-west of Guadalcanal. Tracks between sighted positions are approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -8.5,
+                  "lon": 158.6667
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -8.5866,
+                  "lon": 158.7173
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "BOMBS",
+                "target": "convoy",
+                "start": 0.35,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "TORPEDOES",
+                "target": "convoy",
+                "start": 0.45,
+                "end": 0.55
+              },
+              {
+                "kind": "BURN",
+                "force": "convoy",
+                "start": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.55,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -8.825,
+                  "lon": 159.157
+                },
+                "start": 0.4,
+                "end": 0.85
+              },
+              {
+                "kind": "ENTER",
+                "force": "enterprise_air",
+                "from": {
+                  "lat": -11.98,
+                  "lon": 157.8
+                },
+                "to": {
+                  "lat": -8.8888,
+                  "lon": 159.2112
+                },
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "FIRE",
+                "force": "enterprise_air",
+                "weapon": "BOMBS",
+                "target": "convoy",
+                "start": 0.85,
+                "end": 0.95
+              },
+              {
+                "kind": "LEAVE",
+                "force": "enterprise_air",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.95,
+                "end": 1
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.6,
+                "lon": 158.6
+              },
+              "spanKm": 560
+            },
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_2",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "By evening nine transports had been hit and seven were sunk, and destroyers had taken some five thousand men out of the water. Tanaka went on for Guadalcanal with the four ships he had left.",
+            "caveat": "Nine hit, seven sunk and 5,000 rescued are the Marine history's figures. The Office of Naval Intelligence counted, at 19:00, four dead in the water and burning north of the Russell Islands and four more damaged; the Strategic Bombing Survey says eight were sunk or gutted. Three destroyers stayed with the four transports.",
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "convoy",
+                "remaining": 4,
+                "start": 0.1,
+                "end": 0.5
+              },
+              {
+                "kind": "BURN",
+                "force": "convoy"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -8.825,
+                  "lon": 159.157
+                },
+                "text": "Four transports go on"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "4",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Transports sunk",
+                "value": "7 (Marine history)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Men rescued",
+                "value": "some 5,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_battle_guadalcanal_11_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Kondo comes down",
+        "when": "14 November, nightfall to midnight",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.15,
+            "lon": 159.85
+          },
+          "spanKm": 75
+        },
+        "shots": [
+          {
+            "text": "By that night Hiei was gone from the waters off Savo. The Japanese had had to scuttle her.",
+            "caveat": "The Marine history says she was scuttled on the 14th, Miller on the night of the 14th. Her position is approximate: found 'near Savo' the morning before.",
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "hiei",
+                "how": "SUNK"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Japanese ships sunk",
+                "value": "Hiei",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Rabaul now ordered Vice Admiral Kondo south to finish the task: knock out Henderson Field. He brought the battleship Kirishima, two heavy cruisers, two light cruisers and nine destroyers.",
+            "caveat": "The order is the Marine history's 'headquarters at Rabaul'; no source used here puts it in Yamamoto's hand. The count of ships is Miller's. The heavy ships are drawn behind Savo's north-west coast, where Hough has them before they came out; their approach is not recorded.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "atago_takao",
+                "from": {
+                  "lat": -8.93,
+                  "lon": 159.6
+                },
+                "to": {
+                  "lat": -9.09,
+                  "lon": 159.755
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "kirishima",
+                "from": {
+                  "lat": -8.93,
+                  "lon": 159.6
+                },
+                "to": {
+                  "lat": -9.075,
+                  "lon": 159.74
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "text": "Kondo's target"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio"
+            ]
+          },
+          {
+            "text": "Intelligence had told the Japanese what waited off Guadalcanal: four cruisers and four destroyers. What came round Savo that night was four destroyers and, behind them, the battleships Washington and South Dakota.",
+            "caveat": "The intelligence report is as the Marine history gives it. The American column's order and its midnight position, 13.5 miles south-east of Savo, are from the Office of Naval Intelligence narrative; the destroyers are drawn wider apart than they steamed.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "walke",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9034
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "benham",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9119
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "preston",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9203
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "gwin",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9288
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "washington",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.971
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "south_dakota",
+                "from": {
+                  "lat": -9,
+                  "lon": 159.93
+                },
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9845
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_battle_guadalcanal_11_3"
+            ]
+          },
+          {
+            "text": "The light cruiser Sendai was east of Savo when Washington opened on her with sixteen-inch guns from 18,500 yards. She made smoke, turned about and got away undamaged.",
+            "caveat": "Washington opened fire at 00:16 by the Office of Naval Intelligence's clock; the Japanese record, an hour behind, has 23:16 and adds the destroyer Uranami. The Americans presumed their target sunk. Which way Sendai turned is not given.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "sendai",
+                "from": {
+                  "lat": -9.05,
+                  "lon": 159.85
+                },
+                "to": {
+                  "lat": -9.16,
+                  "lon": 159.92
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "walke",
+                "to": {
+                  "lat": -9.296,
+                  "lon": 159.865
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.3001,
+                  "lon": 159.8723
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "preston",
+                "to": {
+                  "lat": -9.3043,
+                  "lon": 159.8796
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.3085,
+                  "lon": 159.8869
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.3293,
+                  "lon": 159.9235
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.336,
+                  "lon": 159.9352
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "target": "sendai",
+                "start": 0.3,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "south_dakota",
+                "weapon": "NAVAL_GUNS",
+                "target": "sendai",
+                "start": 0.4,
+                "end": 0.7
+              },
+              {
+                "kind": "LEAVE",
+                "force": "sendai",
+                "to": {
+                  "lat": -9.05,
+                  "lon": 159.85
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_3",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_guadalcanal_first_offensive",
+              "extra_ibiblio_2"
+            ]
+          },
+          {
+            "text": "Only now did the Japanese officers learn what they faced. For the first time in the Pacific war they were up against American battleships, not the cruisers they had expected.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "washington"
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_dakota"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.336,
+                  "lon": 159.9352
+                },
+                "text": "Battleships, not cruisers"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "South of Savo",
+        "when": "15 November, 00:20 to before dawn",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.17,
+            "lon": 159.76
+          },
+          "spanKm": 40
+        },
+        "shots": [
+          {
+            "text": "Nagara and her destroyers went in round the south-west corner of Savo, close under the shore. The American destroyers opened fire at 00:22.",
+            "caveat": "The Americans counted 6 to 10 ships; the Japanese record names the light cruiser Nagara and the destroyer Ayanami. That Ayanami came in with this group joins the two accounts: her own record has her operating with Uranami. The American destroyers are placed south of Savo; no source gives a position. Clock times are the American narrative's.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "walke",
+                "to": {
+                  "lat": -9.225,
+                  "lon": 159.8
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.2292,
+                  "lon": 159.8073
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "preston",
+                "to": {
+                  "lat": -9.2333,
+                  "lon": 159.8146
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.2375,
+                  "lon": 159.8219
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.2583,
+                  "lon": 159.8585
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.265,
+                  "lon": 159.8702
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "nagara",
+                "from": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "to": {
+                  "lat": -9.168,
+                  "lon": 159.778
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "ayanami",
+                "from": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "to": {
+                  "lat": -9.175,
+                  "lon": 159.805
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "walke",
+                "weapon": "NAVAL_GUNS",
+                "target": "ayanami",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_3",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          },
+          {
+            "text": "The Japanese answered with guns and torpedoes. Within twenty minutes Preston and Walke had sunk, Benham was torpedoed and nearly dead in the water, and Gwin was hit in her engine room.",
+            "caveat": "The American timeline has Preston sinking, Gwin hit and Walke and Benham torpedoed at 00:32, and Walke going down at 00:42. Which Japanese ship hit which destroyer is not established.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "nagara",
+                "weapon": "NAVAL_GUNS",
+                "target": "preston",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "ayanami",
+                "weapon": "TORPEDOES",
+                "target": "walke",
+                "start": 0.1,
+                "end": 0.5
+              },
+              {
+                "kind": "BURN",
+                "force": "preston",
+                "start": 0.2
+              },
+              {
+                "kind": "DESTROY",
+                "force": "preston",
+                "how": "SUNK",
+                "start": 0.4,
+                "end": 0.55
+              },
+              {
+                "kind": "BURN",
+                "force": "walke",
+                "start": 0.4
+              },
+              {
+                "kind": "DESTROY",
+                "force": "walke",
+                "how": "SUNK",
+                "start": 0.6,
+                "end": 0.75
+              },
+              {
+                "kind": "FIRE",
+                "force": "nagara",
+                "weapon": "TORPEDOES",
+                "target": "benham",
+                "start": 0.4,
+                "end": 0.65
+              },
+              {
+                "kind": "LOSS",
+                "force": "benham",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.7
+              },
+              {
+                "kind": "LEAVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.22,
+                  "lon": 159.66
+                },
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "gwin",
+                "severity": "HEAVY",
+                "start": 0.65,
+                "end": 0.8
+              }
+            ],
+            "tally": [
+              {
+                "label": "American destroyers sunk",
+                "value": "2",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_3",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          },
+          {
+            "text": "Ayanami paid for it. Five-inch shells from the two battleships crippled her south-east of Savo.",
+            "caveat": "She is drawn where the Japanese record says she sank. Gwin went on firing with three guns before she withdrew.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ayanami",
+                "to": {
+                  "lat": -9.1667,
+                  "lon": 159.8667
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "target": "ayanami",
+                "start": 0.3,
+                "end": 0.8
+              },
+              {
+                "kind": "FIRE",
+                "force": "south_dakota",
+                "weapon": "NAVAL_GUNS",
+                "target": "ayanami",
+                "start": 0.35,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "ayanami",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "kind": "BURN",
+                "force": "ayanami",
+                "start": 0.6
+              },
+              {
+                "kind": "LEAVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.22,
+                  "lon": 159.66
+                },
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "nagara",
+                "to": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "combinedfleet_ijn_battleship_kirishima",
+              "combinedfleet_ijn_ayanami_tabular",
+              "ibiblio_battle_guadalcanal_11_3"
+            ]
+          },
+          {
+            "text": "Then Kondo brought his heavy ships out from behind Savo: Atago and Takao, with Kirishima in their wake. One American battleship, her radar hampered by a power failure, came within five thousand yards of them.",
+            "caveat": "The order of Kondo's column is Hough's. Positions are worked from Washington's range and bearing at 01:00, eleven miles west of Savo, and are approximate.",
+            "frame": {
+              "center": {
+                "lat": -9.12,
+                "lon": 159.69
+              },
+              "spanKm": 40
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.14,
+                  "lon": 159.627
+                },
+                "via": [
+                  {
+                    "lat": -9.238,
+                    "lon": 159.765
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.118,
+                  "lon": 159.655
+                },
+                "via": [
+                  {
+                    "lat": -9.205,
+                    "lon": 159.775
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "atago_takao",
+                "to": {
+                  "lat": -9.085,
+                  "lon": 159.668
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "kirishima",
+                "to": {
+                  "lat": -9.0715,
+                  "lon": 159.6367
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio",
+              "ibiblio_battle_guadalcanal_11_3"
+            ]
+          },
+          {
+            "text": "At 01:00 the searchlights caught South Dakota. Battleship and cruiser shells hit her again and again.",
+            "caveat": "The American narrative's time, and its figures: 30 killed and 60 wounded. She was under the fire of three or four ships at once.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "ILLUMINATE",
+                "force": "atago_takao",
+                "target": "south_dakota",
+                "start": 0,
+                "end": 0.8
+              },
+              {
+                "kind": "FIRE",
+                "force": "atago_takao",
+                "weapon": "NAVAL_GUNS",
+                "target": "south_dakota",
+                "start": 0.15,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "kirishima",
+                "weapon": "NAVAL_GUNS",
+                "target": "south_dakota",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "south_dakota",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "BURN",
+                "force": "south_dakota",
+                "start": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "South Dakota",
+                "value": "30 killed, 60 wounded",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_3",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "But there was a second battleship, and no light fell on her. Kirishima's guns were laid by eye; Washington's were laid by radar, from 8,400 yards.",
+            "caveat": "Kirishima's assistant gunnery officer said in 1945 that his ship had no radar fire control: it was always visual. Washington used radar for range and train until her target was in view. The range is the American timeline's; the Marine history gives about 8,000 yards and the Japanese record 5,800.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "target": "kirishima"
+              },
+              {
+                "kind": "ILLUMINATE",
+                "force": "atago_takao",
+                "target": "south_dakota",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "kirishima"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "intel_night",
+              "said": "Their fire control was visual; they had no radar fire control",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_3",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_ussbs_interrogations_japanese_2"
+            ]
+          },
+          {
+            "text": "In less than ten minutes Kirishima took nine sixteen-inch shells and some fifty five-inch. She staggered away in flames.",
+            "caveat": "The Marine history's count; the Strategic Bombing Survey gives about nine and forty. Washington fired from 01:00 to 01:07.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "target": "kirishima",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "LOSS",
+                "force": "kirishima",
+                "severity": "RUINOUS",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "BURN",
+                "force": "kirishima",
+                "start": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "kirishima",
+                "to": {
+                  "lat": -9.0833,
+                  "lon": 159.7
+                },
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.42,
+                  "lon": 159.42
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Kirishima",
+                "value": "nine 16-inch hits",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_battle_guadalcanal_11_3",
+              "combinedfleet_ijn_battleship_kirishima"
+            ]
+          },
+          {
+            "text": "Kondo had been sent to finish Henderson Field. He broke off the fight with Lee's battleships and withdrew, and the torpedoes that followed Washington all missed.",
+            "caveat": "The Marine history has Kondo disengaging and the Japanese withdrawing; the American narrative says the next day found them in full retreat. Washington noted seventeen torpedoes between about 01:35 and 02:19, four or five of them close. Which way Kondo's ships went is not given.",
+            "frame": {
+              "center": {
+                "lat": -9.1,
+                "lon": 159.62
+              },
+              "spanKm": 60
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "atago_takao",
+                "to": {
+                  "lat": -8.9,
+                  "lon": 159.52
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.046,
+                  "lon": 159.5924
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.0967,
+                  "lon": 159.6017
+                },
+                "text": "Torpedoes: none hit"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.42,
+                  "lon": 159.42
+                },
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "BURN",
+                "force": "kirishima"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_battle_guadalcanal_11_3"
+            ]
+          },
+          {
+            "text": "Before daylight Kirishima rolled over and sank north-west of Savo, and 212 of her crew were lost. Ayanami was scuttled by her consort Uranami.",
+            "caveat": "Kirishima's position and her dead are from the Japanese tabular record alone; the Marine history says only that both ships were abandoned.",
+            "frame": {
+              "center": {
+                "lat": -9.13,
+                "lon": 159.78
+              },
+              "spanKm": 45
+            },
+            "events": [
+              {
+                "kind": "BURN",
+                "force": "kirishima"
+              },
+              {
+                "kind": "BURN",
+                "force": "ayanami"
+              },
+              {
+                "kind": "DESTROY",
+                "force": "kirishima",
+                "how": "SUNK",
+                "start": 0.15,
+                "end": 0.45
+              },
+              {
+                "kind": "DESTROY",
+                "force": "ayanami",
+                "how": "SUNK",
+                "start": 0.6,
+                "end": 0.9
+              }
+            ],
+            "tally": [
+              {
+                "label": "Japanese ships sunk",
+                "value": "Hiei, Kirishima, Ayanami",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tassafaronga",
+        "when": "15 November, dawn to noon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.27,
+            "lon": 159.82
+          },
+          "spanKm": 55
+        },
+        "shots": [
+          {
+            "text": "Tanaka's four transports could not unload before daylight, so he asked leave to run them aground. Mikawa said no; Kondo, breaking off his own fight, told him to go ahead.",
+            "caveat": "The Marine history's account, from Tanaka's own. The convoy's track in is not recorded.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -9.3,
+                  "lon": 159.82
+                },
+                "via": [
+                  {
+                    "lat": -9.2,
+                    "lon": 159.74
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "In the first light of dawn the four ships ran onto the beaches near Tassafaronga.",
+            "caveat": "The Marine history has Tanaka order all four aground; Miller has three beached at Tassafaronga and the fourth pulling north toward Doma Reef. They are drawn as one group.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -9.3681,
+                  "lon": 159.8642
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.3208,
+                  "lon": 159.8053
+                },
+                "text": "One ship toward Doma Reef (Miller)"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Then the planes came from the airfield that had never been silenced, with shore guns and a destroyer from Tulagi. By noon all four transports were burning hulks.",
+            "caveat": "The destroyer was Meade, which began firing at about 10:00. Miller says that by noon all four had been turned into burning, useless hulks.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -9.3,
+                  "lon": 159.82
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "BOMBS",
+                "target": "convoy",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "BURN",
+                "force": "convoy",
+                "start": 0.4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.3208,
+                  "lon": 159.8053
+                },
+                "text": "Meade shelling from 10:00"
+              },
+              {
+                "kind": "DESTROY",
+                "force": "convoy",
+                "how": "DESTROYED",
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "0",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_4",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Thousands of soldiers had got ashore. Their supplies, for the most part, had not.",
+            "caveat": "Tanaka wrote that all the troops, light arms, ammunition and part of the provisions were landed. Miller says about 4,000 men and five tons of the 10,000 tons of supplies; an Army estimate he cites gives 3,000 men of 7,700 aboard.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.3681,
+                  "lon": 159.8642
+                },
+                "text": "Landed: the accounts differ"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Troops landed",
+                "value": "about 4,000 (Miller); all (Tanaka)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Supplies landed",
+                "value": "5 of 10,000 tons (Miller)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "It was the last time. After November the Japanese never again sent transports to Guadalcanal.",
+            "events": [],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive_3"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Henderson Field was never silenced, Kirishima was sunk and the convoy destroyed; the American Army's history calls it the most decisive engagement of the Guadalcanal campaign.",
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "combinedfleet_ijn_battleship_kirishima",
+        "ibiblio_battle_guadalcanal_11_4",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions in the officers' voices. No free source gives the discussion at Combined Fleet headquarters on 13 November (the chief of staff's diary is not free online), so Vice Admiral Ugaki speaks the plan and the beliefs as the U.S. official histories and Japanese statements record them. The bombardment force's account, which he also gives, is drawn from post-war interrogations of Hiei's and Kirishima's officers and from the U.S. histories; its commander is not given a voice because no source that could be confirmed ties his own words to that night. Rear Admiral Tanaka's report is drawn from his own account as the Marine history quotes it. The official histories consulted credit the order that sent Kondo south to 'headquarters at Rabaul' and say the convoy attempt was decided by the local commanders; a detailed record of Japanese ship movements that credits timed orders to Yamamoto himself could not be confirmed from a second source and is not used, so the decision is put to the player as Yamamoto's without a claim that he made it in these terms. Rear Admiral Tanaka was at sea that evening; his appearance as an adviser is a staging device, and no source records his report reaching headquarters. The three options are framed from documented facts, not from a recorded debate. The coastline is modern, as are the plain chart's open-data layers; no period map is laid under it. One archival photograph is shown: the battleship Hiei in Tokyo Bay on 11 July 1942 (U.S. Naval History and Heritage Command NH 73075, public domain, photographer unknown, via Wikimedia Commons), made months before this night and not after it. Everything else shown with the reports (the plan, the night, the convoy, the assumptions) is a pencil reconstruction drawn only from the sourced claims.",
+  "sources": [
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal",
+      "title": "Pearl Harbor to Guadalcanal (History of U.S. Marine Corps Operations in WWII, vol. I), Part VI, chapter 8",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-8.html",
+      "publisher": "HyperWar / USMC Historical Branch",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive",
+      "title": "Guadalcanal: The First Offensive, Chapter VII: Decision At Sea",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+      "publisher": "HyperWar / US Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive_2",
+      "title": "Guadalcanal: The First Offensive, Chapter VI (October bombardment)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "publisher": "HyperWar / US Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "pwencycl_pacific_war_online",
+      "title": "The Pacific War Online Encyclopedia: Tanaka Raizo",
+      "url": "http://pwencycl.kgbudge.com/T/a/Tanaka_Raizo.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "pwencycl_pacific_war_online_4",
+      "title": "The Pacific War Online Encyclopedia: Ugaki Matome",
+      "url": "http://pwencycl.kgbudge.com/U/g/Ugaki_Matome.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "pacificwrecks_vice_admiral_matome",
+      "title": "Vice-Admiral Matome Ugaki, IJN Chief of Staff Combined Fleet",
+      "url": "https://pacificwrecks.com/people/veterans/ugaki/index.html",
+      "publisher": "Pacific Wrecks",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal_2",
+      "title": "Pearl Harbor to Guadalcanal, Part VI, ch. 9 (History of U.S. Marine Corps Operations in World War II, vol. I)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-9.html",
+      "publisher": "USMC History Division (HyperWar copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_campaign_ch",
+      "title": "The Guadalcanal Campaign, ch. 8 (USMC Historical Monograph)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-8.html",
+      "publisher": "USMC Historical Division (HyperWar copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_ussbs_interrogations_japanese",
+      "title": "USSBS Interrogations of Japanese Officials, Nav. No. 46 (Lt Cdr Yunoki, Hiei)",
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-46.html",
+      "publisher": "United States Strategic Bombing Survey, Naval Analysis Division (HyperWar copy)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_ussbs_interrogations_japanese_2",
+      "title": "USSBS Interrogations of Japanese Officials, Nav. No. 33 (Lt Cdr Tokuno, Kirishima)",
+      "url": "https://www.ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-33.html",
+      "publisher": "United States Strategic Bombing Survey, Naval Analysis Division (HyperWar copy)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_battle_guadalcanal_11_2",
+      "title": "The Battle of Guadalcanal, 11-15 November 1942 (Combat Narratives VI), Part 2",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+      "publisher": "Office of Naval Intelligence / Naval Historical Center (HyperWar copy)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_battle_guadalcanal_11_3",
+      "title": "The Battle of Guadalcanal, 11-15 November 1942 (Combat Narratives VI), Part 3",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+      "publisher": "Office of Naval Intelligence / Naval Historical Center (HyperWar copy)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_first_offensive_marine",
+      "title": "First Offensive: The Marine Campaign for Guadalcanal (Shaw)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Guadalcanal/index.html",
+      "publisher": "USMC History and Museums Division (via HyperWar)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive_3",
+      "title": "Guadalcanal: The First Offensive, Chapter 15 (Miller)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+      "publisher": "US Army Center of Military History (via HyperWar)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_ussbs_campaigns_pacific",
+      "title": "USSBS: The Campaigns of the Pacific War, Chapter 7 (Battle of Guadalcanal, 12-15 November 1942)",
+      "url": "http://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-7.html",
+      "publisher": "United States Strategic Bombing Survey (Naval Analysis Division), HyperWar copy",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_reports_general_macarthur",
+      "title": "Reports of General MacArthur, Vol. II Part I: Japanese Operations in the Southwest Pacific Area (full text)",
+      "url": "https://archive.org/stream/ReportsOfGeneralMacarthurJapaneseOperations/ReportsOfGeneralMacarthurJapaneseOperations_djvu.txt",
+      "publisher": "US Army Center of Military History via Internet Archive (OCR text)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "commons_hiei_tokyo_bay_jul1942",
+      "title": "Japanese battleship Hiei underway in Tokyo Bay on 11 July 1942 (NH 73075), Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Japanese_battleship_Hiei_underway_in_Tokyo_Bay_on_11_July_1942_(NH_73075).jpg",
+      "publisher": "Wikimedia Commons (U.S. Naval History and Heritage Command photograph NH 73075, public domain)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "pwencycl_yamamoto_isoroku",
+      "title": "Yamamoto Isoroku",
+      "url": "http://pwencycl.kgbudge.com/Y/a/Yamamoto_Isoroku.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_yamamoto_portrait",
+      "title": "Portrait of Yamamoto Isoroku.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "wikipedia_flag_of_japan",
+      "title": "Flag of Japan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+      "publisher": "Wikipedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ugaki_portrait",
+      "title": "Matome Ugaki.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Matome_Ugaki.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_tanaka_portrait",
+      "title": "Raizo Tanaka.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Raizo_Tanaka.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "combinedfleet_ijn_battleship_kirishima",
+      "title": "IJN Battleship KIRISHIMA: Tabular Record of Movement",
+      "url": "https://www.combinedfleet.com/Kirishima.htm",
+      "publisher": "combinedfleet.com",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_battle_guadalcanal_11_4",
+      "title": "The Battle of Guadalcanal, 11-15 November 1942, Epilogue: Last of the Transports (ONI Combat Narrative)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-epi.html",
+      "publisher": "Office of Naval Intelligence, 1944 (NHC reprint, via HyperWar)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "extra_ibiblio_2",
+      "title": "https://ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/index.html",
+      "url": "https://ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/index.html",
+      "publisher": "ibiblio.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "combinedfleet_ijn_ayanami_tabular",
+      "title": "IJN Ayanami: Tabular Record of Movement (Long Lancers)",
+      "url": "http://www.combinedfleet.com/ayanam_t.htm",
+      "publisher": "combinedfleet.com (Allyn D. Nevitt)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_ibiblio",
+      "title": "https://ibiblio.org/hyperwar/USN/ships/dafs/BB/bb57.html",
+      "url": "https://ibiblio.org/hyperwar/USN/ships/dafs/BB/bb57.html",
+      "publisher": "ibiblio.org",
+      "kind": "SECONDARY"
+    }
+  ]
+}

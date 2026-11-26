@@ -1,0 +1,770 @@
+{
+ "sources": [
+  {
+   "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+   "title": "Paul Heuzé, La Voie sacrée - Le service automobile à Verdun, février-août 1916 (Revue des Deux Mondes, tome 48, 1918), Wikisource",
+   "publisher": "Revue des Deux Mondes / fr.wikisource.org",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+   "title": "Pétain, Verdun (1930 English translation by Margaret MacVeagh), full text",
+   "publisher": "Payson & Clarke / archive.org",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://archive.org/download/frenchheadquarte00pieruoft/frenchheadquarte00pieruoft_djvu.txt",
+   "title": "Jean de Pierrefeu, French Headquarters 1915-1918 (English translation), full text",
+   "publisher": "archive.org",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+   "title": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 Die Operationen des Jahres 1916 (1936), plain text",
+   "publisher": "Reichsarchiv / E. S. Mittler & Sohn; digi.landesbibliothek.at",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://archive.org/download/mywarexperiences00wilh/mywarexperiences00wilh_djvu.txt",
+   "title": "Crown Prince Wilhelm, My War Experiences (1922), full text",
+   "publisher": "archive.org",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://archive.org/download/lmefranaisee09barr/lmefranaisee09barr_djvu.txt",
+   "title": "Maurice Barrès, L'Âme française et la guerre: Pendant la bataille de Verdun (Émile-Paul, 5th ed. 1919), full text",
+   "publisher": "archive.org",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://fr.wikisource.org/wiki/Esquisses_contemporaines_-_Maurice_Barr%C3%A8s/03",
+   "title": "Victor Giraud, Esquisses contemporaines - Maurice Barrès (Revue des Deux Mondes, 1922), Wikisource",
+   "publisher": "Revue des Deux Mondes / fr.wikisource.org",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://www.senat.fr/questions/base/2005/qSEQ050216233.html",
+   "title": "Sénat, question écrite no 21623 (2005) on the Voie sacrée, with the senator's text",
+   "publisher": "Sénat",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "http://www.chemindefermeusienvoiesacree.com/pages/denomination-de-voie-sacree.html",
+   "title": "Christian Boulay, Dénomination de Voie Sacrée (amateur local-history site on the Meusien and the Voie sacrée)",
+   "publisher": "chemindefermeusienvoiesacree.com",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "http://www.inventaires-ferroviaires.fr/hd55/55498.us1.pdf",
+   "title": "Souilly - tête de lignes (USEC inventory no 55498.us1)",
+   "publisher": "inventaires-ferroviaires.fr",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://www.lasuzanne.com/histoire-du-meusien-partie2/",
+   "title": "Histoire du Meusien - partie 2",
+   "publisher": "La Suzanne (tourist railway of the Voie sacrée, Bar-le-Duc)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://lms.fun-mooc.fr/asset-v1:lorraine+30002+session03+type@asset+block/S3D1_l_arriere_front_francais.fr.pdf",
+   "title": "MOOC Verdun 1916-2016, semaine 3 chapitre 4: l'arrière-front français (transcript)",
+   "publisher": "Université de Lorraine / FUN-MOOC",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun",
+   "title": "The Battle of Verdun",
+   "publisher": "Mémorial de Verdun",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://www.aphg.fr/IMG/pdf/dp_verdun_bd.pdf",
+   "title": "Mémorial de Verdun, dossier de presse (reopening 2016)",
+   "publisher": "Mémorial de Verdun (via APHG)",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://clio-cr.clionautes.org/verdun-1916-2.html",
+   "title": "Verdun 1916 (review of the book by Prost and Krumeich)",
+   "publisher": "Les Clionautes",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://archive.org/download/verdunargonne00manu/verdunargonne00manu_djvu.txt",
+   "title": "Michelin Illustrated Guide to the Battle-Fields: Verdun, Argonne, Metz",
+   "publisher": "Michelin",
+   "kind": "SECONDARY"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain's 1930 memoir gives the Motor Service and Bar-le-Duc Traffic Commission at the end of February 1916 as three hundred officers, eight thousand five hundred men and three thousand nine hundred vehicles in 175 automobile units.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "consisted at the end of February of three hun- dred officers, eight thousand five hundred enlisted men, and three thousand nine hundred vehicles",
+     "locator": "chapter on the organization of the defence, p. 99 of the translation, paragraph after the thaw"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain writes that between 27 February and 6 March 1916 the Motor Service brought to Regret 23,000 tons of munitions, 2,500 tons of materiel and 190,000 men.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "Between February 27th and March 6th they brought in to Regret in all twenty-three thousand tons of munitions, two thousand five hundred tons of materiel, and one hundred and ninety thousand men.",
+     "locator": "same passage, translation p. 99; the source of the figures is not named in the book"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé (1918) says tallies taken in several cantons counted up to 6,000 vehicles passing one point in 24 hours, on average one vehicle every fourteen seconds.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "il passa, sur cette route, jusqu'à 6 000 véhicules en un seul point par vingt-quatre heures, soit une moyenne de un véhicule par quatorze secondes",
+     "locator": "section on the horse-traffic ban, 'quelques chiffres que voici'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé gives the 51 motor groups as carrying about 90,000 men and 50,000 tonnes of materiel a week (a note undated within the battle).",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "environ 90 000 hommes et 50 000 tonnes de matériel",
+     "locator": "author's footnote 17, on the 51 groups"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé estimates the motor service's total tonnage over the whole battle at about two million (the Wikisource text prints 'formes', evidently an OCR slip for 'tonnes'), and says the figure is hard to fix because men and wounded are mixed with materiel.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "paraît atteindre deux millions de formes",
+     "locator": "author's footnote 17; read 'tonnes' for 'formes'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé, quoting the road service's figures, says never more than 1,200 workers were on the road at once but that in ten months they threw down over 100,000 tonnes of stones.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Il n'y a jamais eu, sur la route. — et c'est déjà bien ! — plus de 1 200 travailleurs à la fois. Mais ils y jetèrent, en dix mois, plus de 100 000 tonnes de cailloux",
+     "locator": "footnote on the road works, 'Chiffres communiqués par le Service routier'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Later teaching material gives larger totals: the Université de Lorraine MOOC says that over the ten months the noria brought 2,400,000 men and more than two million tonnes of materiel and food to Verdun, and the Mémorial de Verdun counts 3,500 trucks, 2,000 cars and 800 ambulances on the road.",
+   "evidence": [
+    {
+     "url": "https://lms.fun-mooc.fr/asset-v1:lorraine+30002+session03+type@asset+block/S3D1_l_arriere_front_francais.fr.pdf",
+     "quote": "fera parvenir à Verdun deux millions quatre cents mille hommes, plus de deux millions de tonnes de matériels et de vivres",
+     "locator": "transcript p. 2; speaker not named in the PDF"
+    },
+    {
+     "url": "https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun",
+     "quote": "In total, 3,500 trucks, 2,000 cars and 800 ambulances came and went between Bar-le-Duc in one direction and Nixéville, Regret or Blercourt in the other.",
+     "locator": "section on the logistical effort"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Michelin's 1919 battlefield guide says 1,700 motor lorries passed each way daily on the Bar-le-Duc to Verdun road; no date within the battle is given.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdunargonne00manu/verdunargonne00manu_djvu.txt",
+     "quote": "along which 1,700 motor lorries passed each way daily",
+     "locator": "text on General Pétain's first measures (OCR of 'munitions' reads 'numitions' in the surrounding sentence)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Heuzé says the problem put at Bar-le-Duc on 19 February 1916 was to bring about 2,000 tonnes of munitions a day to the Verdun region on average.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Faire affluer dans la région de Verdun environ 2 000 tonnes de munitions par jour, en moyenne",
+     "locator": "the 19 February meeting at Bar-le-Duc; Heuzé's account of 1918"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé gives the narrow-gauge Meusien a capacity of at most 800 tonnes a day, while a railway-inventory PDF gives its maximum daily yield as 400 tonnes: the capacity figure is disputed between sources.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "mais sa capacité était, au grand maximum, de 800 tonnes par jour",
+     "locator": "paragraph on the Meusien, with note 8"
+    },
+    {
+     "url": "http://www.inventaires-ferroviaires.fr/hd55/55498.us1.pdf",
+     "quote": "qui n’a qu’un rendement journalier maximum de 400 tonnes",
+     "locator": "section 'Le Meusien durant le conflit', 1914"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Mémorial/La Suzanne railway history says the Meusien ran 22 trains a day at the start of 1916, 31 in March and 35 in April, supplying a sector holding about 300,000 men and 100 to 120 thousand horses.",
+   "evidence": [
+    {
+     "url": "https://www.lasuzanne.com/histoire-du-meusien-partie2/",
+     "quote": "22 trains journaliers au début de 1916, 31 en mars, 35 en avril assurèrent le ravitaillement du secteur de Verdun",
+     "locator": "section on the Meusien in the war; secondary tourist-railway site"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The standard-gauge line no 6 bis (Sommeilles-Nettancourt to Dugny-sur-Meuse, 60 km) was begun by the 5th Engineers on 10 March 1916 at both ends, according to a railway inventory.",
+   "evidence": [
+    {
+     "url": "http://www.inventaires-ferroviaires.fr/hd55/55498.us1.pdf",
+     "quote": "normale n°6 bis, longue de 60 km, est relancé en janvier 1916. Le 5ème Régiment du Génie débute les travaux le 10 mars aux deux extrémités",
+     "locator": "section '1916 - La ligne no 6 bis'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The same inventory dates the opening of the whole line 6 bis to 20 June 1916 (part opened 17 May, Souilly reached 7 June, joined 9 June), with 69 trains a day; La Suzanne says 'from the end of June 1916'.",
+   "evidence": [
+    {
+     "url": "http://www.inventaires-ferroviaires.fr/hd55/55498.us1.pdf",
+     "quote": "La mise en service de la totalité de la ligne a lieu le 20 juin. Le trafic quotidien atteint 69 trains.",
+     "locator": "same section"
+    },
+    {
+     "url": "http://www.inventaires-ferroviaires.fr/hd55/55498.us1.pdf",
+     "quote": "Le 17 mai, la section est mise en exploitation de Sommeilles-Nettancourt à Fleury-sur-Aire",
+     "locator": "same section"
+    },
+    {
+     "url": "https://www.lasuzanne.com/histoire-du-meusien-partie2/",
+     "quote": "À partir de fin juin 1916, une nouvelle ligne, à voie normale celle-là, vint soulager le travail de la route et du Meusien",
+     "locator": "section 'La 6.bis'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "La Suzanne says line 6 bis could carry three times the freight of the Voie sacrée and let Joffre take back the lorries of his reserve for the Somme.",
+   "evidence": [
+    {
+     "url": "https://www.lasuzanne.com/histoire-du-meusien-partie2/",
+     "quote": "pouvait assurer l’acheminement de 3 fois plus de fret que la « Voie Sacrée »",
+     "locator": "section 'La 6.bis'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain says the Sainte-Menehould to Aubréville railway was often shelled and carried nothing but some engineers' materiel, the Commercy line was useless because it ran through Saint-Mihiel, and only the Meusien and the Bar-le-Duc road remained.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "which was often shelled as far up as Aubreville and over which nothing could be carried except some of the engineers’ materiel",
+     "locator": "chapter on the organization of the defence, four routes to Regret"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "de fait, elle ne cessa, pendant des mois, d’être alternativement détruite et refaite",
+     "locator": "paragraph on the Sainte-Menehould line cut at the Aubréville loop"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "In his balance sheet of the Second Army at 1 May 1916 Pétain writes that the turning of the millwheel had already swept forty divisions through Verdun, though most were withdrawn before they were exhausted.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "The turning of the mill- wheel had already swept through Verdun forty di- visions",
+     "locator": "chapter VII 'The Balance Sheet as of May 1st', translation p. 133"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "most of these divi- sions had been withdrawn before they were ex- hausted",
+     "locator": "same passage"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain's total for the whole battle is seventy French divisions sent into action against forty-six German; his book gives no denominator and no percentage of the army.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "It is true that we had sent seventy divisions into action, compared with forty-six enemy divisions",
+     "locator": "chapter on the balance of the battle, translation p. 189"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pierrefeu (a GQG communiqué officer) says that by 25 March 1916 Pétain had 25 divisions in the Second Army and six in the Third.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/frenchheadquarte00pieruoft/frenchheadquarte00pieruoft_djvu.txt",
+     "quote": "as early as March 25th General Petain had under his com- mand twenty-five divisions in the Second Army and six divisions in the Third",
+     "locator": "chapter VI 'The Battle of the Somme', p. 72"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The 'three-quarters of the French divisions' figure appears in a Mémorial de Verdun press kit and in a review of Prost and Krumeich's book, neither of which gives a count or a source; I found no free primary count for it.",
+   "evidence": [
+    {
+     "url": "https://www.aphg.fr/IMG/pdf/dp_verdun_bd.pdf",
+     "quote": "Pour la France, les ¾ des divisions passent sur ce champ de bataille",
+     "locator": "Mémorial de Verdun press kit (2016), closing section on the battle's place in memory"
+    },
+    {
+     "url": "https://clio-cr.clionautes.org/verdun-1916-2.html",
+     "quote": "en 1916 près des trois quarts des divisions (et donc des combattants) sont passées par Verdun",
+     "locator": "review of Prost and Krumeich, Verdun 1916; the quoted sentence is the reviewer's summary"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The Mémorial de Verdun says Pétain's 'noria' was meant to bring to the front in turn all the reserve divisions he had and any that Joffre would give him.",
+   "evidence": [
+    {
+     "url": "https://memorial-verdun.fr/en/ressources/la-bataille-de-verdun",
+     "quote": "he put in place a “noria” system of revolving reinforcements to bring to the front in turn all the reserve divisions he had and any others that General Joffre would give him.",
+     "locator": "section on 26 February"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain says he cooperated with GHQ in arranging quick and frequent reliefs so as never to leave a unit long in action, each division turning like a millwheel and then going to rest.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "we cooperated with General Headquarters in arranging quick and fre- quent reliefs, with the intention of never leaving one unit long in action",
+     "locator": "chapter on the balance sheet, translation p. 117"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain says the Germans changed their units very little, filling up gaps with men and materiel.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "The enemy, on the contrary, changed their units very little, simply filling up indefinitely",
+     "locator": "same passage, p. 118"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The Reichsarchiv's volume records that of the divisions used in the first German attack, those of III and XVIII Corps were relieved between 11 and 21 March, those of V Reserve Corps only in mid-April, and those of VII Reserve Corps and XV Corps not at all.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "den ersten Angriff verwendeten Divisionen sind abgelöst worden: die des",
+     "locator": "Band 10, Verdun chapter, text line 11467 (OCR of Fraktur)"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "III. und XVIII. Armeekorps zwischen dem 11. und 21. März, die des",
+     "locator": "line 11468"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "V. Reservekorps erst Mitte April, die des VII. Reservekorps und des",
+     "locator": "line 11469"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Reichsarchiv records that when General von Mudra took over the Eastern attack group on 19 March 1916, five stronger French divisions faced it, only one in action longer than five days, while two German divisions had fought since the attack began, one for 17 days and one for eight.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "terie stärkere französische Divisionen waren gegenüber festgestellt. Von ihnen",
+     "locator": "lines 6075-6076, Verdun chapter, entry for 19 March"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "war nur eine länger als fünf Tage eingesetzt, dagegen lagen von den",
+     "locator": "line 6077"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "deutschen Divisionen zwei bereits seit Angriffsbeginn, eine seit 17 und eine",
+     "locator": "line 6078"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The German Fifth Army command counted 17 French divisions in and round Verdun on 28 February 1916, of which three were no longer thought fit to fight.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "am 28. Februar in und um Verdun bereits 17 französische Divisionen an,",
+     "locator": "line 5575, Verdun chapter, the German command's belief, not a French return"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Reichsarchiv notes that from the end of February the Germans on the 7th Army front observed reliefs among the French opposite them.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "korps statt. Als seit Ende Februar beim Gegner Ablösungen beobachtet",
+     "locator": "line 11977, 7th Army sector"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Crown Prince Wilhelm writes in his memoir that German divisions were kept longer in the line than the French, but when finally taken out were at the end of their strength.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/mywarexperiences00wilh/mywarexperiences00wilh_djvu.txt",
+     "quote": "Beyond a doubt our divisions were kept longer in the line, but when they were finally taken out, they were at an end of their strength",
+     "locator": "chapter 'The Battle from June to August, 1916', p. 211"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "Crown Prince Wilhelm says German Main Headquarters and his own staff were struck by the extremely rapid reliefs of the French divisions, but did not take them all to be exhausted, given the number of French divisions available.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/mywarexperiences00wilh/mywarexperiences00wilh_djvu.txt",
+     "quote": "were struck by the extremely rapid reliefs of the various French divisions engaged",
+     "locator": "same chapter, p. 211"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "COUNTERFACTUAL",
+   "timeframe": "HINDSIGHT",
+   "text": "Pierrefeu says GQG made representations to Pétain to change his method of reliefs, which absorbed the reserves kept for the Somme, and that Pétain declined.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/frenchheadquarte00pieruoft/frenchheadquarte00pieruoft_djvu.txt",
+     "quote": "They made representations to General Petain to induce him to change his methods. He declined to do so,",
+     "locator": "chapter VI, p. 72"
+    },
+    {
+     "url": "https://archive.org/download/frenchheadquarte00pieruoft/frenchheadquarte00pieruoft_djvu.txt",
+     "quote": "The reserves kept in hand for the coming offensive were slowly absorbed by the battle of Verdun.",
+     "locator": "p. 72"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "CHOICE",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain says he wrote to Joffre on 6 May 1916 asking him to replace eight divisions within a short time, and that on 11 May Joffre answered that he must count only on the 52 divisions of the Central Army Group to keep Verdun at a maximum of 24 divisions.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "I pointed this out to the Commander-in-Chief in a letter that I wrote on May 6th, and asked him to replace within a short time eight of the divisions",
+     "locator": "chapter 'Final attempts of the enemy', p. 154"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "on the fifty-two divisions of the Central Army Group to keep the army of Verdun up to a maximum strength of twenty-four divisions",
+     "locator": "p. 189"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The Reichsarchiv says Pétain worked out in mid-April that the Second Army needed 24 divisions, refilled and relieving each other, and that Joffre then reckoned only 36 divisions were left for the Somme against a need of 39 to 43.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "rung zweier Monate berechnete General Petain Mitte April den dauernden",
+     "locator": "lines 14512-14513, chapter 'Weiterentwicklung der feindlichen Gesamtpläne'"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "Bedarf der 2.Armee auf 24 Divisionen, die, immer neu wieder aufgefüllt,",
+     "locator": "line 14513"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "dann von der Gesamtstärke nur noch 36 Divisionen für die Somme-Offensive",
+     "locator": "line 14516"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The German official history connects the reliefs to Pétain's move: it says he kept relieved units back so long that the regular exchange fell into disorder, and that the resulting tension led at the end of April to his appointment to lead the Army Group Centre.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "vorgesehene regelmäßige Austausch in Unordnung geriet. Seine Forderung,",
+     "locator": "line 14527"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "Ende April zu der bereits erwähnten Ernennung des Generals Pstain zum",
+     "locator": "line 14531"
+    },
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "Führer der Heeresgruppe Mitte (2., 3., 4. und 5. Armee), aus deren Truppen-",
+     "locator": "line 14532"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain says Castelnau telephoned him on 19 April 1916 that Joffre would soon give him the Central Army Group and that Nivelle would take the Second Army; he adds that the news gave him no pleasure. The exact date of 1 May was not found in a free source.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "On April 19th, General de Castelnau telephoned me from Chantilly that the Commander-in-Chief would very soon, on the retirement from active duty of General de Langle de Cary, hand over to me the Central Army Group",
+     "locator": "chapter 'General Nivelle in command of the Second Army', p. 127"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "This piece of information gave me no pleasure.",
+     "locator": "p. 128"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pierrefeu records that General Nivelle took command of the Second Army in succession to Pétain, who was transferred to command the Central Army Group.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/frenchheadquarte00pieruoft/frenchheadquarte00pieruoft_djvu.txt",
+     "quote": "When General Nivelle took command of the Second Army in succession to General Petain, transferred to the command of the Central Army Group",
+     "locator": "chapter on General Nivelle's first days"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "The German official history credits Pétain with preserving the fortress of Verdun since 24 February.",
+   "evidence": [
+    {
+     "url": "https://digi.landesbibliothek.at/viewer/api/v1/records/AC01859962/plaintext/",
+     "quote": "die Erhaltung der Festung seit dem 24. Februar vornehmlich zu danken war,",
+     "locator": "line 14523"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé, himself an officer of the motor service, says that without the simple measure of banning horse-drawn vehicles from the whole Bar-le-Duc to Verdun road, Verdun would have been lost; the ban was the first decision taken in the February organisation before Pétain's arrival.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "sans cette simple petite mesure, c’en était fait de Verdun",
+     "locator": "section on the horse-traffic ban"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "La première décision prise, nous l’avons vu, avait été d’interdire, d’un bout à l’autre de cette artère principale, la circulation des voitures à chevaux.",
+     "locator": "same section"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain's own account credits the thaw repair to the Army Transport Service and its men, while saying he himself had the quarries opened.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "So we got the better of the thaw, thanks to the energy and loyalty of all the men in the Army Transport Service.",
+     "locator": "p. 96"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "so I had a large number of quarries opened between Bar-le-Duc and Verdun",
+     "locator": "p. 96"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "AT_THE_TIME",
+   "text": "Joffre's order of 19 March 1916, relayed by the motor service director Commandant Girard on 25 March, expressed the commander-in-chief's satisfaction to the direction and execution staff of the motor service for the Verdun transports.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Le général en chef exprime toute sa satisfaction au personnel de direction et d’exécution du Service automobile",
+     "locator": "order no I.S. of 19 March 1916 signed Joffre, quoted by Heuzé in his opening"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Barrès's article headed 'La route sacrée', dated 14 April 1916 in the collected volume Pendant la bataille de Verdun (1919), calls the Bar-le-Duc to Verdun road 'la route sacrée'; the volume's heading is 'route', not 'voie'.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/lmefranaisee09barr/lmefranaisee09barr_djvu.txt",
+     "quote": "Quel bel ordre ! C'est la route sacrée.",
+     "locator": "chapter XXVIII 'Un voyage à Verdun' I, 'La route sacrée', pp. 162-165 of the 1919 volume; the date '14 avril' is printed under the title (OCR of the digits is garbled, 'l'jiC'; the index reads '(14 avril 1916)'); OCR as in the file"
+    },
+    {
+     "url": "https://archive.org/download/lmefranaisee09barr/lmefranaisee09barr_djvu.txt",
+     "quote": "J al suivi celte roule de Bar-le-Duc à Vcrchui par où la bataille fut ravitaillée",
+     "locator": "same chapter, first line of text, OCR errors kept"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Victor Giraud wrote in 1922 that Barrès was the first to christen the Bar-le-Duc to Verdun road the 'Voie sacrée'; the note gives no date or place.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/Esquisses_contemporaines_-_Maurice_Barr%C3%A8s/03",
+     "quote": "C’est M. Barrès qui, le premier, a baptisé la Voie sacrée la fameuse route de Bar-le-Duc à Verdun.",
+     "locator": "author's note, Revue des Deux Mondes 7e période, tome 7, 1922 p. 881-907"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "A 2005 written question to the Senate says the road was named the 'Voie Sacrée' by Barrès in April 1916, inaugurated by Poincaré on 21 August 1922 and classed a national road on 30 December 1923.",
+   "evidence": [
+    {
+     "url": "https://www.senat.fr/questions/base/2005/qSEQ050216233.html",
+     "quote": "ainsi dénommée par Maurice Barrès en avril 1916, inaugurée par Raymond Poincaré le 21 août 1922 et classée route nationale le 30 décembre 1923",
+     "locator": "question text by a senator, not the minister's answer"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "An amateur local-historian page contests the attribution: it says Barrès headed his article 'Route Sacrée' (eight lines censored, printed in L'Écho de Paris), that 'Route Sacrée' is not 'Voie Sacrée', and that the attribution spread from Poincaré's 1922 inauguration speech; its other claims were not checked against primary texts.",
+   "evidence": [
+    {
+     "url": "http://www.chemindefermeusienvoiesacree.com/pages/denomination-de-voie-sacree.html",
+     "quote": "« Route Sacrée » n’est pas la « Voie Sacrée ».",
+     "locator": "page 'Dénomination de Voie Sacrée' by Christian Boulay; unreliable, polemical, cites no scans"
+    },
+    {
+     "url": "http://www.chemindefermeusienvoiesacree.com/pages/denomination-de-voie-sacree.html",
+     "quote": "La Voie Sacrée c’est, je crois, Maurice BARRÉS qui a trouvé cette pieuse dénomination",
+     "locator": "the site's quotation of Poincaré on 21 August 1922, not checked against the speech"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "DOWNLOAD: none found; cheminsdememoire.gouv.fr (La Voie sacrée page; Mémoire et Citoyenneté MC14.pdf 'La Voie sacrée, le poumon de Verdun') does not resolve from this machine's scripts or WebFetch, and a search summary says it counts 73 of about 100 divisions through the noria: not quoted, unchecked.",
+  "The '70 or 75 per cent' claim: no primary count found. Free sources give: Pétain seventy divisions (no denominator), 'forty' by 1 May; Mémorial press kit and a Clionautes review 'three quarters'; web summaries give 70 of 95 or 73 of 100 without a primary source. The Service historique count was not found online.",
+  "Joffre's own objections to the reliefs in his Mémoires (1932) and Pétain's French 'La Bataille de Verdun' (1929): neither found as free full text; the objections are sourced only through Pierrefeu, Pétain's English text and the Reichsarchiv.",
+  "The date 1 May 1916 for Pétain's move to the Centre Group: free sources found give 19 April (notice) and 'end of April' (Reichsarchiv); 1 May is unconfirmed.",
+  "First printing of Barrès's 'La route sacrée' (L'Écho de Paris, date): only the 1919 volume's heading date 14 April 1916 and an amateur site saying L'Écho de Paris; Gallica copies not readable by script. A claimed earlier 'La Voie Sacrée' article by Victor Cambon in L'Écho de Paris comes only from the amateur site.",
+  "The origin of the words 'noria' and 'tourniquet' as applied to the reliefs: Pétain's text says 'millwheel'; no free contemporary use of 'noria' found.",
+  "Named verdicts from Serrigny, Doumenc (Les transports automobiles sur le front français, 1920) and Joffre on who deserves credit for the road: not found free; only Heuzé (motor-service view), Pétain's memoir and the Reichsarchiv's one-line verdict.",
+  "Mean time each division stayed in line in March, and number of divisions by date: no official return found; Pierrefeu gives 25+6 by 25 March, Pétain 40 by 1 May.",
+  "Standard-gauge line opening date: 20 June (railway inventory) versus 21 June (a Wikipedia article, not citable) versus 'end of June' (La Suzanne); the MOOC transcript wrongly calls line 6 bis metre-gauge. No contemporary official source found.",
+  "Tonnages by date for 28 February to 3 March (the thaw days): only Pétain's 27 February to 6 March total."
+ ]
+}

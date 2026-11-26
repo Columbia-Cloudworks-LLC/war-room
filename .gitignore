@@ -1,0 +1,24 @@
+node_modules
+dist
+.env
+.env.local
+research/*/.cache
+scripts/terrain/.cache
+research/*/.shots
+research/.cache
+.fallow
+
+# local downloads and working files (OSM extracts, hand-off images, agent scratch)
+tmp/
+scratch/
+__pycache__/
+*.pyc
+*.pkl
+*:Zone.Identifier
+*.log
+# saved copies of third-party web pages
+/allen_parry.txt
+/george_smith.txt
+/sid_knight.txt
+# archive map scans (637 MB): sources and links are in works/maps-*.md and downloads.md
+research/normandy_1944__common/works/maps/

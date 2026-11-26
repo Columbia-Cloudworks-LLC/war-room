@@ -1,0 +1,9 @@
+# Verification batch 1
+
+Battle context: Stalingrad, October 1942: the last strips on the Volga, 1942-10-14, German 6th Army (Paulus, at Golubinsky on the Don). Decision moment: Headquarters 6th Army at Golubinsky on the Don, October 1942. After a month in the city the army holds most of Stalingrad; the Soviet 62nd Army keeps the factory district and a strip along the Volga. Paulus decides whether to concentrate what is left of his striking power in the city for a last assault on the factories, taking divisions and engineers from the Don and northern flanks, or to stop and guard the long flanks held by allied armies. NOTE FOR SCOUTS: fix the day from sources. Candidates: the regrouping for the attack of 14 October on the Tractor Factory (305th Infantry and 14th Panzer Divisions brought in), or the decision of early November to fly in engineer battalions for Operation Hubertus (attack of 11 November). Establish which formations were taken from where, and what was left behind them.
+
+### c313
+Claim (believed or known at the decision moment): Ziemke and Bauer write that on the second day of the Soviet counterattack on the north front, which began at dawn on 5 September 1942 (so on 6 September), Wietersheim called Paulus, told him his front was "strained to the limit" and said he had to have more infantry and constant air support, even if it meant putting off the attack into Stalingrad indefinitely.
+Cited evidence:
+- https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-19.html
+  "Wietersheim called Paulus and told him his front was "strained to the limit." He had to have more infantry, he said, and constant air support, even if it meant putting off the attack into Stalingrad indefinitely"  [Z&B ch. XIX, 'Counterattack' section; date 'the second day' after 4 Sept (Paulus quote follows on next page: 'Stalingrad must fall')]

@@ -1,0 +1,87 @@
+{
+  "comment": "Sumer, about 2450 BC (Early Dynastic III): what the briefing names, and the places Pleiades attests at that date, reviewed one by one on 20 November 2026 (each page read as https://pleiades.stoa.org/places/<id>/json). Speculative tier: only mounds a Pleiades page itself dates to the Early Dynastic period (2950-2350 BC) are kept; the script's first-to-last-year test had let in an Elamite foundation of about 1250 BC, a Sasanian town and mounds with nothing between the Uruk period and the second millennium. Lettered as the basemap letters its own mounds, ancient name first and the mound after it; a mound whose ancient name is unknown or first attested later goes under its mound name. No watercourse is added: the theater draws none. Isin is kept on a name attested only for the '3rd millennium BC' as a whole.",
+  "theaterId": "SUMER",
+  "year": -2450,
+  "policy": "ANCIENT",
+  "areas": [
+    "SUMER"
+  ],
+  "latin": true,
+  "rename": {
+    "Ur(i)": {
+      "name": "Ur (Tell al-Muqayyar)",
+      "source": "https://pleiades.stoa.org/places/912985 (name records 'Ur', Early Dynastic, and 'Tall al-Muqayyar')"
+    },
+    "Uruk": {
+      "name": "Uruk (Warka)",
+      "source": "https://pleiades.stoa.org/places/912986 (name records 'Unu(g)', 'Uruk', Early Dynastic, and 'al-Warka')"
+    },
+    "Nippur": {
+      "name": "Nippur (Nuffar)",
+      "source": "https://pleiades.stoa.org/places/912910 (name records 'Nibru', 'Nippur', Early Dynastic, and 'Nuffar')"
+    },
+    "Larsa": {
+      "name": "Larsa (Senkereh)",
+      "source": "https://pleiades.stoa.org/places/912897 (name records 'Larsa', Early Dynastic, and 'Tell as-Senkereh')"
+    },
+    "Eridu": {
+      "name": "Eridu (Abu Shahrain)",
+      "source": "https://pleiades.stoa.org/places/912845 (name records 'Eridu', Early Dynastic, and 'Tell Abu Shahrain')"
+    },
+    "Adab": {
+      "name": "Adab (Bismaya)",
+      "source": "https://pleiades.stoa.org/places/787747618 (name records 'Adab, Udab', Early Dynastic, and 'Bismaya')"
+    },
+    "Šuruppak": {
+      "name": "Shuruppak (Fara)",
+      "source": "https://pleiades.stoa.org/places/326150788 (name records 'Šuruppak, Shuruppak', Early Dynastic, and 'Fara')"
+    },
+    "Isin": {
+      "name": "Isin (Ishan Bahriyat)",
+      "source": "https://pleiades.stoa.org/places/912868 (name records 'Isin', 3rd millennium BC, and 'Ishān Baḥrīyāt')"
+    },
+    "Pašime": {
+      "name": "Tell Abu Sheeja",
+      "source": "https://pleiades.stoa.org/places/108542249 (name record 'Tell Abu Sheeja'; the mound's location is dated to the Early Dynastic period, the name Pašime is not dated on the page)"
+    },
+    "Tall Ajrab": {
+      "name": "Tell Agrab",
+      "source": "https://pleiades.stoa.org/places/171585551 (name record 'Tell Agrab')"
+    },
+    "Tell Ischali": {
+      "name": "Tell Ishchali",
+      "source": "https://pleiades.stoa.org/places/581862460 (name record 'Tell Ishchali')"
+    }
+  },
+  "drop": [
+    {
+      "name": "Dezful",
+      "why": "Pleiades 903015: located for the Roman period and after; the only early date is a name tagged with the whole 'Elamite' span (3200-540 BC). No Early Dynastic attestation (https://pleiades.stoa.org/places/903015)"
+    },
+    {
+      "name": "Sostrate",
+      "why": "Pleiades 912941: Shushtar, located for the Roman period and after, under a Latin name; the only early date is the uncertain equation with Adamdun, tagged with the whole 'Elamite' span (https://pleiades.stoa.org/places/912941)"
+    },
+    {
+      "name": "Tell Yassir",
+      "why": "Pleiades 656796826: location dated to the Akkadian, Ur III and Old Babylonian periods; nothing Early Dynastic (https://pleiades.stoa.org/places/656796826)"
+    },
+    {
+      "name": "Opis",
+      "why": "Pleiades 894056: a Greek name of the first millennium BC; the names Upi and Opis are attested from the Akkadian period at the earliest and the one location on the page is undated (https://pleiades.stoa.org/places/894056)"
+    },
+    {
+      "name": "Tchogha Zanbil",
+      "why": "Pleiades 459393126: 'founded ca. 1250 BC by the king Untash-Napirisha': twelve centuries later (https://pleiades.stoa.org/places/459393126)"
+    },
+    {
+      "name": "Tall Marjab",
+      "why": "Pleiades 310449388: location dated to the Ubaid and Uruk periods and the later 2nd millennium; nothing Early Dynastic (https://pleiades.stoa.org/places/310449388)"
+    },
+    {
+      "name": "Kish",
+      "why": "Pleiades 894028: the same place as the briefing's own 'Kish (Tell Uhaimir)', which stands (https://pleiades.stoa.org/places/894028)"
+    }
+  ],
+  "pleiadesPad": 1.5
+}

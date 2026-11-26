@@ -1,0 +1,6342 @@
+{
+ "sheet": {
+  "title": "OMAHA BEACH-WEST (Vierville-sur-Mer)",
+  "tracedFrom": "Commander Task Force 122, Omaha Beach-West, 1:7,920, prepared 21 April 1944, \"Beach obstacles and defenses based on aerial photos up to 22 May 1944\" (NARA RG 38 photographic copy)",
+  "whose": "ALLIED_BEFORE",
+  "image": "research/normandy_1944__common/works/maps/loc-nara-nara-tf122-omaha-west-defences-map-21apr44-info-may44.jpg",
+  "pageUrl": "https://catalog.archives.gov/id/152914253",
+  "informationDated": "22 May 1944",
+  "fit": {
+   "points": 12,
+   "holdoutPoints": 3,
+   "rmsMetres": 10.8,
+   "worstMetres": 19,
+   "holdoutRmsMetres": 19.2,
+   "allPointsRmsMetres": 10.8,
+   "leaveOneOutRmsMetres": 16.7,
+   "method": "free six-parameter affine of 12 ground control points (OSM road junctions from the local extract, spread over x 1168-6215 and y 492-1990: the Vierville village and east junctions, Hamel au Pretre, the draw foot, the Gruchy road and D514, the Haut Chemin track, the Route des Delles corner, the north crossroads, a western road corner, the diagonal road at x 3948); the final fit uses all 12. Validation: the 9-point fit leaving out Hamel au Pretre, the north crossroads and the lane on the D514 gave hold-out RMS 19.2 m (worst 33 m at the north crossroads, 6 and 3 m for the other two); leave-one-out over the 12 gives 16.7 m (worst 33 m north crossroads, 28 m the draw foot, 23 m the west corner). The sheet's printed 1 km grid, fitted line by line (N lines 191-193 and E lines 363-366 of Lambert Zone I, 1,480 px apart, 0.9 degrees off square), agrees in scale and rotation to within 1 percent; the grid-constrained alternative (translation only, from the same points) differs from the adopted fit by up to 20 m at the south-east beach (x 5000, y 3000) and under 10 m elsewhere in the beach strip."
+  },
+  "georeference": {
+   "lon": [
+    -8.075062114e-06,
+    4.276544612e-06,
+    -0.8853131764
+   ],
+   "lat": [
+    2.988882069e-06,
+    5.171903866e-06,
+    49.35893375
+   ]
+  }
+ },
+ "lines": [
+  {
+   "id": "tf122ow_obst_elementc_1",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     549,
+     2392
+    ],
+    [
+     566,
+     2390
+    ],
+    [
+     633,
+     2384
+    ],
+    [
+     696,
+     2381
+    ],
+    [
+     756,
+     2351
+    ],
+    [
+     874,
+     2353
+    ],
+    [
+     954,
+     2370
+    ],
+    [
+     1028,
+     2379
+    ],
+    [
+     1100,
+     2378
+    ],
+    [
+     1160,
+     2372
+    ],
+    [
+     1237,
+     2366
+    ],
+    [
+     1318,
+     2359
+    ],
+    [
+     1395,
+     2356
+    ],
+    [
+     1469,
+     2355
+    ],
+    [
+     1546,
+     2367
+    ],
+    [
+     1632,
+     2368
+    ],
+    [
+     1719,
+     2359
+    ],
+    [
+     1795,
+     2362
+    ],
+    [
+     1878,
+     2367
+    ],
+    [
+     1959,
+     2352
+    ],
+    [
+     2039,
+     2355
+    ],
+    [
+     2113,
+     2365
+    ],
+    [
+     2234,
+     2367
+    ],
+    [
+     2298,
+     2373
+    ],
+    [
+     2373,
+     2377
+    ],
+    [
+     2563,
+     2378
+    ],
+    [
+     2636,
+     2395
+    ],
+    [
+     2715,
+     2380
+    ],
+    [
+     2779,
+     2373
+    ],
+    [
+     2848,
+     2398
+    ],
+    [
+     2921,
+     2390
+    ],
+    [
+     2994,
+     2381
+    ],
+    [
+     3060,
+     2398
+    ],
+    [
+     3251,
+     2401
+    ]
+   ],
+   "obstacle": "GATES",
+   "label": "ELEMENT \"C\"",
+   "printedAs": "confirmed",
+   "legend": "ELEMENT \"C\" (black squares)",
+   "note": "One row of black squares from the west neatline (x 549) to the Vierville draw (x 3250), re-read after the fit repair from the symbols themselves (71 squares found by shape, centre line through their windowed means every 60 px); it steps up at x 700-760 (y 2375 to 2350) where the squares do, and is broken at gaps (x 2390-2550, 3070-3240) where the line is carried through.",
+   "path": [
+    {
+     "lat": 49.372946,
+     "lon": -0.879517
+    },
+    {
+     "lat": 49.372986,
+     "lon": -0.879663
+    },
+    {
+     "lat": 49.373156,
+     "lon": -0.880229
+    },
+    {
+     "lat": 49.373328,
+     "lon": -0.880751
+    },
+    {
+     "lat": 49.373352,
+     "lon": -0.881364
+    },
+    {
+     "lat": 49.373716,
+     "lon": -0.882308
+    },
+    {
+     "lat": 49.374043,
+     "lon": -0.882881
+    },
+    {
+     "lat": 49.37431,
+     "lon": -0.88344
+    },
+    {
+     "lat": 49.37452,
+     "lon": -0.884026
+    },
+    {
+     "lat": 49.374669,
+     "lon": -0.884536
+    },
+    {
+     "lat": 49.374868,
+     "lon": -0.885184
+    },
+    {
+     "lat": 49.375074,
+     "lon": -0.885868
+    },
+    {
+     "lat": 49.375288,
+     "lon": -0.886502
+    },
+    {
+     "lat": 49.375504,
+     "lon": -0.887104
+    },
+    {
+     "lat": 49.375796,
+     "lon": -0.887675
+    },
+    {
+     "lat": 49.376059,
+     "lon": -0.888365
+    },
+    {
+     "lat": 49.376272,
+     "lon": -0.889106
+    },
+    {
+     "lat": 49.376515,
+     "lon": -0.889707
+    },
+    {
+     "lat": 49.376789,
+     "lon": -0.890356
+    },
+    {
+     "lat": 49.376953,
+     "lon": -0.891074
+    },
+    {
+     "lat": 49.377208,
+     "lon": -0.891707
+    },
+    {
+     "lat": 49.377481,
+     "lon": -0.892262
+    },
+    {
+     "lat": 49.377853,
+     "lon": -0.89323
+    },
+    {
+     "lat": 49.378075,
+     "lon": -0.893721
+    },
+    {
+     "lat": 49.37832,
+     "lon": -0.89431
+    },
+    {
+     "lat": 49.378893,
+     "lon": -0.89584
+    },
+    {
+     "lat": 49.379199,
+     "lon": -0.896357
+    },
+    {
+     "lat": 49.379358,
+     "lon": -0.897059
+    },
+    {
+     "lat": 49.379513,
+     "lon": -0.897606
+    },
+    {
+     "lat": 49.379848,
+     "lon": -0.898056
+    },
+    {
+     "lat": 49.380025,
+     "lon": -0.898679
+    },
+    {
+     "lat": 49.380197,
+     "lon": -0.899307
+    },
+    {
+     "lat": 49.380482,
+     "lon": -0.899768
+    },
+    {
+     "lat": 49.381068,
+     "lon": -0.901297
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "ELEMENT \"C\" (black squares)"
+  },
+  {
+   "id": "tf122ow_obst_ramps_upper_1",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     578,
+     2241
+    ],
+    [
+     596,
+     2234
+    ],
+    [
+     677,
+     2212
+    ],
+    [
+     755,
+     2202
+    ],
+    [
+     854,
+     2213
+    ],
+    [
+     932,
+     2212
+    ],
+    [
+     1023,
+     2218
+    ],
+    [
+     1108,
+     2222
+    ],
+    [
+     1207,
+     2222
+    ],
+    [
+     1304,
+     2228
+    ],
+    [
+     1416,
+     2217
+    ],
+    [
+     1498,
+     2208
+    ],
+    [
+     1602,
+     2222
+    ],
+    [
+     1713,
+     2203
+    ],
+    [
+     1802,
+     2201
+    ],
+    [
+     1883,
+     2217
+    ],
+    [
+     1966,
+     2198
+    ],
+    [
+     2152,
+     2210
+    ],
+    [
+     2262,
+     2198
+    ],
+    [
+     2360,
+     2216
+    ],
+    [
+     2436,
+     2214
+    ],
+    [
+     2550,
+     2226
+    ],
+    [
+     2652,
+     2234
+    ],
+    [
+     2732,
+     2241
+    ],
+    [
+     2840,
+     2249
+    ],
+    [
+     2972,
+     2232
+    ],
+    [
+     3260,
+     2226
+    ],
+    [
+     3340,
+     2204
+    ],
+    [
+     3426,
+     2207
+    ],
+    [
+     3510,
+     2212
+    ],
+    [
+     3591,
+     2215
+    ],
+    [
+     3665,
+     2219
+    ],
+    [
+     3732,
+     2221
+    ],
+    [
+     3748,
+     2222
+    ]
+   ],
+   "obstacle": "RAMPS",
+   "label": "RAMPS",
+   "printedAs": "confirmed",
+   "legend": "CURVED RAIL OR RAMP (triangles)",
+   "note": "Landward row of triangles, just seaward of the hedgehog bars, from the west neatline (x 578) to x 3750 east of the draw where the sheet letters \"RAMPS\" with an arrow (x 3700-3900, y 2225); the symbols are staggered across a band about 40 px wide and the line is the windowed mean (70 px). The sheet letters \"RAMPS\" with another arrow at x 1000-1150, y 2250 (which points at the lower row). Between x 3000 and 3250 several triangles are hidden under a hedgehog bar and the line is carried across.",
+   "path": [
+    {
+     "lat": 49.372252,
+     "lon": -0.880397
+    },
+    {
+     "lat": 49.372269,
+     "lon": -0.880572
+    },
+    {
+     "lat": 49.372397,
+     "lon": -0.88132
+    },
+    {
+     "lat": 49.372579,
+     "lon": -0.881993
+    },
+    {
+     "lat": 49.372932,
+     "lon": -0.882745
+    },
+    {
+     "lat": 49.37316,
+     "lon": -0.883379
+    },
+    {
+     "lat": 49.373463,
+     "lon": -0.884089
+    },
+    {
+     "lat": 49.373737,
+     "lon": -0.884758
+    },
+    {
+     "lat": 49.374033,
+     "lon": -0.885557
+    },
+    {
+     "lat": 49.374354,
+     "lon": -0.886315
+    },
+    {
+     "lat": 49.374632,
+     "lon": -0.887266
+    },
+    {
+     "lat": 49.374831,
+     "lon": -0.887967
+    },
+    {
+     "lat": 49.375214,
+     "lon": -0.888747
+    },
+    {
+     "lat": 49.375447,
+     "lon": -0.889725
+    },
+    {
+     "lat": 49.375703,
+     "lon": -0.890452
+    },
+    {
+     "lat": 49.376028,
+     "lon": -0.891037
+    },
+    {
+     "lat": 49.376178,
+     "lon": -0.891789
+    },
+    {
+     "lat": 49.376796,
+     "lon": -0.89324
+    },
+    {
+     "lat": 49.377062,
+     "lon": -0.894179
+    },
+    {
+     "lat": 49.377448,
+     "lon": -0.894894
+    },
+    {
+     "lat": 49.377665,
+     "lon": -0.895516
+    },
+    {
+     "lat": 49.378068,
+     "lon": -0.896385
+    },
+    {
+     "lat": 49.378414,
+     "lon": -0.897174
+    },
+    {
+     "lat": 49.37869,
+     "lon": -0.897791
+    },
+    {
+     "lat": 49.379054,
+     "lon": -0.898628
+    },
+    {
+     "lat": 49.37936,
+     "lon": -0.899767
+    },
+    {
+     "lat": 49.38019,
+     "lon": -0.902118
+    },
+    {
+     "lat": 49.380315,
+     "lon": -0.902858
+    },
+    {
+     "lat": 49.380588,
+     "lon": -0.90354
+    },
+    {
+     "lat": 49.380865,
+     "lon": -0.904197
+    },
+    {
+     "lat": 49.381123,
+     "lon": -0.904838
+    },
+    {
+     "lat": 49.381364,
+     "lon": -0.905419
+    },
+    {
+     "lat": 49.381575,
+     "lon": -0.905951
+    },
+    {
+     "lat": 49.381628,
+     "lon": -0.906076
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "CURVED RAIL OR RAMP (triangles)"
+  },
+  {
+   "id": "tf122ow_obst_ramps_lower_1",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     546,
+     2325
+    ],
+    [
+     576,
+     2314
+    ],
+    [
+     650,
+     2309
+    ],
+    [
+     733,
+     2287
+    ],
+    [
+     832,
+     2295
+    ],
+    [
+     935,
+     2289
+    ],
+    [
+     1017,
+     2308
+    ],
+    [
+     1112,
+     2317
+    ],
+    [
+     1205,
+     2307
+    ],
+    [
+     1291,
+     2314
+    ],
+    [
+     1371,
+     2309
+    ],
+    [
+     1457,
+     2307
+    ],
+    [
+     1537,
+     2295
+    ],
+    [
+     1630,
+     2284
+    ],
+    [
+     1732,
+     2277
+    ],
+    [
+     1816,
+     2277
+    ],
+    [
+     1912,
+     2289
+    ],
+    [
+     1980,
+     2275
+    ],
+    [
+     2051,
+     2289
+    ],
+    [
+     2120,
+     2308
+    ],
+    [
+     2215,
+     2311
+    ],
+    [
+     2309,
+     2315
+    ],
+    [
+     2393,
+     2312
+    ],
+    [
+     2471,
+     2314
+    ],
+    [
+     2570,
+     2315
+    ],
+    [
+     2662,
+     2323
+    ],
+    [
+     2741,
+     2305
+    ],
+    [
+     2815,
+     2316
+    ],
+    [
+     2894,
+     2320
+    ],
+    [
+     2980,
+     2326
+    ],
+    [
+     3076,
+     2327
+    ],
+    [
+     3150,
+     2330
+    ],
+    [
+     3222,
+     2325
+    ],
+    [
+     3302,
+     2337
+    ],
+    [
+     3399,
+     2333
+    ],
+    [
+     3479,
+     2335
+    ],
+    [
+     3562,
+     2334
+    ],
+    [
+     3643,
+     2324
+    ],
+    [
+     3714,
+     2308
+    ],
+    [
+     3770,
+     2290
+    ]
+   ],
+   "obstacle": "RAMPS",
+   "label": "RAMPS",
+   "printedAs": "confirmed",
+   "legend": "CURVED RAIL OR RAMP (triangles)",
+   "note": "Seaward row of triangles between the hedgehog bars and Element C, from the west neatline (x 546) to x 3790 where the symbols grow larger and end; staggered across a band about 40 px wide, the line is the windowed mean (70 px). It crosses the Vierville draw at x 3250-3300 without a break.",
+   "path": [
+    {
+     "lat": 49.37259,
+     "lon": -0.879779
+    },
+    {
+     "lat": 49.372623,
+     "lon": -0.880068
+    },
+    {
+     "lat": 49.372818,
+     "lon": -0.880687
+    },
+    {
+     "lat": 49.372953,
+     "lon": -0.881452
+    },
+    {
+     "lat": 49.37329,
+     "lon": -0.882217
+    },
+    {
+     "lat": 49.373567,
+     "lon": -0.883074
+    },
+    {
+     "lat": 49.37391,
+     "lon": -0.883655
+    },
+    {
+     "lat": 49.374241,
+     "lon": -0.884384
+    },
+    {
+     "lat": 49.374467,
+     "lon": -0.885178
+    },
+    {
+     "lat": 49.37476,
+     "lon": -0.885842
+    },
+    {
+     "lat": 49.374973,
+     "lon": -0.88651
+    },
+    {
+     "lat": 49.37522,
+     "lon": -0.887213
+    },
+    {
+     "lat": 49.375397,
+     "lon": -0.88791
+    },
+    {
+     "lat": 49.375618,
+     "lon": -0.888708
+    },
+    {
+     "lat": 49.375887,
+     "lon": -0.889561
+    },
+    {
+     "lat": 49.376138,
+     "lon": -0.89024
+    },
+    {
+     "lat": 49.376487,
+     "lon": -0.890964
+    },
+    {
+     "lat": 49.376618,
+     "lon": -0.891573
+    },
+    {
+     "lat": 49.376902,
+     "lon": -0.892086
+    },
+    {
+     "lat": 49.377207,
+     "lon": -0.892562
+    },
+    {
+     "lat": 49.377506,
+     "lon": -0.893316
+    },
+    {
+     "lat": 49.377808,
+     "lon": -0.894058
+    },
+    {
+     "lat": 49.378044,
+     "lon": -0.894749
+    },
+    {
+     "lat": 49.378287,
+     "lon": -0.895371
+    },
+    {
+     "lat": 49.378588,
+     "lon": -0.896166
+    },
+    {
+     "lat": 49.378904,
+     "lon": -0.896875
+    },
+    {
+     "lat": 49.379048,
+     "lon": -0.897589
+    },
+    {
+     "lat": 49.379326,
+     "lon": -0.89814
+    },
+    {
+     "lat": 49.379582,
+     "lon": -0.898761
+    },
+    {
+     "lat": 49.37987,
+     "lon": -0.89943
+    },
+    {
+     "lat": 49.380163,
+     "lon": -0.900201
+    },
+    {
+     "lat": 49.380399,
+     "lon": -0.900785
+    },
+    {
+     "lat": 49.380589,
+     "lon": -0.901388
+    },
+    {
+     "lat": 49.38089,
+     "lon": -0.901983
+    },
+    {
+     "lat": 49.381159,
+     "lon": -0.902783
+    },
+    {
+     "lat": 49.381408,
+     "lon": -0.903421
+    },
+    {
+     "lat": 49.381651,
+     "lon": -0.904095
+    },
+    {
+     "lat": 49.381842,
+     "lon": -0.904792
+    },
+    {
+     "lat": 49.381971,
+     "lon": -0.905434
+    },
+    {
+     "lat": 49.382045,
+     "lon": -0.905963
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "CURVED RAIL OR RAMP (triangles)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_1",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     545,
+     2246
+    ],
+    [
+     640,
+     2218
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 545-640): slanting x marks at the west edge, the first symbols of the band. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.372179,
+     "lon": -0.880109
+    },
+    {
+     "lat": 49.372318,
+     "lon": -0.880996
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_2",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     659,
+     2179
+    ],
+    [
+     738,
+     2179
+    ],
+    [
+     817,
+     2179
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 659-817): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.372173,
+     "lon": -0.881316
+    },
+    {
+     "lat": 49.372409,
+     "lon": -0.881954
+    },
+    {
+     "lat": 49.372645,
+     "lon": -0.882592
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_3",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     809,
+     2196
+    ],
+    [
+     913,
+     2196
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 809-913): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.372709,
+     "lon": -0.882455
+    },
+    {
+     "lat": 49.37302,
+     "lon": -0.883294
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_4",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     908,
+     2181
+    ],
+    [
+     977,
+     2181
+    ],
+    [
+     1046,
+     2181
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 908-1046): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.372928,
+     "lon": -0.883318
+    },
+    {
+     "lat": 49.373134,
+     "lon": -0.883875
+    },
+    {
+     "lat": 49.37334,
+     "lon": -0.884433
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_5",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1043,
+     2202
+    ],
+    [
+     1105,
+     2202
+    ],
+    [
+     1167,
+     2202
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1043-1167): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.37344,
+     "lon": -0.884319
+    },
+    {
+     "lat": 49.373625,
+     "lon": -0.884819
+    },
+    {
+     "lat": 49.37381,
+     "lon": -0.88532
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_6",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1154,
+     2171
+    ],
+    [
+     1215,
+     2171
+    ],
+    [
+     1276,
+     2171
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1154-1276): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.373611,
+     "lon": -0.885347
+    },
+    {
+     "lat": 49.373793,
+     "lon": -0.88584
+    },
+    {
+     "lat": 49.373976,
+     "lon": -0.886333
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_7",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1283,
+     2203
+    ],
+    [
+     1342,
+     2203
+    ],
+    [
+     1401,
+     2203
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1283-1401): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.374162,
+     "lon": -0.886252
+    },
+    {
+     "lat": 49.374339,
+     "lon": -0.886729
+    },
+    {
+     "lat": 49.374515,
+     "lon": -0.887205
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_8",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1408,
+     2157
+    ],
+    [
+     1467,
+     2157
+    ],
+    [
+     1526,
+     2157
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1408-1526): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.374298,
+     "lon": -0.887458
+    },
+    {
+     "lat": 49.374474,
+     "lon": -0.887935
+    },
+    {
+     "lat": 49.374651,
+     "lon": -0.888411
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_9",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1541,
+     2192
+    ],
+    [
+     1618,
+     2192
+    ],
+    [
+     1695,
+     2192
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1541-1695): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.374876,
+     "lon": -0.888383
+    },
+    {
+     "lat": 49.375107,
+     "lon": -0.889004
+    },
+    {
+     "lat": 49.375337,
+     "lon": -0.889626
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_10",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1689,
+     2155
+    ],
+    [
+     1749,
+     2155
+    ],
+    [
+     1809,
+     2155
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1689-1809): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.375127,
+     "lon": -0.889736
+    },
+    {
+     "lat": 49.375307,
+     "lon": -0.890221
+    },
+    {
+     "lat": 49.375486,
+     "lon": -0.890705
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_11",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1804,
+     2181
+    ],
+    [
+     1908,
+     2181
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1804-1908): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.375606,
+     "lon": -0.890553
+    },
+    {
+     "lat": 49.375916,
+     "lon": -0.891393
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_12",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1892,
+     2156
+    ],
+    [
+     1986,
+     2156
+    ],
+    [
+     2080,
+     2156
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 1892-2080): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.375739,
+     "lon": -0.891371
+    },
+    {
+     "lat": 49.37602,
+     "lon": -0.89213
+    },
+    {
+     "lat": 49.376301,
+     "lon": -0.892889
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_13",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2048,
+     2196
+    ],
+    [
+     2108,
+     2196
+    ],
+    [
+     2168,
+     2196
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2048-2168): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.376412,
+     "lon": -0.89246
+    },
+    {
+     "lat": 49.376592,
+     "lon": -0.892944
+    },
+    {
+     "lat": 49.376771,
+     "lon": -0.893429
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_14",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2180,
+     2168
+    ],
+    [
+     2248,
+     2168
+    ],
+    [
+     2316,
+     2168
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2180-2316): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.376662,
+     "lon": -0.893645
+    },
+    {
+     "lat": 49.376865,
+     "lon": -0.894194
+    },
+    {
+     "lat": 49.377069,
+     "lon": -0.894743
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_15",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2308,
+     2199
+    ],
+    [
+     2370,
+     2199
+    ],
+    [
+     2432,
+     2199
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2308-2432): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.377205,
+     "lon": -0.894546
+    },
+    {
+     "lat": 49.37739,
+     "lon": -0.895047
+    },
+    {
+     "lat": 49.377576,
+     "lon": -0.895548
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_16",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2425,
+     2172
+    ],
+    [
+     2499,
+     2172
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2425-2499): a heavy horizontal line with Y-shaped marks standing on it, on the upper of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.377415,
+     "lon": -0.895607
+    },
+    {
+     "lat": 49.377636,
+     "lon": -0.896204
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_17",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2477,
+     2204
+    ],
+    [
+     2581,
+     2204
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2477-2581): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.377736,
+     "lon": -0.89589
+    },
+    {
+     "lat": 49.378047,
+     "lon": -0.896729
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_18",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2582,
+     2192
+    ],
+    [
+     2657,
+     2192
+    ],
+    [
+     2732,
+     2192
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2582-2732): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.377988,
+     "lon": -0.896789
+    },
+    {
+     "lat": 49.378212,
+     "lon": -0.897394
+    },
+    {
+     "lat": 49.378436,
+     "lon": -0.898
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_19",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2720,
+     2228
+    ],
+    [
+     2808,
+     2228
+    ],
+    [
+     2896,
+     2228
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2720-2896): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.378587,
+     "lon": -0.897749
+    },
+    {
+     "lat": 49.37885,
+     "lon": -0.89846
+    },
+    {
+     "lat": 49.379113,
+     "lon": -0.89917
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_20",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     2898,
+     2206
+    ],
+    [
+     2972,
+     2206
+    ],
+    [
+     3046,
+     2206
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 2898-3046): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.379005,
+     "lon": -0.899281
+    },
+    {
+     "lat": 49.379226,
+     "lon": -0.899878
+    },
+    {
+     "lat": 49.379447,
+     "lon": -0.900476
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_21",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     3022,
+     2233
+    ],
+    [
+     3101,
+     2233
+    ],
+    [
+     3180,
+     2233
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 3022-3180): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.379515,
+     "lon": -0.900166
+    },
+    {
+     "lat": 49.379751,
+     "lon": -0.900804
+    },
+    {
+     "lat": 49.379987,
+     "lon": -0.901442
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_hedgehogs_22",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     3174,
+     2205
+    ],
+    [
+     3242,
+     2205
+    ],
+    [
+     3311,
+     2205
+    ]
+   ],
+   "obstacle": "HEDGEHOGS",
+   "label": "HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN",
+   "printedAs": "confirmed",
+   "legend": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)",
+   "note": "One bar of the staggered hedgehog band (x 3174-3311): a heavy horizontal line with Y-shaped marks standing on it, on the lower of the two staggered lines (upper y about 2145-2180, lower y about 2190-2235); the line is drawn at the bar's mid-height. The band is lettered \"HEDGEHOGS 3 TO 5 DEEP, RANDOM PATTERN\" (x 1500-2450, y 2100). It runs from the west edge to the Vierville draw (x 3311) and not east of it.",
+   "path": [
+    {
+     "lat": 49.379825,
+     "lon": -0.901514
+    },
+    {
+     "lat": 49.380028,
+     "lon": -0.902063
+    },
+    {
+     "lat": 49.380234,
+     "lon": -0.90262
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "HEDGEHOGS, TETRAHEDRA OR UNIDENTIFIED OBSTACLES (bar symbols)"
+  },
+  {
+   "id": "tf122ow_obst_stakes_1",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     3585,
+     2359
+    ],
+    [
+     3659,
+     2337
+    ],
+    [
+     3766,
+     2328
+    ],
+    [
+     3922,
+     2375
+    ],
+    [
+     4041,
+     2390
+    ],
+    [
+     4190,
+     2415
+    ],
+    [
+     4318,
+     2450
+    ],
+    [
+     4438,
+     2442
+    ],
+    [
+     4564,
+     2466
+    ],
+    [
+     4695,
+     2488
+    ]
+   ],
+   "obstacle": "STAKES",
+   "label": "STAKES",
+   "printedAs": "confirmed",
+   "legend": "STAKES OR FENCE (dots)",
+   "note": "The east part of the dotted line of stakes: from x 3585 (where it leaves the rows west of it) over the ramps' east end (y about 2330), then falling south-east across the 10.5 and 8.3 ft contours to x 4700, y 2490 (the dots thin out beyond); the sheet letters \"STAKES\" with an arrow at x 3800, y 2345. The line is the windowed mean (100 px) of 40 dots. The sheet also letters \"RANDOM STAKES OCCUR THROUGHOUT\" over the whole beach (y 2700): not a line, not traced.",
+   "path": [
+    {
+     "lat": 49.381849,
+     "lon": -0.904174
+    },
+    {
+     "lat": 49.381957,
+     "lon": -0.904866
+    },
+    {
+     "lat": 49.38223,
+     "lon": -0.905768
+    },
+    {
+     "lat": 49.382939,
+     "lon": -0.906827
+    },
+    {
+     "lat": 49.383373,
+     "lon": -0.907724
+    },
+    {
+     "lat": 49.383947,
+     "lon": -0.90882
+    },
+    {
+     "lat": 49.384511,
+     "lon": -0.909704
+    },
+    {
+     "lat": 49.384828,
+     "lon": -0.910707
+    },
+    {
+     "lat": 49.385329,
+     "lon": -0.911622
+    },
+    {
+     "lat": 49.385834,
+     "lon": -0.912586
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "STAKES OR FENCE (dots)"
+  },
+  {
+   "id": "tf122ow_obst_stakes_2",
+   "kind": "OBSTACLES",
+   "px": [
+    [
+     1715,
+     2298
+    ],
+    [
+     1823,
+     2310
+    ],
+    [
+     1937,
+     2309
+    ],
+    [
+     2062,
+     2321
+    ],
+    [
+     2167,
+     2340
+    ],
+    [
+     2283,
+     2342
+    ],
+    [
+     2412,
+     2346
+    ],
+    [
+     2533,
+     2340
+    ],
+    [
+     2647,
+     2341
+    ],
+    [
+     2783,
+     2336
+    ],
+    [
+     2908,
+     2360
+    ],
+    [
+     3036,
+     2358
+    ],
+    [
+     3142,
+     2370
+    ],
+    [
+     3240,
+     2356
+    ],
+    [
+     3360,
+     2366
+    ],
+    [
+     3509,
+     2364
+    ],
+    [
+     3585,
+     2359
+    ]
+   ],
+   "obstacle": "STAKES",
+   "label": "STAKES",
+   "printedAs": "confirmed",
+   "legend": "STAKES OR FENCE (dots)",
+   "note": "The west part of the same dotted line of stakes, between the lower ramps and Element C: from x 1715 (y 2298) to x 3585 (y 2359), windowed mean (100 px) of 54 dots; the dots are separate and the line is carried across the gaps (x 2013-2075, 2742-2866). West of x 1700 no dots are printed.",
+   "path": [
+    {
+     "lat": 49.375945,
+     "lon": -0.889334
+    },
+    {
+     "lat": 49.37633,
+     "lon": -0.890155
+    },
+    {
+     "lat": 49.376665,
+     "lon": -0.89108
+    },
+    {
+     "lat": 49.377101,
+     "lon": -0.892038
+    },
+    {
+     "lat": 49.377513,
+     "lon": -0.892805
+    },
+    {
+     "lat": 49.37787,
+     "lon": -0.893733
+    },
+    {
+     "lat": 49.378276,
+     "lon": -0.894757
+    },
+    {
+     "lat": 49.378607,
+     "lon": -0.89576
+    },
+    {
+     "lat": 49.378953,
+     "lon": -0.896676
+    },
+    {
+     "lat": 49.379333,
+     "lon": -0.897796
+    },
+    {
+     "lat": 49.379831,
+     "lon": -0.898703
+    },
+    {
+     "lat": 49.380203,
+     "lon": -0.899745
+    },
+    {
+     "lat": 49.380582,
+     "lon": -0.90055
+    },
+    {
+     "lat": 49.380803,
+     "lon": -0.901401
+    },
+    {
+     "lat": 49.381213,
+     "lon": -0.902327
+    },
+    {
+     "lat": 49.381648,
+     "lon": -0.903539
+    },
+    {
+     "lat": 49.381849,
+     "lon": -0.904174
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "STAKES OR FENCE (dots)"
+  },
+  {
+   "id": "tf122ow_wire_west_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     590,
+     1600
+    ],
+    [
+     700,
+     1605
+    ],
+    [
+     715,
+     1650
+    ],
+    [
+     730,
+     1745
+    ]
+   ],
+   "label": "x x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "note": "Chain of x marks from the west neatline area to the bluff crest.",
+   "path": [
+    {
+     "lat": 49.368972,
+     "lon": -0.883235
+    },
+    {
+     "lat": 49.369327,
+     "lon": -0.884102
+    },
+    {
+     "lat": 49.369604,
+     "lon": -0.884031
+    },
+    {
+     "lat": 49.370141,
+     "lon": -0.883745
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_west_2",
+   "kind": "WIRE",
+   "px": [
+    [
+     1200,
+     1690
+    ],
+    [
+     1230,
+     1645
+    ],
+    [
+     1280,
+     1595
+    ],
+    [
+     1340,
+     1570
+    ],
+    [
+     1410,
+     1565
+    ],
+    [
+     1500,
+     1583
+    ],
+    [
+     1600,
+     1620
+    ],
+    [
+     1700,
+     1650
+    ],
+    [
+     1790,
+     1665
+    ]
+   ],
+   "label": "x x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "note": "Arc of wire standing out inland from the crest between x 1200 and 1790.",
+   "path": [
+    {
+     "lat": 49.371261,
+     "lon": -0.887776
+    },
+    {
+     "lat": 49.371118,
+     "lon": -0.888211
+    },
+    {
+     "lat": 49.371009,
+     "lon": -0.888828
+    },
+    {
+     "lat": 49.371059,
+     "lon": -0.88942
+    },
+    {
+     "lat": 49.371242,
+     "lon": -0.890006
+    },
+    {
+     "lat": 49.371604,
+     "lon": -0.890656
+    },
+    {
+     "lat": 49.372094,
+     "lon": -0.891305
+    },
+    {
+     "lat": 49.372548,
+     "lon": -0.891984
+    },
+    {
+     "lat": 49.372895,
+     "lon": -0.892647
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_crest_west_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     720,
+     1735
+    ],
+    [
+     780,
+     1733
+    ],
+    [
+     840,
+     1738
+    ],
+    [
+     900,
+     1732
+    ],
+    [
+     960,
+     1712
+    ],
+    [
+     1020,
+     1685
+    ],
+    [
+     1050,
+     1670
+    ],
+    [
+     1090,
+     1675
+    ],
+    [
+     1150,
+     1700
+    ],
+    [
+     1225,
+     1697
+    ],
+    [
+     1300,
+     1703
+    ],
+    [
+     1380,
+     1720
+    ],
+    [
+     1450,
+     1718
+    ],
+    [
+     1500,
+     1725
+    ]
+   ],
+   "label": "x-x",
+   "printedAs": "confirmed",
+   "legend": "WIRE FENCE (x-x)",
+   "note": "Dash-and-x line along the bluff crest from about x 720 to 1500, read as the legend's wire fence (x-x), not as a trench: the verifiers found no V trench symbol along it. The zigzag trench symbol the sheet does print lies at the west edge (about x 500-700, y 1690-1745) and is not traced. Retraced after verification to follow the print.",
+   "path": [
+    {
+     "lat": 49.370059,
+     "lon": -0.883707
+    },
+    {
+     "lat": 49.370228,
+     "lon": -0.8842
+    },
+    {
+     "lat": 49.370433,
+     "lon": -0.884664
+    },
+    {
+     "lat": 49.370581,
+     "lon": -0.885174
+    },
+    {
+     "lat": 49.370657,
+     "lon": -0.885744
+    },
+    {
+     "lat": 49.370697,
+     "lon": -0.886344
+    },
+    {
+     "lat": 49.370709,
+     "lon": -0.88665
+    },
+    {
+     "lat": 49.370855,
+     "lon": -0.886952
+    },
+    {
+     "lat": 49.371163,
+     "lon": -0.887329
+    },
+    {
+     "lat": 49.371372,
+     "lon": -0.887948
+    },
+    {
+     "lat": 49.371627,
+     "lon": -0.888528
+    },
+    {
+     "lat": 49.371954,
+     "lon": -0.889101
+    },
+    {
+     "lat": 49.372153,
+     "lon": -0.889675
+    },
+    {
+     "lat": 49.372339,
+     "lon": -0.890049
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE FENCE (x-x)"
+  },
+  {
+   "id": "tf122ow_ditch_west_1",
+   "kind": "DITCH",
+   "px": [
+    [
+     540,
+     1900
+    ],
+    [
+     660,
+     1955
+    ],
+    [
+     655,
+     1865
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "A/T DITCH (ladder symbol)",
+   "note": "L-shaped ladder-pattern line near the west neatline: a diagonal from about (540,1900) to (660,1955) and a vertical at about x 655 from y 1955 up to 1865. Retraced after verification.",
+   "path": [
+    {
+     "lat": 49.370374,
+     "lon": -0.881548
+    },
+    {
+     "lat": 49.371017,
+     "lon": -0.882282
+    },
+    {
+     "lat": 49.370537,
+     "lon": -0.882627
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "A/T DITCH (ladder symbol)"
+  },
+  {
+   "id": "tf122ow_wire_hamel_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     1700,
+     1644
+    ],
+    [
+     1776,
+     1648
+    ],
+    [
+     1841,
+     1662
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "path": [
+    {
+     "lat": 49.372517,
+     "lon": -0.89201
+    },
+    {
+     "lat": 49.372765,
+     "lon": -0.892607
+    },
+    {
+     "lat": 49.373032,
+     "lon": -0.893072
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_hamel_2",
+   "kind": "WIRE",
+   "px": [
+    [
+     2235,
+     1715
+    ],
+    [
+     2262,
+     1762
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "path": [
+    {
+     "lat": 49.374484,
+     "lon": -0.896027
+    },
+    {
+     "lat": 49.374807,
+     "lon": -0.896044
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_crest_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     2359,
+     1791
+    ],
+    [
+     2420,
+     1788
+    ],
+    [
+     2506,
+     1791
+    ]
+   ],
+   "label": "x-x",
+   "printedAs": "confirmed",
+   "legend": "WIRE FENCE (x-x)",
+   "note": "Wire fence along the crest east of the hamlet.",
+   "path": [
+    {
+     "lat": 49.375247,
+     "lon": -0.896703
+    },
+    {
+     "lat": 49.375414,
+     "lon": -0.897208
+    },
+    {
+     "lat": 49.375687,
+     "lon": -0.89789
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE FENCE (x-x)"
+  },
+  {
+   "id": "tf122ow_trench_draw_1",
+   "kind": "TRENCH",
+   "px": [
+    [
+     3029,
+     1893
+    ],
+    [
+     3080,
+     1892
+    ],
+    [
+     3118,
+     1897
+    ],
+    [
+     3171,
+     1915
+    ],
+    [
+     3241,
+     1903
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "path": [
+    {
+     "lat": 49.377777,
+     "lon": -0.901677
+    },
+    {
+     "lat": 49.377925,
+     "lon": -0.902093
+    },
+    {
+     "lat": 49.378064,
+     "lon": -0.902379
+    },
+    {
+     "lat": 49.378316,
+     "lon": -0.90273
+    },
+    {
+     "lat": 49.378463,
+     "lon": -0.903346
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_trench_draw_2",
+   "kind": "TRENCH",
+   "px": [
+    [
+     3312,
+     1997
+    ],
+    [
+     3350,
+     2005
+    ],
+    [
+     3394,
+     2026
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "path": [
+    {
+     "lat": 49.379161,
+     "lon": -0.903518
+    },
+    {
+     "lat": 49.379316,
+     "lon": -0.90379
+    },
+    {
+     "lat": 49.379556,
+     "lon": -0.904056
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_trench_draw_3",
+   "kind": "TRENCH",
+   "px": [
+    [
+     3653,
+     1991
+    ],
+    [
+     3720,
+     1997
+    ],
+    [
+     3794,
+     2003
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "path": [
+    {
+     "lat": 49.380149,
+     "lon": -0.906297
+    },
+    {
+     "lat": 49.380381,
+     "lon": -0.906812
+    },
+    {
+     "lat": 49.380633,
+     "lon": -0.907384
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_trench_draw_4",
+   "kind": "TRENCH",
+   "px": [
+    [
+     3877,
+     2015
+    ],
+    [
+     3930,
+     2012
+    ],
+    [
+     3982,
+     2015
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "path": [
+    {
+     "lat": 49.380943,
+     "lon": -0.908003
+    },
+    {
+     "lat": 49.381086,
+     "lon": -0.908444
+    },
+    {
+     "lat": 49.381257,
+     "lon": -0.908851
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_wire_draw_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     2912,
+     1765
+    ],
+    [
+     3000,
+     1770
+    ],
+    [
+     3124,
+     1773
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "note": "Row of x marks west of the draw road.",
+   "path": [
+    {
+     "lat": 49.376766,
+     "lon": -0.90128
+    },
+    {
+     "lat": 49.377055,
+     "lon": -0.901969
+    },
+    {
+     "lat": 49.377441,
+     "lon": -0.902957
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_draw_2",
+   "kind": "WIRE",
+   "px": [
+    [
+     3500,
+     1903
+    ],
+    [
+     3500,
+     1960
+    ],
+    [
+     3500,
+     2032
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "note": "Vertical chain east of the draw.",
+   "path": [
+    {
+     "lat": 49.379237,
+     "lon": -0.905438
+    },
+    {
+     "lat": 49.379532,
+     "lon": -0.905194
+    },
+    {
+     "lat": 49.379904,
+     "lon": -0.904886
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_draw_3",
+   "kind": "WIRE",
+   "px": [
+    [
+     3606,
+     1844
+    ],
+    [
+     3640,
+     1880
+    ],
+    [
+     3690,
+     1905
+    ],
+    [
+     3700,
+     1935
+    ],
+    [
+     3670,
+     1960
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "path": [
+    {
+     "lat": 49.379249,
+     "lon": -0.906546
+    },
+    {
+     "lat": 49.379536,
+     "lon": -0.906666
+    },
+    {
+     "lat": 49.379815,
+     "lon": -0.906963
+    },
+    {
+     "lat": 49.38,
+     "lon": -0.906916
+    },
+    {
+     "lat": 49.38004,
+     "lon": -0.906567
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_trench_percee_1",
+   "kind": "TRENCH",
+   "px": [
+    [
+     5100,
+     2316
+    ],
+    [
+     5200,
+     2312
+    ],
+    [
+     5300,
+     2302
+    ],
+    [
+     5380,
+     2308
+    ],
+    [
+     5412,
+     2315
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "note": "Zigzag along the cliff top west of the tower.",
+   "path": [
+    {
+     "lat": 49.386155,
+     "lon": -0.916592
+    },
+    {
+     "lat": 49.386433,
+     "lon": -0.917416
+    },
+    {
+     "lat": 49.386681,
+     "lon": -0.918266
+    },
+    {
+     "lat": 49.386951,
+     "lon": -0.918887
+    },
+    {
+     "lat": 49.387083,
+     "lon": -0.919115
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_trench_percee_2",
+   "kind": "TRENCH",
+   "px": [
+    [
+     5430,
+     2415
+    ],
+    [
+     5480,
+     2500
+    ],
+    [
+     5510,
+     2560
+    ],
+    [
+     5560,
+     2612
+    ],
+    [
+     5640,
+     2620
+    ],
+    [
+     5690,
+     2640
+    ],
+    [
+     5730,
+     2705
+    ]
+   ],
+   "label": "",
+   "printedAs": "confirmed",
+   "legend": "TRENCH (zigzag line)",
+   "note": "Line down the face of the cliff to the rocks.",
+   "path": [
+    {
+     "lat": 49.387654,
+     "lon": -0.918833
+    },
+    {
+     "lat": 49.388243,
+     "lon": -0.918873
+    },
+    {
+     "lat": 49.388643,
+     "lon": -0.918859
+    },
+    {
+     "lat": 49.389061,
+     "lon": -0.91904
+    },
+    {
+     "lat": 49.389341,
+     "lon": -0.919652
+    },
+    {
+     "lat": 49.389594,
+     "lon": -0.91997
+    },
+    {
+     "lat": 49.39005,
+     "lon": -0.920015
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "TRENCH (zigzag line)"
+  },
+  {
+   "id": "tf122ow_wire_percee_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     5581,
+     2394
+    ],
+    [
+     5594,
+     2423
+    ],
+    [
+     5603,
+     2450
+    ],
+    [
+     5608,
+     2480
+    ],
+    [
+     5615,
+     2520
+    ],
+    [
+     5626,
+     2582
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "path": [
+    {
+     "lat": 49.387996,
+     "lon": -0.920142
+    },
+    {
+     "lat": 49.388185,
+     "lon": -0.920123
+    },
+    {
+     "lat": 49.388352,
+     "lon": -0.92008
+    },
+    {
+     "lat": 49.388522,
+     "lon": -0.919992
+    },
+    {
+     "lat": 49.38875,
+     "lon": -0.919878
+    },
+    {
+     "lat": 49.389103,
+     "lon": -0.919701
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_percee_2",
+   "kind": "WIRE",
+   "px": [
+    [
+     5837,
+     2208
+    ],
+    [
+     5860,
+     2240
+    ],
+    [
+     5882,
+     2276
+    ],
+    [
+     5900,
+     2312
+    ],
+    [
+     5920,
+     2350
+    ],
+    [
+     5946,
+     2385
+    ],
+    [
+     5946,
+     2443
+    ],
+    [
+     5946,
+     2481
+    ],
+    [
+     5946,
+     2523
+    ],
+    [
+     5943,
+     2570
+    ],
+    [
+     5940,
+     2618
+    ],
+    [
+     5936,
+     2701
+    ]
+   ],
+   "label": "x x x",
+   "printedAs": "confirmed",
+   "legend": "WIRE BARRIER (xxxx)",
+   "note": "A long chain of x marks inland of the Percee, from (5810,2170) running down to the cliff at (5936,2701).",
+   "path": [
+    {
+     "lat": 49.387799,
+     "lon": -0.923005
+    },
+    {
+     "lat": 49.388034,
+     "lon": -0.923054
+    },
+    {
+     "lat": 49.388286,
+     "lon": -0.923077
+    },
+    {
+     "lat": 49.388526,
+     "lon": -0.923069
+    },
+    {
+     "lat": 49.388782,
+     "lon": -0.923068
+    },
+    {
+     "lat": 49.389041,
+     "lon": -0.923128
+    },
+    {
+     "lat": 49.389341,
+     "lon": -0.92288
+    },
+    {
+     "lat": 49.389537,
+     "lon": -0.922717
+    },
+    {
+     "lat": 49.389754,
+     "lon": -0.922538
+    },
+    {
+     "lat": 49.389988,
+     "lon": -0.922313
+    },
+    {
+     "lat": 49.390228,
+     "lon": -0.922083
+    },
+    {
+     "lat": 49.390645,
+     "lon": -0.921696
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE BARRIER (xxxx)"
+  },
+  {
+   "id": "tf122ow_wire_hautchemin_1",
+   "kind": "WIRE",
+   "px": [
+    [
+     6300,
+     1680
+    ],
+    [
+     6350,
+     1715
+    ],
+    [
+     6420,
+     1745
+    ],
+    [
+     6480,
+     1750
+    ]
+   ],
+   "label": "x-x",
+   "printedAs": "confirmed",
+   "legend": "WIRE FENCE (x-x)",
+   "note": "Wire fence with x marks at Le Haut Chemin.",
+   "path": [
+    {
+     "lat": 49.386453,
+     "lon": -0.929001
+    },
+    {
+     "lat": 49.386783,
+     "lon": -0.929256
+    },
+    {
+     "lat": 49.387147,
+     "lon": -0.929693
+    },
+    {
+     "lat": 49.387353,
+     "lon": -0.930156
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "WIRE FENCE (x-x)"
+  },
+  {
+   "id": "tf122ow_mines_nw_a",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     880,
+     1105
+    ],
+    [
+     930,
+     1180
+    ],
+    [
+     970,
+     1235
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.367279,
+     "lon": -0.887694
+    },
+    {
+     "lat": 49.367816,
+     "lon": -0.887777
+    },
+    {
+     "lat": 49.36822,
+     "lon": -0.887864
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_b",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     1000,
+     1210
+    ],
+    [
+     1025,
+     1290
+    ],
+    [
+     1050,
+     1355
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.368181,
+     "lon": -0.888214
+    },
+    {
+     "lat": 49.368669,
+     "lon": -0.888073
+    },
+    {
+     "lat": 49.36908,
+     "lon": -0.887997
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_c",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     560,
+     1270
+    ],
+    [
+     600,
+     1240
+    ],
+    [
+     650,
+     1220
+    ],
+    [
+     705,
+     1200
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.367176,
+     "lon": -0.884404
+    },
+    {
+     "lat": 49.36714,
+     "lon": -0.884855
+    },
+    {
+     "lat": 49.367186,
+     "lon": -0.885345
+    },
+    {
+     "lat": 49.367247,
+     "lon": -0.885874
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_c2",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     565,
+     1285
+    ],
+    [
+     620,
+     1305
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.367268,
+     "lon": -0.88438
+    },
+    {
+     "lat": 49.367536,
+     "lon": -0.884739
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_d",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     835,
+     1285
+    ],
+    [
+     860,
+     1345
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.368075,
+     "lon": -0.88656
+    },
+    {
+     "lat": 49.36846,
+     "lon": -0.886506
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_e",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     795,
+     1345
+    ],
+    [
+     870,
+     1390
+    ],
+    [
+     925,
+     1412
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.368266,
+     "lon": -0.885981
+    },
+    {
+     "lat": 49.368723,
+     "lon": -0.886394
+    },
+    {
+     "lat": 49.369001,
+     "lon": -0.886744
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_f",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     905,
+     1358
+    ],
+    [
+     1010,
+     1358
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.368662,
+     "lon": -0.886814
+    },
+    {
+     "lat": 49.368976,
+     "lon": -0.887661
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_i",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     850,
+     1458
+    ],
+    [
+     930,
+     1480
+    ],
+    [
+     1010,
+     1510
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.369015,
+     "lon": -0.885942
+    },
+    {
+     "lat": 49.369368,
+     "lon": -0.886494
+    },
+    {
+     "lat": 49.369762,
+     "lon": -0.887011
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_k",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     745,
+     1505
+    ],
+    [
+     780,
+     1570
+    ],
+    [
+     830,
+     1640
+    ],
+    [
+     900,
+     1690
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.368944,
+     "lon": -0.884893
+    },
+    {
+     "lat": 49.369385,
+     "lon": -0.884898
+    },
+    {
+     "lat": 49.369896,
+     "lon": -0.885002
+    },
+    {
+     "lat": 49.370364,
+     "lon": -0.885353
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_l",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     1000,
+     1560
+    ],
+    [
+     1130,
+     1555
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.369991,
+     "lon": -0.886717
+    },
+    {
+     "lat": 49.370353,
+     "lon": -0.887788
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_m",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     820,
+     1695
+    ],
+    [
+     970,
+     1695
+    ]
+   ],
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Belt of mine marks in the fields north of the bluff, centre line of the marks. The 12 May sheet draws the same belts as red ladder boxes with n (rows), d (spacing of rows) and S (spacing of mines) figures.",
+   "path": [
+    {
+     "lat": 49.370151,
+     "lon": -0.884686
+    },
+    {
+     "lat": 49.370599,
+     "lon": -0.885897
+    }
+   ],
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_west_3",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     940,
+     1722
+    ]
+   ],
+   "radiusKm": 0.039,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Block of three to four rows of marks along the crest, x 850-1030, y 1700-1745.",
+   "position": {
+    "lat": 49.370649,
+    "lon": -0.88554
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_casemate_w1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     548,
+     1758
+    ]
+   ],
+   "label": "pillbox",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX",
+   "note": "Box symbols with M/G arrows at the west end of the bluff, x 540-590.",
+   "position": {
+    "lat": 49.369664,
+    "lon": -0.88222
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX"
+  },
+  {
+   "id": "tf122ow_casemate_w2",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     583,
+     1762
+    ]
+   ],
+   "label": "pillbox",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX",
+   "position": {
+    "lat": 49.369789,
+    "lon": -0.882486
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX"
+  },
+  {
+   "id": "tf122ow_casemate_w3",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     800,
+     1787
+    ]
+   ],
+   "label": "pillbox",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX",
+   "note": "Box with a \"?\" printed 50 px below it at (812,1835).",
+   "position": {
+    "lat": 49.370567,
+    "lon": -0.884131
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX"
+  },
+  {
+   "id": "tf122ow_casemate_w4",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     1369,
+     1758
+    ]
+   ],
+   "label": "pillbox",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX",
+   "note": "Box beside the bluff crest, with a \"?\" at (1365,1755).",
+   "position": {
+    "lat": 49.372118,
+    "lon": -0.88885
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX"
+  },
+  {
+   "id": "tf122ow_mg_w1",
+   "kind": "POST",
+   "px": [
+    [
+     618,
+     1775
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "M/G pit arrow.",
+   "position": {
+    "lat": 49.369961,
+    "lon": -0.882713
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_w2",
+   "kind": "POST",
+   "px": [
+    [
+     650,
+     1778
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "M/G pit arrow.",
+   "position": {
+    "lat": 49.370072,
+    "lon": -0.882958
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_stp_hamel_1",
+   "kind": "STRONGPOINT",
+   "px": [
+    [
+     2110,
+     1735
+    ]
+   ],
+   "radiusKm": 0.097,
+   "label": "STRONGPOINT AT 654912 (Hamel au Pretre)",
+   "printedAs": "confirmed",
+   "legend": "(named hamlet; symbols cluster)",
+   "note": "The panorama of the LoC copy prints \"STRONGPOINT AT 654912\"; by the sheet's own grid that falls here. The sheet prints no outline; the radius encloses the dense cluster of box, M/G and wire symbols about the printed name \"Hamel au Pretre\".",
+   "position": {
+    "lat": 49.374214,
+    "lon": -0.894932
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "(named hamlet; symbols cluster)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2042,
+     1732
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.373995,
+    "lon": -0.894395
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_2",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2041,
+     1768
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374178,
+    "lon": -0.894233
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_3",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2096,
+     1753
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374265,
+    "lon": -0.894742
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_4",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2139,
+     1761
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374435,
+    "lon": -0.895055
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_5",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2194,
+     1765
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.37462,
+    "lon": -0.895482
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_6",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2013,
+     1798
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374249,
+    "lon": -0.893879
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_7",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2147,
+     1790
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374609,
+    "lon": -0.894995
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_hamel_8",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2182,
+     1795
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Square box among many in the Hamel cluster; the photographic print does not always distinguish pillbox (box with arrow) from shelter (plain box).",
+   "position": {
+    "lat": 49.374739,
+    "lon": -0.895257
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_mg_hamel_1",
+   "kind": "POST",
+   "px": [
+    [
+     2074,
+     1626
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373542,
+    "lon": -0.895107
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_2",
+   "kind": "POST",
+   "px": [
+    [
+     2106,
+     1650
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373762,
+    "lon": -0.895263
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_3",
+   "kind": "POST",
+   "px": [
+    [
+     2008,
+     1668
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373562,
+    "lon": -0.894395
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_4",
+   "kind": "POST",
+   "px": [
+    [
+     1924,
+     1632
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373125,
+    "lon": -0.89387
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_5",
+   "kind": "POST",
+   "px": [
+    [
+     2235,
+     1644
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.374117,
+    "lon": -0.89633
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_6",
+   "kind": "POST",
+   "px": [
+    [
+     2208,
+     1668
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.37416,
+    "lon": -0.89601
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_7",
+   "kind": "POST",
+   "px": [
+    [
+     2218,
+     1738
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.374552,
+    "lon": -0.895791
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_8",
+   "kind": "POST",
+   "px": [
+    [
+     1912,
+     1803
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373973,
+    "lon": -0.893042
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_9",
+   "kind": "POST",
+   "px": [
+    [
+     2243,
+     1803
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.374963,
+    "lon": -0.895715
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hamel_10",
+   "kind": "POST",
+   "px": [
+    [
+     1776,
+     1762
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.373355,
+    "lon": -0.892119
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mines_hamel_1",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     2740,
+     1780
+    ]
+   ],
+   "radiusKm": 0.055,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Marks x 2640-2840, y 1740-1830 among wire crosses.",
+   "position": {
+    "lat": 49.376329,
+    "lon": -0.899827
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_stp_draw_1",
+   "kind": "STRONGPOINT",
+   "px": [
+    [
+     3220,
+     1900
+    ]
+   ],
+   "radiusKm": 0.136,
+   "label": "STRONGPOINT AT 648917 (Vierville draw)",
+   "printedAs": "confirmed",
+   "legend": "(no outline printed)",
+   "note": "The sheet names no strongpoint; the circle encloses the dense symbols on both sides of the draw road, x 3000-3450, y 1750-2040.",
+   "position": {
+    "lat": 49.378385,
+    "lon": -0.903189
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "(no outline printed)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3218,
+     1765
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.37768,
+    "lon": -0.903751
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_2",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3232,
+     1844
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.378131,
+    "lon": -0.903526
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_3",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3274,
+     1891
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.378499,
+    "lon": -0.903664
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_4",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3432,
+     1915
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.379096,
+    "lon": -0.904837
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_5",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3008,
+     1885
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.377673,
+    "lon": -0.901542
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_7",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3406,
+     2038
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.379654,
+    "lon": -0.904101
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_8",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3671,
+     2042
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.380467,
+    "lon": -0.906224
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_9",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     3847,
+     2011
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "note": "Box symbol at or near the Vierville draw.",
+   "position": {
+    "lat": 49.380833,
+    "lon": -0.907778
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_draw_unocc_1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     2985,
+     1858
+    ]
+   ],
+   "label": "broken-outline box",
+   "printedAs": "broken-outline box (dotted symbol: under construction, or unoccupied emplacement; not certain which)",
+   "legend": "broken-outline box (dotted symbol, or UNOCCUPIED EMPLACEMENT)",
+   "position": {
+    "lat": 49.377465,
+    "lon": -0.901471
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "broken-outline box, read as under construction or unoccupied",
+   "note": "Box drawn as four separate corner strokes at the Vierville draw; the legend gives the unoccupied emplacement as a bracket and the dotted symbol as position under construction."
+  },
+  {
+   "id": "tf122ow_mg_draw_1",
+   "kind": "POST",
+   "px": [
+    [
+     3156,
+     1736
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.377345,
+    "lon": -0.903374
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_2",
+   "kind": "POST",
+   "px": [
+    [
+     3482,
+     1858
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.37895,
+    "lon": -0.905485
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_3",
+   "kind": "POST",
+   "px": [
+    [
+     2941,
+     1926
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.377685,
+    "lon": -0.900825
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_4",
+   "kind": "POST",
+   "px": [
+    [
+     3018,
+     1926
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.377915,
+    "lon": -0.901447
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_5",
+   "kind": "POST",
+   "px": [
+    [
+     3076,
+     1915
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.378032,
+    "lon": -0.901962
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_6",
+   "kind": "POST",
+   "px": [
+    [
+     3182,
+     1962
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.378592,
+    "lon": -0.902617
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_7",
+   "kind": "POST",
+   "px": [
+    [
+     3935,
+     1915
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.380599,
+    "lon": -0.908899
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_8",
+   "kind": "POST",
+   "px": [
+    [
+     3835,
+     1938
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.380419,
+    "lon": -0.907993
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_9",
+   "kind": "POST",
+   "px": [
+    [
+     3737,
+     2085
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.380887,
+    "lon": -0.906573
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_10",
+   "kind": "POST",
+   "px": [
+    [
+     3794,
+     2091
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.381088,
+    "lon": -0.907008
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_draw_11",
+   "kind": "POST",
+   "px": [
+    [
+     3841,
+     2079
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.381166,
+    "lon": -0.907439
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mines_inland_1",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     3535,
+     1650
+    ]
+   ],
+   "radiusKm": 0.058,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.378033,
+    "lon": -0.906802
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_2",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     3510,
+     1815
+    ]
+   ],
+   "radiusKm": 0.052,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.378812,
+    "lon": -0.905895
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_3",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     3680,
+     1710
+    ]
+   ],
+   "radiusKm": 0.026,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.378777,
+    "lon": -0.907717
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_4",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     3830,
+     1890
+    ]
+   ],
+   "radiusKm": 0.045,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.380156,
+    "lon": -0.908158
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_5",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     3900,
+     1760
+    ]
+   ],
+   "radiusKm": 0.045,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.379693,
+    "lon": -0.909279
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_6",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     4020,
+     1850
+    ]
+   ],
+   "radiusKm": 0.039,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.380517,
+    "lon": -0.909863
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_7",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     4380,
+     2050
+    ]
+   ],
+   "radiusKm": 0.058,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.382627,
+    "lon": -0.911915
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_8",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     4620,
+     2040
+    ]
+   ],
+   "radiusKm": 0.058,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.383293,
+    "lon": -0.913896
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_9",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     4500,
+     2000
+    ]
+   ],
+   "radiusKm": 0.026,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.382728,
+    "lon": -0.913098
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_inland_10",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     4880,
+     2110
+    ]
+   ],
+   "radiusKm": 0.033,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Patch of mine marks in the fields behind the bluff; centre and extent read approximately from the clusters of marks.",
+   "position": {
+    "lat": 49.384432,
+    "lon": -0.915696
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_stp_percee_1",
+   "kind": "STRONGPOINT",
+   "px": [
+    [
+     5560,
+     2500
+    ]
+   ],
+   "radiusKm": 0.214,
+   "label": "STRONGPOINT FROM 637927 TO 636931 (Pointe et Raz de la Percee)",
+   "printedAs": "confirmed",
+   "legend": "(no outline printed)",
+   "note": "Cluster of box, M/G, wire and trench symbols on the Percee cliff and its landward slope, x 5230-5950, y 2280-2760; radius encloses them.",
+   "position": {
+    "lat": 49.388482,
+    "lon": -0.919519
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "(no outline printed)"
+  },
+  {
+   "id": "tf122ow_tower_percee_1",
+   "kind": "POST",
+   "px": [
+    [
+     5228,
+     2278
+    ]
+   ],
+   "label": "TOWER",
+   "printedAs": "confirmed",
+   "legend": "black rectangle lettered TOWER",
+   "note": "Small black filled rectangle with the word TOWER beside it; a base-map tower that the panorama also lists, not one of the legend's defence symbols.",
+   "position": {
+    "lat": 49.386341,
+    "lon": -0.917788
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "black rectangle lettered TOWER (panorama: 30' TOWER 638926)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5436,
+     2383
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.387506,
+    "lon": -0.919018
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_2",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5632,
+     2385
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.388102,
+    "lon": -0.920592
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_3",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5767,
+     2441
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.388795,
+    "lon": -0.921443
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_4",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5510,
+     2505
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.388358,
+    "lon": -0.919094
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_5",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5473,
+     2519
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.38832,
+    "lon": -0.918735
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_6",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5523,
+     2545
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.388604,
+    "lon": -0.919028
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_7",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5481,
+     2547
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.388489,
+    "lon": -0.91868
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_8",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5759,
+     2586
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.389521,
+    "lon": -0.920758
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_9",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5731,
+     2652
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.389779,
+    "lon": -0.92025
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_10",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5788,
+     2708
+    ]
+   ],
+   "label": "pillbox or shelter",
+   "printedAs": "confirmed",
+   "legend": "PILLBOX / SHELTER (box symbols)",
+   "position": {
+    "lat": 49.390239,
+    "lon": -0.920471
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX / SHELTER (box symbols)"
+  },
+  {
+   "id": "tf122ow_casemate_percee_unocc_1",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5654,
+     2554
+    ]
+   ],
+   "label": "unoccupied emplacement or position under construction",
+   "printedAs": "unoccupied",
+   "legend": "UNOCCUPIED EMPLACEMENT / DOTTED = UNDER CONSTRUCTION",
+   "note": "Dashed box.",
+   "position": {
+    "lat": 49.389042,
+    "lon": -0.920047
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "UNOCCUPIED EMPLACEMENT / DOTTED = UNDER CONSTRUCTION"
+  },
+  {
+   "id": "tf122ow_casemate_percee_unocc_2",
+   "kind": "CASEMATE",
+   "px": [
+    [
+     5660,
+     2599
+    ]
+   ],
+   "label": "unoccupied emplacement or position under construction",
+   "printedAs": "unoccupied",
+   "legend": "UNOCCUPIED EMPLACEMENT / DOTTED = UNDER CONSTRUCTION",
+   "note": "Dashed box.",
+   "position": {
+    "lat": 49.389293,
+    "lon": -0.919903
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "UNOCCUPIED EMPLACEMENT / DOTTED = UNDER CONSTRUCTION"
+  },
+  {
+   "id": "tf122ow_mg_percee_1",
+   "kind": "POST",
+   "px": [
+    [
+     5180,
+     2349
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.386565,
+    "lon": -0.917096
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_2",
+   "kind": "POST",
+   "px": [
+    [
+     5230,
+     2347
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.386704,
+    "lon": -0.917509
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_3",
+   "kind": "POST",
+   "px": [
+    [
+     5309,
+     2353
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.386971,
+    "lon": -0.918121
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_4",
+   "kind": "POST",
+   "px": [
+    [
+     5500,
+     2333
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.387439,
+    "lon": -0.919749
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_5",
+   "kind": "POST",
+   "px": [
+    [
+     5530,
+     2349
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.387611,
+    "lon": -0.919923
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_6",
+   "kind": "POST",
+   "px": [
+    [
+     5555,
+     2426
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.388084,
+    "lon": -0.919795
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_7",
+   "kind": "POST",
+   "px": [
+    [
+     5570,
+     2455
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.388279,
+    "lon": -0.919792
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_8",
+   "kind": "POST",
+   "px": [
+    [
+     5568,
+     2486
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.388433,
+    "lon": -0.919644
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_9",
+   "kind": "POST",
+   "px": [
+    [
+     5523,
+     2631
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.389049,
+    "lon": -0.91866
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_10",
+   "kind": "POST",
+   "px": [
+    [
+     5574,
+     2644
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.389268,
+    "lon": -0.919016
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_11",
+   "kind": "POST",
+   "px": [
+    [
+     5779,
+     2663
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.389979,
+    "lon": -0.920591
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_percee_12",
+   "kind": "POST",
+   "px": [
+    [
+     5908,
+     2752
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol.",
+   "position": {
+    "lat": 49.390825,
+    "lon": -0.921252
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_post_percee_far_1",
+   "kind": "POST",
+   "px": [
+    [
+     6455,
+     2740
+    ]
+   ],
+   "label": "box with arrow and ?",
+   "printedAs": "?",
+   "legend": "PILLBOX (?)",
+   "note": "Box with arrow and a question mark at the east end of the rocks.",
+   "position": {
+    "lat": 49.392398,
+    "lon": -0.92572
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "PILLBOX (?)"
+  },
+  {
+   "id": "tf122ow_stp_east_of_draw_1",
+   "kind": "STRONGPOINT",
+   "px": [
+    [
+     3720,
+     2020
+    ]
+   ],
+   "radiusKm": 0.097,
+   "label": "STRONGPOINT AT 646919",
+   "printedAs": "confirmed",
+   "legend": "(printed in the panorama of the LoC copy)",
+   "note": "Positioned from the sheet grid reference 646919 (about 150 px uncertain) and the box, M/G and trench symbols at x 3600-3900, y 1960-2090.",
+   "position": {
+    "lat": 49.3805,
+    "lon": -0.906714
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "(printed in the panorama of the LoC copy)"
+  },
+  {
+   "id": "tf122ow_shelter_vaumicel_1",
+   "kind": "POST",
+   "px": [
+    [
+     3130,
+     802
+    ]
+   ],
+   "label": "shelter",
+   "printedAs": "confirmed",
+   "legend": "SHELTER (square)",
+   "note": "Square shelter symbol beside the buildings north of Vierville (x 3040-3150, y 795-900).",
+   "position": {
+    "lat": 49.372437,
+    "lon": -0.907158
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "SHELTER (square)"
+  },
+  {
+   "id": "tf122ow_shelter_vaumicel_2",
+   "kind": "POST",
+   "px": [
+    [
+     3142,
+     848
+    ]
+   ],
+   "label": "shelter",
+   "printedAs": "confirmed",
+   "legend": "SHELTER (square)",
+   "note": "Square shelter symbol beside the buildings north of Vierville (x 3040-3150, y 795-900).",
+   "position": {
+    "lat": 49.372711,
+    "lon": -0.907059
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "SHELTER (square)"
+  },
+  {
+   "id": "tf122ow_shelter_vaumicel_3",
+   "kind": "POST",
+   "px": [
+    [
+     3048,
+     893
+    ]
+   ],
+   "label": "shelter",
+   "printedAs": "confirmed",
+   "legend": "SHELTER (square)",
+   "note": "Square shelter symbol beside the buildings north of Vierville (x 3040-3150, y 795-900).",
+   "position": {
+    "lat": 49.372662,
+    "lon": -0.906107
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "SHELTER (square)"
+  },
+  {
+   "id": "tf122ow_mg_hautchemin_1",
+   "kind": "POST",
+   "px": [
+    [
+     6310,
+     1520
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol at Le Haut Chemin.",
+   "position": {
+    "lat": 49.385655,
+    "lon": -0.929766
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hautchemin_2",
+   "kind": "POST",
+   "px": [
+    [
+     6600,
+     1700
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol at Le Haut Chemin.",
+   "position": {
+    "lat": 49.387453,
+    "lon": -0.931338
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mg_hautchemin_3",
+   "kind": "POST",
+   "px": [
+    [
+     6640,
+     1680
+    ]
+   ],
+   "label": "M/G pit",
+   "printedAs": "confirmed",
+   "legend": "M/G PIT",
+   "note": "Arrow symbol at Le Haut Chemin.",
+   "position": {
+    "lat": 49.387469,
+    "lon": -0.931747
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "M/G PIT"
+  },
+  {
+   "id": "tf122ow_mines_nw_g",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     610,
+     1420
+    ]
+   ],
+   "radiusKm": 0.029,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Block of rows at x 555-650, y 1385-1450, a \"?\" at (610,1385).",
+   "position": {
+    "lat": 49.368101,
+    "lon": -0.884166
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_h",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     710,
+     1425
+    ]
+   ],
+   "radiusKm": 0.036,
+   "label": "land mines",
+   "printedAs": "confirmed",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Block of rows at x 690-740, y 1370-1470.",
+   "position": {
+    "lat": 49.368426,
+    "lon": -0.884952
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  },
+  {
+   "id": "tf122ow_mines_nw_j",
+   "kind": "MINEFIELD",
+   "px": [
+    [
+     1070,
+     1440
+    ]
+   ],
+   "radiusKm": 0.021,
+   "label": "land mines",
+   "printedAs": "?",
+   "legend": "LAND MINES (parenthesis marks)",
+   "note": "Short row with a \"?\" at (1075,1475).",
+   "position": {
+    "lat": 49.369579,
+    "lon": -0.887795
+   },
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "means": "LAND MINES (parenthesis marks)"
+  }
+ ],
+ "shores": [
+  {
+   "id": "tf122ow_shore_omaha_west",
+   "legend": "LOW LOW WATER MARK / HIGH HIGH WATER MARK",
+   "note": "lowWater: the heavy continuous line the sheet letters \"LOW LOW WATER MARK\" (lettering at x 2450-3000, y 2790-2800, under the line), read with a ridge finder along its whole length from x 1450, where it runs under the \"STRONGPOINT LEGEND\" box, to x 6650; beyond x 5150 it runs under the rock hatching and the sheet says \"EXACT LOCATION OF ROCKS AND POSITION OF L W MARK IN THIS AREA UNCERTAIN\" (x 5000-5900, y 2910): there it is the heavier outer line of the two curves round the rocks. highWater: the foot of the toothed sea wall (the line whose ticks hang seaward, with \"HIGH HIGH WATER MARK\" lettered just seaward of it) from x 1450 to the Vierville draw mouth at x 3260; east of the draw the sheet prints no wall, and the line is the landward edge of the heavy-outlined shingle and rock belt, which is also the foot of the hatched cliff slope, as far as the corner of the Pointe et Raz de la Percee (x 5410, y 2430), then down the foot of the cliff to x 6600. Both lines run west to east. The sheet prints beach contours above LLW (18.2, 10.5, 8.3, 6.6, 6.2 and 1.8 ft) between them and \"contours from mean sea level, 13 ft above low low water\" inland; none of those is the line taken. Read to about 10 px (7 m) on the open beach, 30 px on the cliff foot.",
+   "lowWater": {
+    "px": [
+     [
+      1450,
+      2815
+     ],
+     [
+      1550,
+      2797
+     ],
+     [
+      1650,
+      2777
+     ],
+     [
+      1750,
+      2760
+     ],
+     [
+      1850,
+      2750
+     ],
+     [
+      2000,
+      2749
+     ],
+     [
+      2200,
+      2753
+     ],
+     [
+      2400,
+      2764
+     ],
+     [
+      2600,
+      2765
+     ],
+     [
+      2800,
+      2773
+     ],
+     [
+      3000,
+      2773
+     ],
+     [
+      3200,
+      2789
+     ],
+     [
+      3400,
+      2793
+     ],
+     [
+      3600,
+      2787
+     ],
+     [
+      3800,
+      2798
+     ],
+     [
+      4000,
+      2799
+     ],
+     [
+      4200,
+      2806
+     ],
+     [
+      4400,
+      2816
+     ],
+     [
+      4600,
+      2815
+     ],
+     [
+      4800,
+      2824
+     ],
+     [
+      4900,
+      2832
+     ],
+     [
+      5000,
+      2830
+     ],
+     [
+      5100,
+      2815
+     ],
+     [
+      5200,
+      2790
+     ],
+     [
+      5300,
+      2775
+     ],
+     [
+      5400,
+      2776
+     ],
+     [
+      5500,
+      2790
+     ],
+     [
+      5600,
+      2815
+     ],
+     [
+      5650,
+      2837
+     ],
+     [
+      5700,
+      2854
+     ],
+     [
+      5800,
+      2871
+     ],
+     [
+      5900,
+      2873
+     ],
+     [
+      6000,
+      2872
+     ],
+     [
+      6100,
+      2878
+     ],
+     [
+      6200,
+      2891
+     ],
+     [
+      6300,
+      2908
+     ],
+     [
+      6400,
+      2927
+     ],
+     [
+      6500,
+      2909
+     ],
+     [
+      6600,
+      2860
+     ],
+     [
+      6650,
+      2830
+     ]
+    ],
+    "path": [
+     {
+      "lat": 49.377827,
+      "lon": -0.884984
+     },
+     {
+      "lat": 49.378032,
+      "lon": -0.885868
+     },
+     {
+      "lat": 49.378228,
+      "lon": -0.886761
+     },
+     {
+      "lat": 49.378439,
+      "lon": -0.887641
+     },
+     {
+      "lat": 49.378686,
+      "lon": -0.888492
+     },
+     {
+      "lat": 49.379129,
+      "lon": -0.889707
+     },
+     {
+      "lat": 49.379748,
+      "lon": -0.891305
+     },
+     {
+      "lat": 49.380402,
+      "lon": -0.892873
+     },
+     {
+      "lat": 49.381005,
+      "lon": -0.894484
+     },
+     {
+      "lat": 49.381644,
+      "lon": -0.896064
+     },
+     {
+      "lat": 49.382242,
+      "lon": -0.89768
+     },
+     {
+      "lat": 49.382923,
+      "lon": -0.899226
+     },
+     {
+      "lat": 49.383541,
+      "lon": -0.900824
+     },
+     {
+      "lat": 49.384108,
+      "lon": -0.902465
+     },
+     {
+      "lat": 49.384762,
+      "lon": -0.904033
+     },
+     {
+      "lat": 49.385365,
+      "lon": -0.905643
+     },
+     {
+      "lat": 49.385999,
+      "lon": -0.907228
+     },
+     {
+      "lat": 49.386649,
+      "lon": -0.908801
+     },
+     {
+      "lat": 49.387242,
+      "lon": -0.91042
+     },
+     {
+      "lat": 49.387886,
+      "lon": -0.911997
+     },
+     {
+      "lat": 49.388226,
+      "lon": -0.91277
+     },
+     {
+      "lat": 49.388515,
+      "lon": -0.913586
+     },
+     {
+      "lat": 49.388736,
+      "lon": -0.914458
+     },
+     {
+      "lat": 49.388906,
+      "lon": -0.915372
+     },
+     {
+      "lat": 49.389127,
+      "lon": -0.916244
+     },
+     {
+      "lat": 49.389431,
+      "lon": -0.917047
+     },
+     {
+      "lat": 49.389802,
+      "lon": -0.917794
+     },
+     {
+      "lat": 49.39023,
+      "lon": -0.918495
+     },
+     {
+      "lat": 49.390494,
+      "lon": -0.918805
+     },
+     {
+      "lat": 49.390731,
+      "lon": -0.919136
+     },
+     {
+      "lat": 49.391118,
+      "lon": -0.919871
+     },
+     {
+      "lat": 49.391427,
+      "lon": -0.92067
+     },
+     {
+      "lat": 49.391721,
+      "lon": -0.921481
+     },
+     {
+      "lat": 49.392051,
+      "lon": -0.922263
+     },
+     {
+      "lat": 49.392417,
+      "lon": -0.923015
+     },
+     {
+      "lat": 49.392804,
+      "lon": -0.92375
+     },
+     {
+      "lat": 49.393201,
+      "lon": -0.924476
+     },
+     {
+      "lat": 49.393407,
+      "lon": -0.925361
+     },
+     {
+      "lat": 49.393452,
+      "lon": -0.926378
+     },
+     {
+      "lat": 49.393446,
+      "lon": -0.92691
+     }
+    ]
+   },
+   "highWater": {
+    "px": [
+     [
+      1450,
+      2036
+     ],
+     [
+      1550,
+      2034
+     ],
+     [
+      1640,
+      2026
+     ],
+     [
+      1700,
+      2012
+     ],
+     [
+      1900,
+      2006
+     ],
+     [
+      2100,
+      2002
+     ],
+     [
+      2400,
+      2012
+     ],
+     [
+      2600,
+      2023
+     ],
+     [
+      2800,
+      2035
+     ],
+     [
+      3000,
+      2041
+     ],
+     [
+      3200,
+      2048
+     ],
+     [
+      3260,
+      2052
+     ],
+     [
+      3400,
+      2082
+     ],
+     [
+      3600,
+      2090
+     ],
+     [
+      3800,
+      2122
+     ],
+     [
+      3900,
+      2148
+     ],
+     [
+      4000,
+      2172
+     ],
+     [
+      4100,
+      2195
+     ],
+     [
+      4200,
+      2220
+     ],
+     [
+      4300,
+      2247
+     ],
+     [
+      4400,
+      2276
+     ],
+     [
+      4500,
+      2306
+     ],
+     [
+      4600,
+      2345
+     ],
+     [
+      4700,
+      2378
+     ],
+     [
+      4800,
+      2397
+     ],
+     [
+      4900,
+      2405
+     ],
+     [
+      5000,
+      2407
+     ],
+     [
+      5200,
+      2408
+     ],
+     [
+      5350,
+      2412
+     ],
+     [
+      5410,
+      2430
+     ],
+     [
+      5450,
+      2500
+     ],
+     [
+      5550,
+      2580
+     ],
+     [
+      5700,
+      2670
+     ],
+     [
+      5800,
+      2710
+     ],
+     [
+      5900,
+      2715
+     ],
+     [
+      6100,
+      2705
+     ],
+     [
+      6300,
+      2740
+     ],
+     [
+      6450,
+      2750
+     ],
+     [
+      6600,
+      2655
+     ]
+    ],
+    "path": [
+     {
+      "lat": 49.373798,
+      "lon": -0.888315
+     },
+     {
+      "lat": 49.374086,
+      "lon": -0.889131
+     },
+     {
+      "lat": 49.374314,
+      "lon": -0.889892
+     },
+     {
+      "lat": 49.374421,
+      "lon": -0.890436
+     },
+     {
+      "lat": 49.374987,
+      "lon": -0.892077
+     },
+     {
+      "lat": 49.375565,
+      "lon": -0.893709
+     },
+     {
+      "lat": 49.376513,
+      "lon": -0.896089
+     },
+     {
+      "lat": 49.377168,
+      "lon": -0.897657
+     },
+     {
+      "lat": 49.377827,
+      "lon": -0.899221
+     },
+     {
+      "lat": 49.378456,
+      "lon": -0.90081
+     },
+     {
+      "lat": 49.37909,
+      "lon": -0.902395
+     },
+     {
+      "lat": 49.37929,
+      "lon": -0.902862
+     },
+     {
+      "lat": 49.379864,
+      "lon": -0.903865
+     },
+     {
+      "lat": 49.380503,
+      "lon": -0.905445
+     },
+     {
+      "lat": 49.381266,
+      "lon": -0.906924
+     },
+     {
+      "lat": 49.3817,
+      "lon": -0.90762
+     },
+     {
+      "lat": 49.382123,
+      "lon": -0.908325
+     },
+     {
+      "lat": 49.38254,
+      "lon": -0.909034
+     },
+     {
+      "lat": 49.382969,
+      "lon": -0.909735
+     },
+     {
+      "lat": 49.383407,
+      "lon": -0.910427
+     },
+     {
+      "lat": 49.383856,
+      "lon": -0.91111
+     },
+     {
+      "lat": 49.38431,
+      "lon": -0.911789
+     },
+     {
+      "lat": 49.384811,
+      "lon": -0.91243
+     },
+     {
+      "lat": 49.38528,
+      "lon": -0.913096
+     },
+     {
+      "lat": 49.385677,
+      "lon": -0.913823
+     },
+     {
+      "lat": 49.386018,
+      "lon": -0.914596
+     },
+     {
+      "lat": 49.386327,
+      "lon": -0.915395
+     },
+     {
+      "lat": 49.38693,
+      "lon": -0.917006
+     },
+     {
+      "lat": 49.387399,
+      "lon": -0.9182
+     },
+     {
+      "lat": 49.387671,
+      "lon": -0.918607
+     },
+     {
+      "lat": 49.388153,
+      "lon": -0.918631
+     },
+     {
+      "lat": 49.388866,
+      "lon": -0.919096
+     },
+     {
+      "lat": 49.389779,
+      "lon": -0.919923
+     },
+     {
+      "lat": 49.390285,
+      "lon": -0.920559
+     },
+     {
+      "lat": 49.39061,
+      "lon": -0.921345
+     },
+     {
+      "lat": 49.391156,
+      "lon": -0.923003
+     },
+     {
+      "lat": 49.391935,
+      "lon": -0.924468
+     },
+     {
+      "lat": 49.392435,
+      "lon": -0.925637
+     },
+     {
+      "lat": 49.392392,
+      "lon": -0.927254
+     }
+    ]
+   }
+  },
+  {
+   "id": "tf122ow_shore_west_hw_only",
+   "legend": "HIGH HIGH WATER MARK (sea wall, west end of the sheet); the low-water line is hidden",
+   "note": "highWater only: the foot of the toothed sea wall from the west neatline (x 545) to x 1450 (it steps up about 20 px at x 1650 where the printed wall changes), the same line as the first part of tf122ow_shore_omaha_west and the same direction. The low-water line is not printed over this stretch: the heavy line lettered \"LOW LOW WATER MARK\" runs behind the \"STRONGPOINT LEGEND\" box (x 500-1450, y 2600-3150) and is not visible west of x 1450, so no lowWater is given here; an author who needs one may continue the visible line by its trend (about 20 m per 100 px, down to y 2990 at x 545), marked as reconstructed.",
+   "lowWater": null,
+   "highWater": {
+    "px": [
+     [
+      545,
+      2048
+     ],
+     [
+      900,
+      2046
+     ],
+     [
+      1300,
+      2040
+     ],
+     [
+      1450,
+      2036
+     ]
+    ],
+    "path": [
+     {
+      "lat": 49.371155,
+      "lon": -0.880956
+     },
+     {
+      "lat": 49.372205,
+      "lon": -0.883831
+     },
+     {
+      "lat": 49.37337,
+      "lon": -0.887087
+     },
+     {
+      "lat": 49.373798,
+      "lon": -0.888315
+     }
+    ]
+   }
+  }
+ ]
+}

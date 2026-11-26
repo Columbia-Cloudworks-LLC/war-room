@@ -1,0 +1,1938 @@
+{
+  "comment": "Normandy, 1944: the D-Day coast from Cherbourg and Barfleur to Le Havre's roads, south to Saint-Lô and Caen, for briefings fought at beach scale. ANACHRONISM: every line is the MODERN OpenStreetMap alignment of a road, railway or river that existed in 1944; printed names are period names or none. ROADS: the routes nationales whose numbers are certain for 1944 print as such, from the 1824 numbering of the routes royales, which 'restera quasiment inchangée jusqu'aux déclassements des années 1970' (https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811): N 13 Paris-Caen-Cherbourg, N 158 Caen-Falaise, N 162 Caen-Flers, N 172 Coutances-Saint-Lô-Bayeux, N 174 Carentan-Saint-Lô-Vire, N 175 Caen-Villedieu-Granville. Every other road (the coast road, the Omaha draws and promenade, the four Utah causeways, Sainte-Mère-Église to La Fière and to Chef-du-Pont, Saint-Lô to Isigny and to Caumont and Villers-Bocage, Villers-Bocage to Vire, Caen to Ouistreham on both banks, Caen to Troarn and Dozulé, Troarn to Cabourg, Ouistreham-Bénouville-Ranville-Cabourg over the two bridges) is drawn unnamed: no number of 1944 was found in a free source, and a modern D-number is not printed as if it were 1944's. Each road runs on the old road through the towns where OpenStreetMap still tells it apart (the declassed D 974, D 613, D 972, D 572, D 974/D 674, D 675, D 562), not on the voies express; where the numbered ways break (unnumbered roundabouts, town streets) the route is carried over other roads (`detour`) or bridged up to 200 m (`routeBridge`), and the script prints how far each line left its selected ways. The roads into Caen stop at its edge (as at Verdun), except the N 13, which goes through on the Rue de Bayeux. Each entry's `note` says what was used. The D 400 from Dozulé to Dives is not drawn: it is laid on the trackbed of the Mézidon-Dives railway. RAILWAYS (standard gauge, each dated from a free source in its note): Paris-Cherbourg (1855-1858), Lison-Saint-Lô-Coutances (1860, 1878), Caen-Troarn-Dozulé (1881), Dozulé-Dives-Trouville (1879-1884), Carentan-Carteret (1889-1894), Paris-Le Havre (1847). Not drawn: Bayeux-Port-en-Bessin (metre-gauge Chemins de fer du Calvados, declassed in 1931-1932, https://fr.wikipedia.org/wiki/Chemins_de_fer_du_Calvados: not a railway in 1944); Caen-Ouistreham-Luc (600 mm, still worked in 1944) and the standard-gauge Caen à la Mer line to Luc and Courseulles: OpenStreetMap maps only about 6 km of trackbed out of Caen; the Mézidon-Dozulé section (trackbed not mapped whole); the Cherbourg-Barfleur light railway. WATER: the named rivers, the Canal de Caen à la Mer (1857), the Carentan canal and the Vire-Taute canal (both named in the US Army histories of 1946-1947), and every other named river of the margined frame (autoStreams). Streams follow today's channels, and the estuary centrelines OpenStreetMap carries out across the Baie des Veys and the Orne and Seine mouths are drawn as it has them. The INUNDATIONS of 1944 (Merderet, Douve, Aure, Dives) are NOT drawn: they are briefing data. Streams are cut to two `water` boxes round the Normandy extracts; Brittany, the Channel Islands, Picardie north of the Bresle and the south edge of the margin take the backdrop's rivers. RELIEF (AWS Terrain Tiles, SRTM; modern ground): 25 m contours across the frame and margin (index 100 m), coarse 100 m relief in the surround, and pockets of 5 m contours at Omaha (the bluffs and the five draws), Pointe du Hoc to Grandcamp, the Orne mouth with Bénouville, Ranville, Merville and the Bavent ridge, Utah with Sainte-Mère-Église and the Merderet, and 10 m at Saint-Lô; the Calvados coast between Omaha and the Orne is traced at the theater's 25 m from finer tiles, so the lines keep to the cliffs. The 0 m level is not traced (`minLevel` 1): it would be a second, coarser coast beside the OpenStreetMap one, and the script cannot skip it alone, so there are NO SOUNDINGS on this theater. The dunes, sea walls, port works and post-war embankments are in the DEM as they are today; the closed depressions the script reported (gravel pits and ponds) are dropped by it. No woods, no towns, no hedgerows. REBUILD (from the repo root, with the Geofabrik extracts in tmp/): npm run osm:extract -- --id NORMANDY_COAST tmp/basse-normandie-261120.osm.pbf tmp/haute-normandie-261120.osm.pbf ; npm run make:terrain -- --id NORMANDY_COAST --osm scripts/terrain/.cache/NORMANDY_COAST-extract.json (about 8 minutes: every routed road builds its detour graph) ; the coast: npx tsx scripts/basemap-osm/pbf-ways.ts --box=-2.95,48.452,1.45,50.278 --tag natural=coastline --out scripts/terrain/.cache/NORMANDY_COAST-coast.json tmp/basse-normandie-261120.osm.pbf tmp/haute-normandie-261120.osm.pbf ; python3 scripts/basemap-osm/normandy-coast.py scripts/terrain/.cache/NORMANDY_COAST-coast.json ; the gazetteers: npm run -s gaz -- build NORMANDY_COAST --theater NORMANDY_COAST --pbf tmp/basse-normandie-261120.osm.pbf --pbf tmp/haute-normandie-261120.osm.pbf ; npm run -s gaz -- build NORMANDY_COAST_WIDE --bbox=-2.95,48.452,1.45,50.278 --no-lines --pbf tmp/basse-normandie-261120.osm.pbf --pbf tmp/haute-normandie-261120.osm.pbf --pbf tmp/picardie-261119.osm.pbf ; then npm run make:places -- --id NORMANDY_COAST. Way ids in the selectors are those of the 2026-11-20 extracts; when a route 'does not connect' after a newer download, look for the re-split ways.",
+  "theaterId": "NORMANDY_COAST",
+  "bounds": {
+    "west": -1.75,
+    "east": 0.25,
+    "south": 48.95,
+    "north": 49.78
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 100,
+      "indexEvery": 100,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000,
+      "minLevel": 1
+    }
+  },
+  "lineTolerance": 30,
+  "routeBridge": 200,
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 12,
+    "strip": "^([Ll]es|[Ll]a|[Ll]e|[Ll]['’]) ?",
+    "exclude": [
+      "Eure (bras)",
+      "Iton (bras)",
+      "Iton (bras Forcé de Breteuil)"
+    ]
+  },
+  "water": [
+    {
+      "west": -1.5,
+      "south": 48.62,
+      "east": 1.38,
+      "north": 50.278
+    },
+    {
+      "west": -2.95,
+      "south": 48.7,
+      "east": -1.5,
+      "north": 50.278
+    }
+  ],
+  "contours": {
+    "tileZoom": 10,
+    "interval": 25,
+    "indexEvery": 100,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.1,
+    "tolerance": 70,
+    "minLength": 2500,
+    "minLevel": 1
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Omaha: Vierville to Colleville and 3 km inland (the bluffs and the five draws)",
+      "bounds": {
+        "west": -0.925,
+        "east": -0.825,
+        "south": 49.335,
+        "north": 49.395
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 5,
+        "smooth": 1.4,
+        "tolerance": 5,
+        "minLength": 350,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "Pointe du Hoc to Grandcamp",
+      "bounds": {
+        "west": -1.06,
+        "east": -0.925,
+        "south": 49.37,
+        "north": 49.405
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 5,
+        "smooth": 1.4,
+        "tolerance": 5,
+        "minLength": 350,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "The Orne mouth: Ouistreham, Bénouville, Ranville, Merville and the Bavent ridge",
+      "bounds": {
+        "west": -0.31,
+        "east": -0.15,
+        "south": 49.18,
+        "north": 49.3
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 5,
+        "smooth": 1.4,
+        "tolerance": 5,
+        "minLength": 350,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "Utah: the dunes and causeways, Sainte-Mère-Église and the Merderet",
+      "bounds": {
+        "west": -1.4,
+        "east": -1.16,
+        "south": 49.34,
+        "north": 49.47
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 5,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 5,
+        "smooth": 1.4,
+        "tolerance": 5,
+        "minLength": 350,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "The Calvados coast from Omaha to the Orne at the theater's interval, traced finer so the 25 m lines keep to the cliffs and do not run out to sea",
+      "bounds": {
+        "west": -0.825,
+        "east": -0.31,
+        "south": 49.27,
+        "north": 49.37
+      },
+      "lineTolerance": 15,
+      "contours": {
+        "tileZoom": 12,
+        "interval": 25,
+        "indexEvery": 100,
+        "minZoom": 2,
+        "indexMinZoom": 1,
+        "smooth": 1.2,
+        "tolerance": 15,
+        "minLength": 800,
+        "minLevel": 1
+      }
+    },
+    {
+      "name": "Saint-Lô",
+      "bounds": {
+        "west": -1.15,
+        "east": -1.03,
+        "south": 49.08,
+        "north": 49.15
+      },
+      "lineTolerance": 8,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 10,
+        "indexEvery": 100,
+        "minZoom": 6,
+        "indexMinZoom": 5,
+        "smooth": 1.4,
+        "tolerance": 5,
+        "minLength": 350,
+        "minLevel": 1
+      }
+    }
+  ],
+  "roads": [
+    {
+      "name": "N 13",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 974",
+          "within": [
+            -1.66,
+            49.28,
+            -1.2,
+            49.66
+          ]
+        },
+        {
+          "ref": "N 13",
+          "within": [
+            -1.66,
+            49.52,
+            -1.46,
+            49.66
+          ]
+        },
+        {
+          "ref": "D 613"
+        },
+        {
+          "ref": "D 9A",
+          "within": [
+            -0.47,
+            49.18,
+            -0.4,
+            49.21
+          ]
+        },
+        {
+          "name": "Rue de Bayeux",
+          "within": [
+            -0.4,
+            49.17,
+            -0.36,
+            49.19
+          ]
+        },
+        {
+          "ref": "D 1013"
+        },
+        {
+          "ref": "N 13",
+          "within": [
+            1.16,
+            48.95,
+            1.5,
+            49.1
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.625,
+          49.64
+        ],
+        [
+          -1.4706,
+          49.5091
+        ],
+        [
+          -1.3808,
+          49.4883
+        ],
+        [
+          -1.3166,
+          49.4086
+        ],
+        [
+          -1.2463,
+          49.3032
+        ],
+        [
+          -1.1797,
+          49.311
+        ],
+        [
+          -1.1008,
+          49.3194
+        ],
+        [
+          -1.0052,
+          49.344
+        ],
+        [
+          -0.7025,
+          49.2765
+        ],
+        [
+          -0.5151,
+          49.2132
+        ],
+        [
+          -0.4127,
+          49.1878
+        ],
+        [
+          -0.3868,
+          49.1833
+        ],
+        [
+          -0.3636,
+          49.1813
+        ],
+        [
+          0.2255,
+          49.1461
+        ],
+        [
+          1.151,
+          49.0269
+        ],
+        [
+          1.3813,
+          49.0142
+        ]
+      ],
+      "note": "Route nationale 13, Paris-Caen-Cherbourg: the 1824 number (route royale 13, 'Paris - Meulan - Évreux - Caen - Cherbourg', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811, whose numbering 'restera quasiment inchangée jusqu'aux déclassements des années 1970'). Drawn on the old road through the towns, not the voie express: the D 974 in the Manche (Valognes, Montebourg, Sainte-Mère-Église, Blosville, Carentan, Catz), the D 613 in the Calvados and the Eure (declassed from the N 13 in 2006-2007, https://fr.wikipedia.org/wiki/Route_nationale_13_(France), whose list of 'Localités traversées (avant mise en voie express)' between Caen and Cherbourg the waypoints follow), the modern N 13 only from Cherbourg to Valognes (where the old line is not told apart in OpenStreetMap) and east of Évreux. Through Cherbourg, Caen and Lisieux it runs on today's streets where the numbered ways break (detour).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 514",
+          "within": [
+            -1.1,
+            49.25,
+            -0.05,
+            49.42
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.08,
+          49.3294
+        ],
+        [
+          -1.0414,
+          49.3883
+        ],
+        [
+          -0.9062,
+          49.3746
+        ],
+        [
+          -0.8815,
+          49.3592
+        ],
+        [
+          -0.8521,
+          49.3488
+        ],
+        [
+          -0.7527,
+          49.3459
+        ],
+        [
+          -0.6228,
+          49.3373
+        ],
+        [
+          -0.4567,
+          49.3299
+        ],
+        [
+          -0.2585,
+          49.2761
+        ]
+      ],
+      "note": "The coast road from the N 13 at Osmanville by Grandcamp, Vierville, Saint-Laurent, Colleville, Port-en-Bessin, Arromanches and Courseulles to Ouistreham: today's D 514 through the villages. Unnamed: its route-nationale number in 1944 was not found in a free source.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 514",
+          "within": [
+            -0.3,
+            49.2,
+            -0.05,
+            49.32
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.2585,
+          49.2761
+        ],
+        [
+          -0.274,
+          49.242
+        ],
+        [
+          -0.2565,
+          49.2323
+        ],
+        [
+          -0.2308,
+          49.2637
+        ],
+        [
+          -0.2037,
+          49.2788
+        ],
+        [
+          -0.1155,
+          49.2934
+        ]
+      ],
+      "note": "Ouistreham to Bénouville along the canal, over the canal bridge at Bénouville and the Orne bridge to Ranville, then by Sallenelles and Merville to Cabourg: today's D 514. The two bridges carry the road the same way they did (both since rebuilt).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.9075,
+            49.374,
+            -0.9025,
+            49.38
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.9062,
+          49.3746
+        ],
+        [
+          -0.9034,
+          49.379
+        ]
+      ],
+      "note": "Vierville draw: the road from Vierville church down to the beach (today Avenue de Bedford, D 517), the one paved exit in 1944 (Omaha Beachhead).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.904,
+            49.37,
+            -0.8795,
+            49.3795
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.9034,
+          49.379
+        ],
+        [
+          -0.8817,
+          49.3714
+        ]
+      ],
+      "note": "The promenade road behind the sea wall from the Vierville draw to Les Moulins (today Boulevard de Cauvigny, D 517).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.883,
+            49.3585,
+            -0.8795,
+            49.372
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.8807,
+          49.3711
+        ],
+        [
+          -0.8815,
+          49.3595
+        ]
+      ],
+      "note": "Les Moulins draw: the road up from the beach at Les Moulins to Saint-Laurent (today Avenue de la Libération, D 517).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.8715,
+            49.3595,
+            -0.8625,
+            49.368
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.8692,
+          49.367
+        ],
+        [
+          -0.8705,
+          49.3604
+        ]
+      ],
+      "note": "The Ruquet valley (E-1 draw): the lane up the valley to Saint-Laurent as OpenStreetMap maps it today (Rue de la 2e Division d'Infanterie U.S., Rue Bernard Dargols); the 1944 track's exact line is not known to this file.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.853,
+            49.348,
+            -0.844,
+            49.358
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.8474,
+          49.3573
+        ],
+        [
+          -0.8521,
+          49.3488
+        ]
+      ],
+      "note": "Colleville draw (E-3): the lane from the beach up to Colleville (today Rue de la 1re Division and Chemin des Moulins).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|track|service)$",
+          "within": [
+            -0.842,
+            49.349,
+            -0.836,
+            49.3535
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.8374,
+          49.3529
+        ],
+        [
+          -0.8371,
+          49.3499
+        ]
+      ],
+      "note": "Cabourg draw (F-1): the lane from the bluff to Cabourg hamlet (today Rue de Cabourg); OpenStreetMap maps no way down the draw to the beach.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 329",
+          "within": [
+            -1.2,
+            49.38,
+            -1.17,
+            49.42
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.1763,
+          49.3903
+        ],
+        [
+          -1.1918,
+          49.384
+        ]
+      ],
+      "note": "Utah causeway to Pouppeville (Exit 1): today's D 329 from the road behind the dunes to Pouppeville (the D 329 along the dunes north to La Madeleine is not drawn).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 913",
+          "within": [
+            -1.23,
+            49.37,
+            -1.17,
+            49.42
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.1769,
+          49.4151
+        ],
+        [
+          -1.2251,
+          49.3789
+        ]
+      ],
+      "note": "Utah causeway to Sainte-Marie-du-Mont by Houdienville (Exit 2): today's D 913.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 67",
+          "within": [
+            -1.24,
+            49.4,
+            -1.18,
+            49.44
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.1911,
+          49.4289
+        ],
+        [
+          -1.2313,
+          49.4118
+        ]
+      ],
+      "note": "Utah causeway towards Audouville-la-Hubert (Exit 3): today's D 67.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 423",
+          "within": [
+            -1.25,
+            49.42,
+            -1.2,
+            49.45
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.2129,
+          49.4442
+        ],
+        [
+          -1.2411,
+          49.4305
+        ]
+      ],
+      "note": "Utah causeway towards Saint-Martin-de-Varreville (Exit 4): today's D 423.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 15",
+          "within": [
+            -1.38,
+            49.39,
+            -1.3,
+            49.42
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.3166,
+          49.4086
+        ],
+        [
+          -1.3709,
+          49.4032
+        ]
+      ],
+      "note": "Sainte-Mère-Église west to La Fière and over the Merderet causeway to Cauquigny: today's D 15.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 67",
+          "within": [
+            -1.35,
+            49.38,
+            -1.3,
+            49.41
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.3166,
+          49.4086
+        ],
+        [
+          -1.3415,
+          49.385
+        ]
+      ],
+      "note": "Sainte-Mère-Église to Chef-du-Pont: today's D 67.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "N 172",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 972",
+          "within": [
+            -1.46,
+            49.03,
+            -0.85,
+            49.2
+          ]
+        },
+        {
+          "ref": "D 572",
+          "within": [
+            -1.1,
+            49.1,
+            -0.69,
+            49.28
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.4455,
+          49.0478
+        ],
+        [
+          -1.0909,
+          49.1158
+        ],
+        [
+          -0.7025,
+          49.2765
+        ]
+      ],
+      "note": "Route nationale 172, Coutances-Saint-Lô-Bayeux: the 1824 number (route royale 172, 'Coutances - Saint-Lô - Bayeux', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811). Today's D 972 (Manche) and D 572 (Calvados).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "N 174",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 974",
+          "within": [
+            -1.26,
+            48.9,
+            -0.88,
+            49.31
+          ]
+        },
+        {
+          "ref": "D 674",
+          "within": [
+            -0.95,
+            48.8,
+            -0.85,
+            48.98
+          ]
+        },
+        {
+          "ref": "N 174",
+          "within": [
+            -1.0,
+            48.8,
+            -0.85,
+            49.05
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.2463,
+          49.3032
+        ],
+        [
+          -1.1368,
+          49.2284
+        ],
+        [
+          -1.1368,
+          49.1682
+        ],
+        [
+          -1.0909,
+          49.1158
+        ],
+        [
+          -0.9792,
+          49.0347
+        ],
+        [
+          -0.8893,
+          48.8385
+        ]
+      ],
+      "note": "Route nationale 174, Carentan-Saint-Lô-Vire: the 1824 number (route royale 174, 'Carentan - Saint-Lô - Vire', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811; https://fr.wikipedia.org/wiki/Route_nationale_174 lists the towns it crossed: Saint-Jean-de-Daye, Pont-Hébert, Saint-Lô, Torigni-sur-Vire, Vire). Drawn on the old road (D 974, D 674), not the voie express of 2004-2012, through each town; the N 174 only south of Torigni where the old line is not told apart.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 6",
+          "within": [
+            -1.12,
+            49.1,
+            -1.0,
+            49.33
+          ]
+        },
+        {
+          "ref": "D 5",
+          "within": [
+            -1.12,
+            49.25,
+            -1.05,
+            49.33
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.0909,
+          49.1158
+        ],
+        [
+          -1.0293,
+          49.1917
+        ],
+        [
+          -1.1008,
+          49.3194
+        ]
+      ],
+      "note": "Saint-Lô to Isigny by Saint-Clair-sur-l'Elle: today's D 6 (Manche) and D 5 (Calvados).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 972",
+          "within": [
+            -1.1,
+            49.1,
+            -0.93,
+            49.16
+          ]
+        },
+        {
+          "ref": "D 71",
+          "within": [
+            -0.95,
+            49.06,
+            -0.64,
+            49.16
+          ]
+        }
+      ],
+      "route": [
+        [
+          -1.0909,
+          49.1158
+        ],
+        [
+          -0.9407,
+          49.1424
+        ],
+        [
+          -0.806,
+          49.0908
+        ],
+        [
+          -0.6555,
+          49.0805
+        ]
+      ],
+      "note": "Saint-Lô to Bérigny, Caumont and Villers-Bocage, the road east from Saint-Lô toward Caen: today's D 972 to Bérigny (shared with the N 172) and D 71.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "N 175",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 675",
+          "within": [
+            -1.3,
+            48.8,
+            -0.35,
+            49.19
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.4264,
+          49.1654
+        ],
+        [
+          -0.6555,
+          49.0805
+        ],
+        [
+          -0.8447,
+          49.0119
+        ]
+      ],
+      "note": "Route nationale 175, Caen-Villedieu-Granville: the 1824 number (route royale 175, 'Caen - Villedieu-les-Poêles - Granville', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811). Today's D 675 by Villers-Bocage and Saint-Martin-des-Besaces, drawn to Saint-Martin-des-Besaces: in the Manche the old road is not one numbered line in OpenStreetMap, so it stops there.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 577",
+          "within": [
+            -0.95,
+            48.8,
+            -0.35,
+            49.19
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.6555,
+          49.0805
+        ],
+        [
+          -0.8893,
+          48.8385
+        ]
+      ],
+      "note": "Villers-Bocage to Vire by Aunay, the road from Caen to Vire after it leaves the N 175: today's D 577 (the road Vire's 'Route de Caen'). Unnamed: no 1824 number, and its 1944 number was not found in a free source.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "N 158",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "N 158"
+        },
+        {
+          "ref": "D 658"
+        },
+        {
+          "ref": "D 658A"
+        }
+      ],
+      "route": [
+        [
+          -0.335,
+          49.1459
+        ],
+        [
+          -0.1999,
+          48.8965
+        ]
+      ],
+      "note": "Route nationale 158, Caen-Falaise, drawn from the edge of Caen as the roads into the town stop there (its streets do not join up as one numbered line) (route royale 158, 'Tours - Le Mans - Sées - Argentan - Falaise - Caen', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811). Today's N 158, which is the old road widened over most of its length, with the D 658 where the dual carriageway left it.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "N 162",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 562",
+          "within": [
+            -0.6,
+            48.75,
+            -0.35,
+            49.19
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.3777,
+          49.1316
+        ],
+        [
+          -0.4746,
+          48.9842
+        ]
+      ],
+      "note": "Route nationale 162, Caen-Thury-Harcourt-Flers (route royale 162, 'Angers - Laval - Mayenne - Flers - Caen', https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811). Today's D 562, drawn from Caen to Thury-Harcourt.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 515",
+          "within": [
+            -0.37,
+            49.17,
+            -0.24,
+            49.29
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.3636,
+          49.1813
+        ],
+        [
+          -0.3004,
+          49.2283
+        ],
+        [
+          -0.2782,
+          49.2466
+        ],
+        [
+          -0.2585,
+          49.2761
+        ]
+      ],
+      "note": "Caen to Ouistreham on the west bank of the canal by Hérouville, Blainville and Bénouville.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 513A",
+          "within": [
+            -0.36,
+            49.17,
+            -0.24,
+            49.25
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.3474,
+          49.1768
+        ],
+        [
+          -0.2973,
+          49.2041
+        ],
+        [
+          -0.2565,
+          49.2323
+        ]
+      ],
+      "note": "Caen to Ranville on the east bank of the Orne by Colombelles.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 675",
+          "within": [
+            -0.36,
+            49.1,
+            0.3,
+            49.25
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.3474,
+          49.1768
+        ],
+        [
+          -0.1821,
+          49.1819
+        ],
+        [
+          -0.0448,
+          49.2315
+        ]
+      ],
+      "note": "Caen to Troarn and Dozulé: today's D 675.",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 95",
+          "within": [
+            -0.2,
+            49.17,
+            -0.09,
+            49.3
+          ]
+        }
+      ],
+      "route": [
+        [
+          -0.1821,
+          49.1819
+        ],
+        [
+          -0.1155,
+          49.2934
+        ]
+      ],
+      "note": "Troarn to Cabourg and Dives across the Dives marshes: today's D 95 (Troarn's 'Route de Cabourg'). Not the D 400 from Dozulé, which is laid on the trackbed of the Mézidon-Dives railway (https://fr.wikipedia.org/wiki/Ligne_de_Mézidon_à_Trouville_-_Deauville).",
+      "detour": {
+        "highway": "^(primary|secondary|tertiary|unclassified|residential|living_street|trunk)(_link)?$",
+        "cost": 4
+      }
+    }
+  ],
+  "rails": [
+    {
+      "name": "Paris-Cherbourg railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ligne de Mantes-la-Jolie à Cherbourg"
+        },
+        {
+          "ref": "366000"
+        }
+      ],
+      "route": [
+        [
+          -1.6195,
+          49.629
+        ],
+        [
+          -1.48,
+          49.5052
+        ],
+        [
+          -1.2449,
+          49.3024
+        ],
+        [
+          -1.0504,
+          49.2269
+        ],
+        [
+          -0.6979,
+          49.2696
+        ],
+        [
+          -0.3474,
+          49.1768
+        ],
+        [
+          0.2312,
+          49.1382
+        ],
+        [
+          1.1453,
+          49.0184
+        ]
+      ],
+      "note": "Ligne de Mantes-la-Jolie à Cherbourg, opened 1855-1858 ('Ouverte de 1855 à 1858 par la Compagnie des chemins de fer de l'Ouest', https://fr.wikipedia.org/wiki/Ligne_de_Mantes-la-Jolie_à_Cherbourg), by Valognes, Carentan, Lison, Bayeux, Caen, Lisieux and Bernay to Évreux in the margin."
+    },
+    {
+      "name": "Lison-Coutances railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ligne de Lison à Lamballe"
+        }
+      ],
+      "route": [
+        [
+          -1.0504,
+          49.2269
+        ],
+        [
+          -1.0999,
+          49.1168
+        ],
+        [
+          -1.4414,
+          49.0428
+        ],
+        [
+          -1.4053,
+          48.8288
+        ]
+      ],
+      "note": "Ligne de Lison à Lamballe: Lison-Saint-Lô opened 1 May 1860, Saint-Lô-Coutances 30 December 1878 (https://fr.wikipedia.org/wiki/Ligne_de_Lison_à_Lamballe); drawn to Folligny in the margin."
+    },
+    {
+      "name": "Caen-Dozulé railway",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "way": 211253746
+        },
+        {
+          "way": 209622306
+        },
+        {
+          "way": 170224881
+        },
+        {
+          "way": 1241653967
+        },
+        {
+          "way": 808916382
+        },
+        {
+          "way": 69355094
+        },
+        {
+          "way": 46913155
+        },
+        {
+          "way": 1455531749
+        },
+        {
+          "way": 40586981
+        },
+        {
+          "way": 230004615
+        },
+        {
+          "way": 230004694
+        },
+        {
+          "way": 808916384
+        },
+        {
+          "way": 1532656744
+        },
+        {
+          "way": 1532656745
+        },
+        {
+          "way": 481687301
+        },
+        {
+          "way": 1532656746
+        },
+        {
+          "way": 1532656747
+        },
+        {
+          "way": 1532656749
+        },
+        {
+          "way": 1532656751
+        },
+        {
+          "way": 1532656752
+        },
+        {
+          "way": 1532656753
+        },
+        {
+          "way": 1532656754
+        },
+        {
+          "way": 1532656755
+        },
+        {
+          "way": 1532656756
+        },
+        {
+          "way": 104423764
+        },
+        {
+          "way": 1532656758
+        },
+        {
+          "way": 1532656757
+        },
+        {
+          "way": 208407886
+        },
+        {
+          "way": 192507467
+        },
+        {
+          "way": 808916385
+        }
+      ],
+      "route": [
+        [
+          -0.3072,
+          49.1673
+        ],
+        [
+          -0.1881,
+          49.182
+        ],
+        [
+          -0.0754,
+          49.2204
+        ]
+      ],
+      "note": "Ligne de Caen à Dozulé-Putot, opened 1 May 1881, 'en 1944, les infrastructures sont gravement endommagées pendant l'opération Goodwood', declassed from 1954 (https://fr.wikipedia.org/wiki/Ligne_de_Caen_à_Dozulé_-_Putot). Abandoned and razed trackbed today, partly under streets in Mondeville; drawn from Mondeville, since the first kilometres out of Caen station are not mapped as one line."
+    },
+    {
+      "name": "Dozulé-Trouville railway",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Ligne de Mézidon à Trouville-Deauville"
+        },
+        {
+          "name": "Ligne de Mézidon - Trouville-Deauville"
+        },
+        {
+          "ref": "379000"
+        }
+      ],
+      "route": [
+        [
+          -0.0754,
+          49.2204
+        ],
+        [
+          -0.1071,
+          49.2871
+        ],
+        [
+          0.0881,
+          49.3542
+        ]
+      ],
+      "note": "The Dozulé-Dives-Trouville part of the Ligne de Mézidon à Trouville-Deauville: Mézidon-Dives-Cabourg opened 15 June 1879, Dives-Beuzeval 1882, the whole line 20 July 1884 (https://fr.wikipedia.org/wiki/Ligne_de_Mézidon_à_Trouville_-_Deauville). The Mézidon-Dozulé section (declassed 1975) is not drawn: OpenStreetMap does not map its trackbed whole."
+    },
+    {
+      "name": "Carentan-Carteret railway",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "way": 464585793
+        },
+        {
+          "way": 1455158331
+        },
+        {
+          "way": 26053229
+        },
+        {
+          "way": 385434012
+        },
+        {
+          "way": 219298054
+        },
+        {
+          "way": 219298058
+        },
+        {
+          "way": 802108037
+        },
+        {
+          "way": 802108038
+        },
+        {
+          "way": 802108039
+        },
+        {
+          "way": 802108040
+        },
+        {
+          "way": 196482654
+        },
+        {
+          "way": 196482653
+        },
+        {
+          "way": 288962333
+        },
+        {
+          "way": 385434024
+        },
+        {
+          "way": 512124606
+        },
+        {
+          "way": 512124605
+        },
+        {
+          "way": 385434008
+        },
+        {
+          "way": 1031672600
+        },
+        {
+          "way": 227042180
+        },
+        {
+          "way": 909339595
+        },
+        {
+          "way": 909339596
+        },
+        {
+          "way": 1031323313
+        },
+        {
+          "way": 41577672
+        },
+        {
+          "way": 1031328040
+        },
+        {
+          "way": 1455158330
+        },
+        {
+          "way": 32955601
+        },
+        {
+          "way": 127078726
+        },
+        {
+          "way": 1455158329
+        },
+        {
+          "way": 43180811
+        },
+        {
+          "way": 1455158328
+        },
+        {
+          "way": 1331141447
+        },
+        {
+          "way": 915723047
+        },
+        {
+          "way": 915723048
+        },
+        {
+          "way": 41577678
+        },
+        {
+          "way": 233385174
+        },
+        {
+          "way": 1031969171
+        },
+        {
+          "way": 43180809
+        },
+        {
+          "way": 1201097827
+        },
+        {
+          "way": 1201097826
+        },
+        {
+          "way": 385434002
+        },
+        {
+          "way": 385434017
+        },
+        {
+          "way": 206818660
+        },
+        {
+          "way": 1201097825
+        },
+        {
+          "way": 1529563817
+        },
+        {
+          "way": 1529563819
+        },
+        {
+          "way": 1201097824
+        },
+        {
+          "way": 224172811
+        },
+        {
+          "way": 224172826
+        },
+        {
+          "way": 948495782
+        },
+        {
+          "way": 809480254
+        },
+        {
+          "way": 459457710
+        },
+        {
+          "way": 459457709
+        },
+        {
+          "way": 171595901
+        },
+        {
+          "way": 459457708
+        },
+        {
+          "way": 266078596
+        },
+        {
+          "way": 1189791721
+        }
+      ],
+      "route": [
+        [
+          -1.2449,
+          49.3024
+        ],
+        [
+          -1.3593,
+          49.3075
+        ],
+        [
+          -1.542,
+          49.2945
+        ],
+        [
+          -1.787,
+          49.3779
+        ]
+      ],
+      "note": "Ligne de Carentan à Carteret: La Haye-du-Puits-Carteret opened 1 July 1889, Carentan-La Haye-du-Puits 8 July 1894, closed 1976 (https://fr.wikipedia.org/wiki/Ligne_de_Carentan_à_Carteret). Abandoned trackbed (voie verte) by Baupte and La Haye-du-Puits; the Portbail-Carteret end is today's tourist line."
+    },
+    {
+      "name": "Paris-Le Havre railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ligne de Paris-Saint-Lazare au Havre"
+        },
+        {
+          "name": "Ligne de Paris St Lazare au Havre"
+        },
+        {
+          "ref": "340000"
+        }
+      ],
+      "route": [
+        [
+          0.1254,
+          49.4927
+        ],
+        [
+          1.0942,
+          49.4489
+        ],
+        [
+          1.1537,
+          49.3166
+        ]
+      ],
+      "note": "Ligne de Paris-Saint-Lazare au Havre: Rouen-Le Havre opened 22 March 1847 (https://fr.wikipedia.org/wiki/Ligne_de_Paris-Saint-Lazare_au_Havre); drawn through Rouen to the margin."
+    }
+  ],
+  "streams": [
+    {
+      "name": "Seine",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Seine"
+        }
+      ]
+    },
+    {
+      "name": "Orne",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "L'Orne"
+        }
+      ]
+    },
+    {
+      "name": "Vire",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Vire"
+        }
+      ]
+    },
+    {
+      "name": "Dives",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Dives"
+        }
+      ]
+    },
+    {
+      "name": "Touques",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Touques"
+        }
+      ]
+    },
+    {
+      "name": "Douve",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Douve"
+        }
+      ]
+    },
+    {
+      "name": "Aure",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "L'Aure"
+        },
+        {
+          "name": "L'Aure Inférieure"
+        }
+      ],
+      "note": "OpenStreetMap's 'L'Aure' (Bayeux) and 'L'Aure Inférieure' (below the Fosses du Soucy to Isigny): one river, printed as Aure."
+    },
+    {
+      "name": "Drôme",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Drôme"
+        }
+      ]
+    },
+    {
+      "name": "Seulles",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Seulles"
+        }
+      ]
+    },
+    {
+      "name": "Odon",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "L'Odon"
+        }
+      ]
+    },
+    {
+      "name": "Taute",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Taute"
+        }
+      ]
+    },
+    {
+      "name": "Merderet",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Le Merderet"
+        }
+      ]
+    },
+    {
+      "name": "Mue",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Mue"
+        }
+      ]
+    },
+    {
+      "name": "Sèves",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Sèves"
+        }
+      ]
+    },
+    {
+      "name": "Divette",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Divette",
+          "within": [
+            -0.3,
+            49.15,
+            -0.05,
+            49.32
+          ]
+        }
+      ],
+      "note": "The Divette of the Dives marshes (Varaville, Cabourg), not the Divette of Cherbourg, which autoStreams prints under its own name."
+    },
+    {
+      "name": "Canal de Caen",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "way": 40194122
+        },
+        {
+          "way": 40194123
+        },
+        {
+          "way": 83602012
+        },
+        {
+          "way": 206761482
+        },
+        {
+          "way": 206761489
+        },
+        {
+          "way": 206761492
+        }
+      ],
+      "note": "Canal de Caen à la Mer, 'ouverte officiellement le 1er juillet 1857' (https://fr.wikipedia.org/wiki/Canal_de_Caen_%C3%A0_la_mer). Selected by way id: OSM tags it waterway=canal."
+    },
+    {
+      "name": "Carentan canal",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "way": 208980371
+        },
+        {
+          "way": 326096117
+        },
+        {
+          "way": 326096118
+        }
+      ],
+      "note": "OpenStreetMap's 'Canal de Carentan' from the town to the Douve; Utah Beach to Cherbourg (1947), ch. 5, has 'the junction of the canal and the Douve' at Carentan (https://ibiblio.org/hyperwar/USA/USA-A-Utah/USA-A-Utah-5.html)."
+    },
+    {
+      "name": "Vire-Taute canal",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "way": 124879007
+        },
+        {
+          "way": 219006901
+        },
+        {
+          "way": 219006902
+        }
+      ],
+      "note": "OpenStreetMap's 'Ancien Canal de Vire et Taute'; 'the Vire-Taute Canal, running southeast from Carentan to join the Vire near the crossing at Aire' (St-Lô, American Forces in Action, 1946, https://ibiblio.org/hyperwar/USA/USA-A-StLo/USA-A-StLo-2.html)."
+    }
+  ]
+}

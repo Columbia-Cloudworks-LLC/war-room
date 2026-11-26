@@ -1,0 +1,3156 @@
+{
+  "briefingId": "barbarossa_1941__german",
+  "battleId": "barbarossa_1941",
+  "factionName": "German high command (Hitler, at the Wolfsschanze)",
+  "commanderTitle": "Führer and Supreme Commander of the Wehrmacht",
+  "commander": {
+    "rank": "Führer",
+    "name": "Adolf Hitler",
+    "sourceIds": [
+      "ibiblio_kennedy_german_campaign_2",
+      "commons_ba_183_s33882"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/poland_1939/portraits/hitler.jpg",
+        "width": 506,
+        "height": 800,
+        "credit": "Photographer unknown. Bundesarchiv, Bild 183-S33882",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg"
+      },
+      "dated": "20 April 1937",
+      "crop": {
+        "x": 0.237,
+        "y": 0,
+        "w": 0.672,
+        "h": 0.531
+      },
+      "sourceIds": [
+        "commons_ba_183_s33882"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "Führer Headquarters \"Wolfsschanze\", east of Rastenburg, East Prussia",
+    "localTime": "Two months into the campaign",
+    "dateLabel": "21 August 1941"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "EASTERN_FRONT",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Generaloberst",
+      "name": "Franz Halder",
+      "post": "Chief of the Army General Staff",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 57
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "dhm_lemo_biografie_franz",
+        "generals_halder_franz_generals"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/barbarossa_1941/portraits/halder.jpg",
+          "width": 565,
+          "height": 799,
+          "credit": "Photographer unknown. Bundesarchiv, Bild 146-1970-052-08",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-052-08,_Franz_Halder.jpg"
+        },
+        "dated": "1938",
+        "crop": {
+          "x": 0.053,
+          "y": 0.006,
+          "w": 0.885,
+          "h": 0.782
+        },
+        "sourceIds": [
+          "commons_ba_146_1970_052_08"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Colonel",
+      "name": "Eberhard Kinzel",
+      "post": "Chief, Foreign Armies East (Eastern Intelligence Division)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 43
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "lobid_gnd_record_kinzel"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/barbarossa_1941/portraits/kinzel.jpg",
+          "width": 557,
+          "height": 795,
+          "credit": "E. Bieber. Bundesarchiv, Bild 146-1985-048-28",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-048-28,_Eberhard_Kinzel.jpg"
+        },
+        "dated": "20 September 1943",
+        "crop": {
+          "x": 0.126,
+          "y": 0.013,
+          "w": 0.718,
+          "h": 0.629
+        },
+        "sourceIds": [
+          "commons_ba_146_1985_048_28"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Generalmajor",
+      "name": "Eduard Wagner",
+      "post": "Generalquartiermeister of the Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 47
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "deutsche_wagner_eduard_neue"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/barbarossa_1941/portraits/wagner.jpg",
+          "width": 516,
+          "height": 796,
+          "credit": "Photographer unknown. Bundesarchiv, Bild 146-1981-041-16A",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1981-041-16A,_Eduard_Wagner.jpg"
+        },
+        "dated": "1939",
+        "crop": {
+          "x": 0.019,
+          "y": 0.013,
+          "w": 0.969,
+          "h": 0.785
+        },
+        "sourceIds": [
+          "commons_ba_146_1981_041_16a"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_memo",
+  "nodes": {
+    "ops_memo": {
+      "nodeId": "ops_memo",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The Army asks for Moscow",
+      "summaryText": "The Army High Command's memorandum of 18 August: drive on Moscow from the beginning of September, while two months of campaigning weather remain. Your directives put the Crimea, the Donets and Leningrad first.",
+      "transcript": "My Führer, the Army High Command's memorandum of the eighteenth of August proposes an offensive on Moscow. The Russians are massing their forces opposite Army Group Centre in anticipation of our drive on the capital. An offensive in the centre would lead to the destruction of strong Soviet forces and the laceration of the Russian front. Because of the Russian weather it would have to be carried out during September and October. Army Group Centre would be ready to jump off at the beginning of September, with forty-two infantry divisions and one cavalry division besides its armoured and motorised divisions. The two panzer groups were pulled out of the line by the eighth and the tenth of August, and their rehabilitation was expected to be complete between the fifteenth and the twentieth. The Armed Forces Operations Staff came to the same conclusion on the same day: Army Groups North and South are strong enough to accomplish their missions with their own forces. It reckons that before winter the forces in the north have only eight weeks, and those in the south thirteen. Your own directives name other objectives first: the Crimea, the Donets, Leningrad. Since the fifteenth, by your order, all further attacks in the direction of Moscow have been stopped.",
+      "mapState": {
+        "center": {
+          "lat": 54,
+          "lon": 31
+        },
+        "zoom": 1.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 55.7505,
+          "lon": 37.6175,
+          "label": "Moscow"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_memo_0",
+          "triggerTerm": "massing their forces opposite Army Group Centre",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        },
+        {
+          "anchorId": "a_ops_memo_1",
+          "triggerTerm": "the Crimea, the Donets, Leningrad",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_flanks"
+        },
+        {
+          "anchorId": "a_ops_memo_2",
+          "triggerTerm": "The two panzer groups",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_state"
+        },
+        {
+          "anchorId": "a_ops_memo_3",
+          "triggerTerm": "ready to jump off at the beginning of September",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "oocities_supplement_directive_34"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_wolfsschanze"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_halder"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Russians massing opposite Army Group Centre",
+            "refs": [
+              {
+                "featureId": "site_smolensk"
+              },
+              {
+                "featureId": "zone_moscow"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_okh_memo",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_moscow"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_okh_memo",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_okh_memo",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "site_smolensk"
+          ],
+          "weather": {
+            "weatherId": "wx_autumn_rains"
+          }
+        },
+        {
+          "focus": [
+            "site_smolensk"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_okh_memo",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_panzer_refit",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_okw_estimate",
+            "highlight": [
+              0
+            ]
+          },
+          "focus": [
+            "site_leningrad",
+            "site_kiev"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "north: 8 weeks; south: 13",
+            "refs": [
+              {
+                "featureId": "site_leningrad"
+              },
+              {
+                "featureId": "site_kiev"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_okw_estimate",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the Crimea, the Donets, Leningrad",
+            "refs": [
+              {
+                "lat": 45.2835044,
+                "lon": 34.2008188,
+                "label": "Crimea"
+              },
+              {
+                "featureId": "site_kharkov"
+              },
+              {
+                "featureId": "site_leningrad"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_directives",
+            "highlight": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_directives",
+            "highlight": [
+              4
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "attacks stopped",
+            "earlier": "the fifteenth",
+            "refs": [
+              {
+                "featureId": "hq_agc"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "Army Group Centre: attacks stopped",
+              "refs": [
+                {
+                  "featureId": "site_smolensk"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "ops_flanks": {
+      "nodeId": "ops_flanks",
+      "parentId": "ops_memo",
+      "advisorRole": "OPS",
+      "title": "The flanks: the Ukraine, the Crimea, Leningrad",
+      "summaryText": "What the directives put ahead of Moscow, and why: Romanian oil, Donets industry, the Russian Fifth Army holding up the south, and Leningrad. The rains come a month earlier in the south.",
+      "transcript": "Your supplement of the twelfth of August told Army Group South to seize the Crimea, and to capture the Donets region and the industrial area around Kharkov. You want the Crimea removed as a Soviet air base, to end the danger to the Romanian oilfields. It allowed the offensive on Moscow only after the Russian salients on Army Group Centre's flanks were eliminated and the armoured groups rehabilitated, and it required the operation against Leningrad to be brought to a conclusion first. You told General Jodl that the Donets Basin must be seized as soon as possible, to deprive the Russians of their armament production and cut off their oil supplies. At the end of July Sixth Army was stalled west of Kiev, unable to make headway against the Russian Fifth Army in the Pripyat Marshes. The summary of the twenty-seventh of July had nine infantry and two armoured divisions attacking Army Group Centre's southern flank, north-west of Gomel. Army Group North began its drive on Leningrad on the tenth of August, and is to complete the encirclement by the end of the month. You said at Army Group Centre's headquarters that in southern Russia the autumn rains usually start in mid-September, and in the Moscow area not until a month later. I told General Jodl on the seventh that if the Russians are to be defeated by the autumn, the offensives against Moscow and the Ukraine must be conducted at the same time.",
+      "mapState": {
+        "center": {
+          "lat": 50.5,
+          "lon": 32.5
+        },
+        "zoom": 1.9,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 50.45,
+          "lon": 30.5241,
+          "label": "Kiev"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_flanks_0",
+          "triggerTerm": "nine infantry and two armoured divisions",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        },
+        {
+          "anchorId": "a_ops_flanks_1",
+          "triggerTerm": "the autumn rains",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        },
+        {
+          "anchorId": "a_ops_flanks_2",
+          "triggerTerm": "conducted at the same time",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_state"
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "bpb_kiew_oder_moskau",
+        "oocities_supplement_directive_34"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Crimea; Donets and Kharkov",
+            "refs": [
+              {
+                "lat": 45.2835044,
+                "lon": 34.2008188,
+                "label": "Crimea"
+              },
+              {
+                "featureId": "site_kharkov"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_directives",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "air base against the Romanian oilfields",
+            "refs": [
+              {
+                "lat": 45.2835044,
+                "lon": 34.2008188,
+                "label": "Crimea"
+              },
+              {
+                "lat": 44.9417468,
+                "lon": 26.0236504,
+                "label": "Ploiești (stands for the Romanian oilfields)"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_hitler_aims",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Leningrad to be concluded first",
+            "refs": [
+              {
+                "featureId": "site_leningrad"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_directives",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the Donets Basin",
+            "refs": [
+              {
+                "lat": 48.015799,
+                "lon": 37.8022822,
+                "label": "Donetsk (stands for the Donets Basin)"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_hitler_aims",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Sixth Army stalled west of Kiev",
+            "earlier": "end of July",
+            "refs": [
+              {
+                "featureId": "zone_6a"
+              },
+              {
+                "featureId": "site_kiev"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "9 infantry, 2 armoured divisions",
+            "earlier": "twenty-seventh of July",
+            "refs": [
+              {
+                "featureId": "zone_gomel"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_leningrad"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "drive began 10 August",
+            "refs": [
+              {
+                "featureId": "site_leningrad"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "rains: mid-September in the south, a month later at Moscow",
+            "refs": [
+              {
+                "featureId": "site_kiev"
+              },
+              {
+                "featureId": "zone_moscow"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_hitler_aims",
+            "highlight": [
+              2,
+              3
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_autumn_rains"
+          }
+        },
+        {
+          "focus": [
+            "zone_moscow",
+            "site_kiev"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "Moscow and the Ukraine together",
+            "refs": [
+              {
+                "featureId": "zone_moscow"
+              },
+              {
+                "featureId": "site_kiev"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_state": {
+      "nodeId": "ops_state",
+      "parentId": "ops_memo",
+      "advisorRole": "OPS",
+      "title": "What the Army has left",
+      "summaryText": "No reserves left, armoured divisions down by half, and trained replacements running out after 1 October. Winter clothing is on order for sixty divisions only.",
+      "transcript": "On the third of July I wrote that it was probably no overstatement to say the campaign against Russia had been won inside of fourteen days. On the eleventh of August I wrote that we have underestimated the Russian colossus. The Army High Command's last reserves have been committed. The time factor favours the Russians: they are near their own resources, while we are moving farther and farther away from ours. On the twenty-third of July I reported to you that the infantry divisions had been reduced by about twenty per cent, and the panzer and motorised infantry divisions by fifty. By the third of August our casualties stood at 179,500. By the twentieth, Army Group Centre will have received 22,000 of the 74,000 replacements it needs. After the first of October we touch the bottom of our trained replacements. The tank status report of the fourth of August showed twenty per cent of the tanks disabled and thirty per cent deadlined for repair. Winter clothing has been ordered only for the sixty divisions that are to remain in Russia as the occupation force.",
+      "mapState": {
+        "center": {
+          "lat": 54.5,
+          "lon": 30.5
+        },
+        "zoom": 2.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 54.224,
+          "lon": 28.512,
+          "label": "Borisov: Army Group Centre"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_state_0",
+          "triggerTerm": "the Russian colossus",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        },
+        {
+          "anchorId": "a_ops_state_1",
+          "triggerTerm": "trained replacements",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "cgsc_private_war_journal",
+        "ibiblio_moscow_stalingrad_decision_2",
+        "nids_rejecting_catastrophe_german"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_halder_journal",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_halder_journal",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_halder_journal",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_halder_journal",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "hq_agc"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "Army Group Centre",
+            "refs": [
+              {
+                "featureId": "hq_agc"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_strength",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "intel_enemy": {
+      "nodeId": "intel_enemy",
+      "parentId": "ops_memo",
+      "advisorRole": "INTEL",
+      "title": "The enemy: 200 divisions reckoned, 360 counted",
+      "summaryText": "The staff's estimates judged the Soviets short of strategic reserves, yet 200 divisions reckoned have become 360 identified, and the enemy seems to be preparing a defence line from Bryansk to Rzhev.",
+      "transcript": "My Führer, before the campaign we estimated approximately 170 Soviet divisions in western Russia, with ample reinforcements. Our estimates indicated that the Soviets did not have the strategic reserves to replace the armies destroyed on the frontier. On the eighth of July, of 164 rifle divisions so far identified, 89 had been destroyed and 46 were still capable of commitment. The summary of the twenty-seventh of July counted 150 infantry, 25 armoured and 5 cavalry divisions identified along our front, reduced in strength by an average of fifty per cent. It found Russian morale far from broken, and no signs of internal disintegration so far. It placed ten newly formed divisions around Moscow, and ten more west of Vyazma blocking the road to the capital. Of twenty divisions defending Leningrad, six faced the Finns and fourteen stood opposite Army Group North. By the eighth of August the enemy had apparently decided to switch to the defensive, and to prepare the line Bryansk, Vyazma, Rzhev for an all-out defence. We reckoned with 200 Russian divisions at the start of the campaign, and by the tenth of August 360 had been identified. For the drive on Moscow the Army High Command expects about 42 divisions, and about 20 in the process of activation.",
+      "mapState": {
+        "center": {
+          "lat": 55,
+          "lon": 34
+        },
+        "zoom": 2.4,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 55.2104,
+          "lon": 34.2995,
+          "label": "Vyazma"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_enemy_0",
+          "triggerTerm": "360 had been identified",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_state"
+        },
+        {
+          "anchorId": "a_intel_enemy_1",
+          "triggerTerm": "the drive on Moscow",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_memo"
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "nids_rejecting_catastrophe_german"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "10 new divisions; 10 west of Vyazma",
+            "refs": [
+              {
+                "featureId": "zone_moscow"
+              },
+              {
+                "featureId": "zone_vyazma"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "20 divisions",
+            "refs": [
+              {
+                "featureId": "site_leningrad"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "line prepared for all-out defence, as the staff read it on 8 August",
+            "refs": [
+              {
+                "featureId": "site_bryansk"
+              },
+              {
+                "featureId": "zone_vyazma"
+              },
+              {
+                "lat": 56.2565207,
+                "lon": 34.328649,
+                "label": "Rzhev"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fae_counts",
+            "highlight": [
+              8
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_moscow"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_okh_memo",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "log_supply": {
+      "nodeId": "log_supply",
+      "parentId": "ops_memo",
+      "advisorRole": "LOGISTICS",
+      "title": "Trains, trucks and the road to Moscow",
+      "summaryText": "The railways are behind: too few trains reach Army Group Centre and Russian locomotives are short. Yet the August ammunition lift was made, and Wagner calls the supply situation very satisfactory.",
+      "transcript": "My Führer, the railways functioned surprisingly well at the start: by the third of July the tracks from Brest-Litovsk half-way to Minsk had been converted to European gauge. In late July ammunition was tight in Army Group Centre, where instead of the required steady flow of fourteen trains, arrivals varied between eight and fifteen. On the twenty-ninth of July I told General Halder it would take until the fifteenth of August to replenish the first ammunition issue in all units. On the eleventh of August only thirteen trains arrived for Army Group Centre, on account of the change of gauge and a railway accident. On the twelfth, eighteen trains arrived instead of thirty-three. The railway report of the second of August named the shortage of Russian rolling stock, especially locomotives, as the first reason for the inadequacy of rail transport. Against that, the volume of ammunition transported since the first of August equals the whole ammunition contingent of Barbarossa, 340 trains. Yesterday I reported the supply situation, and the future organisation of the supply services, as very satisfactory. On the seventh of August we reckoned that sixty-ton truck columns from the railheads of lines now under construction can bridge about 400 kilometres, as far as Moscow in Army Group Centre.",
+      "mapState": {
+        "center": {
+          "lat": 54.3,
+          "lon": 29.5
+        },
+        "zoom": 2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 54.779,
+          "lon": 32.0472,
+          "label": "Smolensk"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_supply_0",
+          "triggerTerm": "only thirteen trains arrived",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_state"
+        },
+        {
+          "anchorId": "a_log_supply_1",
+          "triggerTerm": "as far as Moscow",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_memo"
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "archive_private_war_journal",
+        "cgsc_private_war_journal",
+        "cia_eastern_front_at"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "gauge converted: Brest-Litovsk half-way to Minsk",
+            "earlier": "by the third of July",
+            "refs": [
+              {
+                "lat": 52.093751,
+                "lon": 23.6851851,
+                "label": "Brest-Litovsk"
+              },
+              {
+                "lat": 53.9025,
+                "lon": 27.5618,
+                "label": "Minsk"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_wagner"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "60-ton columns: about 400 km, as far as Moscow",
+            "refs": [
+              {
+                "featureId": "zone_moscow"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_wolfsschanze",
+      "kind": "SITE",
+      "label": "Wolfsschanze",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.0786,
+        "lon": 21.4936
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "hq_agc",
+      "kind": "UNIT",
+      "label": "Army Group Centre HQ",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.224,
+        "lon": 28.512
+      },
+      "overlays": [],
+      "sourceIds": [
+        "cgsc_private_war_journal"
+      ]
+    },
+    {
+      "featureId": "site_smolensk",
+      "kind": "SITE",
+      "label": "Army Group Centre: defensive",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.779,
+        "lon": 32.0472
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "site_yelnya",
+      "kind": "SITE",
+      "label": "Yelnya",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.5765,
+        "lon": 33.1892
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "zone_6a",
+      "kind": "ZONE",
+      "label": "Sixth Army: stalled",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.5,
+        "lon": 29.2
+      },
+      "radiusKm": 45,
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia"
+      ]
+    },
+    {
+      "featureId": "site_leningrad",
+      "kind": "SITE",
+      "label": "Leningrad: 20 divisions",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 59.9387,
+        "lon": 30.3162
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "zone_moscow",
+      "kind": "ZONE",
+      "label": "Moscow: 10 new divisions",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 55.7505,
+        "lon": 37.6175
+      },
+      "radiusKm": 45,
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "zone_vyazma",
+      "kind": "ZONE",
+      "label": "Vyazma: 10 divisions",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 55.2104,
+        "lon": 34.2995
+      },
+      "radiusKm": 45,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "site_bryansk",
+      "kind": "SITE",
+      "label": "Bryansk: defence line",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 53.2424,
+        "lon": 34.3668
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "zone_gomel",
+      "kind": "ZONE",
+      "label": "Gomel: 9 infantry, 2 armoured divisions",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 52.4239,
+        "lon": 31.0132
+      },
+      "radiusKm": 50,
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "featureId": "site_kiev",
+      "kind": "SITE",
+      "label": "Kiev",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 50.45,
+        "lon": 30.5241
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia"
+      ]
+    },
+    {
+      "featureId": "site_kharkov",
+      "kind": "SITE",
+      "label": "Kharkov: industry",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 49.9923,
+        "lon": 36.231
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "oocities_supplement_directive_34"
+      ]
+    },
+    {
+      "featureId": "site_velikiye_luki",
+      "kind": "SITE",
+      "label": "Velikiye Luki salient",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 56.3424,
+        "lon": 30.5279
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_halder",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Franz Halder, Chief of the Army General Staff: portrait, 1938",
+      "caption": "Official portrait of General der Artillerie Franz Halder, held by the German Federal Archive and dated 1938, three years before this briefing.",
+      "dated": "1938",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/barbarossa_1941/halder-1938.jpg",
+        "width": 508,
+        "height": 649,
+        "credit": "Bundesarchiv, Bild 146-1970-052-08 / CC-BY-SA 3.0 (photographer unknown)",
+        "license": "CC BY-SA 3.0 DE (Creative Commons Attribution-Share Alike 3.0 Germany)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-052-08,_Franz_Halder_(cropped).jpg"
+      },
+      "sourceIds": [
+        "commons_bild_146_1970_052_08"
+      ]
+    },
+    {
+      "exhibitId": "photo_wagner",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Eduard Wagner, Generalquartiermeister of the Army: portrait, 1939",
+      "caption": "Portrait of Eduard Wagner as a colonel, held by the German Federal Archive and dated 1939. By August 1941 he was a Generalmajor and the Army's Generalquartiermeister.",
+      "dated": "1939",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/barbarossa_1941/wagner-1939.jpg",
+        "width": 516,
+        "height": 796,
+        "credit": "Bundesarchiv, Bild 146-1981-041-16A / CC-BY-SA 3.0 (photographer unknown)",
+        "license": "CC BY-SA 3.0 DE (Creative Commons Attribution-Share Alike 3.0 Germany)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1981-041-16A,_Eduard_Wagner.jpg"
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "commons_bild_146_1981_041_16a",
+        "deutsche_wagner_eduard_neue"
+      ]
+    },
+    {
+      "exhibitId": "doc_okh_memo",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Army High Command memorandum, 18 August",
+      "caption": "A summary set out for this briefing from the U.S. Army study of the campaign, which was written from the German records. The memorandum itself is not shown.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "OKH memorandum, 18 August",
+        "lines": [
+          "The Russians are massing their forces opposite Army Group Centre in anticipation of a drive on Moscow",
+          "An offensive in the centre would destroy strong Soviet forces and lacerate the Russian front",
+          "Needs at least two months: to be carried out in September and October",
+          "Army Group Centre ready to jump off at the beginning of September: 42 infantry and 1 cavalry division, plus armoured and motorised divisions",
+          "Expected opposition: about 42 Soviet divisions, plus about 20 being activated"
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "exhibitId": "doc_panzer_refit",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Panzer groups out of the line",
+      "caption": "The pause of Army Group Centre's armour, as the U.S. Army study records it from the German files.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Panzer group",
+          "Out of the line"
+        ],
+        "rows": [
+          [
+            "Second",
+            "by 8 August"
+          ],
+          [
+            "Third",
+            "by 10 August"
+          ],
+          [
+            "Rehabilitation expected complete",
+            "15 to 20 August"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "exhibitId": "doc_okw_estimate",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Armed Forces Operations Staff estimate, 18 August",
+      "caption": "A summary set out for this briefing from the U.S. Army study of the campaign.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "OKW Operations Staff, 18 August",
+        "lines": [
+          "Warlimont's estimate fully endorsed the Army memorandum",
+          "To reach the campaign's objectives before winter: 8 weeks for the northern forces, 13 for the southern"
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2"
+      ]
+    },
+    {
+      "exhibitId": "doc_directives",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Directive 34 and its supplement, and the order of 15 August",
+      "caption": "A summary set out for this briefing from the directives and from the U.S. Army study of the campaign.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Order"
+        ],
+        "rows": [
+          [
+            "30 July",
+            "Directive 34: Army Group Centre onto the defensive"
+          ],
+          [
+            "12 August",
+            "Supplement: Army Group South to seize the Crimea, the Donets area and the Kharkov industrial area"
+          ],
+          [
+            "12 August",
+            "Supplement: Moscow only after the salients on Army Group Centre's flanks are eliminated and the armour rehabilitated"
+          ],
+          [
+            "12 August",
+            "Supplement: operations against Leningrad to be concluded first"
+          ],
+          [
+            "15 August",
+            "Hitler: all further attacks toward Moscow stopped; Army Group Centre onto the defensive"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "oocities_directive_no_34",
+        "oocities_supplement_directive_34"
+      ]
+    },
+    {
+      "exhibitId": "doc_hitler_aims",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Hitler's stated reasons, as recorded",
+      "caption": "A summary set out for this briefing from an OKW note and from Hitler's reply to Jodl and remarks to Bock, as the sources record them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Hitler's reasons, as recorded",
+        "lines": [
+          "The Crimea to be removed as a Soviet air base, to end the danger to the Romanian oilfields",
+          "The Donets Basin to be seized soon, to deprive the Russians of armaments production and cut off their oil",
+          "Rainy period in southern Russia begins in mid-September (to Bock, early August, citing weather experts)",
+          "Around Moscow it begins a month later"
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "bpb_kiew_oder_moskau"
+      ]
+    },
+    {
+      "exhibitId": "doc_halder_journal",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Halder's war journal, 3 July and 11 August",
+      "caption": "A summary set out for this briefing from Halder's war journal and from Megargee.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Halder's journal",
+        "lines": [
+          "3 July: probably no overstatement that the campaign against Russia had been won inside of fourteen days",
+          "11 August: the whole situation makes it plain that we have underestimated the Russian colossus",
+          "11 August: the OKH's last reserves have been committed",
+          "11 August: the time factor favours the Russians, near their own resources while we move farther from ours"
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "cgsc_private_war_journal",
+        "extra_cgsc",
+        "ibiblio_moscow_stalingrad_decision_2",
+        "nids_rejecting_catastrophe_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_strength",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "State of the army, July and August 1941",
+      "caption": "A summary set out for this briefing from Halder's journal, Megargee and the U.S. Army study of the campaign.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Report"
+        ],
+        "rows": [
+          [
+            "23 July",
+            "Infantry divisions down about 20%, panzer and motorised about 50%"
+          ],
+          [
+            "3 August",
+            "Casualties: 179,500"
+          ],
+          [
+            "By 20 August",
+            "Army Group Centre: 22,000 of the 74,000 replacements needed"
+          ],
+          [
+            "After 1 October",
+            "Bottom of the trained replacements"
+          ],
+          [
+            "4 August",
+            "Tank status: 20% disabled, 30% deadlined"
+          ],
+          [
+            "Winter clothing",
+            "Ordered only for the 60 divisions to remain as occupation force"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "cgsc_private_war_journal",
+        "extra_cgsc",
+        "nids_rejecting_catastrophe_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_fae_counts",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Soviet divisions counted by the German staff",
+      "caption": "A summary set out for this briefing from the U.S. Army study of the campaign, Megargee and Halder's journal. No record of Kinzel's own report to Hitler was found.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Count or finding"
+        ],
+        "rows": [
+          [
+            "Before the campaign",
+            "About 170 divisions in western Russia, plus ample reinforcements"
+          ],
+          [
+            "Before the campaign",
+            "Estimates: no strategic reserves to replace the armies lost on the frontier"
+          ],
+          [
+            "8 July",
+            "164 rifle divisions identified: 89 destroyed, 46 still fit for commitment"
+          ],
+          [
+            "27 July",
+            "150 infantry, 25 armoured, 5 cavalry divisions identified; down 50% on average"
+          ],
+          [
+            "27 July",
+            "Morale far from broken; no sign of internal disintegration"
+          ],
+          [
+            "27 July",
+            "10 new divisions around Moscow; 10 west of Vyazma on the Moscow road"
+          ],
+          [
+            "27 July",
+            "Leningrad: 20 divisions, 6 facing the Finns, 14 opposite Army Group North"
+          ],
+          [
+            "8 August",
+            "Enemy seen going over to the defensive: Bryansk-Vyazma-Rzhev line prepared"
+          ],
+          [
+            "11 August",
+            "200 divisions reckoned at the start; 360 identified by 10 August"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia",
+        "archive_german_campaign_russia_2",
+        "nids_rejecting_catastrophe_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_supply",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Rail and supply reports, July and August 1941",
+      "caption": "A summary set out for this briefing from Halder's journal, the U.S. Army study and the CIA review of the journal.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Report"
+        ],
+        "rows": [
+          [
+            "Early July",
+            "Tracks from Brest-Litovsk half-way to Minsk converted to European gauge"
+          ],
+          [
+            "Late July",
+            "Army Group Centre: 8 to 15 trains arriving, 14 required"
+          ],
+          [
+            "Late July",
+            "First ammunition issue to be replenished by 15 August"
+          ],
+          [
+            "11 August",
+            "Only 13 trains arrived: change of gauge, a railway accident"
+          ],
+          [
+            "12 August",
+            "18 trains arrived instead of 33"
+          ],
+          [
+            "2 August",
+            "First reason for poor rail transport: shortage of Russian locomotives and rolling stock"
+          ],
+          [
+            "Since 1 August",
+            "Ammunition lifted equals the whole Barbarossa contingent: 340 trains"
+          ],
+          [
+            "20 August",
+            "Supply situation reported very satisfactory"
+          ],
+          [
+            "7 August",
+            "60-ton truck columns from the railheads: about 400 km, as far as Moscow"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_german_campaign_russia_2",
+        "archive_private_war_journal",
+        "cgsc_private_war_journal",
+        "cia_eastern_front_at",
+        "extra_cgsc",
+        "nids_rejecting_catastrophe_german"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_autumn_rains",
+      "title": "When the autumn rains begin",
+      "basis": "SEASONAL",
+      "frames": [
+        {
+          "label": "Mid-September",
+          "systems": [
+            {
+              "systemId": "south_rains",
+              "kind": "RAIN",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 48.6,
+                "lon": 33.6
+              },
+              "radiusKm": 420,
+              "label": "Autumn rains, southern Russia"
+            }
+          ]
+        },
+        {
+          "label": "Mid-October",
+          "systems": [
+            {
+              "systemId": "south_rains",
+              "kind": "RAIN",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 48.6,
+                "lon": 33.6
+              },
+              "radiusKm": 420,
+              "label": "Autumn rains, southern Russia"
+            },
+            {
+              "systemId": "moscow_rains",
+              "kind": "RAIN",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 55.75,
+                "lon": 37.6
+              },
+              "radiusKm": 300,
+              "label": "A month later round Moscow"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "archive_german_campaign_russia_2"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "It is the twenty-first of August. The Army asks for Moscow; your directives name the Ukraine, the Crimea and Leningrad. My Führer, where does the main effort go before the autumn?",
+    "choices": [
+      {
+        "choiceId": "moscow",
+        "label": "Moscow: Army Group Centre attacks at the beginning of September",
+        "rationale": "The Russians are massing before the capital, so that is where their army can be destroyed. The weather allows September and October, and both the Army and the Armed Forces Operations Staff judge the flanks strong enough to manage alone.",
+        "isHistorical": false,
+        "outcome": "Virtually the whole army leadership followed Halder in urging it, as the historian Williamson Murray writes, and the 1960 study published by Germany's Federal Agency for Civic Education judged that, operationally, a thrust on Moscow would have promised more than the battle of Kiev. The same study strongly doubted that the Soviet Union's military and political collapse could have been reached before or in Moscow. Murray notes Halder's post-war view that logistics and intelligence mattered little beside the planning and conduct of operations. What a September drive would have met is unknowable.",
+        "sourceIds": [
+          "bpb_kiew_oder_moskau",
+          "hoover_great_battle_kiev"
+        ]
+      },
+      {
+        "choiceId": "flanks",
+        "label": "The flanks: turn the armour south for the Ukraine and reinforce the drive on Leningrad",
+        "rationale": "Take what feeds the war: Donets coal and industry, the Crimea that threatens Romanian oil, the link with the Finns at Leningrad. Destroy the Russian Fifth Army that holds up the south, and Moscow can follow.",
+        "isHistorical": true,
+        "outcome": "This is what Hitler ordered. His directive of 21 August said the Army's proposals did not conform with his intentions, and that the main aim before winter was not the capture of Moscow but the Crimea and the Donets region in the south and the encirclement of Leningrad in the north. Guderian failed to get the orders changed on 23 August, and Second Army and Second Panzer Group started south on the 25th. The spearheads met at Lokhvitsa on 16 September, and the Germans counted 665,000 prisoners. Second Panzer Group then had to march 400 miles to rejoin Army Group Centre. The drive on Moscow began on 2 October, the first snow fell on the night of the 6th, and on 5 December the panzer forces before Moscow were at a standstill.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "cgsc_private_war_journal",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      },
+      {
+        "choiceId": "hold",
+        "label": "Hold: keep Army Group Centre on the defensive and rebuild before any new offensive",
+        "rationale": "There are no reserves, the armour is at half strength, the trains are not arriving and the trained replacements run out after the first of October. Directive 34 already put Army Group Centre on the defensive to refit.",
+        "isHistorical": false,
+        "outcome": "No source consulted assesses this course, and no one is recorded as urging it. What the record shows is how the staff saw standing still: Halder had written ten days earlier that the time factor favoured the Russians, and on 22 August Bock told him he could maintain his front against Moscow in the long run only by remaining on the offensive. By 1 August the Soviets had already formed 17 new field armies with 144 new divisions. Its outcome is unknowable.",
+        "sourceIds": [
+          "archive_german_campaign_russia_2",
+          "cgsc_private_war_journal",
+          "nids_rejecting_catastrophe_german",
+          "oocities_directive_no_34"
+        ]
+      }
+    ],
+    "historicalOutcome": "Hitler rejected the Army's memorandum. The armour went south, the Kiev pocket closed at Lokhvitsa on 16 September, and the offensive against Moscow opened on 2 October. It met the autumn mud within days, stood still before Moscow on 5 December, and the Soviet counter-offensive followed on the 5th and 6th.",
+    "sourceIds": [
+      "archive_german_campaign_russia",
+      "archive_german_campaign_russia_2",
+      "cgsc_private_war_journal"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Foreign Armies East's estimates indicated that the Soviets had no strategic reserves to replace the armies destroyed on the frontier. For the Moscow drive the Army expected about 42 divisions, with about 20 more forming.",
+        "actual": "By 1 August the Soviets had formed 17 new field armies with 144 new divisions, and stood at 401 divisions despite losing 46. According to Soviet sources, the Soviet larger units numbered 279 divisions and 93 brigades on 1 December; the German estimate in November was 160 divisions and 40 brigades.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "nids_rejecting_catastrophe_german"
+        ]
+      },
+      {
+        "believed": "The Moscow offensive could be carried out in September and October, and the autumn rains around Moscow would not begin until about mid-October.",
+        "actual": "With the flanks taken first, Army Group Centre's tanks went forward again only on 2 October. The first snow fell on the night of 6 October and the roads turned to mud. As of 5 December the panzer forces before Moscow were at a standstill, enforced by the cold.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      },
+      {
+        "believed": "The Russian Fifth Army had to be destroyed first: only then, the order of 21 August held, could Army Group South resume its advance toward Rostov and Kharkov.",
+        "actual": "The German spearheads met at Lokhvitsa on 16 September and the Germans counted 665,000 prisoners when the pocket was wiped out; Soviet admitted losses were four armies, 43 divisions and 452,720 men. Second Panzer Group had to march 400 miles before it could rejoin Army Group Centre.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "hoover_great_battle_kiev",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "believed": "The campaign would end before the bad weather: winter clothing had been ordered only for the sixty divisions that were to stay as an occupation force.",
+        "actual": "By early November the panzer divisions were down to 35 per cent of their original tank strengths. By the autumn it was plain that practically no winter clothing would reach Army units before early January.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "believed": "On 20 August Wagner reported the supply situation very satisfactory, and at a supply conference on 7 August truck columns from the railheads were reckoned able to reach as far as Moscow.",
+        "actual": "By the autumn less than 10,000 of the 15,000 miles of rail lines in use had been converted to European gauge.",
+        "sourceIds": [
+          "archive_german_campaign_russia_2",
+          "cgsc_private_war_journal"
+        ]
+      },
+      {
+        "believed": "The intelligence summary of 27 July found no signs of internal disintegration so far; the plan had rested on the belief that one blow west of the Dnieper and Dvina would bring the Soviet structure down.",
+        "actual": "On the night of 30 November Bock wrote that 'something does not add up'. He later called the belief in an impending Soviet collapse a 'phantasy'.",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "nids_rejecting_catastrophe_german"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 53,
+          "lon": 32
+        },
+        "zoom": 1.2,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 50.3595,
+          "lon": 33.2742,
+          "label": "Lokhvitsa"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_vyazma",
+          "verdict": "AS_PLOTTED",
+          "note": "Soviet forces were indeed here: within a week of 2 October the Germans had encircled six Soviet armies west of Vyazma.",
+          "sourceIds": [
+            "ibiblio_moscow_stalingrad_decision_2"
+          ]
+        },
+        {
+          "featureId": "site_kiev",
+          "verdict": "AS_PLOTTED",
+          "note": "On 4 August Stalin had ordered the Southwest and South Fronts to hold the Kiev area and the lower Dnieper.",
+          "sourceIds": [
+            "ibiblio_moscow_stalingrad_decision_2"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_lokhvitsa",
+          "kind": "SITE",
+          "label": "Lokhvitsa: the Kiev pocket closed, 16 September",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 50.3595,
+            "lon": 33.2742
+          },
+          "overlays": [],
+          "note": "The German spearheads from north and south met here on 16 September, closing the pocket east of Kiev.",
+          "sourceIds": [
+            "ibiblio_moscow_stalingrad_decision_2"
+          ]
+        },
+        {
+          "featureId": "gt_bryansk_front",
+          "kind": "ZONE",
+          "label": "Bryansk Front: two armies, formed mid-August",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 53.2424,
+            "lon": 34.3668
+          },
+          "radiusKm": 60,
+          "overlays": [],
+          "note": "In mid-August the Stavka set up the Bryansk Front of two armies under Eremenko.",
+          "sourceIds": [
+            "ibiblio_moscow_stalingrad_decision_2"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The flanks first",
+    "otherwise": {
+      "text": "History records a different order. On the twenty-first of August 1941 Hitler sent the armour to the flanks: Guderian's panzer group south into the Ukraine, and a panzer corps north to Army Group North before Leningrad. He held that the main aim before winter was not the capture of Moscow but the Crimea and the Donets in the south and the encirclement of Leningrad in the north.",
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision_2",
+        "cgsc_private_war_journal",
+        "extra_cgsc"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "agc",
+        "label": "Army Group Centre",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 54.8,
+          "lon": 32.725
+        },
+        "front": [
+          {
+            "lat": 55.55,
+            "lon": 32.5
+          },
+          {
+            "lat": 54.05,
+            "lon": 32.95
+          }
+        ],
+        "featureId": "site_smolensk",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "pz2",
+        "label": "Second Panzer Group (Guderian)",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 53.8,
+          "lon": 32.45
+        },
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "a2",
+        "label": "Second Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 52.75,
+          "lon": 30.75
+        },
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "pz1",
+        "label": "First Panzer Group (Kleist)",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 49.08353,
+          "lon": 33.42963
+        },
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "a6",
+        "label": "Sixth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 50.5,
+          "lon": 29.2
+        },
+        "featureId": "zone_6a",
+        "sourceIds": [
+          "archive_german_campaign_russia"
+        ]
+      },
+      {
+        "forceId": "agn",
+        "label": "Army Group North",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 58.85,
+          "lon": 29.85
+        },
+        "front": [
+          {
+            "lat": 59.2,
+            "lon": 28.4
+          },
+          {
+            "lat": 58.49998,
+            "lon": 31.33002
+          }
+        ],
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2"
+        ]
+      },
+      {
+        "forceId": "pz4",
+        "label": "Fourth Panzer Group",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_2",
+          "archive_german_campaign_russia_2"
+        ]
+      },
+      {
+        "forceId": "pz3",
+        "label": "Third Panzer Group",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "swf",
+        "label": "Southwest Front",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 677085,
+        "position": {
+          "lat": 50.0274,
+          "lon": 31.2954
+        },
+        "front": [
+          {
+            "lat": 50.62,
+            "lon": 30.52
+          },
+          {
+            "lat": 49.43472,
+            "lon": 32.0709
+          }
+        ],
+        "featureId": "site_kiev",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_2",
+          "archive_german_campaign_russia_2"
+        ]
+      },
+      {
+        "forceId": "a5",
+        "label": "Soviet Fifth Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 51.05,
+          "lon": 29.9
+        },
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2"
+        ]
+      },
+      {
+        "forceId": "bryansk",
+        "label": "Bryansk Front",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 53.2424,
+          "lon": 34.3668
+        },
+        "featureId": "site_bryansk",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "len",
+        "label": "Leningrad's defenders",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 59.9387,
+          "lon": 30.3162
+        },
+        "featureId": "site_leningrad",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2"
+        ]
+      },
+      {
+        "forceId": "west",
+        "label": "West and Reserve Fronts",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 55.175,
+          "lon": 33.75
+        },
+        "front": [
+          {
+            "lat": 55.75,
+            "lon": 33.6
+          },
+          {
+            "lat": 54.6,
+            "lon": 33.9
+          }
+        ],
+        "featureId": "zone_vyazma",
+        "sourceIds": [
+          "archive_german_campaign_russia",
+          "archive_german_campaign_russia_2",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "counter",
+        "label": "Soviet counter-offensive",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The order",
+        "when": "21 to 25 August 1941",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 54.6,
+            "lon": 31.6
+          },
+          "spanKm": 1350
+        },
+        "shots": [
+          {
+            "text": "On the twenty-first of August Hitler told the Army that its proposals did not conform with his intentions. The main aim before winter was not Moscow.",
+            "caveat": "The directive as copied into Halder's journal.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 54.0786,
+                  "lon": 21.4936
+                },
+                "text": "21 August: the order"
+              },
+              {
+                "kind": "HOLD",
+                "force": "agc"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 55.7505,
+                  "lon": 37.6175
+                },
+                "text": "Not the main aim"
+              }
+            ],
+            "sourceIds": [
+              "cgsc_private_war_journal",
+              "extra_cgsc"
+            ]
+          },
+          {
+            "text": "It was the Crimea and the Donets in the south, and Leningrad encircled in the north. First, Army Group Centre was to give whatever it took to destroy the Russian Fifth Army, which had stalled Sixth Army west of Kiev.",
+            "caveat": "The Fifth Army is drawn opposite Sixth Army's plot; the sources place it in the Pripyat Marshes, no nearer.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "a5"
+              },
+              {
+                "kind": "HOLD",
+                "force": "a6"
+              },
+              {
+                "kind": "HOLD",
+                "force": "swf"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 59.9387,
+                  "lon": 30.3162
+                },
+                "text": "To be encircled"
+              }
+            ],
+            "sourceIds": [
+              "cgsc_private_war_journal",
+              "extra_cgsc",
+              "archive_german_campaign_russia",
+              "archive_german_campaign_russia_2"
+            ]
+          },
+          {
+            "text": "Guderian went to Hitler on the twenty-third to get the order changed, and failed. On the twenty-fifth his panzer group and Second Army started south.",
+            "caveat": "Ziemke and Bauer. Where the two formations started from is not given: they are drawn on Army Group Centre's southern flank, and their tracks are approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 52.6,
+                  "lon": 32.9
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "a2",
+                "to": {
+                  "lat": 51.9,
+                  "lon": 31.3
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 53.9484,
+                  "lon": 32.8607
+                },
+                "text": "25 August: the armour turns south"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The Kiev pocket",
+        "when": "25 August to late September 1941",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 51.45,
+            "lon": 32
+          },
+          "spanKm": 640
+        },
+        "shots": [
+          {
+            "text": "Stalin had ordered Kiev and the line of the Dnieper held, and the Southwest Front stood there still.",
+            "caveat": "Stalin's order was of 4 August and was repeated on the 19th. The front's strength is the Soviet Short History's figure for the start of the battle, as Ziemke and Bauer give it.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "swf"
+              },
+              {
+                "kind": "MOVE",
+                "force": "a2",
+                "to": {
+                  "lat": 51.25,
+                  "lon": 31.9
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.45,
+                  "lon": 30.5241
+                },
+                "text": "Stalin: hold Kiev"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Southwest Front at the start",
+                "value": "677,085",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "archive_german_campaign_russia_2"
+            ]
+          },
+          {
+            "text": "Guderian ran almost straight for Romny, a hundred and twenty miles east of Kiev. On the tenth of September his point passed Konotop, and the mouth of the bulge was less than a hundred and fifty miles wide.",
+            "caveat": "Ziemke and Bauer alone give the date and the distances.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 51.24239,
+                  "lon": 33.20902
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.74207,
+                  "lon": 33.4877
+                },
+                "text": "Romny"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.24239,
+                  "lon": 33.20902
+                },
+                "text": "10 September"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "Then Kleist's First Panzer Group struck north out of its bridgehead at Kremenchug, on the Dnieper.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz1",
+                "to": {
+                  "lat": 49.7,
+                  "lon": 33.35
+                },
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 49.08353,
+                  "lon": 33.42963
+                },
+                "text": "The bridgehead"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "Next day Marshal Budenny asked to pull the Southwest Front back from Kiev. Stalin refused, and sent Timoshenko to replace him.",
+            "caveat": "Ziemke and Bauer, from Soviet memoirs; no second free source was found for the date.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "swf"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.0274,
+                  "lon": 31.2954
+                },
+                "text": "11 September: no withdrawal"
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 50.74207,
+                  "lon": 33.4877
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "On the sixteenth the two spearheads met at Lokhvitsa, and the ring was shut.",
+            "caveat": "Ziemke and Bauer spell it Lokhvista, 25 miles south of Romny.",
+            "frame": {
+              "center": {
+                "lat": 50.35,
+                "lon": 32.2
+              },
+              "spanKm": 360
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 50.5,
+                  "lon": 33.27
+                },
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz1",
+                "to": {
+                  "lat": 50.22,
+                  "lon": 33.28
+                },
+                "end": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.3595,
+                  "lon": 33.2742
+                },
+                "text": "16 September: the pincers meet",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "Inside it were several Russian armies, the Fifth among them, driven at last to the east bank of the Dnieper. In another week the pocket was wiped out.",
+            "caveat": "The US Army's study has the armies \"facing annihilation east of Kiev\" in mid-September; the week is Ziemke and Bauer's. Murray counts four armies and 43 divisions in the Soviet admitted losses. The shape of the pocket is approximate.",
+            "frame": {
+              "center": {
+                "lat": 50.35,
+                "lon": 32.2
+              },
+              "spanKm": 360
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "a5",
+                "to": {
+                  "lat": 50.85,
+                  "lon": 31.4
+                },
+                "pace": "WITHDRAW",
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "swf",
+                "to": {
+                  "lat": 50.3,
+                  "lon": 32.2
+                },
+                "front": [
+                  {
+                    "lat": 50.45,
+                    "lon": 31.75
+                  },
+                  {
+                    "lat": 50.15,
+                    "lon": 32.65
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "pz2",
+                "target": "swf",
+                "weapon": "ARTILLERY",
+                "start": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "pz1",
+                "target": "swf",
+                "weapon": "ARTILLERY",
+                "start": 0.4
+              },
+              {
+                "kind": "DESTROY",
+                "force": "a5",
+                "how": "DESTROYED",
+                "start": 0.75
+              }
+            ],
+            "sourceIds": [
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "The Germans counted 665,000 prisoners. By the Soviet history, the Southwest Front began the battle with 677,085 men and ended it with 150,541.",
+            "caveat": "The 665,000 is the German count, given by Ziemke and Bauer, the US Army's study and Murray. Murray gives the losses the Soviets admitted as 452,720 men. The men left to the front were not all inside the ring.",
+            "frame": {
+              "center": {
+                "lat": 50.35,
+                "lon": 32.2
+              },
+              "spanKm": 360
+            },
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "swf",
+                "remaining": 150541
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 50.3,
+                  "lon": 32.2
+                },
+                "text": "665,000 prisoners counted"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners, German count",
+                "value": "665,000",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Soviet admitted losses",
+                "value": "452,720",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Southwest Front at the end",
+                "value": "150,541",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "hoover_great_battle_kiev",
+              "archive_german_campaign_russia_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Leningrad",
+        "when": "21 August to late September 1941",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 59.4,
+            "lon": 30.3
+          },
+          "spanKm": 330
+        },
+        "shots": [
+          {
+            "text": "In the north, Army Group North had been driving on Leningrad since the tenth of August: from Lake Ilmen, from the Luga and from the west. The order sent it a panzer corps and air support from the centre.",
+            "caveat": "The three prongs are drawn as one line; its positions between the Luga and the city are approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "agn",
+                "to": {
+                  "lat": 59.35,
+                  "lon": 30.2
+                },
+                "front": [
+                  {
+                    "lat": 59.5,
+                    "lon": 29.3
+                  },
+                  {
+                    "lat": 59.2,
+                    "lon": 31.1
+                  }
+                ]
+              },
+              {
+                "kind": "HOLD",
+                "force": "len"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 58.735699,
+                  "lon": 29.8475013
+                },
+                "text": "Luga"
+              }
+            ],
+            "sourceIds": [
+              "archive_german_campaign_russia",
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "It took Schlüsselburg, on the Neva at Lake Ladoga, and Leningrad was cut off by land from the rest of Russia. The Finns held the isthmus to the north.",
+            "caveat": "Ziemke and Bauer say it was done by the last week of September and give no day. The German line round the city is approximate.",
+            "frame": {
+              "center": {
+                "lat": 59.9,
+                "lon": 30.5
+              },
+              "spanKm": 230
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "agn",
+                "to": {
+                  "lat": 59.775,
+                  "lon": 30.39
+                },
+                "front": [
+                  {
+                    "lat": 59.65,
+                    "lon": 29.75
+                  },
+                  {
+                    "lat": 59.9,
+                    "lon": 31.03
+                  }
+                ],
+                "end": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 59.940431,
+                  "lon": 31.0336955
+                },
+                "text": "Schlüsselburg taken",
+                "start": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 60.4,
+                  "lon": 30
+                },
+                "text": "Finnish lines"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "archive_german_campaign_russia_2"
+            ]
+          },
+          {
+            "text": "Hitler forbade a direct attack on the city. He would not pay for house-to-house fighting: a ring round it was enough.",
+            "caveat": "The US Army's study, which calls the encirclement complete by mid-September and adds that Hitler refused to feed the city. Ziemke and Bauer say only that contact by land was cut, and that the siege line was never closed west of Lake Ladoga.",
+            "frame": {
+              "center": {
+                "lat": 59.9,
+                "lon": 30.5
+              },
+              "spanKm": 230
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "agn"
+              },
+              {
+                "kind": "HOLD",
+                "force": "len"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 59.9387,
+                  "lon": 30.3162
+                },
+                "text": "No assault: Hitler"
+              }
+            ],
+            "sourceIds": [
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "Then its armour was called away to the centre, and Army Group North's offensive slowly ground to a halt.",
+            "caveat": "Fourth Panzer Group's headquarters went to Roslavl to lead the force gathering there. It is drawn leaving from Luga, where its point stood early in August; its track is approximate.",
+            "frame": {
+              "center": {
+                "lat": 54.6,
+                "lon": 31.6
+              },
+              "spanKm": 1350
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "pz4",
+                "from": {
+                  "lat": 58.735699,
+                  "lon": 29.8475013
+                },
+                "to": {
+                  "lat": 53.9484,
+                  "lon": 32.8607
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "agn"
+              }
+            ],
+            "sourceIds": [
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Back to the centre",
+        "when": "6 to 30 September 1941",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 54.6,
+            "lon": 31.6
+          },
+          "spanKm": 1350
+        },
+        "shots": [
+          {
+            "text": "The order for that was already out. On the sixth of September Directive 35 gave the main effort back to Army Group Centre for the end of the month, with its armour returned.",
+            "caveat": "Third Panzer Group's headquarters was already near Velizh; it is first drawn here.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 54.0786,
+                  "lon": 21.4936
+                },
+                "text": "6 September: Directive 35"
+              },
+              {
+                "kind": "HOLD",
+                "force": "agc"
+              },
+              {
+                "kind": "ENTER",
+                "force": "pz3",
+                "to": {
+                  "lat": 55.6045223,
+                  "lon": 31.1949976
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "archive_german_campaign_russia_2"
+            ]
+          },
+          {
+            "text": "Guderian had the farthest to come: four hundred miles before he was back in touch with Army Group Centre. The diversion had cost six weeks.",
+            "caveat": "Both figures are the judgment of the US Army's study of the campaign. Glukhov is where the plan had the group begin its next sweep. First Panzer Group is not followed further.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 51.67831,
+                  "lon": 33.9093
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.67831,
+                  "lon": 33.9093
+                },
+                "text": "400 miles to rejoin"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_memo",
+              "said": "Because of the Russian weather it would have to be carried out during September and October.",
+              "verdict": "UNHEEDED"
+            },
+            "sourceIds": [
+              "archive_german_campaign_russia",
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "And the pause had given the Russians time to rebuild. Three fronts now barred the way to Moscow, with at least 1,250,000 men.",
+            "caveat": "Ziemke and Bauer's figure for the West, Reserve and Bryansk Fronts together. They give Army Group Centre 1,929,000 men, many of them auxiliaries.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "west"
+              },
+              {
+                "kind": "HOLD",
+                "force": "bryansk"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 55.7505,
+                  "lon": 37.6175
+                },
+                "text": "Three fronts: 1,250,000 men"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_state",
+              "said": "The time factor favours the Russians",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Soviet fronts before Moscow",
+                "value": "at least 1,250,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "cgsc_private_war_journal",
+              "extra_cgsc"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The autumn",
+        "when": "30 September to 5 December 1941",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 54.3,
+            "lon": 34.6
+          },
+          "spanKm": 640
+        },
+        "shots": [
+          {
+            "text": "On the thirtieth of September Guderian struck from Glukhov for Orel. Two days later the other two panzer groups went in from Roslavl and Velizh.",
+            "caveat": "The US Army's study; Ziemke and Bauer date the offensive from 2 October. Orel was the sweep's direction: the claim does not say when the town was reached.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 52.96996,
+                  "lon": 36.06998
+                },
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz4",
+                "to": {
+                  "lat": 54.35,
+                  "lon": 33.8
+                },
+                "pace": "CHARGE",
+                "start": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz3",
+                "to": {
+                  "lat": 55.75,
+                  "lon": 32.9
+                },
+                "pace": "CHARGE",
+                "start": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 51.67831,
+                  "lon": 33.9093
+                },
+                "text": "30 September"
+              }
+            ],
+            "sourceIds": [
+              "archive_german_campaign_russia_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "Within a week they had six Soviet armies encircled west of Vyazma. But the first snow fell on the night of the sixth of October.",
+            "caveat": "Ziemke and Bauer. Where the two groups met is drawn approximately, east of Vyazma.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz3",
+                "to": {
+                  "lat": 55.33,
+                  "lon": 34.5
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz4",
+                "to": {
+                  "lat": 55.08,
+                  "lon": 34.5
+                },
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "west",
+                "severity": "RUINOUS",
+                "start": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 55.2104,
+                  "lon": 34.2995
+                },
+                "text": "First snow: night of 6 October",
+                "start": 0.6
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "On the fifth of December the panzer forces stood still before Moscow, held by the cold. That day and the next the Soviet counter-offensive began, from an army the Germans had put at 160 divisions and which had 279.",
+            "caveat": "Ziemke and Bauer. The German estimate was made in November; the 279 divisions, with 93 brigades, are the Soviet figure for 1 December. The claim names no places: the panzer forces are drawn short of Moscow, approximately.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz3",
+                "to": {
+                  "lat": 56.2,
+                  "lon": 36.9
+                },
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz4",
+                "to": {
+                  "lat": 55.7,
+                  "lon": 36.6
+                },
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz2",
+                "to": {
+                  "lat": 54.3,
+                  "lon": 37.1
+                },
+                "end": 0.5
+              },
+              {
+                "kind": "ENTER",
+                "force": "counter",
+                "from": {
+                  "lat": 55.7505,
+                  "lon": 37.6175
+                },
+                "to": {
+                  "lat": 55.85,
+                  "lon": 37.25
+                },
+                "start": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 55.7505,
+                  "lon": 37.6175
+                },
+                "text": "5 and 6 December",
+                "start": 0.6
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_enemy",
+              "said": "Our estimates indicated that the Soviets did not have the strategic reserves to replace the armies destroyed on the frontier.",
+              "verdict": "WRONG"
+            },
+            "tally": [
+              {
+                "label": "Soviet divisions, 1 December",
+                "value": "279 (German estimate: 160)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "nids_rejecting_catastrophe_german"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The Kiev pocket was destroyed and Leningrad cut off by land; the drive on Moscow opened six weeks late and stood still before the city on 5 December.",
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision_2",
+        "archive_german_campaign_russia_2",
+        "ibiblio_moscow_stalingrad_decision_3"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions, written for a room no source describes. The Army High Command kept its own compound at Mauerwald, about a dozen miles from the Wolfsschanze, so Halder, Kinzel and Wagner were not necessarily in Hitler's room on 21 August, and no source records them reporting there. The U.S. Army's study says Halder sent Hitler the memorandum of 18 August. Halder's lines are drawn from his own war journal and from that study, which was written from German records; where he says 'I wrote', 'I reported to you' or 'I told General Jodl', the words follow what the journal or the study records for that date: his entries of 3 July and 11 August, his report at the conference of 23 July that Hitler attended, and his talk with Jodl on 7 August. Megargee notes that Halder edited his diary heavily after the war. No record of Kinzel's or Wagner's words to Hitler was found: Kinzel's report is built from the intelligence summaries the study describes, which it does not attribute to him or to his office, and Wagner's from his reports as Halder noted them, with items Halder noted from the railway chief and the Organisation Section. The 'hold' option is the course Directive 34 had begun, not one any adviser is recorded as urging, and no source consulted assesses it. The map shows modern coasts, lakes and river courses (the Dnieper and Volga reservoirs are not drawn), and enemy plots stand at the towns the summaries name. Two portraits are archival: Halder (1938) and Wagner (1939), from the German Federal Archive, both made before the moment; no pre-1941 portrait of Kinzel was found. The papers on the table (the memorandum, the directives, the counts, the supply returns) are redrawn summaries, labelled as reconstructions, not the documents. No period map was found that could be laid under the chart, so the chart is modern open data. Cut for want of a free source in the historians' own words: Glantz's, Stahel's and van Creveld's assessments of a September drive on Moscow.",
+  "sources": [
+    {
+      "sourceId": "oocities_directive_no_34",
+      "title": "Directive No. 34 (30 Jul 1941), transcription",
+      "url": "https://www.oocities.org/pentagon/1084/hitler_directives/dir34.htm",
+      "publisher": "oocities.org (Hitler's directives mirror)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "oocities_supplement_directive_34",
+      "title": "Supplement to Directive 34 (12 Aug 1941), transcription",
+      "url": "https://www.oocities.org/pentagon/1084/hitler_directives/dir34sup.htm",
+      "publisher": "oocities.org (Hitler's directives mirror)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "archive_german_campaign_russia",
+      "title": "The German Campaign in Russia: Planning and Operations (1940-1942), DA Pam 20-261a (full text in the archive.org copy, free download)",
+      "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+      "publisher": "Department of the Army (German Report Series)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter I (Ziemke and Bauer)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-1.html",
+      "publisher": "U.S. Army Center of Military History, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision_2",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter II, The Blitzkrieg (Ziemke and Bauer)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-2.html",
+      "publisher": "U.S. Army Center of Military History, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "bpb_kiew_oder_moskau",
+      "title": "Kiew oder Moskau? (Aus Politik und Zeitgeschichte 12/1960)",
+      "url": "https://www.bpb.de/shop/zeitschriften/apuz/archiv/525981/kiew-oder-moskau/",
+      "publisher": "Bundeszentrale fuer politische Bildung (bpb.de)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "archive_german_campaign_russia_2",
+      "title": "The German Campaign in Russia: Planning and Operations (1940-1942), DA Pam 20-261a (full text, public domain)",
+      "url": "https://archive.org/download/PAM20-261A/PAM20-261A_djvu.txt",
+      "publisher": "Department of the Army, via Internet Archive",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_private_war_journal",
+      "title": "The Private War Journal of Generaloberst Franz Halder (US Army translation), Volume VI",
+      "url": "https://archive.org/download/HalderWarJournal/Halder%20War%20Journal_djvu.txt",
+      "publisher": "Internet Archive (full text)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "dhm_lemo_biografie_franz",
+      "title": "LeMO Biografie: Franz Halder",
+      "url": "https://www.dhm.de/lemo/biografie/franz-halder",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "deutsche_wagner_eduard_neue",
+      "title": "Wagner, Eduard (Neue Deutsche Biographie)",
+      "url": "https://www.deutsche-biographie.de/sfz138218.html",
+      "publisher": "Deutsche Biographie / Bayerische Akademie der Wissenschaften",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "nids_rejecting_catastrophe_german",
+      "title": "Rejecting Catastrophe: the German High Command and the Failure of the Offensive in the Soviet Union, Autumn 1941 (Geoffrey P. Megargee), 2019 International Forum on War History: Proceedings, pp. 75ff",
+      "url": "https://www.nids.mod.go.jp/english/event/forum/pdf/2019/07_megargee.pdf",
+      "publisher": "National Institute for Defense Studies, Japan Ministry of Defense",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision_3",
+      "title": "Moscow to Stalingrad: Decision in the East, Ch. III 'To Moscow'",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-3.html",
+      "publisher": "U.S. Army Center of Military History (Ziemke and Bauer, 1987), HyperWar copy",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "cgsc_private_war_journal",
+      "title": "Private war journal of Generaloberst Franz Halder, volume VII (1 August 1941 - 24 September 1942), US Army translation, text layer of the PDF",
+      "url": "https://cgsc.contentdm.oclc.org/digital/api/collection/p4013coll8/id/3974/download",
+      "publisher": "Combined Arms Research Library Digital Library (Fort Leavenworth), World War II Operational Documents",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "hoover_great_battle_kiev",
+      "title": "The Great Battle For Kiev, September 1941 (Williamson Murray)",
+      "url": "https://www.hoover.org/research/great-battle-kiev-september-1941",
+      "publisher": "Hoover Institution",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "cia_eastern_front_at",
+      "title": "The Eastern Front at the Turning Point: methodology and validity of a pioneering estimate of German supply and transport problems in 1941",
+      "url": "https://www.cia.gov/resources/csi/static/Eastern-Front-Turning-Point.pdf",
+      "publisher": "CIA Historical Review Program (released 22 Sept 1993)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "lobid_gnd_record_kinzel",
+      "title": "GND record: Kinzel, Eberhard (d-nb.info/gnd/1072046415), via lobid.org",
+      "url": "https://lobid.org/gnd/1072046415.json",
+      "publisher": "Deutsche Nationalbibliothek (GND), served by hbz lobid",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "generals_halder_franz_generals",
+      "title": "Halder, Franz (The Generals of WWII)",
+      "url": "https://generals.dk/general/Halder/Franz/Germany.html",
+      "publisher": "generals.dk",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_bild_146_1970_052_08",
+      "title": "Bundesarchiv Bild 146-1970-052-08, Franz Halder (Wikimedia Commons file page, from the Bundesarchiv)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-052-08,_Franz_Halder_(cropped).jpg",
+      "publisher": "Bundesarchiv via Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_bild_146_1981_041_16a",
+      "title": "Bundesarchiv Bild 146-1981-041-16A, Eduard Wagner (Wikimedia Commons file page, from the Bundesarchiv)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1981-041-16A,_Eduard_Wagner.jpg",
+      "publisher": "Bundesarchiv via Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "extra_cgsc",
+      "title": "https://cgsc.contentdm.oclc.org/digital/collection/p4013coll8/id/3974",
+      "url": "https://cgsc.contentdm.oclc.org/digital/collection/p4013coll8/id/3974",
+      "publisher": "cgsc.contentdm.oclc.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_kennedy_german_campaign_2",
+      "title": "Kennedy, The German Campaign in Poland (1939), Part One (DA Pam 20-255)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html",
+      "publisher": "U.S. Department of the Army, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "commons_ba_183_s33882",
+      "title": "File:Bundesarchiv Bild 183-S33882, Adolf Hitler.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_146_1970_052_08",
+      "title": "File:Bundesarchiv Bild 146-1970-052-08, Franz Halder.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-052-08,_Franz_Halder.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_146_1985_048_28",
+      "title": "File:Bundesarchiv Bild 146-1985-048-28, Eberhard Kinzel.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-048-28,_Eberhard_Kinzel.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_146_1981_041_16a",
+      "title": "File:Bundesarchiv Bild 146-1981-041-16A, Eduard Wagner.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1981-041-16A,_Eduard_Wagner.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

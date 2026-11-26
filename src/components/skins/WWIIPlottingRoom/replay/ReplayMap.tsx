@@ -1,0 +1,550 @@
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFrame, WorkKind } from '../../../../types/briefing';
+import { flattenReplay, momentAt, openingMoment, shotExtent, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
+import { BASEMAPS } from '../basemaps';
+import { free, inside, textBox, type Box } from '../labels';
+import { createProjection, type Camera, type View } from '../projection';
+import { landCoverage, useBackdrop } from '../staging/Backdrop';
+import { Ground } from '../staging/Ground';
+import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
+import { ShoreMark, WORK_WORD, WorkGlyph, WorkMark } from '../staging/Works';
+import { lineLength, type XY } from '../works';
+import { Field, type Drawn } from './field';
+import type { ReplaySound } from './sound';
+
+/**
+ * The chart the replay is played on: the briefing's own ground (the same canvas, terrain and
+ * backdrop), with the forces and their fighting on a second canvas over it and the lettering in
+ * SVG over that. The camera is directed, not driven: each shot has a frame, and the chart flies
+ * from the last to the next as the shot opens. Owns no facts: everything shown is in `replay`.
+ */
+
+interface Props {
+  briefing: FactionBriefing;
+  replay: Replay;
+  /** Index into the replay's shots in order, or -1 before the first. */
+  shot: number;
+  /** Seconds into the shot, and how long its movement lasts. */
+  t: number;
+  seconds: number;
+  playing: boolean;
+  /** Changes whenever the replay jumps, so nothing is eased across the jump. */
+  jump: number;
+  sound: ReplaySound | null;
+}
+
+const FLIGHT_S = 1.7;
+const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3, strokeLinejoin: 'round' } as const;
+const COLOR: Record<Allegiance, string> = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' };
+
+const STATUS_WORD: Partial<Record<ForceMoment['status'], string>> = { ROUTED: 'broken', DESTROYED: 'destroyed', SURRENDERED: 'surrendered', CAPTURED: 'taken', SUNK: 'sunk', DISPERSED: 'dispersed' };
+const FATE_WORD = { KILLED: 'killed', MORTALLY_WOUNDED: 'mortally wounded', WOUNDED: 'wounded', CAPTURED: 'taken prisoner' } as const;
+
+const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on the ground', SNOWFALL: 'Snow falling', RAIN: 'Rain', FOG: 'Fog', MUD: 'Mud', ROUGH_SEA: 'A sea running', OVERCAST: 'Overcast' };
+
+const count = (n: number) => Math.round(n).toLocaleString('en-GB');
+
+export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound }: Props) {
+  // Played on the briefing's own chart, unless the replay names another.
+  const theaterId = replay.theaterId ?? briefing.theaterId;
+  const base = BASEMAPS[theaterId];
+  const proj = useMemo(() => createProjection(base), [base]);
+  const wrap = useRef<HTMLDivElement>(null);
+  const shaker = useRef<HTMLDivElement>(null);
+  const [size, setSize] = useState({ w: 1000, h: 640 });
+  useEffect(() => {
+    const el = wrap.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([entry]) => {
+      if (entry) setSize({ w: Math.max(1, entry.contentRect.width), h: Math.max(1, entry.contentRect.height) });
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+  const { w, h } = size;
+  const terrain = useTerrain(theaterId);
+  const morePlaces = usePlaces(theaterId);
+  const calm = useMemo(() => typeof window !== 'undefined' && !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches, []);
+
+  // Where the camera rests for each shot.
+  const shots = useMemo(() => flattenReplay(replay), [replay]);
+  const frames = useMemo(() => {
+    const norm = Math.sqrt((w * h) / (1000 * 640));
+    /** The zoom at which `km` of ground spans `px` of chart. */
+    const zoomFor = (km: number, px: number) => px / ((km / 111.2) * proj.scale * norm);
+    const framed = (f: ReplayFrame): Camera => ({ ...f.center, zoom: zoomFor(f.spanKm, Math.min(w, h) * 0.94) });
+    const fitted = (points: GeoPoint[]): Camera => {
+      if (points.length === 0) return proj.frame(w, h);
+      const probe = proj.view({ ...points[0]!, zoom: 1 }, w, h);
+      const xy = points.map((p) => proj.screen(p, probe));
+      const [x0, x1] = [Math.min(...xy.map((p) => p[0])), Math.max(...xy.map((p) => p[0]))];
+      const [y0, y1] = [Math.min(...xy.map((p) => p[1])), Math.max(...xy.map((p) => p[1]))];
+      const centre = proj.unproject((x0 + x1) / 2, (y0 + y1) / 2, probe);
+      const [mx, my] = [Math.min(150, w * 0.22), Math.min(120, h * 0.22)];
+      // Never closer than a few hundred metres across: a single place is not a frame.
+      const zoom = Math.min((w - mx * 2) / Math.max(1, x1 - x0), (h - my * 2) / Math.max(1, y1 - y0), zoomFor(0.35, Math.min(w, h)));
+      return { ...centre, zoom };
+    };
+    const each = shots.map((fs) => {
+      const frame = fs.shot.frame ?? fs.scene.frame;
+      return frame ? framed(frame) : fitted(shotExtent(replay, fs.index));
+    });
+    // Before the first shot: the opening ground from a little further back.
+    const first = each[0] ?? proj.frame(w, h);
+    return { each, opening: { ...first, zoom: first.zoom * 0.62 } };
+  }, [shots, replay, proj, w, h]);
+
+  const target = shot < 0 ? frames.opening : (frames.each[shot] ?? frames.opening);
+  const from = shot <= 0 ? frames.opening : (frames.each[shot - 1] ?? frames.opening);
+  const k = shot < 0 || calm ? 1 : ease(Math.min(1, t / FLIGHT_S));
+  const camera: Camera = { lat: from.lat + (target.lat - from.lat) * k, lon: from.lon + (target.lon - from.lon) * k, zoom: Math.exp(Math.log(from.zoom) + (Math.log(target.zoom) - Math.log(from.zoom)) * k) };
+  const view: View = proj.view(camera, w, h);
+  const at = (p: GeoPoint) => proj.screen(p, view);
+  const kmToPx = (km: number) => proj.kmToPx(km, view);
+
+  const u = shot < 0 ? 0 : Math.min(1, t / Math.max(0.1, seconds));
+  const moment: ReplayMoment = shot < 0 ? openingMoment(replay) : momentAt(replay, shot, u);
+
+  // The ground, as the briefing's chart draws it.
+  const [nw, se] = [proj.unproject(0, 0, view), proj.unproject(w, h, view)];
+  const [lookW, lookE, lookS, lookN] = [Math.floor(nw.lon) - 1, Math.ceil(se.lon) + 1, Math.max(-89, Math.floor(se.lat) - 1), Math.min(89, Math.ceil(nw.lat) + 1)];
+  const looking = useMemo(() => ({ west: lookW, east: lookE, south: lookS, north: lookN }), [lookW, lookE, lookS, lookN]);
+  const backdrop = useBackdrop(terrain, proj.scale, looking);
+  const coverage = useMemo(() => landCoverage(base), [base]);
+  const graticule = useMemo(() => {
+    const span = Math.max(looking.east - looking.west, looking.north - looking.south);
+    const step = span > 60 ? 10 : span > 24 ? 5 : 1;
+    const lons: number[] = [];
+    const lats: number[] = [];
+    for (let lon = Math.ceil(looking.west / step) * step; lon <= looking.east; lon += step) lons.push(lon);
+    for (let lat = Math.ceil(looking.south / step) * step; lat <= looking.north; lat += step) lats.push(lat);
+    return { lons, lats };
+  }, [looking]);
+
+  // The fighting: drawn after every render, in step with the ground under it.
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const field = useRef<Field | null>(null);
+  if (!field.current) field.current = new Field();
+  const last = useRef({ now: 0, jump });
+  const extents = useRef(new Map<string, Drawn>());
+  const [, settle] = useState(0);
+  useLayoutEffect(() => {
+    const el = canvas.current;
+    const ctx = el?.getContext('2d');
+    if (!el || !ctx) return;
+    const dpr = window.devicePixelRatio || 1;
+    const [pw, ph] = [Math.max(1, Math.round(w * dpr)), Math.max(1, Math.round(h * dpr))];
+    if (el.width !== pw || el.height !== ph) {
+      el.width = pw;
+      el.height = ph;
+    }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const now = performance.now();
+    const jumped = last.current.jump !== jump;
+    if (jumped) field.current!.clear();
+    const dt = playing && !jumped && last.current.now > 0 ? (now - last.current.now) / 1000 : 0;
+    last.current = { now, jump };
+    const css = getComputedStyle(el);
+    const ink = (name: string) => css.getPropertyValue(`--color-${name}`).trim();
+    const out = field.current!.draw(ctx, {
+      moment,
+      at,
+      kmToPx,
+      w,
+      h,
+      dt,
+      snap: jumped || !playing,
+      colors: { FRIENDLY: ink('friendly'), ENEMY: ink('enemy'), NOTIONAL: ink('notional'), NEUTRAL: ink('neutral'), paper: ink('paper'), lamp: ink('lamp'), sea: ink('sea') },
+      shores: (replay.shores ?? []).map((sh) => ({ low: sh.lowWater.map(at), high: sh.highWater.map(at) })),
+      sound: playing ? sound : null,
+      calm,
+    });
+    // The lettering reads each force's extent from the frame before; a still frame is lettered again once it is known.
+    const changed = out.drawn.size !== extents.current.size || [...out.drawn].some(([id, d]) => Math.abs((extents.current.get(id)?.rx ?? -99) - d.rx) > 3 || Math.abs((extents.current.get(id)?.ry ?? -99) - d.ry) > 3);
+    extents.current = out.drawn;
+    if (changed && !playing) settle((n) => n + 1);
+    if (shaker.current) {
+      const s = out.shake;
+      shaker.current.style.transform = s > 0.15 ? `translate(${((Math.random() - 0.5) * s).toFixed(2)}px, ${((Math.random() - 0.5) * s).toFixed(2)}px)` : '';
+    }
+  });
+  useEffect(() => {
+    if (!playing) sound?.hush();
+  }, [playing, sound]);
+
+  // ---- Lettering: forces first, then what the replay writes on the chart, then printed places ----
+  const taken: Box[] = [];
+  const labels: { f: ForceMoment; x: number; y: number; anchor: 'start' | 'middle' | 'end'; name: string; sub: string; alpha: number }[] = [];
+  const centres = new Map<string, [number, number]>();
+  for (const f of moment.forces) {
+    if (f.status === 'OFF' && f.presence <= 0) continue;
+    const c = f.pose.front ? at({ lat: (f.pose.front[0].lat + f.pose.front[1].lat) / 2, lon: (f.pose.front[0].lon + f.pose.front[1].lon) / 2 }) : at(f.pose.position);
+    centres.set(f.force.forceId, c);
+    const e = extents.current.get(f.force.forceId);
+    const [rx, ry] = [Math.min(e?.rx ?? 14, 60), Math.min(e?.ry ?? 14, 60)];
+    taken.push({ x0: c[0] - rx * 0.6, x1: c[0] + rx * 0.6, y0: c[1] - ry * 0.6, y1: c[1] + ry * 0.6 });
+  }
+  // Those the shot is about are lettered first; where bodies stand too close to tell apart, the rest go unnamed.
+  const about = new Set(moment.active.flatMap((a) => [a.event.force, a.event.target, ...(a.event.forces ?? [])]));
+  const moving = (f: ForceMoment) => (about.has(f.force.forceId) || f.pace ? 0 : 1);
+  for (const f of [...moment.forces].sort((a, b) => moving(a) - moving(b))) {
+    const c = centres.get(f.force.forceId);
+    if (!c) continue;
+    const [x, y] = c;
+    if (x < -40 || x > w + 40 || y < -40 || y > h + 40) continue;
+    const e = extents.current.get(f.force.forceId);
+    const [rx, ry] = [Math.min(e?.rx ?? 14, 90), Math.min(e?.ry ?? 14, 90)];
+    const word = STATUS_WORD[f.status];
+    // What became of a force is lettered through the act it happened in, and not carried into the next.
+    if (f.endedAt !== undefined && shot >= 0 && shots[f.endedAt]?.sceneIndex !== shots[shot]?.sceneIndex) continue;
+    const men = f.force.strength !== undefined && f.exact && !word ? `${count(f.force.strength * f.fraction)} ${f.force.counted ?? 'men'}` : '';
+    const sub = word ?? men;
+    const name = f.force.label;
+    const wide = sub.length > name.length ? sub : name;
+    const spots: { x: number; y: number; anchor: 'start' | 'middle' | 'end' }[] = [
+      { x, y: y + ry + 13, anchor: 'middle' },
+      { x, y: y - ry - (sub ? 17 : 6), anchor: 'middle' },
+      { x: x + rx + 6, y: y + 2, anchor: 'start' },
+      { x: x - rx - 6, y: y + 2, anchor: 'end' },
+      { x: x + rx * 0.7, y: y + ry + 13, anchor: 'start' },
+      { x: x - rx * 0.7, y: y - ry - (sub ? 17 : 6), anchor: 'end' },
+    ];
+    const boxOf = (s: (typeof spots)[number]): Box => {
+      const b = textBox(s.x, s.y, wide, 12, s.anchor);
+      return sub ? { ...b, y1: b.y1 + 12 } : b;
+    };
+    const spot = spots.find((s) => free(boxOf(s), taken) && inside(boxOf(s), w, h));
+    if (!spot) continue;
+    taken.push(boxOf(spot));
+    const gone = f.status === 'DISPERSED' ? 1 - f.change * 0.6 : 1;
+    labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone });
+  }
+  const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
+  for (const n of moment.notes) {
+    const [x, y] = at(n.at);
+    const spot = [{ x: x + 9, y: y + 4 }, { x: x + 9, y: y - 10 }, { x: x + 9, y: y + 18 }].find((s) => free(textBox(s.x, s.y, n.text, 12.5), taken)) ?? { x: x + 9, y: y + 4 };
+    taken.push(textBox(spot.x, spot.y, n.text, 12.5));
+    written.push({ key: n.key, ...spot, text: n.text, color: 'var(--color-lamp)' });
+  }
+  for (const f of moment.falls) {
+    const [x, y] = at(f.at);
+    const text = `${f.name}, ${FATE_WORD[f.fate]}`;
+    const spot = [{ x: x + 10, y: y - 8 }, { x: x + 10, y: y + 16 }, { x: x + 10, y: y - 22 }, { x: x + 10, y: y + 30 }].find((s) => free(textBox(s.x, s.y, text, 11.5), taken)) ?? { x: x + 10, y: y - 8 };
+    taken.push(textBox(spot.x, spot.y, text, 11.5));
+    written.push({ key: f.key, ...spot, text, color: f.allegiance ? COLOR[f.allegiance] : 'var(--color-paper)' });
+  }
+  const marks = replay.ground?.marks ?? [];
+  const markLabels: { key: number; x: number; y: number; text: string }[] = [];
+  // From far off the works are a speck: their names would only lie across the country round them.
+  const all = marks.flatMap((m) => m.points.map(at));
+  const spread = all.length ? Math.max(Math.max(...all.map((p) => p[0])) - Math.min(...all.map((p) => p[0])), Math.max(...all.map((p) => p[1])) - Math.min(...all.map((p) => p[1]))) : 0;
+  marks.forEach((m, i) => {
+    if (!m.label || spread < 70) return;
+    const pts = m.points.map(at);
+    const [x, y] = [pts.reduce((a, p) => a + p[0], 0) / pts.length, pts.reduce((a, p) => a + p[1], 0) / pts.length];
+    if (x < 0 || x > w || y < 0 || y > h) return;
+    // A work is named only when the chart is close enough to see it.
+    const reach = Math.max(...pts.map((p) => Math.hypot(p[0] - x, p[1] - y)));
+    if (m.shape !== 'POINT' && reach < 9) return;
+    const spot = [{ x, y: m.shape === 'AREA' ? y + 4 : y - 6 }, { x, y: y + 15 }, { x, y: y - 18 }].find((s) => free(textBox(s.x, s.y, m.label!, 10.5, 'middle'), taken));
+    if (!spot) return;
+    taken.push(textBox(spot.x, spot.y, m.label, 10.5, 'middle'));
+    markLabels.push({ key: i, ...spot, text: m.label });
+  });
+  // The works: every one that is built, with a name where the chart is close enough to tell them apart.
+  const works: { key: string; pts: XY[]; nets?: XY[][]; r: number; m: (typeof moment.works)[number] }[] = [];
+  const workLabels: { key: string; x: number; y: number; text: string; color: string }[] = [];
+  for (const m of moment.works) {
+    if (!m.built) continue;
+    const nets = m.work.paths?.map((line) => line.map(at) as XY[]);
+    const pts: XY[] = m.work.path ? m.work.path.map(at) : m.work.position ? [at(m.work.position)] : (nets?.flat() ?? []);
+    const r = m.work.radiusKm ? kmToPx(m.work.radiusKm) : 0;
+    if (pts.length === 0) continue;
+    // Off the chart altogether: by its box, since a long line may cross the chart with no point on it.
+    const [bx0, bx1, by0, by1] = [Math.min(...pts.map((p) => p[0])), Math.max(...pts.map((p) => p[0])), Math.min(...pts.map((p) => p[1])), Math.max(...pts.map((p) => p[1]))];
+    if (bx1 < -r - 30 || bx0 > w + r + 30 || by1 < -r - 30 || by0 > h + r + 30) continue;
+    // A net of hedges is drawn only where the chart is close enough to tell one field from the next.
+    if (nets && kmToPx(0.1) < 7) continue;
+    works.push({ key: m.work.workId, pts, nets, r, m });
+    if (!m.work.label) continue;
+    const line = pts.length > 1 && !nets && m.work.kind !== 'INUNDATION';
+    if (line ? lineLength(pts) < 70 : kmToPx(1) < 22) continue;
+    const mid = pts[Math.floor(pts.length / 2)]!;
+    const off = line ? 0 : Math.max(11, r);
+    const spot = [{ x: mid[0], y: mid[1] - off - 6 }, { x: mid[0], y: mid[1] + off + 14 }, { x: mid[0], y: mid[1] - off - 18 }, { x: mid[0], y: mid[1] + off + 26 }].find((sp) => free(textBox(sp.x, sp.y, m.work.label!, 10.5, 'middle'), taken) && inside(textBox(sp.x, sp.y, m.work.label!, 10.5, 'middle'), w, h));
+    if (!spot) continue;
+    taken.push(textBox(spot.x, spot.y, m.work.label, 10.5, 'middle'));
+    workLabels.push({ key: m.work.workId, ...spot, text: m.work.label, color: COLOR[m.work.allegiance] });
+  }
+  const workKinds = [...new Set(works.map((x) => x.m.work.kind))] as WorkKind[];
+
+  const printable = useMemo(() => [...[...base.places].sort((a, b) => a.minZoom - b.minZoom), ...(morePlaces?.places ?? [])], [base, morePlaces]);
+  const towns: { id: string; name: string; x: number; y: number; sea: boolean; kind: Parameters<typeof PlaceMark>[0]['kind'] }[] = [];
+  for (const p of printable) {
+    if (camera.zoom < p.minZoom || towns.length > 60) continue;
+    const [x, y] = at(p);
+    if (x < -40 || x > w + 40 || y < -10 || y > h + 10) continue;
+    const sea = 'sea' in p && !!p.sea;
+    if (!sea) {
+      const box = textBox(x + 5, y - 4, p.name, 11);
+      if (!free(box, taken)) continue;
+      taken.push(box);
+    }
+    towns.push({ id: `${p.name}|${p.lat},${p.lon}`, name: p.name, x, y, sea, kind: 'kind' in p ? p.kind : undefined });
+  }
+
+  const path = (points: [number, number][]) => points.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
+  const night = moment.light === 'NIGHT';
+
+  return (
+    <div ref={wrap} className="relative h-full w-full min-w-0 overflow-hidden select-none">
+      <div ref={shaker} className="absolute inset-0 will-change-transform">
+        <Ground base={base} proj={proj} view={view} w={w} h={h} zoom={camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={1} />
+
+        {/* Under the fighting: printed places, the works, and the tracks travelled */}
+        <svg width={w} height={h} className="absolute inset-0 block font-type" aria-hidden="true">
+          <g fontSize="11">
+            {towns.map((p) =>
+              p.sea ? (
+                <text key={p.id} x={p.x} y={p.y} textAnchor="middle" fill="var(--color-neutral)" fillOpacity="0.35" fontStyle="italic" fontSize="13" letterSpacing="3">
+                  {p.name}
+                </text>
+              ) : (
+                <g key={p.id} color="var(--color-paper)" fill="var(--color-paper)" opacity="0.5">
+                  <g transform={`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`}>
+                    <PlaceMark kind={p.kind} />
+                  </g>
+                  <text x={p.x + 5} y={p.y - 4} style={HALO} data-ink="town">
+                    {p.name}
+                  </text>
+                </g>
+              ),
+            )}
+          </g>
+          {/* The tidal flat of each shore, bare from the high-water line down to the low: the water is laid over it with the fighting */}
+          <g>
+            {(replay.shores ?? []).map((sh) => (
+              <ShoreMark key={sh.shoreId} low={sh.lowWater.map(at)} high={sh.highWater.map(at)} />
+            ))}
+          </g>
+          <g>
+            {marks.map((m, i) => (
+              <GroundMark key={i} mark={m} points={m.points.map(at)} />
+            ))}
+            {markLabels.map((l) => (
+              <text key={l.key} x={l.x} y={l.y} textAnchor="middle" fontSize="10.5" fill="var(--color-khaki)" fillOpacity="0.85" style={HALO} data-ink="pencil">
+                {l.text}
+              </text>
+            ))}
+          </g>
+          <g>
+            {/* Flooded ground lies under everything built on or beside it */}
+            {[...works].sort((a, b) => Number(b.m.work.kind === 'INUNDATION') - Number(a.m.work.kind === 'INUNDATION')).map(({ key, pts, nets, r, m }) => (
+              <g key={key} data-work={key}>
+                {m.change < 1 && m.was !== 'ABSENT' && <WorkMark work={{ ...m.work, state: m.was }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={1 - m.change} scale={kmToPx(0.01) / 3.2} />}
+                <WorkMark work={{ ...m.work, state: m.state }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={m.change} scale={kmToPx(0.01) / 3.2} />
+              </g>
+            ))}
+            {workLabels.map((l) => (
+              <text key={l.key} x={l.x} y={l.y} textAnchor="middle" fontSize="10.5" fill={l.color} fillOpacity="0.9" style={HALO} data-ink="pencil">
+                {l.text}
+              </text>
+            ))}
+          </g>
+          <g fill="none" strokeLinecap="round" strokeLinejoin="round">
+            {moment.trails.map((tr, i) => {
+              const pts = travelled(tr.points.map(at), tr.p);
+              if (pts.length < 2) return null;
+              // Only the part travelled is drawn, and dotted: the track between sourced places is not itself sourced.
+              return <path key={i} d={path(pts)} stroke={COLOR[tr.allegiance]} strokeOpacity={tr.pace === 'ROUT' ? 0.25 : 0.4} strokeWidth={tr.pace === 'CHARGE' ? 2.4 : 1.8} strokeDasharray="1 6" />;
+            })}
+          </g>
+        </svg>
+
+        <canvas ref={canvas} aria-hidden="true" className="pointer-events-none absolute inset-0 block" style={{ width: w, height: h }} />
+
+        {/* Over the fighting: who is who, and what the story writes on the chart */}
+        <svg width={w} height={h} role="img" aria-label={shot < 0 ? 'The field before the action.' : `The field: ${shots[shot]?.scene.title ?? ''}.`} className="absolute inset-0 block font-type">
+          {moment.active.map((a) => {
+            const e = a.event;
+            if (e.kind === 'HOLD' && e.force) {
+              const c = centres.get(e.force);
+              const d = extents.current.get(e.force);
+              if (!c) return null;
+              return <ellipse key={a.key} cx={c[0]} cy={c[1]} rx={(d?.rx ?? 16) + 6} ry={(d?.ry ?? 16) + 6} fill="none" stroke="var(--color-lamp)" strokeWidth="1.4" strokeOpacity="0.7" className="focus-pulse" />;
+            }
+            if (e.kind === 'CLASH' && e.forces) {
+              const pts = e.forces.map((id) => centres.get(id)).filter((p): p is [number, number] => !!p);
+              if (pts.length < 2) return null;
+              const [x, y] = [pts.reduce((s, p) => s + p[0], 0) / pts.length, pts.reduce((s, p) => s + p[1], 0) / pts.length];
+              return (
+                <g key={a.key} transform={`translate(${x.toFixed(1)} ${(y - 26).toFixed(1)})`} className="focus-pulse" stroke="var(--color-lamp)" strokeWidth="2" strokeLinecap="round" style={HALO}>
+                  <path d="M-7 -7L7 7M7 -7L-7 7" stroke="var(--color-sea)" strokeWidth="5" />
+                  <path d="M-7 -7L7 7M7 -7L-7 7M-8 -3L-3 -8M8 -3L3 -8" />
+                </g>
+              );
+            }
+            return null;
+          })}
+          {moment.falls.map((f) => {
+            const [x, y] = at(f.at);
+            return (
+              <g key={f.key} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} className="replay-pop" stroke={f.allegiance ? COLOR[f.allegiance] : 'var(--color-paper)'} strokeWidth="2">
+                <path d="M0 -8V7M-5 -3H5" stroke="var(--color-sea)" strokeWidth="5" />
+                <path d="M0 -8V7M-5 -3H5" />
+              </g>
+            );
+          })}
+          {written.map((n) => (
+            <text key={n.key} x={n.x} y={n.y} fontSize="12" fontStyle="italic" fill={n.color} style={HALO} className="replay-pop" data-ink="pencil">
+              {n.text}
+            </text>
+          ))}
+          {labels.map(({ f, x, y, anchor, name, sub, alpha }) => (
+            <g key={f.force.forceId} opacity={alpha} data-feature={f.force.forceId}>
+              <text x={x} y={y} textAnchor={anchor} fontSize="12" fill={COLOR[f.force.allegiance]} style={HALO} data-ink="plot">
+                {name}
+              </text>
+              {sub && (
+                <text x={x} y={y + 12} textAnchor={anchor} fontSize="10.5" fill={STATUS_WORD[f.status] ? 'var(--color-lamp)' : 'var(--color-paper)'} fillOpacity={STATUS_WORD[f.status] ? 1 : 0.75} style={HALO} className="tabular-nums" letterSpacing={STATUS_WORD[f.status] ? 1.2 : 0} data-ink="plot">
+                  {STATUS_WORD[f.status] ? sub.toUpperCase() : sub}
+                </text>
+              )}
+            </g>
+          ))}
+          <rect width={w} height={h} fill="url(#replay-lamp)" pointerEvents="none" />
+          <defs>
+            <radialGradient id="replay-lamp" cx="50%" cy="46%" r="75%">
+              <stop offset="55%" stopColor="#000" stopOpacity="0" />
+              <stop offset="100%" stopColor="#000" stopOpacity="0.5" />
+            </radialGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
+        <li className="flex items-center gap-2">
+          <Dots color="var(--color-friendly)" />
+          {briefing.factionName}
+        </li>
+        <li className="flex items-center gap-2">
+          <Dots color="var(--color-enemy)" />
+          The enemy
+        </li>
+        <li className="flex items-center gap-2">
+          <svg width="22" height="10" aria-hidden="true">
+            <path d="M3 2l5 5M8 2l-5 5M13 2l5 5M18 2l-5 5" stroke="var(--color-paper-dim)" strokeWidth="1" />
+          </svg>
+          Fallen, lost or sunk
+        </li>
+        {workKinds.length > 0 && (
+          <li className="grid grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
+            {workKinds.map((kind) => (
+              <span key={kind} className="flex items-center gap-1.5 whitespace-nowrap">
+                <WorkGlyph kind={kind} color="var(--color-paper-dim)" />
+                {WORK_WORD[kind]}
+              </span>
+            ))}
+          </li>
+        )}
+        {moment.scars.length > 0 && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true" fill="#0d0f0c" stroke="var(--color-paper-dim)" strokeWidth="0.5">
+              {[4, 10, 15, 21].map((x, i) => (
+                <ellipse key={x} cx={x} cy={i % 2 ? 3.5 : 6.5} rx="2.1" ry="1.7" />
+              ))}
+            </svg>
+            Ground torn by shellfire
+          </li>
+        )}
+        {moment.gas.some((g) => !g.smoke) && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true">
+              <ellipse cx="13" cy="5" rx="11" ry="4" fill="#b9c35a" fillOpacity="0.5" />
+            </svg>
+            Gas
+          </li>
+        )}
+        {moment.gas.some((g) => g.smoke) && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true">
+              <ellipse cx="13" cy="5" rx="11" ry="4" fill="#d6d6ce" fillOpacity="0.5" />
+            </svg>
+            Smoke
+          </li>
+        )}
+        {moment.tide !== undefined && replay.shores && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true">
+              <rect width="26" height="10" fill="#57533c" />
+              <rect width="26" height={Math.round(moment.tide * 10)} fill="var(--color-sea)" />
+              <path d={`M0 ${Math.round(moment.tide * 10)}H26`} stroke="#dcecf2" strokeWidth="1" />
+            </svg>
+            Tide: {moment.tide < 0.08 ? 'low water' : moment.tide > 0.92 ? 'high water' : `${Math.round(moment.tide * 10) * 10}% up the beach`}
+          </li>
+        )}
+        {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}.</li>}
+        {night && <li>Night: lit by fire and gun flashes.</li>}
+        <li className="pt-1 text-[0.62rem] leading-tight opacity-80">
+          Forces stand at the places the sources name. Tracks, formations and the look of the fighting are a reconstruction{replay.works ? ', as is where each shell fell' : ''}{replay.shores ? ', and the tide is drawn between the low-water and high-water lines by the heights the sources give' : ''}.{(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
+        </li>
+      </ul>
+    </div>
+  );
+}
+
+/** The first `p` (0 to 1) of a line, by length; nothing when that is too short to see. */
+function travelled(pts: [number, number][], p: number): [number, number][] {
+  const legs = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i]![0], q[1] - pts[i]![1]));
+  const total = legs.reduce((a, b) => a + b, 0);
+  if (total * p < 6) return [];
+  let left = total * p;
+  const out: [number, number][] = [pts[0]!];
+  for (let i = 0; i < legs.length; i++) {
+    if (left >= legs[i]!) {
+      out.push(pts[i + 1]!);
+      left -= legs[i]!;
+      continue;
+    }
+    const k = legs[i]! > 0 ? left / legs[i]! : 0;
+    out.push([pts[i]![0] + (pts[i + 1]![0] - pts[i]![0]) * k, pts[i]![1] + (pts[i + 1]![1] - pts[i]![1]) * k]);
+    break;
+  }
+  return out;
+}
+
+function Dots({ color }: { color: string }) {
+  return (
+    <svg width="22" height="10" aria-hidden="true" fill={color}>
+      {[3, 8, 13, 18].map((x) => (
+        <circle key={x} cx={x} cy={3} r="1.7" />
+      ))}
+      {[5.5, 10.5, 15.5].map((x) => (
+        <circle key={x} cx={x} cy={7.5} r="1.7" />
+      ))}
+    </svg>
+  );
+}
+
+/** A wall, a building, a ditch: drawn in the hand of a sketch plan, never as if surveyed. */
+function GroundMark({ mark, points }: { mark: DiagramMark; points: [number, number][] }) {
+  const color = mark.allegiance ? COLOR[mark.allegiance] : 'var(--color-khaki)';
+  const d = points.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
+  if (mark.shape === 'POINT') {
+    const [x, y] = points[0]!;
+    return <circle cx={x} cy={y} r="3" fill="none" stroke={color} strokeWidth="1.4" strokeOpacity="0.8" />;
+  }
+  if (mark.shape === 'AREA') return <path d={`${d}Z`} fill={color} fillOpacity="0.13" stroke={color} strokeOpacity="0.75" strokeWidth="1.4" strokeLinejoin="round" />;
+  if (mark.shape === 'ARROW') {
+    const [a, b] = [points.at(-2)!, points.at(-1)!];
+    const ang = (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
+    return (
+      <g>
+        <path d={d} fill="none" stroke={color} strokeOpacity="0.7" strokeWidth="1.4" strokeDasharray="5 4" />
+        <path d="M0 0L-8 -4L-8 4Z" fill={color} fillOpacity="0.8" transform={`translate(${b[0]} ${b[1]}) rotate(${ang})`} />
+      </g>
+    );
+  }
+  return <path d={d} fill="none" stroke={color} strokeOpacity="0.85" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />;
+}

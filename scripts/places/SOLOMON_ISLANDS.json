@@ -1,0 +1,201 @@
+{
+  "comment": "The Solomons and the Bismarcks, 1942: what the briefings name, and capes, peaks and islands. OpenStreetMap's gazetteer here has no island names, so the islands and the stations the 1942 sources name are added by hand.",
+  "theaterId": "SOLOMON_ISLANDS",
+  "year": 1942,
+  "policy": "ATTESTED",
+  "areas": [
+    "SOLOMON_ISLANDS"
+  ],
+  "drop": [
+    {
+      "name": "Waanyu Poing",
+      "why": "A misspelt OpenStreetMap name."
+    },
+    {
+      "name": "Musara Pointw",
+      "why": "A misspelt OpenStreetMap name."
+    },
+    {
+      "name": "Eupwei Mountain(Small Malaita Highest Mountain)",
+      "why": "An OpenStreetMap descriptive label, not a chart name."
+    },
+    {
+      "name": "HP New Ireland",
+      "why": "An OpenStreetMap label ('high point'), not a name."
+    },
+    {
+      "name": "Saidor (East)",
+      "why": "An OpenStreetMap label for a summit near Saidor, not a mountain's name."
+    },
+    {
+      "name": "Kavachi submarine volcano",
+      "why": "A submarine volcano, not a peak on a chart of land (https://en.wikipedia.org/wiki/Kavachi)."
+    },
+    {
+      "name": "Brigade Hill",
+      "why": "Named for the action of 6 to 9 September 1942 on the Kokoda Track (https://en.wikipedia.org/wiki/Battle_of_Mission_Ridge_%E2%80%93_Brigade_Hill): later than the theater's first briefing (7 August 1942)."
+    },
+    {
+      "name": "Shortlands (Faisi)",
+      "why": "A briefing's plotted label standing on the basemap's own 'Faisi (Shortlands)': printed once."
+    },
+    {
+      "name": "The Slot",
+      "why": "A briefing's plotted label; the basemap already letters The Slot as a sea name."
+    }
+  ],
+  "add": [
+    {
+      "name": "Bougainville",
+      "lat": -5.95,
+      "lon": 155.15,
+      "kind": "ISLAND",
+      "source": "Label placement on the island north-west of its centre (Wikidata Q201766 gives the centre as -6.2444, 155.3839, which would lie on Kieta's name), not a gazetteer point. Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "New Britain",
+      "lat": -5.75,
+      "lon": 150.6,
+      "kind": "ISLAND",
+      "source": "Wikidata Q59771 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html (Rabaul, Gasmata 'off the south coast of New Britain')."
+    },
+    {
+      "name": "New Ireland",
+      "lat": -3.33,
+      "lon": 152.0,
+      "kind": "ISLAND",
+      "source": "Wikidata Q215089 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html ('between New Britain and New Ireland')."
+    },
+    {
+      "name": "Choiseul",
+      "lat": -7.08,
+      "lon": 157.0,
+      "kind": "ISLAND",
+      "source": "Wikidata Q867864 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "Santa Isabel",
+      "lat": -8.0306,
+      "lon": 159.1761,
+      "kind": "ISLAND",
+      "source": "Wikidata Q713182 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "San Cristobal",
+      "lat": -10.5511,
+      "lon": 161.8281,
+      "kind": "ISLAND",
+      "source": "Wikidata Q714573 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Today's Makira; the name of 1942: Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "Rennell",
+      "lat": -11.6667,
+      "lon": 160.1667,
+      "kind": "ISLAND",
+      "source": "Wikidata Q59580 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "Buka",
+      "lat": -5.25,
+      "lon": 154.6333,
+      "kind": "ISLAND",
+      "source": "Wikidata Q860540 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html ('Buka, the northernmost island in the Solomons'), Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html (seaplane base)."
+    },
+    {
+      "name": "Vella Lavella",
+      "lat": -7.7333,
+      "lon": 156.6333,
+      "kind": "ISLAND",
+      "source": "Wikidata Q1139193 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Named in a transcript (guadalcanal_naval_1942). Zimmerman, The Guadalcanal Campaign (USMC monograph), ch. 1, https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-1.htm ('Choiseul, Vella Lavella, and the Treasury Islands')."
+    },
+    {
+      "name": "Treasury Islands",
+      "lat": -7.3875,
+      "lon": 155.5583,
+      "kind": "ISLAND",
+      "source": "Wikidata Q1187334 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Buka, Bougainville, Choiseul, Santa Isabel, and Malaita ... the Shortland, Treasury, and New Georgia groups, the Russells, Guadalcanal, Florida, San Cristobal, and Rennell')"
+    },
+    {
+      "name": "Espiritu Santo",
+      "lat": -15.4167,
+      "lon": 166.9,
+      "kind": "ISLAND",
+      "source": "Wikidata Q337524 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Named in a transcript (guadalcanal_naval_1942). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('building an airfield at Espiritu Santo in the New Hebrides')."
+    },
+    {
+      "name": "Efate",
+      "lat": -17.6667,
+      "lon": 168.4167,
+      "kind": "ISLAND",
+      "source": "Wikidata Q266594 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('holding Efate in the New Hebrides')."
+    },
+    {
+      "name": "Ndeni",
+      "lat": -10.723,
+      "lon": 165.935,
+      "kind": "ISLAND",
+      "source": "Wikidata Q1267157 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Today's Nendö; the name of 1942: Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('at Ndeni in the Santa Cruz Islands')."
+    },
+    {
+      "name": "Kieta",
+      "lat": -6.2187,
+      "lon": 155.6363,
+      "kind": "NAMED",
+      "source": "OSM node 7071672060 (place=town). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html (fighter strip begun 'at Kieta on the east coast'); Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html (seaplane base).",
+      "minZoom": 2
+    },
+    {
+      "name": "Gizo",
+      "lat": -8.1055,
+      "lon": 156.8414,
+      "kind": "NAMED",
+      "source": "OSM node 1958106184 (place=town). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html: 'seaplane bases were known to be in use at Gizo, Rekata Bay, Faisi, Kieta, Buka, and Gavutu'."
+    },
+    {
+      "name": "Rekata Bay",
+      "lat": -7.5667,
+      "lon": 158.7167,
+      "kind": "CAPE",
+      "source": "Wikidata Q7310598 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html: 'seaplane bases were known to be in use at Gizo, Rekata Bay, Faisi, Kieta, Buka, and Gavutu'."
+    },
+    {
+      "name": "Kavieng",
+      "lat": -2.5667,
+      "lon": 150.8,
+      "kind": "NAMED",
+      "source": "Wikidata Q1017358 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html: 'built an air base at Kavieng, 130 nautical miles northwest of Rabaul'."
+    },
+    {
+      "name": "Gasmata",
+      "lat": -6.2833,
+      "lon": 150.3333,
+      "kind": "NAMED",
+      "source": "Wikidata Q5526502 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html: 'They occupied Gasmata off the south coast of New Britain in February 1942'.",
+      "minZoom": 2
+    },
+    {
+      "name": "Lae",
+      "lat": -6.7302,
+      "lon": 147.0008,
+      "kind": "NAMED",
+      "source": "OSM node 103913308 (place=city). Miller, Guadalcanal: The First Offensive, ch. I, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-1.html: 'took Lae and Salamaua in March'."
+    },
+    {
+      "name": "Finschhafen",
+      "lat": -6.6041,
+      "lon": 147.8537,
+      "kind": "NAMED",
+      "source": "OSM node 558530029 (place=town). Zimmerman, The Guadalcanal Campaign (USMC monograph), ch. 1, https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-1.htm ('positions at Lae, Salamaua, and Finschafen')."
+    },
+    {
+      "name": "Milne Bay",
+      "lat": -10.4,
+      "lon": 150.55,
+      "kind": "CAPE",
+      "source": "Wikidata Q1781066 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Named in the dossier of guadalcanal_landing_1942__japanese."
+    }
+  ],
+  "omitKinds": [
+    "CAPE"
+  ]
+}

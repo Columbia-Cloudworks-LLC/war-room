@@ -1,0 +1,111 @@
+{
+  "comment": "The Carmel ridge, Year 23 of Thutmose III (c. 1457 BC): what the briefing names, and the places Pleiades attests at that date, reviewed one by one on 20 November 2026 (each page read as https://pleiades.stoa.org/places/<id>/json). This is the speculative tier: a name on the chart says the place stood there then, so only what a Pleiades page itself dates to the time is kept. Pleiades gives each name and location a list of periods, and the script's test (first to last year) cannot see a gap between them: several sites it let in have nothing between the Early Bronze Age and the Iron Age. Pleiades' 'Middle Bronze Age Southern Levant' runs 2000-1400 BC and its 'Late Bronze Age' 1400-1200 BC, so a site with Middle but no Late Bronze attestation is not shown to stand in 1457 BC (the usual end of the Middle Bronze Age is about 1550-1500 BC) and is dropped. Kept on a millennium-wide period only ('2nd millennium BC'): Acco, Tyre, Sidon, Jerusalem, Jericho, Tell es-Safi. Names: the conventional English forms the briefing itself uses for Megiddo, Taanach and Gaza, in place of Pleiades' Greek and Latin titles of a thousand years later; a mound whose ancient name is a scholar's identification is printed under its mound name. Peaks are left to the basemap: OpenStreetMap's names for them here are modern. Named by the briefing and not printed: Zefti and Yeraza (nobody has located them), Tjaru and Kadesh (far off the chart; the dossier gives no position).",
+  "theaterId": "CARMEL_RIDGE",
+  "year": -1457,
+  "policy": "ANCIENT",
+  "areas": [
+    "CARMEL_RIDGE",
+    "CARMEL_RIDGE_WIDE"
+  ],
+  "latin": true,
+  "notPlaces": [
+    "Megiddo"
+  ],
+  "rename": {
+    "Ake": {
+      "name": "Acco",
+      "source": "https://pleiades.stoa.org/places/678010 (name record 'ʿAkko, Akko, Acco', 2nd millennium BC; 'Ake' is the Greek name)"
+    },
+    "Tyrus": {
+      "name": "Tyre",
+      "source": "https://pleiades.stoa.org/places/678437 (description: 'The ancient city of Tyre'; names attested for the 2nd millennium BC)"
+    },
+    "Ierusalem": {
+      "name": "Jerusalem",
+      "source": "https://pleiades.stoa.org/places/687928 (name record 'Jerusalem', 2nd millennium BC)"
+    },
+    "Ioppe": {
+      "name": "Joppa",
+      "source": "https://pleiades.stoa.org/places/687931 (name records 'Yafo' for the Middle Bronze Age and 'Flavia Ioppa, Ioppa, Joppa'; 'Ioppe' is the Greek name)"
+    },
+    "Ashqelon": {
+      "name": "Ashkelon",
+      "source": "https://pleiades.stoa.org/places/687839 (name record 'Ašqǝlon, Ashqelon, Ashkelon', 2nd millennium BC)"
+    },
+    "Gerar": {
+      "name": "Tel Haror",
+      "source": "https://pleiades.stoa.org/places/687907 (name record 'Tel Haror'; the location is 'Imagery location of Tel Haror', Middle and Late Bronze Age. That the mound is Gerar is an identification)"
+    },
+    "Gimtu": {
+      "name": "Tell es-Safi",
+      "source": "https://pleiades.stoa.org/places/889522884 (description: 'the modern site is Tel es-Safī'; 'Gimtu' is the Amarna and Assyrian form of Gath)"
+    },
+    "Tirzah": {
+      "name": "Tell el-Far'ah (North)",
+      "source": "https://pleiades.stoa.org/places/589744740 (description and location title 'Tell el-Far'ah (North)'; Tirzah is the biblical identification)"
+    },
+    "Ḥorbat 'Uẓa": {
+      "name": "Horbat 'Uza",
+      "source": "https://pleiades.stoa.org/places/573380586 (the title without its diacritics)"
+    }
+  },
+  "drop": [
+    {
+      "name": "Tẹl Ȧviv",
+      "why": "Pleiades 799106375: a TAVO index entry located only by 'Geohack location of Tel Aviv' (modern); the name is that of the city founded in 1909 (https://pleiades.stoa.org/places/799106375)"
+    },
+    {
+      "name": "Tell el-Hesi",
+      "why": "Pleiades 720628458: habitation 'with gaps'; its location lists the Early Bronze Age, then the Late Bronze Age from 1400 BC: nothing for the Middle Bronze Age, so nothing across 1457 BC (https://pleiades.stoa.org/places/720628458)"
+    },
+    {
+      "name": "Bersabe",
+      "why": "Pleiades 678059: Khirbet Abu esh-Sheba' in Galilee, a fortified site of the Jewish revolt, located for the Roman period and after; the Bronze Age name records on the page are those of Beersheba in the Negev (https://pleiades.stoa.org/places/678059)"
+    },
+    {
+      "name": "Tel Shiqmona",
+      "why": "Pleiades 678404: habitation 'from the late Bronze Age' by its description, and its location is dated from 550 BC; the 2nd-millennium names on the page are Tell Abu Hawam's and Haifa's (https://pleiades.stoa.org/places/678404)"
+    },
+    {
+      "name": "Tel Bet Yerah",
+      "why": "Pleiades 678333: 'recurrent periods of habitation', dated only by whole millennia; nothing on the page puts a settlement there in the 15th century BC (https://pleiades.stoa.org/places/678333)"
+    },
+    {
+      "name": "Tell en-Nasbeh",
+      "why": "Pleiades 666067876: location dated to the 4th millennium, the '2nd millennium' as a whole, and the Neo-Assyrian period; no Middle or Late Bronze Age attestation (https://pleiades.stoa.org/places/666067876)"
+    },
+    {
+      "name": "Gesher",
+      "why": "Pleiades 644616861: a pre-pottery Neolithic settlement and Middle Bronze Age tombs; no Late Bronze attestation, and tombs are not a town (https://pleiades.stoa.org/places/644616861)"
+    },
+    {
+      "name": "Tell el-Hayyat",
+      "why": "Pleiades 374626658: 'inhabited during the Early and Middle Bronze Age'; no Late Bronze attestation, so not shown to stand in 1457 BC (https://pleiades.stoa.org/places/374626658)"
+    },
+    {
+      "name": "Tel Michal",
+      "why": "Pleiades 361164677: location dated to the Early Bronze Age, then the Iron Age and after; nothing across 1457 BC (https://pleiades.stoa.org/places/361164677)"
+    },
+    {
+      "name": "Tananir",
+      "why": "Pleiades 247635336: location dated to the Middle Bronze Age and before, then late antiquity; no Late Bronze attestation in the dated record, and the page's description misplaces it in Jordan (https://pleiades.stoa.org/places/247635336)"
+    },
+    {
+      "name": "Ṣuwwānet eth-Thanīya",
+      "why": "Pleiades 596637094: remains of the Late Chalcolithic, the Iron Age and the Early Roman period only (https://pleiades.stoa.org/places/596637094)"
+    },
+    {
+      "name": "Gaza",
+      "why": "Pleiades 687902: the same place as the briefing's own 'Gaza (the modern city)', a kilometre away; the briefing's point and wording stand (https://pleiades.stoa.org/places/687902)"
+    },
+    {
+      "name": "Amman",
+      "why": "Pleiades 697728: typed 'settlement, hill', which the script turns into a peak; the name is attested only by the '2nd millennium' as a whole and 'Amman' is the modern form (https://pleiades.stoa.org/places/697728)"
+    },
+    {
+      "name": "Lejjun, at the mouth",
+      "why": "A staging label of megiddo_1457bc__egyptian standing on the basemap's own Lejjun: the place is already printed once."
+    }
+  ],
+  "pleiadesPad": 1.5
+}

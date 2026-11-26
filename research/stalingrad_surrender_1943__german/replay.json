@@ -1,0 +1,369 @@
+{
+ "briefingId": "stalingrad_surrender_1943__german",
+ "places": {
+  "hq_gumrak": { "lat": 48.779517, "lon": 44.377752, "label": "Gumrak station", "from": "gazetteer.md" },
+  "pitomnik": { "lat": 48.734157, "lon": 44.2085, "label": "Pitomnik", "from": "gazetteer.md" },
+  "marinovka": { "lat": 48.692368, "lon": 43.832142, "label": "Marinovka", "from": "gazetteer.md" },
+  "karpovka": { "lat": 48.702431, "lon": 43.977371, "label": "Karpovka", "from": "gazetteer.md" },
+  "dmitrievka": { "lat": 48.772559, "lon": 43.916251, "label": "Dmitrievka", "from": "gazetteer.md" },
+  "nose": { "lat": 48.7325, "lon": 43.8742, "label": "Western strongpoints", "from": "midpoint of Dmitrievka and Marinovka (gazetteer.md), for drawing" },
+  "karpovskaya": { "lat": 48.681258, "lon": 44.055734, "label": "Karpovskaya station", "from": "gazetteer.md" },
+  "konny": { "lat": 48.853796, "lon": 44.345184, "label": "Konny siding", "from": "gazetteer.md" },
+  "north_w": { "lat": 48.9, "lon": 44.28, "label": "North face, west end", "from": "drawing point on the Konny to Kotluban road, between the two (gazetteer.md); c238 has that road cross the line, and no source gives the spot" },
+  "orlovka": { "lat": 48.846539, "lon": 44.532845, "label": "Orlovka", "from": "STALINGRAD basemap place (node 1434305675); the north face is drawn to it, no claim in this dossier traces the line" },
+  "north_mid": { "lat": 48.8733, "lon": 44.4064, "label": "North face", "from": "midpoint of north_w and Orlovka, for drawing" },
+  "south_edge": { "lat": 48.63, "lon": 44.44, "label": "Southern edge of Stalingrad", "from": "drawing point; no claim in this dossier traces the south face" },
+  "south_mid": { "lat": 48.6662, "lon": 44.2087, "label": "South face", "from": "midpoint of Karpovka and south_edge, for drawing" },
+  "south_gate": { "lat": 48.655, "lon": 44.25, "label": "Southern face", "from": "drawing point on the south face; c021 says only the southern face, about the sector of Tolbukhin's army" },
+  "south_out": { "lat": 48.6, "lon": 44.24, "label": "Soviet lines, south", "from": "drawing point 6 km south of south_gate" },
+  "df_start_n": { "lat": 48.79, "lon": 43.865, "label": "Don Front, left", "from": "drawing point 4 km west of Dmitrievka; c171 has the main blow start from the Dmitrievka area" },
+  "df_start_s": { "lat": 48.7, "lon": 43.775, "label": "Don Front, right", "from": "drawing point 4 km west of Marinovka" },
+  "df_start": { "lat": 48.745, "lon": 43.82, "label": "Don Front", "from": "midpoint of df_start_n and df_start_s" },
+  "df_close_n": { "lat": 48.777, "lon": 43.9, "label": "Don Front, left", "from": "drawing point 1 km west of Dmitrievka" },
+  "df_close_s": { "lat": 48.695, "lon": 43.818, "label": "Don Front, right", "from": "drawing point 1 km west of Marinovka" },
+  "df_close": { "lat": 48.736, "lon": 43.859, "label": "Don Front", "from": "midpoint of df_close_n and df_close_s" },
+  "rossoshka": { "lat": 48.827833, "lon": 44.142189, "label": "Rossoshka", "from": "STALINGRAD basemap place (node 356772601)" },
+  "rossoshka_mid": { "lat": 48.7545, "lon": 44.099, "label": "The Rossoshka line", "from": "midpoint of Rossoshka and Karpovskaya station, for drawing; c136 names the river line only" },
+  "south_mid2": { "lat": 48.6556, "lon": 44.2479, "label": "South face", "from": "midpoint of Karpovskaya station and south_edge, for drawing" },
+  "df_ross_n": { "lat": 48.83, "lon": 44.1, "label": "Don Front, left", "from": "drawing point 3 km west of the Rossoshka line" },
+  "df_ross_s": { "lat": 48.685, "lon": 44.015, "label": "Don Front, right", "from": "drawing point 3 km west of the Rossoshka line" },
+  "df_ross": { "lat": 48.7575, "lon": 44.0575, "label": "Don Front", "from": "midpoint of df_ross_n and df_ross_s" },
+  "rr_n": { "lat": 48.8, "lon": 44.33, "label": "Ring railway, north", "from": "drawing point west of Gumrak; c146 (Adam) says the new front ran along the ring railway and gives no trace" },
+  "rr_s": { "lat": 48.665, "lon": 44.3, "label": "Ring railway, south", "from": "drawing point, as rr_n" },
+  "rr_mid": { "lat": 48.7325, "lon": 44.315, "label": "The ring railway", "from": "midpoint of rr_n and rr_s" },
+  "south_mid3": { "lat": 48.6475, "lon": 44.37, "label": "South face", "from": "midpoint of rr_s and south_edge, for drawing" },
+  "north_mid2": { "lat": 48.8233, "lon": 44.4314, "label": "North face", "from": "midpoint of rr_n and Orlovka, for drawing" },
+  "df_pit_n": { "lat": 48.8, "lon": 44.25, "label": "Don Front, left", "from": "drawing point just east of Pitomnik" },
+  "df_pit_s": { "lat": 48.67, "lon": 44.225, "label": "Don Front, right", "from": "drawing point just east of Pitomnik" },
+  "df_pit": { "lat": 48.735, "lon": 44.2375, "label": "Don Front", "from": "midpoint of df_pit_n and df_pit_s" },
+  "df_gum_n": { "lat": 48.81, "lon": 44.42, "label": "Don Front, left", "from": "drawing point just east of Gumrak" },
+  "df_gum_s": { "lat": 48.69, "lon": 44.4, "label": "Don Front, right", "from": "drawing point just east of Gumrak" },
+  "df_gum": { "lat": 48.75, "lon": 44.41, "label": "Don Front", "from": "midpoint of df_gum_n and df_gum_s" },
+  "hartmann": { "lat": 48.745, "lon": 44.455, "label": "Hartmannstadt", "from": "drawing point between Gumrak and the city; c141 (Adam) gives a gully near the settlement of Stalingradsky, which the gazetteer does not have" },
+  "mamai": { "lat": 48.742416, "lon": 44.536936, "label": "Mamai Hill", "from": "STALINGRAD basemap place (node 3201500614, Mamayev Kurgan)" },
+  "volga_bank": { "lat": 48.752, "lon": 44.57, "label": "Volga bank", "from": "drawing point on the river bank east of Mamai Hill; no claim in this dossier places the 62nd Army before 26 January" },
+  "mamai_w": { "lat": 48.7424, "lon": 44.515, "label": "West of Mamai Hill", "from": "drawing point 1.5 km west of the hill" },
+  "mamai_w_n": { "lat": 48.75, "lon": 44.52, "label": "West of Mamai Hill", "from": "drawing point, as mamai_w" },
+  "mamai_w_s": { "lat": 48.735, "lon": 44.51, "label": "West of Mamai Hill", "from": "drawing point, as mamai_w" },
+  "tractor": { "lat": 48.802034, "lon": 44.606518, "label": "Tractor works", "from": "STALINGRAD basemap place (way 315756330)" },
+  "north_pocket": { "lat": 48.8, "lon": 44.585, "label": "Northern pocket", "from": "drawing point 1.5 km west of the tractor works (c201: the pocket around the tractor works)" },
+  "north_pocket_a": { "lat": 48.815, "lon": 44.592, "label": "Northern pocket", "from": "drawing point, as north_pocket" },
+  "north_pocket_b": { "lat": 48.785, "lon": 44.572, "label": "Northern pocket", "from": "drawing point, as north_pocket" },
+  "df_north_start": { "lat": 48.93, "lon": 44.42, "label": "Don Front, north", "from": "drawing point 6 km north of the north face; c176 says only that Don Front held the whole perimeter" },
+  "df_north_city": { "lat": 48.83, "lon": 44.575, "label": "Don Front, north", "from": "drawing point 3 km north of the northern pocket" },
+  "station": { "lat": 48.712891, "lon": 44.513265, "label": "Main railway station", "from": "npm run -s gaz -- find STALINGRAD \"Волгоград I\" (OpenStreetMap node 6429297365)" },
+  "south_pocket": { "lat": 48.717, "lon": 44.497, "label": "Southern pocket", "from": "drawing point 1 km north-west of the main station (c145: around and north-west of the main railroad station)" },
+  "south_pocket_a": { "lat": 48.727, "lon": 44.5, "label": "Southern pocket", "from": "drawing point, as south_pocket" },
+  "south_pocket_b": { "lat": 48.707, "lon": 44.494, "label": "Southern pocket", "from": "drawing point, as south_pocket" },
+  "univermag": { "lat": 48.708191, "lon": 44.515335, "label": "Univermag", "from": "the city-centre point of the STALINGRAD basemap (node 27504363); the department store itself is not in the gazetteer" },
+  "s64_start": { "lat": 48.6, "lon": 44.46, "label": "South of the city", "from": "drawing point; no claim in this dossier places the 64th Army before 31 January" },
+  "s64_city": { "lat": 48.7, "lon": 44.505, "label": "South of the station", "from": "drawing point 1 km south of the city-centre point" },
+  "frame_pocket": { "lat": 48.76, "lon": 44.2, "label": "The pocket", "from": "camera only" },
+  "frame_west": { "lat": 48.74, "lon": 43.98, "label": "The western end", "from": "camera only" },
+  "frame_city": { "lat": 48.755, "lon": 44.54, "label": "The city", "from": "camera only" }
+ },
+ "replay": {
+  "title": "Ring",
+  "otherwise": {
+   "text": "History records a different order. On the ninth of January 1943 Paulus rejected the Soviet ultimatum in writing, and Sixth Army fought on. The Army High Command had ruled capitulation out, on the ground that every extra day the army held helped the whole front and drew Russian divisions away from it.",
+   "claims": ["c259", "c088"]
+  },
+  "forces": [
+   { "forceId": "p_west", "label": "Western strongpoints", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@nose", "front": ["@dmitrievka", "@marinovka"], "featureId": "zone_nose", "claims": ["c124", "c135"] },
+   { "forceId": "p_north", "label": "North face", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@north_mid", "front": ["@north_w", "@orlovka"], "claims": ["c238", "c124"] },
+   { "forceId": "p_south", "label": "South face", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@south_mid", "front": ["@karpovka", "@south_edge"], "claims": ["c124", "c021"] },
+   { "forceId": "hq", "label": "Paulus's headquarters", "allegiance": "FRIENDLY", "kind": "PEOPLE", "position": "@hq_gumrak", "featureId": "site_hq", "claims": ["c359"] },
+   { "forceId": "envoys", "label": "Soviet envoys", "allegiance": "ENEMY", "kind": "PEOPLE", "claims": ["c021"] },
+   { "forceId": "df_west", "label": "Sixty-fifth, Twenty-first and Twenty-fourth Armies", "allegiance": "ENEMY", "kind": "INFANTRY", "position": "@df_start", "front": ["@df_start_n", "@df_start_s"], "claims": ["c172", "c171"] },
+   { "forceId": "df_north", "label": "Don Front, north", "allegiance": "ENEMY", "kind": "INFANTRY", "position": "@df_north_start", "claims": ["c176"] },
+   { "forceId": "s62", "label": "Sixty-second Army", "allegiance": "ENEMY", "kind": "INFANTRY", "position": "@volga_bank", "claims": ["c194", "c176"] },
+   { "forceId": "s64", "label": "Sixty-fourth Army", "allegiance": "ENEMY", "kind": "INFANTRY", "position": "@s64_start", "claims": ["c198", "c176"] },
+   { "forceId": "prisoners", "label": "Prisoners", "allegiance": "FRIENDLY", "kind": "PEOPLE", "strength": 91000, "claims": ["c206", "c204"] }
+  ],
+  "scenes": [
+   {
+    "title": "The answer",
+    "when": "9 January 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_pocket", "spanKm": 80 },
+    "shots": [
+     {
+      "text": "On the ninth of January Paulus rejected the ultimatum in writing. That afternoon he told his troops the offer was enemy propaganda, and to hold until the panzers reached them.",
+      "caveat": "Wieder for the written rejection, Adam for the address to the troops; both wrote from memory.",
+      "claims": ["c259", "c089"],
+      "events": [
+       { "kind": "NOTE", "at": "@hq_gumrak", "text": "9 January: ultimatum rejected" },
+       { "kind": "HOLD", "force": "p_west" },
+       { "kind": "HOLD", "force": "p_north" },
+       { "kind": "HOLD", "force": "p_south" }
+      ]
+     },
+     {
+      "text": "Schmidt had the staffs and field hospitals combed for more men, and ordered Russian envoys met with fire. The High Command's word was that capitulation was ruled out.",
+      "caveat": "Adam, from Colonel Selle, for both; Wieder remembers the order about envoys reaching his corps staff by radio.",
+      "claims": ["c043", "c257", "c088"],
+      "events": [
+       { "kind": "HOLD", "force": "hq" },
+       { "kind": "HOLD", "force": "p_south" }
+      ]
+     },
+     {
+      "text": "The envoys came once more that morning, on the southern face. They were led blindfold to a command post and told that the German command refused the ultimatum.",
+      "caveat": "Rokossovsky's account. Where on the southern face they crossed is not given; the spot is drawn.",
+      "claims": ["c021"],
+      "events": [
+       { "kind": "ENTER", "force": "envoys", "to": "@south_gate", "from": "@south_out", "start": 0, "end": 0.45 },
+       { "kind": "LEAVE", "force": "envoys", "to": "@south_out", "start": 0.6, "end": 1 }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The western end",
+    "when": "10 to 12 January 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_west", "spanKm": 45 },
+    "shots": [
+     {
+      "text": "At 08:05 on the tenth of January the Russian guns opened. Three armies went in against the western end of the pocket, the Sixty-fifth striking for Karpovskaya station.",
+      "caveat": "The minute is Rokossovsky's and Voronov's. Ziemke and Bauer name the 65th, 21st and 24th Armies; the three are drawn as one line.",
+      "claims": ["c133", "c172", "c131", "c246"],
+      "events": [
+       { "kind": "FIRE", "force": "df_west", "target": "p_west", "weapon": "ARTILLERY", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "df_west", "to": "@df_close", "front": ["@df_close_n", "@df_close_s"], "pace": "CHARGE", "start": 0.55, "end": 1 },
+       { "kind": "HOLD", "force": "p_west" },
+       { "kind": "NOTE", "at": "@dmitrievka", "text": "10 January, 08:05" }
+      ]
+     },
+     {
+      "text": "Rokossovsky had seven armies and 281,000 men round the pocket. He believed he faced eighty-five thousand Germans at most; there were closer to two hundred thousand.",
+      "caveat": "Ziemke and Bauer, the second figure from the Soviet staff study they cite. The Soviet communique of 17 January still said 70 to 80 thousand.",
+      "claims": ["c176", "c180"],
+      "events": [
+       { "kind": "CLASH", "forces": ["df_west", "p_west"] },
+       { "kind": "LOSS", "force": "p_west", "severity": "HEAVY" }
+      ],
+      "tally": [
+       { "label": "Don Front", "value": "281,000", "allegiance": "ENEMY" },
+       { "label": "Sixth Army, as the Russians reckoned", "value": "80,000 to 85,000", "allegiance": "FRIENDLY" },
+       { "label": "Sixth Army, in fact", "value": "closer to 200,000", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "That night Paulus reported that there was no longer any prospect of holding out until the middle of February. Relief would have to come much sooner.",
+      "caveat": "His report as Ziemke and Bauer give it. Mid-February was the earliest date Hube had brought back for a new relief offensive.",
+      "claims": ["c103"],
+      "frame": { "center": "@frame_pocket", "spanKm": 80 },
+      "events": [
+       { "kind": "NOTE", "at": "@hq_gumrak", "text": "10 January, night: cannot hold to mid-February" },
+       { "kind": "FIRE", "force": "df_west", "target": "p_west", "weapon": "ARTILLERY" },
+       { "kind": "HOLD", "force": "p_west" }
+      ]
+     },
+     {
+      "text": "By the evening of the twelfth the three divisions in the Marinovka salient were destroyed. The Germans had fallen back nineteen miles, to the Rossoshka.",
+      "caveat": "Rokossovsky names the 44th and 376th Infantry and 3rd Motorized Divisions; Ziemke and Bauer give the retreat. The OKW war diary has the front taken back to a Rossoshka line in the night of 14 to 15 January.",
+      "claims": ["c135", "c136"],
+      "events": [
+       { "kind": "LOSS", "force": "p_west", "severity": "RUINOUS", "start": 0, "end": 0.4 },
+       { "kind": "MOVE", "force": "p_west", "to": "@rossoshka_mid", "front": ["@rossoshka", "@karpovskaya"], "pace": "WITHDRAW", "start": 0.3, "end": 0.9 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_mid2", "front": ["@karpovskaya", "@south_edge"], "pace": "WITHDRAW", "start": 0.3, "end": 0.9 },
+       { "kind": "MOVE", "force": "df_west", "to": "@df_ross", "front": ["@df_ross_n", "@df_ross_s"], "start": 0.4, "end": 1 },
+       { "kind": "NOTE", "at": "@marinovka", "text": "12 January: the salient gone" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The airfields",
+    "when": "13 to 22 January 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_pocket", "spanKm": 80 },
+    "shots": [
+     {
+      "text": "Early on the sixteenth the army lost Pitomnik, the better of its two airfields.",
+      "caveat": "Ziemke and Bauer; Ziemke's other volume dates the loss of Pitomnik to the twelfth.",
+      "claims": ["c183", "c184"],
+      "events": [
+       { "kind": "MOVE", "force": "p_west", "to": "@rr_mid", "front": ["@rr_n", "@rr_s"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_mid3", "front": ["@rr_s", "@south_edge"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "p_north", "to": "@north_mid2", "front": ["@rr_n", "@orlovka"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "df_west", "to": "@df_pit", "front": ["@df_pit_n", "@df_pit_s"], "start": 0.1, "end": 0.8 },
+       { "kind": "NOTE", "at": "@pitomnik", "text": "16 January: Pitomnik lost" }
+      ]
+     },
+     {
+      "text": "Adam had put no trust in promises of better air supply, and he was right. January's flights averaged one hundred and twenty tons a day, against a minimum of three hundred.",
+      "caveat": "Ziemke and Bauer's average for the first three weeks of January, and their figure for the army's daily minimum.",
+      "claims": ["c098"],
+      "events": [
+       { "kind": "FIRE", "force": "df_west", "target": "p_west", "weapon": "ARTILLERY" },
+       { "kind": "HOLD", "force": "p_west" },
+       { "kind": "HOLD", "force": "p_south" }
+      ],
+      "advice": { "advisorRole": "LOGISTICS", "nodeId": "log_supply", "said": "I have no trust left in these ever-encouraging promises of better air supply.", "verdict": "BORNE_OUT" },
+      "tally": [ { "label": "Flown in each day, January", "value": "120 tons of 300 needed", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "That morning the staff left Gumrak for dugouts nearer the city. The new front on the west and south ran along the ring railway.",
+      "caveat": "Adam for both. He calls the dugouts Hartmannstadt, in a gully near the settlement of Stalingradsky; the spot and the trace of the front are drawn.",
+      "claims": ["c141", "c146"],
+      "events": [
+       { "kind": "MOVE", "force": "hq", "to": "@hartmann" },
+       { "kind": "HOLD", "force": "p_north" }
+      ]
+     },
+     {
+      "text": "Gumrak fell, and nothing more could land. On the twenty-second Paulus radioed Hitler: Rations exhausted. Over 12,000 unattended wounded in the pocket.",
+      "caveat": "Ziemke puts the loss of Gumrak in the night after 20 January, Barry on the 22nd. The message is as Ziemke and Bauer print it; it ends by asking what orders he should give to troops with no ammunition left.",
+      "claims": ["c187", "rp_a168", "c190"],
+      "events": [
+       { "kind": "MOVE", "force": "df_west", "to": "@df_gum", "front": ["@df_gum_n", "@df_gum_s"], "start": 0, "end": 0.6 },
+       { "kind": "LEAVE", "force": "p_west", "to": "@univermag", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "p_north", "to": "@north_pocket", "front": ["@north_pocket_a", "@north_pocket_b"], "pace": "WITHDRAW", "start": 0, "end": 0.7 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_pocket", "front": ["@south_pocket_a", "@south_pocket_b"], "pace": "WITHDRAW", "start": 0, "end": 0.7 },
+       { "kind": "MOVE", "force": "df_north", "to": "@df_north_city", "start": 0.2, "end": 0.9 },
+       { "kind": "NOTE", "at": "@hq_gumrak", "text": "Gumrak lost: airdrops only" }
+      ],
+      "tally": [ { "label": "Wounded unattended, 22 January", "value": "over 12,000", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "Hitler's answer came back: Surrender is out of the question.",
+      "caveat": "Ziemke and Bauer give the text. The west face is drawn falling back into the city with the others; no source follows it there.",
+      "claims": ["c037"],
+      "frame": { "center": "@frame_city", "spanKm": 30 },
+      "events": [
+       { "kind": "NOTE", "at": "@hartmann", "text": "Surrender is out of the question" },
+       { "kind": "HOLD", "force": "p_south" },
+       { "kind": "HOLD", "force": "p_north" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cut in two",
+    "when": "26 to 30 January 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_city", "spanKm": 24 },
+    "shots": [
+     {
+      "text": "On the twenty-sixth the Sixty-second Army took Mamai Hill, and tanks of the Twenty-first Army met it there from the west. The pocket was cut in two.",
+      "caveat": "Ziemke and Bauer. Where the 62nd Army stood before that day is drawn, on the river bank.",
+      "claims": ["c194"],
+      "events": [
+       { "kind": "MOVE", "force": "s62", "to": "@mamai", "pace": "CHARGE", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "df_west", "to": "@mamai_w", "front": ["@mamai_w_n", "@mamai_w_s"], "pace": "CHARGE", "start": 0, "end": 0.7 },
+       { "kind": "NOTE", "at": "@mamai", "text": "26 January: the pocket cut in two" }
+      ]
+     },
+     {
+      "text": "Paulus's headquarters and three corps dug in round the main railway station. In the north, round the tractor works, stood Strecker's Eleventh Corps with 33,000 men.",
+      "caveat": "Ziemke and Bauer: the 51st and 8th Corps and the 14th Panzer Corps in the south. The Bundesarchiv counts a middle pocket as well; it is not drawn apart.",
+      "claims": ["c145", "c201", "c200"],
+      "events": [
+       { "kind": "MOVE", "force": "hq", "to": "@univermag" },
+       { "kind": "HOLD", "force": "p_south" },
+       { "kind": "HOLD", "force": "p_north" },
+       { "kind": "MOVE", "force": "s64", "to": "@s64_city", "start": 0.2, "end": 1 }
+      ],
+      "tally": [ { "label": "Northern pocket", "value": "33,000", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "On the thirtieth of January Hitler made Paulus a field marshal.",
+      "caveat": "The German Historical Museum's account, which calls the promotion demonstrative.",
+      "claims": ["c196"],
+      "events": [
+       { "kind": "NOTE", "at": "@univermag", "text": "30 January: field marshal" },
+       { "kind": "FIRE", "force": "s64", "target": "p_south", "weapon": "ARTILLERY" },
+       { "kind": "HOLD", "force": "p_south" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The cellar",
+    "when": "31 January to 2 February 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_city", "spanKm": 24 },
+    "shots": [
+     {
+      "text": "At 06:15 on the thirty-first the army's radio operator, in the basement of the Univermag department store, sent the last messages.",
+      "caveat": "Ziemke. The store is lettered at the city-centre point; it is not in the gazetteer.",
+      "claims": ["rp_a170"],
+      "events": [
+       { "kind": "NOTE", "at": "@univermag", "text": "31 January, 06:15: the last messages" },
+       { "kind": "FIRE", "force": "s64", "target": "p_south", "weapon": "RIFLES" },
+       { "kind": "LOSS", "force": "p_south", "severity": "HEAVY" }
+      ]
+     },
+     {
+      "text": "That day Paulus surrendered with what was left in the southern pocket, and the Sixty-fourth Army reported the field marshal a prisoner.",
+      "caveat": "The German Historical Museum for the surrender; Voronov for the report from the 64th Army's military council.",
+      "claims": ["c196", "c198"],
+      "events": [
+       { "kind": "FALL", "name": "Field Marshal Paulus", "fate": "CAPTURED", "at": "@univermag", "start": 0.2, "end": 0.5 },
+       { "kind": "DESTROY", "force": "hq", "how": "CAPTURED", "start": 0.3, "end": 0.6 },
+       { "kind": "DESTROY", "force": "p_south", "how": "SURRENDERED", "start": 0.5, "end": 1 }
+      ]
+     },
+     {
+      "text": "Strecker's men fought on for forty-eight hours. His last message reached Army Group Don at 08:40 on the second of February, and the fighting stopped.",
+      "caveat": "Ziemke and Bauer for Strecker; the Bundesarchiv for the end of fighting on 2 February.",
+      "claims": ["c201", "c200"],
+      "events": [
+       { "kind": "FIRE", "force": "df_north", "target": "p_north", "weapon": "ARTILLERY", "start": 0, "end": 0.6 },
+       { "kind": "HOLD", "force": "p_north", "start": 0, "end": 0.6 },
+       { "kind": "DESTROY", "force": "p_north", "how": "SURRENDERED", "start": 0.7, "end": 1 },
+       { "kind": "NOTE", "at": "@tractor", "text": "2 February, 08:40: Strecker's last message" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The count",
+    "when": "February 1943 and after",
+    "light": "DAY",
+    "frame": { "center": "@frame_city", "spanKm": 40 },
+    "shots": [
+     {
+      "text": "The ultimatum had said the encircled troops would be destroyed, and they were. About 91,000 men went into captivity, twenty-four generals among them, and the Russians counted 147,000 German dead on the field.",
+      "caveat": "Voronov, Rokossovsky, Samsonov and the German Historical Museum all give about 91,000 prisoners; Hayward gives 108,000 in all. The 147,000 is the Soviet count as Ziemke and Bauer report it; the museum says about 150,000 dead in the pocket, Samsonov about 140,000.",
+      "claims": ["c206", "c204", "c203", "c208", "c209"],
+      "events": [
+       { "kind": "ENTER", "force": "prisoners", "to": "@south_pocket", "start": 0, "end": 0.3 },
+       { "kind": "HOLD", "force": "s64" }
+      ],
+      "advice": { "advisorRole": "OPS", "nodeId": "ops_terms", "said": "If you refuse, the Red Army and the Red Air Fleet will destroy the encircled troops", "verdict": "BORNE_OUT" },
+      "tally": [
+       { "label": "Prisoners", "value": "about 91,000", "allegiance": "FRIENDLY" },
+       { "label": "German dead, Soviet count", "value": "147,000", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "By the middle of April more than fifty-five thousand of the prisoners were dead. Perhaps six thousand ever came home.",
+      "caveat": "An NKVD summary of 15 April 1943, cited by Sidorov: 55,228 of 92,090 dead, a count that includes men taken straight to hospital. The six thousand is the German Historical Museum's and Hayward's.",
+      "claims": ["c211", "c213", "c214"],
+      "events": [
+       { "kind": "NOTE", "at": "@univermag", "text": "15 April: 55,228 of 92,090 prisoners dead" },
+       { "kind": "LOSS", "force": "prisoners", "severity": "RUINOUS" }
+      ],
+      "tally": [
+       { "label": "Prisoners dead by 15 April", "value": "55,228 of 92,090", "allegiance": "FRIENDLY" },
+       { "label": "Came home", "value": "perhaps 6,000", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "Hitler said the army had tied down several hundred thousand Russians, and Manstein wrote that it tied down large enemy forces. The American official history calls it a service performed for the wrong reasons, and puts Army Group A's freedom of decision down mainly to the Russians' token offensive against it.",
+      "caveat": "Ziemke and Bauer, and Ziemke's later volume. Samsonov, the Soviet historian, holds that once the relief had failed and Pitomnik was lost the resistance had no strategic meaning left. What the three weeks bought remains disputed.",
+      "claims": ["c225", "c116", "c234", "c228"],
+      "events": []
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Sixth Army was destroyed by 2 February 1943: about 91,000 men went into captivity, and perhaps 6,000 came home.",
+   "claims": ["c200", "c206", "c213"]
+  }
+ }
+}

@@ -1,0 +1,759 @@
+{
+ "sources": [
+  {
+   "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+   "title": "Kromayer & Veith, Antike Schlachtfelder III.1 (1912), ch. Cannae pp. 278-388 (OCR text; scan with maps at https://archive.org/details/antikeschlachtbd3abt1krom)",
+   "publisher": "Internet Archive (University of Toronto copy)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+   "title": "Kromayer & Veith, Schlachten-Atlas zur antiken Kriegsgeschichte, Roemische Abteilung Blatt 6 'Schlacht bei Cannae' (1922), text and map",
+   "publisher": "Internet Archive (scan from Heidelberg University Library, DFG-funded)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+   "title": "Wilms, Die Schlacht bei Cannae (Wilhelm-Gymnasium Hamburg, 1895)",
+   "publisher": "Internet Archive",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://archive.org/stream/selectionsfromp00stragoog/selectionsfromp00stragoog_djvu.txt",
+   "title": "Strachan-Davidson, Selections from Polybius (1888), Appendix III Additional note on the battle of Cannae",
+   "publisher": "Internet Archive (Google scan)",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+   "title": "Polybius, Histories Book 3 (Loeb, tr. W. R. Paton)",
+   "publisher": "LacusCurtius (Bill Thayer)",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cannae",
+   "title": "Encyclopaedia Britannica 11th ed., 'Cannae'",
+   "publisher": "Wikisource",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "title": "OpenStreetMap Nominatim search results (queries logged in claim locators)",
+   "publisher": "OpenStreetMap",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "title": "OpenStreetMap Overpass API name-regex queries in bbox 41.18,15.98,41.40,16.36",
+   "publisher": "OpenStreetMap",
+   "kind": "INSTITUTIONAL"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) places the Roman battle line on the right (south) bank, running from the escarpment (the 'Rideau') at Rione del Carcere to about Rione Vecchia on the Chaussee (road) to Barletta, with the Carthaginians drawn up facing them to the south; Roman front faces south, Carthaginian front faces north, the Roman right and Carthaginian left resting on the river. 'Rione del Carcere' and 'Rione Vecchia' are his map's field names (the map prints 'R. del Carcere' and 'R. Vecchia', beside 'C. Carcere' and 'Cas.e Vecchie'); neither is in OpenStreetMap.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "dem Terrain folgend die römische Schlachtreihe von dem Rideau bei Rione del Carcere bis etwa nach Rione Vecchia an der Chaussee nach Barletta und die Karthager ihnen südlich gegenüber Aufstellung nehmen lassen",
+     "locator": "Kromayer-Veith III.1, p. 295 (ch. Cannae, 1.b)"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Die Römer lehnen sich mit ihrem rechten Flügel an den Fluß und haben die Front nach Süden.",
+     "locator": "p. 285 (Kromayer's summary of the tradition)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) concludes the battle was fought on the plain below Cannae on the south bank of the Ofanto, between the river and the road to Barletta, about 6 km from the sea, with the Roman left wing somewhat nearer the sea than the right.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "So ist es also in der Ebene unterhalb Cannae auf dem Südufer des Ofanto zwischen dem Flusse und der Straße nach Barletta zur Entscheidung gekommen.",
+     "locator": "p. 307"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Die Entfernung vom Meere betrug etwa 6 Kilometer, die Römer standen ihm mit dem linken Flügel etwas näher als mit dem rechten",
+     "locator": "p. 307"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) describes the terrain of his battlefield: here the upper plain lies only about 20 m above the lower and comes so close to the river that the Rideau between them is in places simply the steep bank of the river; the armies could stand on the upper plain and come to within 200 or even 100 m of the river.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Die obere Ebene liegt hier nur noch etwa 20 Meter über der unteren und tritt so nahe an den Fluß heran",
+     "locator": "p. 295"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Die beiden Armeen konnten sich daher, ohne die obere Ebene zu verlassen, bis auf 200, ja 100 Meter an den Fluß selber heranschieben",
+     "locator": "p. 295"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Larger Roman camp. Kromayer and Veith's Schlachten-Atlas (1922, Roman section sheet 6) put the Romans' camp ('großes Lager der Römer') north of the Aufidus, i.e. on the left (north) bank, in the open plain; Hannibal's second camp lies on the same north bank, and the Romans then threw a third of their force south over the river to the smaller camp. In the Atlas map the larger camp is a rectangle on the north bank roughly 3-4 km NNE of Cannae hill, beside a stream bend labelled 'R. Nuova' and just west of the ruin 'Aufidena' and the 'Reste alter Brücken'; exact position can only be read from the map image (see map claim). No farm, height or modern road name is attached to it in the text.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "ihr Lager geschlagen hatten (s. Schlachtkarte, großes Lager der Römer)",
+     "locator": "Schlachten-Atlas, Röm. Abt. Blatt 6, text 'Hergang der Ereignisse' (Heidelberg scan p. 0017/0018)"
+    },
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "ihnen entgegen auch auf das nördliche Ufer des Flusses über (zweites Lager Hannibals)",
+     "locator": "same"
+    },
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "mit einem Teile ihrer Truppen auf das rechte Ufer des Flusses hinüber und schlugen hier das",
+     "locator": "same"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) sizes the camps from Polybius's rule that the side of a square camp for two legions is 635 m: the smaller Roman camp 635 x 845 m, the larger 845 x 1270 m, and Hannibal's camp equal to the larger Roman one. He rejects moving the larger Roman camp back as far as the Barletta-Trinitapoli road (as Wilms and Schwab do) as justified neither by the military situation nor the sources.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "nach dem bekanntlich die Seite eines quadratischen Lagers für 2 Legionen 635 Meter beträgt",
+     "locator": "p. 306 n. 3"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Hannibals Lager ist dem großen römischen gleichgesetzt.",
+     "locator": "p. 306 n. 3"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "ist weder durch die militärische Lage noch durch die Quellen gerechtfertigt",
+     "locator": "p. 306 n. 3 (on Wilms and Schwab)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) reconstructs the Roman approach: when the Romans had come to about 9 km from Hannibal's position, in the neighbourhood of present-day Trinitapoli, Aemilius Paulus became uneasy about the wide plain; after a hard but victorious fight with Hannibal's cavalry the army made about 9 km more and reached the river that evening.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "auf etwa 9 Kilometer genähert hatte und also in der Gegend des heutigen Trinitapoli angekommen war",
+     "locator": "p. 303 (the margin note 'Anmarsch der Römer' interrupts the sentence in the OCR)"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Nach hartem, aber siegreichem Kampfe mit Hannibals Reiterei und Leichten hat man am Abende des langen Sommertages glücklich etwa 9 Kilometer zurückgelegt und den Fluß erreicht.",
+     "locator": "p. 304"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.3588527,
+    "lon": 16.0874365
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer (1912) takes the Romans from Arpi via the port Salapia to the lower Aufidus bridge, where the coast road already crossed the river in antiquity and an old drove-road (Triftweg) crosses it; near this crossing, 6 Roman miles from Barletta, lay the place Aufidena, and remains of several old bridges are still visible (the Atlas map marks 'Aufidena' and 'Reste alter Brücken').",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "an die untere Aufidusbrücke, auf der schon im Altertum die Küstenstraße den Fluß überschritt und ein gewiß uralter Triftweg den Fluß kreuzt",
+     "locator": "p. 300"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Nahe der Übergangsstelle 6 Millien von Barletta lag der Ort Aufidena",
+     "locator": "p. 300 n. 2"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Reste von mehreren alten Brücken sind hier noch sichtbar.",
+     "locator": "p. 300 n. 2"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Smaller Roman camp. Kromayer (1912) places it, as Strachan-Davidson (1888, on his map) and Wilms (1895) had, on the south (right) bank on the height of Madonna del Petto or very near it: some distance from the river, with a free view over the plain. On the Atlas map the camp rectangle (635 x 845 m) sits over the 'Madn del Petto' marker, just south-east of 'C. Carcere' and beside 'Mas. Colucci' and 'Ma Mercante', with the western end of the Roman battle line ('R. del Carcere') immediately south-west of it.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "ohne Zweifel auf derHöhe von Madonna del Petto oder ganz in der Nähe davon gelegen. Denn es lag, wie vorher erörtert (S. 284) etwas vom Flusse entfernt und mußte, um seinen Zweck zu erfüllen, freien Ausblick über die Ebene haben.",
+     "locator": "p. 306 (OCR prints 'derHöhe' for 'der Höhe'; the sentence begins 'Das kleine Lager der Römer hat, wie das schon Strachan-Davidson (Nr. 36 auf seiner Karte) und Wilms (Nr. 40 S. 16) richtig gesehen haben')"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "10 Stadien vom größeren Lager entfernt, ist die Höhe 28",
+     "locator": "Wilms (1895) p. 16 (the OCR continues '(Mad\":' del Petto)'; Wilms's C. Carcere: see claim on Wilms)"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Beide Lager der Römer werden etwa gleich weit von den Positionen des Gegners",
+     "locator": "p. 306"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Polybius (3.110) says Aemilius put two-thirds of the army in the larger camp on the bank of the Aufidus and fortified the rest 'on the farther side of the river, to the east of the ford', about ten stades from his own camp and rather more from the enemy's. Kromayer argues the Greek means east of the crossing point (a south-eastern direction), since the ancients had no word for right and left bank, so the smaller camp is on the south bank.",
+   "evidence": [
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+     "quote": "he fortified a position on the farther side of the river, to the east of the ford, at a distance of about",
+     "locator": "Polybius 3.110.10 (Paton, Loeb)"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Varro tat das zweite Angebot auf dem rechten Ufer. Es wurde angenommen.",
+     "locator": "Kromayer-Veith III.1, p. 307 (the camp east of the crossing is argued on p. 305-306)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Hannibal's camps. Kromayer (1912): before the Romans came, Hannibal's camp was in the immediate neighbourhood of the captured Cannae and its magazines; on the day the Romans camped on the Aufidus he moved over the river into the great plain to meet them, so that he and the larger Roman camp were on the same (north) side; he left a sufficient garrison in Cannae, so he did not give up the south bank. Polybius (3.111.11) says he pitched camp 'by the same bank of the river with the larger camp of the enemy'. The Atlas map draws the first camp at the foot of Monte di Canne (south-west of the hill) and the second camp on the north bank near 'L'Oliva' and 'Mas. Olivolla', west of 'C. Paulustimolo'.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "jetzt geht er den Römern entgegen über den Fluß in die große Ebene hinein, in der sie lagern",
+     "locator": "p. 304"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Hier liegen ja seine Magazine und Cannae. Er hat in dem Orte eine genügende Besatzung gelassen, um ihn zu decken.",
+     "locator": "p. 304"
+    },
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+     "quote": "his entrenchments by the same bank of the river with the larger camp of the enemy",
+     "locator": "Polybius 3.111.11 (Paton, Loeb)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Fords. Polybius (3.113) says Hannibal led his army out of camp and 'crossed the stream in two places'; Kromayer (1912) says Hannibal crossed 'auf zwei Furten' and that the Romans under Varro crossed with the troops from the larger camp. Kromayer measured fords himself at Stazione de Canne: in March two places about 100 m apart where the river was easily wadable, water knee-deep, and the railway staff told him such fords occur everywhere there at about 100 m spacing; he adds that the Polybian narrative presupposes a number of fords even if the river carried more water in antiquity. He gives no named ford for either army's crossing.",
+   "evidence": [
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+     "quote": "he crossed the stream in two places and drew them up opposite the enemy",
+     "locator": "Polybius 3.113 (Paton, Loeb)"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "wo der Fluß bequem durchwatbar war. Das Wasser ging etwa bis ans Knie.",
+     "locator": "p. 305 n. 1"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Solche guadi sind nach Aussage der Bahnbeamten hier überall in Entfernungen von ca. 100 Meter voneinander zu finden.",
+     "locator": "p. 305 n. 1"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "eine Anzahl von Furten setzt ja auch die Erzählung bei Polybios voraus",
+     "locator": "p. 305 n. 1"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Polybius (3.113) on the deployment: Varro crossed with the troops from the larger camp and drew up the whole army facing south, the Roman cavalry close to the river on the right wing, the infantry beside them in the same line with maniples closer than usual and deeper than wide, the allied horse on the left wing; Hannibal put his Spanish and Celtic horse on his left close to the river facing the Roman cavalry, Africans and Spanish-Celtic infantry in the centre, and his Numidian horse on his right wing.",
+   "evidence": [
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+     "quote": "He stationed the Roman cavalry close to the river on the right wing and the foot next to them in the same line",
+     "locator": "Polybius 3.113 (Paton, Loeb)"
+    },
+    {
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+     "quote": "On his left close to the river he placed his Spanish and Celtic horse",
+     "locator": "Polybius 3.113 (Paton, Loeb)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Frontages (Kromayer 1912): the Roman infantry, 14 legions' worth (7 legions and 7 allied alae) with maniples of 6 men front and 24 deep plus velites, formed a rectangle of about 1500 m front and 100 m depth; the cavalry front must be reckoned at least as long again. Hannibal, with under 30,000 heavy infantry, held about the same front, some 16 men deep on average; his Africans on each wing were at most about 170 m long at 16 deep.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Rechteck von etwa 1500 Meter Frontbreite und 100 Meter Tiefe",
+     "locator": "p. 324"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Dazu kommt dann natürlich noch die Reiterei, deren Front man auf mindestens ebensoviel wird veranschlagen müssen.",
+     "locator": "p. 324"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Mehr als 170 Meter betrug die Länge der Afrikaner auf jedem Flügel bei einer 16 Mann tiefen Aufstellung nicht",
+     "locator": "p. 317"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Flank anchoring (Kromayer and Veith, Atlas 1922): the sources mention an anchor only for the Roman right, so the Roman left was not anchored; and in their drawing the Roman right rests not on the river itself but on the slope that descends to the river. Kromayer (1912) also notes the Carthaginian horse by the river and the narrowness of space between river and escarpment explain the slaughter of the Roman cavalry by the river.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "zwar nicht an den Fluß, aber an den Abhang angelehnt, der zum Flusse hinabführt",
+     "locator": "Schlachten-Atlas Blatt 6 text, 'Meinungsverschiedenheiten' point 3"
+    },
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "Von einer Anlehnung des linken römischen",
+     "locator": "same, point 2"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Was von ihm sich in die Flußwindungen verirrte und an die Steilränder kam, war ohne Gnade verloren",
+     "locator": "Kromayer-Veith III.1, p. 296"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Ancient course of the Aufidus. Kromayer (1912) holds that the river's individual bends 2000 years ago can naturally have differed from today's, possibly lying nearer the Rideau (as Strachan-Davidson thought probable, p. 37), but that in this region it can never have run straight east over 3-4 km, only north-east in general. He gives no reconstructed course; the map uses the modern bends.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Daß die Windungen des Flusses hier im einzelnen vor 2000 Jahren natürlich andere gewesen sein können als heute, versteht sich von selber.",
+     "locator": "p. 295 n. 1"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "Der Fluß kann damals noch näher am Rideau entlang geflossen sein, wie das Strachan-Davidson für wahrscheinlich hält S. 37.",
+     "locator": "p. 295 n. 1"
+    },
+    {
+     "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+     "quote": "sich seine Windungen im einzelnen sehr vielfach geändert haben können, so kann er doch in dieser Gegend niemals auf eine Strecke von etwa 3 — 4 Kilometern",
+     "locator": "pp. 286-287"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Strachan-Davidson (1888) quotes H. F. Tozer, who visited Cannae with Lt-Col Crowder in autumn 1887: the slopes from the upper level down to the river are, in the stretch of the right-bank site, nearer 100 than 70 feet high but hardly ever precipitous, with places where cavalry could ride up; they are near enough to the river for the Roman right to be described as resting on the Aufidus if on the upper level; and the right-bank 'Pezza di Sangue' bend is rejected as a battlefield.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/selectionsfromp00stragoog/selectionsfromp00stragoog_djvu.txt",
+     "quote": "The slopes leading down from the upper level to the river are in this part nearer 100 than 70 feet high, but they are hardly ever precipitous",
+     "locator": "Strachan-Davidson, Selections from Polybius (1888), Appendix III 'Additional note on the battle of Cannae'"
+    },
+    {
+     "url": "https://archive.org/stream/selectionsfromp00stragoog/selectionsfromp00stragoog_djvu.txt",
+     "quote": "near enough to the river for the Roman right to be described as resting on the Aufidus",
+     "locator": "same"
+    },
+    {
+     "url": "https://archive.org/stream/selectionsfromp00stragoog/selectionsfromp00stragoog_djvu.txt",
+     "quote": "the Pezza di Sangue or any corresponding bend of the river in ancient times is an impossible battle-field",
+     "locator": "same"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Wilms (1895), an independent right-bank-below-Cannae reconstruction that differs from Kromayer: the smaller Roman camp stretched from the river edge at C. Carcere eastwards to behind Höhe 28 (Madonna del Petto), about 1 km long; the Romans first spent the night on the left bank at present-day Paulustimolo, with the main body staying there while a third crossed east to the small camp; Hannibal's camp lay on the north side of Monte di Canne (Höhe 54) down to the river; Hannibal crossed 'an zwei Stellen'; and Wilms puts the Roman left 3-4 km east toward Barletta, where the Cannae-Barletta road crosses the line C. Ceccarelli-Mass. Monachella. Kromayer rejects Wilms's placement of the larger camp far back.",
+   "evidence": [
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "Zu behaupten, daß C. Carcere in seinem Namen noch an die Einsperrung der Römer im kleinen Lager erinnert, wäre wohl zu kühn.",
+     "locator": "Wilms, Die Schlacht bei Cannae (Hamburg 1895), p. 16 n. 2"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "beim heutigen Paulustimolo, umschwärmt und umlauert von der karthagischen Reiterei",
+     "locator": "p. 15"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "ging ein Dritteil über den Fluß, wandte sich dann nach Osten und schlug in einiger Entfernung ein kleineres Lager auf.",
+     "locator": "p. 15"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "sich hinabsenkte in die Ebene zwischen diesem und dem Aufidus bis an den Fluß",
+     "locator": "p. 12 (Hannibal's camp at the north side of Monte di Canne; OCR prints 'Xordseite')"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "an zwei Stellen über den Fluß setzen ließ",
+     "locator": "p. 18"
+    },
+    {
+     "url": "https://archive.org/stream/dieschlachtbeica00wilm/dieschlachtbeica00wilm_djvu.txt",
+     "quote": "der linke 3—4 km östlich in der Richtung auf Barletta, also an dem Kreuzungspunkte der Straße von Cannae nach Barletta",
+     "locator": "p. 22"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Britannica 1911 locates Cannae (Monte di Canne) on a hill on the right bank of the Ofanto, 6 miles SW of its mouth, and notes the controversy over whether the battle lay on the right or left bank.",
+   "evidence": [
+    {
+     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cannae",
+     "quote": "situated on a hill on the right bank, 6 m. S.W. from its mouth",
+     "locator": "1911 Encyclopaedia Britannica, 'Cannae'"
+    },
+    {
+     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cannae",
+     "quote": "There is a considerable controversy as to whether the battle took place on the right or the left bank of the river.",
+     "locator": "same"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Kromayer-Veith map (Schlachten-Atlas Roman section sheet 6, scale 1:50,000; same map as Karte 8 of Antike Schlachtfelder III.1) is readable free online as a scan. It shows: larger Roman camp on the north bank ('Großes Lager der Römer') beside 'R. Nuova' and 'Aufidena'; Hannibal's second camp on the north bank at 'L'Oliva'/'Mas. Olivolla'; smaller Roman camp over 'Madn del Petto' on the south bank; the Roman line from 'R. del Carcere' south-eastward to 'R. Vecchia'/'Cas.e Vecchie' with the Carthaginian line parallel to its south (heavy cavalry at the west end by the river, Libyans, Gauls and Spaniards stepped forward in the centre, Libyans and light cavalry at the east end); 'Alter Triftweg' and 'Reste alter Brücken' near the lower bridge; and 'Erstes Lager Hannibals' by Monte di Canne.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+     "quote": "Schlachtkarte",
+     "locator": "Heidelberg scan p. 0031 (archive.org leaf n30): the printed title reads 'SCHLACHT BEI CANNAE 216 v. CHR.', 'Röm. Abt. Nr. 6', footer 'http://digi.ub.uni-heidelberg.de/diglit/kromayer1922lfg1/0031'; image: https://archive.org/download/kromayerveithschlachtenatlas/page/n30_w2400.jpg"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Geocode: Cannae / Monte di Canne. OpenStreetMap has no object named 'Monte di Canne'; the hill with the ancient citadel is the 'Parco archeologico di Canne della Battaglia' (OSM way 54512985, historic=archaeological_site; Nominatim point 41.29697, 16.15148), with the locality node 'Canne della Battaglia' (place=locality, 41.29661, 16.15128) and the Antiquarium (node 4094255590, 41.29583, 16.15323). Britannica 1911 and Kromayer put Cannae on the right (south) bank hill.",
+   "evidence": [
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Parco+Archeologico+di+Canne+della+Battaglia",
+     "quote": "Parco archeologico di Canne della Battaglia, Barletta, Barletta-Andria-Trani, Puglia, 76121, Italia",
+     "locator": "coords: OSM way 54512985 via Nominatim, grassland/archaeological site, lat 41.2969694 lon 16.1514839 (Overpass centre 41.2970527, 16.1519561, historic=archaeological_site)"
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Canne+della+Battaglia",
+     "quote": "Canne della Battaglia, Barletta, Barletta-Andria-Trani, Puglia, 76121, Italia",
+     "locator": "coords: OSM node 3702603337, place=locality, lat 41.2966070 lon 16.1512848"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.2969694,
+    "lon": 16.1514839
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Geocode: 'Stazione di Canne' (where Kromayer measured the fords). OSM has the railway stop 'Canne della Battaglia' (node 687085385 railway=stop, duplicate halt node 13073916436, relation 19467546; 41.29462, 16.14621), on SP19 'Accesso a Canne della Battaglia' just west of the hill. CAUTION: Kromayer-Veith's 1:50,000 map prints 'Staz. di Canne' roughly 3 km west-south-west of the Cannae hill (south of the river bend, near 'Ma L'Appiccato'), which is not where the OSM stop is; the identification of his ford-measurement site with the OSM stop is therefore uncertain.",
+   "evidence": [
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Canne+della+Battaglia",
+     "quote": "Canne della Battaglia, Strada Provinciale 19 Accesso a Canne della Battaglia, La Boccuta, Barletta",
+     "locator": "coords: OSM node 687085385 (railway=stop) lat 41.2946231 lon 16.1462126; node 13073916436 (railway=halt) 41.2945916 16.1462167"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.2946231,
+    "lon": 16.1462126
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Geocode: Masseria Paolostimolo (OSM node 1352411949, place=farm, Trinitapoli, 41.31775, 16.15556) is the modern farm matching Kromayer's 'C. Paulustimolo', which he says lies 'etwas weiter unterhalb' (a little further downstream) than L'Appicato, on the NORTH (left) bank. Wilms (1895) has the Romans' first night at 'dem heutigen Paulustimolo'. OSM also has 'Guado Pera di Sotto' (node 963684164, 41.28017, 16.07976), a named ford on the Ofanto in the Pera di Sotto area west of Cannae (Kromayer's map marks 'Pera di Sotto'/'Pera di Sopra' there), and the hamlet 'La Boccuta' (node 3506768479, 41.28612, 16.14233), likely the map's 'Mas. Boccuto' beside Hannibal's first camp.",
+   "evidence": [
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Masseria",
+     "quote": "Masseria Paolostimolo, Trinitapoli, Barletta-Andria-Trani, Puglia, 76015, Italia",
+     "locator": "coords: OSM node 1352411949 (place=farm) lat 41.3177545 lon 16.1555599 (Nominatim, search q=Masseria, viewbox Cannae)"
+    },
+    {
+     "url": "https://overpass-api.de/api/interpreter",
+     "quote": "Guado Pera di Sotto",
+     "locator": "Overpass name regex query in bbox 41.18,15.98,41.40,16.36: node 963684164 lat 41.2801663 lon 16.0797555; node 3506768479 La Boccuta place=hamlet 41.2861228 16.1423324"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.3177545,
+    "lon": 16.1555599
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Geocode: towns used as reference points. Trinitapoli (OSM relation 41231, admin boundary, centre 41.35885, 16.08744), San Ferdinando di Puglia (relation 41202, 41.30263, 16.07046), Canosa di Puglia (relation 41121, 41.21963, 16.06747); the river is Fiume Ofanto (relation 10102, waterway=river). Kromayer places the Roman halt of the approach day 'in der Gegend des heutigen Trinitapoli' and notes Roman Salapia about 4 km west of Trinitapoli.",
+   "evidence": [
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Trinitapoli",
+     "quote": "Trinitapoli, Barletta-Andria-Trani, Puglia, 76015, Italia",
+     "locator": "coords: OSM relation 41231 (boundary=administrative) lat 41.3588527 lon 16.0874365"
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=San+Ferdinando+di+Puglia",
+     "quote": "San Ferdinando di Puglia, Barletta-Andria-Trani, Puglia, 76017, Italia",
+     "locator": "coords: OSM relation 41202 lat 41.3026320 lon 16.0704650"
+    },
+    {
+     "url": "https://nominatim.openstreetmap.org/search?format=json&countrycodes=it&q=Fiume+Ofanto",
+     "quote": "Fiume Ofanto, Basilicata, Italia",
+     "locator": "OSM relation 10102 (waterway=river); Nominatim point is an arbitrary upstream point (41.0869644, 15.6932354), not the Cannae reach"
+    }
+   ],
+   "coordinates": {
+    "lat": 41.3588527,
+    "lon": 16.0874365
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "OSM also carries a historic=battlefield node 'Battaglia di Canne' (node 600406059, 41.30485, 16.14906) north-west of the hill, i.e. a visitor/monument marker; it is a modern commemorative point, not evidence for any reconstruction. OSM lacks every field name specific to Kromayer's right-bank-below-Cannae reconstruction (see notFound), so the camps and lines can only be placed from the scanned map.",
+   "evidence": [
+    {
+     "url": "https://overpass-api.de/api/interpreter",
+     "quote": "Battaglia di Canne",
+     "locator": "Overpass: node 600406059 historic=battlefield lat 41.3048453 lon 16.1490555"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "mapScans": [
+  {
+   "what": "Schlachten-Atlas, Roemische Abteilung, Blatt 6 'Schlacht bei Cannae 216 v. Chr.' (1:50,000 main map + inset maps Zweiter/Dritter Moment, Uebersichtskarte, and four rival theories: Stuerenburg, Lehmann, Arnold/Hesselbarth, Reusch)",
+   "url_image": "https://archive.org/download/kromayerveithschlachtenatlas/page/n30_w2400.jpg",
+   "url_item": "https://archive.org/details/kromayerveithschlachtenatlas/page/n30",
+   "url_heidelberg": "https://digi.ub.uni-heidelberg.de/diglit/kromayer1922lfg1/0031",
+   "notes": "Readable in full on archive.org without borrowing. The Heidelberg page returned a bot check to my fetch (not circumvented); its URL is printed in the scan footer. It shows both Roman camps, both Hannibal camps, both lines, fords/bridges ('Reste alter Bruecken', 'Alter Triftweg'), farm names, contours at 10 m. Rights status of the scan not verified; check before embedding in public/exhibits."
+  },
+  {
+   "what": "Karte 8 'Schlacht bei Cannae' in Kromayer-Veith, Antike Schlachtfelder III.1 (1912), folded plate at the back of the volume (same map as Blatt 6 in the 1922 Atlas)",
+   "url_image": "https://archive.org/download/antikeschlachtbd3abt1krom/page/n541_w2400.jpg",
+   "url_item": "https://archive.org/details/antikeschlachtbd3abt1krom/page/n541",
+   "notes": "Free, not borrow-only (University of Toronto scan); I viewed the thumbnail only (leaf n541)."
+  }
+ ],
+ "derivedFromMap": {
+  "method": "Read off the free scan of Kromayer-Veith Schlachten-Atlas Blatt 6 (archive.org leaf n30, 4166x3450 px version; map is 1:50,000, scale bar 163 px per km, taken as north-up). Pixel positions were estimated by eye, converted at 6.0 m/px, and anchored on the centre of the Cannae citadel = OSM 41.2970, 16.1515. Cross-checks: map vs OSM for Masseria Paolostimolo differs by about 0.3 km, San Ferdinando to Cannae east-west distance by 3.5 percent. TREAT AS +/-0.5 km: it is for sanity-checking and as a starting guess, not as evidence; for plotting, georeference the scan itself (npm run georeference) with control points such as Cannae citadel, Masseria Paolostimolo, La Boccuta, Guado Pera di Sotto.",
+  "image_px_big": "https://archive.org/download/kromayerveithschlachtenatlas/page/n30_w2400.jpg",
+  "features": {
+   "Cannae citadel (Monte di Canne)": {
+    "px": [
+     2090,
+     1280
+    ],
+    "lat": 41.297,
+    "lon": 16.1515,
+    "note": "anchor"
+   },
+   "C. Paulustimolo (map)": {
+    "px": [
+     2100,
+     943
+    ],
+    "lat": 41.3152,
+    "lon": 16.1522,
+    "note": "OSM Masseria Paolostimolo is at 41.3178, 16.1556"
+   },
+   "Grosses Lager der Roemer (centre of 845x1270 m rectangle, NORTH bank)": {
+    "px": [
+     2205,
+     665
+    ],
+    "lat": 41.3302,
+    "lon": 16.1598
+   },
+   "Zweites Lager Hannibals (centre, NORTH bank, at L'Oliva/Mas. Olivolla)": {
+    "px": [
+     1815,
+     1005
+    ],
+    "lat": 41.3118,
+    "lon": 16.1318
+   },
+   "Kleines Lager der Roemer (centre, SOUTH bank)": {
+    "px": [
+     2580,
+     975
+    ],
+    "lat": 41.3135,
+    "lon": 16.1867
+   },
+   "Mad.na del Petto (map marker)": {
+    "px": [
+     2585,
+     955
+    ],
+    "lat": 41.3145,
+    "lon": 16.187
+   },
+   "C. Carcere (map marker)": {
+    "px": [
+     2473,
+     945
+    ],
+    "lat": 41.3151,
+    "lon": 16.179
+   },
+   "Roman line west end at R. del Carcere (river-side end)": {
+    "px": [
+     2385,
+     1038
+    ],
+    "lat": 41.3101,
+    "lon": 16.1727
+   },
+   "Roman line east end at R. Vecchia / Cas.e Vecchie": {
+    "px": [
+     3058,
+     1295
+    ],
+    "lat": 41.2962,
+    "lon": 16.2209
+   },
+   "Carthaginian line west end (heavy cavalry, by the river)": {
+    "px": [
+     2350,
+     1120
+    ],
+    "lat": 41.3056,
+    "lon": 16.1702
+   },
+   "Carthaginian line east end (light/Numidian cavalry)": {
+    "px": [
+     3020,
+     1375
+    ],
+    "lat": 41.2919,
+    "lon": 16.2182
+   },
+   "Reste alter Bruecken / lower crossing": {
+    "px": [
+     2775,
+     657
+    ],
+    "lat": 41.3306,
+    "lon": 16.2006
+   },
+   "Aufidena (ruin)": {
+    "px": [
+     2445,
+     535
+    ],
+    "lat": 41.3372,
+    "lon": 16.177
+   },
+   "Mas. Colucci": {
+    "px": [
+     2520,
+     843
+    ],
+    "lat": 41.3206,
+    "lon": 16.1823
+   },
+   "Ma Mercante": {
+    "px": [
+     2640,
+     870
+    ],
+    "lat": 41.3191,
+    "lon": 16.191
+   },
+   "C. Ceccarelli": {
+    "px": [
+     2858,
+     988
+    ],
+    "lat": 41.3128,
+    "lon": 16.2066
+   },
+   "Mass. Nicola": {
+    "px": [
+     2725,
+     775
+    ],
+    "lat": 41.3242,
+    "lon": 16.1971
+   },
+   "C. Bruciata": {
+    "px": [
+     2825,
+     675
+    ],
+    "lat": 41.3296,
+    "lon": 16.2042
+   },
+   "Mas. S. Lazzaro": {
+    "px": [
+     2975,
+     658
+    ],
+    "lat": 41.3306,
+    "lon": 16.215
+   }
+  },
+  "derived_distances": "Roman line drawn on the map spans about 4.3-4.4 km west end to east end (infantry about 1.5 km plus cavalry wings); large and small camp centres about 2.9 km apart (edge to edge about 1.8 km, matching Polybius's ten stades); Roman line to the river's nearest bend at the west end only a few hundred metres."
+ },
+ "cautions": [
+  "Kromayer's main text on p. 284 says the smaller camp is a little over 10 stades (about 2 km) from Hannibal's camp and 'etwas weniger weit' from the large camp; Polybius 3.110.10 (and Kromayer's own footnote quoting it) says about ten stades from the Romans' own larger camp and rather more from the enemy's. Use Polybius's wording.",
+  "Kromayer calls the Roman side's first camp (large) 'north bank/left bank' only implicitly: Polybius says Varro crossed the river 'with those from the larger camp' to form up, and Kromayer, the Atlas text and the map all put the larger camp and Hannibal's second camp on the north bank, and the battlefield and small camp on the south bank.",
+  "Kromayer's polybian 'east of the ford' is read by him as south-east of the crossing point (Polybius thinking of the river as running south-north rather than south-west to north-east).",
+  "Wilms (1895) and Schwab (1898) are cited by Kromayer as right-bank-below-Cannae scholars but place the larger camp further back (toward the Barletta-Trinitapoli road); Kromayer rejects that. Schwab, Das Schlachtfeld von Canna (Munich 1898), was not found free online.",
+  "Rione del Carcere / Rione Vecchia are field names on the IGM sheet as printed by Kromayer ('R. del Carcere', 'R. Vecchia'); the same hill edge is 'C. Carcere' in Wilms. Neither Nominatim nor Overpass has them."
+ ],
+ "notFound": [
+  "OSM (Nominatim and Overpass name search, bbox 41.18,15.98 to 41.40,16.36) has no object named: Madonna del Petto (chapel/height), Rione/Contrada/Case Carcere, Rione/Cas.e Vecchie, Masseria L'Appicato (map 'Ma L'Appiccato'), Pezza del Sangue, Paulustimolo (only the modern spelling Masseria Paolostimolo exists), C. Trentaguai, Mas. Colucci (local; others of that name are elsewhere), Ma Mercante, C. Ceccarelli, Mass. Nicola, C. Bruciata, Mas. S. Lazzaro, Mas. Olivolla, L'Oliva, La Felice, Caraldo, Ciminaredda, Aufidena, Posta di Salpi.",
+  "Monte di Canne as a named OSM feature (only the archaeological park/locality exist).",
+  "The Barletta road ('Chaussee nach Barletta') as an OSM way: not identified; the modern SS16/SS16bis and SP19 exist but I did not match them to Kromayer's road.",
+  "A written exact location of the larger Roman camp in Kromayer's text: it appears only on the map (north bank, NNE of Cannae, by R. Nuova and Aufidena); no farm or height is named for it.",
+  "Which named ford each army used on the battle morning: neither Kromayer nor Polybius names one; Kromayer only measured fords at 'Stazione de Canne'.",
+  "Strachan-Davidson's own main paper (Prolegomena IV, p. 38 ff., with map) and Tozer's page in English: the archive.org OCR copies I could read contain only the appendix note quoting Tozer; the Prolegomena English text was not recoverable from the OCR.",
+  "Heidelberg University Library page for Blatt 6 (bot check); Pleiades pages (refuse automated fetches per brief); Schwab 1898; Lehmann in Klio XV (1917); Delbrueck's Kriegskunst.",
+  "A reconstructed ancient course of the Aufidus: Kromayer gives none (only that bends differed, possibly nearer the Rideau per Strachan-Davidson); no free text found that draws one."
+ ]
+}

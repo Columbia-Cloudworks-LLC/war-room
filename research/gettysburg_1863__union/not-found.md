@@ -1,0 +1,48 @@
+# Not found online by the scouts
+
+- (1-setting-staff) Exact wording of Meade's evening conversation with Sharpe; no free primary text found that places Sharpe at the council (Gibbon's attendee list omits him; only American Heritage and the Army article, both secondary, put him there). Fishel's The Secret War for the Union is not free.
+- (1-setting-staff) Army.mil (Sharpe, Butterfield MoH) quotes were returned through a fetch summarizer, not raw text; American Heritage count of 1,360 prisoners and the army.mil 'four of 37 brigades' wording are not cross-checked against Sharpe's or Babcock's own papers.
+- (1-setting-staff) Sharpe's Gettysburg report to Meade in primary form (Babcock's 3 July BMI report); CIA/Studies in Intelligence article on this episode not located.
+- (1-setting-staff) Ingalls or Hunt reports about trains at Westminster, rations or forage on the NIGHT of 2 July; only 1 July (Ingalls/Meigs) and the 2 July morning ammunition conversation (Hunt) found. Hunt's OR report p. 233ff not opened.
+- (1-setting-staff) Butterfield's full Joint Committee testimony pages (vol. 1 pp. 9754 OCR line; this scout quoted it through the committee's report text only) and Butterfield's own B&L-era account of the minutes' four-question wording.
+- (1-setting-staff) Birthplace and birth year for Butterfield beyond army.mil MoH line, and Sharpe (American Heritage only); no Cullum entry (neither was West Point). Hunt's birth town: Cullum header says Michigan; town not captured.
+- (1-setting-staff) Coordinates of the Leister house (Meade HQ, Taneytown Road): no gazetteer id fetched, so coordinates left null.
+- (1-setting-staff) Gibbon's B&L article is OCR text: minor OCR errors ('Liester' is the source's spelling). Meade's 2 July 'Pipe Creek' circular and Butterfield's retreat-order text itself not found online.
+- (2-picture) Rations on hand on the night of 2 July ('one day's rations'): no free source found that states it; the council minutes and Meade's dispatches do not mention rations.
+- (2-picture) Artillery ammunition state believed at headquarters on the night of 2 July: not found online.
+- (2-picture) Which corps each of the seven figures in the council minutes' 58,000 total refers to, and who supplied them: not stated on the OR page.
+- (2-picture) Sixth Corps strength on arrival: not found directly (Meade's report gives march of 32 miles only).
+- (2-picture) When and how headquarters learned of Johnson's occupation of the Twelfth Corps works on the night of 2 July (Meade's report and testimony describe it only after the fact; Geary/Slocum reports in OR 27/1 not fetched).
+- (2-picture) Which Confederate troops headquarters thought fresh (e.g. Pickett's division, Stuart) and any Union estimate of Confederate losses on 1-2 July beyond the 8 a.m. 3 July prisoner report: not found.
+- (2-picture) Meade's belief about Lee's line of retreat and the 3 July council-night intelligence: not found beyond the 8 a.m. 3 July dispatch.
+- (2-picture) Authoritative free source for real Confederate strength (e.g. Busey and Martin) beyond American Battlefield Trust's labelled figure: not found. civilwarhome.com now redirects to an unrelated site and was not used. Jacobs's own instrument table for 2 July was not located in the archive.org text; temperatures come from Emerging Civil War.
+- (2-picture) Coordinates for the Leister house: not looked up in a gazetteer.
+- (3-positions) Meade's report / corps reports in the Official Records vol. 27: civilwarhome.com page now serves spam, Cornell/ehistory not retrieved; Union night-of-2-July line therefore rests on Hunt (B&L) rather than OR.
+- (3-positions) Exact night-of-2-July positions of Pickett's bivouac and where he formed on 3 July (Spangler's Woods): only 'joined the corps on the night of the 2d' and the artillery-line endpoint near Spangler wood found; no source stating his bivouac place.
+- (3-positions) Lee's HQ (Mary Thompson house) modern coordinate: Nominatim has no entry (queries for Thompson house / Lee's Headquarters returned nothing); coordinates left null on the Thompson claim.
+- (3-positions) Leister house: council time is only 'late in the night'; NPS Leister page's own location not mapped by NPS; OSM way 710678007 used.
+- (3-positions) Copse of Trees/the Angle: no OSM feature by that name; High Water Mark monument (way 710677005) used as proxy.
+- (3-positions) Big Round Top, Little Round Top, Peach Orchard, Devil's Den: place coordinates from Nominatim but no source text found for Big Round Top occupation on night of 2 July.
+- (3-positions) What Meade believed about Lee's fresh troops that night: only Gibbon's 'in your front' remark found online.
+- (3-positions) Where the Confederates thought the Federal left ended on the night of 2 July: not found beyond Alexander's morning-of-2-July statement (flank 'seemed to extend along the Emmitsburg road'), which was not included because the source line-break hyphenation could not be quoted verbatim safely.
+- (3-positions) Wadsworth's division at Culp's Hill on night of 2 July: only 'on Wadsworth's right' (morning of 2 July); Cemetery Hill Eleventh/First corps garrison lines not directly quoted.
+- (3-positions) Kilpatrick/Gregg: night-of-2-July positions only partially stated (evening brush with Stuart; right flank).
+- (3-positions) NPS Historical Handbook No. 9 and nps.gov/parkhistory pages returned an error page when fetched; not used. Stonesentinels, ABT not opened.
+- (4-outcome) Sharpe's Bureau of Military Information intelligence that Pickett was Lee's only fresh division: no free online source found stating this; only Longstreet's report (Pickett's alone fresh in the assault column) and Hunt (Confederate-side view) were found, so whether Sharpe's intelligence was correct is not sourced.
+- (4-outcome) Meade's own words explaining why he did not counter-attack on 3 July: not found in an opened free source; only Hunt's reasoning (a participant account) is given. Meade's testimony/letters to Halleck were not located.
+- (4-outcome) Confederate ammunition reserve train being moved: Alexander, Longstreet and Lee state ammunition was low, but a source on the Confederate reserve train moving was not found; the only 'reserve and train moved' passage found is Hunt's about the Union Artillery Reserve.
+- (4-outcome) Strength of each army from a primary return (OR 'present for duty' for 30 June): not found; only American Battlefield Trust 'forces engaged' figures (93,921 Union, 71,699 Confederate) and the NPS casualty totals. Lee's report gives no Confederate casualty count.
+- (4-outcome) Pickett's division's casualties from an OR return and its starting strength: only American Battlefield Trust (2,655) and Rice's 'nearly six-sevenths' were found.
+- (4-outcome) Dates of the Potomac crossing as 13-14 July from Lee's own report: Lee's report as opened does not date the crossing; Meade's report supports the night of 13 July / morning of 14 July.
+- (4-outcome) The 8th Ohio's flank attack described by a strong source: only Bicknell's passing mention was found. Stannard's flank attack is supported by Hunt and Meade but not described in detail by a source opened.
+- (4-outcome) Cavalry details (Farnsworth's charge, Stuart at East Cavalry Field) beyond one-sentence summaries; NPS East Cavalry page text was only partly retrievable.
+- (4-outcome) Caveats: Meade's report was read from a wiki-hosted transcription (encyc.org), not from OR scans; OR vol. 27 scans on archive.org searched were wrong volumes. Battles and Leaders quotes come from OCR text with line-break hyphens removed and some OCR typos preserved. Gutenberg ebook 20928 was verified via a Gutenberg mirror (pglaf) because gutenberg.org returned 503. Direct NPS Handbook 9 and ehistory.osu.edu pages could not be fetched.
+- (5-counterfactuals) Lee's own post-war remarks (Allan, Gordon, Walter Taylor interviews) on a turning movement or on withdrawing without attacking: not found in a free online text I could open; only Lee's report as quoted by Alexander and Longstreet.
+- (5-counterfactuals) Lee's report passage on supplies and foraging and the difficulty of withdrawing through the mountains: not located in a page I opened, so no claim made.
+- (5-counterfactuals) Jubal Early / Southern Historical Society Papers critics of Longstreet's flank proposal: not opened; the only source of their charges here is Longstreet's rebuttal in From Manassas to Appomattox, so no direct Early quote.
+- (5-counterfactuals) Alexander's direct judgment on Longstreet's turning movement: Memoirs describe the scouting but I found no explicit feasibility verdict.
+- (5-counterfactuals) Gibbon's and Doubleday's/Sickles's counterfactuals about a retreat on 2 July: Sickles appears only via the Joint Committee summary and Howe's testimony; Gibbon not opened.
+- (5-counterfactuals) Longstreet's or Alexander's statement that a Union counter-attack would have been welcomed: not found as such; Alexander says a counter-stroke could have cut the army in two, which is the closest.
+- (5-counterfactuals) Lincoln's reaction to Meade's failure to attack (telegrams/letters) and Army War College / Encyclopedia Virginia assessments: not opened (web search surfaced no usable page).
+- (5-counterfactuals) Hunt's full 'Third Day' discussion beyond the B&L vol. 3 text; the Hathi/Illinois text page was unreachable.
+- (5-counterfactuals) Meade's own testimony in the Joint Committee volume itself: used the Committee's quotation and the Life and Letters quotation; did not locate the transcript pages.

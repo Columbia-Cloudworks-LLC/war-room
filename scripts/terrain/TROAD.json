@@ -1,0 +1,90 @@
+{
+  "comment": "The Troad: the mouth of the Hellespont, the plain below Hisarlik, Tenedos and Mount Ida, for the Trojan War of legend. ANACHRONISM: relief (AWS Terrain Tiles) is taken as unchanged, and it is the MODERN ground: in the Bronze Age the plain north of Hisarlik was a bay of the Hellespont, since filled by the two rivers, so today's coast, the flat plain north of the mound and the lower courses of both rivers are later than the story. The coast is not redrawn; a briefing must say so. NO roads or railways are drawn: none is sourced for the Bronze Age. Streams are the MODERN OpenStreetMap channels under ancient names: Karamenderes = Scamander and Dümrek Çayı = Simois are the conventional identifications (Strabo 13.1.31-34 puts the Scamander and Simois in the plain before Ilium; the Troia project of Tübingen and Cincinnati uses the same equation; a research scout is sourcing both, so correct the names here if the dossier decides otherwise). OpenStreetMap names the Dümrek stream 'Dombrik Sou' and several channels of the plain in 19th-century survey spellings ('Kirke-joss', 'Kalifat Osmak', 'Kimair Sou'); those minor channels are left out until a source gives them a name the briefings use. Reservoirs (Bayramiç on the upper Karamenderes), canals, drains, woods and town footprints are left out. autoStreams needs a local extract (osm:extract with Geofabrik's turkey-latest.osm.pbf in tmp/, then make:terrain --osm scripts/terrain/.cache/TROAD-extract.json); built through Overpass on 20 November 2026 it carries only the named streams below.",
+  "theaterId": "TROAD",
+  "bounds": {
+    "west": 25.8,
+    "east": 27.03,
+    "south": 39.57,
+    "north": 40.17
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.6,
+    "contours": {
+      "tileZoom": 9,
+      "interval": 100,
+      "indexEvery": 200,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 130,
+      "minLength": 5000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 12
+  },
+  "lineTolerance": 40,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 100,
+    "indexEvery": 200,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 60,
+    "minLength": 3000
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Hisarlik and the plain of the Scamander, 15 km round the mound, with Sigeum, Rhoeteum, Beşik Bay and Elaeus",
+      "bounds": {
+        "west": 26.06,
+        "east": 26.42,
+        "south": 39.82,
+        "north": 40.1
+      },
+      "lineTolerance": 8,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 10,
+        "indexEvery": 200,
+        "minZoom": 4,
+        "indexMinZoom": 3,
+        "smooth": 1.4,
+        "tolerance": 10,
+        "minLength": 600
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Scamander",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Karamenderes Nehri"
+        },
+        {
+          "name": "Karamenderes Çayı"
+        }
+      ],
+      "note": "The modern channel of the Karamenderes (OSM waterway=river 'Karamenderes Nehri', and 'Karamenderes Çayı' for the last reach to the Hellespont; that reach carries alt_name 'Scamender'). Conventional identification with Homer's Scamander (Strabo 13.1; the Troia project). The lower course across the plain has shifted since antiquity and the plain itself is later than the Bronze Age."
+    },
+    {
+      "name": "Simois",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Dombrik Sou"
+        }
+      ],
+      "note": "The modern channel of the Dümrek Çayı past the village of Dümrek (OSM waterway=stream 'Dombrik Sou', ways 518858230, 518858234, 1282175977, 1282175978: the name is a 19th-century survey spelling of Dümrek Su). Conventional identification with Homer's Simois (Strabo 13.1; the Troia project)."
+    }
+  ]
+}

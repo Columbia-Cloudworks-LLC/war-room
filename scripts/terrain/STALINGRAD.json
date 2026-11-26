@@ -1,0 +1,1475 @@
+{
+  "comment": "Battle of Stalingrad, August 1942 to January 1943: the Don at Vertyachy and Kalach to the Volga at Rynok, the city strip, and the pocket. ANACHRONISM: every line is the MODERN OpenStreetMap course of a river, stream or railway that existed in 1942, chosen by name or by way id, printed with its 1942 name in English. Left out on purpose: the Volga-Don canal (1952) and its reservoirs (Karpovka, Bereslavka, Varvarovka), the Tsimlyansk reservoir (filled 1952), the Volgograd reservoir and the Volga dam (1958-61), every railway built after 1942, all roads (none named by a period source here), woods and town footprints. The Volga above the dam and the Don below Kalach are now reservoirs: both are drawn by the OSM river centre line through the water, not by the 1942 banks, and the DEM is flat water at the modern level there, so the drowned valleys have no contours. Relief (AWS Terrain Tiles, SRTM) is otherwise taken as unchanged; the Volga dam embankment and the Mamayev Kurgan memorial are modern earthworks in it. Each 'note' records what is modern.",
+  "theaterId": "STALINGRAD",
+  "bounds": {
+    "west": 43.4,
+    "east": 45.0,
+    "south": 48.45,
+    "north": 49.13
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 2,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 50,
+      "indexEvery": 100,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 20,
+    "latin": true
+  },
+  "lineTolerance": 40,
+  "contours": {
+    "tileZoom": 11,
+    "interval": 20,
+    "indexEvery": 100,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1,
+    "tolerance": 60,
+    "minLength": 3000
+  },
+  "details": [
+    {
+      "name": "Stalingrad city strip, Rynok to the Tsaritsa (Mamayev Kurgan, Height 102)",
+      "bounds": {
+        "west": 44.45,
+        "east": 44.72,
+        "south": 48.69,
+        "north": 48.87
+      },
+      "lineTolerance": 6,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 10,
+        "indexEvery": 100,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.2,
+        "tolerance": 8,
+        "minLength": 1200
+      }
+    }
+  ],
+  "rails": [
+    {
+      "name": "Stalingrad-Povorino railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 23448254
+        },
+        {
+          "way": 35842974
+        },
+        {
+          "way": 35843118
+        },
+        {
+          "way": 35843126
+        },
+        {
+          "way": 35843815
+        },
+        {
+          "way": 35843901
+        },
+        {
+          "way": 35849891
+        },
+        {
+          "way": 35855321
+        },
+        {
+          "way": 42941554
+        },
+        {
+          "way": 42941555
+        },
+        {
+          "way": 118782086
+        },
+        {
+          "way": 152097102
+        },
+        {
+          "way": 152097105
+        },
+        {
+          "way": 152097112
+        },
+        {
+          "way": 157371749
+        },
+        {
+          "way": 157371754
+        },
+        {
+          "way": 168424757
+        },
+        {
+          "way": 168575838
+        },
+        {
+          "way": 168577942
+        },
+        {
+          "way": 168587374
+        },
+        {
+          "way": 168587379
+        },
+        {
+          "way": 168674561
+        },
+        {
+          "way": 176376351
+        },
+        {
+          "way": 176376365
+        },
+        {
+          "way": 177870822
+        },
+        {
+          "way": 177877266
+        },
+        {
+          "way": 225554541
+        },
+        {
+          "way": 225555817
+        },
+        {
+          "way": 232063041
+        },
+        {
+          "way": 232063042
+        },
+        {
+          "way": 232063043
+        },
+        {
+          "way": 246990400
+        },
+        {
+          "way": 307251039
+        },
+        {
+          "way": 310814108
+        },
+        {
+          "way": 310814113
+        },
+        {
+          "way": 399082758
+        },
+        {
+          "way": 399086627
+        },
+        {
+          "way": 399086628
+        },
+        {
+          "way": 453889183
+        },
+        {
+          "way": 682516894
+        },
+        {
+          "way": 686497255
+        },
+        {
+          "way": 686498459
+        },
+        {
+          "way": 686499618
+        },
+        {
+          "way": 718297461
+        },
+        {
+          "way": 867679040
+        },
+        {
+          "way": 867679043
+        },
+        {
+          "way": 900362525
+        },
+        {
+          "way": 1010769151
+        },
+        {
+          "way": 1010769152
+        },
+        {
+          "way": 1010769154
+        },
+        {
+          "way": 1010769156
+        },
+        {
+          "way": 1138380961
+        },
+        {
+          "way": 1138385329
+        },
+        {
+          "way": 1277982466
+        },
+        {
+          "way": 1278125150
+        },
+        {
+          "way": 1278125152
+        },
+        {
+          "way": 1278508734
+        },
+        {
+          "way": 1278508736
+        },
+        {
+          "way": 1340642535
+        },
+        {
+          "way": 1340642541
+        },
+        {
+          "way": 1419130140
+        },
+        {
+          "way": 867653555
+        },
+        {
+          "way": 867653554
+        },
+        {
+          "way": 246990399
+        },
+        {
+          "way": 297015128
+        },
+        {
+          "way": 297015126
+        },
+        {
+          "way": 297018021
+        },
+        {
+          "way": 297015127
+        },
+        {
+          "way": 297015130
+        },
+        {
+          "way": 1278468022
+        },
+        {
+          "way": 1529943281
+        },
+        {
+          "way": 297015137
+        },
+        {
+          "way": 28175148
+        },
+        {
+          "way": 1010769157
+        },
+        {
+          "way": 1010769158
+        },
+        {
+          "way": 235925487
+        },
+        {
+          "way": 1278468025
+        },
+        {
+          "way": 1278468024
+        },
+        {
+          "way": 1278132720
+        },
+        {
+          "way": 1278332087
+        },
+        {
+          "way": 1278332098
+        },
+        {
+          "way": 1278332088
+        },
+        {
+          "way": 1278332089
+        },
+        {
+          "way": 1278332103
+        }
+      ],
+      "route": [
+        [
+          44.5133,
+          48.7129
+        ],
+        [
+          44.4762,
+          48.7864
+        ],
+        [
+          44.3778,
+          48.7795
+        ],
+        [
+          44.2208,
+          48.9479
+        ],
+        [
+          44.072409,
+          49.149117
+        ],
+        [
+          43.9984,
+          49.319
+        ],
+        [
+          43.8541,
+          49.4666
+        ],
+        [
+          43.886532,
+          49.543429
+        ]
+      ],
+      "note": "Gryazi-Tsaritsyn railway, opened 1871 (Gumrak and Kotluban stations both opened 1871). Modern alignment: from Volgograd I north past Mamayev Kurgan and Razgulyaevka to Gumrak, then north-west through Kotluban station to the frame edge toward Ilovlya. OSM ways carry no name or ref here, so they are picked by id (shortest path through them, via the stations). Left out: the later line from Gumrak east to Spartanovka, the line over the Volga dam (1958-61), and every siding. The 1878 Krutaya-Razgulyaevka connecting line (today the Im. Maksima Gorkogo-Gumrak line) existed but is not drawn: its 1942 course is not established. EXTENDED past the frame to the north edge of the margin (49.54 N): the same 1871 line on its modern alignment through Ilovlya and Log stations (Log station opened 1871: https://ru.wikipedia.org/wiki/Лог_(станция) ; traffic Filonovo-Tsaritsyn opened 1871: https://ru.wikipedia.org/wiki/Грязе-Царицынская_железная_дорога ), by way id. Left out north of Ilovlya: the Ilovlya-Saratov line, which branches east there."
+    },
+    {
+      "name": "Stalingrad-Kalach railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 35854494
+        },
+        {
+          "way": 35855288
+        },
+        {
+          "way": 44448754
+        },
+        {
+          "way": 44448755
+        },
+        {
+          "way": 82817967
+        },
+        {
+          "way": 119889882
+        },
+        {
+          "way": 123454636
+        },
+        {
+          "way": 123454643
+        },
+        {
+          "way": 123454648
+        },
+        {
+          "way": 123454655
+        },
+        {
+          "way": 161348570
+        },
+        {
+          "way": 161348581
+        },
+        {
+          "way": 161348584
+        },
+        {
+          "way": 161348590
+        },
+        {
+          "way": 161348592
+        },
+        {
+          "way": 161348600
+        },
+        {
+          "way": 161348609
+        },
+        {
+          "way": 161348615
+        },
+        {
+          "way": 161348620
+        },
+        {
+          "way": 161348627
+        },
+        {
+          "way": 161348637
+        },
+        {
+          "way": 161348642
+        },
+        {
+          "way": 161348651
+        },
+        {
+          "way": 168578061
+        },
+        {
+          "way": 168691627
+        },
+        {
+          "way": 168691651
+        },
+        {
+          "way": 168691662
+        },
+        {
+          "way": 176377105
+        },
+        {
+          "way": 205603591
+        },
+        {
+          "way": 265611962
+        },
+        {
+          "way": 295394465
+        },
+        {
+          "way": 295394468
+        },
+        {
+          "way": 295394475
+        },
+        {
+          "way": 295597266
+        },
+        {
+          "way": 295597267
+        },
+        {
+          "way": 318461609
+        },
+        {
+          "way": 331012684
+        },
+        {
+          "way": 331012686
+        },
+        {
+          "way": 396552092
+        },
+        {
+          "way": 396552100
+        },
+        {
+          "way": 396552102
+        },
+        {
+          "way": 396565332
+        },
+        {
+          "way": 396565333
+        },
+        {
+          "way": 396565340
+        },
+        {
+          "way": 396565341
+        },
+        {
+          "way": 396565343
+        },
+        {
+          "way": 396565344
+        },
+        {
+          "way": 396565346
+        },
+        {
+          "way": 396565348
+        },
+        {
+          "way": 396565349
+        },
+        {
+          "way": 398654138
+        },
+        {
+          "way": 398739410
+        },
+        {
+          "way": 398741181
+        },
+        {
+          "way": 430470496
+        },
+        {
+          "way": 430470498
+        },
+        {
+          "way": 466968967
+        },
+        {
+          "way": 466968970
+        },
+        {
+          "way": 466968972
+        },
+        {
+          "way": 466968985
+        },
+        {
+          "way": 686497262
+        },
+        {
+          "way": 686497270
+        },
+        {
+          "way": 686498465
+        },
+        {
+          "way": 767283591
+        },
+        {
+          "way": 785299517
+        },
+        {
+          "way": 818577290
+        },
+        {
+          "way": 940832254
+        },
+        {
+          "way": 1013324643
+        },
+        {
+          "way": 1096173928
+        },
+        {
+          "way": 1096173929
+        },
+        {
+          "way": 1096173930
+        },
+        {
+          "way": 1096173931
+        },
+        {
+          "way": 1138102356
+        },
+        {
+          "way": 1138102357
+        },
+        {
+          "way": 1138102365
+        },
+        {
+          "way": 1138102369
+        },
+        {
+          "way": 1138102371
+        },
+        {
+          "way": 1138102375
+        },
+        {
+          "way": 1138169922
+        },
+        {
+          "way": 1138328177
+        },
+        {
+          "way": 1138330389
+        },
+        {
+          "way": 1138360726
+        },
+        {
+          "way": 1138603432
+        },
+        {
+          "way": 1139383162
+        },
+        {
+          "way": 1234301751
+        },
+        {
+          "way": 1234301752
+        },
+        {
+          "way": 1234301754
+        },
+        {
+          "way": 1234559196
+        },
+        {
+          "way": 1238647385
+        },
+        {
+          "way": 1238647387
+        },
+        {
+          "way": 1238647392
+        },
+        {
+          "way": 1238647394
+        },
+        {
+          "way": 1238647395
+        },
+        {
+          "way": 1238647398
+        },
+        {
+          "way": 1238647399
+        },
+        {
+          "way": 1267782049
+        },
+        {
+          "way": 1267891525
+        },
+        {
+          "way": 1268032622
+        },
+        {
+          "way": 1268032623
+        },
+        {
+          "way": 1268032626
+        },
+        {
+          "way": 1278543518
+        },
+        {
+          "way": 1278543519
+        },
+        {
+          "way": 1297476824
+        },
+        {
+          "way": 1332950759
+        },
+        {
+          "way": 1340649162
+        },
+        {
+          "way": 1350083398
+        },
+        {
+          "way": 1415658463
+        }
+      ],
+      "route": [
+        [
+          44.5133,
+          48.7129
+        ],
+        [
+          44.4231,
+          48.6954
+        ],
+        [
+          44.3363,
+          48.6812
+        ],
+        [
+          44.0557,
+          48.6813
+        ],
+        [
+          43.8277,
+          48.6719
+        ],
+        [
+          43.5,
+          48.6918
+        ]
+      ],
+      "note": "Volga-Don railway, opened 1862: Tsaritsyn-Sadovaya-Krutaya (now Im. Maksima Gorkogo station, at Voroponovo, now Gorkovsky)-Karpovskaya-Krivomuzginskaya-Donskaya (Kalach). Modern alignment by way id from Volgograd I via Sadovaya, Im. Maksima Gorkogo and Karpovskaya to Marinovka, then the modern Marinovka-Donskaya branch to Kalach. ANACHRONISM: Krivomuzginskaya station, where the 1942 line forked for Kalach and for Chir, was drowned by the Karpovka reservoir of the Volga-Don canal (1952); west of Marinovka both branches are post-1952 realignments round the reservoir, so the stretch between Marinovka and Kalach is approximate. NOT EXTENDED: the branch ended at Donskaya station at Kalach, on the Don, inside the frame."
+    },
+    {
+      "name": "Stalingrad-Likhaya railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 466968985
+        },
+        {
+          "way": 685524973
+        },
+        {
+          "way": 685524974
+        },
+        {
+          "way": 685524975
+        },
+        {
+          "way": 685524976
+        },
+        {
+          "way": 685524977
+        },
+        {
+          "way": 685524978
+        },
+        {
+          "way": 685524979
+        },
+        {
+          "way": 685524980
+        },
+        {
+          "way": 685529051
+        },
+        {
+          "way": 685529052
+        },
+        {
+          "way": 685529053
+        },
+        {
+          "way": 685529056
+        },
+        {
+          "way": 685529059
+        },
+        {
+          "way": 685529060
+        },
+        {
+          "way": 685529061
+        },
+        {
+          "way": 685529062
+        },
+        {
+          "way": 685529063
+        },
+        {
+          "way": 685529065
+        },
+        {
+          "way": 685529067
+        },
+        {
+          "way": 685529070
+        },
+        {
+          "way": 685529071
+        },
+        {
+          "way": 685529072
+        },
+        {
+          "way": 685529073
+        },
+        {
+          "way": 685529076
+        },
+        {
+          "way": 685529077
+        },
+        {
+          "way": 685529078
+        },
+        {
+          "way": 685529079
+        },
+        {
+          "way": 1267767579
+        },
+        {
+          "way": 1267767580
+        },
+        {
+          "way": 1267775569
+        },
+        {
+          "way": 1267775571
+        },
+        {
+          "way": 1278543517
+        },
+        {
+          "way": 685529050
+        },
+        {
+          "way": 685529039
+        },
+        {
+          "way": 685529048
+        },
+        {
+          "way": 318461679
+        },
+        {
+          "way": 1267767593
+        },
+        {
+          "way": 1267758444
+        },
+        {
+          "way": 685529041
+        },
+        {
+          "way": 623061699
+        },
+        {
+          "way": 288268788
+        },
+        {
+          "way": 623062086
+        },
+        {
+          "way": 623062083
+        },
+        {
+          "way": 623062084
+        },
+        {
+          "way": 685530666
+        },
+        {
+          "way": 318461646
+        },
+        {
+          "way": 318461607
+        },
+        {
+          "way": 318461614
+        },
+        {
+          "way": 318461621
+        },
+        {
+          "way": 318461721
+        },
+        {
+          "way": 318461597
+        },
+        {
+          "way": 318461691
+        },
+        {
+          "way": 318461635
+        },
+        {
+          "way": 318461712
+        },
+        {
+          "way": 318461598
+        },
+        {
+          "way": 318461662
+        },
+        {
+          "way": 318461608
+        },
+        {
+          "way": 318461562
+        },
+        {
+          "way": 318461618
+        },
+        {
+          "way": 318461657
+        },
+        {
+          "way": 318461572
+        },
+        {
+          "way": 685530687
+        },
+        {
+          "way": 685530685
+        },
+        {
+          "way": 940832263
+        },
+        {
+          "way": 1238647400
+        },
+        {
+          "way": 1238647401
+        },
+        {
+          "way": 318461590
+        },
+        {
+          "way": 318461551
+        },
+        {
+          "way": 318461593
+        },
+        {
+          "way": 318461647
+        },
+        {
+          "way": 318461627
+        },
+        {
+          "way": 318461594
+        },
+        {
+          "way": 318461637
+        },
+        {
+          "way": 318461547
+        },
+        {
+          "way": 318461588
+        },
+        {
+          "way": 318461665
+        },
+        {
+          "way": 318461631
+        },
+        {
+          "way": 318461701
+        },
+        {
+          "way": 318461611
+        },
+        {
+          "way": 1278539376
+        },
+        {
+          "way": 318461548
+        },
+        {
+          "way": 318461596
+        },
+        {
+          "way": 318461709
+        },
+        {
+          "way": 318461603
+        },
+        {
+          "way": 318461602
+        },
+        {
+          "way": 318461625
+        },
+        {
+          "way": 318461610
+        },
+        {
+          "way": 318461620
+        },
+        {
+          "way": 318461689
+        },
+        {
+          "way": 318461604
+        },
+        {
+          "way": 318461713
+        },
+        {
+          "way": 318461622
+        },
+        {
+          "way": 318461550
+        },
+        {
+          "way": 318461612
+        },
+        {
+          "way": 318461714
+        },
+        {
+          "way": 318461591
+        },
+        {
+          "way": 318461663
+        },
+        {
+          "way": 318461617
+        },
+        {
+          "way": 34835855
+        },
+        {
+          "way": 318461656
+        },
+        {
+          "way": 318461579
+        },
+        {
+          "way": 675784968
+        },
+        {
+          "way": 940832249
+        },
+        {
+          "way": 396544533
+        },
+        {
+          "way": 675784969
+        },
+        {
+          "way": 83464573
+        }
+      ],
+      "route": [
+        [
+          43.8277,
+          48.6719
+        ],
+        [
+          43.6525,
+          48.6163
+        ],
+        [
+          43.394902,
+          48.445639
+        ],
+        [
+          43.1536,
+          48.4843
+        ],
+        [
+          42.9448,
+          48.5797
+        ],
+        [
+          42.6814,
+          48.6129
+        ],
+        [
+          42.427659,
+          48.519675
+        ]
+      ],
+      "note": "East-Donets railway Krivomuzginskaya-Likhaya, opened 1900. ANACHRONISM: the line in the frame is the post-1952 realignment from Marinovka past Tikhiy Don toward the Don crossing at Rychkovo, re-laid after the Karpovka reservoir drowned Krivomuzginskaya and the original junction; it shows the corridor, not the 1942 track. Routed by way id to the south-west frame edge. EXTENDED past the frame to the west edge of the margin (42.44 E): the modern line over the Don to Chir station, Surovikino and on toward Oblivskaya, by way id (Chir and Surovikino stations both opened 1900: https://ru.wikipedia.org/wiki/Чир_(станция) , https://ru.wikipedia.org/wiki/Суровикино_(станция) ). ANACHRONISM: the Don crossing and its approaches are the modern ones through the head of the Tsimlyansk reservoir (filled 1952); west of Chir station the modern track is taken as the 1900 line."
+    },
+    {
+      "name": "Stalingrad-Tikhoretsk railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 35843725
+        },
+        {
+          "way": 35851176
+        },
+        {
+          "way": 35851215
+        },
+        {
+          "way": 35851217
+        },
+        {
+          "way": 35851409
+        },
+        {
+          "way": 35854691
+        },
+        {
+          "way": 35854954
+        },
+        {
+          "way": 35855078
+        },
+        {
+          "way": 123454636
+        },
+        {
+          "way": 123454643
+        },
+        {
+          "way": 123454648
+        },
+        {
+          "way": 123454655
+        },
+        {
+          "way": 161348570
+        },
+        {
+          "way": 161348581
+        },
+        {
+          "way": 161348584
+        },
+        {
+          "way": 161348590
+        },
+        {
+          "way": 161348592
+        },
+        {
+          "way": 161348600
+        },
+        {
+          "way": 161348609
+        },
+        {
+          "way": 161348615
+        },
+        {
+          "way": 161348620
+        },
+        {
+          "way": 161348627
+        },
+        {
+          "way": 161348635
+        },
+        {
+          "way": 161348637
+        },
+        {
+          "way": 161348642
+        },
+        {
+          "way": 161348651
+        },
+        {
+          "way": 168578061
+        },
+        {
+          "way": 168691627
+        },
+        {
+          "way": 168691651
+        },
+        {
+          "way": 168691662
+        },
+        {
+          "way": 176377105
+        },
+        {
+          "way": 237016290
+        },
+        {
+          "way": 237016291
+        },
+        {
+          "way": 453889182
+        },
+        {
+          "way": 686467467
+        },
+        {
+          "way": 686467476
+        },
+        {
+          "way": 686467477
+        },
+        {
+          "way": 686469429
+        },
+        {
+          "way": 686497262
+        },
+        {
+          "way": 686497270
+        },
+        {
+          "way": 686498465
+        },
+        {
+          "way": 1013324643
+        },
+        {
+          "way": 1138330385
+        },
+        {
+          "way": 1138360707
+        },
+        {
+          "way": 1138360714
+        },
+        {
+          "way": 1138360726
+        },
+        {
+          "way": 1138603429
+        },
+        {
+          "way": 1138603430
+        },
+        {
+          "way": 1138603432
+        },
+        {
+          "way": 1139383162
+        },
+        {
+          "way": 1277912787
+        },
+        {
+          "way": 1278508733
+        },
+        {
+          "way": 1297476824
+        },
+        {
+          "way": 1362389043
+        },
+        {
+          "way": 1415658463
+        },
+        {
+          "way": 71900981
+        },
+        {
+          "way": 71900988
+        },
+        {
+          "way": 71900973
+        },
+        {
+          "way": 1138165794
+        },
+        {
+          "way": 1138603428
+        },
+        {
+          "way": 237013903
+        },
+        {
+          "way": 1138603427
+        },
+        {
+          "way": 1278515908
+        },
+        {
+          "way": 1138169930
+        },
+        {
+          "way": 1138169929
+        },
+        {
+          "way": 1277954258
+        },
+        {
+          "way": 1277934009
+        },
+        {
+          "way": 1277934015
+        },
+        {
+          "way": 1277954259
+        },
+        {
+          "way": 1277934014
+        },
+        {
+          "way": 1277954256
+        },
+        {
+          "way": 176377107
+        },
+        {
+          "way": 1277934002
+        },
+        {
+          "way": 1013324641
+        },
+        {
+          "way": 1013324640
+        },
+        {
+          "way": 310772159
+        },
+        {
+          "way": 1227870489
+        },
+        {
+          "way": 1227870486
+        },
+        {
+          "way": 1278508721
+        },
+        {
+          "way": 1227870487
+        },
+        {
+          "way": 888730077
+        },
+        {
+          "way": 888730076
+        },
+        {
+          "way": 888730070
+        },
+        {
+          "way": 1278508728
+        }
+      ],
+      "route": [
+        [
+          44.5133,
+          48.7129
+        ],
+        [
+          44.481,
+          48.6926
+        ],
+        [
+          44.46,
+          48.668
+        ],
+        [
+          44.4409,
+          48.5808
+        ],
+        [
+          44.5118,
+          48.5195
+        ],
+        [
+          44.478232,
+          48.436071
+        ],
+        [
+          44.3353,
+          48.327
+        ],
+        [
+          44.1543,
+          48.1982
+        ],
+        [
+          43.9695,
+          48.0763
+        ],
+        [
+          43.880132,
+          48.0349
+        ]
+      ],
+      "note": "Tsaritsyn-Tikhoretskaya line of the Vladikavkaz railway (traffic from 1897, Sarepta and Abganerovo stations opened 1899). Modern alignment by way id from Volgograd I across the Tsaritsa to Volgograd II, Elshanka, Beketovskaya and Sarepta, then south-west to the frame edge toward Abganerovo. Left out: the Im. Maksima Gorkogo-Biryuzovy line and the industrial lines of Krasnoarmeysk. EXTENDED past the frame to the south edge of the margin (48.04 N): the same line on its modern alignment through Tinguta and Abganerovo stations toward Zhutovo, by way id (Abganerovo station opened summer 1899 on the Tsaritsyn-Tikhoretskaya section: https://ru.wikipedia.org/wiki/Абганерово_(станция) ). The modern line crosses the Volga-Don canal (1952) south of Sarepta; any re-laying there is not established."
+    }
+  ],
+  "streams": [
+    {
+      "name": "Volga",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Волга"
+        }
+      ],
+      "note": "OSM river centre line (Волга). ANACHRONISM: north of the Volga dam (1958-61, just above the Tractor Factory) this runs down the middle of the Volgograd reservoir, not the 1942 channel; below the dam it is the modern channel as OSM draws it. A line, not the 1-2 km width of the river."
+    },
+    {
+      "name": "Don",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Дон"
+        }
+      ],
+      "note": "OSM river centre line (Дон) from the north edge past Vertyachy and Kalach. ANACHRONISM: from about Kalach downstream it is a line through the Tsimlyansk reservoir (filled 1952), not the 1942 channel. A line, not the river's width."
+    },
+    {
+      "name": "Rossoshka",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Россошка"
+        }
+      ],
+      "note": "OSM Россошка from its head west of Gumrak to its mouth in the Karpovka at Karpovka village."
+    },
+    {
+      "name": "Karpovka",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Карповка",
+          "within": [
+            43.76,
+            48.6,
+            44.1,
+            48.75
+          ]
+        }
+      ],
+      "note": "OSM Карповка from the Rossoshka-Chervlenaya confluence at Karpovka village west to the head of the Karpovka reservoir. ANACHRONISM: its lower course to the Don is drowned by the Karpovka reservoir and the Volga-Don canal (1952) and is left out; the stretch drawn is the modern channel, ponded in places."
+    },
+    {
+      "name": "Chervlenaya",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Червлёная"
+        },
+        {
+          "name": "Червленая"
+        }
+      ],
+      "note": "OSM Червлёная. Two stretches: the lower river from about 48.63 N north to its mouth in the Karpovka, and the upper river (48.36-48.45 N, 44.22-44.38 E), which the margined frame now takes in. ANACHRONISM: between them the 1942 river is drowned by the Volga-Don canal and its Varvarovka and Bereslavka reservoirs (1952), so the gap is real on today's map only."
+    },
+    {
+      "name": "Tsaritsa",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Царица",
+          "within": [
+            44.3,
+            48.66,
+            44.55,
+            48.75
+          ]
+        }
+      ],
+      "note": "OSM Царица, the gorge through the city centre to the Volga; modern channel, culverted and embanked in places. Pinned to the city's river with `within`: a namesake Царица (a 34 km river near 42.6 E, 49.2-49.3 N, in the Don bend) lies in the margined frame and is not this one."
+    },
+    {
+      "name": "Mokraya Mechetka",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Мокрая Мечетка"
+        }
+      ],
+      "note": "OSM Мокрая Мечетка, past the Tractor Factory to the Volga."
+    },
+    {
+      "name": "Sukhaya Mechetka",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Мечётка"
+        }
+      ],
+      "note": "OSM Мечётка, the lower half of the Sukhaya Mechetka, which enters the Volga at Spartanovka about 700 m below the dam; the upper half has no named OSM line."
+    }
+  ]
+}

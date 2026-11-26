@@ -1,0 +1,105 @@
+{
+  "comment": "Rivers for the DON_VOLGA basemap (the Don bend to the Volga, 1942-43). Natural Earth 10m centerlines (public domain): modern courses. The lower Don between Kalach and Tsimlyanskaya now lies under the Tsimlyansk reservoir (filled 1952) and the Volga above Stalingrad under the Volgograd reservoir (1958-61); the line there is the reservoir centerline, an approximation of the drowned channel, and the reservoirs are not drawn. Printed names are the English forms of a 1942 map. No contours, roads or railways at this scale.",
+  "theaterId": "DON_VOLGA",
+  "bounds": {
+    "west": 39.5,
+    "east": 46.5,
+    "south": 47.0,
+    "north": 50.0
+  },
+  "pad": 0.6,
+  "tolerance": 60,
+  "fill": true,
+  "rivers": [
+    {
+      "name": "Don",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Don",
+          "within": [
+            37,
+            46.5,
+            45,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volga",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Volga"
+        }
+      ]
+    },
+    {
+      "name": "Donets",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Donets"
+        }
+      ]
+    },
+    {
+      "name": "Chir",
+      "minZoom": 1,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Chyr"
+        }
+      ]
+    },
+    {
+      "name": "Khoper",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Khopr"
+        }
+      ]
+    },
+    {
+      "name": "Medveditsa",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Medveditsa"
+        }
+      ]
+    },
+    {
+      "name": "Ilovlya",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Ilovlya"
+        }
+      ]
+    },
+    {
+      "name": "Sal",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Sal"
+        }
+      ]
+    }
+  ]
+}

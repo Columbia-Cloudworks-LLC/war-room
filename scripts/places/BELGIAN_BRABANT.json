@@ -1,0 +1,281 @@
+{
+  "comment": "Brabant and Hainaut, June 1815. The towns, villages and hamlets of the country are older than the battle; modern names and spellings (the briefings' own plots carry the forms their sources use). No railway existed, so no station is printed. Castles, farms and churches only with a date not after 1815, or where a briefing names them. Reviewed for the margin work: Flemish towns the briefings' source (Siborne) names are printed in his form; communes created by the 1977 mergers, nineteenth-century forts, spoil heaps and cycling climbs are dropped; the battlefield farms the briefings name are added.",
+  "theaterId": "BELGIAN_BRABANT",
+  "year": 1815,
+  "policy": "SETTLED",
+  "areas": [
+    "BELGIAN_BRABANT",
+    "BELGIAN_BRABANT_WIDE"
+  ],
+  "settlements": [
+    "city",
+    "town",
+    "village",
+    "hamlet"
+  ],
+  "far": {
+    "pad": 6,
+    "minPop": 20000
+  },
+  "notPlaces": [
+    "Bras"
+  ],
+  "dropPattern": "Terril|^Col d|^Sommet de la commune|^Panorama|^Caserne |^Passerelle|^Stationsberg$|^Congoberg$",
+  "drop": [
+    {
+      "name": "Fort van Broechem",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van 's-Gravenwezel",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van Haasdonk",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort Kruibeke",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort Koningshooikt",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Schans Tallaart",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van Kessel",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Schans d'Oudaen",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van Bornem",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Schans Lauwershoek",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Schans Landmolen",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort Zwijndrecht",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Redoute van Kapellen",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van Steendorp",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort van Duffel",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Binnenfort (Fort 8)",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Binnenfort (Fort 7)",
+      "why": "A work of the Antwerp fortress belt, built between 1859 and 1914: later than 1815. https://nl.wikipedia.org/wiki/Stelling_van_Antwerpen"
+    },
+    {
+      "name": "Fort de Dave",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort d'Andoy",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Marchovelette",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Maizeret",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort d'Émines",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Cognelée",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Malonne",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Suarlée",
+      "why": "One of the Brialmont forts round Namur, built 1888-1892: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Namur"
+    },
+    {
+      "name": "Fort de Barchon",
+      "why": "One of the Brialmont forts round Liège, built from 1888: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Li%C3%A8ge"
+    },
+    {
+      "name": "Fort de Liers",
+      "why": "One of the Brialmont forts round Liège, built from 1888: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Li%C3%A8ge"
+    },
+    {
+      "name": "Fort de Lantin",
+      "why": "One of the Brialmont forts round Liège, built from 1888: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Li%C3%A8ge"
+    },
+    {
+      "name": "Fort de Chaudfontaine",
+      "why": "One of the Brialmont forts round Liège, built from 1888: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Li%C3%A8ge"
+    },
+    {
+      "name": "Fort d'Embourg",
+      "why": "One of the Brialmont forts round Liège, built from 1888: later than 1815. https://en.wikipedia.org/wiki/Fortified_position_of_Li%C3%A8ge"
+    },
+    {
+      "name": "Sambreville",
+      "why": "A commune created on 1 January 1977 by merging Auvelais, Tamines and others; no village of that name. https://fr.wikipedia.org/wiki/Sambreville"
+    },
+    {
+      "name": "Les Bons Villers",
+      "why": "A commune created on 1 January 1977 by merging Frasnes-lez-Gosselies, Mellet, Rèves, Villers-Perwin and Wayaux. https://fr.wikipedia.org/wiki/Les_Bons_Villers"
+    },
+    {
+      "name": "Colfontaine",
+      "why": "A commune named in the 1977 mergers after a forest; its villages are printed under their own names. https://fr.wikipedia.org/wiki/Colfontaine"
+    },
+    {
+      "name": "Aiseau-Presles",
+      "why": "A commune created on 1 January 1977; Aiseau and Presles are printed separately. https://fr.wikipedia.org/wiki/Aiseau-Presles"
+    },
+    {
+      "name": "Ham-sur-Heure-Nalinnes",
+      "why": "A commune merged in 1977; the village of Ham-sur-Heure is printed under its own name. https://fr.wikipedia.org/wiki/Ham-sur-Heure-Nalinnes"
+    },
+    {
+      "name": "Chaumont-Gistoux",
+      "why": "A commune of the 1977 mergers; the village of Chaumont is printed under its own name. https://fr.wikipedia.org/wiki/Chaumont-Gistoux"
+    },
+    {
+      "name": "La Louvière",
+      "why": "In 1815 the name of a farm; the town grew with nineteenth-century industry and became a commune of its own only later. https://fr.wikipedia.org/wiki/La_Louvi%C3%A8re"
+    },
+    {
+      "name": "Leopoldsburg",
+      "why": "Grew up round the army camp built on the orders of Leopold I in 1835. https://fr.wikipedia.org/wiki/Bourg-L%C3%A9opold"
+    },
+    {
+      "name": "Fort de Leveau",
+      "why": "A Séré de Rivières fort of Maubeuge, built between 1882 and 1884: later than 1815. https://fr.wikipedia.org/wiki/Fort_de_Leveau"
+    },
+    {
+      "name": "Where the Ohain road meets the Charleroi road",
+      "why": "A briefing's pencil caption (a labelled gesture point), not a place name."
+    }
+  ],
+  "rename": {
+    "Leuven": {
+      "name": "Louvain",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Gent": {
+      "name": "Ghent",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Geraardsbergen": {
+      "name": "Grammont",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Oudenaarde": {
+      "name": "Audenarde",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Ronse - Renaix": {
+      "name": "Renaix",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Zottegem": {
+      "name": "Sotteghem",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Asse": {
+      "name": "Assche",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Vilvoorde": {
+      "name": "Vilvorde",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Sint-Truiden": {
+      "name": "St. Trond",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Brugge": {
+      "name": "Bruges",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    },
+    "Uccle - Ukkel": {
+      "name": "Uccle",
+      "source": "https://archive.org/stream/historyofwarinfr00sibouoft/historyofwarinfr00sibouoft_djvu.txt"
+    }
+  },
+  "add": [
+    {
+      "name": "Hougoumont",
+      "lat": 50.6707778,
+      "lon": 4.3944377,
+      "kind": "FARM",
+      "minZoom": 3,
+      "source": "OpenStreetMap way 364357193 (the farm buildings), looked up for research/waterloo_1815__french/gazetteer.md; named by the anglo-allied briefing"
+    },
+    {
+      "name": "La Haye Sainte",
+      "lat": 50.678016,
+      "lon": 4.4116228,
+      "kind": "FARM",
+      "minZoom": 3,
+      "source": "OpenStreetMap way 105616615 'Ferme de la Haie Sainte', research/waterloo_1815__french/gazetteer.md; named by the anglo-allied briefing in Siborne's spelling"
+    },
+    {
+      "name": "Le Caillou",
+      "lat": 50.6460869,
+      "lon": 4.4207359,
+      "kind": "FARM",
+      "minZoom": 3,
+      "source": "OpenStreetMap way 72208608 'Ferme du Caillou', research/waterloo_1815__french/gazetteer.md; plotted by both briefings"
+    },
+    {
+      "name": "La Belle Alliance",
+      "lat": 50.6684,
+      "lon": 4.4135,
+      "kind": "FARM",
+      "minZoom": 3,
+      "source": "The coordinate both briefings plot it at (research/waterloo_1815__french/gazetteer.md, caveats); OpenStreetMap has only the roads named after the inn"
+    },
+    {
+      "name": "Papelotte",
+      "lat": 50.6801,
+      "lon": 4.4341,
+      "kind": "FARM",
+      "minZoom": 3,
+      "source": "The coordinate the anglo-allied briefing plots 'Papelotte and La Haye' at (research/waterloo_1815__anglo_allied/gazetteer.md); OpenStreetMap way 27958622 'Chemin de la Papelotte' runs 50 m from it"
+    },
+    {
+      "name": "Ottignies",
+      "lat": 50.666357,
+      "lon": 4.56905,
+      "kind": "VILLAGE",
+      "source": "OpenStreetMap node 60283994 place=village. Left out by the Wikidata check on the 1977 date of the merged commune; the village and its bridge over the Dyle are named for June 1815 by Ropes, https://archive.org/download/thecampaignofwat56995gut/56995-0.txt , whom the French briefing's gate cites"
+    }
+  ]
+}

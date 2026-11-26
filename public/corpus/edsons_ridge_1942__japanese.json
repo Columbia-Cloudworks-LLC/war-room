@@ -1,0 +1,2769 @@
+{
+  "briefingId": "edsons_ridge_1942__japanese",
+  "battleId": "edsons_ridge_1942",
+  "factionName": "Japanese Kawaguchi Detachment (Major General Kawaguchi, south of the ridge)",
+  "commanderTitle": "Commander, Kawaguchi Detachment (35th Infantry Brigade)",
+  "commander": {
+    "rank": "Major General",
+    "name": "Kawaguchi Kiyotake",
+    "sourceIds": [
+      "generals_generals_wwii_kawaguchi",
+      "commons_kawaguchi_portrait"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/edsons_ridge_1942/portraits/kawaguchi.jpg",
+        "width": 488,
+        "height": 635,
+        "credit": "Unknown photographer (NHK archive footage still). Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kiyotake_Kawaguchi.jpg"
+      },
+      "dated": "7 September 1942",
+      "crop": {
+        "x": 0.105,
+        "y": 0.03,
+        "w": 0.75,
+        "h": 0.72
+      },
+      "sourceIds": [
+        "commons_kawaguchi_portrait"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National flag of Japan (Hinomaru, the sun disc flag), the de facto national flag throughout the Meiji era to 1999",
+    "image": {
+      "file": "exhibits/guadalcanal_landing_1942/portraits/flag-japan.png",
+      "width": 250,
+      "height": 167,
+      "credit": "Vector drawing, Wikimedia Commons (Flag of Japan.svg)",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+    },
+    "sourceIds": [
+      "wikipedia_flag_of_japan"
+    ]
+  },
+  "setting": {
+    "location": "In the jungle on the upper Lunga, south of the airfield, Guadalcanal",
+    "localTime": "Daytime, after the first night",
+    "dateLabel": "13 September 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "GUADALCANAL",
+  "accentPool": [
+    "en-JP"
+  ],
+  "advisors": [
+    {
+      "role": "INTEL",
+      "rank": "Major General",
+      "name": "Futami Akisaburo",
+      "post": "Chief of Staff, Seventeenth Army (the army's orders and estimates)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 47
+      },
+      "sourceIds": [
+        "pwencycl_futami_akisaburo"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_landing_1942/portraits/futami.jpg",
+          "width": 928,
+          "height": 1152,
+          "credit": "AI-generated image",
+          "license": "Generated for this project"
+        },
+        "generated": {
+          "model": "Gemini (Google)",
+          "basis": "Major General Futami Akisaburo, born 3 January 1895, chief of staff of Seventeenth Army from May 1942, aged 47. No likeness was found in any open archive. The face, the uniform, its collar insignia, ribbons, decorations and sword are not from any source."
+        },
+        "dated": "2026 (AI-generated)",
+        "crop": {
+          "x": 0.14,
+          "y": 0.03,
+          "w": 0.72,
+          "h": 0.725
+        },
+        "sourceIds": [
+          "pwencycl_futami_akisaburo"
+        ]
+      }
+    },
+    {
+      "role": "OPS",
+      "rank": "Colonel",
+      "name": "Oka Akinosuke",
+      "post": "Commanding Officer, 124th Infantry Regiment (the western force)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 52
+      },
+      "sourceIds": [
+        "generals_oka_akinosuke",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/edsons_ridge_1942/portraits/oka.jpg",
+          "width": 206,
+          "height": 300,
+          "credit": "Unknown photographer. Wikimedia Commons",
+          "license": "Public domain (PD-Japan-oldphoto)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Akinosuke_Oka.jpg"
+        },
+        "dated": "20th century",
+        "crop": {
+          "x": 0.03,
+          "y": 0.1,
+          "w": 0.9,
+          "h": 0.772
+        },
+        "sourceIds": [
+          "commons_oka_portrait"
+        ],
+        "identification": "The Commons record gives only the name Akinosuke Oka and an old-photograph licence; it does not itself state that he commanded the 124th Infantry."
+      }
+    }
+  ],
+  "rootNodeId": "intel_orders",
+  "nodes": {
+    "intel_orders": {
+      "nodeId": "intel_orders",
+      "parentId": null,
+      "advisorRole": "INTEL",
+      "title": "The army's orders, and your plan",
+      "summaryText": "The decision was left to you: attack at once or wait to be reinforced. Tokyo reckons 2,000 to 3,000 Americans. Your plan set the attack for 16:00 on the 12th.",
+      "transcript": "General, the army's orders left the decision with you. You were to reconnoiter, and decide whether your men could seize the airfield at once or should first be reinforced. In mid-August Imperial General Headquarters estimated that only two to three thousand American troops had landed on Guadalcanal, and it was optimistic about your attack. On the sixth you reported your plan to the army. The detachment would attack at 16:00 on the twelfth of September, the axis of attack running from the jungles in the south to the airfield in the north. The Oka force would attack from the coastal area toward the west side of the airfield. The twelfth has passed.",
+      "mapState": {
+        "center": {
+          "lat": -9.44,
+          "lon": 160.05
+        },
+        "zoom": 6.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "The airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_orders_0",
+          "triggerTerm": "The Oka force",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_brigade"
+        },
+        {
+          "anchorId": "a_intel_orders_1",
+          "triggerTerm": "first be reinforced",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_rear"
+        },
+        {
+          "anchorId": "a_intel_orders_2",
+          "triggerTerm": "from the jungles in the south",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_brigade"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "nids_battle_guadalcanal_as"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "seize it now, or reinforce first",
+            "refs": [
+              {
+                "featureId": "site_field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Tokyo's estimate: 2,000 to 3,000",
+            "earlier": "mid-August",
+            "refs": [
+              {
+                "featureId": "zone_enemy"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "the sixth",
+            "note": "your plan, to the army",
+            "refs": [
+              {
+                "lat": -4.2003,
+                "lon": 152.1631,
+                "label": "Rabaul"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "earlier": "plan of the sixth",
+            "note": "16:00 on the twelfth",
+            "refs": [
+              {
+                "featureId": "site_ridge"
+              },
+              {
+                "featureId": "site_field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "earlier": "plan of the sixth",
+            "note": "Oka: toward the west side",
+            "refs": [
+              {
+                "featureId": "site_oka"
+              },
+              {
+                "featureId": "site_field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_orders"
+          }
+        }
+      ]
+    },
+    "ops_brigade": {
+      "nodeId": "ops_brigade",
+      "parentId": "intel_orders",
+      "advisorRole": "OPS",
+      "title": "The detachment and its three prongs",
+      "summaryText": "Over 6,000 men, split thirty miles apart. The main body cut its own trail from Tasimboko and left its guns and most supplies behind; about 2,500 for the main assault.",
+      "transcript": "General, the detachment is built around your Thirty-fifth Brigade and my One Hundred and Twenty-fourth Infantry, more than six thousand men. You landed near Tasimboko with the rear echelon of the Ichiki unit and my First and Third Battalions. I took the Second Battalion to the west, by Kokumbona, more than thirty miles from you. The plan is an envelopment of the Lunga defenses from three directions, the west, the south and the east, coordinated with air and naval support. From about the second of September your engineers cut a trail by hand from Tasimboko through the jungle, toward a point south of the airfield, so that the march would escape observation. The artillery and most of the supplies could not be hauled over that trail and were left behind. One of your four battalions is detailed for the diversion along the Tenaru, which leaves about twenty-five hundred men for the main assault. The men came into this with only a few days' rations.",
+      "mapState": {
+        "center": {
+          "lat": -9.43,
+          "lon": 160.13
+        },
+        "zoom": 4.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4468,
+          "lon": 160.0475,
+          "label": "South of the airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_brigade_0",
+          "triggerTerm": "by Kokumbona",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_ops_brigade_1",
+          "triggerTerm": "left behind",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_rear"
+        },
+        {
+          "anchorId": "a_ops_brigade_2",
+          "triggerTerm": "only a few days' rations",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_rear"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "npshistory_from_makin_bougainville"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "zone_main"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "landed near Tasimboko",
+            "earlier": "at the landing",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SPAN",
+            "earlier": "8 September",
+            "note": "more than thirty miles",
+            "refs": [
+              {
+                "featureId": "site_oka"
+              },
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "three directions: west, south, east",
+            "refs": [
+              {
+                "featureId": "site_oka"
+              },
+              {
+                "featureId": "site_ridge"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "about 2 September",
+            "note": "trail cut by hand",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              },
+              {
+                "featureId": "zone_main"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "diversion along the Tenaru",
+            "refs": [
+              {
+                "lat": -9.4308,
+                "lon": 160.0961,
+                "label": "Tenaru River"
+              }
+            ]
+          },
+          "focus": [
+            "zone_main"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_force",
+            "highlight": [
+              7
+            ]
+          }
+        }
+      ]
+    },
+    "intel_rear": {
+      "nodeId": "intel_rear",
+      "parentId": "intel_orders",
+      "advisorRole": "INTEL",
+      "title": "Behind you: Tasimboko",
+      "summaryText": "On the 8th the Americans landed at Tasimboko behind the column, wrecked the radio station and destroyed the stores there. They were taken for fresh reinforcements.",
+      "transcript": "General, there is also what lies behind you. On the eighth of September the Americans landed at Tasimboko. By then the brigade had already advanced inland, and only a rearguard of about three hundred men was there. They wrecked the radio station. The place was stockpiled with food, ammunition and weapons up to seventy-five millimeter guns, and they destroyed or carried off what they found. Those troops are thought to have been a fresh body of American reinforcements. That is the base you marched from.",
+      "mapState": {
+        "center": {
+          "lat": -9.41,
+          "lon": 160.25
+        },
+        "zoom": 5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4,
+          "lon": 160.35,
+          "label": "Taivu Point and Tasimboko"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_rear_0",
+          "triggerTerm": "a fresh body of American reinforcements",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_orders"
+        },
+        {
+          "anchorId": "a_intel_rear_1",
+          "triggerTerm": "the brigade had already advanced inland",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_brigade"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "npshistory_from_makin_bougainville_2"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_tasimboko"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_tasimboko"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the Americans landed",
+            "earlier": "the eighth of September",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_tasimboko",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "earlier": "by the eighth",
+            "note": "brigade already inland",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              },
+              {
+                "featureId": "zone_main"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_tasimboko",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_tasimboko",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "the eighth of September",
+            "note": "radio station wrecked",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_tasimboko",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "the eighth of September",
+            "note": "stores destroyed or carried off",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "thought to be fresh reinforcements",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_tasimboko",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "about 2 September",
+            "note": "the base you marched from",
+            "refs": [
+              {
+                "featureId": "site_tasimboko"
+              },
+              {
+                "featureId": "zone_main"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_tasimboko"
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_field",
+      "kind": "SITE",
+      "label": "The airfield (objective)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4281,
+        "lon": 160.0547
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nids_battle_guadalcanal_as"
+      ]
+    },
+    {
+      "featureId": "site_ridge",
+      "kind": "SITE",
+      "label": "The ridge: not reconnoitered",
+      "allegiance": "NEUTRAL",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": -9.4468,
+        "lon": 160.0475
+      },
+      "overlays": [],
+      "sourceIds": [
+        "npshistory_from_makin_bougainville"
+      ]
+    },
+    {
+      "featureId": "zone_main",
+      "kind": "ZONE",
+      "label": "Main body, scattered in the jungle",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -9.47,
+        "lon": 160.03
+      },
+      "radiusKm": 2,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_campaign_chapter",
+        "npshistory_from_makin_bougainville"
+      ]
+    },
+    {
+      "featureId": "site_oka",
+      "kind": "SITE",
+      "label": "Oka's force, near Kokumbona on 8 September",
+      "allegiance": "FRIENDLY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": -9.4167,
+        "lon": 159.9167
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "featureId": "site_tasimboko",
+      "kind": "SITE",
+      "label": "Tasimboko base, raided 8 September",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4,
+        "lon": 160.35
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "npshistory_from_makin_bougainville_2"
+      ]
+    },
+    {
+      "featureId": "zone_enemy",
+      "kind": "ZONE",
+      "label": "Americans: 2,000 to 3,000 by Tokyo's estimate",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -9.42,
+        "lon": 160.04
+      },
+      "radiusKm": 3.5,
+      "overlays": [],
+      "sourceIds": [
+        "nids_battle_guadalcanal_as"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "doc_orders",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The orders and the plan",
+      "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Orders and plan",
+        "lines": [
+          "Ordered to reconnoiter and decide: seize the airfield at once, or be reinforced first",
+          "Imperial General Headquarters, mid-August: only 2,000 to 3,000 American troops landed",
+          "Your plan of 6 September: attack at 16:00 on 12 September, from the jungle in the south toward the airfield",
+          "Oka Force: attack from the coastal area toward the west side of the airfield"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "nids_battle_guadalcanal_as"
+      ]
+    },
+    {
+      "exhibitId": "doc_force",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The detachment",
+      "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The detachment",
+        "lines": [
+          "35th Brigade and the 124th Infantry: more than 6,000 men",
+          "Kawaguchi: landed near Tasimboko with the Ichiki rear echelon and the 1st and 3d Battalions, 124th Infantry",
+          "Oka: 2d Battalion, 124th Infantry, landed west of Lunga Point near Kokumbona",
+          "Plan: envelop the Lunga defences from the west, south and east, with air and naval support",
+          "From about 2 September: a trail cut by hand from Tasimboko through the jungle toward a point south of the airfield, to escape observation",
+          "Artillery and most supplies left behind: they could not be hauled over the trail",
+          "One of four battalions detailed to divert along the Tenaru: about 2,500 men for the main assault",
+          "Entered the action with only a few days' rations"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "nids_battle_guadalcanal_as",
+        "npshistory_from_makin_bougainville"
+      ]
+    },
+    {
+      "exhibitId": "doc_tasimboko",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Tasimboko, 8 September",
+      "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Tasimboko",
+        "lines": [
+          "8 September: the Americans land at Tasimboko",
+          "The brigade had advanced inland; a rearguard of about 300 men held the village and the supply dumps",
+          "A powerful radio station wrecked",
+          "Stockpiled: food, ammunition and weapons up to 75mm artillery pieces; destroyed or carried off",
+          "The Japanese appear to have thought the landing a fresh body of reinforcements"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "nids_battle_guadalcanal_as",
+        "npshistory_from_makin_bougainville_2"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Last night only one battalion reached its jump-off point, no unit had reconnoitered the ridge, and the order to delay could not be passed; the battalions broke into small groups in the dark. Your officers are regrouping them now. General Kawaguchi, what are your orders for tonight?",
+    "choices": [
+      {
+        "choiceId": "attack_ridge",
+        "label": "Attack again tonight, concentrated on the open ground of the ridge",
+        "rationale": "Last night's attack broke up in the jungle. Do not get bogged down in it again: put the battalions that can be assembled onto the open ground of the ridge, and go in just after dark.",
+        "isHistorical": true,
+        "outcome": "This is what Kawaguchi did. The new assault began just after dark, and the Marine history counts more than a dozen strikes on the line that night. Edson ordered his men to hold the last dominating knoll south of the airfield at all costs, and the 105mm howitzers fired 1,992 rounds. The U.S. Army history estimates that of some 2,000 who attacked, about 600 were killed on the ridge itself; the Japanese reported 633 killed in action and 505 wounded. The Marine Corps monograph says Kawaguchi's main effort 'came close to succeeding'; the Marine history says that tactically the entire Kawaguchi Force could be scratched.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_chapter",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "choiceId": "postpone",
+        "label": "Postpone: regroup, reconnoiter the ridge, regain contact with Oka",
+        "rationale": "You wanted to delay last night and could not pass the order. The battalions are scattered and disoriented, no unit has reconnoitered the ridge, and when last reported the western force was more than thirty miles away. Another day would give your officers time to finish regrouping.",
+        "isHistorical": false,
+        "outcome": "No historian consulted says what a delay would have produced, so the outcome is unknowable. The sources do record what was working against it: the men had entered the action with only a few days' rations, which seem to have been quickly exhausted, and communications with the detachment were cut, so that the Combined Fleet had no idea of the true situation.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_japanese_monograph_no_2",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "choiceId": "withdraw",
+        "label": "Break off west and wait to be reinforced",
+        "rationale": "The army's orders allowed for it: decide whether to attack at once or first be reinforced. The guns and most of the supplies were left behind, and the base at Tasimboko has been raided.",
+        "isHistorical": false,
+        "outcome": "Two days later, after very heavy losses, Kawaguchi decided to do this: to concentrate west of the Matanikau and await reinforcements. The retreat round the southern slopes of Mount Austen took over a week, and wounded died along the route. No historian consulted says what the same move made on the 13th, before the main assault, would have saved; that is unknowable.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_japanese_monograph_no_2",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville",
+          "npshistory_from_makin_bougainville_2"
+        ]
+      }
+    ],
+    "historicalOutcome": "Kawaguchi attacked again on the night of 13 September, concentrating on the open ground of the ridge. The Marine Corps monograph says his main effort came close to succeeding. Two other forces struck separately: about two companies against the 3d Battalion, 1st Marines on the Ilu at about midnight, and a third force, probably Oka's, in the west on the afternoon of the 14th. On the 15th, having suffered very heavy losses, he decided to try to concentrate his force west of the Matanikau and await reinforcements. The U.S. Army history records that, ordered to decide whether to attack at once or first be reinforced, he had 'confidently' believed reinforcements unnecessary.",
+    "sourceIds": [
+      "ibiblio_guadalcanal_campaign_chapter",
+      "ibiblio_guadalcanal_first_offensive",
+      "ibiblio_japanese_monograph_no_2",
+      "npshistory_from_makin_bougainville"
+    ],
+    "groundTruth": [
+      {
+        "believed": "In mid-August Imperial General Headquarters estimated that only 2,000 to 3,000 Americans had landed.",
+        "actual": "On 19 September the Seventeenth Army still believed 7,500 Americans held Lunga Point; American strength on Guadalcanal at the end of the month was above 19,000.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive_2",
+          "nids_battle_guadalcanal_as"
+        ]
+      },
+      {
+        "believed": "No unit had reconnoitered the ridge.",
+        "actual": "The American commander had judged the ridge a good approach to the airfield if left undefended, and had moved his raider and parachute battalion onto it. Howitzers lay in direct support of them.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "believed": "About 2,500 men were left for the main assault; Kawaguchi thought some 2,000 enough to punch through to the airfield.",
+        "actual": "About 2,000 attacked the ridge and, by the U.S. Army history's estimate, about 600 of them were killed there.",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_guadalcanal_first_offensive",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "believed": "The attack was to be an envelopment from three directions, coordinated with air and naval support.",
+        "actual": "The forces struck separately: about two companies against the 3d Battalion, 1st Marines on the Ilu around midnight, and a third force, probably Oka's, in the west on the afternoon of the 14th. Miller adds that the exact composition of the three attacking forces is not clear.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "believed": "The Americans who landed at Tasimboko were thought to be fresh reinforcements.",
+        "actual": "They were Colonel Edson's troops, who went on to hold the ridge. What they found at Tasimboko showed them that a strong attack on the airfield was being prepared.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville_2"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -9.445,
+          "lon": 160.045
+        },
+        "zoom": 8,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4468,
+          "lon": 160.0475,
+          "label": "The ridge"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "site_ridge",
+          "verdict": "AS_PLOTTED",
+          "note": "Held by the American raider and parachute battalion, with howitzers in direct support.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive",
+            "ibiblio_pearl_harbor_guadalcanal"
+          ]
+        },
+        {
+          "featureId": "zone_enemy",
+          "verdict": "AS_PLOTTED",
+          "note": "Far more than 2,000 to 3,000: above 19,000 on the island by the end of the month.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive_2"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "unit_reserve",
+          "kind": "UNIT",
+          "label": "American reserve battalion",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4375,
+            "lon": 160.051
+          },
+          "overlays": [],
+          "note": "Moved on the afternoon of the 13th to an assembly area between the airfield and the ridge.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive",
+            "ibiblio_pearl_harbor_guadalcanal"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The night of 13 September",
+    "otherwise": {
+      "text": "That is not the order history records. Kawaguchi attacked again that night, with his battalions concentrated on the open ground of the ridge. The first night's attack had broken up in the jungle, and he meant not to be bogged down in it again.",
+      "sourceIds": [
+        "npshistory_from_makin_bougainville"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "b_co",
+        "label": "Raiders: centre company",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.45059,
+          "lon": 160.0465
+        },
+        "front": [
+          {
+            "lat": -9.45115,
+            "lon": 160.04507
+          },
+          {
+            "lat": -9.45005,
+            "lon": 160.04793
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "paras",
+        "label": "Parachutists",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.44881,
+          "lon": 160.05001
+        },
+        "front": [
+          {
+            "lat": -9.44962,
+            "lon": 160.0488
+          },
+          {
+            "lat": -9.44806,
+            "lon": 160.05123
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "a_co",
+        "label": "Raiders: company by the Lunga",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.45075,
+          "lon": 160.04231
+        },
+        "front": [
+          {
+            "lat": -9.45158,
+            "lon": 160.0409
+          },
+          {
+            "lat": -9.44994,
+            "lon": 160.04366
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "c_co",
+        "label": "Raiders: reserve company",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.44659,
+          "lon": 160.04642
+        },
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "guns",
+        "label": "American howitzers",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": -9.434,
+          "lon": 160.049
+        },
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_campaign_chapter"
+        ]
+      },
+      {
+        "forceId": "reserve",
+        "label": "American reserve battalion",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4375,
+          "lon": 160.051
+        },
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "engineers",
+        "label": "American engineers",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.44095,
+          "lon": 160.04596
+        },
+        "front": [
+          {
+            "lat": -9.44143,
+            "lon": 160.04555
+          },
+          {
+            "lat": -9.44052,
+            "lon": 160.04642
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "forceId": "m31",
+        "label": "Marines on the Ilu",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4495,
+          "lon": 160.0662
+        },
+        "front": [
+          {
+            "lat": -9.4533,
+            "lon": 160.066
+          },
+          {
+            "lat": -9.4457,
+            "lon": 160.0663
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "m35",
+        "label": "Marines in the west",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.439,
+          "lon": 159.984
+        },
+        "front": [
+          {
+            "lat": -9.4366,
+            "lon": 159.9838
+          },
+          {
+            "lat": -9.4414,
+            "lon": 159.9843
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "p400",
+        "label": "American P-400s",
+        "allegiance": "ENEMY",
+        "kind": "AIRCRAFT",
+        "strength": 3,
+        "counted": "aircraft",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_campaign_chapter",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "forceId": "k_main",
+        "label": "Main attack",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "featureId": "zone_main",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "forceId": "k_west",
+        "label": "Western column",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_guadalcanal_campaign_chapter"
+        ]
+      },
+      {
+        "forceId": "k_east",
+        "label": "Eastern attack",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "forceId": "aoba",
+        "label": "Aoba Battalion",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "nids_battle_guadalcanal_as"
+        ]
+      },
+      {
+        "forceId": "patrol",
+        "label": "Patrol",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 30,
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "npshistory_from_makin_bougainville"
+        ]
+      },
+      {
+        "forceId": "kuma",
+        "label": "Attack on the Ilu",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "oka",
+        "label": "Third force, probably Oka's",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "featureId": "site_oka",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "Laid out from the maps 'Edson's Ridge, First Phase' and 'Final Phase' in the Marine histories (Hough's Maps 19 and 20, Zimmerman's Map 9), by the scale in yards on Map 19, round the charted point of the ridge memorial, which Pacific Wrecks lists at Hill 123. The official histories do not number the knolls. Every line is a reconstruction, the dusk line is drawn whole where the maps show separate groups, and the place of the division command post is approximate.",
+      "marks": [
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -9.4468,
+              "lon": 160.0475
+            }
+          ],
+          "label": "Hill 123"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -9.45056,
+              "lon": 160.0502
+            }
+          ],
+          "label": "Hill 80"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.45158,
+              "lon": 160.0409
+            },
+            {
+              "lat": -9.44994,
+              "lon": 160.04366
+            }
+          ],
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.44914,
+              "lon": 160.04453
+            },
+            {
+              "lat": -9.44804,
+              "lon": 160.04739
+            },
+            {
+              "lat": -9.44761,
+              "lon": 160.04826
+            },
+            {
+              "lat": -9.44605,
+              "lon": 160.05069
+            }
+          ],
+          "label": "Line at dusk",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.44583,
+              "lon": 160.0455
+            },
+            {
+              "lat": -9.44685,
+              "lon": 160.04555
+            },
+            {
+              "lat": -9.44752,
+              "lon": 160.04642
+            },
+            {
+              "lat": -9.44779,
+              "lon": 160.04734
+            },
+            {
+              "lat": -9.44739,
+              "lon": 160.04842
+            },
+            {
+              "lat": -9.4468,
+              "lon": 160.04891
+            }
+          ],
+          "label": "Final line",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -9.44143,
+              "lon": 160.04271
+            }
+          ],
+          "label": "Division command post (approximate)",
+          "allegiance": "ENEMY"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_guadalcanal_campaign_chapter",
+        "pacificwrecks_bloody_ridge_edsons",
+        "npshistory_from_makin_bougainville",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The second attempt",
+        "when": "13 September, daylight to dusk",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": -9.44948,
+            "lon": 160.04677
+          },
+          "spanKm": 1.35
+        },
+        "shots": [
+          {
+            "text": "Through the daylight Kawaguchi's officers gathered battalions that the first night had scattered over the jungle. This time the attack would go in over the open ground of the ridge.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "k_main",
+                "from": {
+                  "lat": -9.45593,
+                  "lon": 160.04799
+                },
+                "to": {
+                  "lat": -9.45378,
+                  "lon": 160.04799
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "k_west",
+                "from": {
+                  "lat": -9.45539,
+                  "lon": 160.04366
+                },
+                "to": {
+                  "lat": -9.45338,
+                  "lon": 160.0442
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "a_co"
+              }
+            ],
+            "sourceIds": [
+              "npshistory_from_makin_bougainville"
+            ]
+          },
+          {
+            "text": "On the ridge the Americans drew back about 250 yards to higher ground: parachutists on their left, raiders in the centre and down to the Lunga, one company on the knoll behind.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "b_co",
+                "to": {
+                  "lat": -9.44857,
+                  "lon": 160.04596
+                },
+                "front": [
+                  {
+                    "lat": -9.44914,
+                    "lon": 160.04453
+                  },
+                  {
+                    "lat": -9.44804,
+                    "lon": 160.04739
+                  }
+                ],
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "MOVE",
+                "force": "paras",
+                "to": {
+                  "lat": -9.4468,
+                  "lon": 160.04947
+                },
+                "front": [
+                  {
+                    "lat": -9.44761,
+                    "lon": 160.04826
+                  },
+                  {
+                    "lat": -9.44605,
+                    "lon": 160.05069
+                  }
+                ],
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "HOLD",
+                "force": "a_co"
+              },
+              {
+                "kind": "HOLD",
+                "force": "c_co"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Behind them, howitzers registered on the ground to the south, and a reserve battalion waited between the ridge and the airfield.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "at": {
+                  "lat": -9.45271,
+                  "lon": 160.04826
+                },
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "HOLD",
+                "force": "reserve"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.4405,
+                "lon": 160.049
+              },
+              "spanKm": 3.4
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Out of the jungle",
+        "when": "13 September, after dark",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.44948,
+            "lon": 160.04677
+          },
+          "spanKm": 1.35
+        },
+        "shots": [
+          {
+            "text": "The attack opened after dark. A flare went up, and with no artillery to prepare the way two battalions went at the centre and right of the American line.",
+            "events": [
+              {
+                "kind": "ILLUMINATE",
+                "force": "k_main",
+                "at": {
+                  "lat": -9.44857,
+                  "lon": 160.04596
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44943,
+                  "lon": 160.04631
+                },
+                "front": [
+                  {
+                    "lat": -9.44989,
+                    "lon": 160.04512
+                  },
+                  {
+                    "lat": -9.44895,
+                    "lon": 160.04761
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_west",
+                "to": {
+                  "lat": -9.45069,
+                  "lon": 160.04426
+                },
+                "pace": "CHARGE",
+                "start": 0.3,
+                "end": 1
+              }
+            ],
+            "caveat": "The histories differ on the hour: Hough has the flare about 21:00 and Miller the first shells at 21:00, Zimmerman a first blow at 18:30, Hoffman the assault 'just after darkness fell', and the Japanese defence institute's paper gives 20:00. The 2,000 is Miller's estimate.",
+            "tally": [
+              {
+                "label": "Attacking the ridge",
+                "value": "about 2,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_brigade",
+              "said": "The artillery and most of the supplies could not be hauled over that trail and were left behind.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "npshistory_from_makin_bougainville",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "The company on the knoll threw the first rush back. But the second column found a gap beside it, cut off the end platoon and drove through.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44895,
+                  "lon": 160.04636
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "k_main",
+                  "b_co"
+                ],
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44943,
+                  "lon": 160.04631
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_west",
+                "to": {
+                  "lat": -9.44938,
+                  "lon": 160.04415
+                },
+                "pace": "CHARGE",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.44938,
+                  "lon": 160.04415
+                },
+                "text": "Gap between the companies"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_guadalcanal_campaign_chapter"
+            ]
+          },
+          {
+            "text": "The Americans bent their flank back along the western slope. Then their shells began to fall: one battery at 21:00, soon a second and a third.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "k_west",
+                "to": {
+                  "lat": -9.44782,
+                  "lon": 160.04463
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "b_co",
+                "to": {
+                  "lat": -9.44809,
+                  "lon": 160.04615
+                },
+                "front": [
+                  {
+                    "lat": -9.44728,
+                    "lon": 160.04517
+                  },
+                  {
+                    "lat": -9.44814,
+                    "lon": 160.04739
+                  }
+                ],
+                "start": 0.1,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.4405,
+                "lon": 160.049
+              },
+              "spanKm": 3.4
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_guadalcanal_campaign_chapter"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Into the guns",
+        "when": "13 September, 21:00 to 22:30",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.44948,
+            "lon": 160.04677
+          },
+          "spanKm": 1.35
+        },
+        "shots": [
+          {
+            "text": "The American colonel called the fire closer and closer, until it fell within 200 yards of his own line. The attack went on into it.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "k_main",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "HOLD",
+                "force": "b_co"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_campaign_chapter"
+            ]
+          },
+          {
+            "text": "Small parties got into the forward foxholes and cut the telephone lines, and mortars drummed the ridge.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44895,
+                  "lon": 160.04636
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "k_main",
+                  "b_co"
+                ],
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "k_west",
+                "target": "b_co",
+                "weapon": "MACHINE_GUNS"
+              },
+              {
+                "kind": "LOSS",
+                "force": "b_co",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "At 22:30, after a violent barrage, the attack shifted east. Shouting \"Gas attack!\" in English, the men came out of the jungle through smoke and drove the parachutists back along the ridge.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "k_east",
+                "from": {
+                  "lat": -9.44948,
+                  "lon": 160.05312
+                },
+                "to": {
+                  "lat": -9.44718,
+                  "lon": 160.05064
+                },
+                "front": [
+                  {
+                    "lat": -9.44782,
+                    "lon": 160.04993
+                  },
+                  {
+                    "lat": -9.44659,
+                    "lon": 160.05129
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "k_east",
+                "target": "paras",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "k_east",
+                  "paras"
+                ],
+                "start": 0.5,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "paras",
+                "to": {
+                  "lat": -9.44589,
+                  "lon": 160.04826
+                },
+                "front": [
+                  {
+                    "lat": -9.44632,
+                    "lon": 160.04793
+                  },
+                  {
+                    "lat": -9.44551,
+                    "lon": 160.04858
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_east",
+                "to": {
+                  "lat": -9.44739,
+                  "lon": 160.04966
+                },
+                "pace": "CHARGE",
+                "start": 0.75,
+                "end": 1
+              }
+            ],
+            "caveat": "Hough and Miller give 22:30; Hoffman has the assault go in at 22:00 across the whole ridge.",
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "npshistory_from_makin_bougainville",
+              "ibiblio_guadalcanal_campaign_chapter"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The last knoll",
+        "when": "13 to 14 September, 22:30 to 04:00",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.44728,
+            "lon": 160.04739
+          },
+          "spanKm": 0.75
+        },
+        "shots": [
+          {
+            "text": "The raiders in the centre, cut to about sixty and open on three sides, fell back on the last knoll behind a screen of shellfire. Their colonel ordered it held at all costs.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "MOVE",
+                "force": "c_co",
+                "to": {
+                  "lat": -9.44728,
+                  "lon": 160.04626
+                },
+                "front": [
+                  {
+                    "lat": -9.4468,
+                    "lon": 160.04553
+                  },
+                  {
+                    "lat": -9.44769,
+                    "lon": 160.04718
+                  }
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "b_co",
+                "to": {
+                  "lat": -9.44758,
+                  "lon": 160.04782
+                },
+                "front": [
+                  {
+                    "lat": -9.44774,
+                    "lon": 160.04728
+                  },
+                  {
+                    "lat": -9.44736,
+                    "lon": 160.04842
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "a_co",
+                "to": {
+                  "lat": -9.44629,
+                  "lon": 160.04558
+                },
+                "front": [
+                  {
+                    "lat": -9.44581,
+                    "lon": 160.04555
+                  },
+                  {
+                    "lat": -9.44672,
+                    "lon": 160.04555
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.1,
+                "end": 0.9
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.44948,
+                "lon": 160.04677
+              },
+              "spanKm": 1.35
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "npshistory_from_makin_bougainville",
+              "ibiblio_guadalcanal_campaign_chapter",
+              "pacificwrecks_bloody_ridge_edsons"
+            ]
+          },
+          {
+            "text": "More than a dozen times the battalions went up the slope. A flare showed the way each time, and each flare gave the American gunners their mark. They fired 1,992 rounds.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4468,
+                  "lon": 160.0475
+                },
+                "text": "Hill 123: the last knoll"
+              },
+              {
+                "kind": "ILLUMINATE",
+                "force": "k_main",
+                "at": {
+                  "lat": -9.44758,
+                  "lon": 160.04782
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY",
+                "start": 0.15,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44804,
+                  "lon": 160.04772
+                },
+                "pace": "CHARGE",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "k_main",
+                  "b_co"
+                ],
+                "start": 0.5,
+                "end": 0.75
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.44846,
+                  "lon": 160.04761
+                },
+                "pace": "WITHDRAW",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "c_co",
+                "target": "k_west",
+                "weapon": "MACHINE_GUNS"
+              }
+            ],
+            "caveat": "Hough says more than a dozen attacks, Miller about twelve. Hill 123 is Pacific Wrecks's name for the knoll; the official histories do not number it.",
+            "tally": [
+              {
+                "label": "American 105 mm rounds",
+                "value": "1,992",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "The barrage stood like a wall before the knoll. Those who got through it met rifles and automatic weapons at short range, and then the Marines hand to hand.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4468,
+                  "lon": 160.0475
+                },
+                "text": "Hill 123: the last knoll"
+              },
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "b_co",
+                "target": "k_main",
+                "weapon": "MACHINE_GUNS"
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_east",
+                "to": {
+                  "lat": -9.4468,
+                  "lon": 160.04891
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "k_east",
+                  "b_co"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "k_east",
+                "to": {
+                  "lat": -9.44739,
+                  "lon": 160.04966
+                },
+                "pace": "WITHDRAW",
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "k_main",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "k_east",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_campaign_chapter",
+              "npshistory_from_makin_bougainville"
+            ]
+          },
+          {
+            "text": "At 04:00 the American reserve began to come up in the dark, a company at a time. Two more attacks were broken by shellfire as the men assembled.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4468,
+                  "lon": 160.0475
+                },
+                "text": "Hill 123: the last knoll"
+              },
+              {
+                "kind": "MOVE",
+                "force": "reserve",
+                "to": {
+                  "lat": -9.44656,
+                  "lon": 160.04928
+                },
+                "front": [
+                  {
+                    "lat": -9.44723,
+                    "lon": 160.04901
+                  },
+                  {
+                    "lat": -9.44594,
+                    "lon": 160.04947
+                  }
+                ],
+                "via": [
+                  {
+                    "lat": -9.44589,
+                    "lon": 160.04826
+                  }
+                ]
+              },
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "k_main",
+                "weapon": "ARTILLERY",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "b_co"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.4405,
+                "lon": 160.049
+              },
+              "spanKm": 2.4
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_campaign_chapter",
+              "npshistory_from_makin_bougainville"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Past the ridge, and the flanks",
+        "when": "13 to 14 September, midnight to daybreak",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.44036,
+            "lon": 160.04691
+          },
+          "spanKm": 1.3
+        },
+        "shots": [
+          {
+            "text": "The Aoba Battalion, in the second line, passed through and went on past the ridge. A wall of fire stopped it just short of the American division's headquarters, and the attack was called off.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.44143,
+                  "lon": 160.04271
+                },
+                "text": "Division command post"
+              },
+              {
+                "kind": "ENTER",
+                "force": "aoba",
+                "from": {
+                  "lat": -9.45029,
+                  "lon": 160.04393
+                },
+                "to": {
+                  "lat": -9.44277,
+                  "lon": 160.04334
+                },
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "FIRE",
+                "force": "guns",
+                "target": "aoba",
+                "weapon": "ARTILLERY",
+                "start": 0.45,
+                "end": 0.9
+              },
+              {
+                "kind": "LOSS",
+                "force": "aoba",
+                "severity": "HEAVY",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "LEAVE",
+                "force": "aoba",
+                "to": {
+                  "lat": -9.44546,
+                  "lon": 160.0442
+                },
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "caveat": "The Aoba Battalion's advance is from the Japanese defence institute's paper (Saito, 2013); the American histories speak only of small parties behind the ridge. Its track is not recorded.",
+            "sourceIds": [
+              "nids_battle_guadalcanal_as",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "At 05:30 a patrol of some thirty got in among the engineers behind the ridge and took two machine-gun posts. At daylight it went back into the jungle, leaving ten dead.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.44143,
+                  "lon": 160.04271
+                },
+                "text": "Division command post"
+              },
+              {
+                "kind": "ENTER",
+                "force": "patrol",
+                "from": {
+                  "lat": -9.44546,
+                  "lon": 160.0442
+                },
+                "to": {
+                  "lat": -9.44154,
+                  "lon": 160.04609
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "patrol",
+                  "engineers"
+                ],
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "LOSS",
+                "force": "engineers",
+                "severity": "LIGHT",
+                "start": 0.5,
+                "end": 0.75
+              },
+              {
+                "kind": "LOSS",
+                "force": "patrol",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.75
+              },
+              {
+                "kind": "LEAVE",
+                "force": "patrol",
+                "to": {
+                  "lat": -9.44546,
+                  "lon": 160.0442
+                },
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "caveat": "Hough alone tells this; the ten are the bodies the Americans buried there.",
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "npshistory_from_makin_bougainville"
+            ]
+          },
+          {
+            "text": "The wings did no better. About midnight two companies struck the wired line on the Ilu plain to the east, and could not break it.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "kuma",
+                "from": {
+                  "lat": -9.452,
+                  "lon": 160.077
+                },
+                "to": {
+                  "lat": -9.4508,
+                  "lon": 160.068
+                },
+                "front": [
+                  {
+                    "lat": -9.453,
+                    "lon": 160.0679
+                  },
+                  {
+                    "lat": -9.4486,
+                    "lon": 160.0681
+                  }
+                ],
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "FIRE",
+                "force": "m31",
+                "target": "kuma",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "kuma",
+                "target": "m31",
+                "weapon": "RIFLES",
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "kuma",
+                "severity": "LIGHT",
+                "start": 0.65,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4457,
+                  "lon": 160.0663
+                },
+                "text": "Line wired in"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.45,
+                "lon": 160.069
+              },
+              "spanKm": 2.2
+            },
+            "caveat": "Miller's 'about two companies'; Hough says two reinforced companies. Which unit this was is not settled: Zimmerman names the First Battalion, 124th Infantry, Miller thinks perhaps the Ichiki rear echelon. The defence institute's paper says only that the right and left wings were stopped by barbed wire.",
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "nids_battle_guadalcanal_as"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Daylight",
+        "when": "14 September",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.44948,
+            "lon": 160.04677
+          },
+          "spanKm": 1.35
+        },
+        "shots": [
+          {
+            "text": "By daylight the attacks had dwindled to sniping. Three American P-400s came off the airfield and bombed and strafed the men below the ridge.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "p400",
+                "from": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "to": {
+                  "lat": -9.45136,
+                  "lon": 160.0492
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "p400",
+                "target": "k_main",
+                "weapon": "BOMBS",
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "ROUT",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.45593,
+                  "lon": 160.04799
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "k_west",
+                "to": {
+                  "lat": -9.45539,
+                  "lon": 160.04366
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "ROUT",
+                "force": "k_east",
+                "to": {
+                  "lat": -9.45593,
+                  "lon": 160.04799
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "p400",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.4405,
+                "lon": 160.049
+              },
+              "spanKm": 3.6
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_campaign_chapter",
+              "npshistory_from_makin_bougainville"
+            ]
+          },
+          {
+            "text": "In the west a third force, probably Colonel Oka's, did not strike until that afternoon. It came out of the jungle against a ridge above the coast road and was driven back down the slope.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "oka",
+                "from": {
+                  "lat": -9.4425,
+                  "lon": 159.973
+                },
+                "to": {
+                  "lat": -9.4392,
+                  "lon": 159.9829
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "oka",
+                  "m35"
+                ],
+                "start": 0.45,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "m35",
+                "target": "oka",
+                "weapon": "RIFLES",
+                "start": 0.3,
+                "end": 0.7
+              },
+              {
+                "kind": "ROUT",
+                "force": "oka",
+                "to": {
+                  "lat": -9.4425,
+                  "lon": 159.973
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.439,
+                "lon": 159.984
+              },
+              "spanKm": 2.6
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_campaign_chapter"
+            ]
+          },
+          {
+            "text": "That afternoon Kawaguchi admitted failure and ordered the retreat. The brigade went west, cutting a trail round the southern slopes of Mount Austen.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "k_main",
+                "to": {
+                  "lat": -9.493,
+                  "lon": 159.9842
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.493,
+                  "lon": 159.9842
+                },
+                "text": "Round Mount Austen"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.46,
+                "lon": 160.01
+              },
+              "spanKm": 12
+            },
+            "caveat": "'That afternoon' is Hoffman's. The Japanese monograph has the commander decide on the 15th to concentrate west of the Matanikau and await reinforcements.",
+            "sourceIds": [
+              "npshistory_from_makin_bougainville",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_japanese_monograph_no_2"
+            ]
+          },
+          {
+            "text": "The march took over a week. The men had gone into battle with a few days' rations, and wounded died along the way.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "k_west",
+                "to": {
+                  "lat": -9.493,
+                  "lon": 159.9842
+                }
+              },
+              {
+                "kind": "LEAVE",
+                "force": "k_east",
+                "to": {
+                  "lat": -9.493,
+                  "lon": 159.9842
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.493,
+                  "lon": 159.9842
+                },
+                "text": "Round Mount Austen, over a week"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.46,
+                "lon": 160.01
+              },
+              "spanKm": 12
+            },
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_brigade",
+              "said": "The men came into this with only a few days' rations.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Of some 2,000 who attacked the ridge, about 600 died on it. The brigade reported 633 killed and 505 wounded; the Marines on the ridge lost 31 killed, 103 wounded and nine missing.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "c_co"
+              },
+              {
+                "kind": "HOLD",
+                "force": "reserve"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4468,
+                  "lon": 160.0475
+                },
+                "text": "Hill 123"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -9.44728,
+                "lon": 160.04739
+              },
+              "spanKm": 0.75
+            },
+            "caveat": "Miller's figures; the Japanese count is their own report as he gives it. Zimmerman counts more than 600 dead found on and beside the ridge; Hoffman counts the raiders' and parachutists' losses differently, at 263 for the two battalions. Hoffman gives about 2,500 men as left for the main assault once a battalion was detailed to the Tenaru.",
+            "tally": [
+              {
+                "label": "Killed on the ridge",
+                "value": "about 600",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "The brigade's own report",
+                "value": "633 killed, 505 wounded",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Marines on the ridge",
+                "value": "31 killed, 103 wounded, 9 missing",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_brigade",
+              "said": "which leaves about twenty-five hundred men for the main assault",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "npshistory_from_makin_bougainville"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The attack failed; the brigade retreated west round Mount Austen, by its own report with 633 killed and 505 wounded.",
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    }
+  },
+  "editorialNote": "No free source records what was said in Kawaguchi's command post, and none names his staff well enough to give them a voice. The two advisers were not with him: Major General Futami stands for the Seventeenth Army's orders and estimates, and Colonel Oka, whose force was more than thirty miles to the west on 8 September, for the detachment's own plan; their words are reconstructions from the U.S. Army and Marine Corps histories, a U.S. Marine Corps History Division study of the raiders, and a paper of Japan's National Institute for Defense Studies. What happened to the first night's attack comes from the Marine Corps study. The sources do not record that Kawaguchi weighed the options of postponing or breaking off on the 13th: they say only that he wanted to delay the first attack and could not, and that he decided on the 15th to withdraw west, so those two options are reconstructed from the army's orders and the sources' later accounts. Tasimboko is not in the gazetteers used and is plotted at Taivu Point, which the histories place beside it; the main body's position is approximate. The coastline, streams and relief are modern. Staging: no free photograph from the Japanese side with a reliable date and licence was found, so every exhibit in the tray is a reconstruction set out from the histories named above, not a document of the time. No period map was found, so none is laid under the chart; the roads and relief are modern open data.",
+  "sources": [
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive",
+      "title": "Guadalcanal: The First Offensive, ch. V (Increasing Air and Ground Action)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-5.html",
+      "publisher": "US Army Center of Military History via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive_2",
+      "title": "Guadalcanal: The First Offensive, ch. VI (The October Counteroffensive)",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-6.html",
+      "publisher": "US Army Center of Military History via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal",
+      "title": "Pearl Harbor to Guadalcanal, Part VI ch. 5 (The Battle of the Ridge)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-5.html",
+      "publisher": "USMC Historical Branch via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "npshistory_from_makin_bougainville",
+      "title": "From Makin to Bougainville: Marine Raiders in the Pacific War, Edson's Ridge",
+      "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003130-00/sec7.htm",
+      "publisher": "USMC History and Museums Division (Maj Jon T. Hoffman), NPS copy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "npshistory_from_makin_bougainville_2",
+      "title": "From Makin to Bougainville: Marine Raiders in the Pacific War, Tasimboko",
+      "url": "https://npshistory.com/publications/wapa/npswapa/extContent/usmc/pcn-190-003130-00/sec6.htm",
+      "publisher": "USMC History and Museums Division (Maj Jon T. Hoffman), NPS copy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nids_battle_guadalcanal_as",
+      "title": "Battle for Guadalcanal: As Viewed from the Perspective of the Concentration of Forces (T. Saito), 2013 International Forum on War History: Proceedings",
+      "url": "https://www.nids.mod.go.jp/english/event/forum/pdf/2013/07.pdf",
+      "publisher": "National Institute for Defense Studies, Japan Ministry of Defense",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_campaign_chapter",
+      "title": "The Guadalcanal Campaign, Chapter V: The Battle of the Ridge (Zimmerman)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-5.html",
+      "publisher": "HyperWar (USMC Historical Division monograph text)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_first_offensive_marine",
+      "title": "First Offensive: The Marine Campaign for Guadalcanal, 'September and the Ridge'",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Guadalcanal/index.html",
+      "publisher": "HyperWar / USMC History and Museums Division (Shaw)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_japanese_monograph_no_2",
+      "title": "Japanese Monograph No. 45, History of Imperial General Headquarters, Army Section",
+      "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+      "publisher": "HyperWar Foundation (US Army Japan, Foreign Histories Division)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "pwencycl_futami_akisaburo",
+      "title": "Futami Akisaburo",
+      "url": "http://pwencycl.kgbudge.com/F/u/Futami_Akisaburo.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "generals_oka_akinosuke",
+      "title": "Oka, Akinosuke",
+      "url": "https://generals.dk/general/Oka/Akinosuke/Japan.html",
+      "publisher": "Generals.dk (The Generals of WWII)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "generals_generals_wwii_kawaguchi",
+      "title": "The Generals of WWII: Kawaguchi, Kiyotake",
+      "url": "https://generals.dk/general/Kawaguchi/Kiyotake/Japan.html",
+      "publisher": "generals.dk",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_kawaguchi_portrait",
+      "title": "Kiyotake Kawaguchi.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Kiyotake_Kawaguchi.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "wikipedia_flag_of_japan",
+      "title": "Flag of Japan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+      "publisher": "Wikipedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_oka_portrait",
+      "title": "Akinosuke Oka.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Akinosuke_Oka.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "pacificwrecks_bloody_ridge_edsons",
+      "title": "Bloody Ridge (Edson's Ridge), Guadalcanal",
+      "url": "https://pacificwrecks.com/location/solomons_guadalcanal_bloody_ridge.html",
+      "publisher": "Pacific Wrecks",
+      "kind": "SECONDARY"
+    }
+  ]
+}

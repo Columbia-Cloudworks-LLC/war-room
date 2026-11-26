@@ -1,0 +1,437 @@
+{
+ "sources": [
+  {
+   "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+   "title": "The German Campaign in Russia: Planning and Operations (1940-1942), DA Pam 20-261a (archive.org copy, full text)",
+   "publisher": "Department of the Army (German Report Series), 1955",
+   "kind": "OFFICIAL_HISTORY"
+  },
+  {
+   "url": "https://wolfsschanze.pl/en/location-and-construction/",
+   "title": "Wolf's Lair: location and construction",
+   "publisher": "wolfsschanze.pl (visitor site; states it is not the operator's official website)",
+   "kind": "SECONDARY"
+  },
+  {
+   "url": "https://worldwartwodaily.filminspector.com/2018/05/august-4-1941-hitler-at-front.html",
+   "title": "Monday 4 August 1941 (World War Two Daily)",
+   "publisher": "World War Two Daily blog",
+   "kind": "SECONDARY"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Hitler's field headquarters, the Wolfsschanze, stood in the Gierłoż forest about 8 km east of Kętrzyn (then Rastenburg), East Prussia.",
+   "evidence": [
+    {
+     "url": "https://wolfsschanze.pl/en/location-and-construction/",
+     "quote": "It was built in the Gierłoż forest in former East Prussia, about 8 km east of Kętrzyn (then Rastenburg), in the Masurian Lake District.",
+     "locator": "'What is the Wolf's Lair?'; coords: Nominatim 'Gierłoż' -> OSM node 31524797 (village; Wolfsschanze is in its forest, so the village point is the nearest gazetteer place)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.07857,
+    "lon": 21.49359
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Hitler arrived at the Wolfsschanze with his staff on 24 June 1941, two days after the invasion began.",
+   "evidence": [
+    {
+     "url": "https://wolfsschanze.pl/en/location-and-construction/",
+     "quote": "Hitler arrived at the Wolf’s Lair with his staff on 24 June 1941, two days after the attack on the Soviet Union began.",
+     "locator": "'A short history of the headquarters'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Army High Command (OKH) headquarters was at Mamerki, the German Mauerwald, a short distance from the Wolfsschanze.",
+   "evidence": [
+    {
+     "url": "https://wolfsschanze.pl/en/location-and-construction/",
+     "quote": "the headquarters of the German Army High Command (OKH), with well-preserved bunkers, a museum and an observation tower.",
+     "locator": "'What else to see nearby' (entry reads 'Mamerki (Mauerwald)'); page lists it as a nearby site, no distance given; coords: Nominatim 'Mamerki' -> OSM node 3009664924 (isolated_dwelling named Mamerki, gmina Węgorzewo)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.19,
+    "lon": 21.6513889
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Hitler flew to Army Group Centre's headquarters at Borisov on 4 August 1941 to confer with Bock.",
+   "evidence": [
+    {
+     "url": "https://worldwartwodaily.filminspector.com/2018/05/august-4-1941-hitler-at-front.html",
+     "quote": "Adolf Hitler on 4 August 1941 makes one of his rare visits to an army group headquarters when he flies to visit Field Marshal Fedor von Bock at Borisov.",
+     "locator": "entry 'Monday 4 August 1941' (blog; single SECONDARY source, not corroborated by a primary text I could open); coords: Nominatim 'Barysaw' -> OSM relation 1749244 (city; Borisov)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.2240665,
+    "lon": 28.5117849
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "On 4 August 1941 Hitler and his staff visited Army Group Center headquarters (place not named in this passage).",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The first of these conferences took place on 4 August, when Hitler and his staff visited Army Group Center headquarters.",
+     "locator": "Chapter 4, 'Hitler's Vacillation Over Strategy', p. 61"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Hitler's order to Army Group Center of 30 July (Directive 34) was to switch to the defensive so its two panzer groups could be withdrawn and rehabilitated.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "Army Group Center to switch to the defensive so that its two panzer groups could be withdrawn and rehabilitated;",
+     "locator": "Chapter 4, Directive No. 34, p. 59-60; coords: Nominatim 'Smolensk' -> OSM relation 3339993 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.7789701,
+    "lon": 32.0471812
+   }
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "AT_THE_TIME",
+   "text": "Strong Soviet counterthrusts near Yelnya were held off by Army Group Center in heavy fighting that lasted until 8 August.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "thrusts near Yelnya were held off during heavy fighting lasting until 8 August.",
+     "locator": "Chapter 4, 'Army Memorandum of 18 August', p. 65; coords: Nominatim 'Yelnya' -> OSM relation 3480659 (town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.5764954,
+    "lon": 33.1891698
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "German local attacks near Rogachev and Roslavl removed immediate threats to the southern flank of Army Group Center and to Yelnya in early August.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "German local attacks near Rogachev and Roslavl eliminated immediate threats and relieved the pressure against the southern flank of the army group and against Yelnya.",
+     "locator": "Chapter 4, p. 65; coords: Nominatim 'Roslavl' -> OSM relation 2296886 (town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 53.9483965,
+    "lon": 32.8606696
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Second Panzer Group was pulled out of the line by 8 August and Third Panzer Group by about 10 August, to be rehabilitated; completion was expected between 15 and 20 August.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The entire Second Panzer Group was pulled out of the line by 8 August, and the Third Panzer Group followed two days later.",
+     "locator": "Chapter 4, p. 65"
+    },
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "It was anticipated that the rehabilitation of these armored units would be completed between 15 and 20 August.",
+     "locator": "Chapter 4, p. 65"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "By 8 August the German staff believed the Russians had decided to go over to the defensive and were preparing the line Bryansk-Vyazma-Rzhev for an all-out defense.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "at that time they apparently decided to switch to the defensive with the intention of preparing the line Bryansk-Vyazma-Rzhev for an all-out defense.",
+     "locator": "Chapter 4, p. 65; coords: Nominatim 'Vyazma' -> OSM relation 4308268 (town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 55.2103563,
+    "lon": 34.2995187
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Army's memorandum of 18 August warned that the Russians were massing their forces opposite Army Group Center in anticipation of a German drive on Moscow.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The Russians were massing their forces opposite Army Group Center in anticipation of a German drive on Moscow.",
+     "locator": "Chapter 4, 'Army Memorandum of 18 August 1941', p. 66; coords: Nominatim 'Moscow' -> OSM relation 2555133 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 55.7505412,
+    "lon": 37.6174782
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Army memorandum of 18 August expected the Russians to withdraw from salients such as the one near Gomel to shorten their lines.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "Russian forces then stationed in salients protruding into the German lines, such as those near Gomel, would probably be withdrawn to shorten the lines",
+     "locator": "Chapter 4, p. 66; coords: Nominatim 'Gomel' -> OSM relation 163244 (city, Homyel)"
+    }
+   ],
+   "coordinates": {
+    "lat": 52.4238936,
+    "lon": 31.0131698
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The OKH plan of 18 August would deploy a southern attack force of 12 infantry and 6 armored or motorized divisions on an 80-mile front from Bryansk to Roslavl.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "This force would be composed of 12 infantry and 6 armored and/or motorized infantry divisions deployed along an 80-mile front extending from Bryansk to Roslavl.",
+     "locator": "Chapter 4, 'Suggested distribution of forces', p. 68; coords: Nominatim 'Bryansk' -> OSM relation 2401506 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 53.2423778,
+    "lon": 34.3668288
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The OKH plan would hold a central front east of Smolensk with 10 infantry divisions over a sector 95 miles wide.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "East of Smolensk, 10 infantry divisions would cover a defensive sector 95 miles wide.",
+     "locator": "Chapter 4, p. 68; coords: Nominatim 'Smolensk' -> OSM relation 3339993 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 54.7789701,
+    "lon": 32.0471812
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The OKH plan would assemble a northern attack force southwest of Bely and west of Toropets, the latter having first to eliminate the Russian salient around Velikiye Luki.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "a southern group composed of 6 infantry and 2 armored and/or motorized infantry divisions jumping off from the area southwest of Bely and a northern group assembled west of Toropez",
+     "locator": "Chapter 4, p. 68; coords: Nominatim 'Velikiye Luki' -> OSM relation 1724617 (city)"
+    },
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The latter group would have to eliminate the Russian salient around Velikye Luki in a preliminary move.",
+     "locator": "Chapter 4, p. 68"
+    }
+   ],
+   "coordinates": {
+    "lat": 56.342361,
+    "lon": 30.527922
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The OKH memorandum expected elements of Sixth Army to reach the Dnepr north of Kiev by early September, with Seventeenth Army forcing crossings farther south.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "to reach the Dnepr north of Kiev and Seventeenth Army was to force river crossings farther to the south.",
+     "locator": "Chapter 4, p. 69 (sentence begins at foot of p. 68: elements of Sixth Army, by early September); coords: Nominatim 'Kyiv' -> OSM relation 421866 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 50.4500336,
+    "lon": 30.5241361
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "At the end of July Sixth Army was stalled west of Kiev, held up by the Russian Fifth Army in the Pripyat Marshes.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "Sixth Army was still unable to make headway against the Russian Fifth Army in the Pripyat Marshes and was stalled west of Kiev.",
+     "locator": "Chapter 4, 'The Situation Toward the End of July 1941', p. 57; coords: Nominatim 'Kyiv' -> OSM relation 421866 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 50.4500336,
+    "lon": 30.5241361
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "In early August Army Group North's infantry divisions had closed up with the two panzer corps along the Luga River and near Novgorod.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "most of the infantry divisions had succeeded in closing with the two panzer corps along the Luga River and near Novogorod.",
+     "locator": "Chapter 4, 'Directive No. 34 situation' section, p. 58; coords: Nominatim 'Luga Leningrad Oblast' -> OSM relation 2705630 (town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 58.735699,
+    "lon": 29.8475013
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Army Group North began a three-pronged attack on Leningrad on 10 August, from Lake Ilmen, from the Luga area and from the west.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The Army Group North drive began on 10 August",
+     "locator": "Chapter 4, p. 65; coords: Nominatim 'Saint Petersburg' -> OSM relation 421007 (city; Leningrad)"
+    },
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "One force thrust northward from Lake Ilmen, a second one from the Luga area, and a third one approached Leningrad from the west.",
+     "locator": "Chapter 4, p. 65"
+    }
+   ],
+   "coordinates": {
+    "lat": 59.938732,
+    "lon": 30.316229
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The OKH memorandum expected Army Group North to complete the encirclement of Leningrad by the end of August and then try to link up with the Finns.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "Army Group North was to complete the encirclement of Leningrad by the end of August, and its forces would then attempt to establish contact with the Finns.",
+     "locator": "Chapter 4, p. 69; coords: Nominatim 'Saint Petersburg' -> OSM relation 421007 (city; Leningrad)"
+    }
+   ],
+   "coordinates": {
+    "lat": 59.938732,
+    "lon": 30.316229
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "A 27 July German intelligence summary placed 10 Soviet divisions west of Vyazma blocking the road to Moscow and 10 newly formed divisions around Moscow.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "mentioned the presence of 10 newly formed divisions in the area around Moscow. Another major body of troops stood west of Vyazma where 10 divisions blocked the road to Moscow.",
+     "locator": "Chapter 4, summary attached to Directive 34, p. 59; coords: Nominatim 'Vyazma' -> OSM relation 4308268 (town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 55.2103563,
+    "lon": 34.2995187
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "The same summary placed a Soviet force of 9 infantry and 2 armored divisions attacking Army Group Center's southern flank northwest of Gomel.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "A Soviet force of 9 infantry and 2 armored divisions was attacking the southern flank of Army Group Center northwest of Gomel.",
+     "locator": "Chapter 4, p. 59; coords: Nominatim 'Gomel' -> OSM relation 163244 (city, Homyel)"
+    }
+   ],
+   "coordinates": {
+    "lat": 52.4238936,
+    "lon": 31.0131698
+   }
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "AT_THE_TIME",
+   "text": "Hitler's order of 21 August required Army Group Center to destroy the Russian Fifth Army so Army Group South could resume its advance toward Rostov and Kharkov.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "because the liquidation of this force was the only means of assuring that Army Group South could resume its advance toward Rostov and Kharkov.",
+     "locator": "Chapter 4, 'Hitler's Decision', p. 70; coords: Nominatim 'Kharkiv' -> OSM relation 3154746 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.9923181,
+    "lon": 36.2310146
+   }
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "After the diversion Second Panzer Group had to march 400 miles before it could re-establish contact with Army Group Center.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The Second Panzer Group had to march 400 miles before it could reestablish contact with Army Group Center.",
+     "locator": "Chapter 5, 'The Diversion and Reassembly'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In December 1941 Fourth Panzer Group came within 25 miles of Moscow before it was stopped at Krasnaya Polyana.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/MManuals/UsArmyWwiiGermanPlanOpsRussia1940-421955.pdf",
+     "quote": "The Fourth Panzer Group came to within 25 miles of Moscow when it was stopped at Krasnaya Polyana.",
+     "locator": "Chapter 6, December 1941; coords: Nominatim 'Moscow' -> OSM relation 2555133 (city)"
+    }
+   ],
+   "coordinates": {
+    "lat": 55.7505412,
+    "lon": 37.6174782
+   }
+  }
+ ],
+ "notFound": [
+  "Army Group Centre headquarters at Borisov: only a blog (SECONDARY) names Borisov for 4 August 1941; Halder diary OCR (archive.org HalderWarJournal) has no clean Borisov HQ entry; Nominatim has only the city Barysaw.",
+  "OKH 'near Angerburg': the Mauerwald/Angerburg link and the OKH-to-Wolfsschanze distance were not stated by any free page I could open (wolfsschanze.pl only says 'nearby'; Mamerki coordinate is a hamlet node).",
+  "Positions of the four panzer groups' headquarters on about 21 August: DAP gives rehabilitation timing and areas (Roslavl, Velizh, Bely) but no HQ places for 21 August.",
+  "Soviet fronts as they actually were (Southwestern Front at Kiev, Central/Bryansk, Western, Reserve) with places: not found in a free source; only the German labels (Army Group West/Northwest) and German-estimated divisions appear in DAP.",
+  "Lokhvitsa and the Kiev junction: not in the DAP text read here or a clean Halder passage; Lokhvytsia gazetteer hit (OSM relation 18328893) exists but no source quote.",
+  "Distance Smolensk to Moscow and railheads to the front: only 'Moscow was but 40 miles away' (late Nov 1941) and the Halder 'Vyazma railhead' note were seen; no stated Smolensk-Moscow figure, no railhead distances.",
+  "Dnieper, Desna and Dvina lines on 21 August: general course only in DAP (Dnepr-Dvina limit); no precise line positions, so no coordinates given.",
+  "Halder diary quotes were not used: the archive.org OCR is too corrupt (doubled text, misspellings) to quote character for character."
+ ]
+}

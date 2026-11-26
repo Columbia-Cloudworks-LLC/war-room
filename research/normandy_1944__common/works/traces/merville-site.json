@@ -1,0 +1,1441 @@
+{
+ "sheet": {
+  "title": "IGN air photograph, BD ORTHO Historique, layer ORTHOIMAGERY.ORTHOPHOTOS.1950-1965, the Merville battery ground (file ign-1947-merville-battery-site.png, cut at 0.60 m per pixel)",
+  "tracedFrom": "IGN BD ORTHO Historique, mission 1947_F 1411-1612_P_25000, acquired 9 to 28 August 1947, orthorectified (WMS GetMap cut, file ign-1947-merville-battery-site.png)",
+  "whose": "AFTER",
+  "image": "research/normandy_1944__common/works/maps/ign-1947-merville-battery-site.png",
+  "pageUrl": "https://cartes.gouv.fr/catalogue/dataset/IGNF_BD-ORTHO-HISTO",
+  "imageUrl": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+  "informationDated": "August 1947 (9 to 28 August for this mission); the 1944 ground is only inferred",
+  "fit": {
+   "points": 0,
+   "rmsMetres": null,
+   "worstMetres": null,
+   "holdoutRmsMetres": null,
+   "why": "georeferenced by construction: an exact EPSG:4326 rectangle (sidecar ign-1947-merville-battery-site.bbox.json), pixel to lon/lat linear. The bbox is the IGN service's own; its absolute accuracy was not surveyed, but two bridges read off the sheet (canal bridge, Orne bridge) lie within about 12 m of the OpenStreetMap bridges."
+  },
+  "georeference": {
+   "lon": [
+    8.249312557286888e-06,
+    0.0,
+    -0.207
+   ],
+   "lat": [
+    0.0,
+    -5.401234567902353e-06,
+    49.276
+   ]
+  },
+  "sheetPx": [
+   2182,
+   2592
+  ],
+  "pixelMetres": 0.599,
+  "note": "This 2182 x 2592 px cut (49.262 to 49.276 N, 0.207 to 0.189 W) was fetched for this trace: the earlier sheet ign-1947-merville-battery.png ends at 49.270 N and does not reach the battery, which stands at about 49.2694 N, 0.1978 W (Wikipedia coordinates, used only to find the place)."
+ },
+ "lines": [
+  {
+   "id": "merville_site_casemate_1",
+   "legend": "concrete structure standing in the battery ground (air photograph, no legend)",
+   "means": "a casemate of the Merville battery as it stands in August 1947: a large concrete block casting a shadow; three show the same L plan (a long pale wall and a shorter return) with a dark shadow beside them",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1058,
+    1181
+   ],
+   "position": {
+    "lat": 49.269621,
+    "lon": -0.198272
+   },
+   "note": "L-shaped concrete structure with its shadow, clear. The sheet prints no number or gun; the numbering 1 to 3 here is mine, in no relation to the 9th Battalion's numbering. Centre of the structure to about 3 px (2 m).",
+   "confidence": "SEEN"
+  },
+  {
+   "id": "merville_site_casemate_2",
+   "legend": "concrete structure standing in the battery ground (air photograph, no legend)",
+   "means": "a casemate of the Merville battery as it stands in August 1947: a large concrete block casting a shadow; three show the same L plan (a long pale wall and a shorter return) with a dark shadow beside them",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1136,
+    1169
+   ],
+   "position": {
+    "lat": 49.269686,
+    "lon": -0.197629
+   },
+   "note": "L-shaped concrete structure with its shadow, clear. The sheet prints no number or gun; the numbering 1 to 3 here is mine, in no relation to the 9th Battalion's numbering. Centre of the structure to about 3 px (2 m).",
+   "confidence": "SEEN"
+  },
+  {
+   "id": "merville_site_casemate_3",
+   "legend": "concrete structure standing in the battery ground (air photograph, no legend)",
+   "means": "a casemate of the Merville battery as it stands in August 1947: a large concrete block casting a shadow; three show the same L plan (a long pale wall and a shorter return) with a dark shadow beside them",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1017,
+    1260
+   ],
+   "position": {
+    "lat": 49.269194,
+    "lon": -0.19861
+   },
+   "note": "L-shaped concrete structure with its shadow, clear. The sheet prints no number or gun; the numbering 1 to 3 here is mine, in no relation to the 9th Battalion's numbering. Centre of the structure to about 3 px (2 m).",
+   "confidence": "SEEN"
+  },
+  {
+   "id": "merville_site_casemate_4a",
+   "legend": "candidate for the fourth casemate (air photograph, no legend)",
+   "means": "one of three objects, each a candidate for the fourth casemate: the sheet shows only three structures with the clear L plan, and four casemates are known from other sources",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1203,
+    1312
+   ],
+   "position": {
+    "lat": 49.268914,
+    "lon": -0.197076
+   },
+   "note": "CANDIDATE, do not draw as certain. pale wall about 20 m long at the foot of a broad dark shadow, 95 m south-south-east of casemate 2; no L plan (the point is the middle of the shadow and wall together, to about 8 px). At most one of the three is the fourth casemate; the others may be a command post, a magazine or heaps of rubble.",
+   "confidence": "CANDIDATE"
+  },
+  {
+   "id": "merville_site_casemate_4b",
+   "legend": "candidate for the fourth casemate (air photograph, no legend)",
+   "means": "one of three objects, each a candidate for the fourth casemate: the sheet shows only three structures with the clear L plan, and four casemates are known from other sources",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1114,
+    1360
+   ],
+   "position": {
+    "lat": 49.268654,
+    "lon": -0.19781
+   },
+   "note": "CANDIDATE, do not draw as certain. pale wall about 20 m long with a dark shadow beside it, 113 m south of casemate 1; no L plan. At most one of the three is the fourth casemate; the others may be a command post, a magazine or heaps of rubble.",
+   "confidence": "CANDIDATE"
+  },
+  {
+   "id": "merville_site_casemate_4c",
+   "legend": "candidate for the fourth casemate (air photograph, no legend)",
+   "means": "one of three objects, each a candidate for the fourth casemate: the sheet shows only three structures with the clear L plan, and four casemates are known from other sources",
+   "side": "GERMAN",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "CASEMATE",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    1252,
+    1168
+   ],
+   "position": {
+    "lat": 49.269691,
+    "lon": -0.196672
+   },
+   "note": "CANDIDATE, do not draw as certain. dark shadow with a pale ridge and a pale path beside it, 70 m east of casemate 2, at the edge of the pale entrance road; the least like a casemate of the three. At most one of the three is the fourth casemate; the others may be a command post, a magazine or heaps of rubble.",
+   "confidence": "CANDIDATE"
+  },
+  {
+   "id": "merville_site_hedge_A",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     696,
+     1437
+    ],
+    [
+     754,
+     1449
+    ],
+    [
+     851,
+     1479
+    ],
+    [
+     858,
+     1476
+    ],
+    [
+     895,
+     1479
+    ],
+    [
+     1141,
+     1558
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.268238,
+     "lon": -0.201258
+    },
+    {
+     "lat": 49.268174,
+     "lon": -0.20078
+    },
+    {
+     "lat": 49.268012,
+     "lon": -0.19998
+    },
+    {
+     "lat": 49.268028,
+     "lon": -0.199922
+    },
+    {
+     "lat": 49.268012,
+     "lon": -0.199617
+    },
+    {
+     "lat": 49.267585,
+     "lon": -0.197588
+    }
+   ],
+   "lengthM": 278,
+   "note": "hedge running east-south-east from the corner at 696,1437 (a field boundary south-west of the battery). Nearest point 198 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 198
+  },
+  {
+   "id": "merville_site_hedge_B",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     698,
+     1436
+    ],
+    [
+     691,
+     1446
+    ],
+    [
+     645,
+     1632
+    ],
+    [
+     627,
+     1650
+    ],
+    [
+     600,
+     1800
+    ],
+    [
+     572,
+     2029
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.268244,
+     "lon": -0.201242
+    },
+    {
+     "lat": 49.26819,
+     "lon": -0.2013
+    },
+    {
+     "lat": 49.267185,
+     "lon": -0.201679
+    },
+    {
+     "lat": 49.267088,
+     "lon": -0.201828
+    },
+    {
+     "lat": 49.266278,
+     "lon": -0.20205
+    },
+    {
+     "lat": 49.265041,
+     "lon": -0.202281
+    }
+   ],
+   "lengthM": 368,
+   "note": "hedge from that corner south; below about y 1650 it is a thin fence or track line rather than a tree hedge. Nearest point 273 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 273
+  },
+  {
+   "id": "merville_site_hedge_C",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     187,
+     1556
+    ],
+    [
+     391,
+     1601
+    ],
+    [
+     404,
+     1596
+    ],
+    [
+     416,
+     1598
+    ],
+    [
+     420,
+     1606
+    ],
+    [
+     437,
+     1610
+    ],
+    [
+     629,
+     1652
+    ],
+    [
+     658,
+     1655
+    ],
+    [
+     680,
+     1665
+    ],
+    [
+     722,
+     1670
+    ],
+    [
+     774,
+     1683
+    ],
+    [
+     953,
+     1710
+    ],
+    [
+     1031,
+     1715
+    ],
+    [
+     1037,
+     1712
+    ],
+    [
+     1090,
+     1720
+    ],
+    [
+     1157,
+     1720
+    ],
+    [
+     1241,
+     1740
+    ],
+    [
+     1275,
+     1756
+    ],
+    [
+     1336,
+     1755
+    ],
+    [
+     1383,
+     1748
+    ],
+    [
+     1492,
+     1743
+    ],
+    [
+     1498,
+     1742
+    ],
+    [
+     1504,
+     1734
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.267596,
+     "lon": -0.205457
+    },
+    {
+     "lat": 49.267353,
+     "lon": -0.203775
+    },
+    {
+     "lat": 49.26738,
+     "lon": -0.203667
+    },
+    {
+     "lat": 49.267369,
+     "lon": -0.203568
+    },
+    {
+     "lat": 49.267326,
+     "lon": -0.203535
+    },
+    {
+     "lat": 49.267304,
+     "lon": -0.203395
+    },
+    {
+     "lat": 49.267077,
+     "lon": -0.201811
+    },
+    {
+     "lat": 49.267061,
+     "lon": -0.201572
+    },
+    {
+     "lat": 49.267007,
+     "lon": -0.20139
+    },
+    {
+     "lat": 49.26698,
+     "lon": -0.201044
+    },
+    {
+     "lat": 49.26691,
+     "lon": -0.200615
+    },
+    {
+     "lat": 49.266764,
+     "lon": -0.199138
+    },
+    {
+     "lat": 49.266737,
+     "lon": -0.198495
+    },
+    {
+     "lat": 49.266753,
+     "lon": -0.198445
+    },
+    {
+     "lat": 49.26671,
+     "lon": -0.198008
+    },
+    {
+     "lat": 49.26671,
+     "lon": -0.197456
+    },
+    {
+     "lat": 49.266602,
+     "lon": -0.196763
+    },
+    {
+     "lat": 49.266515,
+     "lon": -0.196482
+    },
+    {
+     "lat": 49.266521,
+     "lon": -0.195979
+    },
+    {
+     "lat": 49.266559,
+     "lon": -0.195591
+    },
+    {
+     "lat": 49.266586,
+     "lon": -0.194692
+    },
+    {
+     "lat": 49.266591,
+     "lon": -0.194643
+    },
+    {
+     "lat": 49.266634,
+     "lon": -0.194593
+    }
+   ],
+   "lengthM": 809,
+   "note": "the long hedge south of the battery (the line of fields at about y 1600 to 1750). Nearest point 298 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 298
+  },
+  {
+   "id": "merville_site_hedge_D",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     953,
+     1722
+    ],
+    [
+     923,
+     1888
+    ],
+    [
+     915,
+     1966
+    ],
+    [
+     910,
+     1977
+    ],
+    [
+     902,
+     2048
+    ],
+    [
+     905,
+     2055
+    ],
+    [
+     898,
+     2083
+    ],
+    [
+     889,
+     2098
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.266699,
+     "lon": -0.199138
+    },
+    {
+     "lat": 49.265802,
+     "lon": -0.199386
+    },
+    {
+     "lat": 49.265381,
+     "lon": -0.199452
+    },
+    {
+     "lat": 49.265322,
+     "lon": -0.199493
+    },
+    {
+     "lat": 49.264938,
+     "lon": -0.199559
+    },
+    {
+     "lat": 49.2649,
+     "lon": -0.199534
+    },
+    {
+     "lat": 49.264749,
+     "lon": -0.199592
+    },
+    {
+     "lat": 49.264668,
+     "lon": -0.199666
+    }
+   ],
+   "lengthM": 231,
+   "note": "hedge running south from hedge C. Nearest point 314 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 314
+  },
+  {
+   "id": "merville_site_hedge_D2",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     537,
+     2031
+    ],
+    [
+     578,
+     2040
+    ],
+    [
+     609,
+     2037
+    ],
+    [
+     675,
+     2048
+    ],
+    [
+     680,
+     2052
+    ],
+    [
+     806,
+     2065
+    ],
+    [
+     882,
+     2082
+    ],
+    [
+     895,
+     2076
+    ],
+    [
+     907,
+     2077
+    ],
+    [
+     936,
+     2083
+    ],
+    [
+     940,
+     2095
+    ],
+    [
+     980,
+     2104
+    ],
+    [
+     988,
+     2093
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.26503,
+     "lon": -0.20257
+    },
+    {
+     "lat": 49.264981,
+     "lon": -0.202232
+    },
+    {
+     "lat": 49.264998,
+     "lon": -0.201976
+    },
+    {
+     "lat": 49.264938,
+     "lon": -0.201432
+    },
+    {
+     "lat": 49.264917,
+     "lon": -0.20139
+    },
+    {
+     "lat": 49.264846,
+     "lon": -0.200351
+    },
+    {
+     "lat": 49.264755,
+     "lon": -0.199724
+    },
+    {
+     "lat": 49.264787,
+     "lon": -0.199617
+    },
+    {
+     "lat": 49.264782,
+     "lon": -0.199518
+    },
+    {
+     "lat": 49.264749,
+     "lon": -0.199279
+    },
+    {
+     "lat": 49.264684,
+     "lon": -0.199246
+    },
+    {
+     "lat": 49.264636,
+     "lon": -0.198916
+    },
+    {
+     "lat": 49.264695,
+     "lon": -0.19885
+    }
+   ],
+   "lengthM": 284,
+   "note": "hedge along the south side of the field, y about 2030 to 2100. Nearest point 527 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 527
+  },
+  {
+   "id": "merville_site_hedge_E",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     514,
+     2037
+    ],
+    [
+     514,
+     2061
+    ],
+    [
+     526,
+     2073
+    ],
+    [
+     526,
+     2091
+    ],
+    [
+     521,
+     2162
+    ],
+    [
+     517,
+     2168
+    ],
+    [
+     520,
+     2174
+    ],
+    [
+     503,
+     2279
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.264998,
+     "lon": -0.20276
+    },
+    {
+     "lat": 49.264868,
+     "lon": -0.20276
+    },
+    {
+     "lat": 49.264803,
+     "lon": -0.202661
+    },
+    {
+     "lat": 49.264706,
+     "lon": -0.202661
+    },
+    {
+     "lat": 49.264323,
+     "lon": -0.202702
+    },
+    {
+     "lat": 49.26429,
+     "lon": -0.202735
+    },
+    {
+     "lat": 49.264258,
+     "lon": -0.20271
+    },
+    {
+     "lat": 49.263691,
+     "lon": -0.202851
+    }
+   ],
+   "lengthM": 150,
+   "note": "hedge running south from hedge D2 (west boundary of a lane). Nearest point 603 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 603
+  },
+  {
+   "id": "merville_site_hedge_E2",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     208,
+     2229
+    ],
+    [
+     231,
+     2237
+    ],
+    [
+     307,
+     2249
+    ],
+    [
+     343,
+     2250
+    ],
+    [
+     509,
+     2276
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.263961,
+     "lon": -0.205284
+    },
+    {
+     "lat": 49.263917,
+     "lon": -0.205094
+    },
+    {
+     "lat": 49.263853,
+     "lon": -0.204467
+    },
+    {
+     "lat": 49.263847,
+     "lon": -0.20417
+    },
+    {
+     "lat": 49.263707,
+     "lon": -0.202801
+    }
+   ],
+   "lengthM": 183,
+   "note": "hedge at about y 2230 to 2280. Nearest point 726 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 726
+  },
+  {
+   "id": "merville_site_hedge_E3",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     607,
+     2083
+    ],
+    [
+     619,
+     2143
+    ],
+    [
+     620,
+     2172
+    ],
+    [
+     614,
+     2202
+    ],
+    [
+     617,
+     2226
+    ],
+    [
+     613,
+     2238
+    ],
+    [
+     611,
+     2292
+    ],
+    [
+     613,
+     2346
+    ],
+    [
+     619,
+     2358
+    ],
+    [
+     621,
+     2443
+    ],
+    [
+     626,
+     2467
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.264749,
+     "lon": -0.201993
+    },
+    {
+     "lat": 49.264425,
+     "lon": -0.201894
+    },
+    {
+     "lat": 49.264269,
+     "lon": -0.201885
+    },
+    {
+     "lat": 49.264106,
+     "lon": -0.201935
+    },
+    {
+     "lat": 49.263977,
+     "lon": -0.20191
+    },
+    {
+     "lat": 49.263912,
+     "lon": -0.201943
+    },
+    {
+     "lat": 49.26362,
+     "lon": -0.20196
+    },
+    {
+     "lat": 49.263329,
+     "lon": -0.201943
+    },
+    {
+     "lat": 49.263264,
+     "lon": -0.201894
+    },
+    {
+     "lat": 49.262805,
+     "lon": -0.201877
+    },
+    {
+     "lat": 49.262675,
+     "lon": -0.201836
+    }
+   ],
+   "lengthM": 233,
+   "note": "hedge south of hedge D2, east side of the same lane. Nearest point 596 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 596
+  },
+  {
+   "id": "merville_site_hedge_H",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1359,
+     2010
+    ],
+    [
+     1550,
+     2074
+    ],
+    [
+     1786,
+     2169
+    ],
+    [
+     1792,
+     2171
+    ],
+    [
+     1807,
+     2164
+    ],
+    [
+     1825,
+     2166
+    ],
+    [
+     1883,
+     2187
+    ],
+    [
+     1901,
+     2190
+    ],
+    [
+     1926,
+     2187
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.265144,
+     "lon": -0.195789
+    },
+    {
+     "lat": 49.264798,
+     "lon": -0.194214
+    },
+    {
+     "lat": 49.264285,
+     "lon": -0.192267
+    },
+    {
+     "lat": 49.264274,
+     "lon": -0.192217
+    },
+    {
+     "lat": 49.264312,
+     "lon": -0.192093
+    },
+    {
+     "lat": 49.264301,
+     "lon": -0.191945
+    },
+    {
+     "lat": 49.264187,
+     "lon": -0.191467
+    },
+    {
+     "lat": 49.264171,
+     "lon": -0.191318
+    },
+    {
+     "lat": 49.264187,
+     "lon": -0.191112
+    }
+   ],
+   "lengthM": 360,
+   "note": "tree hedge south-east of the battery, running down to the east. Nearest point 499 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 499
+  },
+  {
+   "id": "merville_site_hedge_I",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1051,
+     2001
+    ],
+    [
+     1056,
+     2011
+    ],
+    [
+     1091,
+     2022
+    ],
+    [
+     1174,
+     2033
+    ],
+    [
+     1277,
+     2058
+    ],
+    [
+     1319,
+     2063
+    ],
+    [
+     1327,
+     2055
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.265192,
+     "lon": -0.19833
+    },
+    {
+     "lat": 49.265138,
+     "lon": -0.198289
+    },
+    {
+     "lat": 49.265079,
+     "lon": -0.198
+    },
+    {
+     "lat": 49.265019,
+     "lon": -0.197315
+    },
+    {
+     "lat": 49.264884,
+     "lon": -0.196466
+    },
+    {
+     "lat": 49.264857,
+     "lon": -0.196119
+    },
+    {
+     "lat": 49.2649,
+     "lon": -0.196053
+    }
+   ],
+   "lengthM": 174,
+   "note": "hedge south of the battery, ending at the N-S road. Nearest point 470 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 470
+  },
+  {
+   "id": "merville_site_hedge_T2a",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1504,
+     418
+    ],
+    [
+     1489,
+     451
+    ],
+    [
+     1444,
+     614
+    ],
+    [
+     1425,
+     658
+    ],
+    [
+     1415,
+     699
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.273742,
+     "lon": -0.194593
+    },
+    {
+     "lat": 49.273564,
+     "lon": -0.194717
+    },
+    {
+     "lat": 49.272684,
+     "lon": -0.195088
+    },
+    {
+     "lat": 49.272446,
+     "lon": -0.195245
+    },
+    {
+     "lat": 49.272225,
+     "lon": -0.195327
+    }
+   ],
+   "lengthM": 177,
+   "note": "hedge on the west side of the orchard north-east of the battery. Nearest point 365 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 365
+  },
+  {
+   "id": "merville_site_hedge_T2b",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1417,
+     705
+    ],
+    [
+     1499,
+     721
+    ],
+    [
+     1597,
+     746
+    ],
+    [
+     1604,
+     744
+    ],
+    [
+     1644,
+     759
+    ],
+    [
+     1673,
+     765
+    ],
+    [
+     1687,
+     759
+    ],
+    [
+     1699,
+     762
+    ],
+    [
+     1704,
+     768
+    ],
+    [
+     1721,
+     774
+    ],
+    [
+     1810,
+     792
+    ],
+    [
+     1842,
+     791
+    ],
+    [
+     1882,
+     803
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.272192,
+     "lon": -0.195311
+    },
+    {
+     "lat": 49.272106,
+     "lon": -0.194634
+    },
+    {
+     "lat": 49.271971,
+     "lon": -0.193826
+    },
+    {
+     "lat": 49.271981,
+     "lon": -0.193768
+    },
+    {
+     "lat": 49.2719,
+     "lon": -0.193438
+    },
+    {
+     "lat": 49.271868,
+     "lon": -0.193199
+    },
+    {
+     "lat": 49.2719,
+     "lon": -0.193083
+    },
+    {
+     "lat": 49.271884,
+     "lon": -0.192984
+    },
+    {
+     "lat": 49.271852,
+     "lon": -0.192943
+    },
+    {
+     "lat": 49.271819,
+     "lon": -0.192803
+    },
+    {
+     "lat": 49.271722,
+     "lon": -0.192069
+    },
+    {
+     "lat": 49.271728,
+     "lon": -0.191805
+    },
+    {
+     "lat": 49.271663,
+     "lon": -0.191475
+    }
+   ],
+   "lengthM": 289,
+   "note": "hedge along the road on the south side of that orchard. Nearest point 363 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 363
+  },
+  {
+   "id": "merville_site_hedge_T2c",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     1290,
+     406
+    ],
+    [
+     1303,
+     404
+    ],
+    [
+     1320,
+     411
+    ],
+    [
+     1329,
+     421
+    ],
+    [
+     1346,
+     429
+    ],
+    [
+     1453,
+     470
+    ],
+    [
+     1460,
+     469
+    ],
+    [
+     1482,
+     477
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.273807,
+     "lon": -0.196358
+    },
+    {
+     "lat": 49.273818,
+     "lon": -0.196251
+    },
+    {
+     "lat": 49.27378,
+     "lon": -0.196111
+    },
+    {
+     "lat": 49.273726,
+     "lon": -0.196037
+    },
+    {
+     "lat": 49.273683,
+     "lon": -0.195896
+    },
+    {
+     "lat": 49.273461,
+     "lon": -0.195014
+    },
+    {
+     "lat": 49.273467,
+     "lon": -0.194956
+    },
+    {
+     "lat": 49.273424,
+     "lon": -0.194775
+    }
+   ],
+   "lengthM": 125,
+   "note": "hedge between two long strip fields north of the battery. Nearest point 497 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 497
+  },
+  {
+   "id": "merville_site_hedge_W1",
+   "legend": "hedge or tree line (air photograph, no legend)",
+   "means": "a hedge or tree-lined bank between fields as it can be seen in August 1947; a 1944 proxy, not a 1944 observation",
+   "side": "NEUTRAL",
+   "date": "1947-08",
+   "whose": "AFTER",
+   "kind": "HEDGEROW",
+   "printedAs": "not printed: seen on an air photograph",
+   "label": null,
+   "px": [
+    [
+     913,
+     1200
+    ],
+    [
+     903,
+     1336
+    ],
+    [
+     895,
+     1390
+    ],
+    [
+     901,
+     1444
+    ],
+    [
+     891,
+     1481
+    ],
+    [
+     888,
+     1530
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.269519,
+     "lon": -0.199468
+    },
+    {
+     "lat": 49.268784,
+     "lon": -0.199551
+    },
+    {
+     "lat": 49.268492,
+     "lon": -0.199617
+    },
+    {
+     "lat": 49.268201,
+     "lon": -0.199567
+    },
+    {
+     "lat": 49.268001,
+     "lon": -0.19965
+    },
+    {
+     "lat": 49.267736,
+     "lon": -0.199675
+    }
+   ],
+   "lengthM": 200,
+   "note": "hedge west of the battery, running north-south at x about 900. Nearest point 113 m from the casemate group. Read as rough corners, snapped to the dark ridge (tolerance 2.5 px); expect 3 to 6 px (2 to 4 m) of error where the hedge is clear.",
+   "distanceFromBatteryM": 113
+  }
+ ],
+ "shores": []
+}

@@ -1,0 +1,632 @@
+{
+ "briefingId": "tenaru_1942__allied",
+ "places": {
+  "tetere": {
+   "lat": -9.4333,
+   "lon": 160.2167,
+   "label": "Tetere"
+  },
+  "taivu": {
+   "lat": -9.4,
+   "lon": 160.35,
+   "label": "Taivu Point"
+  },
+  "matanikau": {
+   "lat": -9.435,
+   "lon": 159.9669,
+   "label": "Matanikau river"
+  },
+  "kokumbona": {
+   "lat": -9.4167,
+   "lon": 159.9167,
+   "label": "Kokumbona"
+  },
+  "lunga_point": {
+   "lat": -9.4053,
+   "lon": 160.0286,
+   "label": "Lunga Point"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_two_courses",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The two courses open to the division",
+   "caption": "Set out for this briefing from the division's staff considerations as the Marine histories give them.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Two courses",
+    "lines": [
+     "First: send the division reserve across the Ilu to find the enemy and destroy him",
+     "Second: go on building defensive positions; limit action in the east to strong patrols and outposts"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_campaign_zimmerman",
+    "ibiblio_battle_tenaru_hough"
+   ]
+  },
+  {
+   "exhibitId": "doc_brush_papers",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What Brush's patrol brought back",
+   "caption": "Set out for this briefing from the Marine histories' account of the patrol of 19 August and the documents carried back by runner.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Documents from Koli Point",
+    "lines": [
+     "Helmets bore the Army star, not the naval landing force insignia",
+     "Effects showed the men had landed recently",
+     "Among the papers: a ship-to-shore communications code for a landing operation",
+     "Maps of our positions: 1/1 preparing positions on the right of 2/1, not yet occupying them, nothing beyond",
+     "Translated: the advance party of a much larger force"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_battle_tenaru_hough",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_guadalcanal_campaign_zimmerman"
+   ]
+  },
+  {
+   "exhibitId": "tab_line",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The eastern flank, 20 August",
+   "caption": "Set out for this briefing from the Marine history's positions at midnight on 20 August.",
+   "sketch": {
+    "form": "TABLE",
+    "columns": [
+     "Unit",
+     "Position"
+    ],
+    "rows": [
+     [
+      "2/1",
+      "River mouth; right flank several hundred yards upstream"
+     ],
+     [
+      "3/1",
+      "On its left, along the beach to the Lunga mouth"
+     ],
+     [
+      "1/1",
+      "Division reserve, right rear of 2/1; not in prepared positions"
+     ]
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_battle_tenaru_hough",
+    "ibiblio_guadalcanal_campaign_zimmerman"
+   ]
+  },
+  {
+   "exhibitId": "doc_state",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "State of the division, 20 August",
+   "caption": "Set out for this briefing from the Marine histories' account of supply, air support and defences.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "State of the division",
+    "lines": [
+     "Two meals a day since 12 August",
+     "Ammunition adequate; food is the serious matter",
+     "No air or surface support, 9 to 20 August",
+     "First aircraft at Henderson Field on 20 August: 19 F4F (VMF-223), 12 SBD (VMSB-232)",
+     "Defences thin: little wire (18 spools landed), few sandbags"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_battle_tenaru_hough",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_guadalcanal_campaign_zimmerman"
+   ]
+  }
+ ],
+ "beats": {
+  "ops_courses": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_brush"
+      }
+     ],
+     "earlier": "yesterday",
+     "note": "Brush's patrol met a Japanese party near Koli Point",
+     "then": {
+      "kind": "POINT",
+      "refs": [
+       {
+        "featureId": "site_field"
+       }
+      ],
+      "note": "an attempt to recapture the airfield"
+     }
+    },
+    "exhibit": {
+     "exhibitId": "photo_henderson_7_aug"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_east"
+      }
+     ],
+     "note": "size unknown"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_east"
+      }
+     ],
+     "note": "has one even landed?"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_two_courses"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      },
+      {
+       "featureId": "front_ilu"
+      }
+     ],
+     "note": "reserve across the Ilu"
+    },
+    "exhibit": {
+     "exhibitId": "doc_two_courses",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_beach"
+      }
+     ],
+     "note": "defensive positions"
+    },
+    "exhibit": {
+     "exhibitId": "doc_two_courses",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_beach"
+      },
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "four on the beach, one in reserve"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      },
+      {
+       "featureId": "zone_east"
+      }
+     ],
+     "note": "one battalion east?"
+    }
+   },
+   {
+    "focus": [
+     "front_beach",
+     "site_field"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "the perimeter"
+    }
+   }
+  ],
+  "intel_brush": [
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      "@lunga_point",
+      {
+       "featureId": "front_ilu"
+      },
+      {
+       "featureId": "site_brush"
+      }
+     ],
+     "earlier": "seven yesterday morning",
+     "note": "Brush's patrol, east along the coastal track"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_brush"
+      }
+     ],
+     "note": "31 killed in 55 minutes",
+     "earlier": "about noon"
+    }
+   },
+   {
+    "focus": [
+     "site_brush"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_brush_papers"
+    }
+   },
+   {
+    "focus": [
+     "site_brush"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_brush_papers",
+     "highlight": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_brush"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_brush_papers",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_ilu"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_brush_papers",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_reserve"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_ilu"
+      },
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "1/1 not yet in position"
+    },
+    "exhibit": {
+     "exhibitId": "doc_brush_papers",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_east"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_brush_papers",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@taivu"
+     ],
+     "note": "Clemens: enemy radio station",
+     "earlier": "before that"
+    }
+   }
+  ],
+  "ops_line": [
+   {
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "front_beach"
+      }
+     ],
+     "note": "main line: 9,600 yards"
+    }
+   },
+   {
+    "focus": [
+     "front_ilu"
+    ],
+    "exhibit": {
+     "exhibitId": "tab_line",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_beach"
+    ],
+    "exhibit": {
+     "exhibitId": "tab_line",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_reserve"
+    ],
+    "exhibit": {
+     "exhibitId": "tab_line",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_ilu"
+      }
+     ],
+     "note": "right flank refused inland, 3,200 yards: little progress",
+     "earlier": "on the fifteenth"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_ilu"
+      }
+     ],
+     "note": "the sand bar at the mouth"
+    }
+   },
+   {
+    "focus": [
+     "front_beach"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_state",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "artillery inland, south of the airfield"
+    }
+   }
+  ],
+  "intel_directions": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_east"
+      },
+      {
+       "featureId": "zone_west"
+      }
+     ],
+     "note": "not only the east"
+    }
+   },
+   {
+    "focus": [
+     "zone_west"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@matanikau",
+      "@kokumbona"
+     ],
+     "note": "concentrated between"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@matanikau"
+     ],
+     "note": "Love Company attacked Matanikau village",
+     "earlier": "yesterday"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "BOUND",
+     "refs": [
+      "@lunga_point",
+      "@kokumbona"
+     ],
+     "earlier": "yesterday",
+     "note": "Item Company's boats, shelled on the way"
+    }
+   },
+   {
+    "focus": [
+     "site_field",
+     "front_beach"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "front_beach"
+      }
+     ],
+     "note": "main line of resistance at the beach"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_ilu"
+      },
+      {
+       "featureId": "front_beach"
+      }
+     ],
+     "note": "by land on the east; by sea on the shore"
+    }
+   }
+  ],
+  "log_state": [
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "photo_staff_aug_1942"
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_state",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_state",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_state",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "photo_henderson_7_aug"
+    }
+   },
+   {
+    "focus": [
+     "front_beach"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_state",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_reserve"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      },
+      {
+       "featureId": "front_beach"
+      }
+     ],
+     "note": "the only battalion not on the line"
+    }
+   }
+  ]
+ }
+}

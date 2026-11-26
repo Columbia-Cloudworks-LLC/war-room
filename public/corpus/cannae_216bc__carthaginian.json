@@ -1,0 +1,3906 @@
+{
+  "briefingId": "cannae_216bc__carthaginian",
+  "battleId": "cannae_216bc",
+  "factionName": "Carthaginian army in Italy (Hannibal, on the Aufidus)",
+  "commanderTitle": "General",
+  "commander": {
+    "rank": "General",
+    "name": "Hannibal",
+    "sourceIds": [
+      "polybius_3",
+      "livy_22_46"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/cannae_216bc/portraits/hannibal.jpg",
+        "width": 784,
+        "height": 1168,
+        "credit": "AI-generated image",
+        "license": "Generated for this project"
+      },
+      "generated": {
+        "model": "Grok (xAI)",
+        "basis": "A Carthaginian general aged about 31 (born 247 BC, Livius.org), commanding the army at Cannae (Polybius, Livy). No certain likeness survives: the Capuan bust traditionally called Hannibal is disputed. The armour, cloak and features are not from any source."
+      },
+      "dated": "2026 (AI-generated)",
+      "crop": {
+        "x": 0.228,
+        "y": 0.017,
+        "w": 0.5,
+        "h": 0.42
+      },
+      "sourceIds": [
+        "polybius_3",
+        "livius_hannibal_3_barca"
+      ]
+    }
+  },
+  "flag": {
+    "name": "Modern flag for Carthage: the sign of Tanit in a green ring on white (unofficial; no such flag is recorded for 216 BC)",
+    "image": {
+      "file": "exhibits/cannae_216bc/portraits/flag-carthage-tanit.png",
+      "width": 960,
+      "height": 640,
+      "credit": "WwJLaik. Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Carthaginian_Empire_flag_(local).svg"
+    },
+    "sourceIds": [
+      "commons_carthaginian_empire_flag_local"
+    ]
+  },
+  "setting": {
+    "location": "Hannibal's camp on the Aufidus, near Cannae",
+    "localTime": "the morning, as the Romans cross the river",
+    "dateLabel": "2 August 216 BC"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "APULIA",
+  "accentPool": [
+    "en-FR"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "General",
+      "name": "Mago",
+      "post": "Hannibal's brother, with him in the centre",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-FR",
+        "age": 28
+      },
+      "sourceIds": [
+        "livius_hannibal_3_barca",
+        "livius_mago_barca",
+        "livy_22_46",
+        "polybius_3"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/cannae_216bc/portraits/mago.jpg",
+          "width": 784,
+          "height": 1168,
+          "credit": "AI-generated image",
+          "license": "Generated for this project"
+        },
+        "generated": {
+          "model": "Grok (xAI)",
+          "basis": "A Carthaginian aged about 28, youngest son of Hamilcar Barca and brother of Hannibal (Livius.org), who commanded the centre beside him (Polybius, Livy). No likeness of any kind survives. The face, hair, beard, tunic, cloak and brooch are not from any source."
+        },
+        "dated": "2026 (AI-generated)",
+        "crop": {
+          "x": 0.1913,
+          "y": 0.0342,
+          "w": 0.5612,
+          "h": 0.4709
+        },
+        "sourceIds": [
+          "livius_hannibal_3_barca",
+          "livius_mago_barca",
+          "livy_22_46",
+          "polybius_3"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_crossing",
+  "nodes": {
+    "ops_crossing": {
+      "nodeId": "ops_crossing",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The Romans are crossing",
+      "summaryText": "The consul has drawn up the forces of both camps across the river: an army more than double ours, its maniples massed deep.",
+      "transcript": "Brother, they are coming over. Just after sunrise the consul began to move his forces out of both camps. Those from the larger camp crossed the river and were put in order of battle at once, and those from the other camp are drawn up next to them in the same line. Their Roman cavalry stand close to the river, on their right wing. Their foot stand next, with the maniples closer together than was their usage, and each many times deeper than its front. The cavalry of their allies are on the far left. It is an army more than double our own. Our people were confounded at first, by the number and by the boldness of their general. Gisco said to you that the number of the enemy amazed him. You answered that something more amazing still had escaped his notice: that in all that multitude there is no one called Gisco. Our slingers and pikemen are over the river and stationed in front.",
+      "mapState": {
+        "center": {
+          "lat": 41.312,
+          "lon": 16.175
+        },
+        "zoom": 11,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.296607,
+          "lon": 16.1512848,
+          "label": "The plain by Cannae"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_crossing_0",
+          "triggerTerm": "close to the river",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        },
+        {
+          "anchorId": "a_ops_crossing_1",
+          "triggerTerm": "more than double our own",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ground"
+        },
+        {
+          "anchorId": "a_ops_crossing_2",
+          "triggerTerm": "both camps",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_supply"
+        }
+      ],
+      "sourceIds": [
+        "livy_22_45",
+        "livy_22_46",
+        "livy_22_york",
+        "plutarch_fabius",
+        "polybius_3"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "route_crossing"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_ofanto_park"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "side": "ENEMY",
+            "earlier": "just after sunrise",
+            "note": "out of both camps",
+            "refs": [
+              {
+                "featureId": "camp_large"
+              },
+              {
+                "featureId": "route_crossing"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_ofanto_park"
+          }
+        },
+        {
+          "focus": [
+            "front_roman_cav",
+            "front_roman_inf",
+            "front_allied_cav"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "side": "ENEMY",
+            "note": "the larger camp crosses and forms at once",
+            "refs": [
+              {
+                "featureId": "camp_large"
+              },
+              {
+                "featureId": "route_crossing"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_roman_seen"
+          }
+        },
+        {
+          "focus": [
+            "front_roman_cav"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_roman_seen",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_roman_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_roman_seen",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_allied_cav"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_roman_seen",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_roman_cav",
+            "front_roman_inf",
+            "front_allied_cav"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_gisco",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_roman_cav",
+            "front_roman_inf",
+            "front_allied_cav"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_gisco",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_gisco",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_gisco",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "note": "slingers and pikemen, over the river",
+            "refs": [
+              {
+                "featureId": "camp_hannibal"
+              },
+              {
+                "lat": 41.29817,
+                "lon": 16.19363,
+                "label": "Stationed in front"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_line": {
+      "nodeId": "ops_line",
+      "parentId": "ops_crossing",
+      "advisorRole": "OPS",
+      "title": "Our line and the crescent",
+      "summaryText": "Horse on both wings, the Africans in two halves, and the Spaniards and Celts pushed forward in a crescent.",
+      "transcript": "Brother, this is the line as you have ordered it. On our left, close to the river, the Spanish and Celtic horse under Hasdrubal will stand facing the Roman cavalry. Next to them will stand half of the heavy-armed Africans. Then will come the Spanish and Celtic infantry, and after them the other half of the Africans. On the right wing will be the Numidian horse. You and I take the centre. The Africans are armed in the Roman fashion, with the choicest of the arms captured in the earlier battles. A man might take most of them for Romans. You mean to advance the central companies of the Spaniards and Celts, with the rest keeping contact but gradually falling off, so that the line makes a crescent. The Spaniards and Celts are to begin the action, and the Africans are to be the reserve. We have about ten thousand horse, and our infantry, the Celts included, is not much over forty thousand.",
+      "mapState": {
+        "center": {
+          "lat": 41.312,
+          "lon": 16.175
+        },
+        "zoom": 11,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 41.296607,
+          "lon": 16.1512848,
+          "label": "The plain by Cannae"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_line_0",
+          "triggerTerm": "about ten thousand horse",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ground"
+        },
+        {
+          "anchorId": "a_ops_line_1",
+          "triggerTerm": "facing the Roman cavalry",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_crossing"
+        },
+        {
+          "anchorId": "a_ops_line_2",
+          "triggerTerm": "captured in the earlier battles",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_supply"
+        }
+      ],
+      "sourceIds": [
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "front_punic_cav",
+            "front_punic_inf",
+            "front_numidians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line"
+          }
+        },
+        {
+          "focus": [
+            "front_punic_cav"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_numidians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_inf"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_line",
+            "highlight": [
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_punic_cav",
+            "front_punic_inf",
+            "front_numidians"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_punic_strength",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "ops_ground": {
+      "nodeId": "ops_ground",
+      "parentId": "ops_crossing",
+      "advisorRole": "OPS",
+      "title": "The ground, the sun and the wind",
+      "summaryText": "Cavalry ground such as you hoped for, the sun in no one's eyes, and the wind from Mount Vultur at our backs.",
+      "transcript": "Brother, this is the ground you hoped for, and you told the army why. You asked the men what greater boon they could crave from the gods than to fight the decisive battle on such ground, greatly superior as we are in cavalry. You reminded them that they have beaten the Romans in three great battles. You said you had compelled the Romans to a fight they can no longer avoid. Now the consuls have given you what you hoped for: a battle on ground made for the movements of cavalry, the arm in which we have never yet been beaten. The Romans face south and we shall face north, so the rising sun troubles neither army. You fixed the camp near the village of Cannae with our backs to the wind that blows from Mount Vultur. It fills these dry plains with clouds of dust.",
+      "mapState": {
+        "center": {
+          "lat": 41.2,
+          "lon": 16
+        },
+        "zoom": 3,
+        "overlayType": "WEATHER",
+        "crosshairTarget": {
+          "lat": 41.296607,
+          "lon": 16.1512848,
+          "label": "Cannae"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_ground_0",
+          "triggerTerm": "greatly superior as we are in cavalry",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        },
+        {
+          "anchorId": "a_ops_ground_1",
+          "triggerTerm": "a fight they can no longer avoid",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_supply"
+        },
+        {
+          "anchorId": "a_ops_ground_2",
+          "triggerTerm": "The Romans face south",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_crossing"
+        }
+      ],
+      "sourceIds": [
+        "livy_22_43",
+        "livy_22_44",
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 4,
+            "note": "the ground you hoped for",
+            "refs": [
+              {
+                "featureId": "site_cannae"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_address",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_address",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_address",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 4,
+            "note": "ground for cavalry",
+            "refs": [
+              {
+                "featureId": "site_cannae"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_roman_inf",
+            "front_punic_inf"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "Romans face south, we face north",
+            "refs": [
+              {
+                "featureId": "front_roman_inf"
+              },
+              {
+                "featureId": "front_punic_inf"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_cannae"
+          ],
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "the wind from Mount Vultur",
+            "refs": [
+              {
+                "lat": 40.9506693,
+                "lon": 15.6356387,
+                "label": "Mount Vultur"
+              },
+              {
+                "featureId": "site_cannae"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_monte_vulture"
+          },
+          "weather": {
+            "weatherId": "wx_vulturnus",
+            "frame": 0
+          }
+        },
+        {
+          "focus": [
+            "site_cannae"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "whence the wind blows",
+            "refs": [
+              {
+                "lat": 40.9506693,
+                "lon": 15.6356387,
+                "label": "Mount Vultur"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_monte_vulture"
+          },
+          "weather": {
+            "weatherId": "wx_vulturnus",
+            "frame": 1
+          }
+        }
+      ]
+    },
+    "ops_supply": {
+      "nodeId": "ops_supply",
+      "parentId": "ops_crossing",
+      "advisorRole": "OPS",
+      "title": "Corn, pay and the days before",
+      "summaryText": "Want of corn would not let the army stay where it was, and at Cannae you took the Roman stores. The Roman commanders quarrel, and most of their men are recruits.",
+      "transcript": "Brother, remember what brought us here. We did not move out of the camp near Geronium until the season was far enough on to get supplies from the year's crops. There was nothing left anywhere for us to seize, for all the corn had been stored in the cities. For want of corn we could not have stayed there many days. The men protested loudly over their arrears of pay and complained of starvation. Then you seized the citadel of Cannae, where the Romans had collected the corn and other supplies from the country round Canusium. You judged it in our interest to compel the enemy to fight by every means in our power. Before we marched, you knew what went on in their camp as well as in your own. Their commanders quarrel, and two thirds of their army are recruits. Yesterday you drew up the army along the river, and no one came out to meet you. So you sent the Numidians against the water-bearers of their lesser camp, and they rode up to its very palisade.",
+      "mapState": {
+        "center": {
+          "lat": 41.26,
+          "lon": 16.11
+        },
+        "zoom": 4.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 41.219631,
+          "lon": 16.067466,
+          "label": "Canusium"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_supply_0",
+          "triggerTerm": "compel the enemy to fight",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_ground"
+        },
+        {
+          "anchorId": "a_ops_supply_1",
+          "triggerTerm": "Their commanders quarrel",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_crossing"
+        },
+        {
+          "anchorId": "a_ops_supply_2",
+          "triggerTerm": "the Numidians",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        }
+      ],
+      "sourceIds": [
+        "livy_22_40",
+        "livy_22_41",
+        "livy_22_43",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "camp_hannibal"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_ofanto_canosa"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "corn and supplies",
+            "earlier": "the days before",
+            "refs": [
+              {
+                "featureId": "site_canusium"
+              },
+              {
+                "featureId": "site_cannae"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_cannae"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_supply"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "camp_large",
+            "camp_small"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "yesterday",
+            "note": "the Numidians, to the palisade",
+            "refs": [
+              {
+                "featureId": "camp_hannibal"
+              },
+              {
+                "featureId": "camp_small"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              5
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 41.315,
+              "lon": 16.165
+            },
+            "zoom": 8
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_cannae",
+      "kind": "SITE",
+      "label": "Cannae citadel (taken, with the Roman stores)",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.296607,
+        "lon": 16.1512848
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_canne_della_battaglia",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "site_canusium",
+      "kind": "SITE",
+      "label": "Canusium",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.219631,
+        "lon": 16.067466
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_canosa_di_puglia",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "camp_large",
+      "kind": "ZONE",
+      "label": "Larger Roman camp",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.33355,
+        "lon": 16.16506
+      },
+      "radiusKm": 0.55,
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_atlas_text",
+        "kromayer_veith_3",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "camp_small",
+      "kind": "ZONE",
+      "label": "Smaller Roman camp",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.31736,
+        "lon": 16.19224
+      },
+      "radiusKm": 0.4,
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_veith_3",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "camp_hannibal",
+      "kind": "ZONE",
+      "label": "Hannibal's camp",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.31394,
+        "lon": 16.13466
+      },
+      "radiusKm": 0.55,
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_atlas_text",
+        "kromayer_veith_3",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "camp_hannibal_old",
+      "kind": "ZONE",
+      "label": "Hannibal's first camp, by Cannae",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 41.29086,
+        "lon": 16.14296
+      },
+      "radiusKm": 0.4,
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6"
+      ]
+    },
+    {
+      "featureId": "route_crossing",
+      "kind": "ROUTE",
+      "label": "The crossing this morning",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.33029,
+          "lon": 16.17163
+        },
+        {
+          "lat": 41.32431,
+          "lon": 16.17917
+        },
+        {
+          "lat": 41.32004,
+          "lon": 16.18532
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_roman_cav",
+      "kind": "FRONT",
+      "label": "Roman cavalry (Aemilius)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.30888,
+          "lon": 16.19059
+        },
+        {
+          "lat": 41.31253,
+          "lon": 16.17743
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_veith_3",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_roman_inf",
+      "kind": "FRONT",
+      "label": "Roman infantry",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.30197,
+          "lon": 16.21354
+        },
+        {
+          "lat": 41.30877,
+          "lon": 16.1915
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_veith_3",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_allied_cav",
+      "kind": "FRONT",
+      "label": "Allied cavalry (Terentius)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.29809,
+          "lon": 16.22699
+        },
+        {
+          "lat": 41.30145,
+          "lon": 16.2138
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "kromayer_veith_3",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_punic_cav",
+      "kind": "FRONT",
+      "label": "Spanish and Celtic horse (Hasdrubal)",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.30164,
+          "lon": 16.17029
+        },
+        {
+          "lat": 41.29811,
+          "lon": 16.18399
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_punic_inf",
+      "kind": "FRONT",
+      "label": "Spaniards and Celts in a crescent, Africans at either end",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.29794,
+          "lon": 16.18413
+        },
+        {
+          "lat": 41.29727,
+          "lon": 16.18681
+        },
+        {
+          "lat": 41.29817,
+          "lon": 16.19363
+        },
+        {
+          "lat": 41.29226,
+          "lon": 16.20329
+        },
+        {
+          "lat": 41.29051,
+          "lon": 16.20749
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    },
+    {
+      "featureId": "front_numidians",
+      "kind": "FRONT",
+      "label": "Numidian horse",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 41.29051,
+          "lon": 16.20749
+        },
+        {
+          "lat": 41.28675,
+          "lon": 16.2205
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "kromayer_atlas_6",
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_ofanto_canosa",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The river Ofanto from the bridge at Canosa",
+      "caption": "The river Ofanto seen from the bridge at Canosa, looking north. Photographed on 5 August 2015.",
+      "dated": "5 August 2015",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/cannae_216bc/ofanto-from-canosa-bridge.jpg",
+        "width": 1600,
+        "height": 1195,
+        "credit": "Horcrux92, Wikimedia Commons (resized)",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ofanto_dal_ponte_di_Canosa_verso_nord.jpg"
+      },
+      "sourceIds": [
+        "commons_ofanto_canosa_bridge"
+      ]
+    },
+    {
+      "exhibitId": "photo_ofanto_park",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The river Ofanto in its regional park",
+      "caption": "The river Ofanto in the Parco naturale regionale Fiume Ofanto. Photographed on 9 January 2024.",
+      "dated": "9 January 2024",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/cannae_216bc/ofanto-river-park.jpg",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Rossana Belsito, Wikimedia Commons (Wiki Loves Earth 2025) (resized)",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aufidus_2024.jpg"
+      },
+      "sourceIds": [
+        "commons_ofanto_regional_park"
+      ]
+    },
+    {
+      "exhibitId": "photo_monte_vulture",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Monte Vulture from near Venosa",
+      "caption": "Landscape with Monte Vulture, seen from near Venosa in Basilicata. Photographed on 16 July 2010.",
+      "dated": "16 July 2010",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/cannae_216bc/monte-vulture-near-venosa.jpg",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Unpodizucchero, Wikimedia Commons (resized)",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monte_Vulture_near_Venosa.jpg"
+      },
+      "sourceIds": [
+        "commons_monte_vulture_venosa"
+      ]
+    },
+    {
+      "exhibitId": "doc_roman_seen",
+      "title": "The Roman line, as it forms",
+      "caption": "The Roman order as Polybius (3.113) and Livy (22.45) describe it.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Place",
+          "Troops"
+        ],
+        "rows": [
+          [
+            "Their right, close to the river",
+            "Roman cavalry"
+          ],
+          [
+            "Centre",
+            "The foot: maniples closer together, each many times deeper than its front"
+          ],
+          [
+            "Their extreme left",
+            "Cavalry of the allies"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_gisco",
+      "title": "The number of the enemy",
+      "caption": "The exchange with Gisco as Plutarch tells it (Fabius 15), in Perrin's translation.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Before the battle (Plutarch)",
+        "lines": [
+          "The Roman army: “more than double their own”",
+          "Gisco: “the number of the enemy amazed him”",
+          "Hannibal: “in all this multitude there is no one who is called Gisco”"
+        ]
+      },
+      "sourceIds": [
+        "plutarch_fabius"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_punic_line",
+      "title": "Hannibal's line of battle",
+      "caption": "The order of battle as Polybius (3.113-114) and Livy (22.46) give it. Polybius names Hanno on the right wing and Livy Maharbal, so no name is entered there.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Place",
+          "Troops",
+          "Command"
+        ],
+        "rows": [
+          [
+            "Left, close to the river",
+            "Spanish and Celtic horse",
+            "Hasdrubal"
+          ],
+          [
+            "Next",
+            "Half the heavy-armed Africans, armed in the Roman fashion",
+            ""
+          ],
+          [
+            "Centre, advanced in a crescent",
+            "Spanish and Celtic infantry",
+            "Hannibal and Mago"
+          ],
+          [
+            "Next",
+            "The other half of the Africans",
+            ""
+          ],
+          [
+            "Right wing",
+            "Numidian horse",
+            ""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "livy_22_46",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_punic_strength",
+      "title": "The strength of the army",
+      "caption": "The figures are those of Polybius (3.114); Livy (22.46) gives 40,000 infantry and 10,000 cavalry.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The army (Polybius)",
+        "lines": [
+          "Cavalry: “about ten thousand”",
+          "Infantry, “including the Celts, did not much exceed forty thousand”"
+        ]
+      },
+      "sourceIds": [
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_address",
+      "title": "Hannibal's address to the army",
+      "caption": "Phrases from the speech Polybius gives Hannibal before the battle (3.111), in Paton's translation.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "To the army (Polybius)",
+        "lines": [
+          "“to fight the decisive battle on such ground”",
+          "“greatly superior as they were to the enemy in cavalry”",
+          "“beaten the Romans consecutively in three great battles”",
+          "“compelling them to fight, a thing they can no longer avoid”"
+        ]
+      },
+      "sourceIds": [
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    },
+    {
+      "exhibitId": "doc_supply",
+      "title": "Corn, pay and the enemy camp",
+      "caption": "The supply of the army and the state of the Roman camp as Polybius (3.107, 3.112) and Livy (22.40-45) tell them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Supply",
+        "lines": [
+          "Out of the camp near Geronium only when the year's crops could supply the army",
+          "Before the move: nothing left to seize, the corn stored in the cities",
+          "Before the move: the men “demanded their arrears of pay”; complaints of starvation",
+          "Cannae citadel: the Romans' “corn and other supplies from the country round Canusium”",
+          "The Roman camp, as known before the move: “differences and quarrels between the commanders”; “two-thirds of the army consisted of recruits”",
+          "Yesterday: no one came out; the Numidians sent against the water-bearers of the lesser camp"
+        ]
+      },
+      "sourceIds": [
+        "livy_22_40",
+        "livy_22_41",
+        "livy_22_43",
+        "livy_22_45",
+        "livy_22_york",
+        "polybius_3"
+      ],
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION"
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_vulturnus",
+      "title": "The wind from Mount Vultur",
+      "basis": "SEASONAL",
+      "frames": [
+        {
+          "label": "The wind",
+          "systems": [
+            {
+              "systemId": "vultur_wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": 40.9507,
+                  "lon": 15.6356
+                },
+                {
+                  "lat": 41.2966,
+                  "lon": 16.1513
+                }
+              ],
+              "widthKm": 26,
+              "headingDeg": 48,
+              "label": "Wind from Mount Vultur"
+            }
+          ]
+        },
+        {
+          "label": "The wind and its dust",
+          "systems": [
+            {
+              "systemId": "vultur_wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": 40.9507,
+                  "lon": 15.6356
+                },
+                {
+                  "lat": 41.2966,
+                  "lon": 16.1513
+                }
+              ],
+              "widthKm": 26,
+              "headingDeg": 48,
+              "label": "Wind from Mount Vultur"
+            },
+            {
+              "systemId": "plain_dust",
+              "kind": "DUST",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 41.3,
+                "lon": 16.15
+              },
+              "radiusKm": 15,
+              "headingDeg": 48,
+              "label": "Clouds of dust"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "livy_22_43",
+        "livy_22_york"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The Romans are over the river and forming, more than double your numbers, their maniples massed deep. Your line is ready to follow. Your order, Hannibal?",
+    "choices": [
+      {
+        "choiceId": "crescent",
+        "label": "Accept battle: the centre forward in a crescent, the Africans held back.",
+        "rationale": "The ground is made for cavalry and both wings are yours to win. Let the Spaniards and Celts begin the action in front and keep the Africans as the reserve.",
+        "isHistorical": true,
+        "outcome": "This is what Hannibal did. Polybius says the Spaniards and Celts gave way before the legions, and the Romans, crowding to the centre and pressing after them, were caught between the two divisions of Africans, as Hannibal had designed, while Hasdrubal's cavalry charged their rear. Polybius's verdict is that the numerous cavalry contributed most to the victory. Dodge (1891) calls the advance and withdrawal of the centre a dangerous evolution unless carried out with the greatest exactitude and unless the Roman centre was checked at the proper time.",
+        "sourceIds": [
+          "dodge_hannibal",
+          "polybius_3"
+        ]
+      },
+      {
+        "choiceId": "straight_line",
+        "label": "Accept battle in a straight line of even depth.",
+        "rationale": "Meet them in the ordinary way, the Africans in the line beside the Spaniards and Celts, and trust the cavalry on the wings to decide it.",
+        "isHistorical": false,
+        "outcome": "Nobody can know: no ancient author and no historian read for this briefing weighs this option. What the sources do say is that Polybius credits the victory above all to the cavalry, which a straight line would also have had, and that the Celtic line, deployed thin, was easily penetrated by the weight of the Roman maniples. Whether a line without the crescent would have held long enough is not something the sources answer.",
+        "sourceIds": [
+          "polybius_3"
+        ]
+      },
+      {
+        "choiceId": "decline",
+        "label": "Decline battle today and stay in camp.",
+        "rationale": "The Romans refused you yesterday. You hold the stores of Cannae and can refuse them in turn, and wait for a day and a field still more to your liking.",
+        "isHistorical": false,
+        "outcome": "Nobody can know. Polybius says Hannibal saw that it was imperative for him to give battle, and had judged it in his interest to compel the enemy to fight by every means. Livy says that before the move to Cannae he was so short of corn that he could not stay many days where he was, and that, as was afterwards discovered, hardly ten days' rations had remained to him when the consuls arrived. The consuls commanded on alternate days, and the consul who had refused battle the day before would have held the command again on the morrow.",
+        "sourceIds": [
+          "livy_22_43",
+          "livy_22_york",
+          "polybius_3"
+        ]
+      }
+    ],
+    "historicalOutcome": "Hannibal crossed the river in two places and drew up his line. On the left the Spanish and Celtic horse met the Roman cavalry in a fight where, Polybius says, the men dismounted and fought man to man. In the centre the Spaniards and Celts gave way before the weight of the legions, and the Romans pressed on until they had the Africans on both flanks. Hasdrubal, having cut up very nearly all the Roman cavalry by the river, came across to help the Numidians, the allied horse fled, and he charged the legions in the rear. Polybius says the Romans were surrounded and finally all killed where they stood. Polybius gives about seventy thousand Roman dead; Livy 45,500 infantry and 2,700 cavalry; Plutarch fifty thousand. Of Hannibal's army Polybius says about four thousand Celts, fifteen hundred Spaniards and Africans and two hundred cavalry fell; Livy reports it said that as many as 8,000 of his best troops were collected for burial. Livy says Maharbal then told Hannibal he would feast in the Capitol in five days, and, when he did not march, that he knew how to win a victory but not how to use it. Livy says Varro, on his return, was formally thanked because he had not despaired of the republic. Polybius says Rome recovered its supremacy in Italy and afterwards defeated the Carthaginians. The Roman date, the fourth day before the Nones of Sextilis, is given by Aulus Gellius and Macrobius from Quintus Claudius.",
+    "sourceIds": [
+      "gellius_5",
+      "livy_22_46",
+      "livy_22_47",
+      "livy_22_49",
+      "livy_22_51",
+      "livy_22_52",
+      "livy_22_61",
+      "livy_22_york",
+      "macrobius_sat_1",
+      "plutarch_fabius",
+      "polybius_3"
+    ],
+    "groundTruth": [
+      {
+        "believed": "It is an army more than double our own.",
+        "actual": "Polybius gives the Romans about eighty thousand foot and rather more than six thousand horse, though Livy says his authorities vary too much to assert anything as certain. Not all of them were in the line: Polybius says Aemilius had left ten thousand foot in his own camp to break into Hannibal's camp during the battle and capture the baggage.",
+        "sourceIds": [
+          "livy_22_york",
+          "plutarch_fabius",
+          "polybius_3"
+        ]
+      },
+      {
+        "believed": "The Spaniards and Celts are to begin the action, and the Africans are to be the reserve.",
+        "actual": "It went as designed. Polybius says the Spaniards and Celts gave way under the weight of the legions and the Romans, pressing after them, were caught between the two divisions of Africans. Dodge (1891) judges it a dangerous evolution that depended on the greatest exactitude.",
+        "sourceIds": [
+          "dodge_hannibal",
+          "polybius_3"
+        ]
+      },
+      {
+        "believed": "A battle on ground made for the movements of cavalry.",
+        "actual": "Livy says that by the river there was no room to manoeuvre, and Polybius that the horsemen dismounted and fought man to man. Hasdrubal's horse won there, crossed to the other wing, and then charged the legions in the rear. Polybius concludes that the cavalry contributed most to the victory.",
+        "sourceIds": [
+          "livy_22_44",
+          "livy_22_47",
+          "polybius_3"
+        ]
+      },
+      {
+        "believed": "You fixed the camp near the village of Cannae with our backs to the wind that blows from Mount Vultur.",
+        "actual": "Livy says the wind called the Vulturnus did blow great clouds of dust into the Romans' faces, and Plutarch and Appian agree. Polybius's account does not mention it, and Kromayer (1912) judges the notice apocryphal.",
+        "sourceIds": [
+          "appian_hann_5",
+          "kromayer_veith_3",
+          "livy_22_43",
+          "livy_22_46",
+          "livy_22_york",
+          "plutarch_fabius"
+        ]
+      },
+      {
+        "believed": "Their commanders quarrel.",
+        "actual": "Polybius says Aemilius opposed fighting on flat, treeless ground against superior cavalry and Terentius was of the contrary opinion. Livy says Varro gave the signal without consulting his colleague, and that Paulus, though he disapproved, followed because he was bound to support it.",
+        "sourceIds": [
+          "livy_22_41",
+          "livy_22_45",
+          "livy_22_york",
+          "polybius_3"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 41.312,
+          "lon": 16.175
+        },
+        "zoom": 10,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 41.29817,
+          "lon": 16.19363,
+          "label": "The crescent"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "front_punic_inf",
+          "verdict": "AS_PLOTTED",
+          "note": "Plotted where Kromayer and Veith draw it. Kromayer (1912) says the right bank below Cannae had more and more gained ground since the end of the nineteenth century; Arnold (1886) had called the left-bank view almost universal, and the Cambridge Ancient History (1930) placed it on the left bank.",
+          "sourceIds": [
+            "arnold_1886",
+            "cah_viii_1930",
+            "kromayer_atlas_6",
+            "kromayer_veith_3"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_venusia",
+          "kind": "SITE",
+          "label": "Venusia: the consul Terentius escapes here",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 40.961323,
+            "lon": 15.814863
+          },
+          "overlays": [],
+          "note": "Polybius says seventy horsemen escaped to Venusia with Terentius; Livy says about fifty.",
+          "sourceIds": [
+            "livy_22_49",
+            "nominatim_venosa",
+            "plutarch_fabius",
+            "polybius_3"
+          ]
+        },
+        {
+          "featureId": "gt_vultur",
+          "kind": "SITE",
+          "label": "Mount Vultur: the quarter of the wind, in Livy",
+          "allegiance": "NEUTRAL",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 40.9506693,
+            "lon": 15.6356387
+          },
+          "overlays": [],
+          "note": "Livy says the wind that fills these plains with dust blows from Mount Vultur, and that Hannibal camped with his back to it.",
+          "sourceIds": [
+            "livy_22_43",
+            "livy_22_york",
+            "nominatim_monte_vulture"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The second of August",
+    "otherwise": {
+      "text": "History records a different order. On 2 August 216 BC Hannibal accepted battle, pushed the centre of his Spaniards and Celts forward in a crescent, and held the Africans back. He meant to begin the action with the Spaniards and Celts and keep the Africans as his reserve, on ground where he was greatly superior in cavalry.",
+      "sourceIds": [
+        "polybius_3",
+        "livy_22_46",
+        "gellius_5",
+        "macrobius_sat_1"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "rcav",
+        "label": "Roman horse (Paullus)",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.31066,
+          "lon": 16.18384
+        },
+        "front": [
+          {
+            "lat": 41.31253,
+            "lon": 16.17743
+          },
+          {
+            "lat": 41.30879,
+            "lon": 16.19026
+          }
+        ],
+        "featureId": "front_roman_cav",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_york",
+          "livy_22_45"
+        ]
+      },
+      {
+        "forceId": "rfr",
+        "label": "Roman foot, right",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.30757,
+          "lon": 16.19444
+        },
+        "front": [
+          {
+            "lat": 41.30863,
+            "lon": 16.19081
+          },
+          {
+            "lat": 41.30652,
+            "lon": 16.19806
+          }
+        ],
+        "featureId": "front_roman_inf",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_york",
+          "livy_22_45"
+        ]
+      },
+      {
+        "forceId": "rfc",
+        "label": "Roman foot, centre (Servilius)",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.3053,
+          "lon": 16.20225
+        },
+        "front": [
+          {
+            "lat": 41.30636,
+            "lon": 16.19862
+          },
+          {
+            "lat": 41.30424,
+            "lon": 16.20587
+          }
+        ],
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_york",
+          "livy_22_45"
+        ]
+      },
+      {
+        "forceId": "rfl",
+        "label": "Roman foot, left",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.30302,
+          "lon": 16.21005
+        },
+        "front": [
+          {
+            "lat": 41.30408,
+            "lon": 16.20643
+          },
+          {
+            "lat": 41.30197,
+            "lon": 16.21368
+          }
+        ],
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_york",
+          "livy_22_45"
+        ]
+      },
+      {
+        "forceId": "acav",
+        "label": "Allied horse (Varro)",
+        "allegiance": "ENEMY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.29995,
+          "lon": 16.22059
+        },
+        "front": [
+          {
+            "lat": 41.30181,
+            "lon": 16.21424
+          },
+          {
+            "lat": 41.2981,
+            "lon": 16.22695
+          }
+        ],
+        "featureId": "front_allied_cav",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_york",
+          "livy_22_45"
+        ]
+      },
+      {
+        "forceId": "rguard",
+        "label": "Camp guard",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 10000,
+        "position": {
+          "lat": 41.33305,
+          "lon": 16.16156
+        },
+        "sourceIds": [
+          "polybius_3"
+        ]
+      },
+      {
+        "forceId": "hcav",
+        "label": "Spanish and Celtic horse (Hasdrubal)",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.31094,
+          "lon": 16.13866
+        },
+        "featureId": "front_punic_cav",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "afl",
+        "label": "Africans",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.31344,
+          "lon": 16.13966
+        },
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "cl",
+        "label": "Spaniards and Celts",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.31594,
+          "lon": 16.13766
+        },
+        "featureId": "front_punic_inf",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "cr",
+        "label": "Spaniards and Celts",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.31694,
+          "lon": 16.13416
+        },
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "afr",
+        "label": "Africans",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.31494,
+          "lon": 16.13066
+        },
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "num",
+        "label": "Numidian horse",
+        "allegiance": "FRIENDLY",
+        "kind": "CAVALRY",
+        "position": {
+          "lat": 41.31094,
+          "lon": 16.13266
+        },
+        "featureId": "front_numidians",
+        "sourceIds": [
+          "polybius_3",
+          "livy_22_46",
+          "livy_22_york"
+        ]
+      },
+      {
+        "forceId": "hguard",
+        "label": "Hannibal's camp guard",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 41.31394,
+          "lon": 16.13466
+        },
+        "sourceIds": [
+          "polybius_3"
+        ]
+      },
+      {
+        "forceId": "fug",
+        "label": "Fugitives",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 7000,
+        "sourceIds": [
+          "livy_22_york"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Over the river",
+        "when": "2 August 216 BC, just after sunrise",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.30774,
+            "lon": 16.18394
+          },
+          "spanKm": 8
+        },
+        "shots": [
+          {
+            "text": "Hannibal accepted the battle. His slingers and pikemen were already over the river in front; now he led the rest of the army out of camp and crossed the Aufidus in two places.",
+            "caveat": "Where the battle was fought is disputed: on the right bank of the Aufidus below Cannae (Kromayer, whose map the plots follow), or on the left bank. The lines are placed by the briefing's own plots; formations and tracks are approximate. Where the two crossings were is not recorded.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.29505,
+                  "lon": 16.17451
+                },
+                "via": [
+                  {
+                    "lat": 41.306339,
+                    "lon": 16.1457771
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "afl",
+                "to": {
+                  "lat": 41.29237,
+                  "lon": 16.18372
+                },
+                "via": [
+                  {
+                    "lat": 41.306339,
+                    "lon": 16.1457771
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.29059,
+                  "lon": 16.18985
+                },
+                "via": [
+                  {
+                    "lat": 41.306339,
+                    "lon": 16.1457771
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "cr",
+                "to": {
+                  "lat": 41.28831,
+                  "lon": 16.19766
+                },
+                "via": [
+                  {
+                    "lat": 41.31378,
+                    "lon": 16.16653
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "afr",
+                "to": {
+                  "lat": 41.28652,
+                  "lon": 16.20379
+                },
+                "via": [
+                  {
+                    "lat": 41.31378,
+                    "lon": 16.16653
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "num",
+                "to": {
+                  "lat": 41.28401,
+                  "lon": 16.21244
+                },
+                "via": [
+                  {
+                    "lat": 41.31378,
+                    "lon": 16.16653
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_46",
+              "arnold_1886",
+              "kromayer_veith_3",
+              "cah_viii_1930"
+            ]
+          },
+          {
+            "text": "He drew up facing north. On the left by the river stood Hasdrubal with the Spanish and Celtic horse, and on the right the Numidians; between them the Spaniards and Celts held the centre, with half the Africans, in captured Roman arms, on either side.",
+            "caveat": "The facing is Polybius's (Romans south, Carthaginians north); the Roberts translation of Livy prints it the other way round. Polybius names Hanno on the right, Livy Maharbal. The figures are Polybius's. Livy says his authorities vary so much on the Roman numbers that he will hardly assert anything as certain.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.29967,
+                  "lon": 16.17689
+                },
+                "front": [
+                  {
+                    "lat": 41.30154,
+                    "lon": 16.17048
+                  },
+                  {
+                    "lat": 41.2978,
+                    "lon": 16.18331
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "afl",
+                "to": {
+                  "lat": 41.29699,
+                  "lon": 16.18609
+                },
+                "front": [
+                  {
+                    "lat": 41.29764,
+                    "lon": 16.18386
+                  },
+                  {
+                    "lat": 41.29634,
+                    "lon": 16.18832
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.2952,
+                  "lon": 16.19223
+                },
+                "front": [
+                  {
+                    "lat": 41.29634,
+                    "lon": 16.18832
+                  },
+                  {
+                    "lat": 41.29406,
+                    "lon": 16.19613
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "cr",
+                "to": {
+                  "lat": 41.29292,
+                  "lon": 16.20004
+                },
+                "front": [
+                  {
+                    "lat": 41.29406,
+                    "lon": 16.19613
+                  },
+                  {
+                    "lat": 41.29179,
+                    "lon": 16.20394
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "afr",
+                "to": {
+                  "lat": 41.29114,
+                  "lon": 16.20617
+                },
+                "front": [
+                  {
+                    "lat": 41.29179,
+                    "lon": 16.20394
+                  },
+                  {
+                    "lat": 41.29049,
+                    "lon": 16.2084
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "num",
+                "to": {
+                  "lat": 41.28862,
+                  "lon": 16.21481
+                },
+                "front": [
+                  {
+                    "lat": 41.29032,
+                    "lon": 16.20896
+                  },
+                  {
+                    "lat": 41.28691,
+                    "lon": 16.22067
+                  }
+                ]
+              }
+            ],
+            "tally": [
+              {
+                "label": "Hannibal's foot",
+                "value": "not much over 40,000 (Polybius); 40,000 (Livy)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Hannibal's horse",
+                "value": "about 10,000 (Polybius, Livy)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_46",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "Then he took the middle companies of the Spaniards and Celts and led them forward, the rest falling away on either hand, until the centre bulged towards the enemy like a crescent. The Africans he kept back as his reserve.",
+            "caveat": "The crescent and its purpose are Polybius's. It is drawn here as two straight halves meeting at a point.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.29792,
+                  "lon": 16.19363
+                },
+                "front": [
+                  {
+                    "lat": 41.29717,
+                    "lon": 16.18876
+                  },
+                  {
+                    "lat": 41.29867,
+                    "lon": 16.19851
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "cr",
+                "to": {
+                  "lat": 41.29565,
+                  "lon": 16.20144
+                },
+                "front": [
+                  {
+                    "lat": 41.29867,
+                    "lon": 16.19851
+                  },
+                  {
+                    "lat": 41.29262,
+                    "lon": 16.20437
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Facing them stood the Roman army: the Roman horse by the river under Paullus, the allied horse on the far wing under Varro, and between them the foot, the maniples closer and far deeper than was their custom. Ten thousand of their foot had been left behind in the Roman camp.",
+            "caveat": "The figures are Polybius's. Livy says his authorities vary so much on the Roman numbers that he will hardly assert anything as certain. The ten thousand left in the Roman camp are known from Polybius, in hindsight.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.31066,
+                  "lon": 16.18384
+                },
+                "text": "Paullus"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.29995,
+                  "lon": 16.22059
+                },
+                "text": "Varro"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.3053,
+                  "lon": 16.20225
+                },
+                "text": "Maniples massed deep"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.33355,
+                  "lon": 16.16506
+                },
+                "text": "Ten thousand left in camp",
+                "start": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "Roman foot, in all",
+                "value": "about 80,000 (Polybius)",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Roman horse",
+                "value": "rather more than 6,000 (Polybius)",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Left in the Roman camp",
+                "value": "10,000 foot (Polybius)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york",
+              "livy_22_45"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The horse by the river",
+        "when": "2 August, the battle opens",
+        "light": "DAY",
+        "shots": [
+          {
+            "text": "The light-armed men began it, out in front of the two armies, and neither side won any advantage.",
+            "caveat": "Polybius and Livy both open with the light-armed troops. They are not drawn as bodies of their own: the missiles fly from the lines behind them.",
+            "frame": {
+              "center": {
+                "lat": 41.29951,
+                "lon": 16.19894
+              },
+              "spanKm": 5
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "rfc",
+                "weapon": "SPEARS",
+                "at": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "cl",
+                "weapon": "SPEARS",
+                "at": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "cr",
+                "weapon": "SPEARS",
+                "at": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "rfr",
+                "weapon": "SPEARS",
+                "at": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "rfl",
+                "weapon": "SPEARS",
+                "at": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                }
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "Then Hasdrubal's Spanish and Celtic horse rode at the Roman cavalry by the river. There was no room to wheel, and the men dismounted and fought on foot, man to man.",
+            "caveat": "Polybius says the men dismounted and fought man to man; Livy that the river on one side and the foot on the other left no room to manoeuvre, and that riders dragged each other from their horses.",
+            "frame": {
+              "center": {
+                "lat": 41.31058,
+                "lon": 16.18412
+              },
+              "spanKm": 2.6
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.30999,
+                  "lon": 16.18318
+                },
+                "front": [
+                  {
+                    "lat": 41.31178,
+                    "lon": 16.17704
+                  },
+                  {
+                    "lat": 41.3082,
+                    "lon": 16.18931
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "hcav",
+                  "rcav"
+                ],
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_47"
+            ]
+          },
+          {
+            "text": "The Romans fought with desperate bravery, and Hasdrubal's men got the upper hand. They killed most of them in the melee and drove the rest along the river, cutting them down.",
+            "caveat": "Polybius: most were killed in the melee and the rest driven along the river. Livy says only that the Roman horse were repulsed and fled. The direction of the flight is not recorded.",
+            "frame": {
+              "center": {
+                "lat": 41.31058,
+                "lon": 16.18412
+              },
+              "spanKm": 2.6
+            },
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "hcav",
+                  "rcav"
+                ],
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "LOSS",
+                "force": "rcav",
+                "severity": "RUINOUS",
+                "start": 0.1,
+                "end": 0.55
+              },
+              {
+                "kind": "LOSS",
+                "force": "hcav",
+                "severity": "LIGHT",
+                "start": 0.1,
+                "end": 0.5
+              },
+              {
+                "kind": "ROUT",
+                "force": "rcav",
+                "to": {
+                  "lat": 41.31894,
+                  "lon": 16.18522
+                },
+                "start": 0.45,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.31484,
+                  "lon": 16.18439
+                },
+                "pace": "CHARGE",
+                "start": 0.55,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The crescent gives",
+        "when": "2 August, as the lines close",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.297,
+            "lon": 16.19764
+          },
+          "spanKm": 3.4
+        },
+        "shots": [
+          {
+            "text": "Now the heavy foot of both armies met. For a time the Spaniards and Celts kept their ranks and fought the legions bravely.",
+            "caveat": "Livy adds that a wind, the Vulturnus, blew dust into the Romans' faces; Polybius does not mention it, and Kromayer judges the notice apocryphal.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "rfr",
+                "to": {
+                  "lat": 41.30154,
+                  "lon": 16.19133
+                },
+                "front": [
+                  {
+                    "lat": 41.30259,
+                    "lon": 16.1877
+                  },
+                  {
+                    "lat": 41.30048,
+                    "lon": 16.19495
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfc",
+                "to": {
+                  "lat": 41.29926,
+                  "lon": 16.19913
+                },
+                "front": [
+                  {
+                    "lat": 41.30032,
+                    "lon": 16.19551
+                  },
+                  {
+                    "lat": 41.29821,
+                    "lon": 16.20276
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfl",
+                "to": {
+                  "lat": 41.29699,
+                  "lon": 16.20694
+                },
+                "front": [
+                  {
+                    "lat": 41.29804,
+                    "lon": 16.20332
+                  },
+                  {
+                    "lat": 41.29593,
+                    "lon": 16.21057
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ],
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york",
+              "livy_22_46",
+              "plutarch_fabius",
+              "appian_hann_5",
+              "kromayer_veith_3"
+            ]
+          },
+          {
+            "text": "Then the weight of the legions bore them down. The crescent broke, and the Spaniards and Celts gave way and fell back.",
+            "caveat": "Polybius: borne down by the weight of the legions, they gave way and fell back, breaking up the crescent. Livy has them fall back until the line was hollow, and then run.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "LOSS",
+                "force": "cl",
+                "severity": "HEAVY",
+                "start": 0.1,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "cr",
+                "severity": "HEAVY",
+                "start": 0.1,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.29323,
+                  "lon": 16.19121
+                },
+                "front": [
+                  {
+                    "lat": 41.29575,
+                    "lon": 16.18802
+                  },
+                  {
+                    "lat": 41.29071,
+                    "lon": 16.1944
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "cr",
+                "to": {
+                  "lat": 41.29095,
+                  "lon": 16.19902
+                },
+                "front": [
+                  {
+                    "lat": 41.29071,
+                    "lon": 16.1944
+                  },
+                  {
+                    "lat": 41.2912,
+                    "lon": 16.20364
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfc",
+                "to": {
+                  "lat": 41.29608,
+                  "lon": 16.19749
+                },
+                "front": [
+                  {
+                    "lat": 41.29713,
+                    "lon": 16.19387
+                  },
+                  {
+                    "lat": 41.29502,
+                    "lon": 16.20112
+                  }
+                ],
+                "start": 0.45,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "The Romans came on after them, crowding in from their wings towards the centre, where the line was giving. They came so far that the Africans stood on both their flanks.",
+            "caveat": "Polybius: the maniples had crowded up from the wings to the centre, and went so far that they had the Africans on both flanks, as Hannibal had designed.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "rfr",
+                "to": {
+                  "lat": 41.29473,
+                  "lon": 16.19135
+                },
+                "front": [
+                  {
+                    "lat": 41.29636,
+                    "lon": 16.18988
+                  },
+                  {
+                    "lat": 41.2931,
+                    "lon": 16.19281
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfc",
+                "to": {
+                  "lat": 41.2918,
+                  "lon": 16.19496
+                },
+                "front": [
+                  {
+                    "lat": 41.29245,
+                    "lon": 16.19273
+                  },
+                  {
+                    "lat": 41.29115,
+                    "lon": 16.1972
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfl",
+                "to": {
+                  "lat": 41.29213,
+                  "lon": 16.20027
+                },
+                "front": [
+                  {
+                    "lat": 41.29167,
+                    "lon": 16.19772
+                  },
+                  {
+                    "lat": 41.2926,
+                    "lon": 16.20282
+                  }
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ],
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.29699,
+                  "lon": 16.18609
+                },
+                "text": "Africans on the flank",
+                "start": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.29114,
+                  "lon": 16.20617
+                },
+                "text": "Africans on the flank",
+                "start": 0.6
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_line",
+              "said": "The Spaniards and Celts are to begin the action, and the Africans are to be the reserve.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Hannibal had been in the centre since the battle began, in the fight himself and cheering on his men. Paullus, who had come out of the cavalry action by the river, rode to the centre and did the same.",
+            "caveat": "Polybius says Paullus came out of the cavalry fight safe and sound; Livy says a sling bullet had wounded him badly at the start. The marks show only that both men were in the centre.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ]
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.29448,
+                  "lon": 16.19635
+                },
+                "text": "Paullus",
+                "start": 0.2
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.28903,
+                  "lon": 16.19354
+                },
+                "text": "Hannibal",
+                "start": 0.4
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_york",
+              "livy_22_46"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The trap",
+        "when": "2 August, the height of the battle",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.29667,
+            "lon": 16.19876
+          },
+          "spanKm": 3.6
+        },
+        "shots": [
+          {
+            "text": "Now the Africans turned inward. Those on the right faced left, those on the left faced right, and both charged the Roman flanks.",
+            "caveat": "Polybius's account of the wheel: the right-hand Africans faced left, the left-hand faced right, 'the situation itself indicating to them how to act'. Livy has the two wings extend and close round the Roman rear.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "afl",
+                "to": {
+                  "lat": 41.29756,
+                  "lon": 16.1896
+                },
+                "front": [
+                  {
+                    "lat": 41.29953,
+                    "lon": 16.19061
+                  },
+                  {
+                    "lat": 41.29559,
+                    "lon": 16.18858
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "afr",
+                "to": {
+                  "lat": 41.29333,
+                  "lon": 16.20409
+                },
+                "front": [
+                  {
+                    "lat": 41.2953,
+                    "lon": 16.20511
+                  },
+                  {
+                    "lat": 41.29136,
+                    "lon": 16.20308
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "afl",
+                  "rfr"
+                ],
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "afr",
+                  "rfl"
+                ],
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_46",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "It was as Hannibal had designed. The Romans, caught between the two bodies of Africans, lost their close order and turned, singly or by companies, to face the men falling on their flanks.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "rfr",
+                "to": {
+                  "lat": 41.29686,
+                  "lon": 16.19065
+                },
+                "front": [
+                  {
+                    "lat": 41.29875,
+                    "lon": 16.19162
+                  },
+                  {
+                    "lat": 41.29498,
+                    "lon": 16.18968
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfl",
+                "to": {
+                  "lat": 41.29335,
+                  "lon": 16.2027
+                },
+                "front": [
+                  {
+                    "lat": 41.29524,
+                    "lon": 16.20367
+                  },
+                  {
+                    "lat": 41.29147,
+                    "lon": 16.20172
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "afl",
+                  "rfr"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "afr",
+                  "rfl"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ]
+              },
+              {
+                "kind": "LOSS",
+                "force": "rfr",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "rfl",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "On the right wing the Numidians had neither won nor lost. But they kept Varro's allied horse out of the battle, drawing them off and attacking them from every side at once.",
+            "frame": {
+              "center": {
+                "lat": 41.29818,
+                "lon": 16.22006
+              },
+              "spanKm": 2.8
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "num",
+                "to": {
+                  "lat": 41.29608,
+                  "lon": 16.21898
+                },
+                "front": [
+                  {
+                    "lat": 41.29771,
+                    "lon": 16.21341
+                  },
+                  {
+                    "lat": 41.29446,
+                    "lon": 16.22456
+                  }
+                ],
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "num",
+                "weapon": "SPEARS",
+                "target": "acav",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "acav",
+                "to": {
+                  "lat": 41.2987,
+                  "lon": 16.21995
+                },
+                "front": [
+                  {
+                    "lat": 41.30055,
+                    "lon": 16.21359
+                  },
+                  {
+                    "lat": 41.29684,
+                    "lon": 16.2263
+                  }
+                ],
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Hasdrubal had cut up very nearly all the Roman horse by the river. Now he came across from the left to help the Numidians, and the allied horse saw his charge coming, broke and fled.",
+            "caveat": "Polybius: Hasdrubal had cut up very nearly all the Roman horse by the river before he crossed, and the allied horse fled when they saw his charge coming. His track behind the Roman line, and the way the allied horse ran, are not recorded.",
+            "frame": {
+              "center": {
+                "lat": 41.30338,
+                "lon": 16.20222
+              },
+              "spanKm": 4.6
+            },
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "rcav",
+                "how": "DESTROYED",
+                "start": 0,
+                "end": 0.2
+              },
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.30237,
+                  "lon": 16.22223
+                },
+                "via": [
+                  {
+                    "lat": 41.31389,
+                    "lon": 16.19096
+                  },
+                  {
+                    "lat": 41.30781,
+                    "lon": 16.21348
+                  }
+                ],
+                "front": [
+                  {
+                    "lat": 41.304,
+                    "lon": 16.21665
+                  },
+                  {
+                    "lat": 41.30075,
+                    "lon": 16.2278
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.75
+              },
+              {
+                "kind": "ROUT",
+                "force": "acav",
+                "to": {
+                  "lat": 41.29498,
+                  "lon": 16.23766
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Hasdrubal left the Numidians to hunt them and led his squadrons against the legions from behind. He charged the Roman rear again and again, at many points at once.",
+            "caveat": "Polybius, who judges that Hannibal's numerous cavalry contributed most to the victory. Livy adds a stratagem Polybius does not have: some 500 Numidians who pretended to desert and then fell on the Roman rear.",
+            "frame": {
+              "center": {
+                "lat": 41.30338,
+                "lon": 16.20222
+              },
+              "spanKm": 4.6
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "num",
+                "to": {
+                  "lat": 41.29502,
+                  "lon": 16.23255
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.29716,
+                  "lon": 16.19773
+                },
+                "front": [
+                  {
+                    "lat": 41.29846,
+                    "lon": 16.19327
+                  },
+                  {
+                    "lat": 41.29586,
+                    "lon": 16.20219
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "hcav",
+                  "rfr",
+                  "rfl"
+                ],
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "acav",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 0.9
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_ground",
+              "said": "a battle on ground made for the movements of cavalry, the arm in which we have never yet been beaten",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "polybius_3"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The ring",
+        "when": "2 August, the end of the fight",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.29406,
+            "lon": 16.19613
+          },
+          "spanKm": 2.4
+        },
+        "shots": [
+          {
+            "text": "The Romans were surrounded. While they could they turned and showed a front on every side, but their outer ranks kept falling, and the rest were huddled closer and closer together.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.2914,
+                  "lon": 16.19168
+                },
+                "front": [
+                  {
+                    "lat": 41.29252,
+                    "lon": 16.18918
+                  },
+                  {
+                    "lat": 41.29029,
+                    "lon": 16.19419
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "cr",
+                "to": {
+                  "lat": 41.28984,
+                  "lon": 16.19704
+                },
+                "front": [
+                  {
+                    "lat": 41.29029,
+                    "lon": 16.19419
+                  },
+                  {
+                    "lat": 41.2894,
+                    "lon": 16.19989
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "afl",
+                "to": {
+                  "lat": 41.29678,
+                  "lon": 16.1901
+                },
+                "front": [
+                  {
+                    "lat": 41.29888,
+                    "lon": 16.19118
+                  },
+                  {
+                    "lat": 41.29469,
+                    "lon": 16.18901
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "afr",
+                "to": {
+                  "lat": 41.29301,
+                  "lon": 16.20303
+                },
+                "front": [
+                  {
+                    "lat": 41.29511,
+                    "lon": 16.20411
+                  },
+                  {
+                    "lat": 41.29092,
+                    "lon": 16.20195
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "hcav",
+                "to": {
+                  "lat": 41.29683,
+                  "lon": 16.19756
+                },
+                "front": [
+                  {
+                    "lat": 41.29813,
+                    "lon": 16.1931
+                  },
+                  {
+                    "lat": 41.29553,
+                    "lon": 16.20202
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfr",
+                "to": {
+                  "lat": 41.29586,
+                  "lon": 16.19129
+                },
+                "front": [
+                  {
+                    "lat": 41.29745,
+                    "lon": 16.19211
+                  },
+                  {
+                    "lat": 41.29427,
+                    "lon": 16.19046
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfl",
+                "to": {
+                  "lat": 41.29293,
+                  "lon": 16.20132
+                },
+                "front": [
+                  {
+                    "lat": 41.29453,
+                    "lon": 16.20215
+                  },
+                  {
+                    "lat": 41.29134,
+                    "lon": 16.2005
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "rfc",
+                "to": {
+                  "lat": 41.29196,
+                  "lon": 16.19505
+                },
+                "front": [
+                  {
+                    "lat": 41.29294,
+                    "lon": 16.19171
+                  },
+                  {
+                    "lat": 41.29099,
+                    "lon": 16.1984
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfr",
+                  "afl",
+                  "hcav"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfl",
+                  "afr"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ]
+              },
+              {
+                "kind": "LOSS",
+                "force": "rfr",
+                "severity": "RUINOUS"
+              },
+              {
+                "kind": "LOSS",
+                "force": "rfl",
+                "severity": "RUINOUS"
+              },
+              {
+                "kind": "LOSS",
+                "force": "rfc",
+                "severity": "RUINOUS"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "The consul Paullus fell there in the thick of the fight, after many wounds. Servilius, consul the year before, was killed with the legions.",
+            "caveat": "Polybius: Paullus fell in the thick of the fight after several dreadful wounds, and both consuls of the year before, Marcus Atilius and Gnaeus Servilius, died there. Livy lists Servilius, the quaestors and Minucius among the dead, and has Paullus killed by a shower of missiles from men who did not know him.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Lucius Aemilius Paullus, consul",
+                "fate": "KILLED",
+                "at": {
+                  "lat": 41.29448,
+                  "lon": 16.19635
+                }
+              },
+              {
+                "kind": "FALL",
+                "name": "Gnaeus Servilius Geminus",
+                "fate": "KILLED",
+                "force": "rfc"
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfc",
+                  "cl",
+                  "cr"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfr",
+                  "afl",
+                  "hcav"
+                ]
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rfl",
+                  "afr"
+                ]
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_49",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "In the end the Romans were killed where they stood, in their tens of thousands. Hannibal's own dead were a few thousand, most of them Celts.",
+            "caveat": "The ancient counts disagree and none can be checked. Polybius gives about seventy thousand Roman dead; Livy 45,500 foot and 2,700 horse; Plutarch fifty thousand. For Hannibal's dead Polybius gives about 5,700 in three parts, most of them Celts; Livy reports it said that as many as 8,000 were gathered for burial.",
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "rfr",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "DESTROY",
+                "force": "rfc",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "DESTROY",
+                "force": "rfl",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "cl",
+                "severity": "LIGHT",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "LOSS",
+                "force": "cr",
+                "severity": "LIGHT",
+                "start": 0,
+                "end": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "Roman dead",
+                "value": "about 70,000 (Polybius); 45,500 foot and 2,700 horse (Livy); 50,000 (Plutarch)",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Hannibal's dead",
+                "value": "about 4,000 Celts, 1,500 Spaniards and Africans, 200 horse (Polybius); as many as 8,000 (Livy)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_49",
+              "plutarch_fabius",
+              "livy_22_52",
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "The Numidians rode down the allied horse, killing most and unseating others. Varro got away to Venusia with a few dozen horsemen.",
+            "caveat": "Seventy horsemen reached Venusia with Varro in Polybius, about fifty in Livy. Polybius adds that about three hundred of the allied horse reached other cities.",
+            "frame": {
+              "center": {
+                "lat": 41.13,
+                "lon": 16
+              },
+              "spanKm": 62
+            },
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "acav",
+                "severity": "RUINOUS",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "LEAVE",
+                "force": "acav",
+                "to": {
+                  "lat": 40.961323,
+                  "lon": 15.814863
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 40.961323,
+                  "lon": 15.814863
+                },
+                "text": "Varro escapes",
+                "start": 0.7
+              }
+            ],
+            "tally": [
+              {
+                "label": "With Varro to Venusia",
+                "value": "70 horsemen (Polybius); about 50 (Livy)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3",
+              "livy_22_49",
+              "plutarch_fabius",
+              "nominatim_venosa"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The camps",
+        "when": "2 August and the day after",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 41.3205,
+            "lon": 16.163
+          },
+          "spanKm": 6.5
+        },
+        "shots": [
+          {
+            "text": "One danger remained. When the battle opened, the ten thousand Romans left in their camp had attacked Hannibal's camp, and the force he had left to guard it was hard pressed.",
+            "caveat": "Polybius alone tells of this attack; he says it began when the battle opened. Paullus had left the ten thousand for the purpose.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "rguard",
+                "to": {
+                  "lat": 41.31744,
+                  "lon": 16.14216
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rguard",
+                  "hguard"
+                ],
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "hguard",
+                "severity": "LIGHT",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Hannibal, victorious in every part of the field, came to its help. He routed the Romans, killed two thousand of them, and shut the rest up in their own camp.",
+            "caveat": "Polybius does not say which troops Hannibal brought: a body of the centre, where he commanded, is drawn. Two thousand killed is his figure.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "cl",
+                "to": {
+                  "lat": 41.31594,
+                  "lon": 16.14666
+                },
+                "via": [
+                  {
+                    "lat": 41.306339,
+                    "lon": 16.1457771
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "rguard",
+                  "hguard",
+                  "cl"
+                ],
+                "start": 0.5,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "rguard",
+                "severity": "LIGHT",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "rguard",
+                "to": {
+                  "lat": 41.33305,
+                  "lon": 16.16156
+                },
+                "start": 0.65,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Killed at the camp",
+                "value": "2,000 (Polybius)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "polybius_3"
+            ]
+          },
+          {
+            "text": "Romans who had got out of the slaughter fled to their two camps. Others ran to the village of Cannae, and the cavalry surrounded them there.",
+            "caveat": "This is Livy: 7,000 men escaped to the smaller camp, 10,000 to the larger and about 2,000 to the village of Cannae, where Carthalo's cavalry surrounded them. Polybius has no such flight to the camps: his prisoners are the ten thousand of the camp guard, and he says only about three thousand foot escaped the field.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "fug",
+                "from": {
+                  "lat": 41.29951,
+                  "lon": 16.19894
+                },
+                "to": {
+                  "lat": 41.31616,
+                  "lon": 16.19324
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.296607,
+                  "lon": 16.1512848
+                },
+                "text": "Fugitives surrounded",
+                "start": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "Fled to the camps and Cannae",
+                "value": "7,000, 10,000 and about 2,000 (Livy)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "livy_22_york"
+            ]
+          },
+          {
+            "text": "The next day Hannibal turned on the camps. The smaller one gave itself up, then the larger, and the men in them were his prisoners.",
+            "caveat": "The surrender on the next day, the smaller camp first, is Livy's; he adds that 4,000 foot and 200 horse got away from the larger camp to Canusium before it gave in. Polybius says only that Hannibal shut the Romans up in their camp and afterwards made them prisoners, about ten thousand in all. Plutarch gives no fewer than ten thousand taken in the two camps. Which troops went against the smaller camp is not recorded.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "afr",
+                "to": {
+                  "lat": 41.31236,
+                  "lon": 16.19424
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "DESTROY",
+                "force": "fug",
+                "how": "SURRENDERED",
+                "start": 0.45,
+                "end": 0.8
+              },
+              {
+                "kind": "DESTROY",
+                "force": "rguard",
+                "how": "CAPTURED",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.31736,
+                  "lon": 16.19224
+                },
+                "text": "Surrendered",
+                "start": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 41.33355,
+                  "lon": 16.16506
+                },
+                "text": "Surrendered",
+                "start": 0.8
+              }
+            ],
+            "tally": [
+              {
+                "label": "Taken in the camps",
+                "value": "about 10,000 (Polybius, Plutarch)",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Escaped to Canusium",
+                "value": "4,000 foot and 200 horse (Livy)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "livy_22_york",
+              "polybius_3",
+              "livy_22_49",
+              "plutarch_fabius"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Hannibal surrounded and destroyed the Roman army at Cannae; Paullus was killed, the camps were taken, and Varro escaped to Venusia.",
+      "sourceIds": [
+        "polybius_3",
+        "livy_22_49",
+        "plutarch_fabius"
+      ]
+    }
+  },
+  "editorialNote": "The report is a reconstruction in English, built from the accounts of Polybius, Livy and Plutarch, who disagree on numbers, on commanders and on details of the day: Polybius names Hanno on the right wing, Livy Maharbal, so neither is named here. Where the speaker states a figure or an argument it is the ancient author's; the wind is Livy's and is absent from Polybius. The want of corn, the arrears of pay and what Hannibal knew of the Roman camp are also Livy's, told of the camp before the move to Cannae. Only Mago reports, because he is the one officer at Hannibal's side whose age can be bounded at all: no source read gives a birth year for Hasdrubal, Hanno, Maharbal or Gisco, and Mago's age is inferred only from his being the younger brother of Hannibal, who was born in 247 BC. The accented English voice is a staging convention, and Mago's rank is a label for the chart, not a title from the sources. The chart is drawn in the Second World War plotting-room style, a placeholder until an ancient-era skin exists. Its coastline, relief and the line of the Aufidus are modern open data: the river is the present channel of the Ofanto, which Kromayer (1912) thought may have run closer to the escarpment by Cannae in antiquity. The camps, the crossing and the lines are plotted where Kromayer and Veith's map puts them (Kromayer's reconstruction of 1912), with the battle on the right bank below Cannae. That is the reconstruction Kromayer says had gained more and more ground since the late nineteenth century; Arnold (1886) called the left-bank view almost universal, and the Cambridge Ancient History (1930) puts the battle on the left bank. The map was fitted to modern ground at six points (root-mean-square misfit about 310 metres) and then shifted to sit best on the four points nearest the field, which it now matches to within about 250 metres. The facing of the two lines is Polybius's; the Roberts translation of Livy cited here prints it the other way round. The date, 2 August, is the Roman calendar date given by Aulus Gellius and Macrobius from the fifth book of the Annals of Quintus Claudius. The photographs are present-day views of the places from Wikimedia Commons (CC BY-SA, resized), marked as made after the day; they show the ground as it is now, not as it was. Papers marked as reconstructions are drawn for this briefing from the cited sources and are not surviving documents. Cut for want of agreement or of a free online source: the false deserters and the ambush told by Livy and Appian, and any reckoning of the solar season of the Roman date.",
+  "sources": [
+    {
+      "sourceId": "polybius_3",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html",
+      "title": "Polybius, Histories, Book 3 (Paton translation, Loeb Classical Library)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_york",
+      "url": "https://www.yorku.ca/pswarney/Texts/livy-22.htm",
+      "title": "Livy, History of Rome, Book 22 (Roberts translation, Everyman, 1905)",
+      "publisher": "York University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "plutarch_fabius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Fabius_Maximus*.html",
+      "title": "Plutarch, Life of Fabius Maximus (Perrin translation, Loeb Classical Library)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_43",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.43&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.43 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_44",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.44&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.44 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_45",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.45 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_46",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.46 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nominatim_canne_della_battaglia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Canne+della+Battaglia&format=json",
+      "title": "OpenStreetMap Nominatim: Canne della Battaglia",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "kromayer_veith_3",
+      "url": "https://archive.org/stream/antikeschlachtbd3abt1krom/antikeschlachtbd3abt1krom_djvu.txt",
+      "title": "Kromayer and Veith, Antike Schlachtfelder, vol. 3 part 1: Italien (1912), full text",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "dodge_hannibal",
+      "url": "https://archive.org/stream/hannibalhistoryo02dodg_0/hannibalhistoryo02dodg_0_djvu.txt",
+      "title": "Dodge, Hannibal: A History of the Art of War among the Carthaginians and Romans (1891), vol. 2, full text",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "nominatim_canosa_di_puglia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Canosa+di+Puglia&format=json",
+      "title": "OpenStreetMap Nominatim: Canosa di Puglia",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "livy_22_49",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.49&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.49 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "appian_hann_5",
+      "url": "https://www.livius.org/sources/content/appian/appian-war-against-hannibal/appian-war-against-hannibal-5/",
+      "title": "Appian, War against Hannibal, part 5 (White translation)",
+      "publisher": "Livius.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "gellius_5",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Gellius/5*.html",
+      "title": "Aulus Gellius, Attic Nights, Book 5 (Latin text)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "macrobius_sat_1",
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Macrobius/Saturnalia/1*.html",
+      "title": "Macrobius, Saturnalia, Book 1 (Latin text)",
+      "publisher": "LacusCurtius, University of Chicago",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_47",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.47&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.47 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_52",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.52&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.52 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_51",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.51&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.51 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_61",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.61&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.61 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livius_hannibal_3_barca",
+      "url": "https://www.livius.org/articles/person/hannibal-3-barca/",
+      "title": "Livius.org: Hannibal Barca",
+      "publisher": "Livius.org (Jona Lendering)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "livius_mago_barca",
+      "url": "https://www.livius.org/articles/person/mago-barca/",
+      "title": "Livius.org: Mago Barca",
+      "publisher": "Livius.org (Jona Lendering)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "livy_22_40",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.40&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.40 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "livy_22_41",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.41&fromdoc=Perseus%3Atext%3A1999.02.0144",
+      "title": "Livy, History of Rome, 22.41 (Roberts translation, 1912)",
+      "publisher": "Perseus Digital Library, Tufts University",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nominatim_venosa",
+      "url": "https://nominatim.openstreetmap.org/search?q=Venosa&format=json",
+      "title": "OpenStreetMap Nominatim: Venosa",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nominatim_monte_vulture",
+      "url": "https://nominatim.openstreetmap.org/search?q=Monte+Vulture&format=json",
+      "title": "OpenStreetMap Nominatim: Monte Vulture",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "kromayer_atlas_text",
+      "url": "https://archive.org/download/kromayerveithschlachtenatlas/Johannes%20Kromayer%2C%20Georg%20Veith%20-%20Schlachten-Atlas%20%281922%E2%80%931929%29_djvu.txt",
+      "title": "Kromayer and Veith, Schlachten-Atlas zur antiken Kriegsgeschichte (1922-1929), full text",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "kromayer_atlas_6",
+      "url": "https://archive.org/details/kromayerveithschlachtenatlas",
+      "title": "Kromayer and Veith, Schlachten-Atlas zur antiken Kriegsgeschichte, Roemische Abteilung Blatt 6: Schlacht bei Cannae (1922), scan",
+      "publisher": "Internet Archive (scan of the Heidelberg University Library copy)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "arnold_1886",
+      "url": "https://archive.org/download/secondpunicwarb00arnogoog/secondpunicwarb00arnogoog_djvu.txt",
+      "title": "Thomas Arnold, The Second Punic War, ed. W. T. Arnold (1886), full text",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "cah_viii_1930",
+      "url": "https://archive.org/download/cambridgeancient08bury/cambridgeancient08bury_djvu.txt",
+      "title": "Cambridge Ancient History, vol. VIII (1930), full text",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "commons_ofanto_canosa_bridge",
+      "title": "Photograph: Ofanto dal ponte di Canosa verso nord (Horcrux92, 5 August 2015), file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Ofanto_dal_ponte_di_Canosa_verso_nord.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ofanto_regional_park",
+      "title": "Photograph: Aufidus 2024, Parco naturale regionale Fiume Ofanto (Rossana Belsito, 9 January 2024), file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Aufidus_2024.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_monte_vulture_venosa",
+      "title": "Photograph: Monte Vulture near Venosa (Unpodizucchero, 16 July 2010), file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_Vulture_near_Venosa.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_carthaginian_empire_flag_local",
+      "title": "Carthaginian Empire flag (local).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Carthaginian_Empire_flag_(local).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

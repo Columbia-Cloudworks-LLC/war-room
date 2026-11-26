@@ -1,0 +1,45 @@
+# Not found online by the scouts
+
+- (1-setting-staff) A source for a staff conference on 9 August itself with Vandegrift's three priorities: none of the HyperWar histories opened (Hough, Zimmerman, Shaw, Miller) describes one; Shaw mentions a staff photo conference on 11 August only. Vandegrift's own memoir is not free online.
+- (1-setting-staff) Staff roles for Colonel William C. James (chief of staff) and Colonel del Valle (artillery) beyond name and rank: Shaw mentions 'Colonel del Valle's Support Group' only; division engineer (Rowan commanded the Pioneer Battalion; Pollock/Biebush etc. are battalion commanders).
+- (1-setting-staff) Birth year and birthplace for Thomas, Pate, James, del Valle and Vandegrift from an OPENED official page: usmcu.edu returns 403 to automated fetches and history.navy.mil failed TLS. Search snippets (not opened, unverified) gave: Thomas b. 29 Oct 1894 Slater, Missouri; Pate b. 11 Feb 1898 Port Royal, South Carolina; del Valle b. 28 Aug 1893 San Juan, Puerto Rico. Goettge's birthplace is disputed (Salem Township/Tuscarawas County per Pacific Wrecks vs Canton per Wikipedia-derived sites).
+- (1-setting-staff) Goettge's rank: Shaw says Lieutenant Colonel; Pacific Wrecks says he was promoted to Colonel at sea. Unresolved.
+- (1-setting-staff) Exact amount of wire, radar and coast-defence guns still aboard (only radars and 5-inch seacoast guns of 3d Defense Battalion, and heavy earthmoving equipment, are sourced); barbed wire scarcity found in Miller but quote not captured.
+- (1-setting-staff) What Fletcher said at a conference: sources show Fletcher did not attend the McCawley conference; Turner conveyed his decision. Withdrawal of the Tulagi garrison and a pursuit west were not documented as options in any opened source.
+- (1-setting-staff) Caveat: WebFetch returns model-summarised text; quotes above are the strings it returned in quotation marks and some are fragments under 8 words. The merge step should re-verify them with check:sources.
+- (2-picture) What Vandegrift and his staff actually knew on 9 August about the Savo Island losses: no free source found that states it (the histories narrate Savo from the Japanese and fleet side).
+- (2-picture) When Navy and air support was expected back on 9 August: only Hough's 'no way to know' statement found; no staff estimate.
+- (2-picture) Staff's own belief on 9 August about airfield completion date: only later facts (10 August announcement) found.
+- (2-picture) Official length of the field as the staff understood it on 9 August: 2,600 ft built is from Miller's later summary, not a contemporaneous staff figure.
+- (2-picture) A contemporaneous (9 August) count of rations and ammunition: the 37-day and four-units figures are the histories' summaries, and Miller's inventory is dated about 15 August.
+- (2-picture) Vandegrift's expectation of a Japanese counter-landing from the sea stated in his own words: only Miller's paraphrase found.
+- (2-picture) Shaw's First Offensive (HyperWar) chapter URLs not located; not used.
+- (2-picture) Several statements (Savo knowledge, 9 August morning briefings) not in the HyperWar text; Vandegrift's memoir is not free online.
+- (3-positions) Nominatim returned nothing or was rate limited for Lunga Point, Henderson Field, Kokumbona, Taivu Point, Koli Point, Mount Austen, Davao, Koror (Palau); no coordinates given for these.
+- (3-positions) Ilu mouth, Tenaru mouth and Matanikau mouth exact points: Nominatim gives only the river feature.
+- (3-positions) Quotes marked fragment or 'relayed by fetch summariser' came through a summarising fetch tool and should be re-checked against the page by check:sources.
+- (3-positions) Where the Eighth Fleet (Mikawa) was on 13 August, and the Japanese units at Davao and Shortland: not found in pages read (combinedfleet Chokai page URL 404).
+- (3-positions) A perimeter description specific to 9-12 August (beyond Miller's Ilu-to-Kukum 9,600 yards): not found; Hough ch. 2 covers only 7-9 August.
+- (3-positions) Lunga Roads as a named anchorage and Savo's distance in miles from Guadalcanal: not found in pages read.
+- (4-outcome) Japanese losses at Savo Island (killed/wounded aboard Chokai, Aoba, Kako): no free official page opened that gives a figure; searches returned only Wikipedia and secondary sites, so left uncited.
+- (4-outcome) USSBS interrogations or Japanese Monographs in which Japanese officers admit underestimating American strength in August 1942: only Miyazaki's Personal Account, quoted by Miller, was found; the USSBS volume page Miller cites (Interrogations II, p. 468) was not located as HTML. Interrogation Nav 46 (Yunoki) concerns November, not August.
+- (4-outcome) Hough/Zimmerman text on how much Turner had actually unloaded beyond Miller's 'less than half' (no per-ship or per-ton breakdown found).
+- (4-outcome) Any official source stating the 'Tenaru' battle strength of the Ichiki force beyond 'about 1,000' (Miller) versus 'one reinforced battalion' (Zimmerman); Japanese-side nominal rolls not found online.
+- (4-outcome) Savo Allied casualty total from an NHHC page: H-Gram 009 and navy.gov.au timed out or returned nothing to automated fetch.
+- (4-outcome) Exact two-meals-a-day start: Zimmerman gives 12 August, Miller gives about 15 August inventory then reduction; no further source reconciling them.
+- (5-counterfactuals) Free text of Ohmae's account of Mikawa's reasoning (Naval Institute Proceedings, 1957) and Mikawa's own postwar statements: not found free online.
+- (5-counterfactuals) Tanaka's 'The Struggle for Guadalcanal' full text: only the Marine history's quotations (Hough) found free; USNI Proceedings pages are bot-blocked (not worked around).
+- (5-counterfactuals) Any USSBS interrogation by Hyakutake, Futami or Ohmae on the Ichiki decision: not found; only Okumiya (Nav 16) on landing barges.
+- (5-counterfactuals) Vandegrift's own assessment of the perimeter decision (Once a Marine) is not free online.
+- (5-counterfactuals) A named historian's explicit assessment of a prompt Japanese counter-landing in mid-August: only Hough's air-attack counterfactual, Miller's six-month remark and Zimmerman's now-or-never remark found.
+- (5-counterfactuals) Bates's NWC Savo analysis (Part I) on HyperWar covers only the lead-up chapters; no free section on Mikawa's retirement found.
+- (5-counterfactuals) Quantock text on HyperWar runs words together at line breaks: quotes were whitespace-normalised; the Harmon letter date and Hough/Shaw supply figures (37 vs 17 days) differ and need attribution.
+- (6-bio) Birth year and place of Randolph McC. Pate (only seen in search snippets, no page opened that I could quote; usmcu.edu 403, arlingtoncemetery.net unreachable).
+- (6-bio) Birth year and place of Merrill B. Twining (LoC note opened but gives only Naval Academy class of 1923; usmcu.edu 403).
+- (6-bio) Birthplace (town and state) of Gerald C. Thomas, Merritt A. Edson and Clifton B. Cates beyond what is listed: Thomas and Edson have birth dates only (Hall of Valor, secondary); Edson's Rutland vs Chester VT discrepancy was seen only in search snippets (LoC finding aid 403 via WebFetch, PDF unreadable).
+- (6-bio) Any birth data for Frank B. Goettge, Edmund J. Buckley, William Capers James and Miles R. Browning (usmcu.edu, cmohs.org, history.navy.mil, usni.org, ww2db all blocked or TLS-failed; findagrave excluded).
+- (6-bio) Birthplace town of Pedro A. del Valle (Pacific War Online Encyclopedia says only 'Puerto Rico'; San Juan appears only in a search snippet).
+- (6-bio) Julian P. Brown (USMC colonel, SOPAC intelligence) and any other named SOPAC staff officer (ops, war plans, communications) with role and birth data: nothing found on free pages I could open.
+- (6-bio) Rank of Browning on 13 Nov 1942 stated directly: sources opened give Captain only on 27 Nov and 8 Dec 1942.
+- (6-bio) Task Force 16 / Task Force 64 designations for 13 Nov: ONI narrative uses 'Task Force KING' for Kinkaid's group; TF 64 for Lee seen only in a search snippet (NHHC), not opened.
+- (6-bio) Rank/date conflicts between Hough (LtCol Thomas to 20 Sep; LtCol Goettge) and Zimmerman/Hough photo caption (Col Thomas, Col Goettge, Col Buckley) are unresolved; the briefing should attribute.

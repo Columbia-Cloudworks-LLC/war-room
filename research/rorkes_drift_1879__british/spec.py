@@ -1,0 +1,196 @@
+# Rorke's Drift, British side: the spec the build turns into public/corpus/rorkes_drift_1879__british.json.
+# Every element lists the dossier claims it rests on. Coordinates: research/rorkes_drift_1879__british/gazetteer.md.
+POST = dict(lat=-28.3579, lon=30.5365)          # the mission buildings (zululandBorder.ts "Rorke's Drift")
+PONTS = dict(lat=-28.3485, lon=30.5415)         # nearest point of the Buffalo to the mission: approximate, see gazetteer.md
+OSCARBERG = dict(lat=-28.3569, lon=30.5481)
+ISANDLWANA = dict(lat=-28.3517, lon=30.6517)
+HELPMEKAAR = dict(lat=-28.4461, lon=30.4203)
+MANGENI = dict(lat=-28.4621, lon=30.767)
+FUGITIVES = dict(lat=-28.3883, lon=30.615)
+BETWEEN = dict(lat=-28.3501, lon=30.5966)       # midway between the ponts and Isandlwana: centre of an honest unknown
+SPALDING_TURN = dict(lat=-28.3861, lon=30.4993)  # about three miles from the post on the straight line to Helpmekaar
+
+import json as _json
+_T = {l.get('name'): l['path'] for l in _json.load(open('src/components/skins/WWIIPlottingRoom/basemaps/terrain/ZULULAND_BORDER.json'))['lines'] if l.get('name')}
+def _route(name, n=14):
+    """About n points of a generated terrain line (modern district roads near the 1879 tracks), ends kept."""
+    p = _T[name]; step = max(1, (len(p) - 1) // (n - 1)); pts = p[::step]
+    if pts[-1] != p[-1]: pts.append(p[-1])
+    return [dict(lat=y, lon=x) for x, y in pts]
+HELPMEKAAR_ROAD = list(reversed(_route('Helpmekaar road')))   # from the mission to Helpmekaar
+ISANDLWANA_TRACK = _route('Wagon track to Isandlwana')        # from the mission, over today's bridge, to the hill
+
+SPEC = dict(
+  factionName="British garrison of Rorke's Drift (Lieutenant Chard)",
+  commanderTitle="senior officer at Rorke's Drift, Royal Engineers",
+  setting=dict(location="Rorke's Drift mission station, Natal bank of the Buffalo", localTime='Between 15:15 and 15:30', dateLabel='22 January 1879'),
+  theaterId='ZULULAND_BORDER', accentPool=['en-GB', 'en-IE'],
+  advisors=[
+    dict(role='OPS', rank='Lieutenant', name='Gonville Bromhead', post='Commanding a company of the 2nd Battalion, 24th Regiment', age=33, accent='en-GB', claims=['c196', 'c198', 'c199']),
+    dict(role='LOGISTICS', rank='Acting Assistant Commissary', name='James Langley Dalton', post="Commissariat and Transport Department, Rorke's Drift", age=46, accent='en-GB', claims=['c203', 'c007', 'c204', 'fc_dalton_rank']),
+    dict(role='INTEL', rank='Surgeon', name='James Henry Reynolds', post="Army Medical Department, Rorke's Drift", age=34, accent='en-IE', claims=['c206', 'c207', 'c261']),
+  ],
+  nodes=[
+    dict(nodeId='ops_note', role='OPS', title='A note from the column: strengthen the post and hold it',
+      summary="A note from the third column says the enemy are advancing in force against the post, which is to be strengthened and held at all costs. Bromhead is already loopholing the two buildings and joining them with mealie bags and wagons.",
+      transcript=[
+        "Mr Chard, the camp is struck, and I sent down to the ponts to ask you to come up at once.",
+        "A note has been received from the third column.",
+        "It states that the enemy are advancing in force against our post.",
+        "We are to strengthen the post and hold it at all costs.",
+        "My own preparations began on a report brought in by a man of the mounted infantry.",
+        "The men are loopholing and barricading the store building and the hospital.",
+        "We are joining the two buildings with walls of mealie bags and the two wagons that were on the ground.",
+        "At their nearest points the store and the hospital are about thirty yards apart.",
+        "Mr Dalton of the Commissariat is superintending the work of defence.",
+        "My company has one officer and eighty-one non-commissioned officers and men at duty, and seventeen sick.",
+        "With the men of other corps the return of the post comes to one hundred and thirty-nine, of whom thirty-five are sick.",
+        "The post stands on its rocky terrace about a mile from the crossing where you were watching the ponts.",
+      ],
+      map=(-28.3545, 30.5405, 12, 'NONE', POST['lat'], POST['lon'], "Rorke's Drift: the store and the hospital"),
+      anchors=[('advancing in force', 'intel_lookout'), ('walls of mealie bags', 'log_stores'), ('one hundred and thirty-nine', 'ops_force'), ('thirty-five are sick', 'intel_hospital')],
+      claims=['c274', 'c010', 'c247', 'c011', 'c250', 'c068', 'c249', 'c260', 'c261', 'c066', 'c209']),
+    dict(nodeId='ops_force', parentId='ops_note', role='OPS', title='The return of the post, and who is within reach',
+      summary="The return, corps by corps. A detachment of the Natal Native Contingent is within the post. Major Spalding left at 14:00 to bring up a company; the nearest troops are two companies at Helpmekaar, ten miles off.",
+      transcript=[
+        "The return of the post reads as follows.",
+        "Royal Artillery: one man at duty and three sick.",
+        "Royal Engineers: yourself and one man.",
+        "Third Buffs: one man.",
+        "First Battalion, Twenty-Fourth: six men at duty and five sick.",
+        "Commissariat and Transport Department: three officers and one man.",
+        "Army Medical Department: one officer and three men.",
+        "Three of the Natal Mounted Police and one man of the Ninetieth Light Infantry are returned sick, making thirty-five sick in all.",
+        "The Natal Native Contingent has one officer and six sick on the return, and Captain Stephenson's detachment of the Contingent is within the post.",
+        "Major Spalding left for Helpmekaar at 14:00, to bring up Captain Rainforth's company of the First Battalion to protect the ponts.",
+        "A company was ordered here before, and ought to have arrived on the twentieth.",
+        "The nearest troops are two companies of the First Battalion at Helpmekaar, ten miles off.",
+        "Colonel Durnford's column, which was camped on the Zulu bank at the drift, moved off for Isandlwana at 07:30 this morning.",
+      ],
+      map=(-28.402, 30.478, 5, 'NONE', HELPMEKAAR['lat'], HELPMEKAAR['lon'], 'Helpmekaar: two companies, 1st Battalion 24th'),
+      anchors=[('thirty-five sick in all', 'intel_hospital'), ('ten miles off', 'log_stores'), ('moved off for Isandlwana', 'intel_lookout')],
+      claims=['c260', 'c261', 'c262', 'c280', 'c245', 'c085', 'c046', 'c084']),
+    dict(nodeId='log_stores', parentId='ops_note', role='LOGISTICS', title='The stores, the wagons and the road to Helpmekaar',
+      summary="Corn bags and the two wagons are going into the wall, and the water-cart is inside. Helpmekaar is ten miles off, and two wagons brought up for the worst hospital cases have gone into the wall instead.",
+      transcript=[
+        "Mr Chard, I have called on the men to carry out the mealie sacks for the defences.",
+        "The bags of Indian corn in the commissariat stores are going into the parapet.",
+        "The two wagons are being made part of the wall that joins the front corner of the storehouse to the back corner of the hospital.",
+        "That wall is about forty paces long, and sacks of mealies form the remainder.",
+        "Sacks are also being used as barricades underneath and upon the wagons.",
+        "The water-cart has been filled and brought within the enclosure.",
+        "My department here is three officers and one man.",
+        "As to leaving, Helpmekaar is ten miles distant.",
+        "We have thirty-five sick.",
+        "Two wagons were brought up to take away the worst cases in hospital.",
+        "It was found that any attempt to take them away in ox wagons would only result in their falling into the enemy's hands.",
+      ],
+      map=(-28.3565, 30.5375, 12, 'NONE', POST['lat'], POST['lon'], 'The commissariat store'),
+      anchors=[('the worst cases in hospital', 'intel_hospital'), ("the enemy's hands", 'intel_lookout'), ('Helpmekaar is ten miles', 'ops_force')],
+      claims=['c295', 'c023', 'c275', 'c276', 'c261', 'c046', 'c016']),
+    dict(nodeId='intel_lookout', parentId='ops_note', role='INTEL', title='From the hill: big guns heard, then four horsemen',
+      summary="Guns were heard at about 12:30. From the Oscarberg a large body of natives was seen on the slope of Isandlwana at 13:30 and taken for the Native Contingent. Four horsemen then shouted that the camp was taken.",
+      transcript=[
+        "Mr Chard, at about 12:30 we were surprised here by hearing big guns.",
+        "I climbed the hill of Oscarberg with the missionary and Mr Smith, the Army Chaplain.",
+        "From the top, across the Buffalo, Isandlwana mountain, five miles away, shut the scene of action from our view.",
+        "After we finished the ascent the reports of three more big guns were distinctly audible, at, I should say, a quarter of an hour's interval.",
+        "At 13:30 a large body of natives marched over the slope of Isandlwana in our direction.",
+        "We took these men for our own Native Contingent.",
+        "Soon afterwards four horsemen appeared on the Natal side of the river, galloping in the direction of our post.",
+        "One of them was a regular soldier.",
+        "They shouted frantically that the camp at Isandlwana has been taken by the enemy and all our men in it massacred.",
+        "They said that no power could stand against the enormous number of Zulus, and that the only chance for us all was by immediate flight.",
+      ],
+      map=(-28.354, 30.594, 7, 'ENEMY_DISPOSITIONS', ISANDLWANA['lat'], ISANDLWANA['lon'], 'Isandlwana: the camp reported taken'),
+      anchors=[('immediate flight', 'log_stores'), ('our own Native Contingent', 'ops_force')],
+      claims=['c283', 'c284', 'c285', 'c286', 'c287', 'c288', 'c289', 'c290']),
+    dict(nodeId='intel_hospital', parentId='ops_note', role='INTEL', title='The hospital: thirty-five sick',
+      summary="Thirty-five sick, corps by corps. The hospital is being barricaded with mattresses and loopholed. Reynolds, Bromhead and Dalton had already judged that a stand could best be made where they were.",
+      transcript=[
+        "The hospital is one of the two stone buildings of the mission.",
+        "I have thirty-five sick on the return.",
+        "Seventeen are of the Second Battalion, Twenty-Fourth, and five of the First Battalion.",
+        "Six are of the Natal Native Contingent, three of the Natal Mounted Police, three of the Royal Artillery and one of the Ninetieth Light Infantry.",
+        "The Army Medical Department here is myself and three men.",
+        "The windows and doors of the hospital are being blocked up with mattresses, and loopholes are being made through the walls.",
+        "Lieutenant Bromhead, Mr Dalton and I consulted together, you not having as yet joined us from the pontoon.",
+        "We quickly decided that, with barricades well placed around our present position, a stand could best be made where we are.",
+        "Removing the sick and wounded would have been embarrassing to our movement.",
+        "Desertion of them was never thought of.",
+        "Mr Dalton, without the smallest delay, called on the men to carry the mealie sacks.",
+        "The storehouse is being loopholed and barricaded in the same way, and the wall of mealie bags is to join the two buildings.",
+      ],
+      map=(-28.3572, 30.5352, 12, 'NONE', POST['lat'], POST['lon'], 'The hospital'),
+      anchors=[('a stand could best be made', 'ops_note'), ('the wall of mealie bags', 'log_stores')],
+      claims=['c053', 'c067', 'c260', 'c261', 'c024', 'c291', 'c292', 'c293', 'c294', 'c295', 'c250']),
+  ],
+  features=[
+    dict(featureId='site_post', kind='SITE', label="Rorke's Drift: store and hospital", allegiance='FRIENDLY', confidence='CONFIRMED', position=POST, overlays=[], claims=['c053', 'c066', 'c250']),
+    dict(featureId='site_ponts', kind='SITE', label='The ponts (place approximate)', allegiance='FRIENDLY', confidence='CONFIRMED', position=PONTS, overlays=[], claims=['c066', 'c192', 'c209']),
+    dict(featureId='site_oscarberg', kind='SITE', label='Oscarberg', allegiance='NEUTRAL', confidence='CONFIRMED', position=OSCARBERG, overlays=[], claims=['c056']),
+    dict(featureId='unit_helpmekaar', kind='UNIT', label='Helpmekaar: two companies, 1st/24th', allegiance='FRIENDLY', confidence='CONFIRMED', position=HELPMEKAAR, overlays=[], claims=['c046']),
+    dict(featureId='route_helpmekaar', kind='ROUTE', label='Road to Helpmekaar (line approximate)', allegiance='NEUTRAL', confidence='CONFIRMED', path=HELPMEKAAR_ROAD, overlays=[], claims=['c046', 'c245']),
+    dict(featureId='route_isandlwana', kind='ROUTE', label='Track to Isandlwana (line approximate)', allegiance='NEUTRAL', confidence='CONFIRMED', path=ISANDLWANA_TRACK, overlays=[], claims=['c077', 'c084']),
+    dict(featureId='site_isandlwana', kind='SITE', label='Isandlwana camp: reported taken', allegiance='ENEMY', confidence='PROBABLE', position=ISANDLWANA, overlays=['ENEMY_DISPOSITIONS'], claims=['c289', 'c274']),
+    dict(featureId='zone_natives', kind='ZONE', label='Natives seen 13:30, taken for the Native Contingent', allegiance='FRIENDLY', confidence='SUSPECTED', position=ISANDLWANA, radiusKm=2, overlays=['ENEMY_DISPOSITIONS'], claims=['c286', 'c287']),
+    dict(featureId='zone_zulu', kind='ZONE', label='Zulus advancing on the post: place and numbers not reported', allegiance='ENEMY', confidence='SUSPECTED', position=BETWEEN, radiusKm=5, overlays=['ENEMY_DISPOSITIONS'], claims=['c247', 'c035', 'c036']),
+  ],
+  gate=dict(
+    prompt="The note says the post is to be strengthened and held at all costs, and the word from Isandlwana is that the Zulus are advancing on Rorke's Drift. Mr Chard, you command here. What are your orders?",
+    claims=['c247', 'c035', 'c297', 'c244', 'c249', 'c253', 'c263', 'c262', 'c264', 'c119', 'c120', 'c121', 'c122', 'c123', 'c124', 'c125', 'c126', 'c281', 'c282', 'c265', 'c271', 'c142', 'c143', 'c144'],
+    choices=[
+      dict(choiceId='hold', label="Hold the post: approve the defences and bring the pont guard in", isHistorical=True,
+        rationale="The note from the third column says the post is to be strengthened and held at all costs. Bromhead is already loopholing and barricading the store and the hospital and joining them with mealie bags and the two wagons. Thirty-five men are on the return as sick, and the surgeon says that he, Bromhead and Dalton judged a stand could best be made where they were.",
+        outcome="This is what Chard did. His report records a hurried consultation with Bromhead and Dalton, 'entirely approving of the arrangements made'. He rode down to the ponts and brought up the guard of a sergeant and six men, reaching the post at 15:30. An officer of Durnford's Horse then arrived and was asked to watch the drifts and ponts. About 16:20 firing was heard behind the hill to the south; the officer came back to say his men would not obey him and were going off to Helpmekaar, about 100 of them, and Captain Stephenson's detachment of the Native Contingent left at about the same time. Chard began an inner wall of biscuit boxes. It was not two boxes high when, about 16:30, 500 or 600 of the enemy came in sight round the hill.",
+        claims=['c247', 'c250', 'c261', 'c291', 'c293', 'c249', 'c253', 'c165', 'c026', 'c263', 'c262', 'c264']),
+      dict(choiceId='retreat', label='Load the sick into the wagons and fall back on Helpmekaar', isHistorical=False,
+        rationale="The nearest troops are two companies of the Twenty-Fourth at Helpmekaar, ten miles off, and Major Spalding has gone there to bring one up. Four horsemen galloping for the post shouted that no power could stand against the enormous number of Zulus and that the only chance was immediate flight. Two wagons were brought up for the worst cases in hospital.",
+        outcome="Chard's report records no proposal to retreat, and no source consulted assesses what a retreat would have met: it is unknowable. Smith wrote on 3 February that the patients were being brought out to two wagons when the Zulus were found so close that ox wagons would only deliver them to the enemy. The surgeon's report says deserting the sick was never thought of, and a Military History Journal article of 1979 says it was decided that any evacuation would be overtaken by the Zulus. Of the road itself, Major Spalding reported that he found it covered with fugitives that evening and, about three miles from the mission, came on a body of Zulus in extended order across it, fifty yards off; no attack was made on his column, which reached Helpmekaar by 21:00.",
+        claims=['c046', 'c245', 'c288', 'c290', 'c016', 'c157', 'c294', 'c279', 'c266', 'c267']),
+      dict(choiceId='river', label='Fight at the river: moor the ponts in midstream and defend them', isHistorical=False,
+        rationale="At the ponts the ferryman Daniells and Sergeant Milne of the Third Buffs offer to moor the ponts in the middle of the stream and defend them from their decks with a few men. The ponts are what Major Spalding went to find a company to protect, and the post lies about a mile behind them.",
+        outcome="Chard's report mentions the offer and gives no reason for not taking it: he brought the pont guard up to the post instead. Smith's account of 3 February gives one: 'our defensive force was too small for any to be spared', and it adds that both men afterwards did good service within the fort. The Military History Journal of 1979 says it was decided that an attempt to hold the ponts would be futile. The official Narrative says the enemy who attacked the post had crossed the river below Rorke's Drift, and Chard first saw them coming round the hill to the south of the post. No source consulted assesses what a fight at the river would have brought: it is unknowable.",
+        claims=['c251', 'c245', 'c066', 'c165', 'c021', 'c279', 'c098', 'c264']),
+    ],
+    historicalOutcome="Chard held the post. By his report, 500 or 600 Zulus came round the hill at about 16:30 and ran at the south wall; most swung round the hospital and rushed the north-west wall. The main body lined a ledge of rocks and caves about 400 yards to the south and fired into the post from behind. About 18:00 the garrison was forced back behind the biscuit boxes. The hospital roof was fired; its garrison defended it room by room, bringing out the sick who could be moved. Two heaps of mealie bags were made into a redoubt, and at dark the defenders fell back to the inner wall of the kraal on the east, which they held. The firing ceased about 04:00. About 08:00 on 23 January the third column came in sight and the enemy fell back. Chard put the attackers at about 3,000 and wrote 'We killed about 350'; the official Narrative says about 400 bodies were found round the post, and John Laband thinks about 600 Zulu probably died. Chard's list names fifteen killed and twelve wounded, two of whom had since died: seventeen. Lord Chelmsford wrote on 8 February that the defence 'no doubt saved Natal from a serious invasion'; Laband judges that the Zulu failure at the depot did not change the strategic picture. The London Gazette of 2 May 1879 announced the Victoria Cross for Chard, Bromhead and six of their men; Reynolds, Dalton and Corporal Schiess were gazetted later in the year.",
+    groundTruth=[
+      dict(believed="The note said only that the enemy were advancing in force against the post. Lieutenant Adendorff's news to Chard at the ponts carried no number, no regiment and no hour.",
+        actual="Chard reckoned afterwards that about 3,000 attacked. The official Narrative names them as the Tulwana and Qikazi regiments, held in reserve at Isandlwana and led by Dabulamanzi, a brother of the king; they had seized the road to Rorke's Drift and moved off to it when the camp was taken. The first 500 or 600 came in sight at about 16:30.",
+        claims=['c247', 'c036', 'c126', 'c096', 'c225', 'c264']),
+      dict(believed="From the hill at 13:30 the surgeon saw a large body of natives coming over the slope of Isandlwana and took them for the column's own Native Contingent.",
+        actual="Reynolds's own report says further on that they 'were the very Zulus who fought against us later on at Rorkes Drift'. The official Narrative says Commandant Lonsdale reached the camp at Isandlwana soon after 14:00 and had ridden to within ten yards of the tents when he saw that the men in red tunics about him were Zulus.",
+        claims=['c286', 'c287', 'fc_reynolds_zulus', 'c090']),
+      dict(believed="Help was within reach: Major Spalding had gone at 14:00 to bring up a company, and two companies of the Twenty-Fourth lay at Helpmekaar, ten miles off.",
+        actual="Spalding reached Helpmekaar at 15:45 and started back with two companies under Major Upcher. At sunset, about three miles from the post, he met Zulus across the road and saw the mission house in flames; every white fugitive asserted that it was captured, and he marched the companies back to Helpmekaar by 21:00. Chard's note saying the post still held out reached him there at about 09:00 next morning.",
+        claims=['c245', 'c046', 'c135', 'c136', 'c266', 'c267', 'c268']),
+      dict(believed="Captain Stephenson's detachment of the Natal Native Contingent was within the post.",
+        actual="At about 16:20, when firing was heard behind the hill, the detachment left, and its officer with it. So did the hundred or so of Durnford's Horse who had ridden in after 15:30. Chard found his line too extended for the men left and began the inner wall of biscuit boxes.",
+        claims=['c280', 'c262', 'c263', 'c253', 'c264']),
+      dict(believed="The note that the post was to be held at all costs was taken as coming from the third column.",
+        actual="Captain Alan Gardner of the 14th Hussars stated on 26 January that after the camp was lost he sent an order by a Basuto to the officer at Rorke's Drift, telling him to fortify and hold the house. Neither his statement nor Chard's report says that this was the note Chard found.",
+        claims=['c247', 'c248']),
+      dict(believed="The note found at the commissariat store was from the third column, and said the post was to be held at all costs.",
+        actual="The official Narrative has Chelmsford in the Amangene valley at about 13:00, and learning that the camp was lost at about 15:30, some five miles from Isandlwana. His force bivouacked on the neck by the camp at 20:30, started for Rorke's Drift at about 04:00 and came in sight of the post at about 08:00.",
+        claims=['c247', 'c089', 'c090', 'c092', 'c125']),
+    ],
+    map=dict(
+      map=(-28.405, 30.595, 2.6, 'ENEMY_DISPOSITIONS', POST['lat'], POST['lon'], "Rorke's Drift"),
+      corrections=[
+        dict(featureId='zone_zulu', verdict='MISPLACED', actualPosition=OSCARBERG, note="The force that attacked had crossed the river below Rorke's Drift and came in sight round the hill south of the post at about 16:30: 500 or 600 at first, about 3,000 in all by Chard's estimate.", claims=['c098', 'c264', 'c126']),
+        dict(featureId='zone_natives', verdict='GHOST', note="A body of men was there, but it was not the Native Contingent: Reynolds's own report says the natives seen at 13:30 'were the very Zulus who fought against us later on at Rorkes Drift'.", claims=['c286', 'c287', 'fc_reynolds_zulus']),
+        dict(featureId='site_isandlwana', verdict='AS_PLOTTED', note="The camp had fallen. The official Narrative says Lonsdale reached it soon after 14:00 and was within ten yards of the tents when he saw that the men in red tunics about him were Zulus; Lord Chelmsford's force bivouacked on the neck by the camp at 20:30.", claims=['c090', 'c092']),
+        dict(featureId='unit_helpmekaar', verdict='AS_PLOTTED', note="Spalding reached Helpmekaar at 15:45 and started back with two companies under Major Upcher. They turned about some three miles short of the post and were back at Helpmekaar by 21:00.", claims=['c135', 'c136', 'c267']),
+        dict(featureId='site_ponts', verdict='AS_PLOTTED', note="The offer to defend the ponts in midstream was not taken up. Chard brought the guard of a sergeant and six men up to the post at 15:30.", claims=['c165', 'c253']),
+        dict(featureId='site_oscarberg', verdict='AS_PLOTTED', note="The Zulu main body lined a ledge of rocks and caves about 400 yards south of the post and kept up a fire that took the defenders in reverse.", claims=['c120']),
+        dict(featureId='route_helpmekaar', verdict='AS_PLOTTED', note="At about 16:20 the men of Durnford's Horse, about 100, went off towards Helpmekaar, and Captain Stephenson's detachment left at about the same time.", claims=['c263', 'c262']),
+        dict(featureId='site_post', verdict='AS_PLOTTED', note="The post held. The hospital was burnt, and the last line was the inner wall of the kraal on the east, kept through the night.", claims=['c122', 'c123']),
+      ],
+      unplotted=[
+        dict(featureId='gt_natives', kind='ZONE', label="The body seen at 13:30: Zulus, by Reynolds's report", allegiance='ENEMY', confidence='CONFIRMED', position=ISANDLWANA, radiusKm=2, overlays=[], note="Reynolds's report says the large body of natives that marched over the slope of Isandlwana at 13:30 'were the very Zulus who fought against us later on at Rorkes Drift'.", claims=['c286', 'fc_reynolds_zulus']),
+        dict(featureId='gt_crossing', kind='ZONE', label="Where the fugitives from Isandlwana crossed, about five miles below the drift", allegiance='FRIENDLY', confidence='CONFIRMED', position=FUGITIVES, radiusKm=3, overlays=[], note="Colenso and Durnford put the place where those flying from Isandlwana crossed the Buffalo some five miles below Rorke's Drift. Of the Zulus who attacked the post the official Narrative says only that they had crossed the river below Rorke's Drift: it gives no place.", claims=['c079', 'c098']),
+        dict(featureId='gt_spalding', kind='ZONE', label='Spalding turns back, sunset', allegiance='FRIENDLY', confidence='CONFIRMED', position=SPALDING_TURN, radiusKm=1.5, overlays=[], note="About three miles from the mission Spalding met a body of Zulus in extended order across the road, saw the mission house in flames from a hill, and took the two companies back to Helpmekaar.", claims=['c266', 'c267', 'c136']),
+        dict(featureId='gt_chelmsford', kind='ZONE', label='Lord Chelmsford, Amangene valley, 13:00', allegiance='FRIENDLY', confidence='CONFIRMED', position=MANGENI, radiusKm=4, overlays=[], note="Chelmsford reached the site of the new camp in the Amangene valley at about 13:00. He learned the camp at Isandlwana was lost at about 15:30, some five miles from it.", claims=['c089', 'c090']),
+      ])),
+  editorialNote="The reports are reconstructions. No source found records what was said at Rorke's Drift after the first news: Chard's report of 25 January 1879 gives only 'a hurried consultation' with Bromhead and Dalton, 'entirely approving of the arrangements made'. The advisers' lines are drawn from that report and its return (in a Parliamentary Paper of 1879), the War Office Narrative of 1881, the Rev. George Smith's account of 3 February 1879, and Surgeon Reynolds's report, printed with the Army Medical Department's Report for 1878. All were written after the day. Bromhead and Dalton left no words here: Bromhead speaks from Chard's report, the Narrative and the return; Dalton from Reynolds and from Smith, who gives no hour for the wagons. Reynolds, who had been on the hill, reports intelligence; the scanned text of his report garbles the missionary's name, left out. The decision was under way before Chard came up: Reynolds says he, Bromhead and Dalton had settled on a stand, and Chard records no proposal to retreat; falling back on Helpmekaar is posed here on the strength of the horsemen's cry, Smith's wagons and a 1979 article. Dalton's argument against retreat, stated by the National Army Museum without a document, failed verification. Chard's report gives the offer to defend the ponts and no reason for declining it. The sources disagree on who brought the news (Chard: two riders, Lieutenant Adendorff one of them; the Narrative adds a man of the mounted infantry at the post; Reynolds: four horsemen; Smith: several mounted men; Private William Jones in 1891: one mounted man). No wall height, count of rounds, volleys by ranks or captured rifles on the hill is given: no contemporary source online states them. Chard wrote 'about 350' Zulu dead. Adendorff and Spalding, with no birth year in a free source, do not speak. Bromhead's birth is given as 1844 or 1845; the later is followed. Reynolds's birth rests on one website. Bromhead and Dalton are voiced as Englishmen, Reynolds as Irish. Papers shown are redrawn in these sources' words. Archival, each marked as made after the day: two London Gazette cuttings of 15 March 1879 (Open Government Licence) and an undated Rijksmuseum print of Isandlwana (CC0). No period map predating the day was found, nor its weather. The portraits are public domain; Chard's, Dalton's and Reynolds's were made or published later, Chard's cropped above his Victoria Cross. The room is drawn for a later war. Roads and relief are modern open data: routes follow today's roads, the Isandlwana track crossing by today's bridge. The ponts are placed at the river's nearest point to the mission; the Zulu force is shaded because the news gave neither place nor number.",
+)

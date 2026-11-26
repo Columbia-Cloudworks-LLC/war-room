@@ -1,0 +1,3979 @@
+{
+  "briefingId": "stalingrad_airlift_1942__german",
+  "battleId": "stalingrad_airlift_1942",
+  "factionName": "German high command (Hitler, at the Wolfsschanze near Rastenburg)",
+  "commanderTitle": "Führer and Supreme Commander of the Wehrmacht",
+  "commander": {
+    "rank": "Führer",
+    "name": "Adolf Hitler",
+    "sourceIds": [
+      "ibiblio_kennedy_german_campaign_2",
+      "commons_ba_183_s33882"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/poland_1939/portraits/hitler.jpg",
+        "width": 506,
+        "height": 800,
+        "credit": "Photographer unknown. Bundesarchiv, Bild 183-S33882",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg"
+      },
+      "dated": "20 April 1937",
+      "crop": {
+        "x": 0.237,
+        "y": 0,
+        "w": 0.672,
+        "h": 0.531
+      },
+      "sourceIds": [
+        "commons_ba_183_s33882"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "Führer Headquarters Wolfsschanze, near Rastenburg, East Prussia",
+    "localTime": "The first hours of the morning, after midnight",
+    "dateLabel": "24 November 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "DON_VOLGA",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "General der Infanterie",
+      "name": "Kurt Zeitzler",
+      "post": "Chief of the Army General Staff",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 47
+      },
+      "sourceIds": [
+        "deutsche_zeitzler_kurt_deutsche_2",
+        "lexikon_generaloberst_kurt_zeitzler"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/stalingrad_airlift_1942/portraits/zeitzler.jpg",
+          "width": 330,
+          "height": 451,
+          "credit": "Neubauer (PK). Bundesarchiv, Bild 101I-185-0118-14",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-185-0118-14,_Oberst_Kurt_Zeitzler.jpg"
+        },
+        "dated": "about 1941",
+        "crop": {
+          "x": 0.05,
+          "y": 0,
+          "w": 0.9,
+          "h": 0.82
+        },
+        "identification": "The catalogue title still calls him Oberst; the photograph was taken about 1941 in Yugoslavia, before he became Chief of the Army General Staff (September 1942).",
+        "sourceIds": [
+          "commons_ba_101i_185_0118_14"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Generaloberst",
+      "name": "Hans Jeschonnek",
+      "post": "Chief of the Luftwaffe General Staff",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 43
+      },
+      "sourceIds": [
+        "deutsche_jeschonnek_hans_deutsche",
+        "lexikon_generaloberst_hans_jeschonnek"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/stalingrad_airlift_1942/portraits/jeschonnek.jpg",
+          "width": 500,
+          "height": 912,
+          "credit": "Eitel Lange (derivative work: Maddriver371). National Digital Archives (Poland), via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hans_Jeschonnek.jpg"
+        },
+        "dated": "June 1941",
+        "crop": {
+          "x": 0.05,
+          "y": 0.02,
+          "w": 0.9,
+          "h": 0.616
+        },
+        "sourceIds": [
+          "commons_hans_jeschonnek"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "General der Artillerie",
+      "name": "Alfred Jodl",
+      "post": "Chief of the Wehrmacht Operations Staff, Armed Forces High Command",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 52
+      },
+      "sourceIds": [
+        "dhm_lemo_biografie_alfred",
+        "lexikon_generaloberst_alfred_jodl",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/stalingrad_airlift_1942/portraits/jodl.jpg",
+          "width": 330,
+          "height": 485,
+          "credit": "Photographer unknown. Bundesarchiv, Bild 146-1971-033-01",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-033-01,_Alfred_Jodl.jpg"
+        },
+        "dated": "1940",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 0.85
+        },
+        "sourceIds": [
+          "commons_ba_146_1971_033_01"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_appeal",
+  "nodes": {
+    "ops_appeal": {
+      "nodeId": "ops_appeal",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "Paulus asks a second time to break out",
+      "summaryText": "Sixth Army's message of 21:30 reached the Army High Command at 23:45. Paulus says supply is ruled out and asks again for freedom of decision; his corps commanders concur, and Weichs seconds him.",
+      "transcript": "My Führer, General Paulus's second radio message left Sixth Army at 21:30 on the twenty-third, and reached the Army High Command at 23:45. He reports that the closing of the pocket in the south-west and the west has failed. Ammunition and fuel are running out, and many batteries and anti-tank guns have fired off their ammunition. Timely and adequate supply, he says, is ruled out. The army faces destruction in the shortest time unless the enemy attacking from south and west is beaten. For that he must take every division out of Stalingrad and strong forces from the northern front, and a breakout to the south-west must follow. He asks again for freedom of decision; his five corps commanders concur. Colonel General von Weichs, at Army Group B in Starobelsk, seconds the request. His teleprinter message says that air supply of the army's twenty divisions is not possible. With the transport available, in favourable weather, only one tenth of their daily needs can be flown in. A breakout, he says, would entail heavy losses, especially in materiel, but is the only course.",
+      "mapState": {
+        "center": {
+          "lat": 48.76,
+          "lon": 44.05
+        },
+        "zoom": 4,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Gumrak"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_appeal_0",
+          "triggerTerm": "freedom of decision",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_orders"
+        },
+        {
+          "anchorId": "a_ops_appeal_1",
+          "triggerTerm": "air supply of the army",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_airlift"
+        },
+        {
+          "anchorId": "a_ops_appeal_2",
+          "triggerTerm": "strong forces from the northern front",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_ring"
+        }
+      ],
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_berlin_german_2",
+        "archive_stalingrad_examination_hitlers",
+        "historynet_stopped_cold_at",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_stalingrad_berlin_german",
+        "lexikon_generalfeldmarschall_maximilian_",
+        "militera_manstein_uteryannye_pobedy",
+        "znaci_kriegstagebuch_des_okw"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Paulus to the Army High Command",
+            "earlier": "21:30 on the twenty-third",
+            "refs": [
+              {
+                "featureId": "unit_paulus"
+              },
+              {
+                "featureId": "site_wolfsschanze"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "south-west and west: not closed",
+            "refs": [
+              {
+                "lat": 48.692368,
+                "lon": 43.832142,
+                "label": "Marinovka"
+              },
+              {
+                "featureId": "zone_south_rim"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              6,
+              7
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "out of Stalingrad; forces from the north front",
+            "refs": [
+              {
+                "featureId": "site_stalingrad"
+              },
+              {
+                "lat": 48.947864,
+                "lon": 44.22079,
+                "label": "Kotluban station"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_23nov",
+            "highlight": [
+              8
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_weichs",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Weichs seconds the request",
+            "refs": [
+              {
+                "featureId": "unit_agb"
+              },
+              {
+                "featureId": "site_wolfsschanze"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_weichs",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_weichs",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_weichs",
+            "highlight": [
+              5,
+              6
+            ]
+          }
+        }
+      ]
+    },
+    "ops_orders": {
+      "nodeId": "ops_orders",
+      "parentId": "ops_appeal",
+      "advisorRole": "OPS",
+      "title": "Your orders so far: hold, and wait",
+      "summaryText": "Hitler's order of 21 November told Sixth Army to hold despite encirclement, with an air-supply order to follow. Paulus reported the south rim open on the 22nd and asked for discretion; the reply of 22:00 promised orders in time.",
+      "transcript": "Your order went out from the Berghof on the twenty-first, and Army Group B passed it to Sixth Army at 15:25. Sixth Army holds despite the danger of temporary encirclement, keeps the railway open as long as possible, and an order on air supply will follow. It reached General Paulus at the army's winter headquarters, Nizhne Chirskaya. On the morning of the twenty-second he flew into the pocket, and radioed from Gumrak airfield that the Russians had taken Kalach and the army was encircled. That day's message, as the official history gives it, reported no front on the south rim, between Kalach and Karpovka. To close it he would have to call back Fourteenth Panzer Corps, and motor fuel was short. Failing a south front, he saw one solution: evacuate Stalingrad, give up the north front, and break out to the south-west toward Fourth Panzer Army. He asked for discretionary authority to give those orders. Your message of 22:00 told him the army is temporarily surrounded and that you will give your orders in time. Through the twenty-third you told me by telephone to decide nothing until you arrived.",
+      "mapState": {
+        "center": {
+          "lat": 48.62,
+          "lon": 43.75
+        },
+        "zoom": 3,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 48.7024,
+          "lon": 43.9774,
+          "label": "South rim: no front"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_orders_0",
+          "triggerTerm": "toward Fourth Panzer Army",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_ring"
+        },
+        {
+          "anchorId": "a_ops_orders_1",
+          "triggerTerm": "an order on air supply will follow",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_airlift"
+        },
+        {
+          "anchorId": "a_ops_orders_2",
+          "triggerTerm": "decide nothing until you arrived",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_appeal"
+        }
+      ],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_stalingrad_berlin_german",
+        "znaci_kriegstagebuch_des_okw"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_21nov",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "the Führer's decision",
+            "earlier": "the twenty-first",
+            "refs": [
+              {
+                "lat": 47.6307002,
+                "lon": 13.0417664,
+                "label": "Berghof (Obersalzberg)"
+              },
+              {
+                "featureId": "unit_agb"
+              }
+            ],
+            "then": {
+              "kind": "SIGNAL",
+              "note": "Army Group B to Sixth Army",
+              "earlier": "15:25",
+              "refs": [
+                {
+                  "featureId": "unit_agb"
+                },
+                {
+                  "featureId": "site_nchir"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_21nov",
+            "highlight": [
+              1,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_21nov",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "Paulus leaves Golubinskaya near noon",
+            "mover": "unit_paulus",
+            "earlier": "the twenty-first",
+            "refs": [
+              {
+                "lat": 48.847557,
+                "lon": 43.564846,
+                "label": "Golubinskaya"
+              },
+              {
+                "featureId": "site_nchir"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_22nov",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "flown into the pocket",
+            "mover": "unit_paulus",
+            "earlier": "the morning of the twenty-second",
+            "refs": [
+              {
+                "featureId": "site_nchir"
+              },
+              {
+                "featureId": "unit_paulus"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "Kalach: taken, he radios",
+              "earlier": "the twenty-second",
+              "refs": [
+                {
+                  "featureId": "site_kalach"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_22nov",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "zone_south_rim"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "no front: Kalach to Karpovka",
+            "refs": [
+              {
+                "featureId": "site_kalach"
+              },
+              {
+                "featureId": "site_karpovka"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_22nov",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_22nov",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "evacuate Stalingrad?",
+            "refs": [
+              {
+                "featureId": "site_stalingrad"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_paulus_22nov",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hitler_22nov",
+            "highlight": [
+              0,
+              1,
+              4
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "No. 1368: orders in time",
+            "earlier": "22:00",
+            "refs": [
+              {
+                "featureId": "unit_paulus"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "dia_journey",
+            "highlight": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "log_airlift": {
+      "nodeId": "log_airlift",
+      "parentId": "ops_appeal",
+      "advisorRole": "LOGISTICS",
+      "title": "The Luftwaffe can do it, on two conditions",
+      "summaryText": "Jeschonnek's assurance of 20 November: transports and bombers both, and airfields held inside and outside the pocket, on the precedent of Demyansk. Sixth Army's need is put at 750 tons a day; Göring said on the 22nd it can be done.",
+      "transcript": "My Führer, you summoned me from East Prussia to the Berghof on the twentieth, to discuss the air force's part in a breakout or a relief. You told me you had formed a new army group under Field Marshal von Manstein, to launch a relief as soon as possible. I said that the Luftwaffe could fly in sufficient supplies for the army, on two conditions. Both transport aircraft and bombers must be used. And adequate airfields must be held, inside the pocket and outside it. I pointed to Demyansk, where last winter the air force sustained one hundred thousand men for several months. At Demyansk the one hundred thousand men of Second Army Corps needed no less than three hundred tons of supplies a day. The air force committed almost five hundred Junkers 52s there so that around one hundred and fifty could fly each day, and Soviet air opposition was negligible. Sixth Army's need is put at seven hundred and fifty tons a day. On the twenty-second, at Berchtesgaden, the Reichsmarschall gave you his answer: \"Ja, it can be done.\" He has since left for Paris in his command train.",
+      "mapState": {
+        "center": {
+          "lat": 48.75,
+          "lon": 44.1
+        },
+        "zoom": 3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Gumrak airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_airlift_0",
+          "triggerTerm": "Field Marshal von Manstein",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_ring"
+        },
+        {
+          "anchorId": "a_log_airlift_1",
+          "triggerTerm": "seven hundred and fifty tons a day",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_doubts"
+        },
+        {
+          "anchorId": "a_log_airlift_2",
+          "triggerTerm": "it can be done",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_doubts"
+        }
+      ],
+      "sourceIds": [
+        "airuniversity_aerial_logistics_at",
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers",
+        "historynet_stopped_cold_at",
+        "historynet_stopped_cold_at_2",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_williamson_murray_strategy",
+        "ibiblio_williamson_murray_strategy_ch4",
+        "lexikon_generalfeldmarschaelle_lexikon_d",
+        "ospreypublishing_luftwaffes_stalingrad_a",
+        "znaci_kriegstagebuch_des_okw"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "unit_agdon"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Gumrak airfield, inside the pocket",
+            "refs": [
+              {
+                "featureId": "unit_paulus"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_ju52_demyansk"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_tonnage",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_tonnage",
+            "highlight": [
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_tonnage",
+            "highlight": [
+              5,
+              6
+            ]
+          },
+          "focus": [
+            "front_ring"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_berghof",
+            "highlight": [
+              7
+            ]
+          }
+        }
+      ]
+    },
+    "log_doubts": {
+      "nodeId": "log_doubts",
+      "parentId": "log_airlift",
+      "advisorRole": "LOGISTICS",
+      "title": "Richthofen: the means are not there",
+      "summaryText": "Richthofen telephoned Göring, Zeitzler, Jeschonnek and Weichs on the 21st: he lacks the means to supply the army, which should break out. Jeschonnek has had his figures checked, and now suggests a breakout.",
+      "transcript": "On the twenty-first Colonel General von Richthofen, commanding Luftflotte 4, telephoned me at Berchtesgaden, late into the night. He made the same calls to the Reichsmarschall in Berlin, to General Zeitzler in East Prussia, and to Colonel General von Weichs at Army Group B. His word to each of us was that he lacks the means to supply General Paulus's army. The army, he says, should attempt to break out at once. His air fleet, with General Fiebig's air corps and General Pickert's flak division, is the force that would have to fly this supply. Colonel General von Weichs listened to his arguments, and he sent a teleprinter message to the High Command. Since then I have had my staff check my figures. I have spoken with von Richthofen several times by telephone. My Führer, I may have been too hasty when I made my earlier assessment. I now suggest that Sixth Army should break out.",
+      "mapState": {
+        "center": {
+          "lat": 48.5,
+          "lon": 43
+        },
+        "zoom": 1.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Sixth Army"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_doubts_0",
+          "triggerTerm": "a teleprinter message to the High Command",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_appeal"
+        },
+        {
+          "anchorId": "a_log_doubts_1",
+          "triggerTerm": "General Zeitzler in East Prussia",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_orders"
+        }
+      ],
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers",
+        "historynet_stopped_cold_at",
+        "lexikon_general_der_flakartillerie",
+        "lexikon_general_der_flieger",
+        "lexikon_generalfeldmarschall_maximilian_",
+        "lexikon_generalfeldmarschall_wolfram_fre"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_richthofen",
+            "highlight": [
+              2,
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Richthofen to Jeschonnek",
+            "earlier": "the twenty-first",
+            "refs": [
+              {
+                "lat": 47.6330221,
+                "lon": 13.0020051,
+                "label": "Berchtesgaden"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_richthofen",
+            "highlight": [
+              2,
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "to Göring",
+            "earlier": "the twenty-first",
+            "refs": [
+              {
+                "lat": 52.5173885,
+                "lon": 13.3951309,
+                "label": "Berlin"
+              }
+            ],
+            "then": {
+              "kind": "SIGNAL",
+              "note": "to Weichs",
+              "earlier": "the twenty-first",
+              "refs": [
+                {
+                  "featureId": "unit_agb"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_richthofen",
+            "highlight": [
+              1,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_richthofen",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_luftflotte",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_richthofen",
+            "highlight": [
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "teleprinter message to the High Command",
+            "earlier": "sent a teleprinter message",
+            "refs": [
+              {
+                "featureId": "unit_agb"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_jeschonnek",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_jeschonnek",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_jeschonnek",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_jeschonnek",
+            "highlight": [
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "intel_ring": {
+      "nodeId": "intel_ring",
+      "parentId": "ops_appeal",
+      "advisorRole": "INTEL",
+      "title": "The ring, and the relief that is planned",
+      "summaryText": "The war diary for the 22nd records Sixth Army encircled between the Volga and the Don. Army Group Don is forming under Manstein, with only two of its promised divisions available at once. Keitel says hold the Volga; Jodl, hold until the relief is tried.",
+      "transcript": "My Führer, our war diary for the twenty-second records Sixth Army encircled between the Volga and the Don. Its line runs from Stalingrad by Orlovka and south of Kotluban station, then south-west along the heights toward Dmitrievka, and west of Marinovka. The south front runs from there to the southern edge of Stalingrad. On the twentieth you ordered Eleventh Army's headquarters from Vitebsk to become Army Group Don. It takes Sixth Army, Fourth Panzer Army and both Rumanian armies, with its headquarters to be at Novocherkassk. The weather kept Field Marshal von Manstein from flying, and he left Vitebsk by rail only on the twenty-first. You promised him six infantry and four panzer divisions. Only two infantry divisions were available at once, and the rest were not expected before the first week of December. On the twenty-first I proposed stripping Sixth Army's Volga front completely, and you said no. Field Marshal Keitel says the Volga must be held, Sixth Army must hold out. My counsel is that the summer's gains should not be given up before Manstein's relief is tried, and that meanwhile the Luftwaffe should keep the army supplied.",
+      "mapState": {
+        "center": {
+          "lat": 48.2,
+          "lon": 42.4
+        },
+        "zoom": 1.3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.7726,
+          "lon": 44.1,
+          "label": "Sixth Army: encircled"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_ring_0",
+          "triggerTerm": "keep the army supplied",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_airlift"
+        },
+        {
+          "anchorId": "a_intel_ring_1",
+          "triggerTerm": "Sixth Army must hold out",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_appeal"
+        },
+        {
+          "anchorId": "a_intel_ring_2",
+          "triggerTerm": "Only two infantry divisions",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_orders"
+        }
+      ],
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_berlin_german_2",
+        "historynet_stopped_cold_at",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_stalingrad_berlin_german",
+        "lexikon_generalfeldmarschaelle_lexikon_d",
+        "lexikon_generalfeldmarschall_wilhelm_kei",
+        "militera_manstein_uteryannye_pobedy",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "znaci_kriegstagebuch_des_okw"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_ktb_22nov",
+            "highlight": [
+              0
+            ]
+          },
+          "focus": [
+            "front_ring"
+          ],
+          "frame": {
+            "center": {
+              "lat": 48.8,
+              "lon": 44.2
+            },
+            "zoom": 3.2
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ktb_22nov",
+            "highlight": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the line of 22 November (war diary)",
+            "refs": [
+              {
+                "featureId": "site_stalingrad"
+              },
+              {
+                "lat": 48.846539,
+                "lon": 44.532845,
+                "label": "Orlovka"
+              },
+              {
+                "lat": 48.947864,
+                "lon": 44.22079,
+                "label": "Kotluban station"
+              },
+              {
+                "lat": 48.772559,
+                "lon": 43.916251,
+                "label": "Dmitrievka"
+              },
+              {
+                "lat": 48.692368,
+                "lon": 43.832142,
+                "label": "Marinovka"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 48.8,
+              "lon": 44.2
+            },
+            "zoom": 3.2
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ktb_22nov",
+            "highlight": [
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "south front: to the southern edge of Stalingrad",
+            "refs": [
+              {
+                "lat": 48.692368,
+                "lon": 43.832142,
+                "label": "Marinovka"
+              },
+              {
+                "featureId": "site_stalingrad"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 48.8,
+              "lon": 44.2
+            },
+            "zoom": 3.2
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_agdon",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Eleventh Army HQ to become Army Group Don",
+            "earlier": "the twentieth",
+            "refs": [
+              {
+                "lat": 47.6307002,
+                "lon": 13.0417664,
+                "label": "Berghof (Obersalzberg)"
+              },
+              {
+                "lat": 55.1930197,
+                "lon": 30.2070437,
+                "label": "Vitebsk"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_agdon",
+            "highlight": [
+              1,
+              2
+            ]
+          },
+          "focus": [
+            "unit_agdon"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_agdon",
+            "highlight": [
+              3
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_manstein"
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "Manstein, by rail",
+            "leg": "BOUND",
+            "side": "FRIENDLY",
+            "earlier": "the twenty-first",
+            "refs": [
+              {
+                "lat": 55.1930197,
+                "lon": 30.2070437,
+                "label": "Vitebsk"
+              },
+              {
+                "featureId": "unit_agb"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_agdon",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_agdon",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_counsel",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_counsel",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_counsel",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_wolfsschanze",
+      "kind": "SITE",
+      "label": "Wolfsschanze",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 54.0805,
+        "lon": 21.4983
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "unit_agb",
+      "kind": "UNIT",
+      "label": "Army Group B: Weichs",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 49.2822,
+        "lon": 38.8974
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_manstein_uteryannye_pobedy"
+      ]
+    },
+    {
+      "featureId": "unit_paulus",
+      "kind": "UNIT",
+      "label": "Paulus: Gumrak (22 Nov)",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.7778,
+        "lon": 44.3775
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "site_nchir",
+      "kind": "SITE",
+      "label": "Sixth Army winter HQ",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.3629,
+        "lon": 43.0827
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "site_kalach",
+      "kind": "SITE",
+      "label": "Kalach: reported lost",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.6819,
+        "lon": 43.538
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "zone_south_rim",
+      "kind": "ZONE",
+      "label": "South rim: no front",
+      "allegiance": "NEUTRAL",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.69,
+        "lon": 43.76
+      },
+      "radiusKm": 16,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "site_karpovka",
+      "kind": "SITE",
+      "label": "Karpovka",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.7024,
+        "lon": 43.9774
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "front_ring",
+      "kind": "FRONT",
+      "label": "Line of 22 November",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": 48.8465,
+          "lon": 44.5328
+        },
+        {
+          "lat": 48.9479,
+          "lon": 44.2208
+        },
+        {
+          "lat": 48.7726,
+          "lon": 43.9163
+        },
+        {
+          "lat": 48.6924,
+          "lon": 43.8321
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "site_stalingrad",
+      "kind": "SITE",
+      "label": "Stalingrad",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.7082,
+        "lon": 44.5153
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "unit_agdon",
+      "kind": "UNIT",
+      "label": "Army Group Don: forming",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 47.4107,
+        "lon": 40.102
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_moscow_stalingrad_decision",
+        "militera_manstein_uteryannye_pobedy",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_ju52_demyansk",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Demyansk pocket: air transport with a Junkers Ju 52",
+      "caption": "The German Federal Archive describes it as air transport of 16th Army in the Demyansk pocket: a Junkers Ju 52 standing on a snow-covered field airfield. Photographed by Ullrich of a propaganda company and dated 22 December 1941 in the record.",
+      "dated": "22 December 1941",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/stalingrad_airlift_1942/ju52-demjansk-kessel.jpg",
+        "width": 798,
+        "height": 548,
+        "credit": "Bundesarchiv, Bild 101I-003-3445-33 / Ullrich / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 DE (Creative Commons Attribution-Share Alike 3.0 Germany)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-003-3445-33,_Russland,_Lufttransport_mit_Junkers_Ju_52.jpg"
+      },
+      "sourceIds": [
+        "commons_bild_101i_003_3445_33"
+      ]
+    },
+    {
+      "exhibitId": "doc_paulus_23nov",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Sixth Army's radio message of 23 November (translation)",
+      "caption": "The key sentences as Hillgruber prints them in the introduction to the OKW war diary, translated here from the German; not the whole message. The times are his footnote's; the last line is from Ziemke's U.S. Army history.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "AOK 6 to OKH, 23 November",
+        "lines": [
+          "Sent 21:30; passed to OKH 23:45",
+          "\"The closing of the pocket in the south-west and west has not succeeded.\"",
+          "\"Ammunition and fuel are running out.\"",
+          "\"Numerous batteries and anti-tank weapons have fired off their ammunition.\"",
+          "\"Timely, adequate supply is ruled out.\"",
+          "\"The army faces destruction in the shortest time, unless ... the enemy attacking from south and west is decisively beaten.\"",
+          "\"That requires taking all divisions out of Stalingrad and strong forces out of the north front.\"",
+          "\"The unavoidable consequence must then be a breakout to the south-west.\"",
+          "Asks again for freedom of decision; his five corps commanders concur (Ziemke)"
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_okw",
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_weichs",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Army Group B's teleprinter message, as Hayward quotes it",
+      "caption": "Not the message itself, whose German text is not free online: Weichs's words as Joel Hayward quotes them in English (Airpower Journal). Ziemke and Bauer's U.S. Army history records only that Weichs seconded Paulus in a separate message.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Army Group B (Weichs) to the High Command",
+        "lines": [
+          "By teleprinter",
+          "Hayward dates it 22 November; Ziemke and Bauer place a separate Weichs message after Paulus's appeal of the 23rd",
+          "\"The supply by air of the twenty divisions that constitute this army is not possible.\"",
+          "\"With the air transport available, and in favorable weather conditions,\"",
+          "\"it is possible to carry in only one-tenth of their essential daily requirements.\"",
+          "A breakout would \"entail heavy losses, especially in materiel\"",
+          "but it is the only viable option"
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_order_21nov",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Führer's decision of 21 November (translation)",
+      "caption": "The order's words as Hillgruber prints them in the introduction to the OKW war diary, translated here from the German; the last line is from Ziemke's U.S. Army history.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Army Group B to AOK 6, by radio",
+        "lines": [
+          "21 November, 15:25",
+          "\"6th Army holds despite danger of temporary encirclement.\"",
+          "\"Prepare to take command of IV Corps and the remnants of Rumanian VI Corps.\"",
+          "\"Keep the railway open as long as possible.\"",
+          "\"Order on air supply follows.\"",
+          "Reached Paulus at Nizhne Chirskaya, the army's winter headquarters (Ziemke)"
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_okw",
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_paulus_22nov",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Paulus, 22 November, as the official histories give it",
+      "caption": "Not the messages themselves, which are not free online: what they said, as Ziemke's U.S. Army histories (Stalingrad to Berlin, and with Bauer, Moscow to Stalingrad) report it.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Sixth Army, 22 November",
+        "lines": [
+          "Morning: Paulus flies into the pocket",
+          "From Gumrak airfield, by radio: the Russians have taken Kalach; the army is encircled",
+          "No front of any kind on the south rim, between Kalach and Karpovka",
+          "To close the gap: call back XIV Panzer Corps",
+          "Closing it doubtful: motor fuel is short",
+          "Failing a south front: evacuate Stalingrad, give up the north front, break out south-west toward Fourth Panzer Army",
+          "Asks discretionary authority to give such orders"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german",
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_hitler_22nov",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Führer's radio message of 22 November (translation)",
+      "caption": "The message as Hillgruber prints it in the introduction to the OKW war diary, translated here from the German.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Führer radio message No. 1368 to AOK 6",
+        "lines": [
+          "22 November, 22:00",
+          "\"Sixth Army is temporarily surrounded.\"",
+          "\"I know Sixth Army and its commander, and know that they will hold bravely in this situation.\"",
+          "\"Sixth Army must know that I am doing everything to help it and to relieve it.\"",
+          "\"I shall give it my orders in time.\""
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_okw"
+      ]
+    },
+    {
+      "exhibitId": "dia_journey",
+      "kind": "SKETCH",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Führer's journey, 22 to 23 November",
+      "caption": "As the OKW war diary and Ziemke and Bauer give it: by special train from the Berghof on the evening of the 22nd, probably as far as Leipzig, then by air. Positions from OpenStreetMap; the arrow joins the two ends and is not the route.",
+      "sketch": {
+        "form": "DIAGRAM",
+        "marks": [
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 47.6307002,
+                "lon": 13.0417664
+              }
+            ],
+            "label": "Berghof",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "ARROW",
+            "points": [
+              {
+                "lat": 47.6307002,
+                "lon": 13.0417664
+              },
+              {
+                "lat": 54.0805,
+                "lon": 21.4983
+              }
+            ],
+            "label": "22-23 Nov: by rail and plane",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 54.0805,
+                "lon": 21.4983
+              }
+            ],
+            "label": "Wolfsschanze",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.708191,
+                "lon": 44.515335
+              }
+            ],
+            "label": "Stalingrad: Sixth Army",
+            "allegiance": "FRIENDLY"
+          }
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_berghof",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Luftwaffe's assurances, 20 and 22 November",
+      "caption": "From Joel Hayward's article in Airpower Journal. No verbatim record of Jeschonnek's talk with Hitler survives, Hayward writes; Göring's words are from Göring's own later account, as Hayward quotes it.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "At the Berghof (Hayward)",
+        "lines": [
+          "20 November: Jeschonnek summoned from East Prussia",
+          "To discuss the air force's role in a breakout or a relief",
+          "Hitler: a new army group under Manstein will launch a relief as soon as possible",
+          "Jeschonnek: the Luftwaffe can airlift sufficient supplies to the army, if",
+          "both transport planes and bombers are used,",
+          "and adequate airfields inside and outside the pocket can be maintained",
+          "22 November, Berchtesgaden, Göring: \"Ja, it can be done.\"",
+          "Göring then leaves for Paris in \"Asia\", his command train"
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers"
+      ]
+    },
+    {
+      "exhibitId": "tbl_tonnage",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Demyansk, and what Sixth Army needs",
+      "caption": "One source to a row, never combined: Joel Hayward's article in Airpower Journal, and Vaughan and Donoho's in the Air University's Chronicles. The free sources give no count of the transports at hand tonight.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Figure",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Demyansk: II Army Corps",
+            "100,000 men, several months",
+            "Hayward"
+          ],
+          [
+            "Demyansk: supplies needed",
+            "no less than 300 t a day",
+            "Hayward"
+          ],
+          [
+            "Ju 52s committed",
+            "almost 500",
+            "Hayward"
+          ],
+          [
+            "Able to carry it each day",
+            "around 150",
+            "Hayward"
+          ],
+          [
+            "Soviet air force there",
+            "negligible",
+            "Hayward"
+          ],
+          [
+            "Sixth Army: need stated",
+            "750 t a day",
+            "Hayward"
+          ],
+          [
+            "Air supply required",
+            "750 t a day",
+            "Vaughan and Donoho"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers",
+        "airuniversity_aerial_logistics_at"
+      ]
+    },
+    {
+      "exhibitId": "doc_richthofen",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Richthofen, 21 November",
+      "caption": "From Joel Hayward's article in Airpower Journal, which quotes Richthofen's diary in English; not the diary itself.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Luftflotte 4 (Hayward)",
+        "lines": [
+          "Diary: Sixth Army believes the air fleet will supply it in its hedgehog positions",
+          "\"...this cannot be accomplished, because the necessary transport resources are not available.\"",
+          "Late into the night, by telephone: Göring in Berlin, Zeitzler in East Prussia,",
+          "Jeschonnek at Berchtesgaden, Weichs at Army Group B",
+          "He lacks the means to supply Paulus's army",
+          "It should immediately attempt to break out",
+          "Weichs, persuaded, sends a teleprinter message to the High Command"
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers"
+      ]
+    },
+    {
+      "exhibitId": "tbl_luftflotte",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The air fleet and its commanders",
+      "caption": "Appointments and ranks from the Lexikon der Wehrmacht.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Command",
+          "Commander",
+          "Since"
+        ],
+        "rows": [
+          [
+            "Luftflotte 4",
+            "Generaloberst von Richthofen",
+            "4 July 1942"
+          ],
+          [
+            "VIII Air Corps",
+            "Generalleutnant Fiebig",
+            "1 July 1942"
+          ],
+          [
+            "9th Flak Division",
+            "Generalmajor Pickert",
+            "summer 1942"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "lexikon_generalfeldmarschall_wolfram_fre",
+        "lexikon_general_der_flieger",
+        "lexikon_general_der_flakartillerie"
+      ]
+    },
+    {
+      "exhibitId": "doc_jeschonnek",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Jeschonnek's second thoughts",
+      "caption": "From Joel Hayward's article in Airpower Journal, who places them in Hitler's last two days at Berchtesgaden and his journey north.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Since the 20th (Hayward)",
+        "lines": [
+          "Has his staff check his figures",
+          "Talks with Richthofen several times by telephone",
+          "Notifies the Führer he may have been too hasty in his earlier assessment",
+          "Suggests, meekly, that Sixth Army should break out"
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad"
+      ]
+    },
+    {
+      "exhibitId": "doc_ktb_22nov",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "OKW war diary, 22 November: the situation (translation)",
+      "caption": "Greiner's entry as the published war diary prints it, translated here from the German. Rynok, Konnaya station and Zybenko were not found in the gazetteer and are not marked on the chart.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Sixth Army, 22 November",
+        "lines": [
+          "\"Sixth Army is accordingly encircled between Volga and Don\"",
+          "\"roughly on the line Stalingrad, Rynok, Orlovka\"",
+          "\"north of Konnaya station (west of Orlovka)\"",
+          "\"south of Kotluban station\"",
+          "\"then bending south-west on the heights running from Kotluban to Dmitrievka\"",
+          "\"further west of Marinovka\"",
+          "whence the army's south front runs via Zybenko to the southern edge of Stalingrad"
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "exhibitId": "doc_agdon",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Army Group Don",
+      "caption": "From the OKW war diary (Greiner's entry and Warlimont's note, translated here), Manstein's memoir (read in Russian translation) and Ziemke's U.S. Army history; each line names its source.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The relief force, 20 to 21 November",
+        "lines": [
+          "20 November: Eleventh Army HQ at Vitebsk to become Army Group Don (war diary)",
+          "Under it: Rumanian Fourth Army, Fourth Panzer Army, Sixth Army, Rumanian Third Army (war diary)",
+          "Headquarters to be at Novocherkassk (Manstein)",
+          "Manstein kept from flying by the weather; left Vitebsk by rail on 21 November (war diary)",
+          "Promised: 6 infantry divisions, 4 panzer divisions, an air force field division, a flak division (Ziemke)",
+          "At hand: 2 infantry divisions; the rest not before the first week of December (Ziemke)"
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "militera_manstein_uteryannye_pobedy",
+        "archive_stalingrad_berlin_german_2",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_counsel",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Counsel in the Führer's entourage",
+      "caption": "Engel's diary as Hillgruber quotes it in the introduction to the OKW war diary (translated here), and Joel Hayward's account in Airpower Journal.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "21 November, and in these days",
+        "lines": [
+          "21 November (Engel's diary): Jodl proposes stripping Sixth Army's Volga front completely",
+          "The Führer says no",
+          "Keitel: \"The Volga must be held! ... Sixth Army must hold out!\" (Hayward)",
+          "Jodl: the summer's gains are not to be given up before Manstein's relief is tried (Hayward)",
+          "Meanwhile the Luftwaffe should keep the army supplied (Hayward)"
+        ]
+      },
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_okw",
+        "allworldwars_joel_hayward_stalingrad"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_manstein",
+      "title": "The weather that kept Manstein from flying",
+      "basis": "OBSERVED",
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "militera_manstein_uteryannye_pobedy"
+      ],
+      "frames": [
+        {
+          "label": "Manstein kept from flying; he leaves by rail on 21 November (war diary; Manstein)",
+          "systems": [
+            {
+              "systemId": "central_snow",
+              "kind": "SNOW",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 55.1930197,
+                "lon": 30.2070437
+              },
+              "radiusKm": 90,
+              "label": "Snow blizzards, central sector (Manstein)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "General Paulus's message of 21:30 is before you: he asks for freedom of decision to break out to the south-west, and Weichs seconds him. My Führer, what is Sixth Army's order?",
+    "choices": [
+      {
+        "choiceId": "breakout",
+        "label": "Give Paulus his freedom: break out to the south-west now",
+        "rationale": "Paulus says timely and adequate supply is ruled out and his five corps commanders concur. Weichs says air supply of twenty divisions is not possible, Richthofen says he lacks the means, and Jeschonnek now suggests a breakout.",
+        "isHistorical": false,
+        "outcome": "Hitler refused. Manstein writes that Army Group B's staff held that even with Hitler's immediate consent a breakout could not begin before 28 November; in his entry for 24 November, two days after Paulus's request, he gives the staff's earliest start as 29 or 30 November. Looking back, he wrote that it would have been better to insist on an immediate breakout: part of the army, at least its armour and some infantry, could probably have broken through to Fourth Panzer Army, but the army would not have survived as a fighting formation. Chuikov, on the Soviet side, argued that with fuel nearly gone a breakout on the 23rd or 24th would have lost the army in the open steppe.",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision",
+          "militera_chuikov_srazhenie_veka",
+          "militera_manstein_uteryannye_pobedy"
+        ]
+      },
+      {
+        "choiceId": "fortress",
+        "label": "Fortress Stalingrad: hold, supply it by air, relieve it from outside",
+        "rationale": "Jeschonnek said on the 20th that the Luftwaffe could supply the army if transports and bombers both flew and the airfields were held, as at Demyansk. Göring said on the 22nd it can be done. Manstein's army group is forming for a relief, and Keitel says the Volga must be held.",
+        "isHistorical": true,
+        "outcome": "This is what Hitler did. The order went out at 05:40 and was taken down at Sixth Army at 08:38. Hayward quotes the reply as naming the army 'Fortress Stalingrad' and saying that air supply by a hundred more Junkers was getting under way. Ziemke gives the orders of the 24th: Sixth Army was to draw in its north-west and south-west fronts slightly and hold the pocket, and Fourth Panzer Army was to stop the Russians north of Kotelnikovo and prepare to attack north to re-establish contact. At the midday conference, by Engel's notes, Zeitzler supported Paulus's request and Hitler rejected it flatly.",
+        "sourceIds": [
+          "allworldwars_joel_hayward_stalingrad",
+          "archive_stalingrad_berlin_german_2",
+          "archive_stalingrad_examination_hitlers",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_stalingrad_berlin_german",
+          "znaci_kriegstagebuch_des_okw"
+        ]
+      },
+      {
+        "choiceId": "hold_then_break",
+        "label": "Hold for now, and break out to meet the relief when it comes",
+        "rationale": "Jodl holds that the summer's gains should not be given up before Manstein's relief is tried. Only two of the promised divisions were available at once and the rest were due in the first week of December; this option waits for them and then breaks out to meet them.",
+        "isHistorical": false,
+        "outcome": "Manstein writes, under the date 24 November, that he telephoned the Chief of the General Staff that a breakout was still possible but waiting for the relief was preferable, provided the army was supplied by air, with 400 tons a day as the condition. Ziemke writes that Manstein set the relief attack for the morning of 12 December and that LVII Panzer Corps jumped off on time; on 19 December it reached the Mishkova, thirty-five miles from the pocket. On 21 December, Ziemke writes, Sixth Army had fuel for only twelve miles, and on the 23rd Paulus said a breakout needed six days to prepare, 300,000 gallons of motor fuel and 500 tons of rations. No source consulted assesses whether a breakout prepared from 24 November would have met the relief; that is unknowable.",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german_2",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_manstein_uteryannye_pobedy"
+        ]
+      }
+    ],
+    "historicalOutcome": "Hitler kept Sixth Army in Stalingrad and ordered it supplied by air. The airlift ran for 71 days. Robert Forsyth gives just over 8,300 metric tons delivered, about 117 tons a day, and elsewhere 8,350 tons, 116 a day; Vaughan and Donoho's table gives 8,350 tons and 117.6 a day. Forsyth puts the best day at 7 December, with 362.6 tons. That average stands against the 750 tons a day that Hayward gives as Sixth Army's stated need, and against the 500 tons to which, he writes, the figure was soon cut. Forsyth counts 488 transports lost, and Manstein and Vaughan and Donoho give 488 aircraft; Forsyth gives over 1,000 aircrew killed in action, the others about 1,000 lost. Tatsinskaya, the forward airlift base, was overrun on 24 December (Murray), and Pitomnik in the pocket was lost on 16 January (Ziemke). Gumrak fell on 22 January by Barry's account, on the 21st by Vaughan and Donoho's. At 06:15 on 31 January 1943 the radio operator of Sixth Army headquarters was still sending from the basement of the Univermag. Hayward lays responsibility for the airlift decision on three men, Jeschonnek, Hitler and Göring, and judges Hitler's share greater than Jeschonnek's and Göring's equal to Hitler's; Murray calls Göring the main culprit. In February 1943, by Richthofen's diary as Hayward records it, Hitler told him he had promised Sixth Army air supply without the Reichsmarschall's knowledge.",
+    "sourceIds": [
+      "airuniversity_aerial_logistics_at",
+      "allworldwars_joel_hayward_stalingrad",
+      "archive_stalingrad_berlin_german",
+      "archive_stalingrad_berlin_german_2",
+      "archive_stalingrad_examination_hitlers",
+      "historynet_stopped_cold_at_2",
+      "ibiblio_moscow_stalingrad_decision",
+      "ibiblio_moscow_stalingrad_decision_2",
+      "ibiblio_stalingrad_berlin_german",
+      "ibiblio_stalingrad_berlin_german_ch4",
+      "ibiblio_williamson_murray_strategy",
+      "militaryhistorynow_stalingrad_airlift_in",
+      "militera_manstein_uteryannye_pobedy",
+      "ospreypublishing_luftwaffes_stalingrad_a",
+      "znaci_kriegstagebuch_des_okw"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Sixth Army's need was put at 750 tons a day, and Göring told Hitler on the 22nd that it could be done.",
+        "actual": "Within days the figure was cut to 500 tons. The airlift averaged about 117 tons a day over 71 days (Forsyth). Murray names only three days, 7, 21 and 31 December, on which the transports flew over 300 tons into Stalingrad.",
+        "sourceIds": [
+          "airuniversity_aerial_logistics_at",
+          "archive_stalingrad_berlin_german_2",
+          "archive_stalingrad_examination_hitlers",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_stalingrad_berlin_german_ch4",
+          "ibiblio_williamson_murray_strategy",
+          "militaryhistorynow_stalingrad_airlift_in",
+          "ospreypublishing_luftwaffes_stalingrad_a"
+        ]
+      },
+      {
+        "believed": "Jeschonnek's assurance of the 20th rested on Demyansk, where the air force had sustained one hundred thousand men.",
+        "actual": "Hayward writes that almost three times as many men were encircled at Stalingrad as at Demyansk. He also writes that Jeschonnek's supply officer told him the standard containers carried only about two-thirds of their named loads, and that Göring expressly forbade him to tell Hitler.",
+        "sourceIds": [
+          "allworldwars_joel_hayward_stalingrad",
+          "archive_stalingrad_examination_hitlers",
+          "historynet_stopped_cold_at_2",
+          "ibiblio_williamson_murray_strategy"
+        ]
+      },
+      {
+        "believed": "Weichs reported the army as twenty divisions.",
+        "actual": "The OKW war diary estimated the Germans and Rumanians in the pocket at about 400,000 on 28 November, and corrected the ration strength to about 300,000 on 3 December. Sixth Army reported a ration strength of 246,000 on 18 December. On the Soviet side Rokossovsky recalled a working figure of 80,000 to 85,000, and about 200,000 found.",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german",
+          "archive_stalingrad_examination_hitlers",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "militera_rokossovsky_soldatsky_dolg",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "Richthofen's warning reached the headquarters by telephone, through Zeitzler, Jeschonnek and Weichs.",
+        "actual": "Fiebig had told Sixth Army on the 21st, and again at 07:00 on the 22nd, that supplying it by air was not feasible; Pickert told Paulus and Schmidt on the 22nd it was 'absolutely impossible', by his own later account. Hayward writes that during the critical period at Berchtesgaden and on the train north Hitler did not speak to Richthofen, Fiebig or Pickert, and that despite several requests no one would put Richthofen's call through to him.",
+        "sourceIds": [
+          "allworldwars_joel_hayward_stalingrad",
+          "archive_stalingrad_examination_hitlers",
+          "historynet_stopped_cold_at"
+        ]
+      },
+      {
+        "believed": "Paulus wrote that he would have to take strong forces out of the northern front.",
+        "actual": "During the night Seydlitz, judging a breakout inevitable, began pulling back several divisions of his corps on the north-east tip of the pocket to present Hitler with a fait accompli. In the morning Hitler gave him command of the whole north front.",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_stalingrad_berlin_german",
+          "znaci_kriegstagebuch_des_okw"
+        ]
+      },
+      {
+        "believed": "Two infantry divisions were at hand for the relief, and the rest were due in the first week of December.",
+        "actual": "Manstein set the relief attack for the morning of 12 December and LVII Panzer Corps jumped off on time; it reached the Mishkova, thirty-five miles from the pocket, on 19 December (Ziemke).",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german_2",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "ibiblio_stalingrad_berlin_german"
+        ]
+      },
+      {
+        "believed": "Jeschonnek said both transport aircraft and bombers must be used.",
+        "actual": "The sources do not agree on the aircraft, and this briefing does not choose between them. Vaughan and Donoho put about 320 Ju 52 and Ju 86 transports at Tazinskaya and about 190 He 111 bombers at Morosovskaya. Hayward quotes Richthofen's diary: of 47 Ju 52s on 24 November 22 flew into the pocket, and of 30 on the 25th, 9. Greiner's note of the situation report of 25 November, in the OKW war diary, records 298 transport aircraft with Luftflotte 4 against about 500 needed, the army having asked for 700 tons a day.",
+        "sourceIds": [
+          "airuniversity_aerial_logistics_at",
+          "allworldwars_joel_hayward_stalingrad",
+          "archive_stalingrad_examination_hitlers",
+          "historynet_stopped_cold_at",
+          "ibiblio_moscow_stalingrad_decision_2",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 48.3,
+          "lon": 42.6
+        },
+        "zoom": 1.2,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Gumrak"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "site_kalach",
+          "verdict": "AS_PLOTTED",
+          "note": "Paulus's report was not strictly correct: the Germans in Kalach held out until the 23rd, although a Soviet battalion had taken the Don bridge there.",
+          "sourceIds": [
+            "archive_stalingrad_berlin_german_2",
+            "ibiblio_moscow_stalingrad_decision",
+            "ibiblio_stalingrad_berlin_german"
+          ]
+        },
+        {
+          "featureId": "front_ring",
+          "verdict": "AS_PLOTTED",
+          "note": "Manstein gives the pocket on 24 November as about 50 km from west to east and 40 km from north to south; Zeitzler's later essay gives 40 by 20.",
+          "sourceIds": [
+            "militera_manstein_uteryannye_pobedy",
+            "militera_rokovye_resheniya_fatal"
+          ]
+        },
+        {
+          "featureId": "unit_paulus",
+          "verdict": "AS_PLOTTED",
+          "note": "Gumrak airfield was lost on 22 January 1943 by Barry's account, on the 21st by Vaughan and Donoho's.",
+          "sourceIds": [
+            "airuniversity_aerial_logistics_at",
+            "historynet_stopped_cold_at_2"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_tatsinskaya",
+          "kind": "SITE",
+          "label": "Tatsinskaya: Junkers base",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 48.1939,
+            "lon": 41.2809
+          },
+          "overlays": [],
+          "note": "Vaughan and Donoho put about 320 Junkers transports here for the airlift. Soviet forces overran the field on 24 December (Murray).",
+          "sourceIds": [
+            "airuniversity_aerial_logistics_at",
+            "archive_stalingrad_berlin_german_2",
+            "ibiblio_moscow_stalingrad_decision_2",
+            "ibiblio_stalingrad_berlin_german_ch4",
+            "ibiblio_williamson_murray_strategy"
+          ]
+        },
+        {
+          "featureId": "gt_morozovsk",
+          "kind": "SITE",
+          "label": "Morozovsk: Heinkel base",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 48.3524,
+            "lon": 41.8288
+          },
+          "overlays": [],
+          "note": "Vaughan and Donoho put about 190 Heinkel 111 bombers here for the airlift; the field came under artillery fire on 24 December (Murray).",
+          "sourceIds": [
+            "airuniversity_aerial_logistics_at",
+            "archive_stalingrad_berlin_german_2",
+            "ibiblio_moscow_stalingrad_decision_2",
+            "ibiblio_stalingrad_berlin_german_ch4",
+            "ibiblio_williamson_murray_strategy"
+          ]
+        },
+        {
+          "featureId": "gt_kotelnikovo",
+          "kind": "SITE",
+          "label": "Kotelnikovo",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 47.6332,
+            "lon": 43.1411
+          },
+          "overlays": [],
+          "note": "Hitler's order of 24 November told Fourth Panzer Army to stop the Russians north of Kotelnikovo and prepare to attack north.",
+          "sourceIds": [
+            "ibiblio_stalingrad_berlin_german"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Seventy-one days",
+    "otherwise": {
+      "text": "History records a different order. In the first hours of the twenty-fourth of November 1942 Hitler named Sixth Army Fortress Stalingrad: it was to hold the pocket and be supplied by air until it was relieved from outside. Göring had assured him the air force could do it, and Jodl counselled that the summer's gains should not be given up before Manstein's relief was tried.",
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_okw",
+        "ibiblio_stalingrad_berlin_german",
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_examination_hitlers",
+        "historynet_stopped_cold_at"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "p_north",
+        "label": "Sixth Army, north face",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.8972,
+          "lon": 44.3768
+        },
+        "front": [
+          {
+            "lat": 48.947864,
+            "lon": 44.22079
+          },
+          {
+            "lat": 48.846539,
+            "lon": 44.532845
+          }
+        ],
+        "sourceIds": [
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_manstein_uteryannye_pobedy"
+        ]
+      },
+      {
+        "forceId": "p_west",
+        "label": "Sixth Army, west face",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.7325,
+          "lon": 43.8742
+        },
+        "front": [
+          {
+            "lat": 48.772559,
+            "lon": 43.916251
+          },
+          {
+            "lat": 48.692368,
+            "lon": 43.832142
+          }
+        ],
+        "featureId": "front_ring",
+        "sourceIds": [
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_manstein_uteryannye_pobedy"
+        ]
+      },
+      {
+        "forceId": "p_south",
+        "label": "Sixth Army, south face",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.6425,
+          "lon": 44.185
+        },
+        "front": [
+          {
+            "lat": 48.655,
+            "lon": 43.93
+          },
+          {
+            "lat": 48.63,
+            "lon": 44.44
+          }
+        ],
+        "sourceIds": [
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_manstein_uteryannye_pobedy"
+        ]
+      },
+      {
+        "forceId": "ju52",
+        "label": "Junkers 52 transports",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "strength": 320,
+        "counted": "aircraft",
+        "position": {
+          "lat": 48.193871,
+          "lon": 41.280865
+        },
+        "sourceIds": [
+          "airuniversity_aerial_logistics_at",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "he111",
+        "label": "Heinkel 111 bombers",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "strength": 190,
+        "counted": "aircraft",
+        "position": {
+          "lat": 48.352379,
+          "lon": 41.828762
+        },
+        "sourceIds": [
+          "airuniversity_aerial_logistics_at",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "relief",
+        "label": "Fifty-seventh Panzer Corps",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "ibiblio_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "forceId": "sov_tanks",
+        "label": "Soviet tank spearhead",
+        "allegiance": "ENEMY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "ibiblio_williamson_murray_strategy",
+          "ibiblio_stalingrad_berlin_german_ch4",
+          "archive_stalingrad_berlin_german_2"
+        ]
+      },
+      {
+        "forceId": "sov_flak",
+        "label": "Russian anti-aircraft guns",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "sourceIds": [
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "forceId": "don_front",
+        "label": "Don Front",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_samsonov_stalingradskaya_bitva"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Fortress Stalingrad",
+        "when": "24 and 25 November 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.45,
+            "lon": 42.85
+          },
+          "spanKm": 250
+        },
+        "shots": [
+          {
+            "text": "At 05:40 on the twenty-fourth of November the order went out: Sixth Army was now Fortress Stalingrad, and it would stay. Jeschonnek had told Hitler he might have been too hasty; it changed nothing.",
+            "caveat": "The hour is Hillgruber's, from the radio message itself; the name Fortress Stalingrad is Hayward's quotation of it. Hayward has Jeschonnek's second thoughts reach Hitler before the order and gives no hour.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "text": "24 November: Fortress Stalingrad"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_doubts",
+              "said": "I now suggest that Sixth Army should break out.",
+              "verdict": "UNHEEDED"
+            },
+            "tally": [
+              {
+                "label": "Needed each day",
+                "value": "750 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "znaci_kriegstagebuch_des_okw",
+              "ibiblio_stalingrad_berlin_german",
+              "allworldwars_joel_hayward_stalingrad",
+              "archive_stalingrad_examination_hitlers"
+            ]
+          },
+          {
+            "text": "The Junkers transports stood at Tatsinskaya and the Heinkel bombers at Morozovsk. Inside the pocket there were two airfields, and Pitomnik was the better.",
+            "caveat": "The numbers are Vaughan and Donoho's, about 320 Ju 52 and Ju 86 and about 190 He 111; Richthofen himself reported 298 Ju 52s on 25 November. The Heinkels are drawn flying to Gumrak, the other field; no source says which machines used which.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "text": "Pitomnik airfield"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports at Tatsinskaya",
+                "value": "about 320",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Bombers at Morozovsk",
+                "value": "about 190",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "airuniversity_aerial_logistics_at",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "On the first day twenty-two of forty-seven Junkers flew into the pocket, and on the second, nine of thirty. Richthofen's diary put that day at seventy-five tons instead of the three hundred ordered: one tenth of the army's stated need, as Weichs had warned.",
+            "caveat": "Richthofen's diary for 25 November, as Hayward quotes it. The tenth is this project's arithmetic: 75 tons against the 750 Hayward gives as Sixth Army's stated need.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.352379,
+                  "lon": 41.828762
+                },
+                "start": 0.05,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0.55,
+                "end": 1
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_appeal",
+              "said": "With the transport available, in favourable weather, only one tenth of their daily needs can be flown in.",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Flown in, 25 November",
+                "value": "75 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_stalingrad_examination_hitlers",
+              "allworldwars_joel_hayward_stalingrad",
+              "historynet_stopped_cold_at",
+              "ospreypublishing_luftwaffes_stalingrad_a",
+              "airuniversity_aerial_logistics_at",
+              "archive_earl_f_ziemke",
+              "ibiblio_moscow_stalingrad_decision"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fog, ice and ninety tons",
+        "when": "26 November to 23 December 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.45,
+            "lon": 42.85
+          },
+          "spanKm": 250
+        },
+        "shots": [
+          {
+            "text": "Within days the army cut its stated need to five hundred tons a day. In early December it reported an average of seventy.",
+            "caveat": "Hayward for the cut; the seventy tons is Sixth Army's own report as Ziemke gives it.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.352379,
+                  "lon": 41.828762
+                },
+                "start": 0.55,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Needed each day",
+                "value": "500 tons",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Daily average",
+                "value": "70 tons, early December",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_stalingrad_examination_hitlers",
+              "ospreypublishing_luftwaffes_stalingrad_a",
+              "airuniversity_aerial_logistics_at",
+              "ibiblio_stalingrad_berlin_german"
+            ]
+          },
+          {
+            "text": "Weather was the first enemy. The bases could lie under clear sky while the pocket was buried in fog, and on the third of December fog and icing kept every supply aircraft out.",
+            "caveat": "Ziemke for the fog over the pocket; the third of December is from Greiner's note of the fourth in the OKW war diary.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "text": "3 December: fog and icing, no flights"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              }
+            ],
+            "sourceIds": [
+              "archive_stalingrad_berlin_german_w",
+              "znaci_kriegstagebuch_des_oberkommandos"
+            ]
+          },
+          {
+            "text": "The seventh of December was the best day of the whole airlift: three hundred and sixty-two tons. Only three days ever passed three hundred.",
+            "caveat": "Forsyth gives 362.6 tons. Murray counts three days over 300 tons (7, 21 and 31 December); Ziemke allows only the seventh.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0.05,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.352379,
+                  "lon": 41.828762
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Best day, 7 December",
+                "value": "362.6 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militaryhistorynow_stalingrad_airlift_in",
+              "extra_thegermanwarmachine",
+              "ibiblio_moscow_stalingrad_decision_2",
+              "ibiblio_williamson_murray_strategy",
+              "ibiblio_stalingrad_berlin_german_ch4",
+              "archive_stalingrad_berlin_german_2"
+            ]
+          },
+          {
+            "text": "In the pocket the bread ration went down to one hundred grams a day on the fifteenth. Three days later the army reported 246,000 men to feed.",
+            "caveat": "Adam for the ration. The 246,000 is the army's reported ration strength, which included 13,000 Rumanians, 19,300 Russian auxiliaries and the wounded.",
+            "frame": {
+              "center": {
+                "lat": 48.74,
+                "lon": 44.3
+              },
+              "spanKm": 70
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "text": "15 December: bread 100 grams"
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Ration strength, 18 December",
+                "value": "246,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militera_w_adam_katastrofa",
+              "archive_stalingrad_berlin_german",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "On the twelfth a panzer corps set out to relieve the army. On the nineteenth it reached the Mishkova, thirty-five miles from the pocket; by the twenty-ninth the Russians were in Kotelnikovo, where it had started.",
+            "caveat": "Ziemke and Bauer. The relief attempt is told in its own briefing; the corps is drawn leaving the chart to the south-west, a direction no claim here gives.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "relief",
+                "to": {
+                  "lat": 47.633227,
+                  "lon": 43.14109
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "MOVE",
+                "force": "relief",
+                "to": {
+                  "lat": 48.1354,
+                  "lon": 43.8199
+                },
+                "start": 0.1,
+                "end": 0.55
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.1354,
+                  "lon": 43.8199
+                },
+                "text": "19 December: 35 miles short"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "relief",
+                "to": {
+                  "lat": 47.35,
+                  "lon": 42.75
+                },
+                "start": 0.65,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_stalingrad_berlin_german",
+              "ibiblio_moscow_stalingrad_decision_2",
+              "ibiblio_ziemke_bauer_moscow",
+              "archive_stalingrad_berlin_german_w",
+              "militera_manstein_utereyannye_pobedy"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tatsinskaya",
+        "when": "24 to 31 December 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 47.75,
+            "lon": 42.4
+          },
+          "spanKm": 330
+        },
+        "shots": [
+          {
+            "text": "On the twenty-fourth of December Russian tanks overran Tatsinskaya and brought Morozovsk within range of their guns. Göring had refused to let the field go until it was under tank fire.",
+            "caveat": "Murray, with Ziemke for Vatutin's spearhead. Barry alone says 56 aircraft were destroyed on the field; no second source gives the figure, so the loss is drawn without a count. Where the Junkers went from here is in the next shot.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "sov_tanks",
+                "to": {
+                  "lat": 48.24,
+                  "lon": 41.28
+                },
+                "from": {
+                  "lat": 48.95,
+                  "lon": 41.05
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "sov_tanks",
+                "target": "ju52",
+                "weapon": "ARTILLERY",
+                "start": 0.45,
+                "end": 0.75
+              },
+              {
+                "kind": "LOSS",
+                "force": "ju52",
+                "severity": "LIGHT",
+                "start": 0.5,
+                "end": 0.75
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 46.476669,
+                  "lon": 41.541008
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "text": "24 December: overrun"
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_airlift",
+              "said": "And adequate airfields must be held, inside the pocket and outside it.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_williamson_murray_strategy",
+              "ibiblio_stalingrad_berlin_german_ch4",
+              "archive_stalingrad_berlin_german_2",
+              "historynet_stopped_cold_at_2",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          },
+          {
+            "text": "The transports fell back to fields at Salsk, Novocherkassk and Shakhty, three hundred and fifty to four hundred kilometres from Pitomnik.",
+            "caveat": "Adam names Shakhty, Novocherkassk, Voroshilovgrad and Salsk and gives the distance; Ziemke and Bauer name Rostov and Novocherkassk, over two hundred miles off. Which machines flew from which field is drawn, not sourced.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 47.41066,
+                  "lon": 40.101986
+                },
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "MOVE",
+                "force": "sov_tanks",
+                "to": {
+                  "lat": 48.193871,
+                  "lon": 41.280865
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 47.41066,
+                  "lon": 40.101986
+                },
+                "text": "350 to 400 km from Pitomnik"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Distance to Pitomnik",
+                "value": "350 to 400 km",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militera_w_adam_katastrofa",
+              "ibiblio_ziemke_bauer_moscow"
+            ]
+          },
+          {
+            "text": "That same Christmas Eve a snowstorm almost cut the air link, and on the twenty-fifth nothing could be flown in. On the twenty-sixth seventy tons came, and Paulus radioed that the bread would run out next day.",
+            "caveat": "Adam for the storm of the 24th and for Paulus's message; the OKH report in the OKW war diary for the 25th.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "text": "25 December: snowstorm, no supply"
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Flown in, 26 December",
+                "value": "70 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militera_w_adam_katastrofa",
+              "znaci_kriegstagebuch_des_oberkommandos"
+            ]
+          },
+          {
+            "text": "December closed at an average of ninety tons a day, against the five hundred asked.",
+            "caveat": "Ziemke and Bauer's average for December; Ziemke's other volume gives the same ninety for 1 to 23 December.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 46.476669,
+                  "lon": 41.541008
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0.2,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Daily average",
+                "value": "90 tons, December",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "allworldwars_joel_hayward_stalingrad",
+              "archive_stalingrad_examination_hitlers",
+              "ospreypublishing_luftwaffes_stalingrad_a",
+              "airuniversity_aerial_logistics_at"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The fields in the pocket",
+        "when": "1 to 22 January 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 47.75,
+            "lon": 42.4
+          },
+          "spanKm": 330
+        },
+        "shots": [
+          {
+            "text": "January brought longer flights and stronger Russian flak, and more aircraft were shot down. On the fourth about two hundred and fifty tons arrived; on the sixth, forty-five.",
+            "caveat": "The airmen's reports as Adam passed them to Paulus on 8 January; the tonnages are Greiner's notes in the OKW war diary. The guns are drawn under the approach; no source places them.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "sov_flak",
+                "to": {
+                  "lat": 48.55,
+                  "lon": 43.45
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 47.41066,
+                  "lon": 40.101986
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "start": 0.2,
+                "end": 0.9
+              },
+              {
+                "kind": "FIRE",
+                "force": "sov_flak",
+                "target": "ju52",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "ju52",
+                "severity": "LIGHT",
+                "start": 0.6,
+                "end": 0.85
+              }
+            ],
+            "tally": [
+              {
+                "label": "Flown in, 6 January",
+                "value": "45 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militera_w_adam_katastrofa",
+              "znaci_kriegstagebuch_des_oberkommandos_s",
+              "ibiblio_stalingrad_berlin_german_ch4"
+            ]
+          },
+          {
+            "text": "By the tenth the bread ration was seventy-five grams. That morning three Russian armies struck the western end of the pocket, and in two days drove it back to the Rossoshka.",
+            "caveat": "Greiner's note for the ration (Wieder remembers fifty grams). Ziemke and Bauer for the attack by the 65th, 21st and 24th Armies and the retreat to the Rossoshka; Rokossovsky counts three German divisions destroyed in the salient by the evening of the twelfth.",
+            "frame": {
+              "center": {
+                "lat": 48.74,
+                "lon": 44.3
+              },
+              "spanKm": 75
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "don_front",
+                "to": {
+                  "lat": 48.7425,
+                  "lon": 43.8175
+                },
+                "from": {
+                  "lat": 48.76,
+                  "lon": 43.6
+                },
+                "front": [
+                  {
+                    "lat": 48.785,
+                    "lon": 43.86
+                  },
+                  {
+                    "lat": 48.7,
+                    "lon": 43.775
+                  }
+                ],
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "don_front",
+                "target": "p_west",
+                "weapon": "ARTILLERY",
+                "start": 0.25,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "p_west",
+                "severity": "HEAVY",
+                "start": 0.4,
+                "end": 0.65
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.7545,
+                  "lon": 44.099
+                },
+                "front": [
+                  {
+                    "lat": 48.827833,
+                    "lon": 44.142189
+                  },
+                  {
+                    "lat": 48.681258,
+                    "lon": 44.055734
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "don_front",
+                "to": {
+                  "lat": 48.7575,
+                  "lon": 44.0425
+                },
+                "front": [
+                  {
+                    "lat": 48.83,
+                    "lon": 44.085
+                  },
+                  {
+                    "lat": 48.685,
+                    "lon": 44
+                  }
+                ],
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.6556,
+                  "lon": 44.2479
+                },
+                "front": [
+                  {
+                    "lat": 48.681258,
+                    "lon": 44.055734
+                  },
+                  {
+                    "lat": 48.63,
+                    "lon": 44.44
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 46.476669,
+                  "lon": 41.541008
+                },
+                "start": 0,
+                "end": 0.5
+              }
+            ],
+            "sourceIds": [
+              "znaci_kriegstagebuch_des_oberkommandos_s",
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_samsonov_stalingradskaya_bitva",
+              "militera_rokossovsky_soldatsky_dolg"
+            ]
+          },
+          {
+            "text": "On the fifteenth Hitler gave Field Marshal Milch full powers over the airlift. Early on the sixteenth the army lost Pitomnik.",
+            "caveat": "The OKW war diary for Milch; Ziemke and Bauer for Pitomnik (Ziemke's other volume says the twelfth, Barry the fifteenth). Adam puts the new front on the ring railway by mid-January; its trace is drawn.",
+            "frame": {
+              "center": {
+                "lat": 48.74,
+                "lon": 44.3
+              },
+              "spanKm": 75
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.7325,
+                  "lon": 44.315
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.33
+                  },
+                  {
+                    "lat": 48.665,
+                    "lon": 44.3
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.6475,
+                  "lon": 44.37
+                },
+                "front": [
+                  {
+                    "lat": 48.665,
+                    "lon": 44.3
+                  },
+                  {
+                    "lat": 48.63,
+                    "lon": 44.44
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_north",
+                "to": {
+                  "lat": 48.8233,
+                  "lon": 44.4314
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.33
+                  },
+                  {
+                    "lat": 48.846539,
+                    "lon": 44.532845
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "don_front",
+                "to": {
+                  "lat": 48.735,
+                  "lon": 44.2375
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.25
+                  },
+                  {
+                    "lat": 48.67,
+                    "lon": 44.225
+                  }
+                ],
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "text": "16 January: Pitomnik lost"
+              }
+            ],
+            "sourceIds": [
+              "znaci_kriegstagebuch_des_oberkommandos_s",
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_stalingrad_berlin_german_ch4",
+              "ibiblio_moscow_stalingrad_decision_2",
+              "airuniversity_aerial_logistics_at",
+              "militera_adam_w_chapter"
+            ]
+          },
+          {
+            "text": "Gumrak was the one field left. Through the first three weeks of January the aircraft brought an average of one hundred and twenty tons a day.",
+            "caveat": "Ziemke and Bauer's average; Ziemke's other volume says 130.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "start": 0.3,
+                "end": 0.75
+              },
+              {
+                "kind": "MOVE",
+                "force": "he111",
+                "to": {
+                  "lat": 47.41066,
+                  "lon": 40.101986
+                },
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 46.476669,
+                  "lon": 41.541008
+                },
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Daily average",
+                "value": "120 tons, January",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_2",
+              "airuniversity_aerial_logistics_at",
+              "ibiblio_ziemke_bauer_moscow",
+              "allworldwars_joel_hayward_stalingrad"
+            ]
+          },
+          {
+            "text": "Then Gumrak went too, and nothing could land. Thirty thousand wounded had been flown out while the fields lasted.",
+            "caveat": "Ziemke puts the loss of Gumrak in the night after 20 January, Vaughan and Donoho on the 21st, Barry on the 22nd. The thirty thousand is Ziemke's. The west face is drawn falling back into the city with the others.",
+            "frame": {
+              "center": {
+                "lat": 48.74,
+                "lon": 44.3
+              },
+              "spanKm": 75
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_north",
+                "to": {
+                  "lat": 48.8,
+                  "lon": 44.58
+                },
+                "front": [
+                  {
+                    "lat": 48.818,
+                    "lon": 44.59
+                  },
+                  {
+                    "lat": 48.782,
+                    "lon": 44.565
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.712,
+                  "lon": 44.49
+                },
+                "front": [
+                  {
+                    "lat": 48.726,
+                    "lon": 44.49
+                  },
+                  {
+                    "lat": 48.696,
+                    "lon": 44.485
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "don_front",
+                "to": {
+                  "lat": 48.75,
+                  "lon": 44.41
+                },
+                "front": [
+                  {
+                    "lat": 48.81,
+                    "lon": 44.42
+                  },
+                  {
+                    "lat": 48.69,
+                    "lon": 44.4
+                  }
+                ],
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.777797,
+                  "lon": 44.377525
+                },
+                "text": "Gumrak lost: airdrops only"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Wounded flown out",
+                "value": "30,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_stalingrad_berlin_german_ch4",
+              "ibiblio_ziemke_bauer_moscow",
+              "historynet_stopped_cold_at_2",
+              "airuniversity_aerial_logistics_at",
+              "archive_stalingrad_berlin_german",
+              "ibiblio_moscow_stalingrad_decision_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The last drops",
+        "when": "23 January to 3 February 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.75,
+            "lon": 44.47
+          },
+          "spanKm": 45
+        },
+        "shots": [
+          {
+            "text": "Airdrops were now the army's only supply. On the twenty-sixth the Russians reached Mamai Hill and cut the pocket in two.",
+            "caveat": "Ziemke for the airdrops; Ziemke and Bauer for the 26th, when the 62nd Army took the hill and tanks of the 21st Army met it there.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "don_front",
+                "to": {
+                  "lat": 48.7424,
+                  "lon": 44.505
+                },
+                "front": [
+                  {
+                    "lat": 48.752,
+                    "lon": 44.515
+                  },
+                  {
+                    "lat": 48.733,
+                    "lon": 44.495
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "ju52",
+                "to": {
+                  "lat": 46.476669,
+                  "lon": 41.541008
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.742416,
+                  "lon": 44.536936
+                },
+                "text": "26 January: the pocket cut in two"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_stalingrad_berlin_german_ch4",
+              "ibiblio_ziemke_bauer_moscow"
+            ]
+          },
+          {
+            "text": "On the thirty-first of January Paulus surrendered with the southern pocket. The northern pocket, round the tractor works, fought on two days more.",
+            "caveat": "The German Historical Museum and the Bundesarchiv for the dates; Ziemke and Bauer for Strecker's 33,000 men round the tractor works.",
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "p_south",
+                "how": "SURRENDERED",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_north",
+                "how": "SURRENDERED",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.802034,
+                  "lon": 44.606518
+                },
+                "text": "2 February: the end"
+              }
+            ],
+            "sourceIds": [
+              "dhm_stalingrad_194243_lemo",
+              "bundesarchiv_ende_der_schlacht",
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_stalingrad_berlin_german_ch4"
+            ]
+          },
+          {
+            "text": "The airlift had run seventy-one days. It delivered about 8,350 tons: one hundred and seventeen tons a day, against the five hundred asked.",
+            "caveat": "Forsyth: just over 8,300 tons and 117 a day in one place, 8,350 tons between 24 November and 3 February and 116 a day in another; Vaughan and Donoho's table gives 8,350 and 117.6.",
+            "frame": {
+              "center": {
+                "lat": 47.75,
+                "lon": 42.4
+              },
+              "spanKm": 330
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "ju52"
+              },
+              {
+                "kind": "HOLD",
+                "force": "he111"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "text": "3 February: the last supply flights"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Delivered in 71 days",
+                "value": "about 8,350 tons",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Daily average",
+                "value": "117 tons, whole airlift",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ospreypublishing_luftwaffes_stalingrad_a",
+              "militaryhistorynow_stalingrad_airlift_in",
+              "airuniversity_aerial_logistics_at",
+              "archive_stalingrad_examination_hitlers"
+            ]
+          },
+          {
+            "text": "It cost four hundred and eighty-eight aircraft and about a thousand airmen.",
+            "caveat": "The 488 is the tally of Milch's staff as Forsyth gives it, and Manstein's figure; Forsyth says over 1,000 aircrew killed, Manstein about 1,000 lost.",
+            "frame": {
+              "center": {
+                "lat": 47.75,
+                "lon": 42.4
+              },
+              "spanKm": 330
+            },
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "ju52",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "he111",
+                "severity": "HEAVY"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Aircraft lost",
+                "value": "488",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Aircrew lost",
+                "value": "about 1,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ospreypublishing_luftwaffes_stalingrad_a",
+              "militaryhistorynow_stalingrad_airlift_in",
+              "militera_manstein_uteryannye_pobedy",
+              "airuniversity_aerial_logistics_at"
+            ]
+          },
+          {
+            "text": "On the eleventh of February Hitler told Richthofen that Göring was not entirely to blame. He had himself promised Sixth Army its air supply, without the Reichsmarschall's knowledge.",
+            "caveat": "Richthofen's diary of the talk at the Wolfsschanze, as Hayward records it.",
+            "frame": {
+              "center": {
+                "lat": 47.75,
+                "lon": 42.4
+              },
+              "spanKm": 330
+            },
+            "events": [],
+            "sourceIds": [
+              "allworldwars_joel_hayward_stalingrad"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The airlift brought about 117 tons a day against the 500 asked, and cost 488 aircraft; Sixth Army surrendered on 31 January and 2 February 1943.",
+      "sourceIds": [
+        "ospreypublishing_luftwaffes_stalingrad_a",
+        "militaryhistorynow_stalingrad_airlift_in",
+        "airuniversity_aerial_logistics_at",
+        "archive_stalingrad_examination_hitlers",
+        "militera_manstein_uteryannye_pobedy",
+        "dhm_stalingrad_194243_lemo",
+        "bundesarchiv_ende_der_schlacht"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions. The editor of the OKW war diary, Andreas Hillgruber, writes that what happened at the Führer headquarters in the night of 23 to 24 November cannot be reconstructed for lack of contemporary sources. What survives is the traffic around it: Paulus's message, sent at 21:30 and passed to the Army High Command at 23:45, Hitler's decision, sent at 05:40 and taken down by Sixth Army at 08:38, and Engel's notes of the midday conference. The moment is set between those hours. The sources differ on Hitler's return: Hayward has him back late on the 23rd, HistoryNet on the morning of the 24th; the war diary has him leaving the Berghof by special train on the evening of the 22nd, to fly from Leipzig. Zeitzler speaks the messages that came through the Army High Command; Hayward writes that Hitler learned the field commanders' views from him. His post-war essay appears only in the debrief, for the pocket's size. Jeschonnek's lines follow Hayward's account of 20 to 23 November; no verbatim record of his talk with Hitler survives, and where he was that night is not recorded. The Demyansk figures are Hayward's, not recorded as his. Jodl, who travelled with Hitler, speaks for his staff's war diary and gives his and Keitel's counsel as Hayward reports it; he sits in the intelligence chair because no intelligence officer is recorded reporting. Göring was not there: Hayward has him leaving for Paris after the 22nd and back at Rastenburg on the 27th, so he is not in the room. Fiebig's and Pickert's warnings went to Sixth Army and appear only in the debrief, Pickert's from his own later account. Hayward dates Weichs's teleprinter message the 22nd; Ziemke and Bauer place a separate Weichs message after Paulus's appeal of the 23rd; the briefing gives it no date. The officers speak English with a German accent, by convention; their ages are worked out from birth years. The papers on the table are reconstructions from the sources each names, translations marked; the one photograph (a Ju 52 at Demyansk, December 1941) is the Bundesarchiv's, and is not Stalingrad. Rivers are modern Natural Earth courses, centre lines through reservoirs. The snow that kept Manstein from flying is drawn round Vitebsk; its outline is a reconstruction. The line of 22 November is drawn through Orlovka, Kotluban station, Dmitrievka and Marinovka only; Rynok, Konnaya and Zybenko were not found. The south rim is rough shading. Cut for want of a free source: the transports at hand that night, and any airfield weather report.",
+  "sources": [
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter XXII 'Thrust and Counterthrust' (Ziemke and Bauer, CMH Pub 30-12), HyperWar transcription",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "publisher": "U.S. Army Center of Military History (HyperWar Foundation copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (Ziemke, CMH Pub 30-5), full text (OCR is poor in places)",
+      "url": "https://archive.org/stream/StalingradToBerlinTheGermanDefeatInTheEast/StalingradToBerlinTheGermanDefeatInTheEast_djvu.txt",
+      "publisher": "U.S. Army Center of Military History (archive.org copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "allworldwars_joel_hayward_stalingrad",
+      "title": "Joel Hayward, 'Stalingrad: An Examination of Hitler's Decision to Airlift' (Airpower Journal, Spring 1997), mirror copy",
+      "url": "https://allworldwars.com/Stalingrad-An-Examination-of-Hitlers-Decision-to-Airlift-by-Joel-Hayward.html",
+      "publisher": "Air University / Airpower Journal (text mirrored on allworldwars.com; the DTIC PDF returns 403)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "historynet_stopped_cold_at",
+      "title": "'Stopped Cold at Stalingrad' (Warfare History Network article)",
+      "url": "https://www.historynet.com/stopped-cold-stalingrad/",
+      "publisher": "HistoryNet / Warfare History Network (Sovereign Media)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_williamson_murray_strategy",
+      "title": "Williamson Murray, Strategy for Defeat: The Luftwaffe 1933-1945, ch. V 'Attrition on the Periphery: November 1942-August 1943'",
+      "url": "https://ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-5.html",
+      "publisher": "Air University Press (USAF), HyperWar copy at ibiblio.org",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "deutsche_jeschonnek_hans_deutsche",
+      "title": "Jeschonnek, Hans (Deutsche Biographie index entry)",
+      "url": "https://www.deutsche-biographie.de/sfz074_00775_1.html",
+      "publisher": "Deutsche Biographie (Bayerische Staatsbibliothek / Historische Kommission)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german_2",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5), Ziemke, chapters 3-4 (full text)",
+      "url": "https://archive.org/download/StalingradToBerlinTheGermanDefeatInTheEast-nsia/StalingradToBerlinTheGermanDefeatInTheEast_djvu.txt",
+      "publisher": "U.S. Army Center of Military History (full text on archive.org)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_stalingrad_examination_hitlers",
+      "title": "Stalingrad: An Examination of Hitler's Decision to Airlift, Joel S. A. Hayward, Airpower Journal, Spring 1997 (archive.org copy of the PDF)",
+      "url": "https://archive.org/download/JoelHaywardstalingradAnExaminationOfHitlersDecisionToAirlift/JoelHaywardStalingrad.pdf",
+      "publisher": "Air University / Airpower Journal (USAF)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "ospreypublishing_luftwaffes_stalingrad_a",
+      "title": "The Luftwaffe's Stalingrad Airlift - The Transport Fleet that Failed, William E. Hiestand",
+      "url": "https://www.ospreypublishing.com/uk/osprey-blog/2023/the-luftwaffe-s-stalingrad-airlift-the-transport-fleet-that-failed",
+      "publisher": "Osprey Publishing (blog)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East, ch. III Stalingrad, the Encirclement (Ziemke, CMH Pub 30-5)",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-3.html",
+      "publisher": "US Army Center of Military History, HyperWar mirror (ibiblio)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision_2",
+      "title": "Moscow to Stalingrad: Decision in the East, ch. XXIII (Ziemke and Bauer, CMH Pub 30-12)",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "publisher": "US Army Center of Military History, HyperWar mirror (ibiblio)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "airuniversity_aerial_logistics_at",
+      "title": "Aerial logistics at Stalingrad and Dien Bien Phu (Vaughan and Donoho), Air University Chronicles",
+      "url": "https://www.airuniversity.af.mil/Portals/10/ASPJ/journals/Chronicles/vaughan.pdf",
+      "publisher": "Air University Press",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "militaryhistorynow_stalingrad_airlift_in",
+      "title": "The Stalingrad Airlift: Inside Germany's Doomed Effort to Resupply the Sixth Army from the Air, Robert Forsyth",
+      "url": "https://militaryhistorynow.com/2022/11/22/the-stalingrad-airlift-inside-germanys-doomed-effort-to-resupply-the-sixth-army-from-the-air/",
+      "publisher": "Military History Now",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "historynet_stopped_cold_at_2",
+      "title": "Stopped Cold at Stalingrad, Bill Barry",
+      "url": "https://www.historynet.com/stopped-cold-stalingrad.htm",
+      "publisher": "HistoryNet (Sovereign Media)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_oberkommandos",
+      "title": "Kriegstagebuch des Oberkommandos der Wehrmacht (Wehrmachtführungsstab) 1942, Zweiter Halbband (ed. Schramm, compiled and annotated by Hillgruber): Greiner's notes and OKH Lageberichte, 19-30 Nov 1942",
+      "url": "https://znaci.org/zb/7_2_2.pdf",
+      "publisher": "Bechtermünz (study edition of Bernard & Graefe); free scan at znaci.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_okw",
+      "title": "Kriegstagebuch des OKW 1942, Erster Halbband (Studienausgabe), Hillgruber's introduction to the Eastern theatre 1942 (quotes the radio messages of 21-24 Nov 1942 from the AOK 6 / OKH files)",
+      "url": "https://znaci.org/zb/7_2_1.pdf",
+      "publisher": "Bechtermünz (study edition of Bernard & Graefe); free scan at znaci.org",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "militera_manstein_uteryannye_pobedy",
+      "title": "Manstein, Uteryannye pobedy (Verlorene Siege / Lost Victories), ch. 12 'Stalingradskaya tragediya' (Russian translation, Voenizdat)",
+      "url": "http://militera.lib.ru/memo/german/manstein/12.html",
+      "publisher": "Erich von Manstein, Verlorene Siege (Athenäum, 1955), Russian translation; hosted by militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_rokovye_resheniya_fatal",
+      "title": "Rokovye resheniya (The Fatal Decisions): Generaloberst Kurt Zeitzler, 'Stalingradskaya bitva' (Russian translation, Voenizdat 1958)",
+      "url": "http://militera.lib.ru/h/fatalerror/08.html",
+      "publisher": "Russian translation of The Fatal Decisions (Michael Joseph, 1956); hosted by militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_chuikov_srazhenie_veka",
+      "title": "Chuikov, Srazhenie veka, ch. 'Kanny XX stoletiya'",
+      "url": "http://militera.lib.ru/memo/russian/chuykov/11.html",
+      "publisher": "V. I. Chuikov, Srazhenie veka (memoir); hosted by militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_rokossovsky_soldatsky_dolg",
+      "title": "Rokossovsky, Soldatsky dolg, ch. 13",
+      "url": "http://militera.lib.ru/memo/russian/rokossovsky/13.html",
+      "publisher": "K. K. Rokossovsky, Soldatsky dolg (memoir); hosted by militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "dhm_lemo_biografie_alfred",
+      "title": "LeMO Biografie: Alfred Jodl",
+      "url": "https://www.dhm.de/lemo/biografie/alfred-jodl",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "lexikon_general_der_flakartillerie",
+      "title": "General der Flakartillerie Wolfgang Pickert - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/P/PickertW-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_kurt_zeitzler",
+      "title": "Generaloberst Kurt Zeitzler - Lexikon der Wehrmacht",
+      "url": "https://lexikon-der-wehrmacht.de/Personenregister/Z/ZeitzlerKurt-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_hans_jeschonnek",
+      "title": "Generaloberst Hans Jeschonnek - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/J/JeschonnekH-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_alfred_jodl",
+      "title": "Generaloberst Alfred Jodl - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/J/JodlA-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generalfeldmarschall_wilhelm_kei",
+      "title": "Generalfeldmarschall Wilhelm Keitel - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/K/KeitelW-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generalfeldmarschall_wolfram_fre",
+      "title": "Generalfeldmarschall Wolfram Freiherr von Richthofen - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/R/RichthofenWFv-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_general_der_flieger",
+      "title": "General der Flieger Martin Fiebig - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/F/FiebigM-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generalfeldmarschall_maximilian_",
+      "title": "Generalfeldmarschall Maximilian Freiherr von Weichs - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/W/WeichsMFv-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generalfeldmarschaelle_lexikon_d",
+      "title": "Generalfeldmarschaelle - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/Dienstgrade/GFM-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "deutsche_zeitzler_kurt_deutsche_2",
+      "title": "Zeitzler, Kurt - Deutsche Biographie (NDB 28, 2024)",
+      "url": "https://www.deutsche-biographie.de/gnd125000421.html",
+      "publisher": "Deutsche Biographie (Bayerische Akademie der Wissenschaften / Bayerische Staatsbibliothek)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "ibiblio_williamson_murray_strategy_ch4",
+      "title": "Williamson Murray, Strategy for Defeat: The Luftwaffe 1933-1945, ch. IV (HyperWar copy)",
+      "url": "https://ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-4.html",
+      "publisher": "Air University Press (USAF), HyperWar copy at ibiblio.org",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "ibiblio_stalingrad_berlin_german_ch4",
+      "title": "Stalingrad to Berlin: The German Defeat in the East, ch. IV (Ziemke, CMH Pub 30-5), HyperWar mirror",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-4.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "commons_bild_101i_003_3445_33",
+      "title": "Bundesarchiv Bild 101I-003-3445-33, Russland, Lufttransport mit Junkers Ju 52 (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-003-3445-33,_Russland,_Lufttransport_mit_Junkers_Ju_52.jpg",
+      "publisher": "Wikimedia Commons (German Federal Archive)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "ibiblio_kennedy_german_campaign_2",
+      "title": "Kennedy, The German Campaign in Poland (1939), Part One (DA Pam 20-255)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html",
+      "publisher": "U.S. Department of the Army, via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "commons_ba_183_s33882",
+      "title": "File:Bundesarchiv Bild 183-S33882, Adolf Hitler.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S33882,_Adolf_Hitler.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_101i_185_0118_14",
+      "title": "File:Bundesarchiv Bild 101I-185-0118-14, Oberst Kurt Zeitzler.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-185-0118-14,_Oberst_Kurt_Zeitzler.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_hans_jeschonnek",
+      "title": "Hans Jeschonnek.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Hans_Jeschonnek.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_ba_146_1971_033_01",
+      "title": "File:Bundesarchiv Bild 146-1971-033-01, Alfred Jodl.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-033-01,_Alfred_Jodl.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "dhm_stalingrad_194243_lemo",
+      "title": "Stalingrad 1942/43 (LeMO, Lebendiges Museum Online)",
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stalingrad",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "bundesarchiv_ende_der_schlacht",
+      "title": "Ende der Schlacht von Stalingrad, 2. Februar 1943 (Dokumente zur Zeitgeschichte)",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/ende-der-schlacht-von-stalingrad/",
+      "publisher": "Bundesarchiv",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "militera_w_adam_katastrofa",
+      "title": "W. Adam, Katastrofa na Volge (Russian translation of Der schwere Entschluss, 1965), chapter 'Between hope and doom'",
+      "url": "http://militera.lib.ru/memo/german/adam/04.html",
+      "publisher": "Rusich, Smolensk, 2001 (Russian translation of W. Adam, Der schwere Entschluss, Verlag der Nation, Berlin, 1965)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_ziemke_bauer_moscow",
+      "title": "Ziemke and Bauer, Moscow to Stalingrad: Decision in the East, ch. XXIII 'Stalingrad, Finale' (CMH Pub 30-12)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "militera_samsonov_stalingradskaya_bitva",
+      "title": "Samsonov, Stalingradskaya bitva, chapter 9 \"Final stalingradskoy epopei\"",
+      "url": "https://militera.lib.ru/h/samsonov1/09.html",
+      "publisher": "Nauka, Moscow, 1989 (4th ed.)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_earl_f_ziemke",
+      "title": "Earl F. Ziemke, Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5-1), full-text OCR",
+      "url": "https://archive.org/download/StalingradToBerlinTheGermanDefeatInTheEast/StalingradToBerlinTheGermanDefeatInTheEast_djvu.txt",
+      "publisher": "U.S. Army Center of Military History (archive.org copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german_w",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5)",
+      "url": "https://archive.org/download/cmh-pub-30-5-1-stalingrad-to-berlin-the-german-defeat-in-the-east-by-earl-ziemke/CMH%20Pub%2030-5-1%20Stalingrad%20To%20Berlin-%20The%20German%20Defeat%20In%20The%20East%20by%20Earl%20Ziemke_djvu.txt",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "extra_thegermanwarmachine",
+      "title": "The Stalingrad Airlift (The German War Machine)",
+      "url": "https://thegermanwarmachine.com/despatches/wehrmacht-in-action/the-stalingrad-airlift.html",
+      "publisher": "thegermanwarmachine.com",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "militera_manstein_utereyannye_pobedy",
+      "title": "Manstein, Utereyannye pobedy (Russian translation of Verlorene Siege, 1955), chapter 12 'Stalingradskaya tragediya'",
+      "url": "https://militera.lib.ru/memo/german/manstein/12.html",
+      "publisher": "AST / Terra Fantastica, Moscow, 1999 (Russian translation of Verlorene Siege, 1955), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_oberkommandos_s",
+      "title": "Kriegstagebuch des Oberkommandos der Wehrmacht (Wehrmachtführungsstab) 1940-1945, vol. 1943 (ed. P. E. Schramm), January-June entries incl. Greiner's notes and Warlimont's commentary",
+      "url": "https://znaci.org/zb/7_3_1.pdf",
+      "publisher": "Bernard & Graefe/Bonn edition, scanned on znaci.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_adam_w_chapter",
+      "title": "Adam, W., Катастрофа на Волге, chapter \"Трагический финал\"",
+      "url": "http://militera.lib.ru/memo/german/adam/05.html",
+      "publisher": "Rusich, Smolensk, 2001 (Russian translation of W. Adam, Der schwere Entschluss, Verlag der Nation, Berlin, 1965)",
+      "kind": "PRIMARY"
+    }
+  ]
+}

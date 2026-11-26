@@ -1,0 +1,3061 @@
+{
+  "briefingId": "winter_storm_1942__german",
+  "battleId": "winter_storm_1942",
+  "factionName": "German Sixth Army (Paulus, in the Stalingrad pocket)",
+  "commanderTitle": "Commander-in-Chief, Sixth Army",
+  "commander": {
+    "rank": "Generaloberst",
+    "name": "Friedrich Paulus",
+    "sourceIds": [
+      "losthistory_oob_1_december",
+      "commons_ba_183_b24575"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/portraits/paulus.jpg",
+        "width": 541,
+        "height": 800,
+        "credit": "Heinz Mittelstaedt. Bundesarchiv, Bild 183-B24575",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
+      },
+      "dated": "June 1942",
+      "crop": {
+        "x": 0.18,
+        "y": 0,
+        "w": 0.71,
+        "h": 0.6
+      },
+      "identification": "Photographed in Kharkov in June 1942 as General der Panzertruppen, before his promotion to Generaloberst on 30 November 1942.",
+      "sourceIds": [
+        "commons_ba_183_b24575"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "Sixth Army command post near Gumrak, inside the Stalingrad pocket",
+    "localTime": "Evening, after Army Group Don's order of 18:00",
+    "dateLabel": "19 December 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "DON_VOLGA",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Generalmajor",
+      "name": "Arthur Schmidt",
+      "post": "Chief of Staff, Sixth Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 47
+      },
+      "sourceIds": [
+        "lexikon_generalleutnant_arthur_schmidt",
+        "losthistory_oob_22_november"
+      ]
+    },
+    {
+      "role": "INTEL",
+      "rank": "Oberst",
+      "name": "Wilhelm Adam",
+      "post": "First Adjutant, Sixth Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 49
+      },
+      "sourceIds": [
+        "lexikon_adam_wilhelm_lexikon"
+      ]
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Generalmajor",
+      "name": "Wolfgang Pickert",
+      "post": "Commander, 9th Flak Division",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 45
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "lexikon_general_der_flakartillerie"
+      ]
+    }
+  ],
+  "rootNodeId": "ops_order",
+  "nodes": {
+    "ops_order": {
+      "nodeId": "ops_order",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "Winter Storm first, Thunderclap on the code word",
+      "summaryText": "Army Group Don's order of 18:00: break out as far as the Myshkova under Winter Storm, then, on the signal Thunderclap, fall back out of Stalingrad. Get ready, but do not start until ordered. Hoth is on the Myshkova.",
+      "transcript": "Sir, Army Group Don issued its order to us and to Fourth Panzer Army at 18:00 this evening. The first phase is to be carried out under the Winter Storm plan announced on the first of December. It begins with a breakout as far as the Myshkova. If need be we push on beyond the Donskaya Tsaritsa, to join Fourth Panzer Army and let the supply columns through. Army Group holds lorry columns ready behind Fourth Panzer Army with three thousand tons of fuel, ammunition and food, and tractors to make part of our artillery mobile. The second phase is Thunderclap. On that signal we carry the breakout through to Fourth Panzer Army, falling back line by line out of the Stalingrad area. Army Group's order for Thunderclap says without ambiguity that the fortified area is to be given up. We are to get ready, but not to start until ordered. Hoth's Fifty-Seventh Panzer Corps has crossed the Aksay and reached the Myshkova. Army Group puts its forward detachment forty-eight kilometres from the southern face of our ring. The Führer's order stands: Stalingrad is not to be given up.",
+      "mapState": {
+        "center": {
+          "lat": 48.4,
+          "lon": 43.95
+        },
+        "zoom": 2.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.165,
+          "lon": 43.72,
+          "label": "Myshkova"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_order_0",
+          "triggerTerm": "Army Group Don issued its order",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_eismann"
+        },
+        {
+          "anchorId": "a_ops_order_1",
+          "triggerTerm": "three thousand tons of fuel",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_air"
+        },
+        {
+          "anchorId": "a_ops_order_2",
+          "triggerTerm": "reached the Myshkova",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_conference"
+        }
+      ],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german",
+        "ibiblio_moscow_stalingrad_decision",
+        "lexikon_generaloberst_hermann_hoth",
+        "militera_manstein_utereyannye_pobedy",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Army Group Don's order",
+            "earlier": "18:00 this evening",
+            "refs": [
+              {
+                "featureId": "site_novocherkassk"
+              },
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "Phase 1: as far as the Myshkova",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              },
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              4
+            ]
+          },
+          "focus": [
+            "zone_lvii"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "Thunderclap: through to Fourth Panzer Army",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              },
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              7
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 27,
+            "note": "the fortified area",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_order_19dec",
+            "highlight": [
+              8
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_relief",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "side": "FRIENDLY",
+            "note": "LVII Panzer Corps: across the Aksay to the Myshkova",
+            "refs": [
+              {
+                "lat": 47.633227,
+                "lon": 43.14109,
+                "label": "Kotelnikovo"
+              },
+              {
+                "lat": 47.978146,
+                "lon": 43.460499,
+                "label": "Zalivsky"
+              },
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_relief",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the ring (Doerr's line)",
+            "refs": [
+              {
+                "featureId": "front_sw"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "48 km (Manstein)",
+              "refs": [
+                {
+                  "featureId": "zone_lvii"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "focus": [
+            "zone_pocket",
+            "site_gumrak"
+          ]
+        }
+      ]
+    },
+    "ops_eismann": {
+      "nodeId": "ops_eismann",
+      "parentId": "ops_order",
+      "advisorRole": "OPS",
+      "title": "Eismann's message, and my answer: until Easter",
+      "summaryText": "Manstein's account of the Eismann visit: Army Group wants the army to go over to active operations and sees no way to improve the air supply. Schmidt answered that a breakout means catastrophe, and that the army can hold until Easter if better supplied.",
+      "transcript": "Sir, Field Marshal von Manstein sent his intelligence officer, Major Eismann, to us yesterday to set out Army Group's view of a breakout. His message was that our junction with Fourth Panzer Army now requires this army to go over to active operations. The breakout may have to go deeper than the Winter Storm plan provides, all the way to Fourth Panzer Army. And Army Group sees no way to improve our air supply enough for us to stay at Stalingrad for long. I told him a breakout is out of the question now: it would lead to catastrophe. My words were: Sixth Army can hold its positions until Easter; you need only supply it better. Our operations chief and chief of rear services told him, though they stressed the difficulties, that the army should break out as soon as possible. In the end you declared a breakout impossible, citing the Führer's order forbidding us to give up Stalingrad. We doubt so risky an operation in a hard winter: the men are exhausted, and with the horses killed for meat we have lost mobility.",
+      "mapState": {
+        "center": {
+          "lat": 48.1,
+          "lon": 42.25
+        },
+        "zoom": 1.4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 47.4107,
+          "lon": 40.102,
+          "label": "Novocherkassk: Army Group Don"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_eismann_0",
+          "triggerTerm": "improve our air supply",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_air"
+        },
+        {
+          "anchorId": "a_ops_eismann_1",
+          "triggerTerm": "go over to active operations",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        },
+        {
+          "anchorId": "a_ops_eismann_2",
+          "triggerTerm": "Major Eismann",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_eismann"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "lexikon_generalfeldmarschaelle_lexikon_d",
+        "militera_adam_katastrofa_na",
+        "militera_manstein_utereyannye_pobedy"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_brief",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Major Eismann",
+            "earlier": "yesterday",
+            "refs": [
+              {
+                "featureId": "site_novocherkassk"
+              },
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_brief",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the junction",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              },
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_brief",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "all the way to Fourth Panzer Army",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              },
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_brief",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_answers",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_answers",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 27,
+            "note": "until Easter",
+            "refs": [
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_answers",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_answers",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_eismann_answers",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "intel_conference": {
+      "nodeId": "intel_conference",
+      "parentId": "ops_order",
+      "advisorRole": "INTEL",
+      "title": "The conference of the sixteenth",
+      "summaryText": "Adam's account of the staff conference of 16 December: Hoth's vanguards about fifty kilometres off, the Red Army attacking on the Don, forty to fifty tanks with fuel for thirty kilometres, lorries and air drops ready.",
+      "transcript": "Sir, at dawn on the sixteenth the thermometer showed more than thirty degrees of frost. At the conference that day General Schmidt reported Hoth's vanguards fighting at Verkhne-Kumsky, Vodyansky and Kruglyakov, about fifty kilometres from our southern sector. He reported that the Red Army had begun action that morning against the right flank of Army Group Don and the left flank of Army Group B, probably to break through toward Rostov. The operations chief reported our forty to fifty tanks still fit for battle concentrated near the intended breakout point, with fuel for not less than thirty kilometres. You said that today the fuel would carry only thirty kilometres of attack, and that in four or five days we might be capable of no attack at all. Lieutenant Colonel von Kunowski reported Captain Tepke at Karpovka with lorries to carry seven hundred tons, and the Eighth Air Corps under orders to drop fuel and ammunition into the gap. General Schmidt added that all surplus equipment must be made ready for destruction. And a clerk from the Fifty-First Corps says General von Seydlitz has burnt literally everything.",
+      "mapState": {
+        "center": {
+          "lat": 48.45,
+          "lon": 43.95
+        },
+        "zoom": 3.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.09,
+          "lon": 43.4386,
+          "label": "Verkhne-Kumsky"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_conference_0",
+          "triggerTerm": "fuel for not less than thirty kilometres",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_eismann"
+        },
+        {
+          "anchorId": "a_intel_conference_1",
+          "triggerTerm": "lorries to carry seven hundred tons",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_air"
+        },
+        {
+          "anchorId": "a_intel_conference_2",
+          "triggerTerm": "the right flank of Army Group Don",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "militera_adam_katastrofa_na",
+        "militera_manstein_utereyannye_pobedy"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 10,
+            "note": "Verkhne-Kumsky",
+            "earlier": "the sixteenth",
+            "refs": [
+              {
+                "featureId": "zone_vanguards"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "toward Rostov? (Schmidt)",
+            "earlier": "the sixteenth",
+            "refs": [
+              {
+                "lat": 47.22226,
+                "lon": 39.719874,
+                "label": "Rostov"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              3
+            ]
+          },
+          "focus": [
+            "zone_armour"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              5,
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Tepke's lorries, 700 t",
+            "refs": [
+              {
+                "featureId": "unit_tepke"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_conference",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "intel_eismann": {
+      "nodeId": "intel_eismann",
+      "parentId": "ops_eismann",
+      "advisorRole": "INTEL",
+      "title": "What Eismann brought, as you told it to me",
+      "summaryText": "Adam's account of 18 December: Eismann said Hoth could not advance and the air supply could not be raised. Adam put the tanks' range at thirty kilometres against Hoth's fifty; Paulus called a breakout order irresponsible.",
+      "transcript": "Sir, Major Eismann landed at Pitomnik on the morning of the eighteenth, and within the hour you received him, then General Schmidt. As you told me afterwards, Hoth's army had run into a strong enemy, superior in numbers, and could not advance. Manstein held any increase in the air supply out of the question, so this army must be ready to strike. I said that on our fuel the few tanks we have will barely cover thirty kilometres in battle, with Hoth's forward detachments over fifty kilometres off. You answered that most of our divisions stand more than forty kilometres from the breakout point. You recalled the Ninety-Fourth Infantry Division, which Seydlitz pulled back from the northern front on the twenty-third of November. As things stand, you said, ordering a breakout would be irresponsible. You must be sure the ring will be broken from outside, or that Hoth is near enough for contact within a day. On your order Kunowski gave the Major a written report on the catastrophic shortage of food and medicines. That evening General Schmidt's report confirmed it: the Seventeenth and Sixth Panzer Divisions had practically stuck.",
+      "mapState": {
+        "center": {
+          "lat": 48.45,
+          "lon": 43.95
+        },
+        "zoom": 3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Gumrak"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_eismann_0",
+          "triggerTerm": "ordering a breakout would be irresponsible",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        },
+        {
+          "anchorId": "a_intel_eismann_1",
+          "triggerTerm": "the air supply",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_air"
+        },
+        {
+          "anchorId": "a_intel_eismann_2",
+          "triggerTerm": "written report on the catastrophic shortage",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_front"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_stalingrad_berlin_german",
+        "militera_adam_katastrofa_na",
+        "militera_manstein_utereyannye_pobedy"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_eismann",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Eismann",
+            "earlier": "the eighteenth",
+            "refs": [
+              {
+                "featureId": "site_novocherkassk"
+              },
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_eismann",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_eismann",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_eismann",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_answer",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the breakout point",
+            "refs": [
+              {
+                "featureId": "zone_armour"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_paulus_seydlitz"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_answer",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_answer",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "contact within a day?",
+            "refs": [
+              {
+                "featureId": "zone_lvii"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_answer",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_answer",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "intel_front": {
+      "nodeId": "intel_front",
+      "parentId": "intel_conference",
+      "advisorRole": "INTEL",
+      "title": "The roads behind the front today",
+      "summaryText": "Adam's drive of 19 December toward the 44th and 76th Infantry Divisions: hungry, frostbitten wounded, lorries of frozen men out of fuel, and an infantry too thin to hold a continuous front.",
+      "transcript": "Sir, I set out at seven o'clock for the Forty-Fourth and Seventy-Sixth Infantry Divisions, by way of Gonchary toward Rossoshka. At a field hospital the wounded told me they had eaten nothing for three days, and most have frostbitten hands and feet. The doctor there has worked day and night for three weeks with three other doctors and twenty orderlies, and has lost all his vehicles. The badly wounded go to Pitomnik airfield on the divisions' lorries. Along the columns' route stood lorries full of badly wounded men who no longer moved: they had frozen, and the fuel had run out. The adjutant of the Seventy-Sixth reports losses from sickness and sheer exhaustion as catastrophic for several days now. The infantry is so short of men that no continuous front can be formed. When word came that Hoth had begun his attack the men took heart; eight days on, they are bitterly disappointed. Since the fifteenth the bread ration has been one hundred grams. Coming back past this command post, I got five of the wounded into the hospital at Gumrak.",
+      "mapState": {
+        "center": {
+          "lat": 48.72,
+          "lon": 44.15
+        },
+        "zoom": 5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.7778,
+          "lon": 44.3775,
+          "label": "Gumrak"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_front_0",
+          "triggerTerm": "the bread ration",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_air"
+        },
+        {
+          "anchorId": "a_intel_front_1",
+          "triggerTerm": "Hoth had begun his attack",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        }
+      ],
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_road",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "toward Rossoshka",
+            "earlier": "seven o'clock",
+            "refs": [
+              {
+                "lat": 48.827833,
+                "lon": 44.142189,
+                "label": "Rossoshka"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_road",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_road",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_road",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_road",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_divisions",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_divisions",
+            "highlight": [
+              1
+            ]
+          },
+          "focus": [
+            "zone_pocket"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_divisions",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_divisions",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam_divisions",
+            "highlight": [
+              4
+            ]
+          },
+          "focus": [
+            "site_gumrak"
+          ]
+        }
+      ]
+    },
+    "log_air": {
+      "nodeId": "log_air",
+      "parentId": "ops_order",
+      "advisorRole": "LOGISTICS",
+      "title": "Seventy tons a day, and the warning of November",
+      "summaryText": "The army's own reports: seventy tons a day flown in, rations running out today, 246,000 mouths. The bases lie 180 and 220 kilometres off. Pickert's advice of 22 November was to break out, and that an army cannot be supplied from the air.",
+      "transcript": "General, early this month the army reported only seventy tons a day flown in on average. It reported ammunition declining dangerously, and rations, except for odds and ends, running out by the nineteenth: today. Yesterday's ration strength was two hundred and forty-six thousand, six thousand of them wounded. The bases are far: Morozovsk a hundred and eighty kilometres, Tatsinskaya two hundred and twenty, though only fifty of them over enemy ground. When the skies over Tatsinskaya and Morozovsk are clear, the pocket is sometimes buried in fog. At Nizhne-Chirskaya on the twenty-second of November I told General Schmidt I would gather all the forces I could and break out to the south-west. He answered that the Führer had ordered us to stand fast, that fuel was short, and that fifteen thousand sick and wounded would be left to their fate. I called that nonsense, and offered heavy batteries for covering fire and a hundred and sixty twenty-millimetre guns my men could carry across the steppe. He said we would form hedgehog defences and expect supplies from the air, and I told him it cannot be done, especially in this weather.",
+      "mapState": {
+        "center": {
+          "lat": 48.1,
+          "lon": 42.3
+        },
+        "zoom": 1.4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.3524,
+          "lon": 41.8288,
+          "label": "Morozovsk"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_air_0",
+          "triggerTerm": "fifteen thousand sick and wounded",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_front"
+        },
+        {
+          "anchorId": "a_log_air_1",
+          "triggerTerm": "stand fast",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_order"
+        },
+        {
+          "anchorId": "a_log_air_2",
+          "triggerTerm": "break out to the south-west",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_eismann"
+        }
+      ],
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad",
+        "archive_stalingrad_berlin_german",
+        "ibiblio_stalingrad_berlin_german",
+        "ibiblio_ziemke_stalingrad_berlin",
+        "militera_manstein_utereyannye_pobedy"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "tbl_air",
+            "highlight": [
+              0
+            ]
+          },
+          "focus": [
+            "zone_pocket"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_air",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_air",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tbl_air",
+            "highlight": [
+              4,
+              5,
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "180 and 220 km (Manstein)",
+            "refs": [
+              {
+                "featureId": "site_morozovsk"
+              },
+              {
+                "featureId": "site_tatsinskaya"
+              }
+            ]
+          }
+        },
+        {
+          "weather": {
+            "weatherId": "wx_fog_pocket"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "site_tatsinskaya"
+              },
+              {
+                "featureId": "site_morozovsk"
+              },
+              {
+                "featureId": "zone_pocket"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_nizhne_chirskaya",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Pickert and Schmidt",
+            "earlier": "22 November",
+            "refs": [
+              {
+                "featureId": "site_nizhne_chirskaya"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_nizhne_chirskaya",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_nizhne_chirskaya",
+            "highlight": [
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_nizhne_chirskaya",
+            "highlight": [
+              6,
+              7
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_gumrak",
+      "kind": "SITE",
+      "label": "Gumrak",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.7778,
+        "lon": 44.3775
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german",
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "featureId": "zone_pocket",
+      "kind": "ZONE",
+      "label": "Stalingrad pocket",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.81,
+        "lon": 44.19
+      },
+      "radiusKm": 27,
+      "overlays": [],
+      "sourceIds": [
+        "militera_doerr_pokhod_na",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "front_sw",
+      "kind": "FRONT",
+      "label": "South-west face",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 48.6924,
+          "lon": 43.8321
+        },
+        {
+          "lat": 48.6865,
+          "lon": 43.9141
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "militera_doerr_pokhod_na",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "unit_tepke",
+      "kind": "UNIT",
+      "label": "Tepke, Karpovka (16 Dec)",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.7024,
+        "lon": 43.9774
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "featureId": "zone_armour",
+      "kind": "ZONE",
+      "label": "Breakout armour",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.66,
+        "lon": 43.92
+      },
+      "radiusKm": 12,
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german",
+        "ibiblio_stalingrad_berlin_german",
+        "militera_adam_katastrofa_na",
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "featureId": "zone_lvii",
+      "kind": "ZONE",
+      "label": "57th Panzer Corps",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.165,
+        "lon": 43.72
+      },
+      "radiusKm": 14,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "militera_manstein_utereyannye_pobedy",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "zone_vanguards",
+      "kind": "ZONE",
+      "label": "Vanguards, 16 December",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.09,
+        "lon": 43.4386
+      },
+      "radiusKm": 10,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "featureId": "site_kalach",
+      "kind": "SITE",
+      "label": "Kalach",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.6819,
+        "lon": 43.538
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "featureId": "site_novocherkassk",
+      "kind": "SITE",
+      "label": "Army Group Don",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 47.4107,
+        "lon": 40.102
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_adam_katastrofa_na",
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "featureId": "site_morozovsk",
+      "kind": "SITE",
+      "label": "Morozovsk airfield",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.3524,
+        "lon": 41.8288
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "featureId": "site_tatsinskaya",
+      "kind": "SITE",
+      "label": "Tatsinskaya airfield",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.1939,
+        "lon": 41.2809
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german",
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "featureId": "site_nizhne_chirskaya",
+      "kind": "SITE",
+      "label": "Nizhne-Chirskaya",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.3629,
+        "lon": 43.0827
+      },
+      "overlays": [],
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_paulus_seydlitz",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Paulus and Seydlitz-Kurzbach, November 1942",
+      "caption": "Paulus (right) with Walther von Seydlitz-Kurzbach at an observation post in the northern sector of Stalingrad, as the Bundesarchiv record captions it, dated November 1942.",
+      "dated": "November 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/winter_storm_1942/paulus-seydlitz-1942-11.jpg",
+        "width": 500,
+        "height": 357,
+        "credit": "Bundesarchiv, Bild 146-1971-070-73 / Jesse / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 DE",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-070-73,_Russland,_Paulus_und_v._Seydlitz-Kurzbach.jpg"
+      },
+      "sourceIds": [
+        "commons_bild_146_1971_070_73"
+      ]
+    },
+    {
+      "exhibitId": "doc_order_19dec",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Army Group Don's order of 19 December, as Manstein describes it",
+      "caption": "Not the order itself, whose text is not free online: its points as Manstein's memoir describes them (read in Russian translation and translated here), with two lines from Ziemke's U.S. Army history, marked.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Army Group Don, 18:00, 19 December",
+        "lines": [
+          "To Sixth Army and Fourth Panzer Army, 18:00",
+          "Phase 1: under the Winter Storm plan announced on 1 December",
+          "A breakout as far as the Myshkova (Ziemke)",
+          "If need be beyond the Donskaya Tsaritsa, to join Fourth Panzer Army and let the supply columns through",
+          "Ready behind Fourth Panzer Army: lorry columns with 3,000 t of supplies; tractors for part of the artillery",
+          "Phase 2, on the signal Thunderclap:",
+          "carry the breakout through to Fourth Panzer Army, falling back line by line out of the Stalingrad area",
+          "Thunderclap: the fortified area is to be given up",
+          "Get ready, but do not start until ordered (Ziemke)"
+        ]
+      },
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy",
+        "archive_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_relief",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The relief attack, as Army Group gives it",
+      "caption": "From Manstein's memoir (translated here) and Ziemke's U.S. Army history, each line marked with its source.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Fourth Panzer Army's relief attack",
+        "lines": [
+          "Plan of 1 December: LVII Panzer Corps, 6th and 23rd Panzer Divisions, north-east from about Kotelnikovo (Ziemke)",
+          "19 December: across the Aksay and on the Myshkova (Manstein)",
+          "Forward detachment 48 km from the southern sector of the ring (Manstein)"
+        ]
+      },
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy",
+        "archive_stalingrad_berlin_german"
+      ]
+    },
+    {
+      "exhibitId": "doc_eismann_brief",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Major Eismann's brief, 18 December, in Manstein's account",
+      "caption": "From Manstein's memoir alone (read in Russian translation and translated here). Adam's account of the same visit is kept on separate papers.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Eismann's brief (Manstein)",
+        "lines": [
+          "18 December: Army Group's intelligence officer, Major Eismann, sent to Sixth Army headquarters",
+          "The junction with Fourth Panzer Army now requires Sixth Army to go over to active operations",
+          "The breakout may have to go deeper than the Winter Storm plan provides, to Fourth Panzer Army",
+          "No way to improve the air supply enough for the army to stay at Stalingrad for long"
+        ]
+      },
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "exhibitId": "doc_eismann_answers",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The answers Eismann took back, in Manstein's account",
+      "caption": "From Manstein's memoir (read in Russian translation and translated here), where the 'Easter' remark comes from; Schmidt's own words are not independently recorded.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Sixth Army's answers (Manstein)",
+        "lines": [
+          "Schmidt: a breakout is now out of the question; it would lead to catastrophe",
+          "Schmidt: \"Sixth Army can hold its positions until Easter. You need only supply it better.\"",
+          "Operations chief and chief of rear services: break out as soon as possible, though they stress the difficulties",
+          "Paulus: a breakout impossible; the Führer's order forbids giving up Stalingrad",
+          "Doubts: troops exhausted, horses killed for meat, a hard winter"
+        ]
+      },
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "exhibitId": "tbl_conference",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The staff conference of 16 December, as Adam recalls it",
+      "caption": "From Adam's memoir of 1965 (read in Russian translation and translated here); its dialogue is his reconstruction. The last row is what a clerk told him that day.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Who",
+          "16 December"
+        ],
+        "rows": [
+          [
+            "Adam",
+            "Dawn: more than 30 degrees of frost"
+          ],
+          [
+            "Schmidt",
+            "Hoth's vanguards at Verkhne-Kumsky, Vodyansky, Kruglyakov: about 50 km off"
+          ],
+          [
+            "Schmidt",
+            "Red Army attacking this morning: right flank of Army Group Don, left of Army Group B; probably toward Rostov"
+          ],
+          [
+            "Ops chief",
+            "40-50 tanks fit for battle near the breakout point; fuel for not less than 30 km"
+          ],
+          [
+            "Paulus",
+            "Fuel for only 30 km of attack; in 4-5 days perhaps for none"
+          ],
+          [
+            "Kunowski",
+            "Captain Tepke at Karpovka: lorries for 700 t"
+          ],
+          [
+            "Kunowski",
+            "Eighth Air Corps to drop fuel and ammunition into the gap"
+          ],
+          [
+            "Schmidt",
+            "All surplus equipment to be ready for destruction"
+          ],
+          [
+            "LI Corps clerk",
+            "Seydlitz has burnt literally everything"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "exhibitId": "doc_adam_eismann",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What Eismann brought, as Paulus told Adam",
+      "caption": "From Adam's memoir (read in Russian translation and translated here): his account of 18 December, kept apart from Manstein's.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "18 December (Adam)",
+        "lines": [
+          "Morning: Eismann lands at Pitomnik; received by Paulus, then Schmidt",
+          "Hoth has met a strong enemy, superior in numbers, and cannot advance",
+          "Manstein: any increase in the air supply out of the question; the army must be ready to strike",
+          "Adam: on our fuel the tanks barely cover 30 km in battle; Hoth's forward detachments over 50 km off"
+        ]
+      },
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "exhibitId": "doc_adam_answer",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Paulus's answer, and the evening report, as Adam recalls them",
+      "caption": "From Adam's memoir (read in Russian translation and translated here); the words given to Paulus are Adam's reconstruction.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "18 December, continued (Adam)",
+        "lines": [
+          "Paulus: most divisions more than 40 km from the breakout point",
+          "Paulus: the 94th Infantry Division, pulled back on 23 November",
+          "Paulus: as things stand, ordering a breakout would be irresponsible",
+          "Paulus: must be sure of contact with Hoth within a day",
+          "Kunowski gives Eismann a written report: food and medicines",
+          "Evening, Schmidt: 17th and 6th Panzer Divisions have practically stuck"
+        ]
+      },
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "exhibitId": "doc_adam_road",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Adam's drive of 19 December: the road",
+      "caption": "From Adam's memoir (read in Russian translation and translated here).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "19 December, the road (Adam)",
+        "lines": [
+          "07:00: out to the 44th and 76th Infantry Divisions, by Gonchary toward Rossoshka",
+          "Field hospital: nothing eaten for three days; most frostbitten in hands and feet",
+          "The doctor: three weeks day and night, with three doctors and 20 orderlies; all vehicles lost",
+          "Badly wounded to Pitomnik airfield on the divisions' lorries",
+          "On the columns' route: lorries of badly wounded men, frozen; the fuel run out"
+        ]
+      },
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "exhibitId": "doc_adam_divisions",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Adam's drive of 19 December: the divisions",
+      "caption": "From Adam's memoir (read in Russian translation and translated here).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "19 December, the divisions (Adam)",
+        "lines": [
+          "76th Division's adjutant: losses from sickness and exhaustion catastrophic for days",
+          "Too few infantry for a continuous front",
+          "At word of Hoth's attack the men took heart; eight days on, bitterly disappointed",
+          "Bread ration: 100 g since 15 December",
+          "Back past the command post: five wounded into the hospital at Gumrak"
+        ]
+      },
+      "sourceIds": [
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    {
+      "exhibitId": "tbl_air",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The air supply as reported",
+      "caption": "One source to a row, never combined: the army's own reports as Ziemke's U.S. Army history gives them, and Manstein's memoir for the distances (translated here). No daily tally of the airlift to 19 December is free online.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Figure",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Flown in, early December",
+            "70 t a day on average",
+            "Army report (Ziemke)"
+          ],
+          [
+            "Ammunition",
+            "declining dangerously",
+            "Army report (Ziemke)"
+          ],
+          [
+            "Rations",
+            "out by 19 December, but for odds and ends",
+            "Army report (Ziemke)"
+          ],
+          [
+            "Ration strength, 18 December",
+            "246,000, 6,000 of them wounded",
+            "Army report (Ziemke)"
+          ],
+          [
+            "Morozovsk to the pocket",
+            "180 km",
+            "Manstein"
+          ],
+          [
+            "Tatsinskaya to the pocket",
+            "220 km",
+            "Manstein"
+          ],
+          [
+            "Over enemy-held ground",
+            "50 km of it",
+            "Manstein"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_stalingrad_berlin_german",
+        "ibiblio_ziemke_stalingrad_berlin",
+        "militera_manstein_utereyannye_pobedy"
+      ]
+    },
+    {
+      "exhibitId": "doc_nizhne_chirskaya",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Nizhne-Chirskaya, 22 November, in Pickert's account",
+      "caption": "From Joel Hayward's article in Airpower Journal, which quotes Pickert's own later account, the only one that survives; the words are Hayward's English.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "22 November (Pickert, via Hayward)",
+        "lines": [
+          "Schmidt asks what should be done",
+          "Pickert: gather all the forces he can and break out to the south-west",
+          "Schmidt: Hitler has ordered the army to stand fast; too little fuel for a breakout",
+          "Schmidt: 15,000 sick and wounded would be left to their fate",
+          "Pickert: \"nonsense\"; heavy batteries for covering fire",
+          "Pickert: 160 20 mm flak guns, carried by his men across the steppe",
+          "Schmidt: hedgehog defences, and supplies from the air",
+          "Pickert: \"It simply cannot be done, especially in this weather.\""
+        ]
+      },
+      "sourceIds": [
+        "allworldwars_joel_hayward_stalingrad"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_fog_pocket",
+      "title": "Clear at the air bases, fog over the pocket",
+      "basis": "SEASONAL",
+      "frames": [
+        {
+          "label": "Some days of the early winter (Ziemke)",
+          "systems": [
+            {
+              "systemId": "pocket_fog",
+              "kind": "FOG",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": 48.81,
+                "lon": 44.19
+              },
+              "radiusKm": 27,
+              "label": "Pocket sometimes buried in fog"
+            },
+            {
+              "systemId": "morozovsk_clear",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 48.3524,
+                "lon": 41.8288
+              },
+              "radiusKm": 40,
+              "label": "Clear"
+            },
+            {
+              "systemId": "tatsinskaya_clear",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": 48.1939,
+                "lon": 41.2809
+              },
+              "radiusKm": 40,
+              "label": "Clear"
+            }
+          ]
+        }
+      ],
+      "sourceIds": [
+        "archive_stalingrad_berlin_german"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "By Adam's account, sir, Army Group's only answer to your query is to wait, and to begin Thunderclap only on a direct order. By Manstein's, his order of 18:00 makes Winter Storm the first phase. The Führer's order to hold Stalingrad stands. What does Sixth Army do?",
+    "choices": [
+      {
+        "choiceId": "thunderclap",
+        "label": "Break out with the whole army now, on your own responsibility, and give up the Volga front",
+        "rationale": "Army Group's own order for Thunderclap gives up the fortified area. On 25 November Seydlitz wrote that the army must break through to the south-west or face destruction within days, and you and Schmidt told Manstein you shared his view that it should break out at once. By the army's own report the rations run out today, and Manstein, as you told Adam, holds any increase in the air supply out of the question.",
+        "isHistorical": false,
+        "outcome": "No one can say how it would have gone. Manstein wrote afterwards that if there was ever a chance to save Sixth Army after late November, it was on 19 December. Doerr, in his study of 1955, judged that the relief corps could give no direct help on 21 December but was tying down large forces on the Myshkova, and that a breakout between 20 and 23 December would have let it resume its advance. He also wrote that troops weakened by hunger and cold could not march more than 15 km a day, and that 11 of the army's 22 divisions had more than 40 km to go to the assembly area. No source consulted settles whether the army would have got out, or at what cost; it is unknowable.",
+        "sourceIds": [
+          "allworldwars_joel_hayward_stalingrad",
+          "deutsche_seydlitz_kurzbach_walther",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_adam_katastrofa_na",
+          "militera_doerr_pokhod_na_2",
+          "militera_manstein_utereyannye_pobedy"
+        ]
+      },
+      {
+        "choiceId": "winter_storm",
+        "label": "Attack toward Hoth with the armour, and hold the fortress fronts",
+        "rationale": "Army Group's order makes Winter Storm the first phase, a breakout as far as the Myshkova, and the Führer's order forbids giving up Stalingrad. By Adam's account of the conference of 16 December, forty to fifty tanks stood near the breakout point, Tepke had lorries at Karpovka, and the Eighth Air Corps was to drop fuel and ammunition into the gap. By Army Group's reckoning Hoth is on the Myshkova, forty-eight kilometres from the ring.",
+        "isHistorical": false,
+        "outcome": "Manstein conceded afterwards that the army command was quite right to say it could not break out while Hitler insisted on holding Stalingrad, which is why his Thunderclap order gave up the fortified area. Doerr rejected the view that the army could have fought its way through to the relief corps as underestimating the enemy: the next step would have been the line of the Donskaya Tsaritsa, 35 km further. He judged a breakout from Rakotino toward the heights near Zeta more promising than one toward the Myshkova. Schmidt and Paulus themselves, Ziemke records, thought a breakout would go better if the evacuation followed at once, though they regarded evacuation as an act of desperation to be avoided until it became absolutely necessary. What Winter Storm alone would have brought is unknowable.",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_stalingrad_berlin_german",
+          "militera_adam_katastrofa_na",
+          "militera_doerr_pokhod_na_2",
+          "militera_manstein_utereyannye_pobedy",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "choiceId": "hold",
+        "label": "Hold every front and wait for the Führer's release, or for Hoth",
+        "rationale": "Only a direct order releases Thunderclap, and the Führer's order stands. In Adam's account the fuel will carry the few tanks about thirty kilometres in battle, most divisions stand over forty kilometres from the breakout point, and the infantry is too thin for a continuous front. You must be sure Hoth can reach the army within a day.",
+        "isHistorical": true,
+        "outcome": "This is what Paulus did. On the evening of 20 December, by Doerr's account, Manstein asked whether the army could start a breakout within 24 hours; Paulus answered, among other things, that he had fuel for only 30 km and must wait until Hoth came within that distance. On 21 December, by Ziemke's account, Schmidt told Army Group the fuel would carry the army only twelve miles. On 23 December Paulus asked Manstein by teleprinter: 'Do you empower me to begin the preparations? Once begun they cannot be reversed.' Manstein could not give that authority that day. Panzer strength was then pulled away from the relief front, and the sources name different divisions: Doerr has the 6th released to Army Group Don on about 23 December, the High Command's report of 25 December has parts of the 6th disengaging and marching west, and Ziemke has Manstein taking the 11th from Fourth Panzer Army. On 24 December, by Ziemke's account, Second Guards Army threw the relief corps back to the Aksay; Manstein says the corps could no longer hold the Myshkova on the 25th.",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_stalingrad_berlin_german",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_adam_katastrofa_na",
+          "militera_doerr_pokhod_na_2",
+          "militera_manstein_utereyannye_pobedy",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      }
+    ],
+    "historicalOutcome": "Paulus held. That evening, by Adam's account, Paulus told Adam that the Fifty-First Corps had been ordered to hand companies from the city front to the divisions on the western and southern fronts, and that 'fortress battalions' were to be formed from staffs, rear services, tank regiments and artillery battalions. Hitler refused to approve Manstein's advance notice and insisted that the army hold until a firm contact was made (Ziemke); at his conference of 20 December, by Greiner's note in the OKW diary, he had dropped the idea of giving up Stalingrad. Army Group Don did not insist on its order of 19 December (Doerr). On the morning of 29 December Second Guards and Fifty-first Armies took Kotelnikovo, the relief force's starting point, wiping out, in Ziemke and Bauer's words, the last of Winter Storm. Paulus refused the Soviet demand to surrender on 8 January 1943 and was made field marshal on 30 January. At Nuremberg in 1946 he said he had not broken out against Hitler's order because it had been represented to him that the army's holding out would decide the fate of the German people. Manstein wrote that if his order failed, the cause was the army's refusal to carry it out; Doerr called Paulus's answer ill-founded: perhaps for want of a clear picture of the whole situation, he either did not grasp how grave it was or did not want to give an order contradicting Hitler's.",
+    "sourceIds": [
+      "archive_stalingrad_berlin_german",
+      "avalon_nuremberg_imt_12",
+      "dhm_friedrich_paulus_lemo",
+      "ibiblio_moscow_stalingrad_decision",
+      "ibiblio_stalingrad_berlin_german",
+      "militera_adam_katastrofa_na",
+      "militera_doerr_pokhod_na_2",
+      "militera_manstein_utereyannye_pobedy",
+      "znaci_kriegstagebuch_des_oberkommandos"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Army Group put Hoth's forward detachment on the Myshkova, forty-eight kilometres from the ring, with 3,000 tons of supplies waiting behind it.",
+        "actual": "Second Guards Army was arriving: on 18 December two of its rifle divisions deployed along the Myshkova, and on the 20th its main forces were completing their deployment on the north bank (Vasilevsky). On the 20th the 17th Panzer Division's attack on Gromoslavka failed against a strong defence (Doerr). On the 25th the relief corps' two divisions could muster no more than nineteen tanks between them (Ziemke).",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_doerr_pokhod_na_2",
+          "militera_manstein_utereyannye_pobedy",
+          "militera_vasilevsky_delo_vsei",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "Schmidt told the conference of 16 December, as Adam recalls, that the Red Army had begun action that morning against the right flank of Army Group Don and the left of Army Group B, probably toward Rostov.",
+        "actual": "In four days the Soviet Southwest Front ripped open a 100-mile-wide hole and was driving south behind Army Group Don (Ziemke). The Soviet 24th Tank Corps entered the breach at 18:30 on 17 December and on the morning of the 24th attacked Tatsinskaya, the airlift base, which it held for five days (Zhukov).",
+        "sourceIds": [
+          "archive_g_k_zhukov",
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_adam_katastrofa_na",
+          "militera_manstein_utereyannye_pobedy",
+          "militera_vasilevsky_delo_vsei"
+        ]
+      },
+      {
+        "believed": "Fuel for thirty kilometres of attack, as Paulus put it on 16 December and Adam on the 18th.",
+        "actual": "On 21 December Schmidt reported fuel for only twelve miles; Hitler had heard eighteen. Manstein argued afterwards that formations always turned out to hold more fuel than they reported, a general experience and not a count made at Stalingrad.",
+        "sourceIds": [
+          "ibiblio_stalingrad_berlin_german",
+          "militera_adam_katastrofa_na",
+          "militera_manstein_utereyannye_pobedy"
+        ]
+      },
+      {
+        "believed": "At the start of December the army reported seventy tons a day flown in and rations running out by 19 December; Manstein, as Paulus told Adam, held any increase in the air supply out of the question.",
+        "actual": "Doerr, quoting the Luftwaffe's historical branch, gives an average of 137.7 tons a day for 13 to 21 December; Ziemke gives 90 tons a day for 1 to 23 December. Doerr put the army's minimum need at 946 tons a day. A snowstorm cut the air supply on 24 and 25 December, and Tatsinskaya was lost on the 24th.",
+        "sourceIds": [
+          "archive_stalingrad_berlin_german",
+          "ibiblio_stalingrad_berlin_german",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_adam_katastrofa_na",
+          "militera_doerr_pokhod_na_3",
+          "militera_vasilevsky_delo_vsei",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "Schmidt told Eismann, by Manstein's account, that Sixth Army could hold its positions until Easter if only it were better supplied.",
+        "actual": "Sixth Army lost 28,000 men between 22 November and 23 December (Ziemke). On 26 December Paulus reported that casualties, cold and hunger had so sapped the army that it could not carry out the breakout and evacuation unless a supply corridor was opened first.",
+        "sourceIds": [
+          "ibiblio_moscow_stalingrad_decision",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_manstein_utereyannye_pobedy"
+        ]
+      },
+      {
+        "believed": "Only a direct order could release Thunderclap, and Paulus wanted certainty that Hoth could reach the army within a day.",
+        "actual": "Hitler did not release it. Greiner's note of his conference of 20 December has him holding that the army could gain at most 30 km and must not set out prematurely, a figure a note by Warlimont in the same volume says may not be exact; on the 21st the OKW diarist recorded another long discussion with no whole decisions; on the 24th Hitler answered Manstein's three options with questions (Ziemke).",
+        "sourceIds": [
+          "ibiblio_stalingrad_berlin_german",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_adam_katastrofa_na",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 48.1,
+          "lon": 42.3
+        },
+        "zoom": 1.3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.197,
+          "lon": 43.6203,
+          "label": "Gromoslavka"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_lvii",
+          "verdict": "AS_PLOTTED",
+          "note": "Doerr: the 17th Panzer Division reached the south bank of the Myshkova at Nizhne-Kumsky on the afternoon of the 19th, and Guenersdorf's brigade took Vasilyevka and its bridge that night; on the 20th the attack on Gromoslavka failed.",
+          "sourceIds": [
+            "ibiblio_stalingrad_berlin_german",
+            "militera_doerr_pokhod_na_2"
+          ]
+        },
+        {
+          "featureId": "zone_vanguards",
+          "verdict": "AS_PLOTTED",
+          "note": "Verkhne-Kumsky was taken by midday on 19 December, after six days of fighting (Doerr).",
+          "sourceIds": [
+            "ibiblio_stalingrad_berlin_german",
+            "militera_doerr_pokhod_na_2"
+          ]
+        },
+        {
+          "featureId": "site_tatsinskaya",
+          "verdict": "AS_PLOTTED",
+          "note": "The Soviet 24th Tank Corps took Tatsinskaya station on 24 December (Vasilevsky); Manstein says the airfield was retaken only on 28 December.",
+          "sourceIds": [
+            "archive_stalingrad_berlin_german",
+            "ibiblio_ziemke_stalingrad_berlin",
+            "militera_manstein_utereyannye_pobedy",
+            "militera_vasilevsky_delo_vsei"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_2gds",
+          "kind": "ZONE",
+          "label": "Second Guards Army",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 48.2,
+            "lon": 43.72
+          },
+          "radiusKm": 14,
+          "overlays": [],
+          "note": "On 18 December two rifle divisions of Second Guards Army deployed along the Myshkova; by the 20th its main forces were completing their deployment on the north bank (Vasilevsky).",
+          "sourceIds": [
+            "militera_vasilevsky_delo_vsei"
+          ]
+        },
+        {
+          "featureId": "gt_98rd",
+          "kind": "UNIT",
+          "label": "98th Rifle Division",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 48.197,
+            "lon": 43.6203
+          },
+          "overlays": [],
+          "note": "The Soviet 98th Rifle Division at Gromoslavka and 3rd Guards Rifle Division at Vasilyevka each lost over half their men but held (Vasilevsky).",
+          "sourceIds": [
+            "ibiblio_stalingrad_berlin_german",
+            "militera_vasilevsky_delo_vsei"
+          ]
+        },
+        {
+          "featureId": "gt_kotelnikovo",
+          "kind": "SITE",
+          "label": "Kotelnikovo, 29 December",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 47.6332,
+            "lon": 43.1411
+          },
+          "overlays": [],
+          "note": "Second Guards and Fifty-first Armies took Kotelnikovo, the relief force's starting point, on the morning of 29 December.",
+          "sourceIds": [
+            "archive_stalingrad_berlin_german",
+            "ibiblio_moscow_stalingrad_decision",
+            "militera_manstein_utereyannye_pobedy"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Winter Storm",
+    "otherwise": {
+      "text": "History records a different order. On the nineteenth of December 1942 Paulus held every front and waited for the Führer's release, or for Hoth. He cited the Führer's order forbidding him to give up Stalingrad, and reckoned his fuel would carry an attack only thirty kilometres.",
+      "sourceIds": [
+        "militera_manstein_utereyannye_pobedy",
+        "militera_adam_katastrofa_na"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "sixth",
+        "label": "Sixth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 246000,
+        "counted": "men on the ration strength",
+        "position": {
+          "lat": 48.81,
+          "lon": 44.19
+        },
+        "featureId": "zone_pocket",
+        "sourceIds": [
+          "ibiblio_ziemke_stalingrad_berlin"
+        ]
+      },
+      {
+        "forceId": "armour",
+        "label": "Breakout armour",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 48.66,
+          "lon": 43.92
+        },
+        "featureId": "zone_armour",
+        "sourceIds": [
+          "militera_adam_katastrofa_na",
+          "militera_manstein_utereyannye_pobedy"
+        ]
+      },
+      {
+        "forceId": "lvii",
+        "label": "57th Panzer Corps",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 48.09,
+          "lon": 43.4386
+        },
+        "featureId": "zone_lvii",
+        "sourceIds": [
+          "militera_doerr_pokhod_na_2",
+          "ibiblio_stalingrad_berlin_german",
+          "archive_stalingrad_berlin_german",
+          "militera_manstein_utereyannye_pobedy"
+        ]
+      },
+      {
+        "forceId": "drawn",
+        "label": "Armour drawn off",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "militera_doerr_pokhod_na_2",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "transports",
+        "label": "Transport aircraft",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "position": {
+          "lat": 48.1939,
+          "lon": 41.2809
+        },
+        "featureId": "site_tatsinskaya",
+        "sourceIds": [
+          "militera_manstein_utereyannye_pobedy",
+          "ibiblio_ziemke_stalingrad_berlin"
+        ]
+      },
+      {
+        "forceId": "ital",
+        "label": "Italian Eighth Army",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 49.86,
+          "lon": 40.7
+        },
+        "front": [
+          {
+            "lat": 49.93,
+            "lon": 40.35
+          },
+          {
+            "lat": 49.78,
+            "lon": 41.15
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_ziemke_stalingrad_berlin",
+          "ibiblio_moscow_stalingrad_decision",
+          "archive_g_k_zhukov"
+        ]
+      },
+      {
+        "forceId": "ring",
+        "label": "Soviet ring",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.575,
+          "lon": 43.9
+        },
+        "front": [
+          {
+            "lat": 48.6,
+            "lon": 43.75
+          },
+          {
+            "lat": 48.55,
+            "lon": 44.05
+          }
+        ],
+        "sourceIds": [
+          "militera_manstein_utereyannye_pobedy",
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_moscow_stalingrad_decision"
+        ]
+      },
+      {
+        "forceId": "g2",
+        "label": "Second Guards Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.19,
+          "lon": 43.745
+        },
+        "front": [
+          {
+            "lat": 48.215,
+            "lon": 43.63
+          },
+          {
+            "lat": 48.165,
+            "lon": 43.86
+          }
+        ],
+        "sourceIds": [
+          "militera_vasilevsky_delo_vsei"
+        ]
+      },
+      {
+        "forceId": "swf",
+        "label": "Southwest Front",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 49.99,
+          "lon": 40.74
+        },
+        "sourceIds": [
+          "ibiblio_ziemke_stalingrad_berlin",
+          "ibiblio_moscow_stalingrad_decision"
+        ]
+      },
+      {
+        "forceId": "tc24",
+        "label": "24th Tank Corps",
+        "allegiance": "ENEMY",
+        "kind": "ARMOUR",
+        "sourceIds": [
+          "archive_g_k_zhukov",
+          "ibiblio_ziemke_stalingrad_berlin",
+          "militera_vasilevsky_delo_vsei"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The order",
+        "when": "19 December 1942, evening",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": 48.45,
+            "lon": 43.95
+          },
+          "spanKm": 120
+        },
+        "shots": [
+          {
+            "text": "On the nineteenth of December Hoth's Fifty-Seventh Panzer Corps reached the Myshkova. Its spearhead stood 48 kilometres from the southern face of the ring.",
+            "caveat": "48 kilometres is Manstein's figure; Ziemke has thirty-five miles. Doerr has the 17th Panzer Division on the south bank that afternoon.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "lvii",
+                "to": {
+                  "lat": 48.14,
+                  "lon": 43.7
+                },
+                "front": [
+                  {
+                    "lat": 48.165,
+                    "lon": 43.6
+                  },
+                  {
+                    "lat": 48.115,
+                    "lon": 43.8
+                  }
+                ]
+              },
+              {
+                "kind": "HOLD",
+                "force": "g2"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.14,
+                  "lon": 43.7
+                },
+                "text": "48 km to the ring",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "militera_doerr_pokhod_na_2",
+              "ibiblio_stalingrad_berlin_german",
+              "militera_manstein_utereyannye_pobedy",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "ibiblio_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "At 18:00 Manstein's order went to Sixth Army: make ready to break out toward Hoth, and on the signal Thunderclap give up the fortress. Paulus held every front and waited for the signal.",
+            "caveat": "Manstein's account of his own order. Adam has Paulus say that evening that the only answer from Army Group was to wait, and begin Thunderclap only on a direct order.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "HOLD",
+                "force": "armour"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ring"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.81,
+                  "lon": 44.19
+                },
+                "text": "Thunderclap: only on a direct order"
+              }
+            ],
+            "sourceIds": [
+              "militera_manstein_utereyannye_pobedy",
+              "ibiblio_moscow_stalingrad_decision",
+              "militera_adam_katastrofa_na"
+            ]
+          },
+          {
+            "text": "Hitler refused. Sixth Army was to hold until a firm contact was made, and Army Group Don did not press its order.",
+            "caveat": "Ziemke for Hitler's refusal; Doerr for the army group not insisting, after Paulus's answer of the twentieth.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ring"
+              },
+              {
+                "kind": "HOLD",
+                "force": "lvii"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_stalingrad_berlin_german",
+              "militera_doerr_pokhod_na_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "On the Myshkova",
+        "when": "19 to 23 December 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.15,
+            "lon": 43.7
+          },
+          "spanKm": 45
+        },
+        "shots": [
+          {
+            "text": "That night a German tank brigade broke into Vasilyevka and seized its bridge over the Myshkova. By dawn it was fighting hard to hold it.",
+            "caveat": "Doerr: the brigade was Hünersdorff's, of the 6th Panzer Division.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "lvii",
+                "target": "g2",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "g2",
+                "target": "lvii",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.1354,
+                  "lon": 43.8199
+                },
+                "text": "Bridge seized, night of 19 December"
+              }
+            ],
+            "sourceIds": [
+              "militera_doerr_pokhod_na_2"
+            ]
+          },
+          {
+            "text": "The Soviet Second Guards Army was arriving. Two of its divisions had been on the river since the eighteenth, and on the twentieth its main forces were deploying along the north bank.",
+            "caveat": "Vasilevsky, who was there for the Stavka.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "g2"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.19,
+                  "lon": 43.745
+                },
+                "text": "Second Guards Army, 18 to 20 December"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_eismann",
+              "said": "Hoth's army had run into a strong enemy, superior in numbers, and could not advance",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "militera_vasilevsky_delo_vsei"
+            ]
+          },
+          {
+            "text": "On the twentieth the Seventeenth Panzer Division attacked Gromoslavka and failed. The Soviet divisions at Gromoslavka and Vasilyevka lost more than half their men, and held.",
+            "caveat": "Doerr for the German attack, Vasilevsky for the Soviet losses: the 98th Rifle Division and the 3rd Guards Rifle Division.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "lvii",
+                  "g2"
+                ],
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "g2",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 0.8
+              },
+              {
+                "kind": "HOLD",
+                "force": "g2"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.197,
+                  "lon": 43.6203
+                },
+                "text": "Attack failed, 20 December",
+                "start": 0.6
+              }
+            ],
+            "sourceIds": [
+              "militera_doerr_pokhod_na_2",
+              "militera_vasilevsky_delo_vsei",
+              "ibiblio_stalingrad_berlin_german"
+            ]
+          },
+          {
+            "text": "That evening Manstein asked whether Sixth Army could break out within twenty-four hours. Paulus answered that he had fuel for thirty kilometres, and must wait until Hoth came that near.",
+            "caveat": "Doerr dates the exchange; Manstein leaves it undated. Next day Schmidt told Army Group the fuel would carry the army only twelve miles. Adam counts 40 to 50 tanks fit for battle, Manstein about 100.",
+            "frame": {
+              "center": {
+                "lat": 48.45,
+                "lon": 43.95
+              },
+              "spanKm": 120
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "armour"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ring"
+              },
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.66,
+                  "lon": 43.92
+                },
+                "text": "Fuel for 30 km"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Fuel in the pocket",
+                "value": "enough for 30 km",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Hoth from the ring",
+                "value": "48 km",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "militera_doerr_pokhod_na_2",
+              "ibiblio_stalingrad_berlin_german",
+              "militera_adam_katastrofa_na",
+              "militera_manstein_utereyannye_pobedy"
+            ]
+          },
+          {
+            "text": "On the twenty-third Paulus asked Manstein for authority to begin preparations that could not be reversed. Manstein could not give it that day.",
+            "caveat": "The teleprinter conference of 23 December, from Ziemke.",
+            "frame": {
+              "center": {
+                "lat": 48.45,
+                "lon": 43.95
+              },
+              "spanKm": 120
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "HOLD",
+                "force": "armour"
+              },
+              {
+                "kind": "HOLD",
+                "force": "lvii"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_stalingrad_berlin"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The middle Don",
+        "when": "16 to 24 December 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.95,
+            "lon": 41.5
+          },
+          "spanKm": 300
+        },
+        "shots": [
+          {
+            "text": "Far to the north-west, the Soviet Southwest Front had struck the Italian Eighth Army on the sixteenth. In four days it tore a hole a hundred miles wide, and drove south behind Army Group Don.",
+            "caveat": "Ziemke. The Italian line is drawn only roughly, on the Don by Boguchar.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "swf",
+                "to": {
+                  "lat": 49.82,
+                  "lon": 40.72
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "swf",
+                  "ital"
+                ],
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "ROUT",
+                "force": "ital",
+                "to": {
+                  "lat": 49.45,
+                  "lon": 40.45
+                },
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "swf",
+                "to": {
+                  "lat": 49.45,
+                  "lon": 40.85
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 49.86,
+                  "lon": 40.7
+                },
+                "text": "A hundred-mile breach",
+                "start": 0.6
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_stalingrad_berlin",
+              "ibiblio_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "The Twenty-Fourth Tank Corps went into the breach near Boguchar at 18:30 on the seventeenth. It drove some 300 kilometres, for the airfield that fed the pocket.",
+            "caveat": "Zhukov's account. Manstein puts Tatsinskaya 220 kilometres from the pocket.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "tc24",
+                "to": {
+                  "lat": 49,
+                  "lon": 41
+                },
+                "from": {
+                  "lat": 49.9,
+                  "lon": 40.6
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "transports"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.1939,
+                  "lon": 41.2809
+                },
+                "text": "Airlift base"
+              }
+            ],
+            "sourceIds": [
+              "archive_g_k_zhukov",
+              "ibiblio_ziemke_stalingrad_berlin",
+              "militera_manstein_utereyannye_pobedy"
+            ]
+          },
+          {
+            "text": "On the morning of the twenty-fourth it attacked Tatsinskaya. The airfield was lost, and a snowstorm cut what air supply was left.",
+            "caveat": "Zhukov says the corps held the place five days; Manstein that it was retaken on the twenty-eighth. Ziemke gives 90 tons a day flown in from 1 to 23 December; Doerr puts the army's least need at 946.",
+            "frame": {
+              "center": {
+                "lat": 48.25,
+                "lon": 41.55
+              },
+              "spanKm": 110
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "tc24",
+                "to": {
+                  "lat": 48.235,
+                  "lon": 41.29
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "tc24",
+                "target": "transports",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "LEAVE",
+                "force": "transports",
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.1939,
+                  "lon": 41.2809
+                },
+                "text": "Lost, 24 December",
+                "start": 0.7
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_air",
+              "said": "I told him it cannot be done, especially in this weather",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Flown in, 1 to 23 December",
+                "value": "90 tons a day",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Least daily need (Doerr)",
+                "value": "946 tons",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_g_k_zhukov",
+              "militera_vasilevsky_delo_vsei",
+              "ibiblio_ziemke_stalingrad_berlin",
+              "militera_manstein_utereyannye_pobedy",
+              "militera_adam_katastrofa_na",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "militera_doerr_pokhod_na_3"
+            ]
+          },
+          {
+            "text": "To hold Morozovsk and win back Tatsinskaya, Manstein had to take armour from the relief front.",
+            "caveat": "The sources name different divisions: Doerr and the High Command's report of 25 December the 6th Panzer, from Hoth's corps; Ziemke the 11th Panzer, from Fourth Panzer Army.",
+            "frame": {
+              "center": {
+                "lat": 48.25,
+                "lon": 42.75
+              },
+              "spanKm": 230
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "drawn",
+                "to": {
+                  "lat": 48.33,
+                  "lon": 41.97
+                },
+                "from": {
+                  "lat": 48.14,
+                  "lon": 43.7
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.3524,
+                  "lon": 41.8288
+                },
+                "text": "Morozovsk held"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_stalingrad_berlin",
+              "militera_doerr_pokhod_na_2",
+              "znaci_kriegstagebuch_des_oberkommandos"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Driven back",
+        "when": "24 to 29 December 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 47.92,
+            "lon": 43.45
+          },
+          "spanKm": 100
+        },
+        "shots": [
+          {
+            "text": "That same day Second Guards Army attacked, and threw the relief corps back to the Aksay. By the twenty-fifth its two divisions had nineteen tanks between them.",
+            "caveat": "Ziemke; Manstein says the corps could no longer hold the Myshkova on the twenty-fifth.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "g2",
+                  "lvii"
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "LOSS",
+                "force": "lvii",
+                "severity": "HEAVY",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "lvii",
+                "to": {
+                  "lat": 48,
+                  "lon": 43.48
+                },
+                "front": [
+                  {
+                    "lat": 48.015,
+                    "lon": 43.33
+                  },
+                  {
+                    "lat": 47.985,
+                    "lon": 43.63
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "g2",
+                "to": {
+                  "lat": 48.05,
+                  "lon": 43.52
+                },
+                "front": [
+                  {
+                    "lat": 48.065,
+                    "lon": 43.37
+                  },
+                  {
+                    "lat": 48.035,
+                    "lon": 43.67
+                  }
+                ],
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Tanks, 57th Panzer Corps, 25 December",
+                "value": "19",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_stalingrad_berlin_german",
+              "militera_manstein_utereyannye_pobedy",
+              "ibiblio_ziemke_stalingrad_berlin"
+            ]
+          },
+          {
+            "text": "On the twenty-sixth Paulus reported that losses, cold and hunger had so weakened his army that it could not break out unless a corridor was opened first. It had lost 28,000 men in a month.",
+            "caveat": "Ziemke: 28,000 between 22 November and 23 December.",
+            "frame": {
+              "center": {
+                "lat": 48.45,
+                "lon": 43.95
+              },
+              "spanKm": 120
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "LOSS",
+                "force": "sixth",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ring"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_conference",
+              "said": "in four or five days we might be capable of no attack at all",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Sixth Army's losses, 22 November to 23 December",
+                "value": "28,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_stalingrad_berlin"
+            ]
+          },
+          {
+            "text": "On the morning of the twenty-ninth the Soviets took Kotelnikovo, where the relief had started. Winter Storm was over.",
+            "caveat": "Ziemke and Bauer: Second Guards and Fifty-first Armies.",
+            "frame": {
+              "center": {
+                "lat": 47.92,
+                "lon": 43.45
+              },
+              "spanKm": 130
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "lvii",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "g2",
+                "to": {
+                  "lat": 47.66,
+                  "lon": 43.17
+                },
+                "start": 0.2,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 47.6332,
+                  "lon": 43.1411
+                },
+                "text": "Taken, 29 December",
+                "start": 0.8
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision",
+              "archive_stalingrad_berlin_german",
+              "militera_manstein_utereyannye_pobedy"
+            ]
+          },
+          {
+            "text": "Thunderclap was never signalled. Paulus refused a demand to surrender on the eighth of January, and the pocket fought on until the second of February.",
+            "caveat": "Hitler answered Manstein's proposals of 24 December with questions. The last of the pocket ceased fighting on 2 February 1943.",
+            "frame": {
+              "center": {
+                "lat": 48.45,
+                "lon": 43.95
+              },
+              "spanKm": 120
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "sixth"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ring"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.81,
+                  "lon": 44.19
+                },
+                "text": "No signal came"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_stalingrad_berlin_german",
+              "militera_doerr_pokhod_na_2",
+              "ibiblio_ziemke_stalingrad_berlin",
+              "dhm_friedrich_paulus_lemo",
+              "bundesarchiv_ende_der_schlacht",
+              "dhm_stalingrad_194243_lemo"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Hoth was stopped on the Myshkova and driven back; Kotelnikovo fell on 29 December 1942, and Sixth Army stayed in the pocket.",
+      "sourceIds": [
+        "archive_stalingrad_berlin_german",
+        "militera_manstein_utereyannye_pobedy",
+        "ibiblio_moscow_stalingrad_decision",
+        "militera_doerr_pokhod_na_2",
+        "ibiblio_stalingrad_berlin_german"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions: no minutes of Sixth Army's command post on 19 December survive online, and the text of Army Group Don's order of that day is not free online. Schmidt's account of the order follows Manstein's memoir and Ziemke's U.S. Army history. The moment is the evening of 19 December, after that order and before Paulus's reply, which Doerr dates to the evening of the 20th; the 23 December teleprinter exchange is left to the debrief. Two accounts of Major Eismann's visit of 18 December are given, each in its own report and never merged: Schmidt's follows Manstein, from whom the 'Easter' remark comes, and Adam's follows his own memoir of 1965, whose dialogue he reconstructs. Adam was the first adjutant, not the intelligence officer; he takes that chair because the intelligence officer, the quartermaster Kunowski and Eismann have no birth data in any free source, so they do not speak and their figures appear only as Adam reports them. Pickert is not recorded at the command post that evening: only his exchange with Schmidt of 22 November, from his own account as Hayward gives it, is his; his supply figures are the army's reports as Ziemke gives them, and the air-base distances are Manstein's. The sources disagree, and each report keeps to one: tanks, 40 to 50 (Adam), about 100 (Manstein, undated; Ziemke and Bauer, reported in early December); fuel, 30 km (Paulus and Adam), 18 and 12 miles (Ziemke); distance to the relief force, 48 km (Manstein), 35 miles (Ziemke), over 50 km (Adam). Doerr's 1955 staff study is read in its Russian translation. The German officers speak English with a German accent. The papers on the table are reconstructions from the cited sources, each naming its author; Manstein and Adam are translated here from Russian editions. The photograph of Paulus with Seydlitz (November 1942) is the Bundesarchiv's (CC BY-SA 3.0 DE). No open-licence situation map of these days was found. Rivers are modern Natural Earth centre lines; the Aksay and the Myshkova are not drawn, and Pitomnik airfield could not be placed, so messages are drawn into the pocket. Adam's 30 degrees of frost on the 16th differs from Ziemke's near-freezing weather of about 23 December; only Adam's is used. The fog over the pocket is Ziemke's general remark; its outline is a reconstruction. The shaded areas for the pocket, the breakout armour and the relief corps are approximate, the places are modern OpenStreetMap positions, and the command post's exact site is not sourced. Cut for want of a free source: Pickert's December diary, the army's daily airlift tally to 19 December, and any independent study of whether a breakout would have succeeded.",
+  "sources": [
+    {
+      "sourceId": "militera_manstein_utereyannye_pobedy",
+      "title": "Manstein, Utereyannye pobedy (Russian translation of Verlorene Siege, 1955), chapter 12 'Stalingradskaya tragediya'",
+      "url": "https://militera.lib.ru/memo/german/manstein/12.html",
+      "publisher": "AST / Terra Fantastica, Moscow, 1999 (Russian translation of Verlorene Siege, 1955), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_ziemke_stalingrad_berlin",
+      "title": "Ziemke, Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5), Chapter IV 'Stalingrad, the Turning Point' (HyperWar copy)",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-4.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "militera_vasilevsky_delo_vsei",
+      "title": "Vasilevsky, Delo vsei zhizni (A Lifelong Cause), chapter on the Stalingrad counteroffensive and the Kotelnikovo group",
+      "url": "https://militera.lib.ru/memo/russian/vasilevsky/16.html",
+      "publisher": "Politizdat, Moscow (Soviet memoir), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (Ziemke), ch. 3 \"Stalingrad, the Turning Point\" (HyperWar copy of CMH Pub 30-5)",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-3.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "militera_adam_katastrofa_na",
+      "title": "Adam, Katastrofa na Volge (Russian translation of Der schwere Entschluss, 1965), ch. 4",
+      "url": "http://militera.lib.ru/memo/german/adam/04.html",
+      "publisher": "Rusich, Smolensk, 2001 (Russian translation of Der schwere Entschluss, 1965), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "allworldwars_joel_hayward_stalingrad",
+      "title": "Joel Hayward, Stalingrad: An Examination of Hitler's Decision to Airlift (Airpower Journal, Spring 1997)",
+      "url": "https://allworldwars.com/Stalingrad-An-Examination-of-Hitlers-Decision-to-Airlift-by-Joel-Hayward.html",
+      "publisher": "Airpower Journal, Air University",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "lexikon_generalleutnant_arthur_schmidt",
+      "title": "Generalleutnant Arthur Schmidt",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/S/SchmidtArthur-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_general_der_flakartillerie",
+      "title": "General der Flakartillerie Wolfgang Pickert",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/P/PickertW-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5)",
+      "url": "https://archive.org/download/cmh-pub-30-5-1-stalingrad-to-berlin-the-german-defeat-in-the-east-by-earl-ziemke/CMH%20Pub%2030-5-1%20Stalingrad%20To%20Berlin-%20The%20German%20Defeat%20In%20The%20East%20by%20Earl%20Ziemke_djvu.txt",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision",
+      "title": "Moscow to Stalingrad: Decision in the East (Ziemke and Bauer), ch. XIII, HyperWar text",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "archive_g_k_zhukov",
+      "title": "G. K. Zhukov, Reminiscences and Reflections, vol. 2 (English, Progress Publishers)",
+      "url": "https://archive.org/download/zhukovvol2/zhukovvol2_djvu.txt",
+      "publisher": "Progress Publishers, Moscow (via Internet Archive)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "avalon_nuremberg_imt_12",
+      "title": "Nuremberg IMT, 12 February 1946 (testimony of Field Marshal Paulus)",
+      "url": "https://avalon.law.yale.edu/imt/02-12-46.asp",
+      "publisher": "Avalon Project, Yale Law School",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_doerr_pokhod_na",
+      "title": "Doerr, Pokhod na Stalingrad (Russian edition, section V)",
+      "url": "https://militera.lib.ru/h/doerr_h/04.html",
+      "publisher": "Voenizdat, Moscow, 1957 (Russian translation of Doerr, Der Feldzug nach Stalingrad, 1955), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_doerr_pokhod_na_2",
+      "title": "Doerr, Pokhod na Stalingrad (section G: relief offensive and 6th Army's options)",
+      "url": "https://militera.lib.ru/h/doerr_h/05.html",
+      "publisher": "Voenizdat, Moscow, 1957 (Russian translation of Doerr, Der Feldzug nach Stalingrad, 1955), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_doerr_pokhod_na_3",
+      "title": "Doerr, Pokhod na Stalingrad (section E: air supply)",
+      "url": "https://militera.lib.ru/h/doerr_h/07.html",
+      "publisher": "Voenizdat, Moscow, 1957 (Russian translation of Doerr, Der Feldzug nach Stalingrad, 1955), via militera.lib.ru",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_oberkommandos",
+      "title": "Kriegstagebuch des Oberkommandos der Wehrmacht 1942, Bd. IV/2 (Schramm/Hillgruber), December 1942 entries",
+      "url": "https://znaci.org/zb/7_2_2.pdf",
+      "publisher": "Bernard & Graefe, Frankfurt am Main, 1961 (scan at znaci.org)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "lexikon_adam_wilhelm_lexikon",
+      "title": "Adam, Wilhelm (Lexikon der Wehrmacht)",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/A/AdamW-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "dhm_friedrich_paulus_lemo",
+      "title": "Friedrich Paulus (LeMO biography)",
+      "url": "https://www.dhm.de/lemo/biografie/friedrich-paulus",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_hermann_hoth",
+      "title": "Generaloberst Hermann Hoth - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/H/Hoth-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generalfeldmarschaelle_lexikon_d",
+      "title": "Generalfeldmarschaelle - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/Dienstgrade/GFM-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "deutsche_seydlitz_kurzbach_walther",
+      "title": "Seydlitz-Kurzbach, Walther von - Deutsche Biographie (NDB 24, 2010)",
+      "url": "https://www.deutsche-biographie.de/118613626.html",
+      "publisher": "Deutsche Biographie (Bayerische Akademie der Wissenschaften / Bayerische Staatsbibliothek)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "losthistory_oob_22_november",
+      "title": "Oob of 22 November 1942 (German 6th Army order of battle)",
+      "url": "https://losthistory.net/stalingrad/oob_bestanden/oob22nov.htm",
+      "publisher": "stalingrad.net / losthistory.net (Geert Rottiers)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_bild_146_1971_070_73",
+      "title": "Bundesarchiv Bild 146-1971-070-73, Russland, Paulus und v. Seydlitz-Kurzbach (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1971-070-73,_Russland,_Paulus_und_v._Seydlitz-Kurzbach.jpg",
+      "publisher": "Wikimedia Commons, hosting the Bundesarchiv (German Federal Archives) record",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "losthistory_oob_1_december",
+      "title": "Oob of 1 December 1942 (German 6th Army order of battle)",
+      "url": "https://losthistory.net/stalingrad/oob_bestanden/oob1dec.htm",
+      "publisher": "stalingrad.net / losthistory.net (Geert Rottiers)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ba_183_b24575",
+      "title": "File:Bundesarchiv Bild 183-B24575, Friedrich Paulus.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "bundesarchiv_ende_der_schlacht",
+      "title": "Ende der Schlacht von Stalingrad, 2. Februar 1943 (Dokumente zur Zeitgeschichte)",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/ende-der-schlacht-von-stalingrad/",
+      "publisher": "Bundesarchiv",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "dhm_stalingrad_194243_lemo",
+      "title": "Stalingrad 1942/43 (LeMO, Lebendiges Museum Online)",
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stalingrad",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

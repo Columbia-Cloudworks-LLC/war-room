@@ -1,0 +1,4878 @@
+{
+ "sheet": {
+  "title": "ASSAULT MAP, POINT DU HOE, HQ 1st US INF DIV, APRIL 44, 1:2,500 (reverse: MARTIAN DEFENCE LEGEND)",
+  "tracedFrom": "HQ 1st US Infantry Division, Assault Map, Point du Hoe, April 1944, 1:2,500, compiled from air photographs of sortie RB402 of 8 March 1944",
+  "whose": "ALLIED_BEFORE",
+  "image": "research/normandy_1944__common/works/maps/commons-nara-assault-map-pointe-du-hoe-p1.jpg",
+  "legendImage": "research/normandy_1944__common/works/maps/commons-nara-assault-map-pointe-du-hoe-p2.jpg",
+  "pageUrl": "https://commons.wikimedia.org/wiki/File:Assault_Map_-_Point_du_Hoe_-_DPLA_-_e4d5f7dc8076c622b772d12b1cbe312c_(page_1).jpg",
+  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Assault_Map_-_Point_du_Hoe_-_DPLA_-_e4d5f7dc8076c622b772d12b1cbe312c_(page_1).jpg",
+  "informationDated": "8 March 1944 (air photographs); sheet dated April 1944",
+  "compassNote": "the sheet's north arrow points down: its top is south, its left is east",
+  "fits": {
+   "core": {
+    "points": 8,
+    "rmsMetres": 12,
+    "worstMetres": 21,
+    "holdoutRmsMetres": 17,
+    "georeference": {
+     "lon": [
+      -5.090235301e-06,
+      4.115378852e-07,
+      -0.9833108489
+     ],
+     "lat": [
+      1.617722042e-08,
+      3.402874967e-06,
+      49.38940144
+     ]
+    }
+   },
+   "north": {
+    "points": 4,
+    "rmsMetres": 12,
+    "worstMetres": 20,
+    "holdoutRmsMetres": 5,
+    "georeference": {
+     "lon": [
+      -4.863314125e-06,
+      -1.743417626e-07,
+      -0.9828477809
+     ],
+     "lat": [
+      1.798262435e-07,
+      2.945752844e-06,
+      49.38961504
+     ]
+    }
+   }
+  },
+  "fitRule": "entries with pixel y < 1250 use fits.north, the rest fits.core (the vertical wire pair uses core on both sides); a line that crosses y=1250 is split in two entries with joinsWith; at the seam the two fits disagree by 19 to 23 m at x 900 to 2320 and by 33 to 37 m at x about 300 and x about 3130",
+  "georeference": {
+   "lon": [
+    -5.090235301e-06,
+    4.115378852e-07,
+    -0.9833108489
+   ],
+   "lat": [
+    1.617722042e-08,
+    3.402874967e-06,
+    49.38940144
+   ]
+  },
+  "fit": {
+   "points": 8,
+   "rmsMetres": 12,
+   "worstMetres": 21,
+   "holdoutRmsMetres": 17
+  }
+ },
+ "lines": [
+  {
+   "id": "pdh_wire_ne_stub",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a single line of X symbols running from the sheet frame to the hedge at (895,385); it stops there",
+   "sheet": "assault",
+   "px": [
+    [
+     1008,
+     228
+    ],
+    [
+     985,
+     262
+    ],
+    [
+     940,
+     320
+    ],
+    [
+     895,
+     385
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3904679,
+     "lon": -0.9877898
+    },
+    {
+     "lat": 49.390564,
+     "lon": -0.9876838
+    },
+    {
+     "lat": 49.3907267,
+     "lon": -0.9874751
+    },
+    {
+     "lat": 49.3909101,
+     "lon": -0.9872676
+    }
+   ],
+   "claimKey": "pdh-018"
+  },
+  {
+   "id": "pdh_wire_west_n",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "single line of X symbols from the sunken lane at (500,502), round the north-west, down the whole west side to the cliff line at (165,1727)",
+   "sheet": "assault",
+   "px": [
+    [
+     500,
+     502
+    ],
+    [
+     480,
+     507
+    ],
+    [
+     452,
+     514
+    ],
+    [
+     425,
+     521
+    ],
+    [
+     402,
+     526
+    ],
+    [
+     374,
+     530
+    ],
+    [
+     353,
+     552
+    ],
+    [
+     332,
+     574
+    ],
+    [
+     313,
+     599
+    ],
+    [
+     292,
+     619
+    ],
+    [
+     271,
+     641
+    ],
+    [
+     253,
+     667
+    ],
+    [
+     251,
+     683
+    ],
+    [
+     253,
+     714
+    ],
+    [
+     255,
+     739
+    ],
+    [
+     258,
+     784
+    ],
+    [
+     261,
+     818
+    ],
+    [
+     264,
+     861
+    ],
+    [
+     266,
+     893
+    ],
+    [
+     269,
+     939
+    ],
+    [
+     273,
+     971
+    ],
+    [
+     274,
+     1004
+    ],
+    [
+     277,
+     1040
+    ],
+    [
+     280,
+     1080
+    ],
+    [
+     283,
+     1120
+    ],
+    [
+     286,
+     1160
+    ],
+    [
+     289,
+     1200
+    ],
+    [
+     291,
+     1240
+    ],
+    [
+     292,
+     1250
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3911837,
+     "lon": -0.985367
+    },
+    {
+     "lat": 49.3911949,
+     "lon": -0.9852706
+    },
+    {
+     "lat": 49.3912104,
+     "lon": -0.9851356
+    },
+    {
+     "lat": 49.3912262,
+     "lon": -0.9850055
+    },
+    {
+     "lat": 49.3912368,
+     "lon": -0.9848945
+    },
+    {
+     "lat": 49.3912435,
+     "lon": -0.9847591
+    },
+    {
+     "lat": 49.3913046,
+     "lon": -0.9846608
+    },
+    {
+     "lat": 49.3913656,
+     "lon": -0.9845625
+    },
+    {
+     "lat": 49.3914358,
+     "lon": -0.9844744
+    },
+    {
+     "lat": 49.391491,
+     "lon": -0.9843758
+    },
+    {
+     "lat": 49.391552,
+     "lon": -0.9842775
+    },
+    {
+     "lat": 49.3916254,
+     "lon": -0.9841945
+    },
+    {
+     "lat": 49.3916721,
+     "lon": -0.9841875
+    },
+    {
+     "lat": 49.3917638,
+     "lon": -0.9842027
+    },
+    {
+     "lat": 49.3918378,
+     "lon": -0.9842168
+    },
+    {
+     "lat": 49.3919709,
+     "lon": -0.9842392
+    },
+    {
+     "lat": 49.3920716,
+     "lon": -0.9842597
+    },
+    {
+     "lat": 49.3921988,
+     "lon": -0.9842818
+    },
+    {
+     "lat": 49.3922934,
+     "lon": -0.9842971
+    },
+    {
+     "lat": 49.3924295,
+     "lon": -0.9843197
+    },
+    {
+     "lat": 49.3925245,
+     "lon": -0.9843448
+    },
+    {
+     "lat": 49.3926218,
+     "lon": -0.9843554
+    },
+    {
+     "lat": 49.3927284,
+     "lon": -0.9843762
+    },
+    {
+     "lat": 49.3928468,
+     "lon": -0.9843978
+    },
+    {
+     "lat": 49.3929652,
+     "lon": -0.9844194
+    },
+    {
+     "lat": 49.3930835,
+     "lon": -0.9844409
+    },
+    {
+     "lat": 49.3932019,
+     "lon": -0.9844625
+    },
+    {
+     "lat": 49.3933201,
+     "lon": -0.9844792
+    },
+    {
+     "lat": 49.3933497,
+     "lon": -0.9844858
+    }
+   ],
+   "joinsWith": "pdh_wire_west_s",
+   "claimKey": "pdh-019"
+  },
+  {
+   "id": "pdh_wire_west_s",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "single line of X symbols from the sunken lane at (500,502), round the north-west, down the whole west side to the cliff line at (165,1727)",
+   "sheet": "assault",
+   "px": [
+    [
+     292,
+     1250
+    ],
+    [
+     294,
+     1280
+    ],
+    [
+     296,
+     1320
+    ],
+    [
+     298,
+     1360
+    ],
+    [
+     300,
+     1382
+    ],
+    [
+     302,
+     1417
+    ],
+    [
+     304,
+     1439
+    ],
+    [
+     305,
+     1451
+    ],
+    [
+     301,
+     1464
+    ],
+    [
+     293,
+     1476
+    ],
+    [
+     286,
+     1486
+    ],
+    [
+     280,
+     1500
+    ],
+    [
+     273,
+     1514
+    ],
+    [
+     266,
+     1529
+    ],
+    [
+     258,
+     1547
+    ],
+    [
+     245,
+     1575
+    ],
+    [
+     231,
+     1603
+    ],
+    [
+     217,
+     1631
+    ],
+    [
+     205,
+     1658
+    ],
+    [
+     190,
+     1686
+    ],
+    [
+     176,
+     1713
+    ],
+    [
+     165,
+     1727
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3936598,
+     "lon": -0.9842828
+    },
+    {
+     "lat": 49.3937619,
+     "lon": -0.9842806
+    },
+    {
+     "lat": 49.393898,
+     "lon": -0.9842743
+    },
+    {
+     "lat": 49.3940342,
+     "lon": -0.984268
+    },
+    {
+     "lat": 49.3941091,
+     "lon": -0.9842692
+    },
+    {
+     "lat": 49.3942282,
+     "lon": -0.984265
+    },
+    {
+     "lat": 49.3943031,
+     "lon": -0.9842661
+    },
+    {
+     "lat": 49.3943439,
+     "lon": -0.9842662
+    },
+    {
+     "lat": 49.3943881,
+     "lon": -0.9842405
+    },
+    {
+     "lat": 49.3944288,
+     "lon": -0.9841949
+    },
+    {
+     "lat": 49.3944627,
+     "lon": -0.9841551
+    },
+    {
+     "lat": 49.3945103,
+     "lon": -0.9841188
+    },
+    {
+     "lat": 49.3945578,
+     "lon": -0.9840774
+    },
+    {
+     "lat": 49.3946087,
+     "lon": -0.9840356
+    },
+    {
+     "lat": 49.3946699,
+     "lon": -0.9839875
+    },
+    {
+     "lat": 49.3947649,
+     "lon": -0.9839098
+    },
+    {
+     "lat": 49.39486,
+     "lon": -0.983827
+    },
+    {
+     "lat": 49.394955,
+     "lon": -0.9837442
+    },
+    {
+     "lat": 49.3950467,
+     "lon": -0.983672
+    },
+    {
+     "lat": 49.3951418,
+     "lon": -0.9835841
+    },
+    {
+     "lat": 49.3952334,
+     "lon": -0.9835018
+    },
+    {
+     "lat": 49.3952809,
+     "lon": -0.98344
+    }
+   ],
+   "joinsWith": "pdh_wire_west_n",
+   "claimKey": "pdh-020"
+  },
+  {
+   "id": "pdh_wire_cliff_east",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "X symbols along the top of the east cliff",
+   "sheet": "assault",
+   "px": [
+    [
+     690,
+     1900
+    ],
+    [
+     723,
+     1910
+    ],
+    [
+     742,
+     1916
+    ],
+    [
+     766,
+     1922
+    ],
+    [
+     787,
+     1930
+    ],
+    [
+     811,
+     1937
+    ],
+    [
+     834,
+     1944
+    ],
+    [
+     857,
+     1951
+    ],
+    [
+     881,
+     1960
+    ],
+    [
+     895,
+     1970
+    ],
+    [
+     908,
+     1976
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3958781,
+     "lon": -0.9860412
+    },
+    {
+     "lat": 49.3959126,
+     "lon": -0.9862051
+    },
+    {
+     "lat": 49.3959334,
+     "lon": -0.9862993
+    },
+    {
+     "lat": 49.3959542,
+     "lon": -0.986419
+    },
+    {
+     "lat": 49.3959817,
+     "lon": -0.9865226
+    },
+    {
+     "lat": 49.3960059,
+     "lon": -0.9866419
+    },
+    {
+     "lat": 49.3960301,
+     "lon": -0.9867561
+    },
+    {
+     "lat": 49.3960543,
+     "lon": -0.9868703
+    },
+    {
+     "lat": 49.3960853,
+     "lon": -0.9869887
+    },
+    {
+     "lat": 49.3961196,
+     "lon": -0.9870559
+    },
+    {
+     "lat": 49.3961402,
+     "lon": -0.9871196
+    }
+   ],
+   "claimKey": "pdh-021"
+  },
+  {
+   "id": "pdh_wire_cliff_west",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "X symbols along the top of the west cliff, ending at the vertical wire",
+   "sheet": "assault",
+   "px": [
+    [
+     1621,
+     2060
+    ],
+    [
+     1640,
+     2038
+    ],
+    [
+     1661,
+     2021
+    ],
+    [
+     1695,
+     2001
+    ],
+    [
+     1720,
+     1988
+    ],
+    [
+     1745,
+     1979
+    ],
+    [
+     1768,
+     1969
+    ],
+    [
+     1783,
+     1944
+    ],
+    [
+     1801,
+     1921
+    ],
+    [
+     1820,
+     1915
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3964376,
+     "lon": -0.9907144
+    },
+    {
+     "lat": 49.396363,
+     "lon": -0.9908201
+    },
+    {
+     "lat": 49.3963055,
+     "lon": -0.990934
+    },
+    {
+     "lat": 49.396238,
+     "lon": -0.9911153
+    },
+    {
+     "lat": 49.3961942,
+     "lon": -0.9912479
+    },
+    {
+     "lat": 49.396164,
+     "lon": -0.9913789
+    },
+    {
+     "lat": 49.3961303,
+     "lon": -0.9915001
+    },
+    {
+     "lat": 49.3960455,
+     "lon": -0.9915867
+    },
+    {
+     "lat": 49.3959675,
+     "lon": -0.9916878
+    },
+    {
+     "lat": 49.3959474,
+     "lon": -0.991787
+    }
+   ],
+   "claimKey": "pdh-022"
+  },
+  {
+   "id": "pdh_wire_vertical_n",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "single line of X symbols running from the south to the west cliff wire",
+   "sheet": "assault",
+   "px": [
+    [
+     1913,
+     1100
+    ],
+    [
+     1917,
+     1120
+    ],
+    [
+     1913,
+     1144
+    ],
+    [
+     1909,
+     1170
+    ],
+    [
+     1907,
+     1198
+    ],
+    [
+     1904,
+     1227
+    ],
+    [
+     1901,
+     1250
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3931755,
+     "lon": -0.9925958
+    },
+    {
+     "lat": 49.3932437,
+     "lon": -0.9926079
+    },
+    {
+     "lat": 49.3933253,
+     "lon": -0.9925777
+    },
+    {
+     "lat": 49.3934137,
+     "lon": -0.9925466
+    },
+    {
+     "lat": 49.3935089,
+     "lon": -0.9925249
+    },
+    {
+     "lat": 49.3936076,
+     "lon": -0.9924977
+    },
+    {
+     "lat": 49.3936858,
+     "lon": -0.992473
+    }
+   ],
+   "joinsWith": "pdh_wire_vertical_s",
+   "claimKey": "pdh-023"
+  },
+  {
+   "id": "pdh_wire_vertical_s",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "single line of X symbols running from the south to the west cliff wire",
+   "sheet": "assault",
+   "px": [
+    [
+     1901,
+     1250
+    ],
+    [
+     1897,
+     1266
+    ],
+    [
+     1892,
+     1300
+    ],
+    [
+     1889,
+     1342
+    ],
+    [
+     1884,
+     1377
+    ],
+    [
+     1878,
+     1414
+    ],
+    [
+     1874,
+     1453
+    ],
+    [
+     1871,
+     1492
+    ],
+    [
+     1865,
+     1529
+    ],
+    [
+     1861,
+     1566
+    ],
+    [
+     1856,
+     1607
+    ],
+    [
+     1850,
+     1655
+    ],
+    [
+     1847,
+     1694
+    ],
+    [
+     1843,
+     1730
+    ],
+    [
+     1838,
+     1765
+    ],
+    [
+     1833,
+     1805
+    ],
+    [
+     1828,
+     1842
+    ],
+    [
+     1825,
+     1880
+    ],
+    [
+     1820,
+     1915
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3936858,
+     "lon": -0.992473
+    },
+    {
+     "lat": 49.3937402,
+     "lon": -0.992446
+    },
+    {
+     "lat": 49.3938558,
+     "lon": -0.9924066
+    },
+    {
+     "lat": 49.3939987,
+     "lon": -0.992374
+    },
+    {
+     "lat": 49.3941177,
+     "lon": -0.9923342
+    },
+    {
+     "lat": 49.3942435,
+     "lon": -0.9922884
+    },
+    {
+     "lat": 49.3943761,
+     "lon": -0.992252
+    },
+    {
+     "lat": 49.3945088,
+     "lon": -0.9922207
+    },
+    {
+     "lat": 49.3946346,
+     "lon": -0.9921749
+    },
+    {
+     "lat": 49.3947604,
+     "lon": -0.9921393
+    },
+    {
+     "lat": 49.3948999,
+     "lon": -0.992097
+    },
+    {
+     "lat": 49.3950631,
+     "lon": -0.9920467
+    },
+    {
+     "lat": 49.3951958,
+     "lon": -0.9920154
+    },
+    {
+     "lat": 49.3953182,
+     "lon": -0.9919802
+    },
+    {
+     "lat": 49.3954372,
+     "lon": -0.9919403
+    },
+    {
+     "lat": 49.3955733,
+     "lon": -0.9918984
+    },
+    {
+     "lat": 49.3956991,
+     "lon": -0.9918577
+    },
+    {
+     "lat": 49.3958284,
+     "lon": -0.9918268
+    },
+    {
+     "lat": 49.3959474,
+     "lon": -0.991787
+    }
+   ],
+   "joinsWith": "pdh_wire_vertical_n",
+   "claimKey": "pdh-024"
+  },
+  {
+   "id": "pdh_wire_ne_diag",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "X symbols from a short upright stub at (1675,953) towards the east belt at (2252,1194)",
+   "sheet": "assault",
+   "px": [
+    [
+     1675,
+     953
+    ],
+    [
+     1668,
+     966
+    ],
+    [
+     1667,
+     991
+    ],
+    [
+     1667,
+     1005
+    ],
+    [
+     1678,
+     1013
+    ],
+    [
+     1704,
+     1019
+    ],
+    [
+     1736,
+     1028
+    ],
+    [
+     1767,
+     1038
+    ],
+    [
+     1798,
+     1046
+    ],
+    [
+     1828,
+     1055
+    ],
+    [
+     1870,
+     1069
+    ],
+    [
+     1911,
+     1083
+    ],
+    [
+     1943,
+     1092
+    ],
+    [
+     1976,
+     1105
+    ],
+    [
+     2011,
+     1116
+    ],
+    [
+     2048,
+     1127
+    ],
+    [
+     2081,
+     1138
+    ],
+    [
+     2122,
+     1151
+    ],
+    [
+     2152,
+     1161
+    ],
+    [
+     2183,
+     1170
+    ],
+    [
+     2213,
+     1179
+    ],
+    [
+     2241,
+     1190
+    ],
+    [
+     2252,
+     1194
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3927236,
+     "lon": -0.99116
+    },
+    {
+     "lat": 49.3927606,
+     "lon": -0.9911282
+    },
+    {
+     "lat": 49.3928341,
+     "lon": -0.9911277
+    },
+    {
+     "lat": 49.3928753,
+     "lon": -0.9911301
+    },
+    {
+     "lat": 49.3929008,
+     "lon": -0.991185
+    },
+    {
+     "lat": 49.3929232,
+     "lon": -0.9913125
+    },
+    {
+     "lat": 49.3929555,
+     "lon": -0.9914697
+    },
+    {
+     "lat": 49.3929905,
+     "lon": -0.9916222
+    },
+    {
+     "lat": 49.3930196,
+     "lon": -0.9917744
+    },
+    {
+     "lat": 49.3930515,
+     "lon": -0.9919218
+    },
+    {
+     "lat": 49.3931003,
+     "lon": -0.9921285
+    },
+    {
+     "lat": 49.3931489,
+     "lon": -0.9923304
+    },
+    {
+     "lat": 49.3931812,
+     "lon": -0.9924876
+    },
+    {
+     "lat": 49.3932254,
+     "lon": -0.9926503
+    },
+    {
+     "lat": 49.3932641,
+     "lon": -0.9928225
+    },
+    {
+     "lat": 49.3933032,
+     "lon": -0.9930043
+    },
+    {
+     "lat": 49.3933415,
+     "lon": -0.9931667
+    },
+    {
+     "lat": 49.3933872,
+     "lon": -0.9933684
+    },
+    {
+     "lat": 49.393422,
+     "lon": -0.993516
+    },
+    {
+     "lat": 49.3934541,
+     "lon": -0.9936684
+    },
+    {
+     "lat": 49.393486,
+     "lon": -0.9938158
+    },
+    {
+     "lat": 49.3935235,
+     "lon": -0.9939539
+    },
+    {
+     "lat": 49.3935372,
+     "lon": -0.9940081
+    }
+   ],
+   "claimKey": "pdh-025"
+  },
+  {
+   "id": "pdh_wire_east_n",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "X symbols from the belt at (2325,903) across to (3125,1086) and then straight down to the cliff line at (3133,1335)",
+   "sheet": "assault",
+   "px": [
+    [
+     2325,
+     903
+    ],
+    [
+     2385,
+     905
+    ],
+    [
+     2450,
+     907
+    ],
+    [
+     2510,
+     910
+    ],
+    [
+     2570,
+     911
+    ],
+    [
+     2625,
+     914
+    ],
+    [
+     2645,
+     922
+    ],
+    [
+     2670,
+     930
+    ],
+    [
+     2695,
+     940
+    ],
+    [
+     2720,
+     949
+    ],
+    [
+     2745,
+     957
+    ],
+    [
+     2770,
+     966
+    ],
+    [
+     2795,
+     975
+    ],
+    [
+     2836,
+     984
+    ],
+    [
+     2858,
+     995
+    ],
+    [
+     2884,
+     1004
+    ],
+    [
+     2930,
+     1021
+    ],
+    [
+     2971,
+     1034
+    ],
+    [
+     3010,
+     1045
+    ],
+    [
+     3054,
+     1062
+    ],
+    [
+     3097,
+     1078
+    ],
+    [
+     3125,
+     1086
+    ],
+    [
+     3134,
+     1100
+    ],
+    [
+     3134,
+     1250
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3926932,
+     "lon": -0.9943124
+    },
+    {
+     "lat": 49.3927098,
+     "lon": -0.9946046
+    },
+    {
+     "lat": 49.3927274,
+     "lon": -0.994921
+    },
+    {
+     "lat": 49.392747,
+     "lon": -0.9952134
+    },
+    {
+     "lat": 49.3927608,
+     "lon": -0.9955053
+    },
+    {
+     "lat": 49.3927795,
+     "lon": -0.9957733
+    },
+    {
+     "lat": 49.3928067,
+     "lon": -0.995872
+    },
+    {
+     "lat": 49.3928347,
+     "lon": -0.995995
+    },
+    {
+     "lat": 49.3928687,
+     "lon": -0.9961183
+    },
+    {
+     "lat": 49.3928997,
+     "lon": -0.9962414
+    },
+    {
+     "lat": 49.3929277,
+     "lon": -0.9963644
+    },
+    {
+     "lat": 49.3929588,
+     "lon": -0.9964876
+    },
+    {
+     "lat": 49.3929898,
+     "lon": -0.9966107
+    },
+    {
+     "lat": 49.3930236,
+     "lon": -0.9968117
+    },
+    {
+     "lat": 49.39306,
+     "lon": -0.9969206
+    },
+    {
+     "lat": 49.3930912,
+     "lon": -0.9970486
+    },
+    {
+     "lat": 49.3931495,
+     "lon": -0.9972753
+    },
+    {
+     "lat": 49.3931952,
+     "lon": -0.997477
+    },
+    {
+     "lat": 49.3932346,
+     "lon": -0.9976685
+    },
+    {
+     "lat": 49.3932926,
+     "lon": -0.9978855
+    },
+    {
+     "lat": 49.3933475,
+     "lon": -0.9980974
+    },
+    {
+     "lat": 49.3933761,
+     "lon": -0.998235
+    },
+    {
+     "lat": 49.3934189,
+     "lon": -0.9982812
+    },
+    {
+     "lat": 49.3938608,
+     "lon": -0.9983073
+    }
+   ],
+   "farField": true,
+   "joinsWith": "pdh_wire_east_s",
+   "claimKey": "pdh-026"
+  },
+  {
+   "id": "pdh_wire_east_s",
+   "kind": "WIRE",
+   "legend": "Wire: a row of X symbols (legend, 4. Obstacles)",
+   "means": "a line of wire as the Allied interpreters plotted it from the 8 March 1944 air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "X symbols from the belt at (2325,903) across to (3125,1086) and then straight down to the cliff line at (3133,1335)",
+   "sheet": "assault",
+   "px": [
+    [
+     3134,
+     1250
+    ],
+    [
+     3133,
+     1335
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3937057,
+     "lon": -0.9987492
+    },
+    {
+     "lat": 49.393995,
+     "lon": -0.9987092
+    }
+   ],
+   "farField": true,
+   "joinsWith": "pdh_wire_east_n",
+   "claimKey": "pdh-027"
+  },
+  {
+   "id": "pdh_mines_west_s",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "4 ROWS OF MINES",
+   "note": "the sheet prints \"4 ROWS OF MINES\" with a leader to this belt at its cliff end, (440,1730). a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     420,
+     1790
+    ],
+    [
+     428,
+     1700
+    ],
+    [
+     441,
+     1600
+    ],
+    [
+     452,
+     1500
+    ],
+    [
+     472,
+     1400
+    ],
+    [
+     497,
+     1250
+    ],
+    [
+     497,
+     1250
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3954994,
+     "lon": -0.9847121
+    },
+    {
+     "lat": 49.3951933,
+     "lon": -0.9847899
+    },
+    {
+     "lat": 49.3948532,
+     "lon": -0.9848972
+    },
+    {
+     "lat": 49.3945131,
+     "lon": -0.9849943
+    },
+    {
+     "lat": 49.3941731,
+     "lon": -0.9851373
+    },
+    {
+     "lat": 49.3936631,
+     "lon": -0.9853263
+    },
+    {
+     "lat": 49.3936631,
+     "lon": -0.9853263
+    }
+   ],
+   "joinsWith": "pdh_mines_west_n",
+   "claimKey": "pdh-028"
+  },
+  {
+   "id": "pdh_mines_west_n",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "4 ROWS OF MINES",
+   "note": "the sheet prints \"4 ROWS OF MINES\" with a leader to this belt at its cliff end, (440,1730). a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     497,
+     1250
+    ],
+    [
+     497,
+     1100
+    ],
+    [
+     498,
+     1000
+    ],
+    [
+     500,
+     900
+    ],
+    [
+     500,
+     840
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3933866,
+     "lon": -0.9854828
+    },
+    {
+     "lat": 49.3929447,
+     "lon": -0.9854566
+    },
+    {
+     "lat": 49.3926503,
+     "lon": -0.9854441
+    },
+    {
+     "lat": 49.3923561,
+     "lon": -0.9854363
+    },
+    {
+     "lat": 49.3921794,
+     "lon": -0.9854259
+    }
+   ],
+   "joinsWith": "pdh_mines_west_s",
+   "claimKey": "pdh-029"
+  },
+  {
+   "id": "pdh_mines_north",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     500,
+     840
+    ],
+    [
+     560,
+     880
+    ],
+    [
+     640,
+     905
+    ],
+    [
+     800,
+     902
+    ],
+    [
+     980,
+     892
+    ],
+    [
+     1005,
+     860
+    ],
+    [
+     1030,
+     770
+    ],
+    [
+     1060,
+     690
+    ],
+    [
+     1085,
+     650
+    ],
+    [
+     1150,
+     640
+    ],
+    [
+     1240,
+     630
+    ],
+    [
+     1245,
+     500
+    ],
+    [
+     1242,
+     400
+    ],
+    [
+     1250,
+     372
+    ],
+    [
+     1400,
+     362
+    ],
+    [
+     1590,
+     348
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3921794,
+     "lon": -0.9854259
+    },
+    {
+     "lat": 49.392308,
+     "lon": -0.9857247
+    },
+    {
+     "lat": 49.392396,
+     "lon": -0.9861181
+    },
+    {
+     "lat": 49.392416,
+     "lon": -0.9868957
+    },
+    {
+     "lat": 49.3924189,
+     "lon": -0.9877693
+    },
+    {
+     "lat": 49.3923291,
+     "lon": -0.9878853
+    },
+    {
+     "lat": 49.3920685,
+     "lon": -0.9879912
+    },
+    {
+     "lat": 49.3918382,
+     "lon": -0.9881232
+    },
+    {
+     "lat": 49.3917249,
+     "lon": -0.9882378
+    },
+    {
+     "lat": 49.3917071,
+     "lon": -0.9885522
+    },
+    {
+     "lat": 49.3916938,
+     "lon": -0.9889881
+    },
+    {
+     "lat": 49.3913118,
+     "lon": -0.9889898
+    },
+    {
+     "lat": 49.3910167,
+     "lon": -0.9889578
+    },
+    {
+     "lat": 49.3909356,
+     "lon": -0.9889918
+    },
+    {
+     "lat": 49.3909332,
+     "lon": -0.9897195
+    },
+    {
+     "lat": 49.3909261,
+     "lon": -0.9906411
+    }
+   ],
+   "claimKey": "pdh-030"
+  },
+  {
+   "id": "pdh_mines_ne",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     1590,
+     348
+    ],
+    [
+     1640,
+     335
+    ],
+    [
+     1700,
+     385
+    ],
+    [
+     1750,
+     435
+    ],
+    [
+     1900,
+     445
+    ],
+    [
+     2100,
+     462
+    ],
+    [
+     2330,
+     482
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3909261,
+     "lon": -0.9906411
+    },
+    {
+     "lat": 49.3908968,
+     "lon": -0.990882
+    },
+    {
+     "lat": 49.3910549,
+     "lon": -0.9911825
+    },
+    {
+     "lat": 49.3912111,
+     "lon": -0.9914344
+    },
+    {
+     "lat": 49.3912676,
+     "lon": -0.9921657
+    },
+    {
+     "lat": 49.3913536,
+     "lon": -0.9931413
+    },
+    {
+     "lat": 49.3914539,
+     "lon": -0.9942633
+    }
+   ],
+   "claimKey": "pdh-031"
+  },
+  {
+   "id": "pdh_mines_east_n",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "4 ROWS OF MINES",
+   "note": "the sheet prints \"4 ROWS OF MINES\" with a leader to this belt at (2390,1400), just before it meets the west cliff line. a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     2330,
+     482
+    ],
+    [
+     2340,
+     600
+    ],
+    [
+     2335,
+     760
+    ],
+    [
+     2318,
+     860
+    ],
+    [
+     2290,
+     1000
+    ],
+    [
+     2250,
+     1150
+    ],
+    [
+     2290,
+     1180
+    ],
+    [
+     2322,
+     1250
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3914539,
+     "lon": -0.9942633
+    },
+    {
+     "lat": 49.3918033,
+     "lon": -0.9943325
+    },
+    {
+     "lat": 49.3922737,
+     "lon": -0.9943361
+    },
+    {
+     "lat": 49.3925652,
+     "lon": -0.9942709
+    },
+    {
+     "lat": 49.3929726,
+     "lon": -0.9941591
+    },
+    {
+     "lat": 49.3934073,
+     "lon": -0.9939907
+    },
+    {
+     "lat": 49.3935028,
+     "lon": -0.9941905
+    },
+    {
+     "lat": 49.3937148,
+     "lon": -0.9943583
+    }
+   ],
+   "joinsWith": "pdh_mines_east_s",
+   "claimKey": "pdh-032"
+  },
+  {
+   "id": "pdh_mines_east_s",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "4 ROWS OF MINES",
+   "note": "the sheet prints \"4 ROWS OF MINES\" with a leader to this belt at (2390,1400), just before it meets the west cliff line. a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     2322,
+     1250
+    ],
+    [
+     2340,
+     1290
+    ],
+    [
+     2368,
+     1400
+    ],
+    [
+     2362,
+     1495
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3936926,
+     "lon": -0.994616
+    },
+    {
+     "lat": 49.393829,
+     "lon": -0.9946911
+    },
+    {
+     "lat": 49.3942038,
+     "lon": -0.9947884
+    },
+    {
+     "lat": 49.3945269,
+     "lon": -0.9947187
+    }
+   ],
+   "joinsWith": "pdh_mines_east_n",
+   "claimKey": "pdh-033"
+  },
+  {
+   "id": "pdh_mines_inner_n",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "an inner belt: from the camouflaged area round to the west, then south-west down to the east cliff line at (660,1865). a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     1343,
+     987
+    ],
+    [
+     1317,
+     1005
+    ],
+    [
+     1263,
+     1050
+    ],
+    [
+     1197,
+     1083
+    ],
+    [
+     1143,
+     1107
+    ],
+    [
+     1117,
+     1103
+    ],
+    [
+     1070,
+     1077
+    ],
+    [
+     1010,
+     1070
+    ],
+    [
+     977,
+     1083
+    ],
+    [
+     940,
+     1135
+    ],
+    [
+     925,
+     1200
+    ],
+    [
+     929,
+     1250
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.392764,
+     "lon": -0.9895513
+    },
+    {
+     "lat": 49.3928124,
+     "lon": -0.989428
+    },
+    {
+     "lat": 49.3929352,
+     "lon": -0.9891732
+    },
+    {
+     "lat": 49.3930205,
+     "lon": -0.988858
+    },
+    {
+     "lat": 49.3930815,
+     "lon": -0.9885995
+    },
+    {
+     "lat": 49.3930651,
+     "lon": -0.9884724
+    },
+    {
+     "lat": 49.39298,
+     "lon": -0.9882393
+    },
+    {
+     "lat": 49.3929486,
+     "lon": -0.9879463
+    },
+    {
+     "lat": 49.392981,
+     "lon": -0.9877881
+    },
+    {
+     "lat": 49.3931275,
+     "lon": -0.9876172
+    },
+    {
+     "lat": 49.3933163,
+     "lon": -0.9875556
+    },
+    {
+     "lat": 49.3934643,
+     "lon": -0.9875837
+    }
+   ],
+   "joinsWith": "pdh_mines_inner_s",
+   "claimKey": "pdh-034"
+  },
+  {
+   "id": "pdh_mines_inner_s",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "an inner belt: from the camouflaged area round to the west, then south-west down to the east cliff line at (660,1865). a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     929,
+     1250
+    ],
+    [
+     930,
+     1270
+    ],
+    [
+     860,
+     1360
+    ],
+    [
+     790,
+     1430
+    ],
+    [
+     700,
+     1520
+    ],
+    [
+     640,
+     1600
+    ],
+    [
+     630,
+     1700
+    ],
+    [
+     640,
+     1800
+    ],
+    [
+     660,
+     1865
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3936701,
+     "lon": -0.9875253
+    },
+    {
+     "lat": 49.3937381,
+     "lon": -0.9875221
+    },
+    {
+     "lat": 49.3940433,
+     "lon": -0.9871288
+    },
+    {
+     "lat": 49.3942803,
+     "lon": -0.9867436
+    },
+    {
+     "lat": 49.3945851,
+     "lon": -0.9862485
+    },
+    {
+     "lat": 49.3948564,
+     "lon": -0.9859101
+    },
+    {
+     "lat": 49.3951965,
+     "lon": -0.9858181
+    },
+    {
+     "lat": 49.395537,
+     "lon": -0.9858278
+    },
+    {
+     "lat": 49.3957585,
+     "lon": -0.9859029
+    }
+   ],
+   "joinsWith": "pdh_mines_inner_n",
+   "claimKey": "pdh-035"
+  },
+  {
+   "id": "pdh_mines_arc",
+   "kind": "MINEFIELD",
+   "legend": "\"4 ROWS OF MINES\" (printed on the sheet against belts of this style); legend 5 Minefields shows mines as arcs",
+   "means": "a belt of wire and mines (four rows, as the sheet's own note says) as the interpreters plotted it",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a short arc belt north of the camouflaged area, ending at the road. a band of X symbols with arc symbols along it (wire and mines drawn together); the sheet prints \"4 ROWS OF MINES\" with a leader to a belt of this kind",
+   "sheet": "assault",
+   "px": [
+    [
+     1317,
+     990
+    ],
+    [
+     1308,
+     930
+    ],
+    [
+     1330,
+     880
+    ],
+    [
+     1400,
+     830
+    ],
+    [
+     1480,
+     790
+    ],
+    [
+     1550,
+     820
+    ],
+    [
+     1565,
+     850
+    ]
+   ],
+   "fit": "north",
+   "path": [
+    {
+     "lat": 49.3927682,
+     "lon": -0.9894254
+    },
+    {
+     "lat": 49.3925898,
+     "lon": -0.9893711
+    },
+    {
+     "lat": 49.3924465,
+     "lon": -0.9894694
+    },
+    {
+     "lat": 49.3923118,
+     "lon": -0.9898011
+    },
+    {
+     "lat": 49.3922083,
+     "lon": -0.9901832
+    },
+    {
+     "lat": 49.3923093,
+     "lon": -0.9905289
+    },
+    {
+     "lat": 49.3924004,
+     "lon": -0.9906071
+    }
+   ],
+   "claimKey": "pdh-036"
+  },
+  {
+   "id": "pdh_comm_a",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced",
+   "sheet": "assault",
+   "px": [
+    [
+     1070,
+     1895
+    ],
+    [
+     1110,
+     1915
+    ],
+    [
+     1150,
+     1935
+    ],
+    [
+     1175,
+     1950
+    ],
+    [
+     1190,
+     1975
+    ],
+    [
+     1185,
+     2000
+    ],
+    [
+     1190,
+     2030
+    ],
+    [
+     1192,
+     2060
+    ],
+    [
+     1205,
+     2095
+    ],
+    [
+     1212,
+     2112
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3958672,
+     "lon": -0.9879775
+    },
+    {
+     "lat": 49.3959359,
+     "lon": -0.9881729
+    },
+    {
+     "lat": 49.3960046,
+     "lon": -0.9883683
+    },
+    {
+     "lat": 49.3960561,
+     "lon": -0.9884894
+    },
+    {
+     "lat": 49.3961414,
+     "lon": -0.9885554
+    },
+    {
+     "lat": 49.3962264,
+     "lon": -0.9885197
+    },
+    {
+     "lat": 49.3963285,
+     "lon": -0.9885328
+    },
+    {
+     "lat": 49.3964306,
+     "lon": -0.9885306
+    },
+    {
+     "lat": 49.39655,
+     "lon": -0.9885824
+    },
+    {
+     "lat": 49.3966079,
+     "lon": -0.988611
+    }
+   ],
+   "claimKey": "pdh-037"
+  },
+  {
+   "id": "pdh_comm_b",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; it passes the gun emplacement lettered A at (1288,2005)",
+   "sheet": "assault",
+   "px": [
+    [
+     1197,
+     2040
+    ],
+    [
+     1232,
+     2033
+    ],
+    [
+     1262,
+     2025
+    ],
+    [
+     1290,
+     2008
+    ],
+    [
+     1308,
+     2000
+    ],
+    [
+     1335,
+     1990
+    ],
+    [
+     1355,
+     1975
+    ],
+    [
+     1368,
+     1955
+    ],
+    [
+     1385,
+     1935
+    ],
+    [
+     1388,
+     1920
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3963627,
+     "lon": -0.9885643
+    },
+    {
+     "lat": 49.3963394,
+     "lon": -0.9887454
+    },
+    {
+     "lat": 49.3963127,
+     "lon": -0.9889014
+    },
+    {
+     "lat": 49.3962553,
+     "lon": -0.9890509
+    },
+    {
+     "lat": 49.3962283,
+     "lon": -0.9891458
+    },
+    {
+     "lat": 49.3961948,
+     "lon": -0.9892874
+    },
+    {
+     "lat": 49.396144,
+     "lon": -0.9893953
+    },
+    {
+     "lat": 49.3960762,
+     "lon": -0.9894697
+    },
+    {
+     "lat": 49.3960084,
+     "lon": -0.9895645
+    },
+    {
+     "lat": 49.3959574,
+     "lon": -0.9895859
+    }
+   ],
+   "claimKey": "pdh-038"
+  },
+  {
+   "id": "pdh_comm_c",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; from the gun in concrete at (1417,1898) south to the boxed post at (1480,2322)",
+   "sheet": "assault",
+   "px": [
+    [
+     1440,
+     1930
+    ],
+    [
+     1456,
+     1962
+    ],
+    [
+     1452,
+     1992
+    ],
+    [
+     1457,
+     2018
+    ],
+    [
+     1450,
+     2045
+    ],
+    [
+     1457,
+     2068
+    ],
+    [
+     1450,
+     2100
+    ],
+    [
+     1466,
+     2128
+    ],
+    [
+     1478,
+     2160
+    ],
+    [
+     1486,
+     2189
+    ],
+    [
+     1480,
+     2220
+    ],
+    [
+     1485,
+     2255
+    ],
+    [
+     1480,
+     2290
+    ],
+    [
+     1480,
+     2312
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3959923,
+     "lon": -0.9898465
+    },
+    {
+     "lat": 49.3961014,
+     "lon": -0.9899148
+    },
+    {
+     "lat": 49.3962035,
+     "lon": -0.9898821
+    },
+    {
+     "lat": 49.396292,
+     "lon": -0.9898968
+    },
+    {
+     "lat": 49.3963838,
+     "lon": -0.9898501
+    },
+    {
+     "lat": 49.3964622,
+     "lon": -0.9898763
+    },
+    {
+     "lat": 49.3965709,
+     "lon": -0.9898275
+    },
+    {
+     "lat": 49.3966665,
+     "lon": -0.9898974
+    },
+    {
+     "lat": 49.3967756,
+     "lon": -0.9899453
+    },
+    {
+     "lat": 49.3968744,
+     "lon": -0.9899741
+    },
+    {
+     "lat": 49.3969798,
+     "lon": -0.9899308
+    },
+    {
+     "lat": 49.3970989,
+     "lon": -0.9899418
+    },
+    {
+     "lat": 49.397218,
+     "lon": -0.989902
+    },
+    {
+     "lat": 49.3972928,
+     "lon": -0.9898929
+    }
+   ],
+   "claimKey": "pdh-039"
+  },
+  {
+   "id": "pdh_comm_d",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; a branch of the last to the west cliff line",
+   "sheet": "assault",
+   "px": [
+    [
+     1486,
+     2189
+    ],
+    [
+     1500,
+     2182
+    ],
+    [
+     1518,
+     2168
+    ],
+    [
+     1540,
+     2165
+    ],
+    [
+     1560,
+     2150
+    ],
+    [
+     1580,
+     2135
+    ],
+    [
+     1595,
+     2128
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3968744,
+     "lon": -0.9899741
+    },
+    {
+     "lat": 49.3968508,
+     "lon": -0.9900482
+    },
+    {
+     "lat": 49.3968034,
+     "lon": -0.9901456
+    },
+    {
+     "lat": 49.3967936,
+     "lon": -0.9902588
+    },
+    {
+     "lat": 49.3967429,
+     "lon": -0.9903668
+    },
+    {
+     "lat": 49.3966921,
+     "lon": -0.9904748
+    },
+    {
+     "lat": 49.3966686,
+     "lon": -0.990554
+    }
+   ],
+   "claimKey": "pdh-040"
+  },
+  {
+   "id": "pdh_comm_e",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; round the gun emplacement lettered A at (1661,1525)",
+   "sheet": "assault",
+   "px": [
+    [
+     1620,
+     1478
+    ],
+    [
+     1655,
+     1488
+    ],
+    [
+     1690,
+     1475
+    ],
+    [
+     1712,
+     1495
+    ],
+    [
+     1710,
+     1520
+    ],
+    [
+     1690,
+     1540
+    ],
+    [
+     1672,
+     1545
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3944571,
+     "lon": -0.9909488
+    },
+    {
+     "lat": 49.3944917,
+     "lon": -0.9911228
+    },
+    {
+     "lat": 49.394448,
+     "lon": -0.9913063
+    },
+    {
+     "lat": 49.3945164,
+     "lon": -0.9914101
+    },
+    {
+     "lat": 49.3946015,
+     "lon": -0.9913896
+    },
+    {
+     "lat": 49.3946692,
+     "lon": -0.9912796
+    },
+    {
+     "lat": 49.3946859,
+     "lon": -0.9911859
+    }
+   ],
+   "claimKey": "pdh-041"
+  },
+  {
+   "id": "pdh_comm_f",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; from the gun in concrete at (1664,1569) south-west and then west to the gun in concrete at (1417,1898)",
+   "sheet": "assault",
+   "px": [
+    [
+     1661,
+     1595
+    ],
+    [
+     1645,
+     1610
+    ],
+    [
+     1625,
+     1640
+    ],
+    [
+     1625,
+     1690
+    ],
+    [
+     1614,
+     1711
+    ],
+    [
+     1600,
+     1733
+    ],
+    [
+     1612,
+     1753
+    ],
+    [
+     1598,
+     1778
+    ],
+    [
+     1603,
+     1806
+    ],
+    [
+     1583,
+     1811
+    ],
+    [
+     1556,
+     1808
+    ],
+    [
+     1528,
+     1814
+    ],
+    [
+     1489,
+     1822
+    ],
+    [
+     1467,
+     1817
+    ],
+    [
+     1444,
+     1822
+    ],
+    [
+     1422,
+     1817
+    ],
+    [
+     1403,
+     1830
+    ],
+    [
+     1414,
+     1853
+    ],
+    [
+     1411,
+     1872
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3948559,
+     "lon": -0.9911093
+    },
+    {
+     "lat": 49.3949067,
+     "lon": -0.9910217
+    },
+    {
+     "lat": 49.3950084,
+     "lon": -0.9909076
+    },
+    {
+     "lat": 49.3951786,
+     "lon": -0.990887
+    },
+    {
+     "lat": 49.3952499,
+     "lon": -0.9908223
+    },
+    {
+     "lat": 49.3953245,
+     "lon": -0.990742
+    },
+    {
+     "lat": 49.3953928,
+     "lon": -0.9907949
+    },
+    {
+     "lat": 49.3954776,
+     "lon": -0.9907133
+    },
+    {
+     "lat": 49.395573,
+     "lon": -0.9907273
+    },
+    {
+     "lat": 49.3955897,
+     "lon": -0.9906234
+    },
+    {
+     "lat": 49.395579,
+     "lon": -0.9904872
+    },
+    {
+     "lat": 49.395599,
+     "lon": -0.9903422
+    },
+    {
+     "lat": 49.3956256,
+     "lon": -0.9901404
+    },
+    {
+     "lat": 49.3956082,
+     "lon": -0.9900305
+    },
+    {
+     "lat": 49.3956248,
+     "lon": -0.9899113
+    },
+    {
+     "lat": 49.3956075,
+     "lon": -0.9898014
+    },
+    {
+     "lat": 49.3956514,
+     "lon": -0.9896993
+    },
+    {
+     "lat": 49.3957298,
+     "lon": -0.9897459
+    },
+    {
+     "lat": 49.3957944,
+     "lon": -0.9897228
+    }
+   ],
+   "claimKey": "pdh-042"
+  },
+  {
+   "id": "pdh_comm_g",
+   "kind": "COMMUNICATION",
+   "legend": "Communication trench: a zigzag line (legend, 2(a) Field Defences)",
+   "means": "a communication trench as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "the sheet's sawtooth line (legend: communication trench); the centre line of the zigzag is traced; between the shelter at (983,1744) and the gun in concrete at (1025,1884)",
+   "sheet": "assault",
+   "px": [
+    [
+     1005,
+     1758
+    ],
+    [
+     1015,
+     1775
+    ],
+    [
+     997,
+     1790
+    ],
+    [
+     1005,
+     1812
+    ],
+    [
+     990,
+     1833
+    ],
+    [
+     1000,
+     1853
+    ]
+   ],
+   "fit": "core",
+   "path": [
+    {
+     "lat": 49.3954,
+     "lon": -0.9877031
+    },
+    {
+     "lat": 49.395458,
+     "lon": -0.987747
+    },
+    {
+     "lat": 49.3955087,
+     "lon": -0.9876492
+    },
+    {
+     "lat": 49.3955837,
+     "lon": -0.9876808
+    },
+    {
+     "lat": 49.3956549,
+     "lon": -0.9875958
+    },
+    {
+     "lat": 49.3957231,
+     "lon": -0.9876385
+    }
+   ],
+   "claimKey": "pdh-043"
+  },
+  {
+   "id": "pdh_gun_conc_1",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    922,
+    1600
+   ],
+   "position": {
+    "lat": 49.394861,
+    "lon": -0.9873456
+   },
+   "claimKey": "pdh-044"
+  },
+  {
+   "id": "pdh_gun_conc_2",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1025,
+    1884
+   ],
+   "position": {
+    "lat": 49.395829,
+    "lon": -0.987753
+   },
+   "claimKey": "pdh-045"
+  },
+  {
+   "id": "pdh_gun_conc_3",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1417,
+    1898
+   ],
+   "position": {
+    "lat": 49.395883,
+    "lon": -0.9897426
+   },
+   "claimKey": "pdh-046"
+  },
+  {
+   "id": "pdh_gun_conc_4",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1664,
+    1569
+   ],
+   "position": {
+    "lat": 49.3947675,
+    "lon": -0.9911353
+   },
+   "claimKey": "pdh-047"
+  },
+  {
+   "id": "pdh_gun_conc_5",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1503,
+    1750
+   ],
+   "position": {
+    "lat": 49.3953808,
+    "lon": -0.9902413
+   },
+   "claimKey": "pdh-048"
+  },
+  {
+   "id": "pdh_gun_conc_6",
+   "kind": "CASEMATE",
+   "legend": "Gun in concrete or armoured turret / Gun-casemate (legend, 3(a) Weapons and 2(b) Concrete Defences): a bar with legs over a boxed cross",
+   "means": "a concrete gun position of unstated calibre as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "gun in concrete (no calibre printed)",
+   "note": "a bar with legs over a boxed cross, as drawn on the sheet (legend: gun in concrete or armoured turret, open-position bar and legs); no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1178,
+    2094
+   ],
+   "position": {
+    "lat": 49.3965461,
+    "lon": -0.9884454
+   },
+   "claimKey": "pdh-049"
+  },
+  {
+   "id": "pdh_gun_A_1",
+   "kind": "BATTERY",
+   "legend": "Gun-emplacement: an arch (legend, 2(a)); here lettered A, which the legend does not explain",
+   "means": "a gun emplacement as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "A",
+   "note": "an arch symbol with the letter A inside; the legend gives the arch alone as an unoccupied gun emplacement, and does not explain the letter",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    975,
+    1805
+   ],
+   "position": {
+    "lat": 49.3955594,
+    "lon": -0.987531
+   },
+   "claimKey": "pdh-050"
+  },
+  {
+   "id": "pdh_gun_A_2",
+   "kind": "BATTERY",
+   "legend": "Gun-emplacement: an arch (legend, 2(a)); here lettered A, which the legend does not explain",
+   "means": "a gun emplacement as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "A",
+   "note": "an arch symbol with the letter A inside; the legend gives the arch alone as an unoccupied gun emplacement, and does not explain the letter",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1336,
+    1828
+   ],
+   "position": {
+    "lat": 49.3956435,
+    "lon": -0.9893591
+   },
+   "claimKey": "pdh-051"
+  },
+  {
+   "id": "pdh_gun_A_3",
+   "kind": "BATTERY",
+   "legend": "Gun-emplacement: an arch (legend, 2(a)); here lettered A, which the legend does not explain",
+   "means": "a gun emplacement as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "A",
+   "note": "an arch symbol with the letter A inside; the legend gives the arch alone as an unoccupied gun emplacement, and does not explain the letter",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1476,
+    1689
+   ],
+   "position": {
+    "lat": 49.3951728,
+    "lon": -0.9901289
+   },
+   "claimKey": "pdh-052"
+  },
+  {
+   "id": "pdh_gun_A_4",
+   "kind": "BATTERY",
+   "legend": "Gun-emplacement: an arch (legend, 2(a)); here lettered A, which the legend does not explain",
+   "means": "a gun emplacement as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "A",
+   "note": "an arch symbol with the letter A inside; the legend gives the arch alone as an unoccupied gun emplacement, and does not explain the letter",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1661,
+    1525
+   ],
+   "position": {
+    "lat": 49.3946177,
+    "lon": -0.9911381
+   },
+   "claimKey": "pdh-053"
+  },
+  {
+   "id": "pdh_gun_A_5",
+   "kind": "BATTERY",
+   "legend": "Gun-emplacement: an arch (legend, 2(a)); here lettered A, which the legend does not explain",
+   "means": "a gun emplacement as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "A",
+   "note": "an arch symbol with the letter A inside; the legend gives the arch alone as an unoccupied gun emplacement, and does not explain the letter",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1288,
+    2005
+   ],
+   "position": {
+    "lat": 49.396245,
+    "lon": -0.9890419
+   },
+   "claimKey": "pdh-054"
+  },
+  {
+   "id": "pdh_aa_1",
+   "kind": "BATTERY",
+   "legend": "AA gun: a circle with bars (legend, 3(a) Weapons)",
+   "means": "an anti-aircraft gun position as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "AA gun symbol",
+   "gun": "AA (calibre not printed)",
+   "note": "a circle with bars (legend: AA gun) on a bar with legs, with an arrow below; no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    886,
+    1940
+   ],
+   "position": {
+    "lat": 49.3960174,
+    "lon": -0.9870224
+   },
+   "claimKey": "pdh-055"
+  },
+  {
+   "id": "pdh_aa_2",
+   "kind": "BATTERY",
+   "legend": "AA gun: a circle with bars (legend, 3(a) Weapons)",
+   "means": "an anti-aircraft gun position as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "AA gun symbol",
+   "gun": "AA (calibre not printed)",
+   "note": "a circle with bars (legend: AA gun) on a bar with legs, with an arrow below; no calibre is printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    2220,
+    1543
+   ],
+   "position": {
+    "lat": 49.394688,
+    "lon": -0.9939762
+   },
+   "claimKey": "pdh-056"
+  },
+  {
+   "id": "pdh_shelter_1",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    973,
+    1683
+   ],
+   "position": {
+    "lat": 49.3951442,
+    "lon": -0.987571
+   },
+   "claimKey": "pdh-057"
+  },
+  {
+   "id": "pdh_shelter_2",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    983,
+    1744
+   ],
+   "position": {
+    "lat": 49.395352,
+    "lon": -0.9875968
+   },
+   "claimKey": "pdh-058"
+  },
+  {
+   "id": "pdh_shelter_3",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1156,
+    1919
+   ],
+   "position": {
+    "lat": 49.3959503,
+    "lon": -0.9884054
+   },
+   "claimKey": "pdh-059"
+  },
+  {
+   "id": "pdh_shelter_4",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1383,
+    1543
+   ],
+   "position": {
+    "lat": 49.3946744,
+    "lon": -0.9897156
+   },
+   "claimKey": "pdh-060"
+  },
+  {
+   "id": "pdh_shelter_5",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1426,
+    1457
+   ],
+   "position": {
+    "lat": 49.3943825,
+    "lon": -0.9899699
+   },
+   "claimKey": "pdh-061"
+  },
+  {
+   "id": "pdh_shelter_6",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1611,
+    1462
+   ],
+   "position": {
+    "lat": 49.3944025,
+    "lon": -0.9909095
+   },
+   "claimKey": "pdh-062"
+  },
+  {
+   "id": "pdh_shelter_7",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1664,
+    1705
+   ],
+   "position": {
+    "lat": 49.3952303,
+    "lon": -0.9910793
+   },
+   "claimKey": "pdh-063"
+  },
+  {
+   "id": "pdh_shelter_8",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter); the type number the legend says is printed on its left is not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1289,
+    2108
+   ],
+   "position": {
+    "lat": 49.3965956,
+    "lon": -0.9890046
+   },
+   "claimKey": "pdh-064"
+  },
+  {
+   "id": "pdh_shelter_long",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter (long)",
+   "note": "a tall narrow rectangle, no lettering",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1485,
+    1371
+   ],
+   "position": {
+    "lat": 49.3940908,
+    "lon": -0.9903056
+   },
+   "claimKey": "pdh-065"
+  },
+  {
+   "id": "pdh_post_B_1",
+   "kind": "POST",
+   "legend": "a long rectangle lettered B (not explained in the legend)",
+   "means": "a building-sized rectangle lettered B",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "B",
+   "note": "a long rectangle lettered B, beside the road at the fork",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1491,
+    1204
+   ],
+   "position": {
+    "lat": 49.3934298,
+    "lon": -0.9903089
+   },
+   "claimKey": "pdh-066"
+  },
+  {
+   "id": "pdh_post_B_2",
+   "kind": "POST",
+   "legend": "a long rectangle lettered B (not explained in the legend)",
+   "means": "a building-sized rectangle lettered B",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "B",
+   "note": "a long rectangle lettered B",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1339,
+    1761
+   ],
+   "position": {
+    "lat": 49.3954156,
+    "lon": -0.989402
+   },
+   "claimKey": "pdh-067"
+  },
+  {
+   "id": "pdh_post_camo_box",
+   "kind": "POST",
+   "legend": "a rectangle with the printed word CAMOUFLAGED",
+   "means": "a structure the sheet calls camouflaged",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "CAMOUFLAGED",
+   "note": "a rectangle with the word CAMOUFLAGED and a leader to it",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1621,
+    1215
+   ],
+   "position": {
+    "lat": 49.3934856,
+    "lon": -0.990943
+   },
+   "claimKey": "pdh-068"
+  },
+  {
+   "id": "pdh_post_boxcross_road",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a boxed cross with an arrow below it, beside the road at the fork",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1365,
+    1209
+   ],
+   "position": {
+    "lat": 49.3934219,
+    "lon": -0.989697
+   },
+   "claimKey": "pdh-069"
+  },
+  {
+   "id": "pdh_post_boxarrow_e",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a boxed grille with an arrow pointing west, next to the gun emplacement lettered A at (1661,1525)",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1753,
+    1512
+   ],
+   "position": {
+    "lat": 49.3945749,
+    "lon": -0.9916118
+   },
+   "claimKey": "pdh-070"
+  },
+  {
+   "id": "pdh_post_tip_box",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a boxed post with an arrow pointing to the cliff line, at the end of the long communication trench",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1480,
+    2322
+   ],
+   "position": {
+    "lat": 49.3973269,
+    "lon": -0.9898888
+   },
+   "claimKey": "pdh-071"
+  },
+  {
+   "id": "pdh_post_tip_cross",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a cross with an arrow just above the tip of the headland",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1495,
+    2462
+   ],
+   "position": {
+    "lat": 49.3978035,
+    "lon": -0.9899075
+   },
+   "claimKey": "pdh-072"
+  },
+  {
+   "id": "pdh_post_wcliff",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a cross with an arrow at the west cliff line where a communication trench ends",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    1610,
+    2115
+   ],
+   "position": {
+    "lat": 49.3966246,
+    "lon": -0.9906357
+   },
+   "claimKey": "pdh-073"
+  },
+  {
+   "id": "pdh_post_ecliff_1",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a boxed post with an arrow pointing to the cliff line, at the cliff end of the west mine belt",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    457,
+    1805
+   ],
+   "position": {
+    "lat": 49.395551,
+    "lon": -0.9848943
+   },
+   "claimKey": "pdh-074"
+  },
+  {
+   "id": "pdh_post_ecliff_2",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a boxed cross with an arrow pointing to the cliff line, at the east cliff wire",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    688,
+    1885
+   ],
+   "position": {
+    "lat": 49.395827,
+    "lon": -0.9860372
+   },
+   "claimKey": "pdh-075"
+  },
+  {
+   "id": "pdh_post_ne_box",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a small box with an arrow pointing up, at the bend of the north-east mine belt",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1750,
+    455
+   ],
+   "position": {
+    "lat": 49.3912701,
+    "lon": -0.9914379
+   },
+   "claimKey": "pdh-076"
+  },
+  {
+   "id": "pdh_dummy_1",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    3143,
+    1033
+   ],
+   "position": {
+    "lat": 49.3932232,
+    "lon": -0.9983133
+   },
+   "farField": true,
+   "claimKey": "pdh-077"
+  },
+  {
+   "id": "pdh_dummy_2",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    3167,
+    1203
+   ],
+   "position": {
+    "lat": 49.3937283,
+    "lon": -0.9984596
+   },
+   "farField": true,
+   "claimKey": "pdh-078"
+  },
+  {
+   "id": "pdh_dummy_3",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    3233,
+    1343
+   ],
+   "position": {
+    "lat": 49.3940238,
+    "lon": -0.9992149
+   },
+   "farField": true,
+   "claimKey": "pdh-079"
+  },
+  {
+   "id": "pdh_dummy_4",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    3400,
+    1277
+   ],
+   "position": {
+    "lat": 49.3938019,
+    "lon": -1.0000921
+   },
+   "farField": true,
+   "claimKey": "pdh-080"
+  },
+  {
+   "id": "pdh_dummy_5",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    3533,
+    1177
+   ],
+   "position": {
+    "lat": 49.3937175,
+    "lon": -1.0002351
+   },
+   "farField": true,
+   "claimKey": "pdh-081"
+  },
+  {
+   "id": "pdh_dummy_6",
+   "kind": "BATTERY",
+   "legend": "Dummy: ! on the left of the symbol (legend, 1. General), on a gun symbol in open position (legend, 3(a))",
+   "means": "a gun position the interpreters marked as a dummy",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": "dummy",
+   "label": "! dummy gun position",
+   "note": "a gun symbol in open position (a bar with legs and a stem) with ! on its left (legend: dummy)",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    3700,
+    1050
+   ],
+   "position": {
+    "lat": 49.3933734,
+    "lon": -1.0010251
+   },
+   "farField": true,
+   "claimKey": "pdh-082"
+  },
+  {
+   "id": "pdh_post_boxarrows_nw",
+   "kind": "POST",
+   "legend": "a small box with an arrow or a cross (symbol not in the legend; the legend's weapon-pit and observation-post symbols are different)",
+   "means": "a small post symbol whose kind the sheet does not state",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": null,
+   "note": "a box with two arrowheads at the west end of the inner mine belt, beside the long hedge",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    990,
+    1180
+   ],
+   "position": {
+    "lat": 49.3932691,
+    "lon": -0.9878682
+   },
+   "claimKey": "pdh-083"
+  },
+  {
+   "id": "pdh_shelter_9",
+   "kind": "POST",
+   "legend": "Concrete shelter: a square (legend, 2(b) Concrete Defences)",
+   "means": "a shelter as plotted from the air photographs",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "shelter",
+   "note": "a plain square (legend: concrete shelter) just north of the west AA gun symbol; type number not printed",
+   "sheet": "assault",
+   "fit": "core",
+   "px": [
+    2218,
+    1511
+   ],
+   "position": {
+    "lat": 49.3945791,
+    "lon": -0.9939792
+   },
+   "claimKey": "pdh-084"
+  },
+  {
+   "id": "pdh_area_tps",
+   "kind": "POST",
+   "legend": "Area in military occupation: an oval lettered TPS (legend, 9. Personnel Accommodation)",
+   "means": "an area in military occupation",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "TPS",
+   "note": "an oval lettered TPS round a large black built block (legend: area in military occupation); the oval is about 260 px across",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1707,
+    637
+   ],
+   "position": {
+    "lat": 49.3917984,
+    "lon": -0.9912605
+   },
+   "radiusKm": 0.0442,
+   "claimKey": "pdh-085"
+  },
+  {
+   "id": "pdh_area_camo",
+   "kind": "POST",
+   "legend": "the printed words CAMOUFLAGED AREA - PROBABLY BARRACKS AND AMMUNITION DP, on an oval",
+   "means": "a camouflaged area the interpreters took to be barracks and an ammunition dump",
+   "side": "GERMAN",
+   "date": "1944-03-08",
+   "printedAs": null,
+   "label": "CAMOUFLAGED AREA - PROBABLY BARRACKS AND AMMUNITION DP",
+   "note": "an oval with the printed words \"CAMOUFLAGED AREA - PROBABLY BARRACKS AND AMMUNITION DP\"",
+   "sheet": "assault",
+   "fit": "north",
+   "px": [
+    1565,
+    1060
+   ],
+   "position": {
+    "lat": 49.393019,
+    "lon": -0.9906437
+   },
+   "radiusKm": 0.0339,
+   "claimKey": "pdh-086"
+  }
+ ],
+ "coast": [
+  {
+   "id": "pdh_coast_cliff_line",
+   "legend": "an unlabelled solid line",
+   "label": null,
+   "side": "NEUTRAL",
+   "date": "1944-03-08",
+   "px": [
+    [
+     150,
+     1730
+    ],
+    [
+     200,
+     1745
+    ],
+    [
+     250,
+     1765
+    ],
+    [
+     300,
+     1780
+    ],
+    [
+     350,
+     1792
+    ],
+    [
+     400,
+     1802
+    ],
+    [
+     430,
+     1812
+    ],
+    [
+     500,
+     1838
+    ],
+    [
+     550,
+     1855
+    ],
+    [
+     600,
+     1878
+    ],
+    [
+     650,
+     1898
+    ],
+    [
+     700,
+     1915
+    ],
+    [
+     800,
+     1943
+    ],
+    [
+     850,
+     1952
+    ],
+    [
+     900,
+     1967
+    ],
+    [
+     1000,
+     2022
+    ],
+    [
+     1050,
+     2060
+    ],
+    [
+     1100,
+     2095
+    ],
+    [
+     1150,
+     2135
+    ],
+    [
+     1200,
+     2170
+    ],
+    [
+     1250,
+     2220
+    ],
+    [
+     1300,
+     2262
+    ],
+    [
+     1330,
+     2283
+    ],
+    [
+     1360,
+     2285
+    ],
+    [
+     1385,
+     2300
+    ],
+    [
+     1400,
+     2330
+    ],
+    [
+     1450,
+     2400
+    ],
+    [
+     1465,
+     2440
+    ],
+    [
+     1470,
+     2500
+    ],
+    [
+     1465,
+     2560
+    ],
+    [
+     1462,
+     2578
+    ],
+    [
+     1470,
+     2520
+    ],
+    [
+     1478,
+     2500
+    ],
+    [
+     1485,
+     2440
+    ],
+    [
+     1510,
+     2370
+    ],
+    [
+     1535,
+     2300
+    ],
+    [
+     1560,
+     2220
+    ],
+    [
+     1600,
+     2130
+    ],
+    [
+     1630,
+     2085
+    ],
+    [
+     1650,
+     2060
+    ],
+    [
+     1700,
+     2035
+    ],
+    [
+     1760,
+     2005
+    ],
+    [
+     1780,
+     1995
+    ],
+    [
+     1815,
+     1930
+    ],
+    [
+     1850,
+     1915
+    ],
+    [
+     1900,
+     1880
+    ],
+    [
+     1920,
+     1850
+    ],
+    [
+     1950,
+     1790
+    ],
+    [
+     1975,
+     1740
+    ],
+    [
+     1985,
+     1700
+    ],
+    [
+     2000,
+     1680
+    ],
+    [
+     2050,
+     1655
+    ],
+    [
+     2100,
+     1620
+    ],
+    [
+     2183,
+     1575
+    ],
+    [
+     2267,
+     1537
+    ],
+    [
+     2350,
+     1508
+    ],
+    [
+     2433,
+     1479
+    ],
+    [
+     2517,
+     1454
+    ],
+    [
+     2642,
+     1412
+    ],
+    [
+     2767,
+     1379
+    ],
+    [
+     2892,
+     1354
+    ],
+    [
+     3017,
+     1342
+    ],
+    [
+     3100,
+     1333
+    ],
+    [
+     3200,
+     1360
+    ],
+    [
+     3300,
+     1410
+    ],
+    [
+     3400,
+     1450
+    ],
+    [
+     3500,
+     1495
+    ],
+    [
+     3600,
+     1535
+    ],
+    [
+     3750,
+     1590
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.3952908,
+     "lon": -0.9833624
+    },
+    {
+     "lat": 49.3953427,
+     "lon": -0.9836108
+    },
+    {
+     "lat": 49.3954116,
+     "lon": -0.983857
+    },
+    {
+     "lat": 49.3954634,
+     "lon": -0.9841054
+    },
+    {
+     "lat": 49.3955051,
+     "lon": -0.984355
+    },
+    {
+     "lat": 49.3955399,
+     "lon": -0.9846054
+    },
+    {
+     "lat": 49.3955744,
+     "lon": -0.9847539
+    },
+    {
+     "lat": 49.395664,
+     "lon": -0.9850996
+    },
+    {
+     "lat": 49.3957227,
+     "lon": -0.9853471
+    },
+    {
+     "lat": 49.3958017,
+     "lon": -0.9855921
+    },
+    {
+     "lat": 49.3958706,
+     "lon": -0.9858384
+    },
+    {
+     "lat": 49.3959293,
+     "lon": -0.9860859
+    },
+    {
+     "lat": 49.3960262,
+     "lon": -0.9865834
+    },
+    {
+     "lat": 49.3960576,
+     "lon": -0.9868342
+    },
+    {
+     "lat": 49.3961095,
+     "lon": -0.9870826
+    },
+    {
+     "lat": 49.3962982,
+     "lon": -0.987569
+    },
+    {
+     "lat": 49.3964283,
+     "lon": -0.9878078
+    },
+    {
+     "lat": 49.3965483,
+     "lon": -0.9880479
+    },
+    {
+     "lat": 49.3966852,
+     "lon": -0.988286
+    },
+    {
+     "lat": 49.3968051,
+     "lon": -0.9885261
+    },
+    {
+     "lat": 49.396976,
+     "lon": -0.98876
+    },
+    {
+     "lat": 49.3971198,
+     "lon": -0.9889973
+    },
+    {
+     "lat": 49.3971917,
+     "lon": -0.9891413
+    },
+    {
+     "lat": 49.397199,
+     "lon": -0.9892932
+    },
+    {
+     "lat": 49.3972505,
+     "lon": -0.9894143
+    },
+    {
+     "lat": 49.3973528,
+     "lon": -0.9894783
+    },
+    {
+     "lat": 49.3975918,
+     "lon": -0.989704
+    },
+    {
+     "lat": 49.3977282,
+     "lon": -0.9897639
+    },
+    {
+     "lat": 49.3979324,
+     "lon": -0.9897647
+    },
+    {
+     "lat": 49.3981365,
+     "lon": -0.9897145
+    },
+    {
+     "lat": 49.3981977,
+     "lon": -0.9896918
+    },
+    {
+     "lat": 49.3980005,
+     "lon": -0.9897564
+    },
+    {
+     "lat": 49.3979325,
+     "lon": -0.9898054
+    },
+    {
+     "lat": 49.3977285,
+     "lon": -0.9898657
+    },
+    {
+     "lat": 49.3974907,
+     "lon": -0.9900218
+    },
+    {
+     "lat": 49.3972529,
+     "lon": -0.9901778
+    },
+    {
+     "lat": 49.3969811,
+     "lon": -0.990338
+    },
+    {
+     "lat": 49.3966754,
+     "lon": -0.9905786
+    },
+    {
+     "lat": 49.3965228,
+     "lon": -0.9907499
+    },
+    {
+     "lat": 49.3964381,
+     "lon": -0.990862
+    },
+    {
+     "lat": 49.3963538,
+     "lon": -0.9911268
+    },
+    {
+     "lat": 49.3962527,
+     "lon": -0.9914445
+    },
+    {
+     "lat": 49.396219,
+     "lon": -0.9915504
+    },
+    {
+     "lat": 49.3959984,
+     "lon": -0.9917554
+    },
+    {
+     "lat": 49.3959479,
+     "lon": -0.9919397
+    },
+    {
+     "lat": 49.3958296,
+     "lon": -0.9922086
+    },
+    {
+     "lat": 49.3957278,
+     "lon": -0.9923228
+    },
+    {
+     "lat": 49.3955241,
+     "lon": -0.9925002
+    },
+    {
+     "lat": 49.3953544,
+     "lon": -0.992648
+    },
+    {
+     "lat": 49.3952184,
+     "lon": -0.9927154
+    },
+    {
+     "lat": 49.3951506,
+     "lon": -0.9927999
+    },
+    {
+     "lat": 49.3950664,
+     "lon": -0.9930647
+    },
+    {
+     "lat": 49.3949481,
+     "lon": -0.9933337
+    },
+    {
+     "lat": 49.3947963,
+     "lon": -0.9937747
+    },
+    {
+     "lat": 49.3946683,
+     "lon": -0.9942179
+    },
+    {
+     "lat": 49.394571,
+     "lon": -0.9946523
+    },
+    {
+     "lat": 49.3944737,
+     "lon": -0.9950867
+    },
+    {
+     "lat": 49.3943899,
+     "lon": -0.9955246
+    },
+    {
+     "lat": 49.394249,
+     "lon": -0.9961782
+    },
+    {
+     "lat": 49.3941388,
+     "lon": -0.996828
+    },
+    {
+     "lat": 49.3940557,
+     "lon": -0.9974746
+    },
+    {
+     "lat": 49.3940169,
+     "lon": -0.9981158
+    },
+    {
+     "lat": 49.3939876,
+     "lon": -0.998542
+    },
+    {
+     "lat": 49.3940811,
+     "lon": -0.9990399
+    },
+    {
+     "lat": 49.3942529,
+     "lon": -0.9995284
+    },
+    {
+     "lat": 49.3943906,
+     "lon": -1.0000209
+    },
+    {
+     "lat": 49.3945454,
+     "lon": -1.0005114
+    },
+    {
+     "lat": 49.3946831,
+     "lon": -1.001004
+    },
+    {
+     "lat": 49.3948727,
+     "lon": -1.0017449
+    }
+   ],
+   "fit": "core",
+   "note": "the heavy unlabelled solid line that follows the cliff top round the headland (east side from (150,1730), up the narrow spike to its tip at (1462,2578), and the west side to (3750,1590)); on the sheet it is the line the wire and the cliff-end mine belts stop at",
+   "farField": true,
+   "claimKey": "pdh-087"
+  },
+  {
+   "id": "pdh_coast_hwm_east",
+   "legend": "the printed lettering HWM on a solid line (high water mark)",
+   "label": "HWM",
+   "side": "NEUTRAL",
+   "date": "1944-03-08",
+   "px": [
+    [
+     150,
+     1858
+    ],
+    [
+     250,
+     1887
+    ],
+    [
+     340,
+     1917
+    ],
+    [
+     433,
+     1963
+    ],
+    [
+     533,
+     2003
+    ],
+    [
+     653,
+     2050
+    ],
+    [
+     767,
+     2097
+    ],
+    [
+     871,
+     2146
+    ],
+    [
+     979,
+     2186
+    ],
+    [
+     1086,
+     2239
+    ],
+    [
+     1193,
+     2293
+    ],
+    [
+     1264,
+     2343
+    ],
+    [
+     1314,
+     2382
+    ],
+    [
+     1336,
+     2421
+    ],
+    [
+     1339,
+     2493
+    ],
+    [
+     1332,
+     2564
+    ],
+    [
+     1300,
+     2614
+    ],
+    [
+     1279,
+     2646
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.3957264,
+     "lon": -0.9833097
+    },
+    {
+     "lat": 49.3958267,
+     "lon": -0.9838068
+    },
+    {
+     "lat": 49.3959303,
+     "lon": -0.9842526
+    },
+    {
+     "lat": 49.3960883,
+     "lon": -0.9847071
+    },
+    {
+     "lat": 49.396226,
+     "lon": -0.9851996
+    },
+    {
+     "lat": 49.3963879,
+     "lon": -0.9857911
+    },
+    {
+     "lat": 49.3965497,
+     "lon": -0.9863521
+    },
+    {
+     "lat": 49.3967181,
+     "lon": -0.9868613
+    },
+    {
+     "lat": 49.396856,
+     "lon": -0.9873946
+    },
+    {
+     "lat": 49.397038,
+     "lon": -0.9879174
+    },
+    {
+     "lat": 49.3972235,
+     "lon": -0.9884398
+    },
+    {
+     "lat": 49.3973948,
+     "lon": -0.9887807
+    },
+    {
+     "lat": 49.3975283,
+     "lon": -0.9890191
+    },
+    {
+     "lat": 49.3976614,
+     "lon": -0.9891151
+    },
+    {
+     "lat": 49.3979065,
+     "lon": -0.9891007
+    },
+    {
+     "lat": 49.398148,
+     "lon": -0.9890359
+    },
+    {
+     "lat": 49.3983176,
+     "lon": -0.9888524
+    },
+    {
+     "lat": 49.3984261,
+     "lon": -0.9887323
+    }
+   ],
+   "fit": "core",
+   "note": "the line lettered HWM (high water mark) on the east side of the headland, from the sheet edge round to the south of the tip",
+   "farField": false,
+   "claimKey": "pdh-088"
+  },
+  {
+   "id": "pdh_coast_hwm_west",
+   "legend": "the printed lettering HWM on a solid line (high water mark)",
+   "label": "HWM",
+   "side": "NEUTRAL",
+   "date": "1944-03-08",
+   "px": [
+    [
+     2150,
+     1868
+    ],
+    [
+     2064,
+     1925
+    ],
+    [
+     1996,
+     1986
+    ],
+    [
+     1921,
+     2054
+    ],
+    [
+     1836,
+     2114
+    ],
+    [
+     1750,
+     2164
+    ],
+    [
+     1686,
+     2207
+    ],
+    [
+     1636,
+     2264
+    ],
+    [
+     1607,
+     2329
+    ],
+    [
+     1604,
+     2393
+    ],
+    [
+     1621,
+     2446
+    ],
+    [
+     1657,
+     2504
+    ],
+    [
+     1700,
+     2568
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.3957928,
+     "lon": -0.9934861
+    },
+    {
+     "lat": 49.3959854,
+     "lon": -0.9930249
+    },
+    {
+     "lat": 49.3961918,
+     "lon": -0.9926536
+    },
+    {
+     "lat": 49.396422,
+     "lon": -0.9922439
+    },
+    {
+     "lat": 49.3966248,
+     "lon": -0.9917865
+    },
+    {
+     "lat": 49.3967936,
+     "lon": -0.9913282
+    },
+    {
+     "lat": 49.3969389,
+     "lon": -0.9909847
+    },
+    {
+     "lat": 49.397132,
+     "lon": -0.9907068
+    },
+    {
+     "lat": 49.3973527,
+     "lon": -0.9905324
+    },
+    {
+     "lat": 49.3975705,
+     "lon": -0.9904908
+    },
+    {
+     "lat": 49.3977511,
+     "lon": -0.9905555
+    },
+    {
+     "lat": 49.397949,
+     "lon": -0.9907149
+    },
+    {
+     "lat": 49.3981675,
+     "lon": -0.9909074
+    }
+   ],
+   "fit": "core",
+   "note": "the line lettered HWM on the west side of the headland, from (2150,1868) round to the south of the tip; the lettering HWM is printed on it further west at (2600,1700)",
+   "farField": false,
+   "claimKey": "pdh-089"
+  },
+  {
+   "id": "pdh_coast_hwm_far_west",
+   "legend": "the printed lettering HWM on a solid line (high water mark)",
+   "label": "HWM",
+   "side": "NEUTRAL",
+   "date": "1944-03-08",
+   "px": [
+    [
+     2425,
+     1737
+    ],
+    [
+     2517,
+     1708
+    ],
+    [
+     2642,
+     1667
+    ],
+    [
+     2725,
+     1637
+    ],
+    [
+     2808,
+     1610
+    ],
+    [
+     2850,
+     1608
+    ],
+    [
+     2892,
+     1621
+    ],
+    [
+     2933,
+     1633
+    ],
+    [
+     3008,
+     1640
+    ],
+    [
+     3100,
+     1636
+    ],
+    [
+     3300,
+     1690
+    ],
+    [
+     3500,
+     1740
+    ],
+    [
+     3600,
+     1790
+    ],
+    [
+     3740,
+     1850
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.3953515,
+     "lon": -0.9949398
+    },
+    {
+     "lat": 49.3952543,
+     "lon": -0.9954201
+    },
+    {
+     "lat": 49.3951168,
+     "lon": -0.9960732
+    },
+    {
+     "lat": 49.395016,
+     "lon": -0.9965081
+    },
+    {
+     "lat": 49.3949255,
+     "lon": -0.9969417
+    },
+    {
+     "lat": 49.3949194,
+     "lon": -0.9971563
+    },
+    {
+     "lat": 49.3949643,
+     "lon": -0.9973647
+    },
+    {
+     "lat": 49.3950058,
+     "lon": -0.9975685
+    },
+    {
+     "lat": 49.3950308,
+     "lon": -0.9979474
+    },
+    {
+     "lat": 49.3950187,
+     "lon": -0.9984173
+    },
+    {
+     "lat": 49.3952057,
+     "lon": -0.9994131
+    },
+    {
+     "lat": 49.3953791,
+     "lon": -1.0004106
+    },
+    {
+     "lat": 49.3955508,
+     "lon": -1.000899
+    },
+    {
+     "lat": 49.3957573,
+     "lon": -1.001587
+    }
+   ],
+   "fit": "core",
+   "note": "the line lettered HWM beyond x=2400, as far as the sheet edge",
+   "farField": true,
+   "claimKey": "pdh-090"
+  }
+ ],
+ "shores": [],
+ "shoresNote": "the sheet prints no low-water line; it prints a high-water line (HWM) and a cliff-top line, given in coast"
+}

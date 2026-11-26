@@ -1,0 +1,152 @@
+{
+ "_about": "Sides of a battle that have no briefing, so the scenario card can still show both flags. Read by `npm run make:sides`. Each battle lists its sides left to right: a string is the factionId of a side with a briefing (its flag comes from that briefing), an object is a side without one. A battle not listed here shows its briefed sides in manifest order; one flag alone means a one-nation affair (the Emu War). An object borrows a flag already in the corpus (`flagFrom`: a briefingId) or carries its own (`flag`, with credit and licence in the archive's words, as for any exhibit).",
+ "normandy_1944": [
+  "allied",
+  {
+   "name": "Germany",
+   "flagFrom": "poland_1939__german"
+  }
+ ],
+ "poland_1939": [
+  "german",
+  {
+   "name": "Poland",
+   "flag": {
+    "name": "Flag of the Second Polish Republic (in use 29 March 1928 to 10 March 1980)",
+    "image": {
+     "file": "exhibits/poland_1939/portraits/flag-poland-1928.png",
+     "width": 250,
+     "height": 157,
+     "credit": "Vector drawing by Arvedui89, Wikimedia Commons",
+     "license": "Public domain",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Poland_(1928%E2%80%931980).svg"
+    }
+   }
+  }
+ ],
+ "barbarossa_1941": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "blau_split_1942": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "stalingrad_evacuation_1942": [
+  "soviet",
+  {
+   "name": "Germany",
+   "flagFrom": "poland_1939__german"
+  }
+ ],
+ "stalingrad_city_1942": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "winter_storm_1942": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "stalingrad_surrender_1943": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "stalingrad_airlift_1942": [
+  "german",
+  {
+   "name": "Soviet Union",
+   "flagFrom": "uranus_1942__soviet"
+  }
+ ],
+ "uranus_1942": [
+  "soviet",
+  {
+   "name": "Germany",
+   "flagFrom": "poland_1939__german"
+  }
+ ],
+ "verdun_right_bank_1916": [
+  "french",
+  {
+   "name": "German Empire",
+   "flagFrom": "verdun_west_bank_1916__german"
+  }
+ ],
+ "verdun_west_bank_1916": [
+  "german",
+  {
+   "name": "France",
+   "flagFrom": "verdun_right_bank_1916__french"
+  }
+ ],
+ "verdun_reliefs_1916": [
+  "french",
+  {
+   "name": "German Empire",
+   "flagFrom": "verdun_west_bank_1916__german"
+  }
+ ],
+ "lagash_umma_2450bc": [
+  "lagash",
+  {
+   "name": "Umma",
+   "flag": {
+    "name": "Not a flag: the cuneiform text of a vessel from Umma (British Museum, Early Dynastic III, circa 2350 BCE) that reads \"This is the boundary according to monument of (the god) Shara\"",
+    "image": {
+     "file": "exhibits/lagash_umma_2450bc/portraits/flag-umma-shara-vessel.jpg",
+     "width": 480,
+     "height": 319,
+     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons; vessel in the British Museum, London",
+     "license": "CC BY-SA 4.0",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:This_cuneiform_text_gives_the_city_of_Umma%27s_account_of_its_long-running_border_dispute_with_Lagash._Circa_2350_BCE._From_Umma,_Iraq._The_British_Museum,_London.jpg"
+    }
+   }
+  }
+ ],
+ "megiddo_1457bc": [
+  "egyptian",
+  {
+   "name": "The coalition led by the ruler of Kadesh",
+   "flag": {
+    "name": "Not a flag: bronze figurine of the god Baal, Megiddo, Strata IX-VII, Late Bronze Age 1550-1200 BC (Oriental Institute Museum, Chicago)",
+    "image": {
+     "file": "exhibits/megiddo_1457bc/portraits/flag-megiddo-baal.jpg",
+     "width": 500,
+     "height": 737,
+     "credit": "Daderot, Wikimedia Commons",
+     "license": "CC0",
+     "pageUrl": "https://commons.wikimedia.org/wiki/File:Baal,_God_of_Fertility_and_Storms,_Megiddo,_Strata_IX-VII,_Late_Bronze_Age,_1550-1200_BC,_bronze_-_Oriental_Institute_Museum,_University_of_Chicago_-_DSC07738.JPG"
+    }
+   }
+  }
+ ],
+ "troy_landing_1194bc": [
+  "achaean",
+  {
+   "name": "The Trojans",
+   "flagFrom": "troy_horse_1184bc__trojan"
+  }
+ ],
+ "troy_horse_1184bc": [
+  {
+   "name": "The Achaeans",
+   "flagFrom": "troy_landing_1194bc__achaean"
+  },
+  "trojan"
+ ]
+}

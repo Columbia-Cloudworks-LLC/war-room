@@ -1,0 +1,150 @@
+{
+  "comment": "Italy, January 49 BC (Caesar at the Rubicon; Pompey leaving Rome). ANCIENT: what the briefings name, natural features, and the places Pleiades attests across 49 BC, under Pleiades' own (Latin) titles. The hand-set places in basemaps/italia.ts carry the ancient names of the towns the briefings turn on, at OpenStreetMap's coordinates for the modern town (research/civil_war_49bc__common/gazetteer.md). Gazetteers: ITALIA and ITALIA_WIDE, built from the local Geofabrik extracts (sud, centro, nord-est); Lombardy, Piedmont and Liguria (nord-ovest) are not held, so places there come only from Pleiades. Re-run whenever a briefing on ITALIA gains or changes transcripts or staging. Pleiades places are drawn from zoom 2 (`pleiadesFloor`), towns typed urban first; places titled only with a modern site name (farms, hills, 'archaeological area of ...') are left out by `dropPattern` and `drop`. Reviewed to zoom 3 inside the frame on 20 November 2026, with both briefings in the corpus (they name Ariminum, Ravenna, Pisaurum, Ancona, Arretium, Capua and Rome, all hand-set; their beats plot no labelled points yet, so 'named by the briefings' is 0).",
+  "theaterId": "ITALIA",
+  "year": -49,
+  "policy": "ANCIENT",
+  "areas": [
+    "ITALIA",
+    "ITALIA_WIDE"
+  ],
+  "pleiadesPad": 0.3,
+  "pleiadesFloor": 2,
+  "pleiadesUrbanFirst": true,
+  "omitKinds": [
+    "PEAK"
+  ],
+  "rename": {
+    "Parthenope": {
+      "name": "Neapolis",
+      "source": "https://pleiades.stoa.org/places/433014 (title 'Parthenope/Neapolis'; Neapolis is the city's name in the first century BC)"
+    },
+    "Velathri": {
+      "name": "Volaterrae",
+      "source": "https://pleiades.stoa.org/places/403292 (Velathri is the Etruscan name; Volaterrae the Latin)"
+    },
+    "Ancon(a)": {
+      "name": "Ancona",
+      "source": "https://pleiades.stoa.org/places/413014 (title 'Ancon(a)')"
+    },
+    "Circeii 1": {
+      "name": "Circeii",
+      "source": "Pleiades title 'Circeii 1' (the numeral tells two Pleiades records apart)"
+    },
+    "Tarracina(e)": {
+      "name": "Tarracina",
+      "source": "Pleiades title 'Tarracina(e)'"
+    },
+    "Sinues(s)a": {
+      "name": "Sinuessa",
+      "source": "Pleiades title 'Sinues(s)a'"
+    },
+    "Hatria (Picenum)": {
+      "name": "Hatria",
+      "source": "Pleiades title 'Hatria (Picenum)' (the bracket tells it from Atria in the Po delta)"
+    }
+  },
+  "drop": [
+    {
+      "name": "Boville Ernica",
+      "why": "Pleiades 998907993 is titled only with the modern town's name; no ancient name to print"
+    },
+    {
+      "name": "Vitozza",
+      "why": "Pleiades 685301277: a modern site name with habitation to 2100, no ancient name"
+    },
+    {
+      "name": "Ošanići",
+      "why": "Pleiades 197421: a modern site name"
+    },
+    {
+      "name": "Artimino",
+      "why": "Pleiades 403183: a modern site name"
+    },
+    {
+      "name": "Cellole",
+      "why": "Pleiades 403196: a modern site name, and a namesake of the Campanian town"
+    },
+    {
+      "name": "Chianciano Terme",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Asciano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Capestrano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Orbetello",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Pontecagnano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Pertosa",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Oppidovetere",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Accadia",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Pescolanciano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Oratino",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Lincietti",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Scarlino",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Corchiano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Agropoli",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Sarteano",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Aversa",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Verucchio",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Civitalba",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Arenosola",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    },
+    {
+      "name": "Panapio",
+      "why": "Pleiades title is only the modern place's name (no ancient name to print); reviewed to zoom 3 on 20 November 2026"
+    }
+  ],
+  "add": [],
+  "dropPattern": "^(S\\.|Castiglion\\w*|Castelluccio|Casone|Molino|Punta|Temple of|La Cività|Trebbio|archaeological area|area archeologica|Podere|Colle|Ponte|Monte|Montes|Poggio|Pian|Piano|Casa|Case|Castel|Castello|Castellaccio|San|Santa|Santo|Sant'|Località|Loc\\.|Grotta|Torre|Fosso|Valle|Villa|Masseria|Cava|Cima|Rocca|Serra|Fonte|Necropoli|Contrada|Tenuta)\\b"
+}

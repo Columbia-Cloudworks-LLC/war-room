@@ -1,0 +1,30 @@
+{
+ "image": "research/normandy_1944__common/works/maps/ign-1947-omaha-easyred-colleville.png",
+ "width": 4096,
+ "height": 4165,
+ "method": "bbox-linear (no control points: the sheet is an exact EPSG:4326 rectangle, per its .bbox.json sidecar)",
+ "bbox": {
+  "west": -0.862,
+  "east": -0.832,
+  "south": 49.352,
+  "north": 49.372
+ },
+ "lon": [
+  7.3242187500000065e-06,
+  0.0,
+  -0.862
+ ],
+ "lat": [
+  0.0,
+  -4.801920768308073e-06,
+  49.372
+ ],
+ "note": "lon = a*x + b*y + c, lat = a*x + b*y + c with the constant last; x, y in image pixels from the top-left corner. Metres per pixel: 0.531 across, 0.534 down.",
+ "fit": {
+  "points": 0,
+  "rmsMetres": null,
+  "worstMetres": null,
+  "holdoutRmsMetres": null,
+  "why": "georeferenced by construction; no fit"
+ }
+}

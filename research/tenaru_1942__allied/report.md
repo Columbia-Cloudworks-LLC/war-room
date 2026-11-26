@@ -1,0 +1,14 @@
+# Research report: tenaru_1942__allied
+
+- **Decision moment:** Vandegrift, evening of 20 August 1942: fresh Japanese troops are somewhere to the east and the division has one battalion in reserve.
+- **Advisers:** Gerald C. Thomas (OPS); Clifton B. Cates (INTEL); Randolph McC. Pate (LOGISTICS). No WEATHER adviser: nobody is documented reporting weather.
+- **Counts:** 39 dossier sources, 190 claims (49 verified by 3 votes, 6 cut, the rest sourced only). The briefing cites 12 sources across 5 nodes and 7 map features, and draws on 61 claims (claims-used.json).
+- **Method (lean, shared with the other side):** 2 side-specific scouts plus 3 shared scouts (positions, outcome, counterfactuals) in research/tenaru_1942__shared, plus two biography scouts for all four battles; 3-vote verification of the HIGH claims the briefing uses (15 ballots in this dossier's verify folder; claims shared with the other side verified once); one independent fact-check (fact-check.md). All subagents ran on Sonnet. The briefing text is generated from spec.py by research/guadalcanal_1942__common/build.py.
+- **Risk decisions:** appointments and birth details from reference biographies were treated as LOW when the quote was machine-found, as in earlier runs. A HIGH claim resting on a single secondary publisher was sent to verifiers with the instruction to find a second publisher, and cut when none was found.
+- **Skin and map:** `wwii-plotting-room` (the right era). Theater `GUADALCANAL` is new: OpenStreetMap coastline for islands wholly inside the frame, open-data streams and relief (no roads: the 1942 tracks are not the modern network). Coordinates are modern GeoNames/OpenStreetMap points for the places the sources name (research/guadalcanal_1942__common/gazetteer.md).
+- **Staging:** 40 beats, one per sentence; 6 exhibits (2 archival, 4 reconstructed). Archival: The 1st Marine Division staff on Guadalcanal, August 1942 (dated August 1942, marked made after the moment; CC BY 2.0). Archival: Henderson Field from the air, 7 August 1942 (dated 7 August 1942; Public domain). No period map with an open licence and enough control points was found, so nothing is laid under the chart.
+- **Notable cuts and caveats:**
+  - The histories record two courses (send the reserve east, or sit tight); the third option is not recorded and is marked as such.
+  - Cates speaks for the intelligence his regiment's patrol produced: the D-2, Buckley, is left out because no free source gives his birth year, which casting needs.
+  - Cut by the fact-checker: Marine casualty figures and the detail of Vouza's torture (their claims were never put through verification), two misquotations, and 'already marching' for Ichiki at the decision moment.
+  - Miller says headquarters was 'not even certain' a force had landed; Zimmerman says 'reasonably certain'. The note says so.

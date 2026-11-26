@@ -1,0 +1,21 @@
+{
+  "comment": "The Troad for the Trojan War of legend. The story has no date of its own: 'year' -1200 stands for the end of the Late Bronze Age, so that only what Pleiades attests then is printed beside the hand-set places of the basemap (the research scout may set another year). The capes, towns and tombs the later Greeks named on this shore (Sigeum, Rhoeteum, Achilleion, Dardanos, Abydos, Alexandria Troas, Elaeus) are Archaic or later foundations: the basemap prints by hand the four the briefings are expected to use (Sigeum, Rhoeteum, Elaeus, and Tenedos for the island), and the rest stay off unless a briefing names them. Set up on 20 November 2026 before any briefing existed: re-run `npm run make:places -- --id TROAD --list` once the briefings are written and staged, and review every 'named in a transcript' match (a Turkish village that happens to share a word; add notPlaces, drop, rename with sources then). OpenStreetMap's peaks, capes, bays and islands carry modern Turkish names and are left off (omitKinds) unless a briefing names one; the basemap names Mount Ida and Tenedos by hand.",
+  "theaterId": "TROAD",
+  "year": -1200,
+  "policy": "ANCIENT",
+  "areas": [
+    "TROAD",
+    "TROAD_WIDE"
+  ],
+  "omitKinds": [
+    "PEAK",
+    "CAPE",
+    "ISLAND"
+  ],
+  "drop": [
+    {
+      "name": "Koukonesi",
+      "why": "Pleiades 645204823: an islet in the bay of Moudros on Lemnos, typed 'island', which the script marks as a cape; far out in the margin and nothing a briefing is expected to name (https://pleiades.stoa.org/places/645204823)"
+    }
+  ]
+}

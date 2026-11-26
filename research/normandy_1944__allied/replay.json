@@ -1,0 +1,1685 @@
+{
+ "briefingId": "normandy_1944__allied",
+ "places": {
+  "southwick": {
+   "lat": 50.8748,
+   "lon": -1.1017,
+   "label": "Southwick House",
+   "from": "research/normandy_1944__allied/gazetteer.md"
+  },
+  "brixham": {
+   "lat": 50.3952,
+   "lon": -3.5145,
+   "label": "Brixham",
+   "from": "c062"
+  },
+  "portland": {
+   "lat": 50.5673,
+   "lon": -2.4473,
+   "label": "Portland",
+   "from": "c063"
+  },
+  "spithead": {
+   "lat": 50.75,
+   "lon": -1.1332,
+   "label": "Spithead",
+   "from": "c064"
+  },
+  "area_z": {
+   "lat": 50.42,
+   "lon": -0.85,
+   "label": "Area Z",
+   "from": "c065: south-east of the Isle of Wight; a point on that side, the source gives no position"
+  },
+  "area_z_w": {
+   "lat": 50.4,
+   "lon": -1.05,
+   "label": "Area Z",
+   "from": "c065; a point beside the first for the second convoy"
+  },
+  "u_coast": {
+   "lat": 50.33,
+   "lon": -1.65,
+   "label": "South of the Isle of Wight",
+   "from": "Force U's track is approximate: a point at sea between its ports (c062) and the swept lanes"
+  },
+  "mid_u": {
+   "lat": 49.95,
+   "lon": -1.05,
+   "label": "Mid-Channel",
+   "from": "rp_01: the swept lanes; points in mid-Channel, no positions given"
+  },
+  "mid_o": {
+   "lat": 49.97,
+   "lon": -0.85,
+   "label": "Mid-Channel",
+   "from": "rp_01: the swept lanes; points in mid-Channel, no positions given"
+  },
+  "mid_b": {
+   "lat": 49.97,
+   "lon": -0.62,
+   "label": "Mid-Channel",
+   "from": "rp_01: the swept lanes; points in mid-Channel, no positions given"
+  },
+  "ta_utah": {
+   "lat": 49.48,
+   "lon": -0.93,
+   "label": "Transport area off Utah",
+   "from": "rp_01: 22,000 to 23,000 yards off the coast; a point at that distance from Utah"
+  },
+  "ta_omaha": {
+   "lat": 49.555,
+   "lon": -0.87,
+   "label": "Transport area off Omaha",
+   "from": "rp_01: 22,000 to 23,000 yards off the coast; a point at that distance from Omaha"
+  },
+  "ta_british": {
+   "lat": 49.46,
+   "lon": -0.43,
+   "label": "Off the British beaches",
+   "from": "a point off Gold, Juno and Sword; the sources used give no position"
+  },
+  "bay": {
+   "lat": 49.47,
+   "lon": -0.68,
+   "label": "Bay of the Seine",
+   "from": "rp_08: the bombarding ships; a point off the beaches, no position given"
+  },
+  "benouville": {
+   "lat": 49.2466,
+   "lon": -0.2782,
+   "label": "Bénouville bridges",
+   "from": "npm run -s gaz (OpenStreetMap): Bénouville; the bridges lie just east of the village (rp_04)"
+  },
+  "stemere": {
+   "lat": 49.4086,
+   "lon": -1.3166,
+   "label": "Ste-Mère-Église",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "west_cotentin": {
+   "lat": 49.42,
+   "lon": -1.98,
+   "label": "West of the Cotentin",
+   "from": "rp_05: from the west side of the peninsula; a point at sea on that side"
+  },
+  "pouppeville": {
+   "lat": 49.3849,
+   "lon": -1.1918,
+   "label": "Pouppeville",
+   "from": "c066 (the briefing plot beach_utah)"
+  },
+  "utah_shore": {
+   "lat": 49.4152,
+   "lon": -1.1756,
+   "label": "Utah Beach",
+   "from": "the shore north-east of Pouppeville (c066); approximate"
+  },
+  "audouville": {
+   "lat": 49.4088,
+   "lon": -1.2411,
+   "label": "Audouville-la-Hubert",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "calais": {
+   "lat": 50.9525,
+   "lon": 1.8538,
+   "label": "Pas de Calais",
+   "from": "research/normandy_1944__allied/gazetteer.md: Calais, standing for the Pas de Calais (c105)"
+  },
+  "dover": {
+   "lat": 51.1251,
+   "lon": 1.3134,
+   "label": "Dover",
+   "from": "research/normandy_1944__allied/gazetteer.md"
+  },
+  "omaha_w": {
+   "lat": 49.38,
+   "lon": -0.904,
+   "label": "Omaha, Vierville end",
+   "from": "the shore below Vierville-sur-Mer (npm run -s gaz (OpenStreetMap)); approximate"
+  },
+  "omaha_e": {
+   "lat": 49.3625,
+   "lon": -0.848,
+   "label": "Omaha, Colleville end",
+   "from": "the shore below Colleville-sur-Mer (npm run -s gaz (OpenStreetMap)); approximate"
+  },
+  "omaha_mid": {
+   "lat": 49.3712,
+   "lon": -0.876,
+   "label": "Omaha",
+   "from": "c068: mid-beach; approximate"
+  },
+  "bluff_w": {
+   "lat": 49.3762,
+   "lon": -0.9041,
+   "label": "Bluffs above Omaha",
+   "from": "c102: the 352nd met at Omaha; a line just behind the beach, approximate"
+  },
+  "bluff_e": {
+   "lat": 49.3588,
+   "lon": -0.849,
+   "label": "Bluffs above Omaha",
+   "from": "c102; approximate"
+  },
+  "crest_w": {
+   "lat": 49.3772,
+   "lon": -0.9041,
+   "label": "Bluff top",
+   "from": "rp_12: off the beach between the exits; approximate"
+  },
+  "crest_e": {
+   "lat": 49.3598,
+   "lon": -0.8488,
+   "label": "Bluff top",
+   "from": "rp_12; approximate"
+  },
+  "stlaurent": {
+   "lat": 49.3604,
+   "lon": -0.8789,
+   "label": "St-Laurent",
+   "from": "npm run -s gaz (OpenStreetMap) (the briefing plot beach_omaha)"
+  },
+  "colleville": {
+   "lat": 49.3488,
+   "lon": -0.8521,
+   "label": "Colleville",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "vierville_draw": {
+   "lat": 49.3788,
+   "lon": -0.9038,
+   "label": "Vierville draw",
+   "from": "rp_11: in front of the Vierville draw; the shore below the village, approximate"
+  },
+  "d352_back_w": {
+   "lat": 49.348,
+   "lon": -0.89,
+   "label": "Inland of St-Laurent",
+   "from": "rp_13 gives the American line only; the German line behind it is approximate"
+  },
+  "d352_back_e": {
+   "lat": 49.337,
+   "lon": -0.856,
+   "label": "Inland of Colleville",
+   "from": "rp_13; approximate"
+  },
+  "omaha_inland": {
+   "lat": 49.34,
+   "lon": -0.88,
+   "label": "Inland of Omaha",
+   "from": "c095: bombs fell as far as three miles inland; a point about that far behind the beach"
+  },
+  "off_omaha": {
+   "lat": 49.383,
+   "lon": -0.88,
+   "label": "Close off Omaha",
+   "from": "rp_12: within a few hundred yards of the beach; approximate"
+  },
+  "dd_launch": {
+   "lat": 49.418,
+   "lon": -0.86,
+   "label": "6,000 yards off Omaha",
+   "from": "c096: launched about 6,000 yards offshore; a point at that distance"
+  },
+  "gold_w": {
+   "lat": 49.3409,
+   "lon": -0.5883,
+   "label": "Le Hamel",
+   "from": "c069"
+  },
+  "gold_e": {
+   "lat": 49.3412,
+   "lon": -0.5078,
+   "label": "La Rivière",
+   "from": "c069"
+  },
+  "juno_w": {
+   "lat": 49.3299,
+   "lon": -0.4567,
+   "label": "Courseulles",
+   "from": "c070"
+  },
+  "juno_e": {
+   "lat": 49.3292,
+   "lon": -0.3886,
+   "label": "St-Aubin",
+   "from": "c070"
+  },
+  "sword_w": {
+   "lat": 49.3006,
+   "lon": -0.3155,
+   "label": "Lion-sur-Mer",
+   "from": "c071"
+  },
+  "sword_e": {
+   "lat": 49.2761,
+   "lon": -0.2585,
+   "label": "Ouistreham",
+   "from": "c071"
+  },
+  "d716_w": {
+   "lat": 49.333,
+   "lon": -0.58,
+   "label": "Behind Gold",
+   "from": "the 716th Division's coast from Gold to Sword (c042, c102); one line just behind the beaches, approximate"
+  },
+  "d716_e": {
+   "lat": 49.274,
+   "lon": -0.28,
+   "label": "Behind Sword",
+   "from": "as above; approximate"
+  },
+  "d716_mid": {
+   "lat": 49.305,
+   "lon": -0.43,
+   "label": "Behind Juno",
+   "from": "as above; approximate"
+  },
+  "ne_bayeux": {
+   "lat": 49.3,
+   "lon": -0.64,
+   "label": "North-east of Bayeux",
+   "from": "rp_15: within striking distance of Bayeux; a point short of the town (npm run -s gaz (OpenStreetMap))"
+  },
+  "bayeux": {
+   "lat": 49.2765,
+   "lon": -0.7025,
+   "label": "Bayeux",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "creully": {
+   "lat": 49.2847,
+   "lon": -0.5391,
+   "label": "Creully",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "cdn_inland": {
+   "lat": 49.27,
+   "lon": -0.44,
+   "label": "Canadian front, evening",
+   "from": "rp_14: three to six miles inland of Juno; a point at about five miles"
+  },
+  "bieville": {
+   "lat": 49.2387,
+   "lon": -0.3288,
+   "label": "Biéville",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "caen": {
+   "lat": 49.1813,
+   "lon": -0.3636,
+   "label": "Caen",
+   "from": "npm run -s gaz (OpenStreetMap) (the briefing plot en_21pz)"
+  },
+  "stcontest": {
+   "lat": 49.2142,
+   "lon": -0.4012,
+   "label": "St-Contest",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "herouville": {
+   "lat": 49.2031,
+   "lon": -0.3354,
+   "label": "Hérouville",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "pz_start": {
+   "lat": 49.2087,
+   "lon": -0.3683,
+   "label": "St-Contest to Hérouville",
+   "from": "rp_17: the start line; its midpoint"
+  },
+  "cresserons": {
+   "lat": 49.2882,
+   "lon": -0.3548,
+   "label": "Cresserons",
+   "from": "npm run -s gaz (OpenStreetMap)"
+  },
+  "pz_dig_w": {
+   "lat": 49.2192,
+   "lon": -0.4012,
+   "label": "North of St-Contest",
+   "from": "rp_17: a few hundred yards north of the start line"
+  },
+  "pz_dig_e": {
+   "lat": 49.2081,
+   "lon": -0.3354,
+   "label": "North of Hérouville",
+   "from": "rp_17: a few hundred yards north of the start line"
+  },
+  "pz_dig": {
+   "lat": 49.2137,
+   "lon": -0.3683,
+   "label": "North of the start line",
+   "from": "rp_17"
+  },
+  "lisieux": {
+   "lat": 49.1461,
+   "lon": 0.2255,
+   "label": "Lisieux",
+   "from": "c086"
+  },
+  "f_channel": {
+   "lat": 50.05,
+   "lon": -1.75,
+   "label": "The Channel",
+   "from": "frame centre"
+  },
+  "f_front": {
+   "lat": 49.36,
+   "lon": -0.75,
+   "label": "The assault front",
+   "from": "frame centre"
+  },
+  "f_cotentin": {
+   "lat": 49.4,
+   "lon": -1.45,
+   "label": "The Cotentin",
+   "from": "frame centre"
+  },
+  "f_wide": {
+   "lat": 50.15,
+   "lon": 0.15,
+   "label": "The Channel and the Strait",
+   "from": "frame centre"
+  },
+  "f_utah": {
+   "lat": 49.405,
+   "lon": -1.235,
+   "label": "Utah",
+   "from": "frame centre"
+  },
+  "f_omaha": {
+   "lat": 49.366,
+   "lon": -0.877,
+   "label": "Omaha",
+   "from": "frame centre"
+  },
+  "f_british": {
+   "lat": 49.31,
+   "lon": -0.43,
+   "label": "Gold, Juno and Sword",
+   "from": "frame centre"
+  },
+  "f_gj": {
+   "lat": 49.3,
+   "lon": -0.55,
+   "label": "Gold and Juno",
+   "from": "frame centre"
+  },
+  "f_caen": {
+   "lat": 49.245,
+   "lon": -0.345,
+   "label": "Sword to Caen",
+   "from": "frame centre"
+  },
+  "f_reserve": {
+   "lat": 49.22,
+   "lon": -0.1,
+   "label": "Caen and Lisieux",
+   "from": "frame centre"
+  }
+ },
+ "replay": {
+  "title": "The sixth of June",
+  "otherwise": {
+   "text": "History records a different order. Before dawn on Monday 5 June Eisenhower confirmed the assault for Tuesday the sixth. He went because the forecasters offered some hope of a break on the sixth, a day's delay was impracticable for the navy, and after the seventh the tides would not serve again until the nineteenth.",
+   "claims": [
+    "c013",
+    "c009",
+    "c003"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "force_u",
+    "label": "Force U",
+    "allegiance": "FRIENDLY",
+    "kind": "TRANSPORT",
+    "position": "@brixham",
+    "featureId": "sl_force_u",
+    "claims": [
+     "c062"
+    ]
+   },
+   {
+    "forceId": "force_o",
+    "label": "Force O",
+    "allegiance": "FRIENDLY",
+    "kind": "TRANSPORT",
+    "position": "@portland",
+    "featureId": "sl_force_o",
+    "claims": [
+     "c063"
+    ]
+   },
+   {
+    "forceId": "force_gjs",
+    "label": "Forces G, J and S",
+    "allegiance": "FRIENDLY",
+    "kind": "TRANSPORT",
+    "position": "@spithead",
+    "featureId": "sl_force_gjs",
+    "claims": [
+     "c064"
+    ]
+   },
+   {
+    "forceId": "bombard",
+    "label": "Bombarding ships",
+    "allegiance": "FRIENDLY",
+    "kind": "WARSHIP",
+    "claims": [
+     "rp_08"
+    ]
+   },
+   {
+    "forceId": "destroyers",
+    "label": "Destroyers",
+    "allegiance": "FRIENDLY",
+    "kind": "WARSHIP",
+    "claims": [
+     "rp_12"
+    ]
+   },
+   {
+    "forceId": "carriers",
+    "label": "Troop carriers",
+    "allegiance": "FRIENDLY",
+    "kind": "AIRCRAFT",
+    "strength": 822,
+    "counted": "aircraft",
+    "claims": [
+     "rp_05"
+    ]
+   },
+   {
+    "forceId": "airborne_us",
+    "label": "82nd and 101st Airborne",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 13000,
+    "claims": [
+     "rp_05",
+     "c084"
+    ]
+   },
+   {
+    "forceId": "airborne_6",
+    "label": "6th Airborne",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 7900,
+    "claims": [
+     "rp_04",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "d4",
+    "label": "4th Division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 23250,
+    "claims": [
+     "c066",
+     "rp_09",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "v_corps",
+    "label": "V Corps",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 34250,
+    "claims": [
+     "c068",
+     "c102",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "d50",
+    "label": "50th Division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 24970,
+    "claims": [
+     "c069",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "cdn3",
+    "label": "3rd Canadian Division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 21400,
+    "claims": [
+     "c070",
+     "rp_14",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "brit3",
+    "label": "3rd British Division",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 28845,
+    "claims": [
+     "c071",
+     "rp_20"
+    ]
+   },
+   {
+    "forceId": "d352",
+    "label": "352nd Division",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@bluff_w",
+    "front": [
+     "@bluff_w",
+     "@bluff_e"
+    ],
+    "featureId": "en_352",
+    "claims": [
+     "c102"
+    ]
+   },
+   {
+    "forceId": "d716",
+    "label": "716th Division",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@d716_mid",
+    "front": [
+     "@d716_w",
+     "@d716_e"
+    ],
+    "featureId": "en_716",
+    "claims": [
+     "c042",
+     "c102",
+     "rp_18"
+    ]
+   },
+   {
+    "forceId": "pz21",
+    "label": "21st Panzer",
+    "allegiance": "ENEMY",
+    "kind": "ARMOUR",
+    "position": "@caen",
+    "featureId": "en_21pz",
+    "claims": [
+     "c085",
+     "c045"
+    ]
+   },
+   {
+    "forceId": "ss12",
+    "label": "12th SS Panzer",
+    "allegiance": "ENEMY",
+    "kind": "ARMOUR",
+    "featureId": "en_reserve",
+    "claims": [
+     "c086",
+     "c104"
+    ]
+   },
+   {
+    "forceId": "army15",
+    "label": "Fifteenth Army",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@calais",
+    "claims": [
+     "c105"
+    ]
+   },
+   {
+    "forceId": "dover",
+    "label": "Landing craft at Dover (cover plan)",
+    "allegiance": "NOTIONAL",
+    "kind": "TRANSPORT",
+    "position": "@dover",
+    "featureId": "dc_dover",
+    "claims": [
+     "c075"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "title": "The fleet sails",
+    "when": "Monday 5 June, from before dawn",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_channel",
+     "spanKm": 210
+    },
+    "shots": [
+     {
+      "text": "Before dawn on Monday the fifth, Eisenhower confirmed the order: the assault would land on Tuesday. By about nine that morning the first ships were putting out from the Solent.",
+      "caveat": "The hour of the final meeting differs by source: Eisenhower's report says he decided at 04:00, Stacey about 04:00, Harrison shortly after midnight. Stacey has the first British groups leaving the Portsmouth area about nine. Area Z lay south-east of the Isle of Wight; its exact position is not given, and the convoy tracks are approximate.",
+      "claims": [
+       "c013",
+       "c065",
+       "c064"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@southwick",
+        "text": "Go: Tuesday 6 June"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_gjs",
+        "to": "@area_z"
+       }
+      ]
+     },
+     {
+      "text": "The American convoys, turned back once by the postponement, formed up and sailed again. Force O cleared Portland in the afternoon.",
+      "caveat": "Harrison, and the Army's Omaha Beachhead study for Force O. Force U's ports are Stacey's; its track is approximate.",
+      "claims": [
+       "rp_01",
+       "c062",
+       "c063"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "force_u",
+        "to": "@u_coast"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_o",
+        "to": "@area_z_w"
+       }
+      ]
+     },
+     {
+      "text": "The Channel was still rough, with waves five and six feet high, and many of the soldiers were seasick. The improvement the forecasters had promised had not yet fully come.",
+      "caveat": "Stacey, of the evening of 5 June.",
+      "claims": [
+       "rp_02"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "force_u",
+        "to": "@mid_u"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_o",
+        "to": "@mid_o"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_gjs",
+        "to": "@mid_b"
+       }
+      ]
+     },
+     {
+      "text": "Minesweepers went ahead and cleared ten lanes through the German minefields. No German ship or aircraft troubled the crossing.",
+      "caveat": "Harrison; Force J's report says the same of its own passage. The lanes' positions are not given.",
+      "claims": [
+       "rp_01",
+       "c099"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@mid_o",
+        "text": "Ten swept lanes"
+       },
+       {
+        "kind": "HOLD",
+        "force": "force_o"
+       },
+       {
+        "kind": "HOLD",
+        "force": "force_u"
+       },
+       {
+        "kind": "HOLD",
+        "force": "force_gjs"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Lanes swept through the minefields",
+        "value": "10",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The airborne night",
+    "when": "Tuesday 6 June, 00:20 to dawn",
+    "light": "NIGHT",
+    "frame": {
+     "center": "@f_front",
+     "spanKm": 85
+    },
+    "shots": [
+     {
+      "text": "At 00:20 British gliders came down beside the bridges over the Caen Canal and the Orne at Bénouville. The men of the Oxfordshire and Buckinghamshire Light Infantry rushed the defenders and took both bridges.",
+      "caveat": "Stacey's time. Six platoons came in the gliders; one glider landed seven miles away, by the Dives. The force's figure is the D-Day Story's count of airborne troops in the British and Canadian total for the whole day, not the men in the first gliders.",
+      "frame": {
+       "center": "@benouville",
+       "spanKm": 12
+      },
+      "claims": [
+       "rp_04"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "airborne_6",
+        "to": "@benouville",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "NOTE",
+        "at": "@benouville",
+        "text": "Both bridges taken",
+        "start": 0.6
+       }
+      ]
+     },
+     {
+      "text": "From the west came 822 transport planes with the American paratroopers: six regiments of the 82nd and 101st Airborne, more than thirteen thousand men.",
+      "caveat": "Harrison's figures; the Army's Utah Beach study counts approximately 925 aircraft. The drops were planned for 01:15 to 01:30. The two divisions are drawn as one force at Ste-Mère-Église; in fact they came down across the whole base of the peninsula.",
+      "frame": {
+       "center": "@f_cotentin",
+       "spanKm": 48
+      },
+      "claims": [
+       "rp_05"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "carriers",
+        "from": "@west_cotentin",
+        "to": "@stemere",
+        "start": 0,
+        "end": 0.65
+       },
+       {
+        "kind": "ENTER",
+        "force": "airborne_us",
+        "to": "@stemere",
+        "start": 0.55,
+        "end": 0.8
+       },
+       {
+        "kind": "LEAVE",
+        "force": "carriers",
+        "start": 0.8,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "Transport planes",
+        "value": "822",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "American paratroopers",
+        "value": "over 13,000",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Cloud and flak scattered the planes. By the end of the day the 101st had gathered only about 2,500 of its 6,600 men, but the paratroopers had done the main thing: they had cleared the way inland from Utah.",
+      "caveat": "Harrison. The 82nd reported at the end of the day that it controlled only 40 percent of its combat infantry.",
+      "frame": {
+       "center": "@f_cotentin",
+       "spanKm": 48
+      },
+      "claims": [
+       "c097",
+       "rp_07",
+       "c066"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "airborne_us"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@pouppeville",
+        "text": "Causeways off Utah"
+       }
+      ],
+      "tally": [
+       {
+        "label": "101st Airborne assembled by evening",
+        "value": "about 2,500 of 6,600",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Before dawn a single battalion of the 82nd, with a quarter of its men, took Sainte-Mère-Église.",
+      "caveat": "Harrison: the 3rd Battalion, 505th Parachute Infantry. The Utah Beach study has the town occupied by 04:30 and not fully cleared until 09:30.",
+      "frame": {
+       "center": "@stemere",
+       "spanKm": 14
+      },
+      "claims": [
+       "rp_06"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "airborne_us"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@stemere",
+        "text": "Taken before dawn"
+       }
+      ]
+     },
+     {
+      "text": "The Germans had seen none of it coming. Their navy had cancelled the night's patrols because of the weather, and on the sixth their few aircraft flew mostly over the Pas de Calais.",
+      "caveat": "Harrison for the patrols. Eisenhower's report says German reconnaissance and patrols on 6 June were mainly over the Pas-de-Calais, with only some 50 sorties over the beaches; Harrison puts the whole German air effort at about 500 sorties, where the planners had allowed for about 1,500. Harrison places the American transport areas 22,000 to 23,000 yards offshore; the British anchorage is drawn at a nearby point.",
+      "frame": {
+       "center": "@f_wide",
+       "spanKm": 300
+      },
+      "claims": [
+       "c099",
+       "rp_19",
+       "c017"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "force_u",
+        "to": "@ta_utah"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_o",
+        "to": "@ta_omaha"
+       },
+       {
+        "kind": "MOVE",
+        "force": "force_gjs",
+        "to": "@ta_british"
+       },
+       {
+        "kind": "HOLD",
+        "force": "army15"
+       },
+       {
+        "kind": "HOLD",
+        "force": "dover"
+       }
+      ],
+      "tally": [
+       {
+        "label": "German sorties over the beaches",
+        "value": "some 50",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Dawn",
+    "when": "6 June, 05:35 to H Hour",
+    "light": "DUSK",
+    "frame": {
+     "center": "@f_front",
+     "spanKm": 85
+    },
+    "shots": [
+     {
+      "text": "At 05:35 the German coast batteries opened a scattered fire. Fifteen minutes later the battleships, cruisers and destroyers answered, and they kept firing over the landing craft until minutes before the touchdown.",
+      "caveat": "Harrison's times. Sunrise was at 05:58 (Omaha Beachhead). The bombarding ships are drawn as one force at one point; they lay off all five beaches.",
+      "claims": [
+       "rp_08"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "bombard",
+        "to": "@bay",
+        "start": 0,
+        "end": 0.25
+       },
+       {
+        "kind": "FIRE",
+        "force": "bombard",
+        "weapon": "NAVAL_GUNS",
+        "target": "d352",
+        "start": 0.3,
+        "end": 0.65
+       },
+       {
+        "kind": "FIRE",
+        "force": "bombard",
+        "weapon": "NAVAL_GUNS",
+        "target": "d716",
+        "start": 0.6,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "The wind had dropped and the cloud had broken, as Stagg had forecast. The sea was still rough.",
+      "caveat": "Eisenhower's report: the wind had, as forecast, moderated, and the cloud was well broken with a base generally above 4,000 feet. Not everyone agreed: the commander of Force J, off Juno, put the wind at first light at force 5 and remarked that the weather was hardly in accordance with the forecast.",
+      "claims": [
+       "rp_03",
+       "c014"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "bombard",
+        "weapon": "NAVAL_GUNS",
+        "at": "@utah_shore",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "FIRE",
+        "force": "bombard",
+        "weapon": "NAVAL_GUNS",
+        "target": "d716",
+        "start": 0.5,
+        "end": 1
+       }
+      ],
+      "advice": {
+       "advisorRole": "WEATHER",
+       "nodeId": "wx_forecast",
+       "said": "The wind should drop, and the cloud should be broken, with a base not lower than three thousand feet.",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "But over Omaha the overcast held. There 329 heavy bombers bombed by instrument and held their release for fear of hitting the landing craft. All 13,000 bombs missed the beach defences, some by three miles.",
+      "caveat": "Harrison and the Omaha Beachhead study. The note marks a point about three miles inland; where the bombs fell is not plotted.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 16
+      },
+      "claims": [
+       "c095"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@omaha_inland",
+        "text": "13,000 bombs fell inland"
+       },
+       {
+        "kind": "HOLD",
+        "force": "d352"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Bombs aimed at Omaha",
+        "value": "13,000, none on the defences",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The beaches",
+    "when": "6 June, from 06:30",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_front",
+     "spanKm": 85
+    },
+    "shots": [
+     {
+      "text": "At 06:30 the 4th Division landed on Utah, almost two thousand yards south of its mark. The mistake put it on a beach far less strongly held, and the day cost the division fewer than two hundred men.",
+      "caveat": "Harrison. Each landing force's figure is the D-Day Story's count of troops landed on its beach in the whole day, not the first wave.",
+      "frame": {
+       "center": "@f_utah",
+       "spanKm": 18
+      },
+      "claims": [
+       "c067",
+       "rp_08",
+       "rp_09",
+       "rp_20"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "d4",
+        "from": "@ta_utah",
+        "to": "@utah_shore"
+       }
+      ],
+      "tally": [
+       {
+        "label": "4th Division casualties",
+        "value": "fewer than 200",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Off Omaha the sea took the swimming tanks. Of one battalion's thirty-two, launched six thousand yards out, five reached the shore.",
+      "caveat": "The 741st Tank Battalion: two tanks swam in and three were landed from a craft. At least ten craft carrying infantry also swamped.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 13
+      },
+      "claims": [
+       "c096",
+       "c068"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@dd_launch",
+        "text": "27 of 32 tanks lost"
+       },
+       {
+        "kind": "ENTER",
+        "force": "v_corps",
+        "from": "@ta_omaha",
+        "to": "@omaha_mid",
+        "front": [
+         "@omaha_w",
+         "@omaha_e"
+        ]
+       }
+      ],
+      "tally": [
+       {
+        "label": "741st Tank Battalion tanks ashore",
+        "value": "5 of 32",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "And the men on the bluffs were not the weak static troops the room had been told to expect. The 352nd Division, placed by intelligence twenty miles inland near Saint-Lô, had been on this coast for almost three months.",
+      "caveat": "Harrison and the Omaha Beachhead study. Twenty-first Army Group's review of 4 June had warned that one regiment of the 352nd might already be in the line.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 13
+      },
+      "claims": [
+       "c102",
+       "c042"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "d352",
+        "weapon": "MACHINE_GUNS",
+        "target": "v_corps"
+       },
+       {
+        "kind": "HOLD",
+        "force": "v_corps"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_assault_area",
+       "said": "The nearest reserve is the 352nd Division, reported in the St-Lô and Caumont area some twenty miles inland",
+       "verdict": "WRONG"
+      }
+     },
+     {
+      "text": "The first wave came apart under the fire. In front of the Vierville draw one company lost two-thirds of its men, and for most of the day the German command believed the landing had been stopped at the water's edge.",
+      "caveat": "Harrison: Company A of the 116th Infantry. No count of the first wave's losses as a whole is given, so the loss shown is not to scale.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 13
+      },
+      "claims": [
+       "rp_11"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@vierville_draw",
+        "text": "Vierville draw"
+       },
+       {
+        "kind": "FIRE",
+        "force": "d352",
+        "weapon": "ARTILLERY",
+        "target": "v_corps",
+        "start": 0,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "v_corps",
+        "severity": "LIGHT",
+        "start": 0.4
+       }
+      ]
+     },
+     {
+      "text": "The British and Canadians landed later than the Americans: the 50th Division on Gold, the Canadians on Juno from 07:45, the British 3rd Division on Sword.",
+      "caveat": "Stacey: H Hour on the Canadian front was 07:45 for one brigade and 07:55 for the other. The sources used give no hour for Gold or Sword.",
+      "frame": {
+       "center": "@f_british",
+       "spanKm": 42
+      },
+      "claims": [
+       "rp_14",
+       "c069",
+       "c070",
+       "c071",
+       "rp_20"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "d50",
+        "from": "@ta_british",
+        "to": "@gold_w",
+        "front": [
+         "@gold_w",
+         "@gold_e"
+        ]
+       },
+       {
+        "kind": "ENTER",
+        "force": "cdn3",
+        "from": "@ta_british",
+        "to": "@juno_w",
+        "front": [
+         "@juno_w",
+         "@juno_e"
+        ]
+       },
+       {
+        "kind": "ENTER",
+        "force": "brit3",
+        "from": "@ta_british",
+        "to": "@sword_w",
+        "front": [
+         "@sword_w",
+         "@sword_e"
+        ]
+       }
+      ]
+     },
+     {
+      "text": "It cost the Canadians 340 dead. But the German division on this shore was broken: by the end of the day it was down to little more than one battalion and about twelve guns.",
+      "caveat": "Stacey for the Canadian seaborne force's losses over the whole day; Harrison for the 716th Division. The 716th is drawn as one line behind Gold, Juno and Sword; its positions are not plotted.",
+      "frame": {
+       "center": "@f_british",
+       "spanKm": 42
+      },
+      "claims": [
+       "rp_14",
+       "rp_18",
+       "c042"
+      ],
+      "events": [
+       {
+        "kind": "CLASH",
+        "forces": [
+         "d50",
+         "cdn3",
+         "brit3",
+         "d716"
+        ],
+        "start": 0,
+        "end": 0.7
+       },
+       {
+        "kind": "LOSS",
+        "force": "d716",
+        "severity": "RUINOUS",
+        "start": 0.5
+       }
+      ],
+      "tally": [
+       {
+        "label": "Canadian losses",
+        "value": "340 killed, 574 wounded, 47 prisoners",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Inland",
+    "when": "6 June, 08:00 to dark",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_front",
+     "spanKm": 85
+    },
+    "shots": [
+     {
+      "text": "Before 08:00 small groups, none bigger than a company, began to climb the bluffs between the defended exits. Destroyers ran in to within a few hundred yards of the beach and fired on whatever they could see.",
+      "caveat": "Harrison. The Omaha Beachhead study has destroyers closing to within a thousand yards between 10:00 and 11:00.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 11
+      },
+      "claims": [
+       "rp_12"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "destroyers",
+        "from": "@ta_omaha",
+        "to": "@off_omaha",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "destroyers",
+        "weapon": "NAVAL_GUNS",
+        "target": "d352",
+        "start": 0.4,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "v_corps",
+        "to": "@omaha_mid",
+        "front": [
+         "@crest_w",
+         "@crest_e"
+        ],
+        "pace": "CHARGE",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "d352",
+        "severity": "LIGHT",
+        "start": 0.7
+       }
+      ]
+     },
+     {
+      "text": "By evening the Americans held a strip between Saint-Laurent and Colleville, nowhere more than a mile and a half deep. Omaha had cost about two thousand men.",
+      "caveat": "Harrison's figure; the Omaha Beachhead study puts V Corps casualties in the neighbourhood of 3,000. The right flank at Vierville was cut off from the main position. The German line behind the Americans is approximate.",
+      "frame": {
+       "center": "@f_omaha",
+       "spanKm": 13
+      },
+      "claims": [
+       "rp_13"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "d352",
+        "to": "@d352_back_w",
+        "front": [
+         "@d352_back_w",
+         "@d352_back_e"
+        ],
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "v_corps",
+        "to": "@stlaurent",
+        "front": [
+         "@stlaurent",
+         "@colleville"
+        ],
+        "start": 0.2,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "V Corps casualties",
+        "value": "about 2,000 (Harrison); about 3,000 (Omaha study)",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "From Utah the 4th Division crossed the flooded ground, and at 13:00 it met the paratroopers holding the causeway at Audouville-la-Hubert.",
+      "caveat": "Harrison: a group of about 75 paratroopers gathered by Lieutenant Colonel Cole, met by the 8th Infantry.",
+      "frame": {
+       "center": "@f_utah",
+       "spanKm": 18
+      },
+      "claims": [
+       "rp_10",
+       "c066"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "d4",
+        "to": "@audouville"
+       },
+       {
+        "kind": "HOLD",
+        "force": "airborne_us"
+       }
+      ]
+     },
+     {
+      "text": "From Gold the 50th Division came within striking distance of Bayeux. At Creully that afternoon it joined hands with the Canadians, who had pushed three to six miles inland.",
+      "caveat": "Stacey and Harrison. Where each division stood at evening is drawn at a point of about the right depth. The 50th was not yet in touch with the Americans on Omaha, nor the Canadians with Sword.",
+      "frame": {
+       "center": "@f_gj",
+       "spanKm": 32
+      },
+      "claims": [
+       "rp_15",
+       "rp_14"
+      ],
+      "events": [
+       {
+        "kind": "ROUT",
+        "force": "d716",
+        "start": 0,
+        "end": 0.3
+       },
+       {
+        "kind": "MOVE",
+        "force": "d50",
+        "to": "@ne_bayeux",
+        "start": 0.1,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "cdn3",
+        "to": "@cdn_inland",
+        "start": 0.1,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@creully",
+        "text": "Gold and Juno joined",
+        "start": 0.6
+       }
+      ]
+     },
+     {
+      "text": "From Sword the British 3rd Division pushed to within two miles of Caen. The 21st Panzer lay where Strong had plotted it, just south of the city. Held up at the one usable bridge, it could not attack until 16:00.",
+      "caveat": "Harrison. The division's battalions lay on both sides of the Orne and part of it was already fighting the British airborne east of the river; it is drawn as one force at Caen.",
+      "frame": {
+       "center": "@f_caen",
+       "spanKm": 24
+      },
+      "claims": [
+       "rp_16",
+       "rp_17",
+       "c085",
+       "c045",
+       "c103"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "brit3",
+        "to": "@bieville",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz21",
+        "to": "@pz_start",
+        "front": [
+         "@stcontest",
+         "@herouville"
+        ],
+        "start": 0.4,
+        "end": 1
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_assault_area",
+       "said": "The 21st Panzer lies just south of Caen",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "One battalion drove through to Cresserons, between Sword and Juno, and some of its men reached the coast. British tanks and anti-tank guns stopped the rest, and the 3rd Division counted thirteen tanks knocked out. Before dark the panzers pulled back and dug in close to where they had started.",
+      "caveat": "Harrison for the attack; Stacey for the 3rd Division's report of some 40 tanks on its western flank and its own count of 13 knocked out. Feuchtinger later said a group of his tanks reached the sea at Lion-sur-Mer, which Stacey says the Allied evidence does not support.",
+      "frame": {
+       "center": "@f_caen",
+       "spanKm": 24
+      },
+      "claims": [
+       "c103",
+       "rp_17",
+       "rp_15"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz21",
+        "to": "@cresserons",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "FIRE",
+        "force": "brit3",
+        "weapon": "ARTILLERY",
+        "target": "pz21",
+        "start": 0.15,
+        "end": 0.6
+       },
+       {
+        "kind": "LOSS",
+        "force": "pz21",
+        "severity": "LIGHT",
+        "start": 0.45
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz21",
+        "to": "@pz_dig",
+        "front": [
+         "@pz_dig_w",
+         "@pz_dig_e"
+        ],
+        "pace": "WITHDRAW",
+        "start": 0.65,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "21st Panzer tanks knocked out",
+        "value": "13 (3rd Division's count)",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "No other panzer division fought that day. Rundstedt had ordered the 12th SS and Panzer Lehr forward before dawn, but the High Command held them for Hitler's word, which came at 16:00. By then the cloud had broken, and they had to wait for dark.",
+      "caveat": "Harrison. The 12th SS was ordered to hold up at Lisieux; Panzer Lehr, further south, did not move at all and is not drawn. The bulk of both was not committed until 8 June. The planners had expected one panzer and two infantry divisions to reach the invasion area on D Day.",
+      "frame": {
+       "center": "@f_reserve",
+       "spanKm": 110
+      },
+      "claims": [
+       "c104",
+       "c086",
+       "c103"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "ss12",
+        "to": "@lisieux",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "HOLD",
+        "force": "ss12",
+        "start": 0.4,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lisieux",
+        "text": "Held until 16:00",
+        "start": 0.4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Nightfall",
+    "when": "6 June, evening",
+    "light": "DUSK",
+    "frame": {
+     "center": "@f_front",
+     "spanKm": 85
+    },
+    "shots": [
+     {
+      "text": "And the German army north of the Seine stayed where it was. After D Day the German command still expected the main blow there, as Strong's secret sources had said it would. At the end of June, Fifteenth Army was still holding most of its divisions in place.",
+      "caveat": "Pogue and Blumenson, who judges the deception effective through June and most of July. Fifteenth Army is drawn at Calais, standing for the Pas de Calais; the craft at Dover stand for the whole cover plan.",
+      "frame": {
+       "center": "@f_wide",
+       "spanKm": 300
+      },
+      "claims": [
+       "c105",
+       "c052",
+       "c075"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "army15"
+       },
+       {
+        "kind": "HOLD",
+        "force": "dover"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@calais",
+        "text": "Still waiting for the main blow"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_fortitude",
+       "said": "the enemy really does believe the First United States Army Group exists, and that it is poised for the Pas de Calais",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "text": "By nightfall about 156,000 men were ashore, by sea and air. Caen and Bayeux had not been taken, and Omaha was a toehold, but on every beach the landing had held.",
+      "caveat": "The D-Day Story's total: 73,000 American and 83,115 British and Canadian; the Met Office gives a rounder 160,000. Only Gold and Juno had joined.",
+      "claims": [
+       "c091",
+       "rp_16",
+       "rp_13",
+       "rp_15",
+       "rp_09"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "d4"
+       },
+       {
+        "kind": "HOLD",
+        "force": "v_corps"
+       },
+       {
+        "kind": "HOLD",
+        "force": "d50"
+       },
+       {
+        "kind": "HOLD",
+        "force": "cdn3"
+       },
+       {
+        "kind": "HOLD",
+        "force": "brit3"
+       },
+       {
+        "kind": "HOLD",
+        "force": "airborne_6"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Men landed by sea and air",
+        "value": "about 156,000",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "It had cost 4,436 Allied dead. Eisenhower judged afterwards that going in such unsettled weather was largely why the enemy was surprised.",
+      "caveat": "The National D-Day Memorial Foundation's count: 2,519 American and 1,917 from other Allied nations. Older books give about 2,500.",
+      "claims": [
+       "c092",
+       "c017"
+      ],
+      "events": [],
+      "tally": [
+       {
+        "label": "Allied dead",
+        "value": "4,436",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "About 156,000 Allied troops were ashore in Normandy by nightfall on 6 June, at a cost of 4,436 dead, and the lodgement held.",
+   "claims": [
+    "c091",
+    "c092"
+   ]
+  }
+ }
+}

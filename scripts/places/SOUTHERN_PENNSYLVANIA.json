@@ -1,0 +1,262 @@
+{
+  "comment": "Southern Pennsylvania and northern Maryland, 1863. The boroughs, villages and crossroads hamlets of the country are mostly older than the war; any that Wikidata dates later is left out (Wikidata often gives the year of incorporation, so a few old towns it drops are put back in `add`). Stations only on the railways the terrain file draws. dropPattern takes out the hamlets whose names are those of modern housing developments (… Estates, Acres, Heights, Manor, Farms, Meadows, Woods, Hills, Park and the like): OpenStreetMap tags American subdivisions place=hamlet, and these are a judgement by name, not sourced one by one; the old places that share such an ending (Bolivar Heights, My Ladies Manor, Central Manor, Samples Manor, Carroll Manor, Snowdens Manor, Deer Park) are excepted. Period names are those of the Engineer Department's map of July 1863 (https://www.loc.gov/item/99447129/) unless another source is given.",
+  "theaterId": "SOUTHERN_PENNSYLVANIA",
+  "year": 1863,
+  "policy": "SETTLED",
+  "areas": [
+    "SOUTHERN_PENNSYLVANIA",
+    "SOUTHERN_PENNSYLVANIA_WIDE"
+  ],
+  "settlements": [
+    "city",
+    "town",
+    "village",
+    "hamlet"
+  ],
+  "far": {
+    "pad": 6,
+    "minPop": 20000
+  },
+  "notPlaces": [
+    "Hancock",
+    "Sharpe",
+    "Washington",
+    "Manchester",
+    "Emmitsburg road"
+  ],
+  "dropPattern": "\\b(Estates?|Acres|Farms|Meadows?|Trails|Vista|Knolls?|Court|Choice|Chance|Delight|Haven|Hideway|Overlook|Terrace|Woods|Gardens|Crest|Oaks|Highlands|Hills|Mobile Home Park|Trailer Park)$|(?<!Bolivar |Maryland |Loudoun )\\bHeights$|(?<!My Ladies |Central |Samples |Carroll |Snowdens )\\bManor$|(?<!Deer )\\bPark$|^(The|Village of|Lake) |\\bLakes?$| (North|South|East|West)$",
+  "rename": {
+    "Thurmont": {
+      "name": "Mechanicstown",
+      "source": "https://en.wikipedia.org/wiki/Thurmont,_Maryland (incorporated 1831 as Mechanicstown, 1894 as Thurmont); 'Mechanicks T.' on https://www.loc.gov/item/99447129/"
+    },
+    "Biglerville": {
+      "name": "Middletown",
+      "source": "https://en.wikipedia.org/wiki/Biglerville,_Pennsylvania (originally Middletown, renamed Biglerville in 1903); 'Mdletown' on https://www.loc.gov/item/99447129/"
+    },
+    "York Springs": {
+      "name": "Petersburg",
+      "source": "https://en.wikipedia.org/wiki/York_Springs,_Pennsylvania (platted as Petersburg; named York Sulphur Springs when it became a borough in 1868)"
+    },
+    "Brunswick": {
+      "name": "Berlin",
+      "source": "https://en.wikipedia.org/wiki/Brunswick,_Maryland (platted in 1787 as Berlin; incorporated in 1890 as Brunswick)"
+    },
+    "Ellicott City": {
+      "name": "Ellicott's Mills",
+      "source": "'Ellicotts Mills' on https://www.loc.gov/item/99447129/; https://en.wikipedia.org/wiki/Ellicott_City,_Maryland"
+    },
+    "Bonneauville": {
+      "name": "Bonaughtown",
+      "source": "'Bonaughtown' on https://www.loc.gov/item/99447129/; https://en.wikipedia.org/wiki/Bonneauville,_Pennsylvania (Bonnaughtown until its incorporation in 1961)"
+    },
+    "Berkeley Springs": {
+      "name": "Bath",
+      "source": "'Bath' on https://www.loc.gov/item/99447129/"
+    },
+    "Spring Grove": {
+      "name": "Spring Forge",
+      "source": "'Spring Forge P.O.' on https://www.loc.gov/item/99447129/"
+    },
+    "Fort Loudon": {
+      "name": "Loudon",
+      "source": "'Loudon' on https://www.loc.gov/item/99447129/"
+    },
+    "Charles Town": {
+      "name": "Charlestown",
+      "source": "'Charlestown' on https://www.loc.gov/item/99447129/"
+    },
+    "Towson": {
+      "name": "Towsontown",
+      "source": "'Towsontown' on https://www.loc.gov/item/lva0000077/"
+    },
+    "Washington,  D.C.": {
+      "name": "Washington",
+      "source": "The briefing's own word (the Union transcript says 'Washington'); 'Washington' on https://www.loc.gov/item/99447129/"
+    },
+    "Roanoke": {
+      "name": "Big Lick",
+      "source": "https://en.wikipedia.org/wiki/Roanoke,_Virginia (the town of Big Lick became the City of Roanoke after the Norfolk and Western chose it in 1882)"
+    }
+  },
+  "drop": [
+    {
+      "name": "Joppatowne",
+      "why": "Later than 1863: established in 1961 as a planned development. https://en.wikipedia.org/wiki/Joppatowne,_Maryland"
+    },
+    {
+      "name": "Essex",
+      "why": "Later than 1863: begun in 1909 by the Taylor Land Company. https://en.wikipedia.org/wiki/Essex,_Maryland"
+    },
+    {
+      "name": "Overlea",
+      "why": "Later than 1863: first post office and store 1885, developed from 1895. https://en.wikipedia.org/wiki/Overlea,_Maryland"
+    },
+    {
+      "name": "Dundalk",
+      "why": "Later than 1863: the name was first given to a depot on the Baltimore and Sparrows Point Railroad, and the town was built after Bethlehem Steel bought the land in 1916. https://en.wikipedia.org/wiki/Dundalk,_Maryland"
+    },
+    {
+      "name": "Carney",
+      "why": "Later than 1863: named for Thomas Carney, who came to America in 1880 and opened his store here about 1885. https://en.wikipedia.org/wiki/Carney,_Maryland"
+    },
+    {
+      "name": "Edgemere",
+      "why": "Later than 1863: founded under this name in 1899. https://en.wikipedia.org/wiki/Edgemere,_Maryland"
+    },
+    {
+      "name": "Glyndon",
+      "why": "Later than 1863: founded in 1871. https://en.wikipedia.org/wiki/Glyndon,_Maryland"
+    },
+    {
+      "name": "Montgomery Village",
+      "why": "Later than 1863: created in 1962. https://en.wikipedia.org/wiki/Montgomery_Village,_Maryland"
+    },
+    {
+      "name": "Enola",
+      "why": "Later than 1863: a railroad town, established 1905 with the Enola yards. https://en.wikipedia.org/wiki/Enola,_Pennsylvania"
+    },
+    {
+      "name": "East York",
+      "why": "Later than 1863: a suburb developed in 1903. https://en.wikipedia.org/wiki/East_York,_Pennsylvania"
+    },
+    {
+      "name": "Carroll Valley",
+      "why": "Later than 1863: a borough established in 1974. https://en.wikipedia.org/wiki/Carroll_Valley,_Pennsylvania"
+    },
+    {
+      "name": "Blue Ridge Summit",
+      "why": "Later than 1863: a resort that grew up after the railroad came in 1872. https://en.wikipedia.org/wiki/Blue_Ridge_Summit,_Pennsylvania"
+    },
+    {
+      "name": "Breezewood",
+      "why": "Later than 1863: the valley 'became known as Breezewood' in the early twentieth century. https://en.wikipedia.org/wiki/Breezewood,_Pennsylvania"
+    },
+    {
+      "name": "Shannondale",
+      "why": "Later than 1863: a development whose first road was built in 1955. https://en.wikipedia.org/wiki/Shannondale,_West_Virginia"
+    },
+    {
+      "name": "Inwood",
+      "why": "Later than 1863: the village grew up after its post office opened in 1890. https://en.wikipedia.org/wiki/Inwood,_West_Virginia"
+    },
+    {
+      "name": "Shenandoah Junction",
+      "why": "Later name: the place was Neil's until 1881. https://en.wikipedia.org/wiki/Shenandoah_Junction,_West_Virginia"
+    },
+    {
+      "name": "Highfield-Cascade",
+      "why": "A census-designated place: the joined name is the Census Bureau's, not a place of 1863. https://en.wikipedia.org/wiki/Highfield-Cascade,_Maryland"
+    },
+    {
+      "name": "Wilson–Conococheague",
+      "why": "A census-designated place: the joined name is the Census Bureau's, not a place of 1863. https://en.wikipedia.org/wiki/Wilson-Conococheague,_Maryland"
+    },
+    {
+      "name": "Fountainhead-Orchard Hills",
+      "why": "A census-designated place: the joined name is the Census Bureau's, not a place of 1863. https://en.wikipedia.org/wiki/Fountainhead-Orchard_Hills,_Maryland"
+    },
+    {
+      "name": "Fort Ritchie",
+      "why": "Later than 1863: a military post established in 1926. https://en.wikipedia.org/wiki/Fort_Ritchie"
+    },
+    {
+      "name": "Camp Michaux",
+      "why": "Later than 1863: a Civilian Conservation Corps camp, then a prisoner-of-war camp of the Second World War. https://en.wikipedia.org/wiki/Camp_Michaux"
+    },
+    {
+      "name": "Harrisburg Military Post",
+      "why": "Later than 1863: established in 1929. https://en.wikipedia.org/wiki/Harrisburg_Military_Post"
+    },
+    {
+      "name": "Hoshall's Island",
+      "why": "A feature of Prettyboy Reservoir, whose dam was completed in 1932. https://en.wikipedia.org/wiki/Prettyboy_Reservoir"
+    },
+    {
+      "name": "Frog Hollow Cove",
+      "why": "A feature of Prettyboy Reservoir, whose dam was completed in 1932. https://en.wikipedia.org/wiki/Prettyboy_Reservoir"
+    },
+    {
+      "name": "Prettyboy Cove",
+      "why": "A feature of Prettyboy Reservoir, whose dam was completed in 1932. https://en.wikipedia.org/wiki/Prettyboy_Reservoir"
+    },
+    {
+      "name": "Feather Island",
+      "why": "A feature of Loch Raven Reservoir: the first dam was built in 1881 and the present lake dates from 1914. https://en.wikipedia.org/wiki/Loch_Raven_Reservoir"
+    },
+    {
+      "name": "Green Giant Point",
+      "why": "A feature of Loch Raven Reservoir: the first dam was built in 1881 and the present lake dates from 1914. https://en.wikipedia.org/wiki/Loch_Raven_Reservoir"
+    },
+    {
+      "name": "Golf Course Cove",
+      "why": "A feature of Loch Raven Reservoir: the first dam was built in 1881 and the present lake dates from 1914. https://en.wikipedia.org/wiki/Loch_Raven_Reservoir"
+    },
+    {
+      "name": "Dead Man's Cove",
+      "why": "A feature of Loch Raven Reservoir: the first dam was built in 1881 and the present lake dates from 1914. https://en.wikipedia.org/wiki/Loch_Raven_Reservoir"
+    },
+    {
+      "name": "Pee Wee Island",
+      "why": "An island of Raystown Lake, whose dam was completed in 1973. https://en.wikipedia.org/wiki/Raystown_Lake"
+    },
+    {
+      "name": "St. Charles",
+      "why": "Later than 1863: a planned community established in 1965. https://en.wikipedia.org/wiki/St._Charles,_Maryland"
+    },
+    {
+      "name": "Virginia Beach",
+      "why": "Later than 1863: incorporated as a town in 1906. https://en.wikipedia.org/wiki/Virginia_Beach,_Virginia"
+    },
+    {
+      "name": "State College",
+      "why": "Later than 1863: incorporated as a borough in 1896. https://en.wikipedia.org/wiki/State_College,_Pennsylvania"
+    },
+    {
+      "name": "Huntington",
+      "why": "Later than 1863: established in 1871. https://en.wikipedia.org/wiki/Huntington,_West_Virginia"
+    },
+    {
+      "name": "the enemy's centre",
+      "why": "A briefing's pencil caption (a labelled gesture point), not a place name."
+    },
+    {
+      "name": "Taneytown road",
+      "why": "A briefing's pencil caption (a labelled gesture point), not a place name."
+    },
+    {
+      "name": "Baltimore pike",
+      "why": "A briefing's pencil caption (a labelled gesture point), not a place name."
+    }
+  ],
+  "add": [
+    {
+      "name": "Staunton",
+      "lat": 38.1495947,
+      "lon": -79.072557,
+      "kind": "TOWN",
+      "source": "research/gettysburg_1863__confederate/gazetteer.md (OpenStreetMap relation 3864617); named in the Confederate transcript ('wagon road to Staunton, in Virginia')",
+      "minZoom": 0
+    },
+    {
+      "name": "Hampstead",
+      "lat": 39.602844,
+      "lon": -76.853484,
+      "kind": "TOWN",
+      "source": "OpenStreetMap node/158252988. Left out by the Wikidata check on its year of incorporation (1888); 'Hampstead' is on https://www.loc.gov/item/lva0000077/",
+      "minZoom": 1
+    },
+    {
+      "name": "New Market",
+      "lat": 39.382789,
+      "lon": -77.272639,
+      "kind": "VILLAGE",
+      "source": "OpenStreetMap node/158346984. Left out by the Wikidata check on its year of incorporation (1878); 'N. Market' is on https://www.loc.gov/item/99447129/",
+      "minZoom": 1
+    }
+  ],
+  "omitKinds": [
+    "ISLAND",
+    "CAPE"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "sources": [
+    {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "title": "Polybius, Histories, Book 3 (Loeb, W. R. Paton, 1922), chs. 107-117", "publisher": "LacusCurtius (Bill Thayer)", "kind": "PRIMARY"},
+    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.43&fromdoc=Perseus%3Atext%3A1999.02.0026", "title": "Livy, History of Rome 22.43 (tr. Rev. Canon Roberts, 1912)", "publisher": "Perseus Digital Library", "kind": "PRIMARY"},
+    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.44&fromdoc=Perseus%3Atext%3A1999.02.0026", "title": "Livy, History of Rome 22.44 (tr. Roberts)", "publisher": "Perseus Digital Library", "kind": "PRIMARY"},
+    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "title": "Livy, History of Rome 22.45 (tr. Roberts)", "publisher": "Perseus Digital Library", "kind": "PRIMARY"},
+    {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0026", "title": "Livy, History of Rome 22.46 (tr. Roberts)", "publisher": "Perseus Digital Library", "kind": "PRIMARY"},
+    {"url": "https://pleiades.stoa.org/places/442523", "title": "Pleiades place records (Cannae 442523, Canusium 442525, Aufidus 442485, Venusia 442847, Luceria 442640, Arpi 442476, Salapia 442758/442759, Barium 442500, Vultur 442857, Gereonium? 442599), read from the official Pleiades JSON dump https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz", "publisher": "Pleiades (Institute for the Study of the Ancient World / AWMC)", "kind": "INSTITUTIONAL"},
+    {"url": "https://nominatim.openstreetmap.org/search?q=Canne+della+Battaglia&format=json", "title": "OpenStreetMap Nominatim search results (modern places)", "publisher": "OpenStreetMap Foundation", "kind": "INSTITUTIONAL"},
+    {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "title": "J. Kromayer and G. Veith, Antike Schlachtfelder III.1: Italien und Afrika (1912), ch. 'Cannae', full text, public domain", "publisher": "Internet Archive (University of Toronto scan)", "kind": "ACADEMIC"},
+    {"url": "https://archive.org/details/hannibalhistoryo02dodg", "title": "Theodore Ayrault Dodge, Hannibal (1891), ch. XXVII 'Cannae', full text, public domain", "publisher": "Internet Archive", "kind": "ACADEMIC"}
+  ],
+  "claims": [
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "Polybius says Hannibal, moving out of his camp near Geronium, seized the citadel of a town called Cannae, where the Romans had stored supplies from the country round Canusium. The town itself had been razed earlier; the citadel commanded the surrounding district.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "he seized on the citadel of a town called Cannae, 3 in which the Romans had collected the corn and other supplies from the country round Canusium", "locator": "Polybius 3.107.2-3 (Loeb); the 'Cannae, 3' is the page's sentence-number marker"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "The city itself had previously been razed, but the capture now of the citadel and stores caused no little commotion in the Roman army", "locator": "Polybius 3.107.4"}
+      ],
+      "coordinates": {"lat": 41.29668, "lon": 16.15183}
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Gazetteer position of Cannae: Pleiades 442523 places it at the modern hamlet Canne della Battaglia (representative point about 41.2967 N, 16.1518 E), on the Ofanto. The Pleiades location is an OSM point for the modern locality, accuracy about 20 m, not an excavated survey of the ancient citadel hill (Monte di Canne). OSM Nominatim agrees (node 3702603337, 41.2966070, 16.1512848, a 'locality', not a monument).",
+      "evidence": [
+        {"url": "https://pleiades.stoa.org/places/442523", "quote": "An ancient settlement of Apulia on the Aufidus River. Nearby, the Roman army suffered a major defeat at the hands of the Carthaginians in 216 B.C. during the Second Punic War.", "locator": "Pleiades 442523 description; coords: Pleiades 442523 reprPoint [16.1518328, 41.2966833]"},
+        {"url": "https://nominatim.openstreetmap.org/search?q=Canne+della+Battaglia&format=json", "quote": "Canne della Battaglia, Barletta, Barletta-Andria-Trani, Puglia, 76121, Italia", "locator": "Nominatim result 1, node 3702603337, type locality; coords: Nominatim 41.2966070, 16.1512848"}
+      ],
+      "coordinates": {"lat": 41.29668, "lon": 16.15183}
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Gazetteer positions for the other places (Pleiades id: representative point lat, lon): Canusium 442525: 41.2214, 16.0656 (Canosa di Puglia; OSM Nominatim relation 41121: 41.2196, 16.0675). Aufidus (river) 442485, the modern Ofanto, with alternative names Ofanto and Canna; the OSM line in Pleiades ends near 41.3589 N, 16.1977 E, which is the river mouth on the Adriatic; Pleiades describes it as 'the longest of the rivers in Apulia'. Venusia 442847: 40.9689, 15.8273 (Nominatim relation 40935 Venosa: 40.9613, 15.8149; note Pleiades 438870 'Venusia' is an unlocated duplicate). Luceria 442640: 41.5086, 15.3355 (Lucera). Arpi 442476 (Argos Hippium/Arpi/Argyripa): 41.4757, 15.5554. Salapia: two Pleiades entries, 442758 (points 41.3934, 15.9320 and 41.4037, 15.9877; accuracy 10 km) and 442759 (41.4034, 15.9933), so the position is imprecise. Barium 442500: 41.1292, 16.8703 (Bari). Vultur (mountain) 442857: 40.9484, 15.6326 (Nominatim peak Monte Vulture 40.9507, 15.6356). Gereonium? 442599: 41.7524, 14.8901 ('Ruderi di Gerione', OSM), marked with a query by Pleiades. Ausculum 442487: 41.2071, 15.5625. Barletta (modern) Nominatim relation 41200: 41.3215, 16.2869.",
+      "evidence": [
+        {"url": "https://pleiades.stoa.org/places/442485", "quote": "The Aufidus is the longest of the rivers in Apulia.", "locator": "Pleiades 442485 description; names Aufidus, Canna, Ofanto; coords: Pleiades 442485 (OSM line, last vertex 16.1976705, 41.3589278)"},
+        {"url": "https://pleiades.stoa.org/places/442525", "quote": "A center of the ancient Daunians, Canusium became allied to Rome in 318 B.C.", "locator": "Pleiades 442525 description; coords: Pleiades 442525 reprPoint [16.0655784, 41.2214276]"},
+        {"url": "https://nominatim.openstreetmap.org/search?q=Canosa+di+Puglia&format=json", "quote": "Canosa di Puglia, Barletta-Andria-Trani, Puglia, 76012, Italia", "locator": "Nominatim relation 41121, 41.2196310, 16.0674660 (administrative)"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "Polybius says that after the Senate's decision the consuls moved up and, on the second day after breaking camp, came in view of Hannibal and encamped about fifty stades from him. He does not name the place they left from or the route taken. (Polybius's 'ten stades' and 'fifty stades' are stades; Kromayer takes 50 stades as about 9 km.)",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "Coming in view of them on the second day, they encamped at a distance of about fifty stadia", "locator": "Polybius 3.110.1 (Loeb 'stadia' for stades)"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "auf etwa 9 Kilometer genähert hatte und also in der Gegend des heutigen Trinitapoli angekommen war", "locator": "Kromayer-Veith III.1, Cannae ch., section 1b, p. 303 (OCR has a margin note 'Römer' before 'auf')"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "Polybius says that, after a first-day clash, Aemilius encamped with two-thirds of the army on the bank of the Aufidus and fortified a position for the remaining third 'on the farther side of the river, to the east of the ford', about ten stades from the main camp and rather more from the enemy's. Its purpose was to cover foragers from the main camp across the river and harass the Carthaginians' foragers. (The Loeb translator's note converts the ten stades to 16 2/3 stades in its own gloss; the Greek number is a matter for checking.)",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "encamped with two-thirds of it on the bank of the river Aufidus.", "locator": "Polybius 3.110.8"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "he fortified a position on the farther side of the river, to the east of the ford", "locator": "Polybius 3.110.10"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "Polybius says Hannibal then pitched his camp 'by the same bank of the river' as the larger Roman camp. Livy says the Roman consuls formed two entrenched camps (the smaller across the river), that the Aufidus flowed past both and that the smaller camp's men had less trouble getting water because 'that bank was not held by the enemy'. Thus both historians put the larger Roman camp and Hannibal's camp on one bank and the smaller Roman camp on the other.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "placing his entrenchments by the same bank of the river with the larger camp of the enemy", "locator": "Polybius 3.111.5"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.44&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "The men in the smaller camp, which was on the other side of the river, had less difficulty in obtaining it, as that bank was not held by the enemy.", "locator": "Livy 22.44.3 (Roberts: '[ 3 ]')"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.44&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "they formed two entrenched camps separated by the same interval as at Gereonium", "locator": "Livy 22.44.1"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "PLOT", "timeframe": "AT_THE_TIME",
+      "text": "Hannibal's camp: Livy says it was fixed near the village (Cannae) with its back to the wind from Mount Vultur (Livy's 'Sirocco', the Volturnus), so that his men fought with the wind behind them and the Romans in dust. Polybius mentions no wind. Kromayer judges the wind notice found only in Livy and lesser sources 'apocryphal'.",
+      "evidence": [
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.43&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "It was in the neighbourhood of this village that Hannibal had fixed his camp with his back to the Sirocco which blows from Mount Vultur", "locator": "Livy 22.43.10"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Sie findet sich nur bei Livius und den anderen geringeren Quellen und ist ohne Zweifel apokryph.", "locator": "Kromayer-Veith III.1, p. 291 note 2 (on the Volturnus wind)"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "PLOT", "timeframe": "AT_THE_TIME",
+      "text": "Hannibal's pressure on the smaller camp: Polybius says Hannibal's Numidians were sent to intercept the water-bearers from the lesser Roman camp, which angered Terentius further; Livy adds that they crossed the river and nearly reached the camp's gates, and that only Paulus's command that day held the Romans back from crossing the river to form a battle line.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "sent out the Numidians to intercept the water-bearers from the lesser Roman camp", "locator": "Polybius 3.112.3"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "He sent his Numidians, however, across the river to attack the parties who were getting water for the smaller camp.", "locator": "Livy 22.45.2"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "PLOT", "timeframe": "AT_THE_TIME",
+      "text": "The decision moment: Polybius says that on the morning of Terentius's command, just after sunrise, he moved his forces out of both camps, crossed the river with those from the larger camp, and drew up the men from the smaller camp next to them in the same line, the whole army facing south. Livy says Varro, on his own turn and without consulting his colleague, led his forces drawn up for action across the river, Paulus following because he was bound to support it; after crossing they strengthened the line with the force from the smaller camp.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "just after sunrise he began to move his forces out of both camps. Crossing the river with those from the larger camp he at once put them in order of battle", "locator": "Polybius 3.113.1"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "led his forces drawn up for action across the river. Paulus followed, for though he disapproved of the measure, he was bound to support it.", "locator": "Livy 22.45.5"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "After crossing, they strengthened their line with the force in the smaller camp and completed their formation.", "locator": "Livy 22.45.6"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "PLOT", "timeframe": "AT_THE_TIME",
+      "text": "Roman order of battle (what the Romans themselves drew up). Polybius: Roman cavalry close to the river on the right wing, the foot next to them in the same line with deeper maniples; allied horse on the left; light-armed troops in front; about 80,000 foot and rather more than 6,000 horse in all; Aemilius commanded the right, Terentius the left, and the previous year's consuls Marcus Atilius and Gnaeus Servilius the centre. Livy: Roman cavalry on the right nearest the river, then infantry; allied cavalry on the extreme left with their infantry between them and the Roman legions; javelin men and other light auxiliaries in front; Varro on the left, Paulus on the right.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "the whole army facing south. He stationed the Roman cavalry close to the river on the right wing and the foot next to them in the same line", "locator": "Polybius 3.113.1"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "The Roman right wing was under the command of Aemilius, the left under that of Terentius, and the centre under the Consuls of the previous year", "locator": "Polybius 3.114.5-6"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "The whole army, including the allies, numbered about eighty thousand foot and rather more than six thousand horse.", "locator": "Polybius 3.113.5"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "On the right, which was nearest to the river, the Roman cavalry were posted, then came the infantry; on the extreme left were the cavalry of the allies", "locator": "Livy 22.45.7"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.45&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "The consuls took their stations on the wings, Terentius Varro on the left, Aemilius Paulus on the right.", "locator": "Livy 22.45.8"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "PLOT", "timeframe": "HINDSIGHT",
+      "text": "Carthaginian order of battle (the Romans could see the wings but not the crescent plan). Polybius: Hannibal sent slingers and pikemen over the river as a screen, crossed the stream in two places, and drew up opposite the enemy: on his left close to the river the Spanish and Celtic horse facing the Roman cavalry, next half his heavy-armed Africans, then the Spanish and Celtic infantry, then the other half of the Africans, and on his right the Numidian horse; the centre advanced in a crescent so the Africans served as reserve. Commanders: Hasdrubal left, Hanno right, Hannibal with Mago the centre; Carthaginian horse about 10,000 and infantry a little over 40,000. Livy differs on the right-wing commander (Maharbal) and has the Africans 'at either end' of the Gauls and Spaniards in the centre, but agrees the Gaulish and Spanish horse stood near the bank on the left and the Numidians on the right.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "On his left close to the river he placed his Spanish and Celtic horse facing the Roman cavalry, next these half his heavy-armed Africans, then the Spanish and Celtic infantry, and after them the other half of the Africans, and finally, on his right wing, his Numidian horse.", "locator": "Polybius 3.113.6-7"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "Hasdrubal commanded the Carthaginian left, Hanno the right, and Hannibal himself with his brother Mago the centre.", "locator": "Polybius 3.114.7"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "The Carthaginian cavalry numbered about ten thousand, and their infantry, including the Celts, did not much exceed forty thousand.", "locator": "Polybius 3.114.5"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "The Gaulish and Spanish horse he posted near the bank on the left wing in front of the Roman cavalry; the right wing was assigned to the Numidian troopers.", "locator": "Livy 22.46.2"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "The centre consisted of a strong force of infantry, the Gauls and Spaniards in the middle, the Africans at either end of them.", "locator": "Livy 22.46.3"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "Hasdrubal was in command of the left wing, Maharbal of the right; Hannibal himself with his brother Mago commanded the centre.", "locator": "Livy 22.46.7"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "Which way the lines faced. Polybius says the Roman army faced south and the Carthaginians north, so neither was troubled by the rising sun. Roberts's English of Livy 22.46.8 reads the other way round ('the Romans faced the north, the Carthaginans the South'), which contradicts Polybius and Dodge's reading of Livy as agreeing with Polybius; treat it as a probable translation slip and check the Latin before using it. With the Romans facing south, the Roman right wing (cavalry by the river) is the west flank and the river lies on the west/right of the Roman line; Hannibal's left, by the river, is therefore also the west flank.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "Since the Roman army, as I said, faced south and the Carthaginians north", "locator": "Polybius 3.114.8"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.46&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "since the Romans faced the north, the Carthaginans the South", "locator": "Livy 22.46.8 as printed in Roberts"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "This statement is fully confirmed by Livy, who evidently", "locator": "Dodge, Hannibal ch. XXVII (text continues 'copied from Polybius ... uses substantially the same words'; Dodge says both authors have the Romans facing south)"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "The modern dispute is which bank and which side of Cannae. Kromayer (1912) says all scholars place the field in the immediate vicinity of Cannae, whose site on the Monte di Canne hill is secure; the quarrel is whether the fight was on the right or left bank of the Aufidus and below or above Cannae. He sorts the proposals into three: left (north-west) bank opposite Cannae (Capmartin de Chaupy, Riedesel, Swinburne, Niebuhr, Mommsen early, Dodge, Delbruck, Nissen); right bank above Cannae (Arnold, Hesselbarth); and right bank below Cannae (Strachan-Davidson, Wilms, others), which he himself adopts. This right-bank-below-Cannae view (south-east of the hill, toward the river mouth) became the usual modern placement, but no excavation has located the field.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Der Streit dreht sich nur darum, ob der Kampf auf dem rechten oder linken Ufer des Aufidus, ob er unterhalb oder oberhalb von Cannae stattgefunden habe.", "locator": "Kromayer-Veith III.1, Cannae, 1a 'Kritik der bisherigen Ansichten', p. 281"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "so bleibt die Verlegung unterhalb Cannae, und zwar auf das rechte Ufer, als die einzige noch vorhandene Möglichkeit übrig", "locator": "Kromayer-Veith III.1, 1b 'Tatsächlicher Verlauf der Ereignisse', p. 295"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "There has been much discussion as to which bank of the Aufidus the battle of Cannae was fought on.", "locator": "Dodge, Hannibal (1891), ch. XXVII; Dodge himself placed it on the north bank"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Kromayer's reconstruction (his terrain, plotted position): the Roman line ran from the escarpment ('Rideau') at Rione del Carcere to about Rione Vecchia on the road to Barletta, with the Carthaginians south of them on the right (south-east) bank below Cannae. He says the upper plain there stands only about 20 m above the lower and comes so close to the river that the Rideau is in places effectively a steep river bank, letting both armies rest on the river at 100-200 m. He also notes the river's windings 2,000 years ago may have differed, and that Strachan-Davidson thought it flowed closer to the escarpment. Any plotted river line or flank position is therefore approximate.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "die römische Schlachtreihe von dem Rideau bei Rione del Carcere bis etwa nach Rione Vecchia an der Chaussee nach Barletta und die Karthager ihnen südlich gegenüber Aufstellung nehmen lassen", "locator": "Kromayer-Veith III.1, p. 295"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Die obere Ebene liegt hier nur noch etwa 20 Meter über der unteren", "locator": "Kromayer-Veith III.1, p. 295"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Der Fluß kann damals noch näher am Rideau entlang geflossen sein, wie das Strachan-Davidson für wahrscheinlich hält", "locator": "Kromayer-Veith III.1, p. 295 note 1"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Kromayer's reading of Polybius's camp geography: the ancients lacked our 'right bank/left bank' terms, so Polybius's 'to the east of the ford' fixes the smaller Roman camp on the south-east (right) bank; he places it on the heights near Madonna del Petto. On his reading the larger Roman camp and the Roman approach lay on the north (left) bank, reached from Arpi and Salapia toward the lower Aufidus about 9 km from Hannibal's position (around today's Trinitapoli), and Hannibal moved from Cannae across the river to meet them, leaving a garrison in Cannae. Dodge instead has the consuls march to Canusium on the south side of the river. Polybius names neither route, so the Roman approach is reconstruction, not testimony.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Da die Alten die uns ge- läufige Bezeichnung rechtes und linkes Flußufer nicht gebrauchten", "locator": "Kromayer-Veith III.1, p. 305 (OCR hyphenation as printed)"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "jetzt geht er den Römern entgegen über den Fluß in die große Ebene hinein, in der sie lagern", "locator": "Kromayer-Veith III.1, p. 304"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "took up a position between five and six miles from Hannibal’s", "locator": "Dodge, Hannibal ch. XXVII (the consuls 'marched to Canusium, which they reached in two days')"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Distances (modern estimates, not source statements except where noted). Straight-line from Pleiades Cannae to Pleiades Canusium is about 11 km, Cannae to the river mouth (Pleiades Aufidus end vertex) about 8 km, and Cannae to modern Barletta about 11.6 km (haversine from the gazetteer coordinates above; the river's windings make the along-river distance longer). Dodge (1891) says Canusium and Cannae are about seven miles apart and the river flows 'a bare half mile' from each; Kromayer gives 12 km from the Roman position west to Salapia and about 100 km by 15 km of fertile coastal strip southeast of the mouth. Polybius gives only 50 stades (about 9 km) between the consuls' first camp and Hannibal's and about 10 stades between the two Roman camps.",
+      "evidence": [
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "The camps backed respectively on Canusimn and Cannse, which were about seven miles apart", "locator": "Dodge, Hannibal ch. XXVII (OCR as read: 'Canusimn', 'Cannse')"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "flowing a bare half mile from both Canusium and Cannse", "locator": "Dodge, Hannibal ch. XXVII (OCR 'Cannse')"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Etwa 12 Kilometer westlich der römischen Stellung lag, wie soeben ausge- führt wurde, die recht bedeutende Stadt Salapia", "locator": "Kromayer-Veith III.1, p. 303; coords for the haversine figures: Pleiades 442523, 442525, 442485"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Width and frontage. Kromayer computes the Roman infantry front at about 1,500 m and about 100 m deep for a full-strength army, with the cavalry needing at least as much front again; Dodge reckoned the opposing lines must each have been 'at least three miles' long. The two estimates differ by a factor of about three; neither is a source statement. Dodge also says the sweep of the river visible from the hill is under half a mile wide, so the plain inside the river bend cannot hold the armies. Kromayer found fords every ~100 m near Stazione di Canne, knee-deep in March.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Dazu kommt dann natürlich noch die Reiterei, deren Front man auf mindestens ebensoviel wird veranschlagen müssen.", "locator": "Kromayer-Veith III.1, Cannae ch., tactical section, p. 324 (the ~1,500 m infantry front appears two sentences earlier as 'Frontbreite von 1491 Meter oder rund 1 1/2 Kilometer')"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "lines must have been at least three miles.", "locator": "Dodge, Hannibal ch. XXVII, 'The length of the Roman and Carthaginian lines must have been at least three miles.' (printed with an OCR hyphen)"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "bei Stazione de Canne im Monat März etwa 100 Meter von- einander 2 Stellen, wo der Fluß bequem durchwatbar war", "locator": "Kromayer-Veith III.1, p. 305 note 1"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Roads and routes in 216 BC. Kromayer says outright that we are not well informed about the North Apulian road network of the Second Punic War, and assumes the main routes ran through the main towns: through the plain via Arpi and Salapia directly toward Cannae, or along the mountains via Luceria, Aecae, Herdonea and Canusium. He estimates Gerunium to Cannae by the plain route at about 105 km against 124 km by the mountain route (the figures are his measurements on the Italian map). These are his plausible reconstructions, not sourced road records. The Via Traiana and other Roman roads of later date do not count as evidence for 216 BC; a Roman Aufidus bridge near Aufidena is cited only as a later crossing.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Sind wir über das nordapulische Wegenetz zur Zeit des zweiten Punischen Krieges auch nicht näher unterrichtet", "locator": "Kromayer-Veith III.1, p. 299"},
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Der Weg Gerunium,' Arpi, Salapia, Cannae", "locator": "Kromayer-Veith III.1, p. 300 note (OCR; the figures 105 km and 124 km follow in the note)"}
+      ],
+      "coordinates": null
+    },
+    {
+      "topic": "SETTING", "timeframe": "HINDSIGHT",
+      "text": "Gerunium location is itself uncertain: Kromayer identifies the Roman and Carthaginian winter camps at Gerunium with Colle d'Armi, while Pleiades 442599 'Gereonium?' (names Gereonium, Gerounion, Geronum) carries a query and points to the OSM 'Ruderi di Gerione' at 41.7524 N, 14.8901 E. The two should not be assumed to be the same spot.",
+      "evidence": [
+        {"url": "https://archive.org/details/antikeschlachtbd3abt1krom", "quote": "Gerunium, Colle d'Armi", "locator": "Kromayer-Veith III.1, p. 299 ('bei Gerunium, Colle d'Armi, gegenübergestanden')"},
+        {"url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+22.44&fromdoc=Perseus%3Atext%3A1999.02.0026", "quote": "they formed two entrenched camps separated by the same interval as at Gereonium", "locator": "Livy 22.44.1; coords: Pleiades 442599"}
+      ],
+      "coordinates": {"lat": 41.7524, "lon": 14.8901}
+    },
+    {
+      "topic": "SETTING", "timeframe": "AT_THE_TIME",
+      "text": "The river as an obstacle: Polybius says the Aufidus is the only river that cuts through the Apennines, rising on the Tyrrhenian side and falling into the Adriatic. Dodge says that at this distance from the sea it was ford-able everywhere in the early harvest season; Kromayer measured fords about every 100 m near Canne station. Polybius has Hannibal cross 'in two places' and the Romans cross as units from both camps, so crossing was routine for armies.",
+      "evidence": [
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "This is the only river which traverses the Apennines", "locator": "Polybius 3.110.9"},
+        {"url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "quote": "he crossed the stream in two places and drew them up opposite the enemy", "locator": "Polybius 3.113.5"},
+        {"url": "https://archive.org/details/hannibalhistoryo02dodg", "quote": "the Aufidus is everywhere ford- able at the early harvest-season", "locator": "Dodge, Hannibal ch. XXVII (OCR hyphen as printed)"}
+      ],
+      "coordinates": null
+    }
+  ],
+  "notFound": [
+    "A modern open-access geoarchaeological study of the Ofanto's ancient course near Cannae: one candidate (Mahaney et al., journals.pan.pl PDF 04_Mahaney-1.pdf) was downloaded but its text could not be extracted with the tools available, so nothing from it is cited. Only Kromayer's (1912) remark that the 2,000-year-old windings were probably different, and Strachan-Davidson's view that the river flowed closer to the escarpment, are sourced.",
+    "Livius.org or Italian Ministry of Culture (Antiquarium di Canne della Battaglia) pages on the site: the livius.org place page returned 404; no Ministry page was opened. The ars bellica site was opened but names no author and cites nothing, so it is not used.",
+    "Pleiades coordinates for 'Cannae' are an OSM point for the modern hamlet, not a surveyed position of the ancient citadel; no gazetteer gives the battlefield itself. The battlefield position is therefore a scholarly reconstruction (Kromayer's) with uncertainty of at least several kilometres and an unresolved left/right-bank question.",
+    "Polybius's stade conversion: the page's Loeb note shows 'ten stadia ... which would be 16 2/3 stadia' as a translator's gloss; I did not verify the Greek numeral against a Greek text, so the 10-stade figure between the Roman camps is Paton's reading.",
+    "Livy's Latin for 22.46.8 (which way each line faced): the Roberts English reverses Polybius, and the Latin was not opened. Check before using.",
+    "A sourced description of actual roads or tracks in this part of Apulia in 216 BC. Only Kromayer's inference from known cities exists; no ancient text describing a road to Cannae was found. The Via Traiana (2nd century AD) is later and is excluded.",
+    "Appian (Hann. 17-26) and Plutarch (Fabius, Aemilius Paulus) on camp sites and the order of battle were not opened in this pass.",
+    "Exact positions of the two Roman camps and of Hannibal's camps: no source gives coordinates; Kromayer places the small Roman camp near Madonna del Petto, but the modern site identification was not checked against a gazetteer.",
+    "Where Varro marched from and by which route before 'coming in view' of Hannibal: Polybius states only 'the second day' and 50 stades; Livy 22.44 says the consuls 'examin[ed] the roads' as they followed the Carthaginians. The location of the Roman camp before Cannae is not sourced."
+  ]
+}

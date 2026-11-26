@@ -1,0 +1,2830 @@
+{
+  "briefingId": "tenaru_1942__allied",
+  "battleId": "tenaru_1942",
+  "factionName": "U.S. 1st Marine Division (Vandegrift, on Guadalcanal)",
+  "commanderTitle": "Commanding General, 1st Marine Division",
+  "commander": {
+    "rank": "Major General",
+    "name": "Alexander A. Vandegrift",
+    "sourceIds": [
+      "ibiblio_appendix_c_marine"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/guadalcanal_landing_1942/portraits/vandegrift.jpg",
+        "width": 500,
+        "height": 628,
+        "credit": "Official U.S. Marine Corps Photograph (NH 97768). Naval History and Heritage Command",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:MajGen_AAVandegrift_1942_H97768.jpg"
+      },
+      "dated": "circa 1942",
+      "sourceIds": [
+        "commons_vandegrift_nh97768"
+      ]
+    }
+  },
+  "flag": {
+    "name": "The 48-star flag of the United States (in use 1912 to 1959)",
+    "image": {
+      "file": "exhibits/guadalcanal_landing_1942/portraits/flag-us-48star.png",
+      "width": 250,
+      "height": 132,
+      "credit": "Vector drawing by jacobolus, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg"
+    },
+    "sourceIds": [
+      "commons_flag_us_48star"
+    ]
+  },
+  "setting": {
+    "location": "Division command post, near Henderson Field, Guadalcanal",
+    "localTime": "Evening",
+    "dateLabel": "20 August 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "GUADALCANAL",
+  "accentPool": [
+    "en-US"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Lieutenant Colonel",
+      "name": "Gerald C. Thomas",
+      "post": "D-3 (Operations), 1st Marine Division",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 47
+      },
+      "sourceIds": [
+        "ibiblio_appendix_c_marine",
+        "valor_gerald_thomas_hall"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_landing_1942/portraits/thomas.jpg",
+          "width": 960,
+          "height": 1280,
+          "credit": "Archives Branch, USMC History Division (Thayer Soule Collection)",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Colonel_Gerald_C._Thomas,_Guadalcanal,_circa_1942.jpg"
+        },
+        "dated": "circa 1942",
+        "crop": {
+          "x": 0.4531,
+          "y": 0.1328,
+          "w": 0.4271,
+          "h": 0.4
+        },
+        "sourceIds": [
+          "commons_thomas_col_1942"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Colonel",
+      "name": "Clifton B. Cates",
+      "post": "Commanding Officer, 1st Marines (eastern sector)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 48
+      },
+      "sourceIds": [
+        "ibiblio_appendix_c_marine",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "usmcmuseum_clifton_b_cates"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/tenaru_1942/portraits/cates.jpg",
+          "width": 360,
+          "height": 450,
+          "credit": "Unknown Signal Corps photographer. USMC Military History Division",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Clifton_B._Cates_and_battalion_commanders,_1st_Marine_Regiment_on_Guadalcanal,_1942.jpg"
+        },
+        "dated": "October 1942",
+        "identification": "Cropped from a group photograph; the record lists the five men left to right and he is the third. Made two months after the decision moment.",
+        "sourceIds": [
+          "commons_cates_oct_1942"
+        ],
+        "crop": {
+          "x": 0.325,
+          "y": 0.144,
+          "w": 0.4,
+          "h": 0.4
+        }
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Lieutenant Colonel",
+      "name": "Randolph McC. Pate",
+      "post": "D-4 (Logistics), 1st Marine Division",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 44
+      },
+      "sourceIds": [
+        "ibiblio_appendix_c_marine",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ww2gravestone_randolph_mccall_pate"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_landing_1942/portraits/pate.jpg",
+          "width": 280,
+          "height": 350,
+          "credit": "USMC Archives, Quantico (Clifton B. Cates collection)",
+          "license": "CC BY 2.0",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1st_Marine_Division_Staff,_Guadalcanal,_August_1942_(7846083758).jpg"
+        },
+        "dated": "August 1942",
+        "identification": "Cropped from a staff group photograph; the archive lists the front row by name in order, and he is the seventh of the eight seated, but the record does not mark individual faces.",
+        "sourceIds": [
+          "commons_staff_aug_1942"
+        ],
+        "crop": {
+          "x": 0.275,
+          "y": 0.271,
+          "w": 0.5,
+          "h": 0.5
+        }
+      }
+    }
+  ],
+  "rootNodeId": "ops_courses",
+  "nodes": {
+    "ops_courses": {
+      "nodeId": "ops_courses",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "Two courses, one reserve",
+      "summaryText": "Brush's patrol met fresh Japanese army troops to the east. Send the one reserve battalion across the river after them, or sit tight and build the line?",
+      "transcript": "General, yesterday Captain Brush's patrol met a Japanese party near Koli Point and killed most of it, and it appears from what the patrol found that there is little doubt the enemy is preparing an attempt to recapture the airfield. We do not know the size of the force to the east. We are not even certain that one has landed. There are two courses. The first is to send the division reserve across the Ilu to find the enemy and destroy him. The second is to go on building our defensive positions and to limit action in the east to strong patrols and outposts. We have five infantry battalions for the defense of Lunga Point: four are on the beach defense, and one is the division reserve. To send that battalion east is to assume that the main Japanese force has landed there, and that one battalion can deal with it. If Brush met only a small part of a new unit, and the bulk strikes from another direction or from the sea, the perimeter will want that battalion badly.",
+      "mapState": {
+        "center": {
+          "lat": -9.42,
+          "lon": 160.09
+        },
+        "zoom": 6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4089,
+          "lon": 160.1781,
+          "label": "Koli Point"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_courses_0",
+          "triggerTerm": "Captain Brush's patrol",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_brush"
+        },
+        {
+          "anchorId": "a_ops_courses_1",
+          "triggerTerm": "from another direction or from the sea",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_directions"
+        },
+        {
+          "anchorId": "a_ops_courses_2",
+          "triggerTerm": "building our defensive positions",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        },
+        {
+          "anchorId": "a_ops_courses_3",
+          "triggerTerm": "the division reserve",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_state"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "yesterday",
+            "note": "Brush's patrol met a Japanese party near Koli Point",
+            "refs": [
+              {
+                "featureId": "site_brush"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "an attempt to recapture the airfield",
+              "refs": [
+                {
+                  "featureId": "site_field"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "photo_henderson_7_aug"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "size unknown",
+            "refs": [
+              {
+                "featureId": "zone_east"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "has one even landed?",
+            "refs": [
+              {
+                "featureId": "zone_east"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_two_courses"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "reserve across the Ilu",
+            "refs": [
+              {
+                "featureId": "unit_reserve"
+              },
+              {
+                "featureId": "front_ilu"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_two_courses",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "defensive positions",
+            "refs": [
+              {
+                "featureId": "front_beach"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_two_courses",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "four on the beach, one in reserve",
+            "refs": [
+              {
+                "featureId": "front_beach"
+              },
+              {
+                "featureId": "unit_reserve"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "one battalion east?",
+            "refs": [
+              {
+                "featureId": "unit_reserve"
+              },
+              {
+                "featureId": "zone_east"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_beach",
+            "site_field"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the perimeter",
+            "refs": [
+              {
+                "featureId": "site_field"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "intel_brush": {
+      "nodeId": "intel_brush",
+      "parentId": "ops_courses",
+      "advisorRole": "INTEL",
+      "title": "What the Brush patrol found",
+      "summaryText": "31 of 34 killed near Koli Point: army troops, newly landed, with a ship-to-shore code and startlingly clear maps of our lines. An advance party of something larger.",
+      "transcript": "General, Captain Brush took a patrol of my Able Company out at seven yesterday morning, east along the coastal track toward Koli Point and Tetere. Near Koli Point, about noon, he surprised four Japanese officers and thirty men, and killed thirty-one of them in fifty-five minutes. These were not the men we have been fighting. Their helmets bore the Army star, not the insignia of the naval landing force, and their effects showed that they had landed recently. Among their documents was a ship-to-shore communications code for a landing operation. Their maps of our positions were startlingly clear. They showed my First Battalion preparing positions on the right of the Second but not yet occupying them, with nothing beyond. Translated, the documents confirm that this was the advance party of a much larger force. Before that, Captain Clemens had news of an enemy radio station near Taivu, and Admiral Turner has advised that the Japanese are planning an attack in force.",
+      "mapState": {
+        "center": {
+          "lat": -9.42,
+          "lon": 160.14
+        },
+        "zoom": 6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -9.4089,
+          "lon": 160.1781,
+          "label": "Koli Point"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_brush_0",
+          "triggerTerm": "nothing beyond",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        },
+        {
+          "anchorId": "a_intel_brush_1",
+          "triggerTerm": "a much larger force",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_courses"
+        },
+        {
+          "anchorId": "a_intel_brush_2",
+          "triggerTerm": "an attack in force",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_directions"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "seven yesterday morning",
+            "note": "Brush's patrol, east along the coastal track",
+            "refs": [
+              {
+                "lat": -9.4053,
+                "lon": 160.0286,
+                "label": "Lunga Point"
+              },
+              {
+                "featureId": "front_ilu"
+              },
+              {
+                "featureId": "site_brush"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "31 killed in 55 minutes",
+            "earlier": "about noon",
+            "refs": [
+              {
+                "featureId": "site_brush"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_brush"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_brush_papers"
+          }
+        },
+        {
+          "focus": [
+            "site_brush"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_brush_papers",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_brush"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_brush_papers",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_ilu"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_brush_papers",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_reserve"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "1/1 not yet in position",
+            "refs": [
+              {
+                "featureId": "front_ilu"
+              },
+              {
+                "featureId": "unit_reserve"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_brush_papers",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_east"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_brush_papers",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Clemens: enemy radio station",
+            "earlier": "before that",
+            "refs": [
+              {
+                "lat": -9.4,
+                "lon": 160.35,
+                "label": "Taivu Point"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_line": {
+      "nodeId": "ops_line",
+      "parentId": "ops_courses",
+      "advisorRole": "OPS",
+      "title": "The eastern flank",
+      "summaryText": "2/1 holds the river mouth, 3/1 the beach to the Lunga; 1/1 is the reserve and not dug in. The inland flank along the river has made little progress, and wire is short.",
+      "transcript": "General, the main line is still the beach: ninety-six hundred yards from the mouth of the Ilu, round Lunga Point, to Kukum. On the east, the Second Battalion, First Marines, holds the river mouth, with its right flank several hundred yards upstream. The Third Battalion is on its left, along the beach to the mouth of the Lunga. The First Battalion is the division reserve, to the right rear of the Second, and it is not in prepared positions. On the fifteenth we began to refuse the right flank inland along the west bank of the river for thirty-two hundred yards, and by the eighteenth little progress had been made. The stream itself is sluggish and deep, and the only place where crossing seems feasible is its mouth, over the sand bar, which gives foot passage at low tide in dry weather. Wire is short: eighteen spools were landed, and a little more has been salvaged from the coconut plantations. The artillery is grouped inland, south of the airfield, where it can reach any threatened sector.",
+      "mapState": {
+        "center": {
+          "lat": -9.425,
+          "lon": 160.055
+        },
+        "zoom": 9,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.42055,
+          "lon": 160.06726,
+          "label": "River mouth"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_line_0",
+          "triggerTerm": "not in prepared positions",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_courses"
+        },
+        {
+          "anchorId": "a_ops_line_1",
+          "triggerTerm": "Wire is short",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_state"
+        },
+        {
+          "anchorId": "a_ops_line_2",
+          "triggerTerm": "over the sand bar",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_brush"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "main line: 9,600 yards",
+            "refs": [
+              {
+                "featureId": "front_beach"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_ilu"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_line",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_beach"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_line",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_reserve"
+          ],
+          "exhibit": {
+            "exhibitId": "tab_line",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "right flank refused inland, 3,200 yards: little progress",
+            "earlier": "on the fifteenth",
+            "refs": [
+              {
+                "featureId": "front_ilu"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the sand bar at the mouth",
+            "refs": [
+              {
+                "featureId": "front_ilu"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_beach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_state",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "artillery inland, south of the airfield",
+            "refs": [
+              {
+                "featureId": "site_field"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "intel_directions": {
+      "nodeId": "intel_directions",
+      "parentId": "ops_courses",
+      "advisorRole": "INTEL",
+      "title": "Other directions",
+      "summaryText": "The Japanese known to us are in the west, beyond the Matanikau. Their ships shell us at will. A landing against the beach, an attack on the east flank, or both.",
+      "transcript": "General, the east is not the only direction. The Japanese we know of are believed to be concentrated west of the perimeter, between the Matanikau River and Kokumbona. Yesterday Love Company attacked Matanikau village after an artillery preparation and met a strong counterattack before the enemy there dispersed. The boats carrying Item Company toward Kokumbona were shelled on the way by two enemy destroyers and a cruiser. Their ships shell this area by day or night, and their bombers raid the airfield daily. You have judged a counterlanding the most probable thing the enemy will do, and placed the main line of resistance at the beach for that reason. So the conclusion is inescapable: an attack by land against the east flank, a landing against the shore defenses, or both together.",
+      "mapState": {
+        "center": {
+          "lat": -9.43,
+          "lon": 160
+        },
+        "zoom": 6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -9.43383,
+          "lon": 159.96745,
+          "label": "Matanikau River"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_directions_0",
+          "triggerTerm": "a counterlanding the most probable thing",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        },
+        {
+          "anchorId": "a_intel_directions_1",
+          "triggerTerm": "an attack by land against the east flank",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_brush"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "not only the east",
+            "refs": [
+              {
+                "featureId": "zone_east"
+              },
+              {
+                "featureId": "zone_west"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_west"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "concentrated between",
+            "refs": [
+              {
+                "lat": -9.435,
+                "lon": 159.9669,
+                "label": "Matanikau river"
+              },
+              {
+                "lat": -9.4167,
+                "lon": 159.9167,
+                "label": "Kokumbona"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Love Company attacked Matanikau village",
+            "earlier": "yesterday",
+            "refs": [
+              {
+                "lat": -9.435,
+                "lon": 159.9669,
+                "label": "Matanikau river"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "earlier": "yesterday",
+            "note": "Item Company's boats, shelled on the way",
+            "refs": [
+              {
+                "lat": -9.4053,
+                "lon": 160.0286,
+                "label": "Lunga Point"
+              },
+              {
+                "lat": -9.4167,
+                "lon": 159.9167,
+                "label": "Kokumbona"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field",
+            "front_beach"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "main line of resistance at the beach",
+            "refs": [
+              {
+                "featureId": "front_beach"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "by land on the east; by sea on the shore",
+            "refs": [
+              {
+                "featureId": "front_ilu"
+              },
+              {
+                "featureId": "front_beach"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "log_state": {
+      "nodeId": "log_state",
+      "parentId": "ops_courses",
+      "advisorRole": "LOGISTICS",
+      "title": "Food, fire and aircraft",
+      "summaryText": "Two meals a day since the 12th; ammunition adequate, food serious. No air or surface support since the 9th, until today: 19 fighters and 12 dive bombers have landed.",
+      "transcript": "General, the division has eaten two meals a day since the twelfth. Ammunition is adequate; food is the serious matter. Since the ninth we have operated with no air or surface support, and we know little of the naval situation. Today that changed in one respect. The first aircraft have arrived on Henderson Field: nineteen F4F fighters of VMF-223 and twelve SBD dive bombers of VMSB-232. On the ground, the defenses are thin, with little wire and few sandbags. The reserve battalion is the only one of the five that is not committed to a stretch of the line.",
+      "mapState": {
+        "center": {
+          "lat": -9.428,
+          "lon": 160.05
+        },
+        "zoom": 8,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "Henderson Field"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_state_0",
+          "triggerTerm": "The first aircraft have arrived",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_courses"
+        },
+        {
+          "anchorId": "a_log_state_1",
+          "triggerTerm": "little wire and few sandbags",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_line"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_staff_aug_1942"
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_state",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_state",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_state",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_henderson_7_aug"
+          }
+        },
+        {
+          "focus": [
+            "front_beach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_state",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_reserve"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the only battalion not on the line",
+            "refs": [
+              {
+                "featureId": "unit_reserve"
+              },
+              {
+                "featureId": "front_beach"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_field",
+      "kind": "SITE",
+      "label": "Henderson Field",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4281,
+        "lon": 160.0547
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough"
+      ]
+    },
+    {
+      "featureId": "front_beach",
+      "kind": "FRONT",
+      "label": "Beach line, 9,600 yards",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": -9.4347,
+          "lon": 159.9819
+        },
+        {
+          "lat": -9.4215,
+          "lon": 160
+        },
+        {
+          "lat": -9.4053,
+          "lon": 160.0286
+        },
+        {
+          "lat": -9.4133,
+          "lon": 160.0483
+        },
+        {
+          "lat": -9.42055,
+          "lon": 160.06726
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough"
+      ]
+    },
+    {
+      "featureId": "front_ilu",
+      "kind": "FRONT",
+      "label": "River flank: 2/1 at the mouth",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": -9.42055,
+          "lon": 160.06726
+        },
+        {
+          "lat": -9.4262,
+          "lon": 160.0668
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman"
+      ]
+    },
+    {
+      "featureId": "unit_reserve",
+      "kind": "UNIT",
+      "label": "1/1, division reserve (not dug in)",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4275,
+        "lon": 160.0625
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_campaign_zimmerman"
+      ]
+    },
+    {
+      "featureId": "site_brush",
+      "kind": "SITE",
+      "label": "Brush's patrol action, 19 August",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4089,
+        "lon": 160.1781
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough"
+      ]
+    },
+    {
+      "featureId": "zone_east",
+      "kind": "ZONE",
+      "label": "Japanese force to the east: size unknown",
+      "allegiance": "ENEMY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": -9.415,
+        "lon": 160.27
+      },
+      "radiusKm": 9,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    {
+      "featureId": "zone_west",
+      "kind": "ZONE",
+      "label": "Japanese, Matanikau to Kokumbona",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -9.427,
+        "lon": 159.94
+      },
+      "radiusKm": 3,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_staff_aug_1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The 1st Marine Division staff on Guadalcanal, August 1942",
+      "caption": "Members of the 1st Division staff on Guadalcanal, August 1942, from the collection of Clifton B. Cates; Vandegrift, Thomas, Cates and Pate are among those seated in the front row. The catalogue gives only the month, so the photograph may have been made after this evening; it shows people and a place, nothing of what followed.",
+      "dated": "August 1942",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/tenaru_1942/staff-aug-1942.jpg",
+        "width": 1280,
+        "height": 1030,
+        "credit": "USMC Archives & Special Collections (Cates collection), via Wikimedia Commons",
+        "license": "CC BY 2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1st_Marine_Division_Staff,_Guadalcanal,_August_1942_(7846083758).jpg"
+      },
+      "sourceIds": [
+        "commons_staff_aug_1942"
+      ]
+    },
+    {
+      "exhibitId": "photo_henderson_7_aug",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Henderson Field from the air, 7 August 1942",
+      "caption": "A U.S. Navy aerial photograph of Henderson Field, dated 7 August 1942.",
+      "dated": "7 August 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/tenaru_1942/henderson-aerial-7-aug-1942.jpg",
+        "width": 640,
+        "height": 424,
+        "credit": "U.S. Navy photograph, reproduced in The Army Air Forces in World War II, Vol. IV (HyperWar); via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Henderson_Field_on_Guadalcanal,_7_August_1942.jpg"
+      },
+      "sourceIds": [
+        "commons_henderson_aerial_1942"
+      ]
+    },
+    {
+      "exhibitId": "doc_two_courses",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The two courses open to the division",
+      "caption": "Set out for this briefing from the division's staff considerations as the Marine histories give them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Two courses",
+        "lines": [
+          "First: send the division reserve across the Ilu to find the enemy and destroy him",
+          "Second: go on building defensive positions; limit action in the east to strong patrols and outposts"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_battle_tenaru_hough"
+      ]
+    },
+    {
+      "exhibitId": "doc_brush_papers",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What Brush's patrol brought back",
+      "caption": "Set out for this briefing from the Marine histories' account of the patrol of 19 August and the documents carried back by runner.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Documents from Koli Point",
+        "lines": [
+          "Helmets bore the Army star, not the naval landing force insignia",
+          "Effects showed the men had landed recently",
+          "Among the papers: a ship-to-shore communications code for a landing operation",
+          "Maps of our positions: 1/1 preparing positions on the right of 2/1, not yet occupying them, nothing beyond",
+          "Translated: the advance party of a much larger force"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_guadalcanal_campaign_zimmerman"
+      ]
+    },
+    {
+      "exhibitId": "tab_line",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The eastern flank, 20 August",
+      "caption": "Set out for this briefing from the Marine history's positions at midnight on 20 August.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Unit",
+          "Position"
+        ],
+        "rows": [
+          [
+            "2/1",
+            "River mouth; right flank several hundred yards upstream"
+          ],
+          [
+            "3/1",
+            "On its left, along the beach to the Lunga mouth"
+          ],
+          [
+            "1/1",
+            "Division reserve, right rear of 2/1; not in prepared positions"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman"
+      ]
+    },
+    {
+      "exhibitId": "doc_state",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "State of the division, 20 August",
+      "caption": "Set out for this briefing from the Marine histories' account of supply, air support and defences.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "State of the division",
+        "lines": [
+          "Two meals a day since 12 August",
+          "Ammunition adequate; food is the serious matter",
+          "No air or surface support, 9 to 20 August",
+          "First aircraft at Henderson Field on 20 August: 19 F4F (VMF-223), 12 SBD (VMSB-232)",
+          "Defences thin: little wire (18 spools landed), few sandbags"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_guadalcanal_campaign_zimmerman"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Fresh Japanese troops are somewhere to the east and you have one battalion in reserve. General Vandegrift, what are your orders?",
+    "choices": [
+      {
+        "choiceId": "sit_tight",
+        "label": "Sit tight: strengthen the line, patrol, keep the reserve in hand",
+        "rationale": "Nobody knows how many Japanese are to the east, or whether the main body is there at all. Keep the reserve where it can meet a blow from any direction, and let the enemy come to the wire.",
+        "isHistorical": true,
+        "outcome": "This is what Vandegrift did. At 03:10 on 21 August a column of some 200 Japanese rushed the sandspit at the river mouth, and a canister-firing 37mm gun of the 1st Special Weapons Battalion helped stop the rush. Because most of the enemy appeared to be concentrated in a small area, Vandegrift then sent the reserve, 1/1, across upstream to envelop them, and light tanks crossed the sandspit in the afternoon. Nearly 800 Japanese were killed. The Marine Corps monograph calls the envelopment 'an unqualified success'.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "choiceId": "strike_east",
+        "label": "Send the reserve battalion across the river to find and destroy them",
+        "rationale": "Brush destroyed their advance party with part of one company. Hit the main body now, before it is assembled and before more ships arrive behind it.",
+        "isHistorical": false,
+        "outcome": "The official histories record why Vandegrift rejected this: it rested on the premise that the main force had landed to the east and that one battalion could deal with it, and if the bulk of the enemy struck elsewhere the absence of the reserve 'would become a serious manpower shortage'. They do not say what the battalion would have met. In fact the first echelon of the Ichiki force, 900 to 1,000 men, had landed at Taivu Point two nights before, and it attacked the river mouth at 03:10 the next morning. What the battalion would have met had it gone east is unknowable.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "choiceId": "shift_east",
+        "label": "Strip the beach defense to thicken the river flank",
+        "rationale": "The captured maps show the Japanese know that nothing yet lies on the right of 1/1. Take battalions from the beach and put them on the river before the enemy arrives.",
+        "isHistorical": false,
+        "outcome": "No source consulted records this being proposed, and none assesses it; it is offered here as the remaining way to use the troops, and its outcome is unknowable. What the sources do say is that Vandegrift still judged a counterlanding the most probable enemy action, and that the Marine monograph held that there was no assurance the Japanese would not attempt an assault from the west, a frontal assault, or a combination of the two. The attack, when it came, struck the river mouth, where 2/1 already stood.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman"
+        ]
+      }
+    ],
+    "historicalOutcome": "Vandegrift judged his intelligence good, but not enough of it, and the division sat tight. That night the listening posts east of the river fell back to 2/1's lines reporting a strong enemy force building up across it, and Vouza reached Lieutenant Colonel Pollock at the river mouth in time to tell him of the enemy's presence. The attack on the river mouth began at 03:10 on 21 August; that afternoon the reserve battalion enveloped the Japanese, and nearly 800 of them were killed.",
+    "sourceIds": [
+      "ibiblio_battle_tenaru_hough",
+      "ibiblio_guadalcanal_campaign_zimmerman",
+      "ibiblio_guadalcanal_first_offensive"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The size of the force to the east was unknown; headquarters was not even certain one had landed.",
+        "actual": "Colonel Ichiki's first echelon, 900 to 1,000 men, had landed at Taivu Point on the night of 18 August, about 22 air miles east of the Lunga.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "believed": "Brush had destroyed the advance party of a much larger force.",
+        "actual": "The whole Ichiki Force was a combat team of about 2,000 men, and only its first echelon was ashore. About 1,500 more men, the second echelons of the Ichiki Force and of the Yokosuka 5th Special Naval Landing Force, left Rabaul on 19 August and had not landed.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "believed": "The bulk of the enemy might strike from another direction, or from the sea.",
+        "actual": "The blow came where the patrol had pointed: Ichiki assembled on the east bank of the river and rushed the sandspit at its mouth. About the time he landed, some 500 naval landing troops had also been put ashore at Kokumbona, in the west.",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "believed": "The Japanese maps showed that nothing lay on the right of 1/1, the weak point of the eastern flank.",
+        "actual": "Ichiki did not go round that flank. The next day it was the Marines' reserve battalion that crossed the dry upper bed of the stream, 3,000 yards inland by one account, to come in behind him.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman"
+        ]
+      },
+      {
+        "believed": "The division did not know how the enemy rated it.",
+        "actual": "The staff at Rabaul reckoned the Marines at perhaps 2,000 men, and Ichiki was sure he faced only a few thousand. There were about 10,000 Marines on Guadalcanal.",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_history_usmc_operations"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -9.415,
+          "lon": 160.2
+        },
+        "zoom": 4.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.42055,
+          "lon": 160.06726,
+          "label": "River mouth"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_east",
+          "verdict": "AS_PLOTTED",
+          "note": "It was there: Ichiki's first echelon of 900 to 1,000 men, landed at Taivu Point on the night of 18 August and already marching west.",
+          "sourceIds": [
+            "ibiblio_battle_tenaru_hough",
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        },
+        {
+          "featureId": "site_brush",
+          "verdict": "AS_PLOTTED",
+          "note": "The party Brush destroyed was a reconnaissance party Ichiki had sent ahead.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_campaign_zimmerman"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "site_taivu",
+          "kind": "SITE",
+          "label": "Taivu Point: Ichiki's landing, night of 18 August",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4,
+            "lon": 160.35
+          },
+          "overlays": [],
+          "note": "900 to 1,000 men landed from destroyers.",
+          "sourceIds": [
+            "ibiblio_battle_tenaru_hough",
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        },
+        {
+          "featureId": "unit_ichiki",
+          "kind": "UNIT",
+          "label": "Ichiki, assembled east of the river mouth",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4195,
+            "lon": 160.0715
+          },
+          "overlays": [],
+          "note": "Assembled on a brush-covered point on the east bank; about 200 men rushed the sandspit at 03:10.",
+          "sourceIds": [
+            "ibiblio_battle_tenaru_hough",
+            "ibiblio_guadalcanal_campaign_zimmerman"
+          ]
+        },
+        {
+          "featureId": "site_kokumbona",
+          "kind": "SITE",
+          "label": "Kokumbona: about 500 naval landing troops",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4167,
+            "lon": 159.9167
+          },
+          "overlays": [],
+          "note": "Landed about the same time as Ichiki, west of the perimeter.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The river mouth, 21 August",
+    "otherwise": {
+      "text": "That is not the order history records. Vandegrift kept his one reserve battalion inside the perimeter, went on with the defences, and limited action in the east to patrols and outposts. To send the battalion east was to assume that the main Japanese force had landed there and that one battalion could deal with it, and if the bulk struck from another direction or from the sea, the perimeter would be short of those men.",
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "m_spit",
+        "label": "2/1 at the sandspit",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.42105,
+          "lon": 160.06645
+        },
+        "front": [
+          {
+            "lat": -9.42078,
+            "lon": 160.06655
+          },
+          {
+            "lat": -9.42135,
+            "lon": 160.0663
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "m_gun",
+        "label": "37 mm gun",
+        "allegiance": "FRIENDLY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": -9.42058,
+          "lon": 160.06664
+        },
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "m_river",
+        "label": "2/1 river line",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4227,
+          "lon": 160.0669
+        },
+        "front": [
+          {
+            "lat": -9.42155,
+            "lon": 160.06625
+          },
+          {
+            "lat": -9.4239,
+            "lon": 160.0676
+          }
+        ],
+        "featureId": "front_ilu",
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman"
+        ]
+      },
+      {
+        "forceId": "m_beach",
+        "label": "2/1 beach positions",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.42015,
+          "lon": 160.0652
+        },
+        "front": [
+          {
+            "lat": -9.42048,
+            "lon": 160.0663
+          },
+          {
+            "lat": -9.41985,
+            "lon": 160.064
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "m_g",
+        "label": "George Company",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4219,
+          "lon": 160.0653
+        },
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman"
+        ]
+      },
+      {
+        "forceId": "m_arty",
+        "label": "75 mm howitzers, 3/11",
+        "allegiance": "FRIENDLY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": -9.4335,
+          "lon": 160.0545
+        },
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_ab",
+        "label": "1/1: Able and Baker",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4275,
+          "lon": 160.0625
+        },
+        "featureId": "unit_reserve",
+        "sourceIds": [
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_c",
+        "label": "Charlie Company",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_tanks",
+        "label": "Light tanks",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "strength": 5,
+        "counted": "tanks",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_first_offensive_marine"
+        ]
+      },
+      {
+        "forceId": "m_f4f",
+        "label": "Wildcats, VMF-223",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman"
+        ]
+      },
+      {
+        "forceId": "j_main",
+        "label": "Ichiki's main body",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough",
+          "ibiblio_guadalcanal_campaign_zimmerman",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "j_first",
+        "label": "First column",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "strength": 200,
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "j_second",
+        "label": "Second company",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "j_guns",
+        "label": "70 mm guns and mortars",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "strength": 3,
+        "counted": "guns",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "j_break",
+        "label": "Breakout to the east",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      },
+      {
+        "forceId": "m_lp",
+        "label": "Listening posts",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.423,
+          "lon": 160.0708
+        },
+        "sourceIds": [
+          "ibiblio_battle_tenaru_hough"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "Drawn from the histories' words, not from a plan: the sandspit across the river mouth that Ichiki's column rushed, the point of land on the east bank narrowing to it, and the dry upper bed where the reserve battalion crossed, put at Zimmerman's 3,000 yards inland. The river is today's channel as charted, and the coast is today's. The mouth of the Block Four River is placed from the maps in the Marine and Army histories. Every outline is a reconstruction.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.42068,
+              "lon": 160.0669
+            },
+            {
+              "lat": -9.42076,
+              "lon": 160.06735
+            },
+            {
+              "lat": -9.42085,
+              "lon": 160.06778
+            }
+          ],
+          "label": "Sandspit"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -9.42095,
+              "lon": 160.0679
+            },
+            {
+              "lat": -9.4225,
+              "lon": 160.0706
+            },
+            {
+              "lat": -9.4244,
+              "lon": 160.0738
+            },
+            {
+              "lat": -9.4244,
+              "lon": 160.0693
+            },
+            {
+              "lat": -9.4234,
+              "lon": 160.068
+            },
+            {
+              "lat": -9.42215,
+              "lon": 160.06715
+            },
+            {
+              "lat": -9.42135,
+              "lon": 160.0669
+            }
+          ],
+          "label": "The point"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.44098,
+              "lon": 160.06594
+            },
+            {
+              "lat": -9.445,
+              "lon": 160.0662
+            }
+          ],
+          "label": "Upper stream bed, dry"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -9.427,
+              "lon": 160.0787
+            }
+          ],
+          "label": "Village, mouth of the Block Four"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "Sitting tight",
+        "when": "20 August, night",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.4223,
+            "lon": 160.0683
+          },
+          "spanKm": 1.3
+        },
+        "shots": [
+          {
+            "text": "Vandegrift kept his reserve in hand, and the work on the line went on. That night the listening posts east of the river fired on men moving in the jungle and fell back across the river mouth.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_main",
+                "to": {
+                  "lat": -9.4256,
+                  "lon": 160.0756
+                },
+                "from": {
+                  "lat": -9.429,
+                  "lon": 160.085
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_lp",
+                "target": "j_main",
+                "weapon": "RIFLES",
+                "start": 0.45,
+                "end": 0.65
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_lp",
+                "to": {
+                  "lat": -9.4209,
+                  "lon": 160.06672
+                },
+                "via": [
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  },
+                  {
+                    "lat": -9.42076,
+                    "lon": 160.06735
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.65,
+                "end": 0.95
+              },
+              {
+                "kind": "LEAVE",
+                "force": "m_lp",
+                "to": {
+                  "lat": -9.42105,
+                  "lon": 160.06645
+                },
+                "start": 0.95,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_river",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough"
+            ]
+          },
+          {
+            "text": "They reported a strong force building up across the river. The scout Vouza reached Colonel Pollock at the river mouth in time to tell him the same.",
+            "caveat": "Zimmerman has Vouza arrive, badly wounded, about when the listening posts came in. Ichiki's first echelon is 900 or 1,000 men in the Marine history, about 1,000 in Miller.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "j_main",
+                "to": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4226,
+                  "lon": 160.065
+                },
+                "text": "Vouza's warning"
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_spit"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_brush",
+              "said": "the advance party of a much larger force",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Ichiki's first echelon",
+                "value": "900 to 1,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The sandspit",
+        "when": "21 August, 03:10",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.4211,
+            "lon": 160.0674
+          },
+          "spanKm": 0.6
+        },
+        "shots": [
+          {
+            "text": "At 03:10 a column of some two hundred Japanese rushed the sandspit at the river mouth. Rifles, machine guns and a gun firing canister cut most of them down.",
+            "caveat": "The Marine history, Zimmerman and Miller give 03:10; Shaw gives 01:30, and Pollock thought every phase of the night came somewhat earlier than the division's report has it.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.42128,
+                  "lon": 160.068
+                },
+                "from": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "start": 0,
+                "end": 0.15
+              },
+              {
+                "kind": "MOVE",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.42076,
+                  "lon": 160.06735
+                },
+                "via": [
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.15,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_spit",
+                "target": "j_first",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_gun",
+                "target": "j_first",
+                "weapon": "ARTILLERY",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_first",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          },
+          {
+            "text": "The line there had no wire. A few got across and took some emplacements, until George Company came up from reserve and cleared the bank.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.4209,
+                  "lon": 160.06672
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "j_first",
+                  "m_spit"
+                ],
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_g",
+                "to": {
+                  "lat": -9.42105,
+                  "lon": 160.06645
+                },
+                "pace": "CHARGE",
+                "start": 0.25,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "m_g",
+                  "j_first"
+                ],
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_first",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "ROUT",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.4215,
+                  "lon": 160.0683
+                },
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_line",
+              "said": "Wire is short",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Then the mortars and 70 millimetre guns of Ichiki's main body opened from the point.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_guns",
+                "to": {
+                  "lat": -9.4223,
+                  "lon": 160.069
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "FIRE",
+                "force": "j_guns",
+                "target": "m_spit",
+                "weapon": "ARTILLERY",
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_spit",
+                "start": 0.1,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          },
+          {
+            "text": "When the fire lifted, a second company that had waded out beyond the breakers came in through the surf, at the beach positions west of the mouth. Machine guns and canister broke it up.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_second",
+                "to": {
+                  "lat": -9.4196,
+                  "lon": 160.0672
+                },
+                "from": {
+                  "lat": -9.4216,
+                  "lon": 160.069
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "j_second",
+                "to": {
+                  "lat": -9.42006,
+                  "lon": 160.0655
+                },
+                "pace": "CHARGE",
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_beach",
+                "target": "j_second",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.45,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_gun",
+                "target": "j_second",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_second",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.9
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_second",
+                "how": "DISPERSED",
+                "start": 0.9,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough"
+            ]
+          },
+          {
+            "text": "About 04:00 the howitzers of the Third Battalion, Eleventh Marines, put a concentration on the point, and another at 05:15. From the west bank, where the river bends, the Marines fired into the Japanese from the flank.",
+            "caveat": "Zimmerman's hours; Miller has the first concentration at 04:03 and more at 05:15, 07:22, 07:42 and 08:51.",
+            "frame": {
+              "center": {
+                "lat": -9.4223,
+                "lon": 160.0683
+              },
+              "spanKm": 1
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "m_arty",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_river",
+                "target": "j_main",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "HEAVY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_line",
+              "said": "The artillery is grouped inland, south of the airfield, where it can reach any threatened sector",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_battle_tenaru_hough"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The envelopment",
+        "when": "21 August, daybreak to 14:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.431,
+            "lon": 160.07
+          },
+          "spanKm": 3.3
+        },
+        "shots": [
+          {
+            "text": "At daybreak Pollock reported that he could hold. Vandegrift told him to hold the river mouth, and sent the reserve battalion upstream to come in behind Ichiki.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.445,
+                  "lon": 160.0662
+                },
+                "via": [
+                  {
+                    "lat": -9.438,
+                    "lon": 160.064
+                  }
+                ]
+              },
+              {
+                "kind": "ENTER",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4456,
+                  "lon": 160.068
+                },
+                "from": {
+                  "lat": -9.4275,
+                  "lon": 160.0625
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_arty",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "weapon": "ARTILLERY",
+                "start": 0.2,
+                "end": 0.6
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Before 07:00 Cresswell's battalion crossed the dry upper bed of the stream and turned north. Dog Company's weapons were posted to cover the way south.",
+            "caveat": "Zimmerman puts the crossing 3,000 yards inland. Cresswell told him the tanks meant to go with the battalion could not cross the stream bed.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.433,
+                  "lon": 160.075
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4345,
+                  "lon": 160.079
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.445,
+                  "lon": 160.0662
+                },
+                "text": "Dry stream bed: crossed before 07:00"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4325,
+                  "lon": 160.0715
+                },
+                "text": "Dog Company's weapons cover the way south"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          },
+          {
+            "text": "At the river mouth the engineers laid mines across the sandspit and strung wire, under rifle fire.",
+            "frame": {
+              "center": {
+                "lat": -9.4211,
+                "lon": 160.0674
+              },
+              "spanKm": 0.6
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.42076,
+                  "lon": 160.06735
+                },
+                "text": "Mines and wire, laid this morning"
+              },
+              {
+                "kind": "FIRE",
+                "force": "j_main",
+                "target": "m_spit",
+                "weapon": "RIFLES"
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_spit"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough"
+            ]
+          },
+          {
+            "text": "On the right, Charlie Company met a Japanese platoon at the village by the mouth of the Block Four River and moved to cut it off. Able and Baker came north with little against them.",
+            "caveat": "The Marine history's account. Zimmerman has Able and Charlie make for the beach and Baker follow the river in reserve.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4285,
+                  "lon": 160.0785
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_c",
+                "at": {
+                  "lat": -9.427,
+                  "lon": 160.0787
+                },
+                "weapon": "RIFLES",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.427,
+                  "lon": 160.0787
+                },
+                "text": "Japanese platoon at the village"
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4272,
+                  "lon": 160.0718
+                },
+                "front": [
+                  {
+                    "lat": -9.427,
+                    "lon": 160.0698
+                  },
+                  {
+                    "lat": -9.4274,
+                    "lon": 160.0738
+                  }
+                ],
+                "start": 0,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "By 14:00 the Japanese were shut into the point: the river on one side, the beach on the other, and Cresswell's companies across their left and rear.",
+            "frame": {
+              "center": {
+                "lat": -9.4223,
+                "lon": 160.0683
+              },
+              "spanKm": 1.5
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4256,
+                  "lon": 160.0752
+                },
+                "front": [
+                  {
+                    "lat": -9.4252,
+                    "lon": 160.0756
+                  },
+                  {
+                    "lat": -9.4264,
+                    "lon": 160.075
+                  }
+                ],
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4252,
+                  "lon": 160.0712
+                },
+                "front": [
+                  {
+                    "lat": -9.4249,
+                    "lon": 160.0693
+                  },
+                  {
+                    "lat": -9.4255,
+                    "lon": 160.073
+                  }
+                ],
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_ab",
+                "target": "j_main",
+                "weapon": "RIFLES",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "j_main",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          },
+          {
+            "text": "Some tried the surf. A group that burst out to the east ran into Charlie Company, and Wildcats that had landed on Henderson Field the day before strafed those who tried again.",
+            "frame": {
+              "center": {
+                "lat": -9.4223,
+                "lon": 160.0683
+              },
+              "spanKm": 1.5
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_break",
+                "to": {
+                  "lat": -9.4248,
+                  "lon": 160.0742
+                },
+                "from": {
+                  "lat": -9.4237,
+                  "lon": 160.0713
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "j_break",
+                  "m_c"
+                ],
+                "start": 0.35,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "m_f4f",
+                "to": {
+                  "lat": -9.4248,
+                  "lon": 160.0742
+                },
+                "from": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_f4f",
+                "target": "j_break",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_break",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_break",
+                "how": "DESTROYED",
+                "start": 0.85,
+                "end": 0.95
+              },
+              {
+                "kind": "LEAVE",
+                "force": "m_f4f",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The tanks",
+        "when": "21 August, 15:00 to 17:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.4223,
+            "lon": 160.0683
+          },
+          "spanKm": 1.1
+        },
+        "shots": [
+          {
+            "text": "To end it before nightfall Vandegrift ordered a tank attack across the sandspit. At 15:00 five light tanks drove into the point, firing canister and machine guns.",
+            "caveat": "The Marine history: two tanks disabled, one by a mine, the crews rescued. Zimmerman says one tank was lost; Miller, two lightly damaged. Five is Shaw's count; the Marine history says a platoon.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "m_tanks",
+                "to": {
+                  "lat": -9.42068,
+                  "lon": 160.0669
+                },
+                "from": {
+                  "lat": -9.4215,
+                  "lon": 160.0625
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_tanks",
+                "to": {
+                  "lat": -9.4217,
+                  "lon": 160.0683
+                },
+                "via": [
+                  {
+                    "lat": -9.42076,
+                    "lon": 160.06735
+                  },
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  }
+                ],
+                "start": 0.3,
+                "end": 0.8
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_tanks",
+                "target": "j_main",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "HEAVY",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_first_offensive_marine"
+            ]
+          },
+          {
+            "text": "Two tanks were disabled, one by a mine, and the others brought their crews off. The riflemen closed in.",
+            "caveat": "The Marine history: two tanks disabled, one by a mine, the crews rescued. Zimmerman says one tank was lost; Miller, two lightly damaged. Five is Shaw's count; the Marine history says a platoon.",
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "m_tanks",
+                "severity": "LIGHT",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4242,
+                  "lon": 160.0705
+                },
+                "front": [
+                  {
+                    "lat": -9.424,
+                    "lon": 160.0691
+                  },
+                  {
+                    "lat": -9.4244,
+                    "lon": 160.0719
+                  }
+                ],
+                "start": 0.2,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4247,
+                  "lon": 160.0733
+                },
+                "front": [
+                  {
+                    "lat": -9.4244,
+                    "lon": 160.0737
+                  },
+                  {
+                    "lat": -9.4253,
+                    "lon": 160.0733
+                  }
+                ],
+                "start": 0.2,
+                "end": 0.7
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "m_ab",
+                  "j_main"
+                ],
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "RUINOUS",
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_first_offensive_marine"
+            ]
+          },
+          {
+            "text": "By 17:00 it was over. Nearly eight hundred Japanese were dead and fifteen were prisoners; only a few escaped into the jungle.",
+            "caveat": "Nearly 800 killed and 15 prisoners is the Marine history's count. Miller: casualties almost 800, 130 survivors, one man surrendered and fourteen taken. Japanese Monograph No. 45: little more than 100 survivors, who withdrew towards Taivu Point.",
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "j_main",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 0.6
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_first",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 0.6
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_guns",
+                "how": "CAPTURED",
+                "start": 0.4,
+                "end": 0.8
+              }
+            ],
+            "tally": [
+              {
+                "label": "Japanese killed",
+                "value": "nearly 800",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Prisoners",
+                "value": "15",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_japanese_monograph_no",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "Ichiki was dead. The fight cost the Marines 34 killed and 75 wounded.",
+            "caveat": "The Marine history and Miller say Ichiki killed himself, and Shaw that he burned the regimental colours and shot himself. Japanese Monograph No. 45 says only that the commander was killed in the afternoon's counterattack. 34 killed is the Marine history's and Zimmerman's figure; Miller gives 35.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Colonel Ichiki",
+                "fate": "KILLED",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                }
+              }
+            ],
+            "tally": [
+              {
+                "label": "Marines killed",
+                "value": "34",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Marines wounded",
+                "value": "75",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_japanese_monograph_no",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_guadalcanal_campaign_zimmerman"
+            ]
+          },
+          {
+            "text": "The battalion Vandegrift would not send east on the twentieth was the one that closed the trap on the twenty-first.",
+            "events": [],
+            "sourceIds": [
+              "ibiblio_battle_tenaru_hough",
+              "ibiblio_guadalcanal_campaign_zimmerman",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Ichiki's first echelon was destroyed at the mouth of the Ilu on 21 August: nearly 800 Japanese killed, for 34 Marines.",
+      "sourceIds": [
+        "ibiblio_battle_tenaru_hough",
+        "ibiblio_guadalcanal_campaign_zimmerman",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions in the officers' voices from the U.S. Marine Corps and Army official histories. Those histories record two courses weighed by the division in the face of the intelligence reports; the third option here is not recorded as having been proposed and is marked as such, and the arguments given for each choice are reconstructed. No source records these three officers reporting to Vandegrift on this evening: their appointments are sourced, but the reports are assembled from the histories. The sources also differ on how sure headquarters was that a force had landed to the east: the Army history says it was not even certain, the Marine monograph says it was reasonably certain, and the briefing follows the Army history. The shaded zone to the east and the unit positions on the chart are schematic. Colonel Cates speaks for the intelligence his regiment's patrol produced: the division's intelligence officer, Lieutenant Colonel Buckley, is left out because no free source gives his birth year, which the casting needs. Colonel Pate's birth date rests on a single genealogical page. The Marines of 1942 called this river the Tenaru; it is the Ilu, or Alligator Creek, and the briefing uses the official histories' name. The coastline, streams and relief are modern. The papers and tables on the table are reconstructions drawn from those histories. Two photographs are archival, from Wikimedia Commons: an aerial view of Henderson Field dated 7 August 1942 (U.S. Navy, public domain) and a 1st Marine Division staff group of August 1942 (USMC Archives, CC BY 2.0), which is marked as possibly made after this evening. No period map is laid under the chart; roads and relief on the plain chart are modern open data.",
+  "sources": [
+    {
+      "sourceId": "ibiblio_battle_tenaru_hough",
+      "title": "The Battle of the Tenaru (Hough, Ludwig & Shaw, Pearl Harbor to Guadalcanal, Part VI ch. 4)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-4.html",
+      "publisher": "HyperWar / USMC Historical Branch",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_campaign_zimmerman",
+      "title": "The Guadalcanal Campaign (Zimmerman), ch. 4",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-4.html",
+      "publisher": "HyperWar / USMC Historical Division",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive",
+      "title": "Guadalcanal: The First Offensive (Miller), ch. IV Consolidating the Beachhead",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-4.html",
+      "publisher": "HyperWar / US Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_appendix_c_marine",
+      "title": "Appendix C: Marine Task Organization and Command List (Hough et al., vol. I)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-A-C.html",
+      "publisher": "HyperWar / USMC Historical Branch",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ww2gravestone_randolph_mccall_pate",
+      "title": "Randolph McCall Pate",
+      "url": "https://ww2gravestone.com/people/pate-randolph-mccall/",
+      "publisher": "WW2 Gravestone",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_first_offensive_marine",
+      "title": "First Offensive: The Marine Campaign for Guadalcanal (Shaw)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Guadalcanal/index.html",
+      "publisher": "HyperWar / USMC History and Museums Division",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_history_usmc_operations",
+      "title": "History of USMC Operations in WWII, Vol. I, Part VI, Chapter 2: Guadalcanal, 7-9 August 1942",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-2.html",
+      "publisher": "HyperWar / USMC Historical Branch",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal",
+      "title": "Pearl Harbor to Guadalcanal, Part VI, Chapter 1",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-1.html",
+      "publisher": "US Marine Corps Historical Branch (via HyperWar)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "valor_gerald_thomas_hall",
+      "title": "Gerald Thomas - Hall of Valor",
+      "url": "https://valor.militarytimes.com/hero/7340/",
+      "publisher": "Military Times Hall of Valor",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "usmcmuseum_clifton_b_cates",
+      "title": "Clifton B. Cates: We Will Hold (leadership case study)",
+      "url": "https://www.usmcmuseum.com/uploads/6/0/3/6/60364049/clifton_cates.pdf",
+      "publisher": "National Museum of the Marine Corps",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_staff_aug_1942",
+      "title": "1st Marine Division Staff, Guadalcanal, August 1942 (Wikimedia Commons file page; USMC Archives)",
+      "url": "https://commons.wikimedia.org/wiki/File:1st_Marine_Division_Staff,_Guadalcanal,_August_1942_(7846083758).jpg",
+      "publisher": "Wikimedia Commons / USMC Archives & Special Collections",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_henderson_aerial_1942",
+      "title": "Aerial view of Henderson Field on Guadalcanal, 7 August 1942 (Wikimedia Commons file page; U.S. Navy)",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Henderson_Field_on_Guadalcanal,_7_August_1942.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_vandegrift_nh97768",
+      "title": "MajGen AAVandegrift 1942 H97768.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:MajGen_AAVandegrift_1942_H97768.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_us_48star",
+      "title": "Flag of the United States (1912-1959).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_thomas_col_1942",
+      "title": "Colonel Gerald C. Thomas, Guadalcanal, circa 1942.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Colonel_Gerald_C._Thomas,_Guadalcanal,_circa_1942.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_cates_oct_1942",
+      "title": "Clifton B. Cates and battalion commanders, 1st Marine Regiment on Guadalcanal, 1942.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Clifton_B._Cates_and_battalion_commanders,_1st_Marine_Regiment_on_Guadalcanal,_1942.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "ibiblio_japanese_monograph_no",
+      "title": "Japanese Monograph No. 45, History of Imperial GHQ, Army Section",
+      "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+      "publisher": "Japanese Demobilization Bureaus / US Army (HyperWar copy)",
+      "kind": "PRIMARY"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "briefingId": "emu_war_deployment_1932__australian",
+  "places": {
+    "campion": { "lat": -31.0261112, "lon": 118.5049693, "label": "Campion", "from": "c43" },
+    "herd": { "lat": -31.2032, "lon": 118.5349, "label": "Emus on the wheat", "from": "the briefing's herd_emus plot (c05: the farms round Campion, Chandler and Walgoolan)" },
+    "f_wide": { "lat": -31.2, "lon": 118.55, "label": "The wheat country", "from": "frame" },
+    "f_first": { "lat": -31.03, "lon": 118.535, "label": "East of Campion", "from": "frame" },
+    "f_dam": { "lat": -31.064, "lon": 118.558, "label": "The dam", "from": "frame" },
+    "f_truck": { "lat": -31.085, "lon": 118.5, "label": "South of Campion", "from": "frame" },
+    "gun2": { "lat": -31.02, "lon": 118.522, "label": "The guns, 2 November", "from": "c18: \"near Campion\"; no source gives the spot: drawn" },
+    "mob50_at": { "lat": -31.016, "lon": 118.552, "label": "About 50 emus sighted", "from": "c18: \"near Campion\"; no source gives the spot: drawn" },
+    "mob50_run": { "lat": -31.018, "lon": 118.54, "label": "Towards the guns", "from": "drawn" },
+    "drive_n": { "lat": -31.006, "lon": 118.545, "label": "Round the birds", "from": "track drawn" },
+    "drive_to": { "lat": -31.014, "lon": 118.566, "label": "Behind the birds", "from": "c18: the settlers tried to herd the emus into an ambush; drawn" },
+    "flock_at": { "lat": -31.05, "lon": 118.532, "label": "A small flock", "from": "c18; no source gives the spot: drawn" },
+    "gun_flock": { "lat": -31.045, "lon": 118.525, "label": "The guns, later on 2 November", "from": "drawn" },
+    "dam": { "lat": -31.062, "lon": 118.545, "label": "The dam (site not recorded)", "from": "c19: \"near a dam\"; no source says which: drawn" },
+    "gun_dam": { "lat": -31.0605, "lon": 118.541, "label": "The ambush", "from": "c19; drawn" },
+    "mob1000_from": { "lat": -31.078, "lon": 118.6, "label": "The way the birds came", "from": "direction of approach is drawn" },
+    "mob1000_to": { "lat": -31.0635, "lon": 118.553, "label": "Coming on to the dam", "from": "c19; drawn" },
+    "quarry_at": { "lat": -31.088, "lon": 118.5, "label": "A mob on the wheat", "from": "no source gives the spot: drawn" },
+    "quarry_to": { "lat": -31.15, "lon": 118.488, "label": "The way the birds ran", "from": "drawn" },
+    "truck_1": { "lat": -31.072, "lon": 118.502, "label": "The truck", "from": "c22; no source gives the spot: drawn" },
+    "truck_2": { "lat": -31.1, "lon": 118.498, "label": "The truck", "from": "c22; drawn" }
+  },
+  "replay": {
+    "title": "Two Lewis guns at Campion",
+    "otherwise": {
+      "text": "History records a different order. Pearce sent the soldiers and the Lewis guns, on the stated terms. The settlers had asked for machine guns, and he held that the birds would make good target practice for the gunners.",
+      "claims": ["c01", "c07", "c08", "c09"]
+    },
+    "forces": [
+      { "forceId": "herd", "label": "Emus, put at 20,000", "allegiance": "ENEMY", "kind": "ANIMALS", "strength": 20000, "counted": "birds", "position": "@herd", "featureId": "herd_emus", "claims": ["c04", "c05"] },
+      { "forceId": "party", "label": "Meredith's party", "allegiance": "FRIENDLY", "kind": "INFANTRY", "strength": 3, "claims": ["c11", "c12"] },
+      { "forceId": "settlers", "label": "Settlers", "allegiance": "FRIENDLY", "kind": "PEOPLE", "claims": ["c18"] },
+      { "forceId": "mob50", "label": "About 50 emus", "allegiance": "ENEMY", "kind": "ANIMALS", "strength": 50, "counted": "birds", "claims": ["c18"] },
+      { "forceId": "flock", "label": "A small flock", "allegiance": "ENEMY", "kind": "ANIMALS", "claims": ["c18"] },
+      { "forceId": "mob1000", "label": "More than 1,000 emus", "allegiance": "ENEMY", "kind": "ANIMALS", "strength": 1000, "counted": "birds", "claims": ["c19"] },
+      { "forceId": "quarry", "label": "A mob of emus", "allegiance": "ENEMY", "kind": "ANIMALS", "claims": ["c21", "c22"] },
+      { "forceId": "truck", "label": "Gun on a truck", "allegiance": "FRIENDLY", "kind": "TRANSPORT", "claims": ["c22"] }
+    ],
+    "scenes": [
+      {
+        "title": "To the wheat country",
+        "when": "October to 2 November 1932",
+        "light": "DAY",
+        "frame": { "center": "@f_wide", "spanKm": 130 },
+        "shots": [
+          {
+            "text": "Pearce sent the guns. Major Meredith of the Seventh Heavy Battery took Sergeant McMurray, Gunner O'Halloran, two Lewis guns and ten thousand rounds, with a newsreel cameraman to film it.",
+            "caveat": "The Pickering Brook account names the two soldiers; the Harbour Trust has Meredith with three members of the Royal Australian Artillery. The cameraman was from Fox Movietone. The emus were put at about 20,000 (\"at least\" in Australian Geographic).",
+            "claims": ["c08", "c10", "c11", "c12", "c04", "c03"],
+            "events": [ { "kind": "NOTE", "at": "@campion", "text": "Campion: the district worst hit" } ],
+            "tally": [
+              { "label": "Emus, as reported", "value": "about 20,000", "allegiance": "ENEMY" },
+              { "label": "Rounds brought", "value": "10,000", "allegiance": "FRIENDLY" }
+            ]
+          },
+          {
+            "text": "Then it rained. The birds scattered over a wider country, and the first shoot waited until the second of November.",
+            "caveat": "Wikipedia and the Pickering Brook account. How far the birds spread is not recorded.",
+            "claims": ["c17"],
+            "events": [ { "kind": "NOTE", "at": "@herd", "text": "Rain: the emus scatter" } ]
+          },
+          {
+            "text": "That day the party got down at Campion, about halfway between Perth and Kalgoorlie, and unpacked the guns.",
+            "caveat": "Australian Geographic. No source used here says where the party set out from or how it travelled, so it is shown only on arrival.",
+            "claims": ["c42", "c12", "c18"],
+            "events": [ { "kind": "ENTER", "force": "party", "to": "@campion" } ]
+          }
+        ]
+      },
+      {
+        "title": "The first day",
+        "when": "2 November 1932",
+        "light": "DAY",
+        "frame": { "center": "@f_first", "spanKm": 9 },
+        "shots": [
+          {
+            "text": "About fifty emus were sighted near Campion, out of range of the guns. The settlers went out to drive them on to an ambush.",
+            "caveat": "Wikipedia and the Pickering Brook account; Australian Geographic has Meredith's own men circling the birds. Where the birds and the guns stood is not recorded: both are drawn.",
+            "claims": ["c18", "rp_range"],
+            "events": [
+              { "kind": "ENTER", "force": "mob50", "to": "@mob50_at", "start": 0, "end": 0.1 },
+              { "kind": "MOVE", "force": "party", "to": "@gun2", "start": 0, "end": 0.5 },
+              { "kind": "ENTER", "force": "settlers", "from": "@campion", "to": "@drive_to", "start": 0.15, "end": 1 }
+            ]
+          },
+          {
+            "text": "The birds split into small groups and ran. The first burst was wasted at that range; a second killed a number of them.",
+            "caveat": "\"A number\" is the sources' own phrase; no count for this shoot survives in them.",
+            "claims": ["c18", "rp_range", "c09", "c35"],
+            "events": [
+              { "kind": "ROUT", "force": "mob50", "to": "@mob50_run", "start": 0, "end": 0.45 },
+              { "kind": "FIRE", "force": "party", "target": "mob50", "weapon": "MACHINE_GUNS", "start": 0.25, "end": 0.85 },
+              { "kind": "LOSS", "force": "mob50", "severity": "LIGHT", "start": 0.6, "end": 0.85 },
+              { "kind": "DESTROY", "force": "mob50", "how": "DISPERSED", "start": 0.86, "end": 1 }
+            ],
+            "advice": { "advisorRole": "OPS", "nodeId": "ops_plan", "said": "the birds would make good target practice for the gunners", "verdict": "WRONG" }
+          },
+          {
+            "text": "Later that day they met a small flock and killed perhaps a dozen.",
+            "caveat": "\"Perhaps a dozen\" is quoted in Wikipedia and the Pickering Brook account. The size of the flock and the place are not recorded.",
+            "claims": ["c18"],
+            "events": [
+              { "kind": "LEAVE", "force": "settlers", "to": "@campion", "start": 0, "end": 0.5 },
+              { "kind": "ENTER", "force": "flock", "to": "@flock_at", "start": 0, "end": 0.1 },
+              { "kind": "MOVE", "force": "party", "to": "@gun_flock", "start": 0, "end": 0.5 },
+              { "kind": "FIRE", "force": "party", "target": "flock", "weapon": "MACHINE_GUNS", "start": 0.5, "end": 0.8 },
+              { "kind": "LOSS", "force": "flock", "severity": "LIGHT", "start": 0.6, "end": 0.8 },
+              { "kind": "LEAVE", "force": "flock", "start": 0.82, "end": 1 }
+            ],
+            "tally": [ { "label": "Emus killed, 2 November", "value": "\"a number\", then perhaps a dozen", "allegiance": "ENEMY" } ]
+          }
+        ]
+      },
+      {
+        "title": "The dam",
+        "when": "4 November 1932",
+        "light": "DAY",
+        "frame": { "center": "@f_dam", "spanKm": 7 },
+        "shots": [
+          {
+            "text": "Two days later Meredith laid an ambush near a dam. More than a thousand emus were sighted heading straight for it.",
+            "caveat": "Wikipedia and the Pickering Brook account. Which dam is not recorded; the dam, the gun and the birds' approach are drawn.",
+            "claims": ["c19"],
+            "events": [
+              { "kind": "MOVE", "force": "party", "to": "@gun_dam", "start": 0, "end": 0.3 },
+              { "kind": "NOTE", "at": "@dam", "text": "Dam (site not recorded)" },
+              { "kind": "ENTER", "force": "mob1000", "from": "@mob1000_from", "to": "@mob1000_to", "start": 0.25, "end": 1 }
+            ]
+          },
+          {
+            "text": "The gun opened, and jammed after about a dozen birds were down. The rest scattered.",
+            "caveat": "Wikipedia says 12; TheCollector says the emus escaped with only a handful of casualties.",
+            "claims": ["c19"],
+            "events": [
+              { "kind": "FIRE", "force": "party", "target": "mob1000", "weapon": "MACHINE_GUNS", "start": 0, "end": 0.35 },
+              { "kind": "LOSS", "force": "mob1000", "severity": "LIGHT", "start": 0.15, "end": 0.35 },
+              { "kind": "DESTROY", "force": "mob1000", "how": "DISPERSED", "start": 0.45, "end": 1 }
+            ],
+            "tally": [ { "label": "Killed at the dam", "value": "about 12 of more than 1,000", "allegiance": "ENEMY" } ]
+          },
+          {
+            "text": "After three days about thirty emus were dead, of some twenty thousand.",
+            "caveat": "The Harbour Trust and TheCollector for the thirty. The twenty thousand is the figure reported before the guns came.",
+            "claims": ["c20", "c04"],
+            "frame": { "center": "@f_wide", "spanKm": 130 },
+            "events": [ { "kind": "NOTE", "at": "@campion", "text": "Three days: about 30 birds" } ],
+            "tally": [ { "label": "Emus killed in three days", "value": "about 30", "allegiance": "ENEMY" } ]
+          }
+        ]
+      },
+      {
+        "title": "Lookouts and a truck",
+        "when": "5 to 8 November 1932",
+        "light": "DAY",
+        "frame": { "center": "@f_truck", "spanKm": 15 },
+        "shots": [
+          {
+            "text": "Observers now reported a leader to every mob: a big black-plumed bird, fully six feet high, that kept watch while the others fed and warned them when the guns came near.",
+            "caveat": "This is what observers with the party reported, as quoted in Wikipedia and Scientific American; the Harbour Trust says reports suggested each group had a lookout. It is their report, not a finding about the birds.",
+            "claims": ["c21"],
+            "events": [
+              { "kind": "MOVE", "force": "party", "to": "@campion", "start": 0, "end": 0.4 },
+              { "kind": "ENTER", "force": "quarry", "to": "@quarry_at", "start": 0, "end": 0.1 },
+              { "kind": "NOTE", "at": "@quarry_at", "text": "A lookout reported with each mob" }
+            ]
+          },
+          {
+            "text": "Meredith put a gun on a truck. The truck could not gain on the birds, and the ride was too rough for the gunner to fire a shot.",
+            "caveat": "Wikipedia; Australian Geographic says the vehicle could not keep up with the birds. Where it was tried is not recorded: the chase is drawn.",
+            "claims": ["c22"],
+            "events": [
+              { "kind": "ENTER", "force": "truck", "from": "@campion", "to": "@truck_1", "start": 0, "end": 0.3 },
+              { "kind": "LEAVE", "force": "quarry", "to": "@quarry_to", "start": 0.25, "end": 0.85 },
+              { "kind": "MOVE", "force": "truck", "to": "@truck_2", "start": 0.3, "end": 1 }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The eighth of November",
+        "when": "8 November 1932",
+        "light": "DAY",
+        "frame": { "center": "@f_wide", "spanKm": 130 },
+        "shots": [
+          {
+            "text": "By the eighth of November the guns had fired twenty-five hundred rounds, a quarter of what they brought. No two counts of the dead agreed, and the lowest was fifty.",
+            "caveat": "Fifty in the Pickering Brook account; 50 to 200 in Australian Geographic; 200 to 500 in other accounts cited by Wikipedia, the highest being the settlers' figure. A Base Commander's report afterwards credited the operation with 300.",
+            "claims": ["c23", "c12", "c29", "c04"],
+            "events": [
+              { "kind": "MOVE", "force": "truck", "to": "@campion", "start": 0, "end": 0.6 }
+            ],
+            "tally": [
+              { "label": "Rounds fired by 8 November", "value": "2,500 of 10,000", "allegiance": "FRIENDLY" },
+              { "label": "Emus killed by 8 November", "value": "50, 200 or up to 500, by the account", "allegiance": "ENEMY" }
+            ],
+            "advice": { "advisorRole": "OPS", "nodeId": "ops_plan", "said": "Against some twenty thousand birds, that is the whole of the force proposed.", "verdict": "BORNE_OUT" }
+          },
+          {
+            "text": "That day a member asked in the House of Representatives who was responsible for \"this farce\". The newspapers had been unkind, and Pearce withdrew the soldiers and the guns.",
+            "caveat": "Hansard for 8 November 1932 has the question; Wikipedia and TheCollector put the withdrawal on the same day, after critical press coverage. The Harbour Trust says members of the House mocked the campaign. Where the party went is not shown.",
+            "claims": ["rp_house", "c24"],
+            "events": [
+              { "kind": "NOTE", "at": "@campion", "text": "8 November: the guns withdrawn" },
+              { "kind": "LEAVE", "force": "party", "start": 0.4, "end": 1 },
+              { "kind": "LEAVE", "force": "truck", "start": 0.4, "end": 1 }
+            ]
+          },
+          {
+            "text": "Asked in Parliament whether a medal would be struck for the campaign, a member from Western Australia answered that any medals should go to the emus, who had \"won every round so far\".",
+            "caveat": "Australian Geographic names the member as A. E. Green; Scientific American, quoting the historian Murray Johnson, has \"have won every round so far\".",
+            "claims": ["c25"],
+            "events": [ { "kind": "HOLD", "force": "herd" } ]
+          },
+          {
+            "text": "Meredith said that a division with \"the bullet-carrying capacity of these birds\" would face any army in the world. \"They can face machine guns with the invulnerability of tanks.\"",
+            "caveat": "As quoted in Australian Geographic, Wikipedia and the Harbour Trust.",
+            "claims": ["c27"],
+            "events": [ { "kind": "HOLD", "force": "herd" } ]
+          },
+          {
+            "text": "The emus went on at the crops. By the twelfth of November, pressed by the farmers and the Premier of Western Australia, Pearce had approved sending the guns back.",
+            "caveat": "Wikipedia; the Pickering Brook account says Pearce changed his mind four days after the withdrawal. The second campaign is another briefing's story.",
+            "claims": ["c29"],
+            "events": [ { "kind": "NOTE", "at": "@herd", "text": "The emus still on the wheat" } ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The party was withdrawn on 8 November 1932 after 2,500 rounds, with the emus still on the wheat; by 12 November Pearce had approved its return.",
+      "claims": ["c23", "c24", "c29"]
+    }
+  }
+}

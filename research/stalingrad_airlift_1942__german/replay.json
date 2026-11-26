@@ -1,0 +1,401 @@
+{
+ "briefingId": "stalingrad_airlift_1942__german",
+ "places": {
+  "tatsinskaya": { "lat": 48.193871, "lon": 41.280865, "label": "Tatsinskaya", "from": "gazetteer.md" },
+  "morozovsk": { "lat": 48.352379, "lon": 41.828762, "label": "Morozovsk", "from": "gazetteer.md" },
+  "novocherkassk": { "lat": 47.41066, "lon": 40.101986, "label": "Novocherkassk", "from": "gazetteer.md" },
+  "shakhty": { "lat": 47.709462, "lon": 40.215486, "label": "Shakhty", "from": "research/stalingrad_surrender_1943__german/gazetteer.md (gaz DON_VOLGA, node 191771467)" },
+  "salsk": { "lat": 46.476669, "lon": 41.541008, "label": "Salsk", "from": "research/stalingrad_surrender_1943__german/gazetteer.md (relation 3531585)" },
+  "pitomnik": { "lat": 48.734157, "lon": 44.2085, "label": "Pitomnik", "from": "STALINGRAD basemap place (node 2981308272, the former settlement; the airfield lay beside it)" },
+  "gumrak": { "lat": 48.777797, "lon": 44.377525, "label": "Gumrak", "from": "gazetteer.md" },
+  "stalingrad": { "lat": 48.708191, "lon": 44.515335, "label": "Stalingrad", "from": "gazetteer.md" },
+  "kotelnikovo": { "lat": 47.633227, "lon": 43.14109, "label": "Kotelnikovo", "from": "gazetteer.md" },
+  "mishkova": { "lat": 48.1354, "lon": 43.8199, "label": "The Mishkova", "from": "research/winter_storm_1942__german/gazetteer.md: Vasilyevka on the Myshkova (node 356772645)" },
+  "relief_off": { "lat": 47.35, "lon": 42.75, "label": "To the south-west", "from": "drawing point; the claims give no route" },
+  "orlovka": { "lat": 48.846539, "lon": 44.532845, "label": "Orlovka", "from": "gazetteer.md" },
+  "kotluban_st": { "lat": 48.947864, "lon": 44.22079, "label": "Kotluban station", "from": "gazetteer.md" },
+  "north_mid": { "lat": 48.8972, "lon": 44.3768, "label": "North face", "from": "midpoint of Kotluban station and Orlovka (gazetteer.md), for drawing" },
+  "dmitrievka": { "lat": 48.772559, "lon": 43.916251, "label": "Dmitrievka", "from": "gazetteer.md" },
+  "marinovka": { "lat": 48.692368, "lon": 43.832142, "label": "Marinovka", "from": "gazetteer.md" },
+  "west_mid": { "lat": 48.7325, "lon": 43.8742, "label": "West face", "from": "midpoint of Dmitrievka and Marinovka (gazetteer.md), for drawing" },
+  "south_w": { "lat": 48.655, "lon": 43.93, "label": "South face, west end", "from": "drawing point south-east of Marinovka; c212 gives the south front only as running from west of Marinovka to the southern edge of Stalingrad" },
+  "south_edge": { "lat": 48.63, "lon": 44.44, "label": "Southern edge of Stalingrad", "from": "drawing point; c212 names the southern edge of the city and no more" },
+  "south_mid": { "lat": 48.6425, "lon": 44.185, "label": "South face", "from": "midpoint of south_w and south_edge, for drawing" },
+  "south_mid2": { "lat": 48.6556, "lon": 44.2479, "label": "South face", "from": "midpoint of Karpovskaya station and south_edge, for drawing" },
+  "south_mid3": { "lat": 48.6475, "lon": 44.37, "label": "South face", "from": "midpoint of rr_s and south_edge, for drawing" },
+  "north_mid2": { "lat": 48.8233, "lon": 44.4314, "label": "North face", "from": "midpoint of rr_n and Orlovka, for drawing" },
+  "rossoshka": { "lat": 48.827833, "lon": 44.142189, "label": "Rossoshka", "from": "STALINGRAD basemap place (node 356772601)" },
+  "karpovskaya": { "lat": 48.681258, "lon": 44.055734, "label": "Karpovskaya station", "from": "research/stalingrad_surrender_1943__german/gazetteer.md (node 2155904028)" },
+  "rossoshka_mid": { "lat": 48.7545, "lon": 44.099, "label": "The Rossoshka line", "from": "midpoint of Rossoshka and Karpovskaya station, for drawing; rp_s136 names the river line only" },
+  "df_start_n": { "lat": 48.785, "lon": 43.86, "label": "Don Front, left", "from": "drawing point 4 km west of Dmitrievka; rp_s172 says only the western nose of the pocket" },
+  "df_start_s": { "lat": 48.7, "lon": 43.775, "label": "Don Front, right", "from": "drawing point 4 km west of Marinovka, as df_start_n" },
+  "df_start": { "lat": 48.7425, "lon": 43.8175, "label": "Don Front", "from": "midpoint of df_start_n and df_start_s" },
+  "df_far": { "lat": 48.76, "lon": 43.6, "label": "From the west", "from": "drawing point; the claims give no assembly area" },
+  "df_ross_n": { "lat": 48.83, "lon": 44.085, "label": "Don Front, left", "from": "drawing point 4 km west of the Rossoshka line" },
+  "df_ross_s": { "lat": 48.685, "lon": 44.0, "label": "Don Front, right", "from": "drawing point 4 km west of the Rossoshka line" },
+  "df_ross": { "lat": 48.7575, "lon": 44.0425, "label": "Don Front", "from": "midpoint of df_ross_n and df_ross_s" },
+  "rr_n": { "lat": 48.8, "lon": 44.33, "label": "Ring railway, north", "from": "drawing point west of Gumrak; rp_s146 (Adam) says the new front ran along the ring railway and gives no trace" },
+  "rr_s": { "lat": 48.665, "lon": 44.3, "label": "Ring railway, south", "from": "drawing point, as rr_n" },
+  "rr_mid": { "lat": 48.7325, "lon": 44.315, "label": "The ring railway", "from": "midpoint of rr_n and rr_s" },
+  "df_pit_n": { "lat": 48.8, "lon": 44.25, "label": "Don Front, left", "from": "drawing point just east of Pitomnik" },
+  "df_pit_s": { "lat": 48.67, "lon": 44.225, "label": "Don Front, right", "from": "drawing point just east of Pitomnik" },
+  "df_pit": { "lat": 48.735, "lon": 44.2375, "label": "Don Front", "from": "midpoint of df_pit_n and df_pit_s" },
+  "df_gum_n": { "lat": 48.81, "lon": 44.42, "label": "Don Front, left", "from": "drawing point just east of Gumrak" },
+  "df_gum_s": { "lat": 48.69, "lon": 44.4, "label": "Don Front, right", "from": "drawing point just east of Gumrak" },
+  "df_gum": { "lat": 48.75, "lon": 44.41, "label": "Don Front", "from": "midpoint of df_gum_n and df_gum_s" },
+  "mamai": { "lat": 48.742416, "lon": 44.536936, "label": "Mamai Hill", "from": "STALINGRAD basemap place (node 3201500614, Mamayev Kurgan)" },
+  "mamai_w": { "lat": 48.7424, "lon": 44.505, "label": "West of Mamai Hill", "from": "drawing point 2 km west of the hill, so the line does not lie on the German groups" },
+  "mamai_w_n": { "lat": 48.752, "lon": 44.515, "label": "West of Mamai Hill", "from": "drawing point, as mamai_w" },
+  "mamai_w_s": { "lat": 48.733, "lon": 44.495, "label": "West of Mamai Hill", "from": "drawing point, as mamai_w" },
+  "tractor": { "lat": 48.802034, "lon": 44.606518, "label": "Tractor works", "from": "STALINGRAD basemap place (way 315756330)" },
+  "north_pocket": { "lat": 48.8, "lon": 44.58, "label": "Northern pocket", "from": "drawing point 2 km west of the tractor works (rp_s201: the pocket around the tractor works)" },
+  "north_pocket_a": { "lat": 48.818, "lon": 44.59, "label": "Northern pocket", "from": "drawing point, as north_pocket" },
+  "north_pocket_b": { "lat": 48.782, "lon": 44.565, "label": "Northern pocket", "from": "drawing point, as north_pocket" },
+  "station": { "lat": 48.712891, "lon": 44.513265, "label": "Main railway station", "from": "npm run -s gaz -- find STALINGRAD \"Волгоград I\" (node 6429297365)" },
+  "south_pocket": { "lat": 48.712, "lon": 44.49, "label": "Southern pocket", "from": "drawing point 1.5 km west of the main station (rp_s145: around and north-west of the main railroad station)" },
+  "south_pocket_a": { "lat": 48.726, "lon": 44.49, "label": "Southern pocket", "from": "drawing point, as south_pocket" },
+  "south_pocket_b": { "lat": 48.696, "lon": 44.485, "label": "Southern pocket", "from": "drawing point, as south_pocket" },
+  "flak": { "lat": 48.55, "lon": 43.45, "label": "On the approach", "from": "drawing point under the approach from the south-west; rp_s342 (Adam) gives no place for the anti-aircraft guns" },
+  "tats_n": { "lat": 48.24, "lon": 41.28, "label": "North of Tatsinskaya", "from": "drawing point 5 km north of Tatsinskaya" },
+  "north_far": { "lat": 48.95, "lon": 41.05, "label": "From the north", "from": "drawing point; c072 gives no route for the spearhead" },
+  "frame_bases": { "lat": 48.45, "lon": 42.85, "label": "Air bases and pocket", "from": "camera only" },
+  "frame_wide": { "lat": 47.75, "lon": 42.4, "label": "The longer road", "from": "camera only" },
+  "frame_pocket": { "lat": 48.74, "lon": 44.3, "label": "The pocket", "from": "camera only" },
+  "frame_city": { "lat": 48.75, "lon": 44.47, "label": "The city", "from": "camera only" }
+ },
+ "replay": {
+  "title": "Seventy-one days",
+  "otherwise": {
+   "text": "History records a different order. In the first hours of the twenty-fourth of November 1942 Hitler named Sixth Army Fortress Stalingrad: it was to hold the pocket and be supplied by air until it was relieved from outside. Göring had assured him the air force could do it, and Jodl counselled that the summer's gains should not be given up before Manstein's relief was tried.",
+   "claims": ["c202", "c033", "c305"]
+  },
+  "forces": [
+   { "forceId": "p_north", "label": "Sixth Army, north face", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@north_mid", "front": ["@kotluban_st", "@orlovka"], "claims": ["c212", "c213"] },
+   { "forceId": "p_west", "label": "Sixth Army, west face", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@west_mid", "front": ["@dmitrievka", "@marinovka"], "featureId": "front_ring", "claims": ["c212", "c213"] },
+   { "forceId": "p_south", "label": "Sixth Army, south face", "allegiance": "FRIENDLY", "kind": "INFANTRY", "position": "@south_mid", "front": ["@south_w", "@south_edge"], "claims": ["c212", "c213"] },
+   { "forceId": "ju52", "label": "Junkers 52 transports", "allegiance": "FRIENDLY", "kind": "AIRCRAFT", "strength": 320, "counted": "aircraft", "position": "@tatsinskaya", "claims": ["c130"] },
+   { "forceId": "he111", "label": "Heinkel 111 bombers", "allegiance": "FRIENDLY", "kind": "AIRCRAFT", "strength": 190, "counted": "aircraft", "position": "@morozovsk", "claims": ["c130"] },
+   { "forceId": "relief", "label": "Fifty-seventh Panzer Corps", "allegiance": "FRIENDLY", "kind": "ARMOUR", "claims": ["c323", "c127"] },
+   { "forceId": "sov_tanks", "label": "Soviet tank spearhead", "allegiance": "ENEMY", "kind": "ARMOUR", "claims": ["c072"] },
+   { "forceId": "sov_flak", "label": "Russian anti-aircraft guns", "allegiance": "ENEMY", "kind": "ARTILLERY", "claims": ["rp_s342"] },
+   { "forceId": "don_front", "label": "Don Front", "allegiance": "ENEMY", "kind": "INFANTRY", "claims": ["rp_s172"] }
+  ],
+  "scenes": [
+   {
+    "title": "Fortress Stalingrad",
+    "when": "24 and 25 November 1942",
+    "light": "DAY",
+    "frame": { "center": "@frame_bases", "spanKm": 250 },
+    "shots": [
+     {
+      "text": "At 05:40 on the twenty-fourth of November the order went out: Sixth Army was now Fortress Stalingrad, and it would stay. Jeschonnek had told Hitler he might have been too hasty; it changed nothing.",
+      "caveat": "The hour is Hillgruber's, from the radio message itself; the name Fortress Stalingrad is Hayward's quotation of it. Hayward has Jeschonnek's second thoughts reach Hitler before the order and gives no hour.",
+      "claims": ["c202", "c033", "c307"],
+      "events": [
+       { "kind": "NOTE", "at": "@gumrak", "text": "24 November: Fortress Stalingrad" },
+       { "kind": "HOLD", "force": "p_north" },
+       { "kind": "HOLD", "force": "p_west" },
+       { "kind": "HOLD", "force": "p_south" }
+      ],
+      "advice": { "advisorRole": "LOGISTICS", "nodeId": "log_doubts", "said": "I now suggest that Sixth Army should break out.", "verdict": "UNHEEDED" },
+      "tally": [ { "label": "Needed each day", "value": "750 tons", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "The Junkers transports stood at Tatsinskaya and the Heinkel bombers at Morozovsk. Inside the pocket there were two airfields, and Pitomnik was the better.",
+      "caveat": "The numbers are Vaughan and Donoho's, about 320 Ju 52 and Ju 86 and about 190 He 111; Richthofen himself reported 298 Ju 52s on 25 November. The Heinkels are drawn flying to Gumrak, the other field; no source says which machines used which.",
+      "claims": ["c130", "c132"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0, "end": 0.9 },
+       { "kind": "MOVE", "force": "he111", "to": "@gumrak", "start": 0.1, "end": 1 },
+       { "kind": "NOTE", "at": "@pitomnik", "text": "Pitomnik airfield" }
+      ],
+      "tally": [
+       { "label": "Transports at Tatsinskaya", "value": "about 320", "allegiance": "FRIENDLY" },
+       { "label": "Bombers at Morozovsk", "value": "about 190", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "On the first day twenty-two of forty-seven Junkers flew into the pocket, and on the second, nine of thirty. Richthofen's diary put that day at seventy-five tons instead of the three hundred ordered: one tenth of the army's stated need, as Weichs had warned.",
+      "caveat": "Richthofen's diary for 25 November, as Hayward quotes it. The tenth is this project's arithmetic: 75 tons against the 750 Hayward gives as Sixth Army's stated need.",
+      "claims": ["c104", "c316", "c062"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@tatsinskaya", "start": 0, "end": 0.45 },
+       { "kind": "MOVE", "force": "he111", "to": "@morozovsk", "start": 0.05, "end": 0.5 },
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0.55, "end": 1 }
+      ],
+      "advice": { "advisorRole": "OPS", "nodeId": "ops_appeal", "said": "With the transport available, in favourable weather, only one tenth of their daily needs can be flown in.", "verdict": "BORNE_OUT" },
+      "tally": [ { "label": "Flown in, 25 November", "value": "75 tons", "allegiance": "FRIENDLY" } ]
+     }
+    ]
+   },
+   {
+    "title": "Fog, ice and ninety tons",
+    "when": "26 November to 23 December 1942",
+    "light": "DAY",
+    "frame": { "center": "@frame_bases", "spanKm": 250 },
+    "shots": [
+     {
+      "text": "Within days the army cut its stated need to five hundred tons a day. In early December it reported an average of seventy.",
+      "caveat": "Hayward for the cut; the seventy tons is Sixth Army's own report as Ziemke gives it.",
+      "claims": ["c316", "rp_w067"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@tatsinskaya", "start": 0, "end": 0.45 },
+       { "kind": "MOVE", "force": "he111", "to": "@gumrak", "start": 0, "end": 0.45 },
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0.55, "end": 1 },
+       { "kind": "MOVE", "force": "he111", "to": "@morozovsk", "start": 0.55, "end": 1 }
+      ],
+      "tally": [
+       { "label": "Needed each day", "value": "500 tons", "allegiance": "FRIENDLY" },
+       { "label": "Daily average", "value": "70 tons, early December", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "Weather was the first enemy. The bases could lie under clear sky while the pocket was buried in fog, and on the third of December fog and icing kept every supply aircraft out.",
+      "caveat": "Ziemke for the fog over the pocket; the third of December is from Greiner's note of the fourth in the OKW war diary.",
+      "claims": ["rp_w113", "c197"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@tatsinskaya", "start": 0, "end": 0.5 },
+       { "kind": "NOTE", "at": "@pitomnik", "text": "3 December: fog and icing, no flights" },
+       { "kind": "HOLD", "force": "p_west" }
+      ]
+     },
+     {
+      "text": "The seventh of December was the best day of the whole airlift: three hundred and sixty-two tons. Only three days ever passed three hundred.",
+      "caveat": "Forsyth gives 362.6 tons. Murray counts three days over 300 tons (7, 21 and 31 December); Ziemke allows only the seventh.",
+      "claims": ["c142", "c071"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0, "end": 0.45 },
+       { "kind": "MOVE", "force": "he111", "to": "@gumrak", "start": 0.05, "end": 0.5 },
+       { "kind": "MOVE", "force": "ju52", "to": "@tatsinskaya", "start": 0.55, "end": 1 },
+       { "kind": "MOVE", "force": "he111", "to": "@morozovsk", "start": 0.6, "end": 1 }
+      ],
+      "tally": [ { "label": "Best day, 7 December", "value": "362.6 tons", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "In the pocket the bread ration went down to one hundred grams a day on the fifteenth. Three days later the army reported 246,000 men to feed.",
+      "caveat": "Adam for the ration. The 246,000 is the army's reported ration strength, which included 13,000 Rumanians, 19,300 Russian auxiliaries and the wounded.",
+      "claims": ["rp_s356", "c160"],
+      "frame": { "center": "@frame_pocket", "spanKm": 70 },
+      "events": [
+       { "kind": "NOTE", "at": "@gumrak", "text": "15 December: bread 100 grams" },
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik" },
+       { "kind": "HOLD", "force": "p_north" },
+       { "kind": "HOLD", "force": "p_south" }
+      ],
+      "tally": [ { "label": "Ration strength, 18 December", "value": "246,000", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "On the twelfth a panzer corps set out to relieve the army. On the nineteenth it reached the Mishkova, thirty-five miles from the pocket; by the twenty-ninth the Russians were in Kotelnikovo, where it had started.",
+      "caveat": "Ziemke and Bauer. The relief attempt is told in its own briefing; the corps is drawn leaving the chart to the south-west, a direction no claim here gives.",
+      "claims": ["c323", "c127", "rp_w166", "rp_w120"],
+      "events": [
+       { "kind": "ENTER", "force": "relief", "to": "@kotelnikovo", "start": 0, "end": 0.1 },
+       { "kind": "MOVE", "force": "relief", "to": "@mishkova", "start": 0.1, "end": 0.55 },
+       { "kind": "NOTE", "at": "@mishkova", "text": "19 December: 35 miles short" },
+       { "kind": "LEAVE", "force": "relief", "to": "@relief_off", "start": 0.65, "end": 1 },
+       { "kind": "MOVE", "force": "ju52", "to": "@tatsinskaya" }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Tatsinskaya",
+    "when": "24 to 31 December 1942",
+    "light": "DAY",
+    "frame": { "center": "@frame_wide", "spanKm": 330 },
+    "shots": [
+     {
+      "text": "On the twenty-fourth of December Russian tanks overran Tatsinskaya and brought Morozovsk within range of their guns. Göring had refused to let the field go until it was under tank fire.",
+      "caveat": "Murray, with Ziemke for Vatutin's spearhead. Barry alone says 56 aircraft were destroyed on the field; no second source gives the figure, so the loss is drawn without a count. Where the Junkers went from here is in the next shot.",
+      "claims": ["c072", "c165"],
+      "events": [
+       { "kind": "ENTER", "force": "sov_tanks", "to": "@tats_n", "from": "@north_far", "start": 0, "end": 0.45 },
+       { "kind": "FIRE", "force": "sov_tanks", "target": "ju52", "weapon": "ARTILLERY", "start": 0.45, "end": 0.75 },
+       { "kind": "LOSS", "force": "ju52", "severity": "LIGHT", "start": 0.5, "end": 0.75 },
+       { "kind": "MOVE", "force": "ju52", "to": "@salsk", "pace": "WITHDRAW", "start": 0.6, "end": 1 },
+       { "kind": "NOTE", "at": "@tatsinskaya", "text": "24 December: overrun" }
+      ],
+      "advice": { "advisorRole": "LOGISTICS", "nodeId": "log_airlift", "said": "And adequate airfields must be held, inside the pocket and outside it.", "verdict": "BORNE_OUT" }
+     },
+     {
+      "text": "The transports fell back to fields at Salsk, Novocherkassk and Shakhty, three hundred and fifty to four hundred kilometres from Pitomnik.",
+      "caveat": "Adam names Shakhty, Novocherkassk, Voroshilovgrad and Salsk and gives the distance; Ziemke and Bauer name Rostov and Novocherkassk, over two hundred miles off. Which machines flew from which field is drawn, not sourced.",
+      "claims": ["rp_s153", "rp_s155"],
+      "events": [
+       { "kind": "MOVE", "force": "he111", "to": "@novocherkassk", "pace": "WITHDRAW" },
+       { "kind": "MOVE", "force": "sov_tanks", "to": "@tatsinskaya", "start": 0, "end": 0.4 },
+       { "kind": "NOTE", "at": "@novocherkassk", "text": "350 to 400 km from Pitomnik" }
+      ],
+      "tally": [ { "label": "Distance to Pitomnik", "value": "350 to 400 km", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "That same Christmas Eve a snowstorm almost cut the air link, and on the twenty-fifth nothing could be flown in. On the twenty-sixth seventy tons came, and Paulus radioed that the bread would run out next day.",
+      "caveat": "Adam for the storm of the 24th and for Paulus's message; the OKH report in the OKW war diary for the 25th.",
+      "claims": ["rp_w114", "rp_w243", "rp_s343"],
+      "events": [
+       { "kind": "NOTE", "at": "@pitomnik", "text": "25 December: snowstorm, no supply" },
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0.5, "end": 1 },
+       { "kind": "HOLD", "force": "p_west" }
+      ],
+      "tally": [ { "label": "Flown in, 26 December", "value": "70 tons", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "December closed at an average of ninety tons a day, against the five hundred asked.",
+      "caveat": "Ziemke and Bauer's average for December; Ziemke's other volume gives the same ninety for 1 to 23 December.",
+      "claims": ["rp_s098", "c316"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@salsk", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "he111", "to": "@gumrak", "start": 0.2, "end": 1 }
+      ],
+      "tally": [ { "label": "Daily average", "value": "90 tons, December", "allegiance": "FRIENDLY" } ]
+     }
+    ]
+   },
+   {
+    "title": "The fields in the pocket",
+    "when": "1 to 22 January 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_wide", "spanKm": 330 },
+    "shots": [
+     {
+      "text": "January brought longer flights and stronger Russian flak, and more aircraft were shot down. On the fourth about two hundred and fifty tons arrived; on the sixth, forty-five.",
+      "caveat": "The airmen's reports as Adam passed them to Paulus on 8 January; the tonnages are Greiner's notes in the OKW war diary. The guns are drawn under the approach; no source places them.",
+      "claims": ["rp_s342", "rp_s273"],
+      "events": [
+       { "kind": "ENTER", "force": "sov_flak", "to": "@flak", "start": 0, "end": 0.1 },
+       { "kind": "MOVE", "force": "he111", "to": "@novocherkassk", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "ju52", "to": "@pitomnik", "start": 0.2, "end": 0.9 },
+       { "kind": "FIRE", "force": "sov_flak", "target": "ju52", "weapon": "ARTILLERY", "start": 0.5, "end": 0.85 },
+       { "kind": "LOSS", "force": "ju52", "severity": "LIGHT", "start": 0.6, "end": 0.85 }
+      ],
+      "tally": [ { "label": "Flown in, 6 January", "value": "45 tons", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "By the tenth the bread ration was seventy-five grams. That morning three Russian armies struck the western end of the pocket, and in two days drove it back to the Rossoshka.",
+      "caveat": "Greiner's note for the ration (Wieder remembers fifty grams). Ziemke and Bauer for the attack by the 65th, 21st and 24th Armies and the retreat to the Rossoshka; Rokossovsky counts three German divisions destroyed in the salient by the evening of the twelfth.",
+      "claims": ["rp_s275", "rp_s172", "rp_s136", "rp_s135"],
+      "frame": { "center": "@frame_pocket", "spanKm": 75 },
+      "events": [
+       { "kind": "ENTER", "force": "don_front", "to": "@df_start", "from": "@df_far", "front": ["@df_start_n", "@df_start_s"], "start": 0, "end": 0.3 },
+       { "kind": "FIRE", "force": "don_front", "target": "p_west", "weapon": "ARTILLERY", "start": 0.25, "end": 0.6 },
+       { "kind": "LOSS", "force": "p_west", "severity": "HEAVY", "start": 0.4, "end": 0.65 },
+       { "kind": "MOVE", "force": "p_west", "to": "@rossoshka_mid", "front": ["@rossoshka", "@karpovskaya"], "pace": "WITHDRAW", "start": 0.55, "end": 1 },
+       { "kind": "MOVE", "force": "don_front", "to": "@df_ross", "front": ["@df_ross_n", "@df_ross_s"], "start": 0.6, "end": 1 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_mid2", "front": ["@karpovskaya", "@south_edge"], "pace": "WITHDRAW", "start": 0.55, "end": 1 },
+       { "kind": "MOVE", "force": "ju52", "to": "@salsk", "start": 0, "end": 0.5 }
+      ]
+     },
+     {
+      "text": "On the fifteenth Hitler gave Field Marshal Milch full powers over the airlift. Early on the sixteenth the army lost Pitomnik.",
+      "caveat": "The OKW war diary for Milch; Ziemke and Bauer for Pitomnik (Ziemke's other volume says the twelfth, Barry the fifteenth). Adam puts the new front on the ring railway by mid-January; its trace is drawn.",
+      "claims": ["rp_s280", "c132", "rp_s183", "rp_s146"],
+      "frame": { "center": "@frame_pocket", "spanKm": 75 },
+      "events": [
+       { "kind": "MOVE", "force": "p_west", "to": "@rr_mid", "front": ["@rr_n", "@rr_s"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_mid3", "front": ["@rr_s", "@south_edge"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "p_north", "to": "@north_mid2", "front": ["@rr_n", "@orlovka"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "don_front", "to": "@df_pit", "front": ["@df_pit_n", "@df_pit_s"], "start": 0.1, "end": 0.8 },
+       { "kind": "NOTE", "at": "@pitomnik", "text": "16 January: Pitomnik lost" }
+      ]
+     },
+     {
+      "text": "Gumrak was the one field left. Through the first three weeks of January the aircraft brought an average of one hundred and twenty tons a day.",
+      "caveat": "Ziemke and Bauer's average; Ziemke's other volume says 130.",
+      "claims": ["c132", "rp_s098"],
+      "events": [
+       { "kind": "MOVE", "force": "he111", "to": "@gumrak", "start": 0, "end": 0.45 },
+       { "kind": "MOVE", "force": "ju52", "to": "@gumrak", "start": 0.3, "end": 0.75 },
+       { "kind": "MOVE", "force": "he111", "to": "@novocherkassk", "start": 0.55, "end": 1 },
+       { "kind": "MOVE", "force": "ju52", "to": "@salsk", "start": 0.8, "end": 1 }
+      ],
+      "tally": [ { "label": "Daily average", "value": "120 tons, January", "allegiance": "FRIENDLY" } ]
+     },
+     {
+      "text": "Then Gumrak went too, and nothing could land. Thirty thousand wounded had been flown out while the fields lasted.",
+      "caveat": "Ziemke puts the loss of Gumrak in the night after 20 January, Vaughan and Donoho on the 21st, Barry on the 22nd. The thirty thousand is Ziemke's. The west face is drawn falling back into the city with the others.",
+      "claims": ["rp_s187", "c168", "c163"],
+      "frame": { "center": "@frame_pocket", "spanKm": 75 },
+      "events": [
+       { "kind": "LEAVE", "force": "p_west", "to": "@stalingrad", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "p_north", "to": "@north_pocket", "front": ["@north_pocket_a", "@north_pocket_b"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "p_south", "to": "@south_pocket", "front": ["@south_pocket_a", "@south_pocket_b"], "pace": "WITHDRAW", "start": 0, "end": 0.6 },
+       { "kind": "MOVE", "force": "don_front", "to": "@df_gum", "front": ["@df_gum_n", "@df_gum_s"], "start": 0.1, "end": 0.8 },
+       { "kind": "NOTE", "at": "@gumrak", "text": "Gumrak lost: airdrops only" }
+      ],
+      "tally": [ { "label": "Wounded flown out", "value": "30,000", "allegiance": "FRIENDLY" } ]
+     }
+    ]
+   },
+   {
+    "title": "The last drops",
+    "when": "23 January to 3 February 1943",
+    "light": "DAY",
+    "frame": { "center": "@frame_city", "spanKm": 45 },
+    "shots": [
+     {
+      "text": "Airdrops were now the army's only supply. On the twenty-sixth the Russians reached Mamai Hill and cut the pocket in two.",
+      "caveat": "Ziemke for the airdrops; Ziemke and Bauer for the 26th, when the 62nd Army took the hill and tanks of the 21st Army met it there.",
+      "claims": ["rp_s187", "rp_s194", "rp_s145", "rp_s201"],
+      "events": [
+       { "kind": "MOVE", "force": "ju52", "to": "@stalingrad", "start": 0, "end": 0.5 },
+       { "kind": "MOVE", "force": "don_front", "to": "@mamai_w", "front": ["@mamai_w_n", "@mamai_w_s"], "pace": "CHARGE", "start": 0.4, "end": 1 },
+       { "kind": "MOVE", "force": "ju52", "to": "@salsk", "start": 0.6, "end": 1 },
+       { "kind": "NOTE", "at": "@mamai", "text": "26 January: the pocket cut in two" }
+      ]
+     },
+     {
+      "text": "On the thirty-first of January Paulus surrendered with the southern pocket. The northern pocket, round the tractor works, fought on two days more.",
+      "caveat": "The German Historical Museum and the Bundesarchiv for the dates; Ziemke and Bauer for Strecker's 33,000 men round the tractor works.",
+      "claims": ["rp_s196", "rp_s200", "rp_s201"],
+      "events": [
+       { "kind": "DESTROY", "force": "p_south", "how": "SURRENDERED", "start": 0.2, "end": 0.5 },
+       { "kind": "HOLD", "force": "p_north", "start": 0, "end": 0.7 },
+       { "kind": "DESTROY", "force": "p_north", "how": "SURRENDERED", "start": 0.75, "end": 1 },
+       { "kind": "NOTE", "at": "@tractor", "text": "2 February: the end" }
+      ]
+     },
+     {
+      "text": "The airlift had run seventy-one days. It delivered about 8,350 tons: one hundred and seventeen tons a day, against the five hundred asked.",
+      "caveat": "Forsyth: just over 8,300 tons and 117 a day in one place, 8,350 tons between 24 November and 3 February and 116 a day in another; Vaughan and Donoho's table gives 8,350 and 117.6.",
+      "claims": ["c318", "c316"],
+      "frame": { "center": "@frame_wide", "spanKm": 330 },
+      "events": [
+       { "kind": "HOLD", "force": "ju52" },
+       { "kind": "HOLD", "force": "he111" },
+       { "kind": "NOTE", "at": "@stalingrad", "text": "3 February: the last supply flights" }
+      ],
+      "tally": [
+       { "label": "Delivered in 71 days", "value": "about 8,350 tons", "allegiance": "FRIENDLY" },
+       { "label": "Daily average", "value": "117 tons, whole airlift", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "It cost four hundred and eighty-eight aircraft and about a thousand airmen.",
+      "caveat": "The 488 is the tally of Milch's staff as Forsyth gives it, and Manstein's figure; Forsyth says over 1,000 aircrew killed, Manstein about 1,000 lost.",
+      "claims": ["c319", "c320"],
+      "frame": { "center": "@frame_wide", "spanKm": 330 },
+      "events": [
+       { "kind": "LOSS", "force": "ju52", "severity": "HEAVY" },
+       { "kind": "LOSS", "force": "he111", "severity": "HEAVY" }
+      ],
+      "tally": [
+       { "label": "Aircraft lost", "value": "488", "allegiance": "FRIENDLY" },
+       { "label": "Aircrew lost", "value": "about 1,000", "allegiance": "FRIENDLY" }
+      ]
+     },
+     {
+      "text": "On the eleventh of February Hitler told Richthofen that Göring was not entirely to blame. He had himself promised Sixth Army its air supply, without the Reichsmarschall's knowledge.",
+      "caveat": "Richthofen's diary of the talk at the Wolfsschanze, as Hayward records it.",
+      "claims": ["c178"],
+      "frame": { "center": "@frame_wide", "spanKm": 330 },
+      "events": []
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "The airlift brought about 117 tons a day against the 500 asked, and cost 488 aircraft; Sixth Army surrendered on 31 January and 2 February 1943.",
+   "claims": ["c318", "c316", "c319", "rp_s196", "rp_s200"]
+  }
+ }
+}

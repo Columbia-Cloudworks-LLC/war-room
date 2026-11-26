@@ -1,0 +1,66 @@
+{
+  "comment": "Guadalcanal, 1942. Today's settlements (Honiara and its suburbs among them) are later than the battle, so only what the briefings name, and natural features, are printed. Added by hand: places the 1942 sources name that the hand-set list lacks. Capes and bays under OpenStreetMap's post-war spellings (Gh-, Mb-, Nd-, Ngg-: the 1942 charts wrote Gavutu, Doma, Lunga where today's gazetteers write Ghavutu, Ndoma, Lungga, see research/guadalcanal_1942__common/gazetteer.md) are dropped by pattern, since their 1942 spellings were not sourced.",
+  "theaterId": "GUADALCANAL",
+  "year": 1942,
+  "policy": "ATTESTED",
+  "areas": [
+    "GUADALCANAL",
+    "GUADALCANAL_WIDE"
+  ],
+  "dropPattern": "(^| )(Gh|Mb|Nd|Ngg|Ng)[a-z]",
+  "drop": [
+    {
+      "name": "Eupwei Mountain(Small Malaita Highest Mountain)",
+      "why": "An OpenStreetMap descriptive label (node 5802703841), not a name a 1942 chart carried."
+    },
+    {
+      "name": "Taivu Point (Tasimboko)",
+      "why": "A briefing's plotted label standing on the basemap's own Taivu Point: printed once."
+    },
+    {
+      "name": "Matanikau river",
+      "why": "A briefing's plotted label for a river the terrain file already names along its course."
+    },
+    {
+      "name": "Tenaru River",
+      "why": "A briefing's plotted label for a river the terrain file already names along its course."
+    }
+  ],
+  "add": [
+    {
+      "name": "Tanambogo",
+      "lat": -9.1111,
+      "lon": 160.185,
+      "kind": "ISLAND",
+      "source": "research/guadalcanal_1942__common/gazetteer.md: GeoNames 2102912 'Tanambogho Island'. Named with Gavutu as an objective of 7 August 1942: Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('Guadalcanal, Tulagi, Gavutu, Tanambogo, and Makambo')."
+    },
+    {
+      "name": "Aola",
+      "lat": -9.5301,
+      "lon": 160.4825,
+      "kind": "NAMED",
+      "source": "OSM node 1737963691 (place=town 'Aola'). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html: the division's map 'covered a narrow coastal strip on Guadalcanal from Lunga Point east to Aola'; 'From Aola Bay to the Matanikau River'."
+    },
+    {
+      "name": "Haleta",
+      "lat": -9.1005,
+      "lon": 160.1158,
+      "kind": "NAMED",
+      "source": "OSM node 11517509993 (place=isolated_dwelling 'Haleta', Florida Island). Named as a landing place of 7 August 1942 in Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html and Miller, Guadalcanal: The First Offensive, ch. III, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-3.html."
+    },
+    {
+      "name": "Malaita",
+      "lat": -9.0175,
+      "lon": 160.9539,
+      "kind": "ISLAND",
+      "source": "Wikidata Q641568 (coordinate, read through https://en.wikipedia.org/api/rest_v1/page/summary/). Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html lists Malaita among the islands of the chain."
+    },
+    {
+      "name": "Russell Islands",
+      "lat": -9.0747,
+      "lon": 159.1572,
+      "kind": "ISLAND",
+      "source": "research/guadalcanal_1942__common/gazetteer.md: GeoNames 2103791. Miller, Guadalcanal: The First Offensive, ch. II, https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-2.html ('the Russells')."
+    }
+  ]
+}

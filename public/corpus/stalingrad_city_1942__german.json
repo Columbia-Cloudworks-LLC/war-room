@@ -1,0 +1,3423 @@
+{
+  "briefingId": "stalingrad_city_1942__german",
+  "battleId": "stalingrad_city_1942",
+  "factionName": "German Sixth Army (Paulus)",
+  "commanderTitle": "General der Panzertruppen, Commander-in-Chief, Sixth Army",
+  "commander": {
+    "rank": "General der Panzertruppe",
+    "name": "Friedrich Paulus",
+    "sourceIds": [
+      "lexikon_generaloberst_friedrich_paulus",
+      "commons_ba_183_b24575"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/portraits/paulus.jpg",
+        "width": 541,
+        "height": 800,
+        "credit": "Heinz Mittelstaedt. Bundesarchiv, Bild 183-B24575",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
+      },
+      "dated": "June 1942",
+      "crop": {
+        "x": 0.18,
+        "y": 0,
+        "w": 0.71,
+        "h": 0.6
+      },
+      "identification": "Photographed in Kharkov in June 1942 as General der Panzertruppen, before his promotion to Generaloberst on 30 November 1942.",
+      "sourceIds": [
+        "commons_ba_183_b24575"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "Headquarters, Sixth Army, before Stalingrad",
+    "localTime": "The day before the attack on the Tractor Factory",
+    "dateLabel": "13 October 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "STALINGRAD",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "General der Artillerie",
+      "name": "Walther von Seydlitz-Kurzbach",
+      "post": "Commanding General, LI Army Corps (the attack in the city)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 54
+      },
+      "sourceIds": [
+        "deutsche_seydlitz_kurzbach_walther_2",
+        "lexikon_walther_von_seydlitz"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/stalingrad_city_1942/portraits/seydlitz.jpg",
+          "width": 250,
+          "height": 333,
+          "credit": "Jesse. Bundesarchiv, Bild 146-1971-070-73 (crop)",
+          "license": "CC BY-SA 3.0 de",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Walther_von_Seydlitz-Kurzbach_(cropped).jpg"
+        },
+        "dated": "November 1942",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 0.937
+        },
+        "identification": "The file is a crop of Bundesarchiv Bild 146-1971-070-73, titled \"Paulus und v. Seydlitz-Kurzbach\"; its caption places Paulus on the right, so this is the other man, and Commons files the crop under Walter von Seydlitz-Kurzbach.",
+        "sourceIds": [
+          "commons_seydlitz_cropped"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Generalmajor",
+      "name": "Arthur Schmidt",
+      "post": "Chief of Staff, Sixth Army (the army's reports and estimates)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 46
+      },
+      "sourceIds": [
+        "lexikon_generalleutnant_arthur_schmidt"
+      ]
+    }
+  ],
+  "rootNodeId": "ops_attack",
+  "nodes": {
+    "ops_attack": {
+      "nodeId": "ops_attack",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "Fourteenth Panzer and the 305th are ready",
+      "summaryText": "Two divisions stand ready at Seydlitz's corps; the 79th is not yet in place. The plan of 8 October takes the factories one by one, north to south, with engineers in the lead.",
+      "transcript": "Herr General, the Fourteenth Panzer and the 305th Infantry Divisions are ready at my corps today. The Führer ordered General Hoth to give us the Fourteenth Panzer, his last full-fledged armoured division. General von Weichs and the Führer agreed to let you take the 305th off your flank on the Don, and the 79th with it. The 79th Infantry Division is coming east, but it is not yet in place. Your paper of the eighth takes what is left of the city in pieces, working from north to south. First the Fourteenth Panzer Corps pushes through Rynok and Spartakovka to the mouth of the Gorodishche River. My corps takes the Tractor Factory and the brickworks, and a hold on the Volga south of the Gorodishche. Then we turn south, to the Barrikady gun factory, the bread bakery, the Red October metallurgical works and the Lazur chemical plant. Engineers take the lead, levelling whole blocks with explosives; panzer grenadiers keep up the momentum; the infantry mops up behind them. Since the eighth, massed Russian heavy artillery has been firing into the city from east of the Volga.",
+      "mapState": {
+        "center": {
+          "lat": 48.785,
+          "lon": 44.615
+        },
+        "zoom": 4.5,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 48.802034,
+          "lon": 44.606518,
+          "label": "Tractor Factory"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_attack_0",
+          "triggerTerm": "your flank on the Don",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_flank"
+        },
+        {
+          "anchorId": "a_ops_attack_1",
+          "triggerTerm": "it is not yet in place",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_means"
+        },
+        {
+          "anchorId": "a_ops_attack_2",
+          "triggerTerm": "last full-fledged armoured division",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_armour"
+        },
+        {
+          "anchorId": "a_ops_attack_3",
+          "triggerTerm": "the Barrikady gun factory",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_city"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision_3",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_divisions",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_divisions",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_divisions",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_divisions",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "north to south",
+            "refs": [
+              {
+                "featureId": "zone_spartakovka"
+              },
+              {
+                "featureId": "site_tractor"
+              },
+              {
+                "featureId": "site_barrikady"
+              },
+              {
+                "featureId": "site_red_october"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 2.5,
+            "note": "XIV Panzer Corps first",
+            "refs": [
+              {
+                "featureId": "zone_spartakovka"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "site_tractor"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "LI Corps",
+            "refs": [
+              {
+                "featureId": "site_tractor"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "then south",
+            "refs": [
+              {
+                "featureId": "site_tractor"
+              },
+              {
+                "featureId": "site_barrikady"
+              },
+              {
+                "featureId": "site_red_october"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_artillery"
+          ],
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 6,
+            "note": "heavy artillery since 8 October",
+            "refs": [
+              {
+                "featureId": "zone_artillery"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_city": {
+      "nodeId": "ops_city",
+      "parentId": "ops_attack",
+      "advisorRole": "OPS",
+      "title": "Mamai Hill and the corps in September",
+      "summaryText": "Mamai Hill divides the city; the factories stand along the river to the north. In September Seydlitz's corps took Gumrak Station, proposed to drive into the city and was told to be kept loose; on the 9th it pushed north-east against a defence that held every bunker.",
+      "transcript": "Herr General, Mamai Hill, Height 102 on the maps, is an ancient burial mound some 300 feet high, and it divides Stalingrad in two. North of the hill along the river stand the Lazur chemical plant, the Red October metallurgical works, a bread bakery and the Barrikady gun factory. Beyond them come a brickworks, a large tractor plant, and the suburbs of Spartakovka and Rynok. My corps took Gumrak Station on the fourth of September, putting us in position to attack into the city between Mamai Hill and the Tsaritsa. On the eighth my chief of staff and I proposed to you driving into the city that day or the next. You told us that my corps had to be kept loose for a while yet. On the ninth we pushed north-east against an enemy who tenaciously defended every single bunker. Late that day I reported the Russian losses high, but our own not inconsequential. On the third you told General von Weichs that even single blocks of houses could be broken out only after lengthy regroupings, to gather the few combat-worthy assault elements still to be found.",
+      "mapState": {
+        "center": {
+          "lat": 48.775,
+          "lon": 44.56
+        },
+        "zoom": 4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.742416,
+          "lon": 44.536936,
+          "label": "Mamai Hill"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_city_0",
+          "triggerTerm": "the few combat-worthy assault elements",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_means"
+        },
+        {
+          "anchorId": "a_ops_city_1",
+          "triggerTerm": "Spartakovka and Rynok",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_armour"
+        },
+        {
+          "anchorId": "a_ops_city_2",
+          "triggerTerm": "kept loose for a while yet",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_attack"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "site_mamai"
+          ],
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 0.7,
+            "note": "Height 102",
+            "refs": [
+              {
+                "featureId": "site_mamai"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_air_aug1942"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "along the river",
+            "refs": [
+              {
+                "featureId": "site_red_october"
+              },
+              {
+                "featureId": "site_barrikady"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_tractor_1941"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "featureId": "site_tractor"
+              },
+              {
+                "featureId": "zone_spartakovka"
+              }
+            ]
+          },
+          "underlay": [
+            "map_stalingrad_m38_114"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              0
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 48.75,
+              "lon": 44.46
+            },
+            "zoom": 3
+          },
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "the fourth of September",
+            "refs": [
+              {
+                "lat": 48.779517,
+                "lon": 44.377752,
+                "label": "Gumrak Station"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "between Mamai Hill and the Tsaritsa",
+              "earlier": "the fourth of September",
+              "refs": [
+                {
+                  "featureId": "site_mamai"
+                },
+                {
+                  "lat": 48.708156,
+                  "lon": 44.489532,
+                  "label": "Tsaritsa"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_september",
+            "highlight": [
+              5
+            ]
+          }
+        }
+      ]
+    },
+    "intel_means": {
+      "nodeId": "intel_means",
+      "parentId": "ops_attack",
+      "advisorRole": "INTEL",
+      "title": "Sixty-two men to a battalion",
+      "summaryText": "The chief of staff's reports of 2 and 4 October, given to Schmidt: no taking of Stalingrad without reinforcements, and no reserves behind the front. The attack was suspended on 6 October. The ammunition trains are still awaited, and the weather is turning.",
+      "transcript": "Herr General, on the second I informed the army group that the low combat strength of the infantry will prolong the taking of Stalingrad indefinitely without reinforcements. On the fourth, after visiting the front, I reported that without reinforcements we will not take Stalingrad soon. There are no reserves behind the front, so against fairly strong counterattacks it might not hold. On the sixth the attack had to be temporarily suspended for the exceptionally low infantry combat strengths. That day the war diary put the average battalion at three officers, eleven non-commissioned officers and sixty-two men. The army group reported that day that continuing the attack was for the time being not possible, for a temporary shortage of forces and the exhaustion of the troops. And the Führer reaffirmed the total occupation of Stalingrad as the army group's most important mission. Today we are still awaiting several ammunition trains. Without them we may be pinched for ammunition in forty-eight hours. Delay has its danger too: the weather is becoming unsettled, and a spell of rain, though it might not touch the city fighting much, could paralyse the army's supplies.",
+      "mapState": {
+        "center": {
+          "lat": 48.76,
+          "lon": 44.45
+        },
+        "zoom": 2.4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.708191,
+          "lon": 44.515335,
+          "label": "Stalingrad"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_means_0",
+          "triggerTerm": "no reserves behind the front",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_armour"
+        },
+        {
+          "anchorId": "a_intel_means_1",
+          "triggerTerm": "the total occupation of Stalingrad",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_attack"
+        },
+        {
+          "anchorId": "a_intel_means_2",
+          "triggerTerm": "the exhaustion of the troops",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_city"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision_3",
+        "lexikon_generalleutnant_arthur_schmidt",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_reports",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_reports",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_reports",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_6oct",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_battalion",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_6oct",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_6oct",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_13oct",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_13oct",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_13oct",
+            "highlight": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "intel_flank": {
+      "nodeId": "intel_flank",
+      "parentId": "ops_attack",
+      "advisorRole": "INTEL",
+      "title": "The Don flank and the Romanians",
+      "summaryText": "The Romanian Third Army took over the Don front on 10 October. In September Paulus judged the Don sector in little danger, though the Russian bridgeheads stood. Foreign Armies East's late-August forecast judged an offensive against Army Group Centre the Russians' surest gain.",
+      "transcript": "Herr General, on the tenth the Romanian Third Army took over the Don east of the Khoper River. Its sector runs from Kletskaya to about the bend of the Don south-east of Kazanskaya. On the twentieth of September you saw the city's supplement coming from the seven divisions we still had standing inside the Don bend. The Russian bridgeheads at Kremenskaya and Sirotinskaya and at Serafimovich had not been eliminated, but you judged the sector in little danger. South of the city, Fourth Panzer Army relies on Romanians to man most of its front on the lakes south of Beketovka. On the twenty-eighth of September Romanian divisions there gave way before a half-hearted attack, and their panic and retreat took two days and a German panzer division to stop. Foreign Armies East's forecast of late August held the Russians not yet capable of sustaining offensives toward remote objectives such as Rostov. It judged their surest gain an offensive against Army Group Centre, aimed at Smolensk. By the record of the Führer's conference of the sixth, a Romanian army group takes command on the twentieth if Stalingrad has fallen.",
+      "mapState": {
+        "center": {
+          "lat": 49.1,
+          "lon": 43.45
+        },
+        "zoom": 0.6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 49.311558,
+          "lon": 43.059322,
+          "label": "Kletskaya"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_flank_0",
+          "triggerTerm": "the seven divisions we still had standing",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_attack"
+        },
+        {
+          "anchorId": "a_intel_flank_1",
+          "triggerTerm": "a German panzer division to stop",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_armour"
+        },
+        {
+          "anchorId": "a_intel_flank_2",
+          "triggerTerm": "if Stalingrad has fallen",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_city"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision_2",
+        "ibiblio_moscow_stalingrad_decision_3",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_don_flank",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_don_flank",
+            "highlight": [
+              0,
+              4,
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_20sept",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_20sept",
+            "highlight": [
+              1,
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 18,
+            "note": "not eliminated",
+            "refs": [
+              {
+                "featureId": "zone_bh_kremenskaya"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_don_flank",
+            "highlight": [
+              7
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 48.6,
+              "lon": 44.4
+            },
+            "zoom": 2
+          },
+          "focus": [
+            "zone_rom_lakes"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "Romanians",
+            "refs": [
+              {
+                "featureId": "zone_rom_lakes"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_don_flank",
+            "highlight": [
+              7
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 48.6,
+              "lon": 44.4
+            },
+            "zoom": 2
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 15,
+            "note": "gave way; two days to stop",
+            "earlier": "the twenty-eighth of September",
+            "refs": [
+              {
+                "featureId": "zone_rom_lakes"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fho",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_fho",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_6oct",
+            "highlight": [
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "intel_armour": {
+      "nodeId": "intel_armour",
+      "parentId": "ops_attack",
+      "advisorRole": "INTEL",
+      "title": "Wietersheim's case for the defensive",
+      "summaryText": "In August and September General von Wietersheim warned that the Fourteenth Panzer Corps could not hold on the Volga and proposed going over to the defensive. Paulus rejected it, Hube took the corps, and the north front is now to dig in for the winter.",
+      "transcript": "Herr General, Wietersheim put the other course to you. On the twenty-sixth of August he radioed that the Fourteenth Panzer Corps could not hold the Volga with present forces and keep communications to the rear open, and asked for a decision. You replied: do not retreat. On the sixth of September, the second day of the counterattack on the north front, he told you his front was strained to the limit and asked for more infantry and air support, even if it meant putting off the attack into Stalingrad indefinitely. You answered that Stalingrad must fall, to free strength for the north front. He proposed, too, that the army go over to the defensive in Stalingrad, and you rejected it. In mid-September he was called away to another assignment, and General Hube took over the corps. On the twentieth you rejected it again: world-wide interest in the wall of Stalingrad makes it essential that the army's main effort now be at Stalingrad. Our plans to advance the north front have now been dropped, and General von Weichs has instructed that the troops there dig in for the winter where they stand.",
+      "mapState": {
+        "center": {
+          "lat": 48.9,
+          "lon": 44.25
+        },
+        "zoom": 1.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.834536,
+          "lon": 44.636933,
+          "label": "Spartakovka and Rynok"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_armour_0",
+          "triggerTerm": "putting off the attack into Stalingrad indefinitely",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_means"
+        },
+        {
+          "anchorId": "a_intel_armour_1",
+          "triggerTerm": "the wall of Stalingrad",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_attack"
+        },
+        {
+          "anchorId": "a_intel_armour_2",
+          "triggerTerm": "dig in for the winter where they stand",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_flank"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision",
+        "lexikon_hube_hans_valentin"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_wietersheim",
+            "highlight": [
+              7
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_tractor",
+      "kind": "SITE",
+      "label": "Tractor Factory",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.802034,
+        "lon": 44.606518
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "site_barrikady",
+      "kind": "SITE",
+      "label": "Barrikady gun factory",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.776872,
+        "lon": 44.575399
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "site_red_october",
+      "kind": "SITE",
+      "label": "Red October works",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.763022,
+        "lon": 44.56007
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "site_mamai",
+      "kind": "SITE",
+      "label": "Mamai Hill (Height 102)",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.742416,
+        "lon": 44.536936
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "zone_spartakovka",
+      "kind": "ZONE",
+      "label": "Spartakovka and Rynok",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.834536,
+        "lon": 44.636933
+      },
+      "radiusKm": 3.5,
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "zone_artillery",
+      "kind": "ZONE",
+      "label": "Russian heavy artillery",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.77,
+        "lon": 44.68
+      },
+      "radiusKm": 6,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "zone_bh_kremenskaya",
+      "kind": "ZONE",
+      "label": "Bridgehead: Kremenskaya-Sirotinskaya (20 September)",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 49.37,
+        "lon": 43.56
+      },
+      "radiusKm": 18,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "zone_bh_serafimovich",
+      "kind": "ZONE",
+      "label": "Bridgehead: Serafimovich (20 September)",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 49.58353,
+        "lon": 42.732782
+      },
+      "radiusKm": 12,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "featureId": "front_rom3",
+      "kind": "FRONT",
+      "label": "Romanian Third Army",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 49.311558,
+          "lon": 43.059322
+        },
+        {
+          "lat": 49.58353,
+          "lon": 42.732782
+        },
+        {
+          "lat": 49.793972,
+          "lon": 41.13895
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "featureId": "zone_rom_lakes",
+      "kind": "ZONE",
+      "label": "Romanians on the lakes",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 48.47,
+        "lon": 44.36
+      },
+      "radiusKm": 15,
+      "overlays": [],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_air_aug1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Luftbild Stalingrad, 13 August 1942",
+      "caption": "Air photograph of Stalingrad from the VIII Fliegerkorps photo section, dated 13 August 1942; the record does not say which part of the city it shows.",
+      "dated": "13 August 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/luftbild-stalingrad-1942-08-13.jpg",
+        "width": 500,
+        "height": 441,
+        "credit": "Bundesarchiv, Bild 146-1987-103-28A / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-103-28A,_Luftbild_Stalingrad.jpg"
+      },
+      "sourceIds": [
+        "commons_bundesarchiv_bild_146_1987_103_28a_luftb"
+      ]
+    },
+    {
+      "exhibitId": "photo_tractor_1941",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Air photograph of Stalingrad, dated 1941",
+      "caption": "Air photograph. The Bundesarchiv headline is 'Sowjetunion, Luftaufnahme Stalingrad' and it dates the photograph 1941; the record does not say which part of the city it shows.",
+      "dated": "1941",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/luftaufnahme-traktorenwerk-1941.jpg",
+        "width": 500,
+        "height": 352,
+        "credit": "Bundesarchiv, Bild 183-B22437 / CC-BY-SA 3.0",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B22437,_Sowjetunion,_Luftaufnahme_Stalingrad.jpg"
+      },
+      "sourceIds": [
+        "commons_bundesarchiv_bild_183_b22437_sowjetunion"
+      ]
+    },
+    {
+      "exhibitId": "map_stalingrad_m38_114",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Stalingrad, sheet M-38-114, Rußland 1:100,000 (1942)",
+      "caption": "Sheet M-38-114 \"Stalingrad\" of the Rußland 1:100,000 series, published by the Oberkommando des Heeres / Generalstab in 1942: troop edition 1 of August 1942, prepared and printed by A.K.St. (mot) 560.",
+      "dated": "VIII.1942 (Truppenausgabe 1, August 1942)",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/karte-stalingrad-m-38-114-1942-08.jpg",
+        "width": 3355,
+        "height": 3800,
+        "credit": "Oberkommando des Heeres / Generalstab; A.K.St. (mot) 560. Scan: Mapster (igrek.amzp.pl), from the collection of the Składnica Map, Biblioteka Wydziału Nauk o Ziemi, Uniwersytet Śląski",
+        "license": "Scan shared by Mapster (igrek.amzp.pl) for non-commercial use",
+        "pageUrl": "http://igrek.amzp.pl/details.php?id=11780055"
+      },
+      "georeference": {
+        "lon": [
+          0.0001649770972,
+          -0.000001579447213,
+          44.47847855
+        ],
+        "lat": [
+          -0.000001294784648,
+          -0.0001083291414,
+          49.03895937
+        ],
+        "controlPoints": 10,
+        "rmsMetres": 83
+      },
+      "sourceIds": [
+        "mapster_m38_114_stalingrad_1942"
+      ]
+    },
+    {
+      "exhibitId": "doc_divisions",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The reinforcements, 13 October",
+      "caption": "Set out for this briefing from Ziemke and Bauer's account, drawn from Sixth Army's war diary of 13 October.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Division",
+          "Released by",
+          "13 October"
+        ],
+        "rows": [
+          [
+            "14th Panzer",
+            "Hitler, from Hoth's Fourth Panzer Army",
+            "Ready at LI Corps"
+          ],
+          [
+            "305th Infantry",
+            "Weichs and Hitler, off the Don flank",
+            "Ready at LI Corps"
+          ],
+          [
+            "79th Infantry",
+            "Weichs and Hitler, off the Don flank",
+            "Coming east, not yet in place"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "ibiblio_moscow_stalingrad_decision_3"
+      ]
+    },
+    {
+      "exhibitId": "doc_plan",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The plan of 8 October",
+      "caption": "Drawn from Ziemke and Bauer's summary of the Sixth Army paper of 8 October (AOK 6, Ia Nr. 3843/42), which was not found online. The last two lines are their account of the method.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Sixth Army, 8 October",
+        "lines": [
+          "Take what is left of the city by pieces, working from north to south",
+          "First: XIV Panzer Corps through Rynok and Spartakovka to the mouth of the Gorodishche River",
+          "LI Corps: the tractor factory and the brickworks, and a hold on the Volga south of the Gorodishche",
+          "Then LI Corps turns south: the gun factory, the bread bakery, the metallurgical works, the chemical plant",
+          "Engineers lead, levelling entire blocks of buildings with explosives",
+          "Panzer grenadiers keep up the momentum; infantry clears and mops up"
+        ]
+      },
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "ibiblio_moscow_stalingrad_decision_3"
+      ]
+    },
+    {
+      "exhibitId": "doc_september",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "LI Corps, September and early October",
+      "caption": "Drawn from Ziemke and Bauer, who quote Sixth Army's war diary; quoted words are theirs.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "LI Corps, September",
+        "lines": [
+          "4 Sept: Gumrak Station taken; in position to attack between Mamai Hill and the Tsaritsa",
+          "8 Sept: Seydlitz and his chief of staff propose driving into the city that day or the next",
+          "Paulus: LI Corps to be kept loose for a while yet",
+          "9 Sept: pushing north-east against an enemy who 'tenaciously defended every single bunker'",
+          "Seydlitz, late that day: Soviet losses high, 'our own were not inconsequential'",
+          "3 Oct, Paulus to Weichs: lengthy regrouping to gather 'the few combat-worthy assault elements that can still be found'"
+        ]
+      },
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_reports",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The chief of staff's reports, 2 and 4 October",
+      "caption": "Quoted from Sixth Army's war diary as Ziemke and Bauer give it. The history says only \"the chief of staff\"; the briefing gives the reports to Schmidt.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The chief of staff, Sixth Army",
+        "lines": [
+          "2 Oct, to Army Group B: 'the low combat strengths of the infantry will prolong the taking of Stalingrad indefinitely if reinforcements cannot be supplied'",
+          "4 Oct, after a visit to the front: 'without reinforcements, the army is not going to take Stalingrad very soon'",
+          "'were the Russians to make fairly strong counterattacks our front might not hold, because there are no reserves behind it'"
+        ]
+      },
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_battalion",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Average infantry battalion, 6 October",
+      "caption": "Sixth Army's war diary for 6 October, as Ziemke and Bauer give it.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Average battalion, 6 October",
+          "Strength"
+        ],
+        "rows": [
+          [
+            "Officers",
+            "3"
+          ],
+          [
+            "Non-commissioned officers",
+            "11"
+          ],
+          [
+            "Men",
+            "62"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_6oct",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "6 October",
+      "caption": "Sixth Army's war diary as Ziemke and Bauer quote it, and Greiner's notes of Hitler's conference in the OKW war diary (translated from the German).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "6 October",
+        "lines": [
+          "Sixth Army: the attack into Stalingrad 'temporarily suspended' for 'exceptionally low infantry combat strengths'",
+          "Army Group B: continuing the attack for the time being not possible, for a temporary shortage of forces and exhaustion of the troops",
+          "Hitler 'reaffirmed the total occupation of Stalingrad as Army Group B's most important mission'",
+          "Conference: Romanian Third Army to go in on the Don between Sixth and Italian Eighth Army on 10 October",
+          "Romanian Army Group Don to take command on 20 October, if Stalingrad has fallen by then"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_13oct",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "13 October",
+      "caption": "From Ziemke and Bauer's account of the day. The first two lines rest on Sixth Army's war diary of 13 October; the third is the historians' own remark.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "13 October",
+        "lines": [
+          "Several ammunition trains still awaited",
+          "Without them the army may be pinched for ammunition in forty-eight hours",
+          "The weather becoming unsettled: a spell of rain could paralyze the army's supplies"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision_3",
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "exhibitId": "doc_don_flank",
+      "kind": "SKETCH",
+      "provenance": "RECONSTRUCTION",
+      "title": "The Don flank and the lakes",
+      "caption": "Sketched from Ziemke and Bauer and the OKW war diary. Places are the modern villages of those names; the Romanian line is drawn between towns, not as it ran.",
+      "sketch": {
+        "form": "DIAGRAM",
+        "marks": [
+          {
+            "shape": "LINE",
+            "points": [
+              {
+                "lat": 49.311558,
+                "lon": 43.059322
+              },
+              {
+                "lat": 49.58353,
+                "lon": 42.732782
+              },
+              {
+                "lat": 49.793972,
+                "lon": 41.13895
+              }
+            ],
+            "label": "Romanian Third Army, from 10 October",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 49.479004,
+                "lon": 43.455254
+              }
+            ],
+            "label": "Bridgehead: Kremenskaya (20 September)",
+            "allegiance": "ENEMY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 49.258232,
+                "lon": 43.672031
+              }
+            ],
+            "label": "Sirotinskaya (bridgehead, 20 September)",
+            "allegiance": "ENEMY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 49.58353,
+                "lon": 42.732782
+              }
+            ],
+            "label": "Bridgehead: Serafimovich (20 September)",
+            "allegiance": "ENEMY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 49.311558,
+                "lon": 43.059322
+              }
+            ],
+            "label": "Kletskaya",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 49.793972,
+                "lon": 41.13895
+              }
+            ],
+            "label": "Kazanskaya (sector ends at a Don bend south-east of it)",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.708191,
+                "lon": 44.515335
+              }
+            ],
+            "label": "Stalingrad",
+            "allegiance": "NEUTRAL"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.580824,
+                "lon": 44.440871
+              }
+            ],
+            "label": "Beketovka: Romanians on the lakes south of it",
+            "allegiance": "FRIENDLY"
+          }
+        ]
+      },
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos"
+      ]
+    },
+    {
+      "exhibitId": "doc_20sept",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Paulus on the Don flank, 20 September",
+      "caption": "From Ziemke and Bauer, quoting Sixth Army's war diary.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "20 September",
+        "lines": [
+          "The 'supplement' for the city: seven divisions still standing inside the Don bend, upstream to the mouth of the Khoper",
+          "The bridgeheads at Kremenskaya-Sirotinskaya and Serafimovich still in Russian hands",
+          "The Don sector 'in little danger'; divisions to substitute for those taken away"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "archive_moscow_stalingrad_decision"
+      ]
+    },
+    {
+      "exhibitId": "doc_fho",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Foreign Armies East's forecast, late August",
+      "caption": "Quoted from Ziemke and Bauer, who date it 28 August and cite FHO (I) Nr. 2492/42 of 29 August.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Foreign Armies East",
+        "lines": [
+          "The Russians not yet capable of directing or sustaining offensives toward remote objectives",
+          "For instance Rostov or the Baltic coast",
+          "They would profit most reliably from an offensive against Army Group Center aimed at Smolensk"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision_2"
+      ]
+    },
+    {
+      "exhibitId": "doc_wietersheim",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Wietersheim and Paulus, August to October",
+      "caption": "Their words as Ziemke and Bauer quote them from Sixth Army's records.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "XIV Panzer Corps and the army",
+        "lines": [
+          "26 Aug, Wietersheim by radio: 'not possible with present forces to stay on the Volga and hold open communications to the rear ... Request decision.'",
+          "Paulus: 'Do not retreat.'",
+          "6 Sept, Wietersheim calls Paulus: his front 'strained to the limit'; more infantry and air support, even if the attack into Stalingrad is put off",
+          "Paulus: 'Stalingrad must fall, to free strength for the north front'",
+          "Date not given: Wietersheim proposes going over to the defensive in Stalingrad; Paulus rejects it",
+          "Mid-September (the 16th in Ziemke and Bauer; the Lexikon der Wehrmacht dates Hube's appointment the 15th): Wietersheim 'called away to another assignment'; Hube takes the corps",
+          "20 Sept, Paulus: 'world-wide interest in the \"wall\" of Stalingrad makes it essential that the army's main effort now be at Stalingrad'",
+          "October: plans to advance the north front dropped; Weichs: dig in for the winter where they stand"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_moscow_stalingrad_decision",
+        "lexikon_hube_hans_valentin",
+        "archive_moscow_stalingrad_decision"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The Fourteenth Panzer and the 305th are ready at Seydlitz's corps; the 79th and the ammunition trains are not. Herr General, does the attack on the Tractor Factory go in tomorrow?",
+    "choices": [
+      {
+        "choiceId": "attack",
+        "label": "Attack tomorrow, 14 October, with what has arrived",
+        "rationale": "Two divisions stand ready and the plan is drawn. The Führer has named the total occupation of Stalingrad the army group's most important mission. Ziemke and Bauer add that delay had its danger as well: the weather was becoming unsettled, and a spell of rain could paralyse the army's supplies.",
+        "isHistorical": true,
+        "outcome": "This is what Paulus decided on 13 October. The Army High Command reported that LI Corps attacked at 07:30 on 14 October. The 14th Panzer Division was into the Tractor Factory by 10:00, and by 07:00 next morning one of its panzer grenadier regiments was through to the Volga east of the factory. Half the gun factory was taken by noon on the 16th, and the rest, with the houses west of it, on the 17th. At the end of October the Soviet 62nd Army still held two small bridgeheads about half a mile deep on the west bank.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "choiceId": "wait",
+        "label": "Wait for the ammunition trains and the 79th Division",
+        "rationale": "Several ammunition trains are still awaited, and without them the army may be short in forty-eight hours. The 79th is not yet in place. On 6 October the army group itself reported that continuing the attack in Stalingrad was for the time being not possible, for a temporary shortage of forces and the exhaustion of the troops.",
+        "isHistorical": false,
+        "outcome": "Ziemke and Bauer write that delay had its danger as well. Heavy rain set in during the night before 18 October, and by midday the approaches to the Don bridges, over which all the army's supplies had to come, were passable only with difficulty. Across the Volga the Soviet 138th Rifle Division was still in reserve on 14 October, its commander Lyudnikov recalls, and Samsonov writes that a regiment of it crossed into the city in the night of 15 to 16 October. When a halt of eight days to rest the troops was proposed at Hitler's conference of 2 November, it was rejected. No source consulted assesses what a pause on 13 October would have brought; it is unknowable.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "militera_chuikov_v_i",
+          "militera_lyudnikov_i_i",
+          "militera_samsonov_m_stalingradskaya",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "choiceId": "defend",
+        "label": "Stop the assault and pull the armour out as a reserve behind the Don",
+        "rationale": "There are no reserves behind the front, and your chief of staff has reported that it might not hold against fairly strong counterattacks. The Romanians have just taken over the Don flank, where on 20 September the Russian bridgeheads had not been eliminated. General von Wietersheim urged the defensive in September.",
+        "isHistorical": false,
+        "outcome": "Paulus had rejected this course when Wietersheim proposed it and again on 20 September; no source consulted records him weighing it in October. Hitler's Operations Order No. 1 of 14 October laid down that the winter position was to be held in every case, but excepted the offensive in progress at Stalingrad. Three panzer divisions and an infantry division were ordered out of the city only on the night of 19 November; short of gasoline, those sent across the Don could not operate against the outer arm of the encirclement. Ziemke writes that by the end of September prudence would have recommended that the army stop, consolidate its front and wear the Russians down. Ziemke and Bauer, describing the Soviet planning, write that if the Germans took Stalingrad they could withdraw enough troops from the city to form a strong reserve. Whether a reserve formed in October would have held the Don flank, no source consulted says; it is unknowable.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "archive_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision",
+          "lexikon_generalleutnant_arthur_schmidt",
+          "lexikon_hube_hans_valentin",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      }
+    ],
+    "historicalOutcome": "Paulus attacked on 14 October without waiting. The Tractor Factory was entered on the first day and the gun factory taken by the 17th, but by then the army had lost 343 officers and nearly 13,000 men since 13 September, and numbers of fresh Soviet battalions were being identified in the city. Rain from the 18th made the approaches to the Don bridges passable only with difficulty. LI Corps went back into motion on 23 October with the 79th Infantry Division in the lead, yet at the end of the month the 62nd Army still held two bridgeheads on the west bank. On 2 November Hitler approved Zeitzler's proposal to pull pioneer battalions out of divisions for Stalingrad, and on the 3rd Army Group B told Sixth Army that OKH had instructed it to let Paulus have five pioneer battalions from divisions in the line on the Don. On 19 November Fifth Tank Army's artillery in the Serafimovich bridgehead and Twenty-first Army's west of Kletskaya opened on the Romanian Third Army with 3,500 guns and mortars. Ziemke and Bauer write that late on 23 November, after an exchange of recognition flares, the Soviet IV Tanks Corps, which had crossed the Don, met IV Mechanized Corps at Sovetskiy and closed the ring.",
+    "sourceIds": [
+      "archive_moscow_stalingrad_decision",
+      "archive_stalingrad_berlin_german",
+      "ibiblio_moscow_stalingrad_decision_3",
+      "lexikon_generaloberst_kurt_zeitzler",
+      "znaci_kriegstagebuch_des_oberkommandos"
+    ],
+    "groundTruth": [
+      {
+        "believed": "On 20 September Paulus judged the Don sector in little danger, though the Russian bridgeheads at Kremenskaya and Sirotinskaya and at Serafimovich had not been eliminated; Foreign Armies East's late-August forecast judged an offensive against Army Group Centre the Russians' surest gain.",
+        "actual": "On 31 October Foreign Armies East still judged the activity in the Serafimovich bridgehead a local effort, and as late as 6 November it was certain the main offensive would fall on Army Group Center. On 19 November Fifth Tank Army's artillery in the Serafimovich bridgehead and Twenty-first Army's west of Kletskaya opened on the Romanian Third Army with 3,500 guns and mortars.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_2"
+        ]
+      },
+      {
+        "believed": "The Romanian Third Army had taken over the Don front from Kletskaya, and Romanian divisions south of Beketovka had already given way once, on 28 September.",
+        "actual": "The Romanian Third Army practically collapsed under the first assault on 19 November; it had no anti-tank weapon heavier than 47 mm. Of the troops of the three armies in the Uranus area, close to half, 245,000, were Romanian.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "archive_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "The chief of staff reported on 4 October that there were no reserves behind the front.",
+        "actual": "On 10 November Army Group B moved the headquarters of XXXXVIII Panzer Corps into the Romanian Third Army area. After the Soviet offensive opened, the corps could not establish contact between its two divisions and in the end barely managed to escape to the west bank of the Chir.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "lexikon_generalleutnant_arthur_schmidt"
+        ]
+      },
+      {
+        "believed": "The plan of 8 October: the Tractor Factory first, then the gun factory, the bread bakery, the metallurgical works and the chemical plant.",
+        "actual": "The 14th Panzer Division was into the Tractor Factory by 10:00 on 14 October and the gun factory fell on the 17th. But at the end of October the 62nd Army still held two bridgeheads about half a mile deep, and Ziemke and Bauer write that its replacements kept coming across in as large numbers as the area could accommodate.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "Massed Russian heavy artillery had been firing into the city from east of the Volga since 8 October.",
+        "actual": "By 1 November Sixth Army attributed the rapid decline of the 79th Infantry Division, which had led the attack of 23 October, primarily to 'the effect of the enemy's massed artillery', and Ziemke and Bauer write that the artillery on the east bank had come prominently, perhaps decisively, into play.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision"
+        ]
+      },
+      {
+        "believed": "Ziemke and Bauer write that on 13 October, with the weather becoming unsettled, a spell of rain might not affect the fighting in the city too much but could paralyse the army's supplies.",
+        "actual": "Heavy rain set in during the night before 18 October, and by midday the approaches to the Don bridges, over which all the army's supplies had to come, were 'passable only with difficulty'.",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 49.1,
+          "lon": 43.65
+        },
+        "zoom": 0.6,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 48.681876,
+          "lon": 43.538,
+          "label": "Kalach"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "site_tractor",
+          "verdict": "AS_PLOTTED",
+          "note": "The 14th Panzer Division was into the Tractor Factory by 10:00 on 14 October; the Army High Command reported the works and the brickworks wholly taken on the 15th.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision",
+            "znaci_kriegstagebuch_des_oberkommandos"
+          ]
+        },
+        {
+          "featureId": "site_barrikady",
+          "verdict": "AS_PLOTTED",
+          "note": "The gun factory and the houses west of it were taken on 17 October. Samsonov writes that Lyudnikov's 138th Rifle Division, cut off from the rest of the 62nd Army once the Germans reached the Volga south of the plant, still held a pocket about 700 metres along the front and 400 deep.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision",
+            "militera_chuikov_v_i_2",
+            "militera_samsonov_m_stalingradskaya"
+          ]
+        },
+        {
+          "featureId": "zone_spartakovka",
+          "verdict": "AS_PLOTTED",
+          "note": "At the end of October one of the 62nd Army's two remaining bridgeheads took in parts of Rynok and Spartakovka.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision"
+          ]
+        },
+        {
+          "featureId": "zone_artillery",
+          "verdict": "AS_PLOTTED",
+          "note": "By 1 November Sixth Army blamed the rapid decline of the 79th Division, in the line since late October, primarily on 'the effect of the enemy's massed artillery'.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision"
+          ]
+        },
+        {
+          "featureId": "zone_bh_serafimovich",
+          "verdict": "AS_PLOTTED",
+          "note": "Fifth Tank Army's artillery opened on the Romanian Third Army from the Serafimovich bridgehead on 19 November.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision"
+          ]
+        },
+        {
+          "featureId": "front_rom3",
+          "verdict": "AS_PLOTTED",
+          "note": "The Romanian Third Army practically collapsed under the first assault on 19 November.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision",
+            "archive_stalingrad_berlin_german"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_kletskaya",
+          "kind": "SITE",
+          "label": "Twenty-first Army, west of Kletskaya",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 49.311558,
+            "lon": 43.059322
+          },
+          "overlays": [],
+          "note": "Twenty-first Army's artillery on the Don west of Kletskaya opened on the Romanian Third Army on 19 November.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision"
+          ]
+        },
+        {
+          "featureId": "gt_kalach",
+          "kind": "SITE",
+          "label": "Kalach bridge, taken 22 November",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 48.681876,
+            "lon": 43.538
+          },
+          "overlays": [],
+          "note": "Before dawn on 22 November a battalion of XXVI Tank Corps captured the Don bridge at Kalach.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision",
+            "archive_stalingrad_berlin_german"
+          ]
+        },
+        {
+          "featureId": "gt_golubinsky",
+          "kind": "SITE",
+          "label": "Golubinskiy: Paulus's forward post",
+          "allegiance": "FRIENDLY",
+          "confidence": "PROBABLE",
+          "position": {
+            "lat": 48.847557,
+            "lon": 43.564846
+          },
+          "overlays": [],
+          "note": "Paulus stayed in his forward command post at Golubinskiy, on the Don ten miles north of Kalach, until nearly 12:00 on 21 November, when Soviet tanks came into sight.",
+          "sourceIds": [
+            "archive_moscow_stalingrad_decision"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The factories on the Volga",
+    "otherwise": {
+      "text": "History records a different order. On the thirteenth of October 1942 Paulus decided to attack the next day with the two divisions that had arrived, without waiting for the Seventy-Ninth Division or the ammunition trains. Hitler had named the total occupation of Stalingrad the army group's most important mission, and delay had its danger too, for a spell of rain could paralyse the army's supplies.",
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "ibiblio_moscow_stalingrad_decision_3"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "pz14",
+        "label": "14th Panzer Division",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 48.803,
+          "lon": 44.576
+        },
+        "front": [
+          {
+            "lat": 48.8085,
+            "lon": 44.577
+          },
+          {
+            "lat": 48.798,
+            "lon": 44.575
+          }
+        ],
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "d305",
+        "label": "305th Infantry Division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.813,
+          "lon": 44.579
+        },
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      },
+      {
+        "forceId": "xiv",
+        "label": "XIV Panzer Corps",
+        "allegiance": "FRIENDLY",
+        "kind": "ARMOUR",
+        "position": {
+          "lat": 48.837,
+          "lon": 44.595
+        },
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      },
+      {
+        "forceId": "li",
+        "label": "LI Corps, factory front",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.77,
+          "lon": 44.548
+        },
+        "front": [
+          {
+            "lat": 48.784,
+            "lon": 44.559
+          },
+          {
+            "lat": 48.756,
+            "lon": 44.539
+          }
+        ],
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "d79",
+        "label": "79th Infantry Division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3"
+        ]
+      },
+      {
+        "forceId": "pio",
+        "label": "Pioneer battalions",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 5,
+        "counted": "battalions",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "archive_stalingrad_berlin_german",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "s_tr",
+        "label": "62nd Army, Tractor Factory sector",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.802,
+          "lon": 44.61
+        },
+        "front": [
+          {
+            "lat": 48.8075,
+            "lon": 44.609
+          },
+          {
+            "lat": 48.7965,
+            "lon": 44.604
+          }
+        ],
+        "featureId": "site_tractor",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "s_ba",
+        "label": "62nd Army, Barrikady",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.7772,
+          "lon": 44.579
+        },
+        "front": [
+          {
+            "lat": 48.783,
+            "lon": 44.585
+          },
+          {
+            "lat": 48.7715,
+            "lon": 44.573
+          }
+        ],
+        "featureId": "site_barrikady",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision"
+        ]
+      },
+      {
+        "forceId": "s_ro",
+        "label": "62nd Army, Red October",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.761,
+          "lon": 44.565
+        },
+        "front": [
+          {
+            "lat": 48.769,
+            "lon": 44.572
+          },
+          {
+            "lat": 48.75,
+            "lon": 44.554
+          }
+        ],
+        "featureId": "site_red_october",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision"
+        ]
+      },
+      {
+        "forceId": "s_no",
+        "label": "62nd Army, Rynok and Spartakovka",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.828,
+          "lon": 44.638
+        },
+        "featureId": "zone_spartakovka",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "s138",
+        "label": "138th Rifle Division",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "militera_lyudnikov_i_i",
+          "militera_samsonov_m_stalingradskaya",
+          "militera_chuikov_v_i",
+          "militera_chuikov_v_i_2"
+        ]
+      },
+      {
+        "forceId": "ferry",
+        "label": "Volga ferries",
+        "allegiance": "ENEMY",
+        "kind": "TRANSPORT",
+        "sourceIds": [
+          "militera_samsonov_m_stalingradskaya",
+          "militera_chuikov_v_i",
+          "archive_moscow_stalingrad_decision",
+          "ibiblio_moscow_stalingrad_decision_3",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "forceId": "sguns",
+        "label": "Soviet heavy artillery",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": 48.77,
+          "lon": 44.68
+        },
+        "featureId": "zone_artillery",
+        "sourceIds": [
+          "archive_moscow_stalingrad_decision"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "The works stand at their gazetteer points (OpenStreetMap), in the order Ziemke and Bauer give them along the river. The brickworks, the Lazur plant and Chuikov's command post are placed only by that order and by their words, and are approximate. The bank is the west bank of the near channel, drawn through three charted points; the chart's own line for the Volga is the main channel beyond the islands. A reconstruction.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": 48.731,
+              "lon": 44.551
+            },
+            {
+              "lat": 48.7404,
+              "lon": 44.568
+            },
+            {
+              "lat": 48.7625,
+              "lon": 44.58
+            },
+            {
+              "lat": 48.774,
+              "lon": 44.5895
+            },
+            {
+              "lat": 48.79,
+              "lon": 44.613
+            },
+            {
+              "lat": 48.8025,
+              "lon": 44.631
+            },
+            {
+              "lat": 48.812,
+              "lon": 44.645
+            }
+          ],
+          "label": "West bank of the Volga (approximate)"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.802034,
+              "lon": 44.606518
+            }
+          ],
+          "label": "Tractor Factory"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.7895,
+              "lon": 44.602
+            }
+          ],
+          "label": "Brickworks (approximate)"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.776872,
+              "lon": 44.575399
+            }
+          ],
+          "label": "Barrikady gun factory"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.763022,
+              "lon": 44.56007
+            }
+          ],
+          "label": "Red October works"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.752,
+              "lon": 44.554
+            }
+          ],
+          "label": "Lazur chemical plant (approximate)"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.742416,
+              "lon": 44.536936
+            }
+          ],
+          "label": "Mamai Hill"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 48.7778,
+              "lon": 44.5915
+            }
+          ],
+          "label": "Chuikov's command post, 15 October (approximate)",
+          "allegiance": "ENEMY"
+        }
+      ],
+      "sourceIds": [
+        "archive_moscow_stalingrad_decision",
+        "ibiblio_moscow_stalingrad_decision_3",
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "militera_samsonov_m_stalingradskaya",
+        "militera_chuikov_v_i_2"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The Tractor Factory",
+        "when": "14 October 1942, from 07:30",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.806,
+            "lon": 44.605
+          },
+          "spanKm": 5
+        },
+        "shots": [
+          {
+            "text": "Paulus did not wait for the Seventy-Ninth Division or the ammunition trains. At 07:30 on the fourteenth of October his Fifty-First Corps attacked the Tractor Factory, in light rain.",
+            "caveat": "The hour is the Army High Command's report; the light rain is Ziemke and Bauer's, from Sixth Army's records.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.8025,
+                  "lon": 44.5995
+                },
+                "front": [
+                  {
+                    "lat": 48.807,
+                    "lon": 44.599
+                  },
+                  {
+                    "lat": 48.798,
+                    "lon": 44.598
+                  }
+                ],
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "MOVE",
+                "force": "d305",
+                "to": {
+                  "lat": 48.8105,
+                  "lon": 44.599
+                },
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_tr"
+              },
+              {
+                "kind": "HOLD",
+                "force": "xiv"
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "ibiblio_moscow_stalingrad_decision_3"
+            ]
+          },
+          {
+            "text": "By 10:00 the tanks and panzer grenadiers of the Fourteenth Panzer Division were inside the works. On their left the 305th pushed through the workers' settlement toward the river beyond, and by afternoon the panzers' right had reached the brickworks.",
+            "caveat": "Ziemke and Bauer. Their 'Gorodishche River' is the Mokraya Mechetka of the chart.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.802,
+                  "lon": 44.605
+                },
+                "front": [
+                  {
+                    "lat": 48.806,
+                    "lon": 44.6055
+                  },
+                  {
+                    "lat": 48.798,
+                    "lon": 44.6045
+                  }
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "pz14",
+                  "s_tr"
+                ],
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "s_tr",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "MOVE",
+                "force": "d305",
+                "to": {
+                  "lat": 48.81,
+                  "lon": 44.62
+                },
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.802034,
+                  "lon": 44.606518
+                },
+                "text": "Entered by 10:00",
+                "start": 0.3
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "ibiblio_moscow_stalingrad_decision_3"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cut in two",
+        "when": "15 October 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.806,
+            "lon": 44.605
+          },
+          "spanKm": 6
+        },
+        "shots": [
+          {
+            "text": "The division fought on through the night. By 07:00 a panzer grenadier regiment stood on the Volga east of the factory, and the Sixty-second Army's bridgehead was cut in two.",
+            "caveat": "Ziemke and Bauer. Where the defenders of the works went is drawn: Soviet troops were later dug in along the bank as far north as the brickworks.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.8015,
+                  "lon": 44.627
+                },
+                "front": [
+                  {
+                    "lat": 48.8005,
+                    "lon": 44.612
+                  },
+                  {
+                    "lat": 48.8015,
+                    "lon": 44.627
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "s_tr",
+                "to": {
+                  "lat": 48.79,
+                  "lon": 44.609
+                },
+                "front": [
+                  {
+                    "lat": 48.7915,
+                    "lon": 44.612
+                  },
+                  {
+                    "lat": 48.788,
+                    "lon": 44.605
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.2,
+                "end": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.8025,
+                  "lon": 44.631
+                },
+                "text": "The Volga, 07:00",
+                "start": 0.6
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_no"
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision",
+              "znaci_kriegstagebuch_des_oberkommandos"
+            ]
+          },
+          {
+            "text": "By dark the Tractor Factory and the brickworks were German, and the line stood three hundred yards from Chuikov's command post in the cliff above the Volga. Sixth Army would remember it as \"the one really complete success in the battle for the northern part of Stalingrad.\"",
+            "caveat": "The Army High Command's report for the 15th; the three hundred yards and Sixth Army's later verdict are Ziemke and Bauer's. Schmidt said on 3 November that the attack had succeeded because the army then had infantry to mop up behind the engineers and the panzer grenadiers.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.7935,
+                  "lon": 44.598
+                },
+                "front": [
+                  {
+                    "lat": 48.7935,
+                    "lon": 44.592
+                  },
+                  {
+                    "lat": 48.7935,
+                    "lon": 44.604
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "d305",
+                "to": {
+                  "lat": 48.8105,
+                  "lon": 44.632
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "xiv",
+                "to": {
+                  "lat": 48.822,
+                  "lon": 44.599
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.802034,
+                  "lon": 44.606518
+                },
+                "text": "Taken, 15 October"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.7778,
+                  "lon": 44.5915
+                },
+                "text": "Chuikov, 300 yards off",
+                "start": 0.6
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_tr"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_attack",
+              "said": "Engineers take the lead, levelling whole blocks with explosives; panzer grenadiers keep up the momentum; the infantry mops up behind them.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "archive_moscow_stalingrad_decision",
+              "ibiblio_moscow_stalingrad_decision_3",
+              "extra_archive"
+            ]
+          },
+          {
+            "text": "Across the river the 138th Rifle Division had been ordered over. Its first crossing failed that day: German fire lay on every landing stage.",
+            "caveat": "Lyudnikov's memoir and Samsonov's history. Which German guns fired on the crossings is not recorded; the landing stages are drawn approximately.",
+            "frame": {
+              "center": {
+                "lat": 48.788,
+                "lon": 44.595
+              },
+              "spanKm": 9
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "s138",
+                "to": {
+                  "lat": 48.769,
+                  "lon": 44.656
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.773,
+                  "lon": 44.615
+                },
+                "from": {
+                  "lat": 48.77,
+                  "lon": 44.648
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "pz14",
+                "at": {
+                  "lat": 48.7745,
+                  "lon": 44.5905
+                },
+                "weapon": "ARTILLERY",
+                "start": 0.2,
+                "end": 0.9
+              },
+              {
+                "kind": "FIRE",
+                "force": "li",
+                "at": {
+                  "lat": 48.773,
+                  "lon": 44.615
+                },
+                "weapon": "ARTILLERY",
+                "start": 0.3,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.77,
+                  "lon": 44.648
+                },
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "militera_lyudnikov_i_i",
+              "militera_samsonov_m_stalingradskaya",
+              "militera_chuikov_v_i"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The crossing",
+        "when": "Night of 15 to 16 October 1942",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": 48.78,
+            "lon": 44.59
+          },
+          "spanKm": 7
+        },
+        "shots": [
+          {
+            "text": "That night a regiment of the division got across, and went straight into the fight north of the Barrikady.",
+            "caveat": "Samsonov and Chuikov both give the night of 15 to 16 October.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.7745,
+                  "lon": 44.5905
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "s138",
+                "to": {
+                  "lat": 48.7815,
+                  "lon": 44.587
+                },
+                "via": [
+                  {
+                    "lat": 48.7745,
+                    "lon": 44.5905
+                  }
+                ],
+                "start": 0,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_ba"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.7815,
+                  "lon": 44.587
+                },
+                "text": "138th Rifle Division, first regiment",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "militera_samsonov_m_stalingradskaya",
+              "militera_chuikov_v_i"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The gun factory",
+        "when": "16 to 21 October 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.78,
+            "lon": 44.59
+          },
+          "spanKm": 5
+        },
+        "shots": [
+          {
+            "text": "On the sixteenth the two divisions turned south. They had half the gun factory by 12:00, and the rest of it next day.",
+            "caveat": "Ziemke and Bauer. Pockets of Soviet troops were still holding out in the factory's shops on the 21st.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.77,
+                  "lon": 44.648
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.7815,
+                  "lon": 44.579
+                },
+                "front": [
+                  {
+                    "lat": 48.7815,
+                    "lon": 44.573
+                  },
+                  {
+                    "lat": 48.7815,
+                    "lon": 44.585
+                  }
+                ],
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "MOVE",
+                "force": "d305",
+                "to": {
+                  "lat": 48.78,
+                  "lon": 44.571
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "pz14",
+                  "d305",
+                  "s_ba"
+                ],
+                "start": 0.35,
+                "end": 0.75
+              },
+              {
+                "kind": "LOSS",
+                "force": "s_ba",
+                "severity": "HEAVY",
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "MOVE",
+                "force": "s_ba",
+                "to": {
+                  "lat": 48.768,
+                  "lon": 44.582
+                },
+                "front": [
+                  {
+                    "lat": 48.7705,
+                    "lon": 44.5845
+                  },
+                  {
+                    "lat": 48.7655,
+                    "lon": 44.5795
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "s138",
+                "to": {
+                  "lat": 48.773288,
+                  "lon": 44.586458
+                },
+                "pace": "WITHDRAW",
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.7775,
+                  "lon": 44.58
+                },
+                "front": [
+                  {
+                    "lat": 48.7775,
+                    "lon": 44.576
+                  },
+                  {
+                    "lat": 48.7775,
+                    "lon": 44.584
+                  }
+                ],
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "d305",
+                "to": {
+                  "lat": 48.7755,
+                  "lon": 44.574
+                },
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.776872,
+                  "lon": 44.575399
+                },
+                "text": "Taken, 17 October",
+                "start": 0.8
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "But fresh Soviet battalions kept appearing, and the massed guns across the river fired into the city. Since the thirteenth of September the army had lost 343 officers and nearly thirteen thousand men.",
+            "caveat": "The figures given to Hitler's adjutant on 17 October: killed, wounded and missing.",
+            "frame": {
+              "center": {
+                "lat": 48.788,
+                "lon": 44.595
+              },
+              "spanKm": 11
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "sguns",
+                "target": "pz14",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "pz14",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "LOSS",
+                "force": "d305",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s138"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Sixth Army's losses, 13 September to 17 October",
+                "value": "343 officers, nearly 13,000 men",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision",
+              "archive_stalingrad_berlin_german"
+            ]
+          },
+          {
+            "text": "Then the rain came. By midday on the eighteenth the approaches to the Don bridges, over which every supply had to come, were passable only with difficulty. The attack waited.",
+            "caveat": "Ziemke and Bauer, quoting Sixth Army. The supplies were hampered, not stopped; the corps moved again on the 23rd.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "pz14"
+              },
+              {
+                "kind": "HOLD",
+                "force": "d305"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_ro"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.776872,
+                  "lon": 44.575399
+                },
+                "text": "Rain and snow, 18 to 20 October"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_means",
+              "said": "a spell of rain, though it might not touch the city fighting much, could paralyse the army's supplies",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Red October",
+        "when": "23 October to 1 November 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.765,
+            "lon": 44.57
+          },
+          "spanKm": 5
+        },
+        "shots": [
+          {
+            "text": "On the twenty-third the Seventy-Ninth Division led the corps into the Red October works. By afternoon it had half the works and most of the bread bakery, and at nightfall a spearhead on the Volga.",
+            "caveat": "Ziemke and Bauer. The bread bakery stood between the Red October and Barrikady works.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "d79",
+                "to": {
+                  "lat": 48.764,
+                  "lon": 44.554
+                },
+                "from": {
+                  "lat": 48.766,
+                  "lon": 44.54
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "d79",
+                  "s_ro"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "d79",
+                "to": {
+                  "lat": 48.7632,
+                  "lon": 44.562
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "s_ro",
+                "to": {
+                  "lat": 48.757,
+                  "lon": 44.571
+                },
+                "front": [
+                  {
+                    "lat": 48.7625,
+                    "lon": 44.5765
+                  },
+                  {
+                    "lat": 48.7515,
+                    "lon": 44.5655
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.763022,
+                  "lon": 44.56007
+                },
+                "text": "23 October",
+                "start": 0.4
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "Then the momentum went. For a week the corps fought by day for single workshops and one furnace, and by night tried to stop the boats that brought Chuikov fresh men.",
+            "caveat": "Ziemke and Bauer, from Sixth Army's records.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "d79",
+                  "s_ro"
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.76,
+                  "lon": 44.579
+                },
+                "start": 0.3,
+                "end": 0.9
+              },
+              {
+                "kind": "FIRE",
+                "force": "li",
+                "target": "ferry",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.763022,
+                  "lon": 44.56007
+                },
+                "text": "Shops 1, 5 and 10, and a furnace"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "archive_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "In the north the panzer corps took most of Spartakovka, and no more.",
+            "caveat": "Ziemke and Bauer say the western two-thirds; the Army High Command's daily report calls the part taken the eastern part. Parts of Rynok and Spartakovka were still Soviet at the end of the month.",
+            "frame": {
+              "center": {
+                "lat": 48.818777,
+                "lon": 44.606923
+              },
+              "spanKm": 6
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "xiv",
+                "to": {
+                  "lat": 48.8225,
+                  "lon": 44.615
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "xiv",
+                  "s_no"
+                ],
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.818777,
+                  "lon": 44.606923
+                },
+                "text": "24 October"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "archive_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "By the first of November the Seventy-Ninth was too weak for larger tasks. Sixth Army put its decline down to the enemy's massed artillery.",
+            "caveat": "The conference of 1 November and Sixth Army's own words, in Ziemke and Bauer.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.756,
+                  "lon": 44.63
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "sguns",
+                "target": "d79",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "d79",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "archive_moscow_stalingrad_decision"
+            ]
+          },
+          {
+            "text": "The Sixty-second Army still held two bridgeheads half a mile deep, and its replacements kept coming across the river.",
+            "caveat": "Ziemke and Bauer: one round parts of Rynok and Spartakovka, the other round the chemical plant, reaching into Red October and up the bank to the brickworks.",
+            "frame": {
+              "center": {
+                "lat": 48.788,
+                "lon": 44.595
+              },
+              "spanKm": 12
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "s_ro"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_no"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_ba"
+              },
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.76,
+                  "lon": 44.579
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.828,
+                  "lon": 44.638
+                },
+                "text": "Bridgehead"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.752,
+                  "lon": 44.554
+                },
+                "text": "Bridgehead"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_means",
+              "said": "without reinforcements we will not take Stalingrad soon",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The last round",
+        "when": "11 to 19 November 1942",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.773288,
+            "lon": 44.586458
+          },
+          "spanKm": 3
+        },
+        "shots": [
+          {
+            "text": "Five pioneer battalions came in from the divisions on the Don. On the eleventh of November, four hours before daylight and in freezing weather, Seydlitz struck east of the gun factory.",
+            "caveat": "Ziemke and Bauer. The blow fell in the dark; the scene is drawn by day for the rest of the day's fighting.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "ferry",
+                "to": {
+                  "lat": 48.77,
+                  "lon": 44.648
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "ENTER",
+                "force": "pio",
+                "to": {
+                  "lat": 48.7762,
+                  "lon": 44.583
+                },
+                "from": {
+                  "lat": 48.779,
+                  "lon": 44.565
+                },
+                "pace": "CHARGE"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s138"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_ba"
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision",
+              "archive_stalingrad_berlin_german",
+              "ibiblio_moscow_stalingrad_decision_3",
+              "znaci_kriegstagebuch_des_oberkommandos"
+            ]
+          },
+          {
+            "text": "By nightfall one spearhead stood on the cliff above the river and another on the shore. Lyudnikov's division was cut off in a pocket seven hundred metres wide and four hundred deep.",
+            "caveat": "Sixth Army reported only a partial success against a numerically strong enemy who defended himself bitterly. The size of the pocket is Samsonov's.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pio",
+                "to": {
+                  "lat": 48.7708,
+                  "lon": 44.5868
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "pio",
+                  "s138"
+                ],
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "pio",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.773288,
+                  "lon": 44.586458
+                },
+                "text": "138th Rifle Division, cut off",
+                "start": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "Lyudnikov's pocket",
+                "value": "about 700 m by 400 m",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "archive_moscow_stalingrad_decision",
+              "militera_samsonov_m_stalingradskaya",
+              "militera_chuikov_v_i_2"
+            ]
+          },
+          {
+            "text": "Ice packed along the bank, seventy-five yards out from the shore. The Sixty-second Army counter-attacked along its whole line and was beaten off; the Germans narrowed the pocket and did not end it.",
+            "caveat": "Ziemke and Bauer for the 13th to the 18th of November; the Army High Command's report adds some 200 metres gained on the bank east of the gun factory on the 18th.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "pio",
+                  "s138"
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "HOLD",
+                "force": "s138"
+              },
+              {
+                "kind": "HOLD",
+                "force": "ferry"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.774,
+                  "lon": 44.5895
+                },
+                "text": "Drift ice"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_moscow_stalingrad_decision_3",
+              "znaci_kriegstagebuch_des_oberkommandos",
+              "archive_moscow_stalingrad_decision",
+              "militera_samsonov_m_stalingradskaya",
+              "militera_chuikov_v_i_2"
+            ]
+          },
+          {
+            "text": "On the nineteenth of November 3,500 Soviet guns and mortars opened on the Romanian Third Army on the Don. At 22:00 the army group ordered every attack in Stalingrad halted, and the panzer divisions out of the city.",
+            "caveat": "Ziemke and Bauer. Three panzer divisions and an infantry division were ordered out; the 14th Panzer Division stands here for them. What followed is another briefing's story.",
+            "frame": {
+              "center": {
+                "lat": 49.15,
+                "lon": 43.7
+              },
+              "spanKm": 170
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 49.58353,
+                  "lon": 42.732782
+                },
+                "text": "19 November: 3,500 guns and mortars"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "pz14",
+                "to": {
+                  "lat": 48.681876,
+                  "lon": 43.538
+                },
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "s_ro"
+              },
+              {
+                "kind": "HOLD",
+                "force": "s138"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_means",
+              "said": "There are no reserves behind the front",
+              "verdict": "UNHEEDED"
+            },
+            "tally": [
+              {
+                "label": "Soviet guns and mortars, 19 November",
+                "value": "3,500",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "archive_moscow_stalingrad_decision"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The Tractor Factory, the gun factory and half of Red October were taken, but the 62nd Army still held the Volga bank when the Soviet counter-offensive opened on 19 November 1942 and the assault was called off.",
+      "sourceIds": [
+        "znaci_kriegstagebuch_des_oberkommandos",
+        "archive_moscow_stalingrad_decision",
+        "militera_samsonov_m_stalingradskaya",
+        "militera_chuikov_v_i_2"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions: no record of what was said at Sixth Army headquarters on 13 October 1942 was found online. They are drawn from the U.S. Army history Moscow to Stalingrad by Ziemke and Bauer, which quotes Sixth Army's war diary, and from the published OKW war diary, whose notes of Hitler's conferences Schmidt is not recorded as having seen. Where the headquarters stood that day is not recorded; Golubinskiy is dated only to November. The two speakers are not recorded as reporting to Paulus that day. For the reports of 2 and 4 October the history says only \"the chief of staff\" (the 4 October recipient is not named); they are given to Schmidt, who held that post from May 1942. His other lines are the army's record, Foreign Armies East's forecast, which Sixth Army is not recorded as receiving, and the historians' own remark that rain could paralyse supplies. Seydlitz's lines of 8 and 9 September are his own; that of 3 October is Paulus's message to Weichs; the rest set out his corps' part in the plan. Neither the quartermaster nor the intelligence officer could be found with a birth year in a free source, so the chief of staff carries the intelligence picture. Hube and Strecker are left out: their October words are not recorded. Hitler and Weichs released the reinforcements, though on 20 September Paulus had proposed taking divisions from the Don front. Waiting is recorded as weighed. Stopping the assault is not recorded as weighed in October; its precedent is Wietersheim's September proposal, undated. Wietersheim was replaced on the 16th by Ziemke and Bauer, the 15th by the Lexikon der Wehrmacht. Operations Order No. 1 is dated 14 October with no hour, so it is kept to the debrief. The OKH report times the attack to 07:30 on 14 October; Samsonov names other divisions; the OKH report is followed. The officers speak accented English by convention. The shaded zones are approximate: the artillery zone marks only \"east of the Volga\", and the bridgeheads are as of 20 September. The factories are plotted at the railway stations beside them, and the Romanian front is drawn between towns. The air photographs are dated 13 August 1942 and 1941; their records say only that they show Stalingrad; the papers on the table are reconstructions. Under the city reports lies the German army's 1:100,000 Stalingrad sheet, troop edition of August 1942 (Mapster's scan, shared for non-commercial use), fitted to within about 85 metres. Rivers, railways and contours are modern courses; no roads are drawn. Cut for want of a free source: the army's estimate of the 62nd Army, the quartermaster's returns, the panzer divisions' tank states.",
+  "sources": [
+    {
+      "sourceId": "archive_moscow_stalingrad_decision",
+      "title": "Moscow to Stalingrad: Decision in the East (CMH Pub 30-12), chapters XXI-XXII, full text",
+      "url": "https://archive.org/download/cmh-pub-30-12-moscow-to-stalingrad-decision-in-the-east-by-earl-ziemke-and-magna-bauer/CMH%20Pub%2030-12%20Moscow%20To%20Stalingrad-%20Decision%20In%20The%20East%20by%20Earl%20Ziemke%20and%20Magna%20Bauer_djvu.txt",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter XIX 'From the Don to the Volga' (Ziemke & Bauer, CMH Pub 30-12; HyperWar copy)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-19.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision_2",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter XXI 'The Change of Seasons' (Ziemke & Bauer; HyperWar copy)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-21.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_moscow_stalingrad_decision_3",
+      "title": "Moscow to Stalingrad: Decision in the East, Chapter XXII 'Thrust and Counterthrust' (Ziemke & Bauer; HyperWar copy)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-22.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "lexikon_generalleutnant_arthur_schmidt",
+      "title": "Generalleutnant Arthur Schmidt - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/S/SchmidtArthur-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_hube_hans_valentin",
+      "title": "Hube, Hans-Valentin - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/H/HubeHV-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (CMH Pub 30-5), Ziemke",
+      "url": "https://archive.org/download/cmh-pub-30-5-1-stalingrad-to-berlin-the-german-defeat-in-the-east-by-earl-ziemke/CMH%20Pub%2030-5-1%20Stalingrad%20To%20Berlin-%20The%20German%20Defeat%20In%20The%20East%20by%20Earl%20Ziemke_djvu.txt",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_oberkommandos",
+      "title": "Kriegstagebuch des Oberkommandos der Wehrmacht (Wehrmachtfuehrungsstab), 1 January - 31 December 1942, Zweiter Halbband (ed. Percy E. Schramm, compiled by Andreas Hillgruber; Studienausgabe, Bechtermuenz 2005): Greiner's notes of Hitler's situation conferences, OKH Lagebericht extracts, Operationsbefehl Nr. 1 (Dokumenten-Anhang Nr. 26)",
+      "url": "https://znaci.org/zb/7_2_2.pdf",
+      "publisher": "Bechtermuenz (published edition of the OKW war diary; full text hosted at znaci.org)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_lyudnikov_i_i",
+      "title": "Lyudnikov, I. I., 'Doroga dlinoyu v zhizn'' (A road the length of a life), chapter 'Est' na Volge utyos... / Nash front - Barrikady' (memoir of the commander of 138th Rifle Division)",
+      "url": "http://militera.lib.ru/memo/russian/lyudnikov_ii/02.html",
+      "publisher": "Lyudnikov, I. I., Doroga dlinoyu v zhizn' (memoir; text hosted by militera.lib.ru)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_chuikov_v_i",
+      "title": "Chuikov, V. I., 'Srazhenie veka' (The Battle of the Century), chapter on the fighting of 8-18 October 1942 (memoir of the commander of 62nd Army)",
+      "url": "http://militera.lib.ru/memo/russian/chuykov/08.html",
+      "publisher": "Chuikov, V. I., Srazhenie veka (memoir; text hosted by militera.lib.ru)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_chuikov_v_i_2",
+      "title": "Chuikov, V. I., 'Srazhenie veka' (The Battle of the Century), chapter on the fighting of late October - November 1942 (memoir of the commander of 62nd Army)",
+      "url": "http://militera.lib.ru/memo/russian/chuykov/09.html",
+      "publisher": "Chuikov, V. I., Srazhenie veka (memoir; text hosted by militera.lib.ru)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_samsonov_m_stalingradskaya",
+      "title": "Samsonov, A. M., 'Stalingradskaya bitva', chapter 4 'Borba v Stalingrade' (Soviet Academy of Sciences historian; quotes Soviet war records and German memoirs)",
+      "url": "http://militera.lib.ru/h/samsonov1/04.html",
+      "publisher": "Samsonov, A. M., Stalingradskaya bitva (text hosted by militera.lib.ru)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "lexikon_walther_von_seydlitz",
+      "title": "Walther von Seydlitz-Kurzbach - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/S/SeydlitzWv-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_kurt_zeitzler",
+      "title": "Generaloberst Kurt Zeitzler - Lexikon der Wehrmacht",
+      "url": "https://lexikon-der-wehrmacht.de/Personenregister/Z/ZeitzlerKurt-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "deutsche_seydlitz_kurzbach_walther_2",
+      "title": "Seydlitz-Kurzbach, Walther von - Deutsche Biographie (NDB 24, 2010)",
+      "url": "https://www.deutsche-biographie.de/118613626.html",
+      "publisher": "Deutsche Biographie (Bayerische Akademie der Wissenschaften / Bayerische Staatsbibliothek)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_bundesarchiv_bild_146_1987_103_28a_luftb",
+      "title": "Bundesarchiv Bild 146-1987-103-28A, Luftbild Stalingrad.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-103-28A,_Luftbild_Stalingrad.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_bundesarchiv_bild_183_b22437_sowjetunion",
+      "title": "Bundesarchiv Bild 183-B22437, Sowjetunion, Luftaufnahme Stalingrad.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B22437,_Sowjetunion,_Luftaufnahme_Stalingrad.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "mapster_m38_114_stalingrad_1942",
+      "title": "MAPSTER - Szczegóły: 11780055 @ Rußland IIWŚ 1:100 000 (Blatt 1x), arkusz M-38-114 Stalingrad",
+      "url": "http://igrek.amzp.pl/details.php?id=11780055",
+      "publisher": "Mapster (Archiwum Map Zachodniej Polski)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_friedrich_paulus",
+      "title": "Generaloberst Friedrich Paulus - Lexikon der Wehrmacht",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/P/Paulus-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ba_183_b24575",
+      "title": "File:Bundesarchiv Bild 183-B24575, Friedrich Paulus.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_seydlitz_cropped",
+      "title": "Walther von Seydlitz-Kurzbach (cropped).jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Walther_von_Seydlitz-Kurzbach_(cropped).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "extra_archive",
+      "title": "The German Campaign in Russia: Planning and Operations (1940-1942), DA Pam 20-261a (Blau), full text",
+      "url": "https://archive.org/download/PAM20-261A/PAM20-261A_djvu.txt",
+      "publisher": "Department of the Army",
+      "kind": "OFFICIAL_HISTORY"
+    }
+  ]
+}

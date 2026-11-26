@@ -1,0 +1,1258 @@
+{
+ "briefingId": "barbarossa_1941__german",
+ "places": {
+  "wolfsschanze": {
+   "lat": 54.0786,
+   "lon": 21.4936,
+   "label": "Wolfsschanze",
+   "from": "the briefing's plot site_wolfsschanze"
+  },
+  "moscow": {
+   "lat": 55.7505,
+   "lon": 37.6175,
+   "label": "Moscow",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "leningrad": {
+   "lat": 59.9387,
+   "lon": 30.3162,
+   "label": "Leningrad",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "kiev": {
+   "lat": 50.45,
+   "lon": 30.5241,
+   "label": "Kiev",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "roslavl": {
+   "lat": 53.9484,
+   "lon": 32.8607,
+   "label": "Roslavl",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "bryansk": {
+   "lat": 53.2424,
+   "lon": 34.3668,
+   "label": "Bryansk",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "vyazma": {
+   "lat": 55.2104,
+   "lon": 34.2995,
+   "label": "Vyazma",
+   "from": "the EASTERN_FRONT basemap (OpenStreetMap relation, see basemaps/easternFront.ts)"
+  },
+  "konotop": {
+   "lat": 51.24239,
+   "lon": 33.20902,
+   "label": "Konotop",
+   "from": "the EASTERN_FRONT printed places (Natural Earth, basemaps/places/EASTERN_FRONT.json)"
+  },
+  "kremenchug": {
+   "lat": 49.08353,
+   "lon": 33.42963,
+   "label": "Kremenchug",
+   "from": "the EASTERN_FRONT printed places (Natural Earth, basemaps/places/EASTERN_FRONT.json)"
+  },
+  "cherkassy": {
+   "lat": 49.43472,
+   "lon": 32.0709,
+   "label": "Cherkassy",
+   "from": "the EASTERN_FRONT printed places (Natural Earth, basemaps/places/EASTERN_FRONT.json); stands for the Dnieper upstream from Kremenchug (rp_budenny)"
+  },
+  "orel": {
+   "lat": 52.96996,
+   "lon": 36.06998,
+   "label": "Orel",
+   "from": "the EASTERN_FRONT printed places (Natural Earth, basemaps/places/EASTERN_FRONT.json)"
+  },
+  "novgorod": {
+   "lat": 58.49998,
+   "lon": 31.33002,
+   "label": "Lake Ilmen",
+   "from": "the EASTERN_FRONT printed places (Natural Earth, basemaps/places/EASTERN_FRONT.json) (Novgorod, at the north end of the lake)"
+  },
+  "romny": {
+   "lat": 50.74207,
+   "lon": 33.4877,
+   "label": "Romny",
+   "from": "OpenStreetMap Nominatim, looked up once for this replay (relation 2696092)"
+  },
+  "schluesselburg": {
+   "lat": 59.940431,
+   "lon": 31.0336955,
+   "label": "Schlüsselburg",
+   "from": "OpenStreetMap Nominatim, looked up once for this replay (relation 1430462, Shlisselburg)"
+  },
+  "luga": {
+   "lat": 58.735699,
+   "lon": 29.8475013,
+   "label": "Luga",
+   "from": "OpenStreetMap Nominatim, looked up once for this replay (relation 2705630)"
+  },
+  "velizh": {
+   "lat": 55.6045223,
+   "lon": 31.1949976,
+   "label": "Velizh",
+   "from": "OpenStreetMap Nominatim, looked up once for this replay (relation 3415936)"
+  },
+  "glukhov": {
+   "lat": 51.67831,
+   "lon": 33.9093,
+   "label": "Glukhov",
+   "from": "OpenStreetMap Nominatim, looked up once for this replay (way 197762293, Hlukhiv)"
+  },
+  "lokhvitsa": {
+   "lat": 50.3595,
+   "lon": 33.2742,
+   "label": "Lokhvitsa",
+   "from": "c046 (coordinates in the dossier)"
+  },
+  "sixth": {
+   "lat": 50.5,
+   "lon": 29.2,
+   "label": "Sixth Army",
+   "from": "the briefing's plot zone_6a"
+  },
+  "agc": {
+   "lat": 54.8,
+   "lon": 32.725,
+   "label": "East of Smolensk",
+   "from": "computed from the sourced places beside it; approximate (the line east of Smolensk, rp_recall)"
+  },
+  "agc_n": {
+   "lat": 55.55,
+   "lon": 32.5,
+   "label": "agc_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "agc_s": {
+   "lat": 54.05,
+   "lon": 32.95,
+   "label": "agc_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pz2_0": {
+   "lat": 53.8,
+   "lon": 32.45,
+   "label": "pz2_0",
+   "from": "computed from the sourced places beside it; approximate (by Roslavl, on Army Group Centre's southern flank)"
+  },
+  "pz2_1": {
+   "lat": 52.6,
+   "lon": 32.9,
+   "label": "pz2_1",
+   "from": "computed from the sourced places beside it; approximate (on the line from Roslavl to Konotop)"
+  },
+  "a2_0": {
+   "lat": 52.75,
+   "lon": 30.75,
+   "label": "a2_0",
+   "from": "computed from the sourced places beside it; approximate (north of Gomel)"
+  },
+  "a2_1": {
+   "lat": 51.9,
+   "lon": 31.3,
+   "label": "a2_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "a2_2": {
+   "lat": 51.25,
+   "lon": 31.9,
+   "label": "a2_2",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "fifth": {
+   "lat": 51.05,
+   "lon": 29.9,
+   "label": "Soviet Fifth Army",
+   "from": "computed from the sourced places beside it; approximate (opposite Sixth Army, north-west of Kiev: c134)"
+  },
+  "fifth_e": {
+   "lat": 50.85,
+   "lon": 31.4,
+   "label": "fifth_e",
+   "from": "computed from the sourced places beside it; approximate (east bank of the Dnieper: rp_fifth)"
+  },
+  "dnepr_n": {
+   "lat": 50.62,
+   "lon": 30.52,
+   "label": "dnepr_n",
+   "from": "computed from the sourced places beside it; approximate (the Dnieper just above Kiev)"
+  },
+  "swf": {
+   "lat": 50.0274,
+   "lon": 31.2954,
+   "label": "Southwest Front",
+   "from": "computed from the sourced places beside it; approximate (midway along the Dnieper line)"
+  },
+  "pocket": {
+   "lat": 50.3,
+   "lon": 32.2,
+   "label": "The pocket",
+   "from": "computed from the sourced places beside it; approximate (east of Kiev, west of Lokhvitsa)"
+  },
+  "pocket_w": {
+   "lat": 50.45,
+   "lon": 31.75,
+   "label": "pocket_w",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pocket_e": {
+   "lat": 50.15,
+   "lon": 32.65,
+   "label": "pocket_e",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pz1_1": {
+   "lat": 49.7,
+   "lon": 33.35,
+   "label": "pz1_1",
+   "from": "computed from the sourced places beside it; approximate (between Kremenchug and Lokhvitsa)"
+  },
+  "lokh_n": {
+   "lat": 50.5,
+   "lon": 33.27,
+   "label": "lokh_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "lokh_s": {
+   "lat": 50.22,
+   "lon": 33.28,
+   "label": "lokh_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "agn_0": {
+   "lat": 58.85,
+   "lon": 29.85,
+   "label": "agn_0",
+   "from": "computed from the sourced places beside it; approximate (the Luga area)"
+  },
+  "agn_w0": {
+   "lat": 59.2,
+   "lon": 28.4,
+   "label": "agn_w0",
+   "from": "computed from the sourced places beside it; approximate (the prong from the west)"
+  },
+  "agn_1": {
+   "lat": 59.35,
+   "lon": 30.2,
+   "label": "agn_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "agn_w1": {
+   "lat": 59.5,
+   "lon": 29.3,
+   "label": "agn_w1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "agn_e1": {
+   "lat": 59.2,
+   "lon": 31.1,
+   "label": "agn_e1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "ring": {
+   "lat": 59.775,
+   "lon": 30.39,
+   "label": "ring",
+   "from": "computed from the sourced places beside it; approximate (south of the city)"
+  },
+  "ring_w": {
+   "lat": 59.65,
+   "lon": 29.75,
+   "label": "ring_w",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "ring_e": {
+   "lat": 59.9,
+   "lon": 31.03,
+   "label": "ring_e",
+   "from": "computed from the sourced places beside it; approximate (by Schlüsselburg)"
+  },
+  "isthmus": {
+   "lat": 60.4,
+   "lon": 30.0,
+   "label": "Isthmus of Karelia",
+   "from": "computed from the sourced places beside it; approximate (north of the city: rp_schluesselburg)"
+  },
+  "west": {
+   "lat": 55.175,
+   "lon": 33.75,
+   "label": "West of Vyazma",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "west_n": {
+   "lat": 55.75,
+   "lon": 33.6,
+   "label": "west_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "west_s": {
+   "lat": 54.6,
+   "lon": 33.9,
+   "label": "west_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pz3_1": {
+   "lat": 55.75,
+   "lon": 32.9,
+   "label": "pz3_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "pz4_1": {
+   "lat": 54.35,
+   "lon": 33.8,
+   "label": "pz4_1",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "vyazma_n": {
+   "lat": 55.33,
+   "lon": 34.5,
+   "label": "vyazma_n",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "vyazma_s": {
+   "lat": 55.08,
+   "lon": 34.5,
+   "label": "vyazma_s",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "mosc_nw": {
+   "lat": 56.2,
+   "lon": 36.9,
+   "label": "mosc_nw",
+   "from": "computed from the sourced places beside it; approximate (short of Moscow; c155 names no place)"
+  },
+  "mosc_w": {
+   "lat": 55.7,
+   "lon": 36.6,
+   "label": "mosc_w",
+   "from": "computed from the sourced places beside it; approximate (short of Moscow; c155 names no place)"
+  },
+  "mosc_s": {
+   "lat": 54.3,
+   "lon": 37.1,
+   "label": "mosc_s",
+   "from": "computed from the sourced places beside it; approximate (short of Moscow; c155 names no place)"
+  },
+  "counter": {
+   "lat": 55.85,
+   "lon": 37.25,
+   "label": "counter",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_all": {
+   "lat": 54.6,
+   "lon": 31.6,
+   "label": "cam_all",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_kiev": {
+   "lat": 51.45,
+   "lon": 32.0,
+   "label": "cam_kiev",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_lokh": {
+   "lat": 50.35,
+   "lon": 32.2,
+   "label": "cam_lokh",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_len": {
+   "lat": 59.4,
+   "lon": 30.3,
+   "label": "cam_len",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_ring": {
+   "lat": 59.9,
+   "lon": 30.5,
+   "label": "cam_ring",
+   "from": "computed from the sourced places beside it; approximate"
+  },
+  "cam_centre": {
+   "lat": 54.3,
+   "lon": 34.6,
+   "label": "cam_centre",
+   "from": "computed from the sourced places beside it; approximate"
+  }
+ },
+ "replay": {
+  "title": "The flanks first",
+  "otherwise": {
+   "text": "History records a different order. On the twenty-first of August 1941 Hitler sent the armour to the flanks: Guderian's panzer group south into the Ukraine, and a panzer corps north to Army Group North before Leningrad. He held that the main aim before winter was not the capture of Moscow but the Crimea and the Donets in the south and the encirclement of Leningrad in the north.",
+   "claims": [
+    "c201",
+    "c045",
+    "c182"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "agc",
+    "label": "Army Group Centre",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@agc",
+    "front": [
+     "@agc_n",
+     "@agc_s"
+    ],
+    "featureId": "site_smolensk",
+    "claims": [
+     "c124",
+     "rp_recall"
+    ]
+   },
+   {
+    "forceId": "pz2",
+    "label": "Second Panzer Group (Guderian)",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "position": "@pz2_0",
+    "claims": [
+     "c043",
+     "c045"
+    ]
+   },
+   {
+    "forceId": "a2",
+    "label": "Second Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@a2_0",
+    "claims": [
+     "c045"
+    ]
+   },
+   {
+    "forceId": "pz1",
+    "label": "First Panzer Group (Kleist)",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "position": "@kremenchug",
+    "claims": [
+     "rp_konotop"
+    ]
+   },
+   {
+    "forceId": "a6",
+    "label": "Sixth Army",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@sixth",
+    "featureId": "zone_6a",
+    "claims": [
+     "c134"
+    ]
+   },
+   {
+    "forceId": "agn",
+    "label": "Army Group North",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@agn_0",
+    "front": [
+     "@agn_w0",
+     "@novgorod"
+    ],
+    "claims": [
+     "c136"
+    ]
+   },
+   {
+    "forceId": "pz4",
+    "label": "Fourth Panzer Group",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "claims": [
+     "rp_luga",
+     "rp_assembly",
+     "rp_recall"
+    ]
+   },
+   {
+    "forceId": "pz3",
+    "label": "Third Panzer Group",
+    "allegiance": "FRIENDLY",
+    "kind": "ARMOUR",
+    "claims": [
+     "rp_assembly",
+     "rp_recall"
+    ]
+   },
+   {
+    "forceId": "swf",
+    "label": "Southwest Front",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 677085,
+    "position": "@swf",
+    "front": [
+     "@dnepr_n",
+     "@cherkassy"
+    ],
+    "featureId": "site_kiev",
+    "claims": [
+     "c044",
+     "rp_shorthist",
+     "rp_budenny"
+    ]
+   },
+   {
+    "forceId": "a5",
+    "label": "Soviet Fifth Army",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@fifth",
+    "claims": [
+     "c134",
+     "c140"
+    ]
+   },
+   {
+    "forceId": "bryansk",
+    "label": "Bryansk Front",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@bryansk",
+    "featureId": "site_bryansk",
+    "claims": [
+     "c044"
+    ]
+   },
+   {
+    "forceId": "len",
+    "label": "Leningrad's defenders",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@leningrad",
+    "featureId": "site_leningrad",
+    "claims": [
+     "c106"
+    ]
+   },
+   {
+    "forceId": "west",
+    "label": "West and Reserve Fronts",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@west",
+    "front": [
+     "@west_n",
+     "@west_s"
+    ],
+    "featureId": "zone_vyazma",
+    "claims": [
+     "c107",
+     "rp_pause"
+    ]
+   },
+   {
+    "forceId": "counter",
+    "label": "Soviet counter-offensive",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "c155"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "title": "The order",
+    "when": "21 to 25 August 1941",
+    "light": "DAY",
+    "frame": {
+     "center": "@cam_all",
+     "spanKm": 1350
+    },
+    "shots": [
+     {
+      "text": "On the twenty-first of August Hitler told the Army that its proposals did not conform with his intentions. The main aim before winter was not Moscow.",
+      "caveat": "The directive as copied into Halder's journal.",
+      "claims": [
+       "c183",
+       "c182"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@wolfsschanze",
+        "text": "21 August: the order"
+       },
+       {
+        "kind": "HOLD",
+        "force": "agc"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@moscow",
+        "text": "Not the main aim"
+       }
+      ]
+     },
+     {
+      "text": "It was the Crimea and the Donets in the south, and Leningrad encircled in the north. First, Army Group Centre was to give whatever it took to destroy the Russian Fifth Army, which had stalled Sixth Army west of Kiev.",
+      "caveat": "The Fifth Army is drawn opposite Sixth Army's plot; the sources place it in the Pripyat Marshes, no nearer.",
+      "claims": [
+       "c182",
+       "c031",
+       "c140",
+       "c134"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "a5"
+       },
+       {
+        "kind": "HOLD",
+        "force": "a6"
+       },
+       {
+        "kind": "HOLD",
+        "force": "swf"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@leningrad",
+        "text": "To be encircled"
+       }
+      ]
+     },
+     {
+      "text": "Guderian went to Hitler on the twenty-third to get the order changed, and failed. On the twenty-fifth his panzer group and Second Army started south.",
+      "caveat": "Ziemke and Bauer. Where the two formations started from is not given: they are drawn on Army Group Centre's southern flank, and their tracks are approximate.",
+      "claims": [
+       "c202",
+       "c045"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@pz2_1"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a2",
+        "to": "@a2_1"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@roslavl",
+        "text": "25 August: the armour turns south"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Kiev pocket",
+    "when": "25 August to late September 1941",
+    "light": "DAY",
+    "frame": {
+     "center": "@cam_kiev",
+     "spanKm": 640
+    },
+    "shots": [
+     {
+      "text": "Stalin had ordered Kiev and the line of the Dnieper held, and the Southwest Front stood there still.",
+      "caveat": "Stalin's order was of 4 August and was repeated on the 19th. The front's strength is the Soviet Short History's figure for the start of the battle, as Ziemke and Bauer give it.",
+      "claims": [
+       "c044",
+       "rp_shorthist"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "swf"
+       },
+       {
+        "kind": "MOVE",
+        "force": "a2",
+        "to": "@a2_2"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@kiev",
+        "text": "Stalin: hold Kiev"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Southwest Front at the start",
+        "value": "677,085",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "Guderian ran almost straight for Romny, a hundred and twenty miles east of Kiev. On the tenth of September his point passed Konotop, and the mouth of the bulge was less than a hundred and fifty miles wide.",
+      "caveat": "Ziemke and Bauer alone give the date and the distances.",
+      "claims": [
+       "rp_konotop"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@konotop"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@romny",
+        "text": "Romny"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@konotop",
+        "text": "10 September"
+       }
+      ]
+     },
+     {
+      "text": "Then Kleist's First Panzer Group struck north out of its bridgehead at Kremenchug, on the Dnieper.",
+      "claims": [
+       "rp_konotop"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz1",
+        "to": "@pz1_1",
+        "pace": "CHARGE"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@kremenchug",
+        "text": "The bridgehead"
+       }
+      ]
+     },
+     {
+      "text": "Next day Marshal Budenny asked to pull the Southwest Front back from Kiev. Stalin refused, and sent Timoshenko to replace him.",
+      "caveat": "Ziemke and Bauer, from Soviet memoirs; no second free source was found for the date.",
+      "claims": [
+       "rp_budenny"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "swf"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@swf",
+        "text": "11 September: no withdrawal"
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@romny"
+       }
+      ]
+     },
+     {
+      "text": "On the sixteenth the two spearheads met at Lokhvitsa, and the ring was shut.",
+      "caveat": "Ziemke and Bauer spell it Lokhvista, 25 miles south of Romny.",
+      "frame": {
+       "center": "@cam_lokh",
+       "spanKm": 360
+      },
+      "claims": [
+       "c046"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@lokh_n",
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz1",
+        "to": "@lokh_s",
+        "end": 0.7
+       },
+       {
+        "kind": "NOTE",
+        "at": "@lokhvitsa",
+        "text": "16 September: the pincers meet",
+        "start": 0.7
+       }
+      ]
+     },
+     {
+      "text": "Inside it were several Russian armies, the Fifth among them, driven at last to the east bank of the Dnieper. In another week the pocket was wiped out.",
+      "caveat": "The US Army's study has the armies \"facing annihilation east of Kiev\" in mid-September; the week is Ziemke and Bauer's. Murray counts four armies and 43 divisions in the Soviet admitted losses. The shape of the pocket is approximate.",
+      "frame": {
+       "center": "@cam_lokh",
+       "spanKm": 360
+      },
+      "claims": [
+       "rp_fifth",
+       "c146"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "a5",
+        "to": "@fifth_e",
+        "pace": "WITHDRAW",
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "swf",
+        "to": "@pocket",
+        "front": [
+         "@pocket_w",
+         "@pocket_e"
+        ],
+        "pace": "WITHDRAW",
+        "end": 0.5
+       },
+       {
+        "kind": "FIRE",
+        "force": "pz2",
+        "target": "swf",
+        "weapon": "ARTILLERY",
+        "start": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "pz1",
+        "target": "swf",
+        "weapon": "ARTILLERY",
+        "start": 0.4
+       },
+       {
+        "kind": "DESTROY",
+        "force": "a5",
+        "how": "DESTROYED",
+        "start": 0.75
+       }
+      ]
+     },
+     {
+      "text": "The Germans counted 665,000 prisoners. By the Soviet history, the Southwest Front began the battle with 677,085 men and ended it with 150,541.",
+      "caveat": "The 665,000 is the German count, given by Ziemke and Bauer, the US Army's study and Murray. Murray gives the losses the Soviets admitted as 452,720 men. The men left to the front were not all inside the ring.",
+      "frame": {
+       "center": "@cam_lokh",
+       "spanKm": 360
+      },
+      "claims": [
+       "c146",
+       "c215",
+       "rp_shorthist"
+      ],
+      "events": [
+       {
+        "kind": "LOSS",
+        "force": "swf",
+        "remaining": 150541
+       },
+       {
+        "kind": "NOTE",
+        "at": "@pocket",
+        "text": "665,000 prisoners counted"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Prisoners, German count",
+        "value": "665,000",
+        "allegiance": "ENEMY"
+       },
+       {
+        "label": "Soviet admitted losses",
+        "value": "452,720",
+        "allegiance": "ENEMY"
+       },
+       {
+        "label": "Southwest Front at the end",
+        "value": "150,541",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Leningrad",
+    "when": "21 August to late September 1941",
+    "light": "DAY",
+    "frame": {
+     "center": "@cam_len",
+     "spanKm": 330
+    },
+    "shots": [
+     {
+      "text": "In the north, Army Group North had been driving on Leningrad since the tenth of August: from Lake Ilmen, from the Luga and from the west. The order sent it a panzer corps and air support from the centre.",
+      "caveat": "The three prongs are drawn as one line; its positions between the Luga and the city are approximate.",
+      "claims": [
+       "c136",
+       "c201"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "agn",
+        "to": "@agn_1",
+        "front": [
+         "@agn_w1",
+         "@agn_e1"
+        ]
+       },
+       {
+        "kind": "HOLD",
+        "force": "len"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@luga",
+        "text": "Luga"
+       }
+      ]
+     },
+     {
+      "text": "It took Schlüsselburg, on the Neva at Lake Ladoga, and Leningrad was cut off by land from the rest of Russia. The Finns held the isthmus to the north.",
+      "caveat": "Ziemke and Bauer say it was done by the last week of September and give no day. The German line round the city is approximate.",
+      "frame": {
+       "center": "@cam_ring",
+       "spanKm": 230
+      },
+      "claims": [
+       "rp_schluesselburg"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "agn",
+        "to": "@ring",
+        "front": [
+         "@ring_w",
+         "@ring_e"
+        ],
+        "end": 0.7
+       },
+       {
+        "kind": "NOTE",
+        "at": "@schluesselburg",
+        "text": "Schlüsselburg taken",
+        "start": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@isthmus",
+        "text": "Finnish lines"
+       }
+      ]
+     },
+     {
+      "text": "Hitler forbade a direct attack on the city. He would not pay for house-to-house fighting: a ring round it was enough.",
+      "caveat": "The US Army's study, which calls the encirclement complete by mid-September and adds that Hitler refused to feed the city. Ziemke and Bauer say only that contact by land was cut, and that the siege line was never closed west of Lake Ladoga.",
+      "frame": {
+       "center": "@cam_ring",
+       "spanKm": 230
+      },
+      "claims": [
+       "rp_ring"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "agn"
+       },
+       {
+        "kind": "HOLD",
+        "force": "len"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@leningrad",
+        "text": "No assault: Hitler"
+       }
+      ]
+     },
+     {
+      "text": "Then its armour was called away to the centre, and Army Group North's offensive slowly ground to a halt.",
+      "caveat": "Fourth Panzer Group's headquarters went to Roslavl to lead the force gathering there. It is drawn leaving from Luga, where its point stood early in August; its track is approximate.",
+      "frame": {
+       "center": "@cam_all",
+       "spanKm": 1350
+      },
+      "claims": [
+       "rp_halt",
+       "rp_recall",
+       "rp_luga",
+       "rp_assembly"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "pz4",
+        "from": "@luga",
+        "to": "@roslavl"
+       },
+       {
+        "kind": "HOLD",
+        "force": "agn"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Back to the centre",
+    "when": "6 to 30 September 1941",
+    "light": "DAY",
+    "frame": {
+     "center": "@cam_all",
+     "spanKm": 1350
+    },
+    "shots": [
+     {
+      "text": "The order for that was already out. On the sixth of September Directive 35 gave the main effort back to Army Group Centre for the end of the month, with its armour returned.",
+      "caveat": "Third Panzer Group's headquarters was already near Velizh; it is first drawn here.",
+      "claims": [
+       "c204"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@wolfsschanze",
+        "text": "6 September: Directive 35"
+       },
+       {
+        "kind": "HOLD",
+        "force": "agc"
+       },
+       {
+        "kind": "ENTER",
+        "force": "pz3",
+        "to": "@velizh"
+       }
+      ]
+     },
+     {
+      "text": "Guderian had the farthest to come: four hundred miles before he was back in touch with Army Group Centre. The diversion had cost six weeks.",
+      "caveat": "Both figures are the judgment of the US Army's study of the campaign. Glukhov is where the plan had the group begin its next sweep. First Panzer Group is not followed further.",
+      "claims": [
+       "c141",
+       "rp_sixweeks",
+       "rp_jumpoff",
+       "c021"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@glukhov"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@glukhov",
+        "text": "400 miles to rejoin"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_memo",
+       "said": "Because of the Russian weather it would have to be carried out during September and October.",
+       "verdict": "UNHEEDED"
+      }
+     },
+     {
+      "text": "And the pause had given the Russians time to rebuild. Three fronts now barred the way to Moscow, with at least 1,250,000 men.",
+      "caveat": "Ziemke and Bauer's figure for the West, Reserve and Bryansk Fronts together. They give Army Group Centre 1,929,000 men, many of them auxiliaries.",
+      "claims": [
+       "rp_pause",
+       "c171",
+       "c044"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "west"
+       },
+       {
+        "kind": "HOLD",
+        "force": "bryansk"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@moscow",
+        "text": "Three fronts: 1,250,000 men"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_state",
+       "said": "The time factor favours the Russians",
+       "verdict": "BORNE_OUT"
+      },
+      "tally": [
+       {
+        "label": "Soviet fronts before Moscow",
+        "value": "at least 1,250,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The autumn",
+    "when": "30 September to 5 December 1941",
+    "light": "DAY",
+    "frame": {
+     "center": "@cam_centre",
+     "spanKm": 640
+    },
+    "shots": [
+     {
+      "text": "On the thirtieth of September Guderian struck from Glukhov for Orel. Two days later the other two panzer groups went in from Roslavl and Velizh.",
+      "caveat": "The US Army's study; Ziemke and Bauer date the offensive from 2 October. Orel was the sweep's direction: the claim does not say when the town was reached.",
+      "claims": [
+       "rp_jumpoff",
+       "c205",
+       "rp_assembly"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@orel",
+        "pace": "CHARGE"
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz4",
+        "to": "@pz4_1",
+        "pace": "CHARGE",
+        "start": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz3",
+        "to": "@pz3_1",
+        "pace": "CHARGE",
+        "start": 0.5
+       },
+       {
+        "kind": "NOTE",
+        "at": "@glukhov",
+        "text": "30 September"
+       }
+      ]
+     },
+     {
+      "text": "Within a week they had six Soviet armies encircled west of Vyazma. But the first snow fell on the night of the sixth of October.",
+      "caveat": "Ziemke and Bauer. Where the two groups met is drawn approximately, east of Vyazma.",
+      "claims": [
+       "c149",
+       "c206"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz3",
+        "to": "@vyazma_n",
+        "end": 0.6
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz4",
+        "to": "@vyazma_s",
+        "end": 0.6
+       },
+       {
+        "kind": "LOSS",
+        "force": "west",
+        "severity": "RUINOUS",
+        "start": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@vyazma",
+        "text": "First snow: night of 6 October",
+        "start": 0.6
+       }
+      ]
+     },
+     {
+      "text": "On the fifth of December the panzer forces stood still before Moscow, held by the cold. That day and the next the Soviet counter-offensive began, from an army the Germans had put at 160 divisions and which had 279.",
+      "caveat": "Ziemke and Bauer. The German estimate was made in November; the 279 divisions, with 93 brigades, are the Soviet figure for 1 December. The claim names no places: the panzer forces are drawn short of Moscow, approximately.",
+      "claims": [
+       "c155",
+       "c209",
+       "c098"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pz3",
+        "to": "@mosc_nw",
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz4",
+        "to": "@mosc_w",
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "pz2",
+        "to": "@mosc_s",
+        "end": 0.5
+       },
+       {
+        "kind": "ENTER",
+        "force": "counter",
+        "from": "@moscow",
+        "to": "@counter",
+        "start": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@moscow",
+        "text": "5 and 6 December",
+        "start": 0.6
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_enemy",
+       "said": "Our estimates indicated that the Soviets did not have the strategic reserves to replace the armies destroyed on the frontier.",
+       "verdict": "WRONG"
+      },
+      "tally": [
+       {
+        "label": "Soviet divisions, 1 December",
+        "value": "279 (German estimate: 160)",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "The Kiev pocket was destroyed and Leningrad cut off by land; the drive on Moscow opened six weeks late and stood still before the city on 5 December.",
+   "claims": [
+    "c146",
+    "rp_schluesselburg",
+    "rp_sixweeks",
+    "c155"
+   ]
+  }
+ }
+}

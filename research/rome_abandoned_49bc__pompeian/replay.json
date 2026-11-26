@@ -1,0 +1,1615 @@
+{
+ "briefingId": "rome_abandoned_49bc__pompeian",
+ "places": {
+  "rome": {
+   "lat": 41.89332,
+   "lon": 12.482932,
+   "label": "Rome",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "ariminum": {
+   "lat": 44.059389,
+   "lon": 12.568437,
+   "label": "Ariminum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "arim_in": {
+   "lat": 44.066,
+   "lon": 12.585,
+   "label": "Ariminum",
+   "from": "research/civil_war_49bc__common/gazetteer.md; offset so two forces do not stack"
+  },
+  "rubicon": {
+   "lat": 44.0926,
+   "lon": 12.39599,
+   "label": "Rubicon (traditional site)",
+   "from": "research/civil_war_49bc__common/gazetteer.md: the Roman bridge at Savignano; which stream was the Rubicon is disputed"
+  },
+  "rub_n": {
+   "lat": 44.104,
+   "lon": 12.378,
+   "label": "Provincial bank",
+   "from": "the briefing's setting; drawn beside the traditional site"
+  },
+  "rub_s": {
+   "lat": 44.086,
+   "lon": 12.412,
+   "label": "Italian bank",
+   "from": "drawn beside the traditional site"
+  },
+  "hort": {
+   "lat": 44.076,
+   "lon": 12.482,
+   "label": "Road to Ariminum",
+   "from": "the briefing's zone_hortensius plot"
+  },
+  "pisaurum": {
+   "lat": 43.909811,
+   "lon": 12.913123,
+   "label": "Pisaurum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "fanum": {
+   "lat": 43.842417,
+   "lon": 13.014663,
+   "label": "Fanum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "ancona": {
+   "lat": 43.617014,
+   "lon": 13.517098,
+   "label": "Ancona",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "auximum": {
+   "lat": 43.486136,
+   "lon": 13.482407,
+   "label": "Auximum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "aux_camp": {
+   "lat": 43.515,
+   "lon": 13.5,
+   "label": "Before Auximum",
+   "from": "drawn: Caesar \"proceeds to Auximum\""
+  },
+  "aux_way": {
+   "lat": 43.4,
+   "lon": 13.42,
+   "label": "From Auximum",
+   "from": "drawn: where Varus was overtaken is not given"
+  },
+  "picenum": {
+   "lat": 43.33,
+   "lon": 13.56,
+   "label": "Picenum",
+   "from": "drawn: where the Twelfth overtook Caesar is not given"
+  },
+  "picenum2": {
+   "lat": 43.4,
+   "lon": 13.62,
+   "label": "Picenum",
+   "from": "drawn"
+  },
+  "cingulum": {
+   "lat": 43.373841,
+   "lon": 13.216313,
+   "label": "Cingulum",
+   "from": "npm run -s gaz -- find ITALIA \"Cingoli\" (node/70981451)"
+  },
+  "arretium": {
+   "lat": 43.462896,
+   "lon": 11.878167,
+   "label": "Arretium",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "iguvium": {
+   "lat": 43.35176,
+   "lon": 12.577296,
+   "label": "Iguvium",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "igu_in": {
+   "lat": 43.37,
+   "lon": 12.6,
+   "label": "Iguvium",
+   "from": "research/civil_war_49bc__common/gazetteer.md; offset"
+  },
+  "igu_way": {
+   "lat": 43.22,
+   "lon": 12.62,
+   "label": "From Iguvium",
+   "from": "drawn: the road Thermus took is not given"
+  },
+  "asculum": {
+   "lat": 42.854619,
+   "lon": 13.575504,
+   "label": "Asculum",
+   "from": "npm run -s gaz -- find ITALIA \"Ascoli Piceno\" (node/70978814)"
+  },
+  "asc_a": {
+   "lat": 42.885,
+   "lon": 13.6,
+   "label": "Before Asculum",
+   "from": "drawn"
+  },
+  "asc_b": {
+   "lat": 42.905,
+   "lon": 13.555,
+   "label": "Before Asculum",
+   "from": "drawn"
+  },
+  "asc_way": {
+   "lat": 42.55,
+   "lon": 13.7,
+   "label": "Towards Corfinium",
+   "from": "drawn: Vibullius took Spinther's men on to Corfinium"
+  },
+  "corfinium": {
+   "lat": 42.124175,
+   "lon": 13.842489,
+   "label": "Corfinium",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "camp1a": {
+   "lat": 42.131,
+   "lon": 13.868,
+   "label": "Caesar's first camp",
+   "from": "rp_02: \"close to the wall\"; the side is not given and is drawn"
+  },
+  "camp1b": {
+   "lat": 42.143,
+   "lon": 13.843,
+   "label": "Caesar's first camp",
+   "from": "rp_02; drawn"
+  },
+  "camp2": {
+   "lat": 42.108,
+   "lon": 13.822,
+   "label": "Second camp (Curio)",
+   "from": "rp_02: \"the other side of the town\"; drawn"
+  },
+  "corf_n": {
+   "lat": 42.3,
+   "lon": 13.8,
+   "label": "From the north",
+   "from": "drawn: the Eighth legion's road is not given"
+  },
+  "sulmo": {
+   "lat": 42.047423,
+   "lon": 13.927011,
+   "label": "Sulmo",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "teanum": {
+   "lat": 41.251084,
+   "lon": 14.067151,
+   "label": "Teanum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "capua": {
+   "lat": 41.079906,
+   "lon": 14.256419,
+   "label": "Capua",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "appia": {
+   "lat": 41.47,
+   "lon": 13.2,
+   "label": "On the road south",
+   "from": "drawn"
+  },
+  "luceria": {
+   "lat": 41.508273,
+   "lon": 15.337647,
+   "label": "Luceria",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "luc_in": {
+   "lat": 41.53,
+   "lon": 15.37,
+   "label": "Luceria",
+   "from": "research/civil_war_49bc__common/gazetteer.md; offset"
+  },
+  "larinum": {
+   "lat": 41.80057,
+   "lon": 14.910742,
+   "label": "Larinum",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "apulia1": {
+   "lat": 41.56,
+   "lon": 15.27,
+   "label": "Apulia",
+   "from": "Caesar \"arrives in Apulia\" through the Larinates; the halting place is drawn"
+  },
+  "apulia2": {
+   "lat": 41.66,
+   "lon": 15.12,
+   "label": "Apulia",
+   "from": "drawn"
+  },
+  "apulia3": {
+   "lat": 41.75,
+   "lon": 15.0,
+   "label": "Apulia",
+   "from": "drawn"
+  },
+  "canusium": {
+   "lat": 41.219631,
+   "lon": 16.067466,
+   "label": "Canusium",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "brundisium": {
+   "lat": 40.637541,
+   "lon": 17.945496,
+   "label": "Brundisium",
+   "from": "research/civil_war_49bc__common/gazetteer.md"
+  },
+  "dyrr": {
+   "lat": 41.0,
+   "lon": 18.95,
+   "label": "Towards Dyrrachium",
+   "from": "direction drawn: Dyrrachium (Durres) lies across the Adriatic, east of the chart"
+  },
+  "channel": {
+   "lat": 40.644803,
+   "lon": 17.951742,
+   "label": "Harbour mouth",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): locality \"Canale Pigonati\" (node/8686999796), today's entrance channel"
+  },
+  "mole_n0": {
+   "lat": 40.6457,
+   "lon": 17.9506,
+   "label": "North shore of the mouth",
+   "from": "drawn beside the channel"
+  },
+  "mole_n1": {
+   "lat": 40.6451,
+   "lon": 17.9514,
+   "label": "Mole, north",
+   "from": "rp_07; drawn"
+  },
+  "mole_s0": {
+   "lat": 40.6439,
+   "lon": 17.9529,
+   "label": "South shore of the mouth",
+   "from": "drawn beside the channel"
+  },
+  "mole_s1": {
+   "lat": 40.6445,
+   "lon": 17.9521,
+   "label": "Mole, south",
+   "from": "rp_07; drawn"
+  },
+  "camp_w": {
+   "lat": 40.6338,
+   "lon": 17.9348,
+   "label": "Before the walls",
+   "from": "drawn on the landward side, outside today's Porta Mesagne (npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119))"
+  },
+  "camp_n": {
+   "lat": 40.6472,
+   "lon": 17.9492,
+   "label": "North shore",
+   "from": "drawn at the head of the northern mole"
+  },
+  "camp_s": {
+   "lat": 40.6428,
+   "lon": 17.9547,
+   "label": "South shore",
+   "from": "drawn at the head of the southern mole"
+  },
+  "quay": {
+   "lat": 40.6402,
+   "lon": 17.9492,
+   "label": "Off the town",
+   "from": "drawn: Pompey's anchorage is not given"
+  },
+  "quay2": {
+   "lat": 40.6396,
+   "lon": 17.9476,
+   "label": "Waterfront",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): Piazza delle Capitanerie di Porto / Via del Mare"
+  },
+  "towers": {
+   "lat": 40.6436,
+   "lon": 17.9504,
+   "label": "Inside the mouth",
+   "from": "rp_08: \"close to Caesar's works\"; drawn"
+  },
+  "outer": {
+   "lat": 40.6535,
+   "lon": 17.9625,
+   "label": "Outer roads",
+   "from": "drawn: out through the mouth"
+  },
+  "town_n": {
+   "lat": 40.635,
+   "lon": 17.942,
+   "label": "In the town",
+   "from": "drawn"
+  },
+  "f_river": {
+   "lat": 44.085,
+   "lon": 12.47,
+   "label": "The Rubicon and Ariminum",
+   "from": "frame"
+  },
+  "f_north": {
+   "lat": 43.35,
+   "lon": 12.75,
+   "label": "Umbria and Picenum",
+   "from": "frame"
+  },
+  "f_italy": {
+   "lat": 42.35,
+   "lon": 14.35,
+   "label": "Central Italy",
+   "from": "frame"
+  },
+  "f_rome": {
+   "lat": 41.55,
+   "lon": 13.45,
+   "label": "Rome to Capua",
+   "from": "frame"
+  },
+  "f_camp": {
+   "lat": 41.45,
+   "lon": 14.55,
+   "label": "Campania and Apulia",
+   "from": "frame"
+  },
+  "f_corf": {
+   "lat": 42.092,
+   "lon": 13.885,
+   "label": "Corfinium and Sulmo",
+   "from": "frame"
+  },
+  "f_relief": {
+   "lat": 41.85,
+   "lon": 14.6,
+   "label": "Corfinium to Luceria",
+   "from": "frame"
+  },
+  "f_south": {
+   "lat": 41.35,
+   "lon": 15.95,
+   "label": "Apulia",
+   "from": "frame"
+  },
+  "f_harb": {
+   "lat": 40.6415,
+   "lon": 17.9475,
+   "label": "Brundisium harbour",
+   "from": "frame"
+  },
+  "h0": {
+   "lat": 40.6452,
+   "lon": 17.95,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h1": {
+   "lat": 40.6442,
+   "lon": 17.947,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h2": {
+   "lat": 40.644,
+   "lon": 17.94,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h3": {
+   "lat": 40.6425,
+   "lon": 17.933,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h4": {
+   "lat": 40.6405,
+   "lon": 17.929,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h5": {
+   "lat": 40.6392,
+   "lon": 17.932,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h6": {
+   "lat": 40.6408,
+   "lon": 17.9372,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h7": {
+   "lat": 40.6412,
+   "lon": 17.9423,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h8": {
+   "lat": 40.6422,
+   "lon": 17.944,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h9": {
+   "lat": 40.6413,
+   "lon": 17.9468,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h10": {
+   "lat": 40.6406,
+   "lon": 17.9477,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h11": {
+   "lat": 40.6394,
+   "lon": 17.9486,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h12": {
+   "lat": 40.636,
+   "lon": 17.948,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h13": {
+   "lat": 40.6328,
+   "lon": 17.947,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h14": {
+   "lat": 40.631,
+   "lon": 17.9462,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h15": {
+   "lat": 40.633,
+   "lon": 17.95,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h16": {
+   "lat": 40.637,
+   "lon": 17.9515,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h17": {
+   "lat": 40.641,
+   "lon": 17.952,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  },
+  "h18": {
+   "lat": 40.6438,
+   "lon": 17.9512,
+   "label": "Harbour shore (sketch)",
+   "from": "npm run -s gaz -- find ITALIA_BRUNDISIUM (OpenStreetMap, extract sud-261119): sketched between the Monumento al Marinaio, Via Amerigo Vespucci, Castello Svevo, Largo Sciabiche, Via Lenio Flacco, the Colonne Romane, Via Dogana, Via del Mare and Via Spalato"
+  }
+ },
+ "replay": {
+  "title": "Out of Italy",
+  "otherwise": {
+   "text": "History records a different order. Pompey left Rome that evening, ordered every senator to follow him, and went south towards the legions in Apulia. He judged that he had not the means to hold the city, and that the war could be carried on more easily from Campania.",
+   "claims": [
+    "c016",
+    "c015",
+    "c202",
+    "c019"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "xiii",
+    "label": "Caesar: Thirteenth legion",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "strength": 5000,
+    "position": "@ariminum",
+    "featureId": "unit_ariminum",
+    "claims": [
+     "c113",
+     "c314"
+    ]
+   },
+   {
+    "forceId": "antony",
+    "label": "Antony, five cohorts",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@arretium",
+    "featureId": "site_arretium",
+    "claims": [
+     "c314",
+     "rp_03"
+    ]
+   },
+   {
+    "forceId": "curio",
+    "label": "Curio, three cohorts",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "rp_01"
+    ]
+   },
+   {
+    "forceId": "xii",
+    "label": "Twelfth legion",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "c269"
+    ]
+   },
+   {
+    "forceId": "viii",
+    "label": "Eighth legion and new levies",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "c335"
+    ]
+   },
+   {
+    "forceId": "pompey",
+    "label": "Pompey",
+    "allegiance": "FRIENDLY",
+    "kind": "PEOPLE",
+    "position": "@rome",
+    "claims": [
+     "c015",
+     "c016"
+    ]
+   },
+   {
+    "forceId": "senate",
+    "label": "Consuls and Senate",
+    "allegiance": "FRIENDLY",
+    "kind": "PEOPLE",
+    "position": "@rome",
+    "featureId": "site_rome",
+    "claims": [
+     "c418",
+     "c015"
+    ]
+   },
+   {
+    "forceId": "legions",
+    "label": "Pompey's two legions",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "strength": 7000,
+    "position": "@luc_in",
+    "featureId": "zone_legions",
+    "claims": [
+     "c367",
+     "c274",
+     "c015"
+    ]
+   },
+   {
+    "forceId": "thermus",
+    "label": "Thermus's cohorts",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@iguvium",
+    "claims": [
+     "c333"
+    ]
+   },
+   {
+    "forceId": "varus",
+    "label": "Attius Varus's cohorts",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@auximum",
+    "claims": [
+     "c331"
+    ]
+   },
+   {
+    "forceId": "spinther",
+    "label": "Lentulus Spinther, ten cohorts",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@asculum",
+    "claims": [
+     "c277"
+    ]
+   },
+   {
+    "forceId": "domitius",
+    "label": "Domitius's cohorts",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@corfinium",
+    "claims": [
+     "c278",
+     "c184"
+    ]
+   },
+   {
+    "forceId": "fleet",
+    "label": "Pompey's transports",
+    "allegiance": "FRIENDLY",
+    "kind": "TRANSPORT",
+    "claims": [
+     "rp_06",
+     "rp_09"
+    ]
+   },
+   {
+    "forceId": "towerships",
+    "label": "Tower ships",
+    "allegiance": "FRIENDLY",
+    "kind": "WARSHIP",
+    "claims": [
+     "rp_08"
+    ]
+   }
+  ],
+  "ground": {
+   "note": "Brundisium harbour, sketched. Caesar says only that he built piers and a dam from each shore where the mouth was narrowest and moored rafts beyond them: the moles are drawn at today's entrance channel (Canale Pigonati), and the harbour is today's shore, sketched from OpenStreetMap, not the shore of 49 BC. The chart's own coast is too coarse to show the harbour.",
+   "claims": [
+    "rp_07"
+   ],
+   "marks": [
+    {
+     "shape": "AREA",
+     "points": [
+      "@h0",
+      "@h1",
+      "@h2",
+      "@h3",
+      "@h4",
+      "@h5",
+      "@h6",
+      "@h7",
+      "@h8",
+      "@h9",
+      "@h10",
+      "@h11",
+      "@h12",
+      "@h13",
+      "@h14",
+      "@h15",
+      "@h16",
+      "@h17",
+      "@h18"
+     ],
+     "label": "Inner harbour (today's shore, sketched)"
+    },
+    {
+     "shape": "LINE",
+     "points": [
+      "@mole_n0",
+      "@mole_n1"
+     ],
+     "label": "Caesar's mole and rafts",
+     "allegiance": "ENEMY"
+    },
+    {
+     "shape": "LINE",
+     "points": [
+      "@mole_s0",
+      "@mole_s1"
+     ],
+     "label": "Caesar's mole",
+     "allegiance": "ENEMY"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "title": "The city abandoned",
+    "when": "17 and 18 January",
+    "light": "DUSK",
+    "frame": {
+     "center": "@f_rome",
+     "spanKm": 210
+    },
+    "shots": [
+     {
+      "text": "Pompey proclaimed a state of civil war and ordered every senator to follow him. Late that evening he left Rome for the legions in Apulia.",
+      "caveat": "Plutarch for the edict and the hour; Caesar for where he was bound; Holmes (1923) for the date. Appian has him go to take command at Capua. His road is drawn.",
+      "claims": [
+       "c016",
+       "c015",
+       "c152",
+       "c020"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pompey",
+        "to": "@appia"
+       }
+      ]
+     },
+     {
+      "text": "Next day the consul Lentulus opened the inner treasury, heard that Caesar's cavalry had come, and fled. Marcellus and most of the magistrates went after him, and the money stayed behind.",
+      "caveat": "Caesar's account of the flight; he says no one thought himself safe short of Capua. Cicero wrote on 26 January that the public money had been left for Caesar.",
+      "claims": [
+       "c418",
+       "c015",
+       "c163",
+       "c161"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "senate",
+        "to": "@capua",
+        "via": [
+         "@appia"
+        ]
+       },
+       {
+        "kind": "MOVE",
+        "force": "pompey",
+        "to": "@teanum",
+        "start": 0,
+        "end": 0.7
+       },
+       {
+        "kind": "NOTE",
+        "at": "@rome",
+        "text": "The treasury left behind"
+       }
+      ]
+     },
+     {
+      "text": "The report was false. Caesar was not marching on Rome: he had one legion, five thousand foot and three hundred horse.",
+      "caveat": "Plutarch calls the report false and gives the numbers, as Appian does. Mommsen notes that Caesar, once in Italy, chose to march against the legions at Luceria and not on Rome.",
+      "claims": [
+       "c113",
+       "c368",
+       "c418"
+      ],
+      "frame": {
+       "center": "@f_italy",
+       "spanKm": 450
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@ariminum",
+        "text": "Caesar: one legion"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@rome",
+        "text": "The treasury left behind"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Caesar's army in Italy",
+        "value": "one legion: 5,000 foot, 300 horse",
+        "allegiance": "ENEMY"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_news",
+       "said": "It says he is marching directly upon Rome with all his forces.",
+       "verdict": "WRONG"
+      }
+     },
+     {
+      "text": "But the towns were gone, as reported. Antony held Arretium with five cohorts, and Pisaurum, Fanum and Ancona had a cohort each.",
+      "caveat": "Caesar's own distribution, which he places after the talks failed; Holmes has the four towns secured by 15 January.",
+      "claims": [
+       "c314",
+       "c156"
+      ],
+      "frame": {
+       "center": "@f_north",
+       "spanKm": 300
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@pisaurum",
+        "text": "One cohort"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@fanum",
+        "text": "One cohort"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@ancona",
+        "text": "One cohort"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@arretium",
+        "text": "Five cohorts"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_news",
+       "said": "Pisaurum, Ancona and Arretium are reported taken, one after another.",
+       "verdict": "BORNE_OUT"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Campania",
+    "when": "23 January to mid-February",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_camp",
+     "spanKm": 250
+    },
+    "shots": [
+     {
+      "text": "At Teanum on 23 January Caesar's terms reached Pompey and the consuls: Pompey to go to his provinces, both to disband. They accepted, if Caesar first gave up the towns he had taken, and nothing came of it.",
+      "caveat": "Cicero for the day, the place and the answer. Caesar complained that the reply fixed no date for Pompey's going and refused a meeting.",
+      "claims": [
+       "c179",
+       "c135",
+       "c139",
+       "c328"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@teanum",
+        "text": "23 January: Caesar's terms answered"
+       }
+      ]
+     },
+     {
+      "text": "The levy failed. In Campania the settlers hung back, and by early February no recruiting officer dared show his face with Caesar so near.",
+      "caveat": "Cicero's letters of 25 January and 8 February.",
+      "claims": [
+       "c129",
+       "c183"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@capua",
+        "text": "The levy fails"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_senate",
+       "said": "You thought you could speedily assemble those previously levied, thirty thousand in number.",
+       "verdict": "WRONG"
+      }
+     },
+     {
+      "text": "Pompey went on to Luceria, to the two legions that had been Caesar's. He could keep only fourteen cohorts of them together, and doubted their loyalty.",
+      "caveat": "Cicero heard on 5 February that Pompey was at Luceria; the fourteen cohorts are from Pompey's own letter to the consuls of 17 February. Mommsen reckoned the two legions at 7,000 men; no ancient count survives.",
+      "claims": [
+       "c274",
+       "c185",
+       "c131",
+       "c367"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "pompey",
+        "to": "@luceria",
+        "start": 0,
+        "end": 0.8
+       },
+       {
+        "kind": "LEAVE",
+        "force": "pompey",
+        "start": 0.85,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@luceria",
+        "text": "Fourteen cohorts, of doubtful loyalty"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Pompey's legions in Italy",
+        "value": "14 cohorts kept together",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Picenum",
+    "when": "Late January and February",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_north",
+     "spanKm": 300
+    },
+    "shots": [
+     {
+      "text": "In the north his officers lost their men. Thermus fled Iguvium and his cohorts went home; Varus left Auximum and his deserted him.",
+      "caveat": "Caesar's account: Curio took Iguvium with three cohorts, and Caesar himself marched on Auximum, whose council would not shut him out. He gives no days.",
+      "claims": [
+       "c333",
+       "rp_01",
+       "c331"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "curio",
+        "from": "@pisaurum",
+        "to": "@igu_in",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "ROUT",
+        "force": "thermus",
+        "to": "@igu_way",
+        "start": 0.15,
+        "end": 0.4
+       },
+       {
+        "kind": "DESTROY",
+        "force": "thermus",
+        "how": "DISPERSED",
+        "start": 0.4,
+        "end": 0.55
+       },
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@aux_camp",
+        "via": [
+         "@pisaurum",
+         "@fanum",
+         "@ancona"
+        ],
+        "start": 0.2,
+        "end": 0.75
+       },
+       {
+        "kind": "ROUT",
+        "force": "varus",
+        "to": "@aux_way",
+        "start": 0.6,
+        "end": 0.85
+       },
+       {
+        "kind": "DESTROY",
+        "force": "varus",
+        "how": "DISPERSED",
+        "start": 0.85,
+        "end": 1
+       }
+      ],
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "log_army",
+       "said": "They said his soldiers longed for their homes and would change to your side as soon as they crossed the Alps.",
+       "verdict": "WRONG"
+      }
+     },
+     {
+      "text": "The Twelfth legion joined Caesar in Picenum. At Asculum Lentulus Spinther fled, and most of his ten cohorts left him on the march.",
+      "caveat": "Caesar's account; where the Twelfth overtook him is not given. Vibullius Rufus took over what was left of Spinther's men and brought thirteen cohorts in all to Domitius at Corfinium.",
+      "claims": [
+       "c269",
+       "c277",
+       "c332",
+       "c278"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "xii",
+        "from": "@ancona",
+        "to": "@picenum2",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@asc_a",
+        "start": 0.3,
+        "end": 0.8
+       },
+       {
+        "kind": "MOVE",
+        "force": "xii",
+        "to": "@asc_b",
+        "start": 0.4,
+        "end": 0.85
+       },
+       {
+        "kind": "ROUT",
+        "force": "spinther",
+        "to": "@asc_way",
+        "start": 0.5,
+        "end": 0.85
+       },
+       {
+        "kind": "LOSS",
+        "force": "spinther",
+        "severity": "RUINOUS",
+        "start": 0.6,
+        "end": 0.85
+       },
+       {
+        "kind": "LEAVE",
+        "force": "spinther",
+        "to": "@corfinium",
+        "start": 0.87,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "Caesar's army in Italy",
+        "value": "two legions",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Corfinium",
+    "when": "February",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_corf",
+     "spanKm": 22
+    },
+    "shots": [
+     {
+      "text": "Pompey expected Domitius to bring his cohorts south to Luceria. Domitius stayed in Corfinium with some thirty, and Caesar camped close under its wall.",
+      "caveat": "Caesar counts about twenty cohorts of Domitius's own and thirteen brought in by Vibullius; Pompey's letter of 10 February says twelve and fourteen, and shows he expected them to march to him. Which side of the town the camps lay on is not recorded: they are drawn.",
+      "claims": [
+       "c184",
+       "c278",
+       "rp_02"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@camp1a",
+        "start": 0,
+        "end": 0.8
+       },
+       {
+        "kind": "MOVE",
+        "force": "xii",
+        "to": "@camp1b",
+        "start": 0.1,
+        "end": 0.9
+       }
+      ],
+      "tally": [
+       {
+        "label": "Domitius at Corfinium",
+        "value": "some 30 cohorts",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Sulmo opened its gates to Antony. Then the Eighth legion came up with twenty-two more cohorts, and Caesar began to wall the town in.",
+      "caveat": "Caesar's account: Sulmo, seven miles off, had a garrison of seven cohorts, and the Eighth came three days after. Antony had rejoined Caesar from Arretium; no source says when.",
+      "claims": [
+       "rp_03",
+       "c335",
+       "rp_02"
+      ],
+      "events": [
+       {
+        "kind": "LEAVE",
+        "force": "antony",
+        "start": 0,
+        "end": 0.02
+       },
+       {
+        "kind": "ENTER",
+        "force": "antony",
+        "from": "@camp1a",
+        "to": "@sulmo",
+        "start": 0.03,
+        "end": 0.35
+       },
+       {
+        "kind": "NOTE",
+        "at": "@sulmo",
+        "text": "Gates opened: seven cohorts go over"
+       },
+       {
+        "kind": "LEAVE",
+        "force": "antony",
+        "to": "@camp1a",
+        "start": 0.4,
+        "end": 0.6
+       },
+       {
+        "kind": "ENTER",
+        "force": "viii",
+        "from": "@corf_n",
+        "to": "@camp2",
+        "start": 0.45,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@camp2",
+        "text": "Second camp; earthwork begun"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Caesar's army in Italy",
+        "value": "three legions and 22 new cohorts",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "Domitius called for help. Pompey wrote back that he would not risk a battle with such soldiers, that Domitius had gone in against his advice, and that he must break out if he could.",
+      "caveat": "Caesar's report of the reply, and Pompey's own letters to Domitius and to the consuls of 17 February.",
+      "claims": [
+       "c337",
+       "c189",
+       "c185"
+      ],
+      "frame": {
+       "center": "@f_relief",
+       "spanKm": 210
+      },
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@luceria",
+        "text": "Pompey: no relief"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@corfinium",
+        "text": "Corfinium invested"
+       }
+      ]
+     },
+     {
+      "text": "He could not. His own soldiers found that he meant to slip away, seized him, and offered Caesar the town.",
+      "caveat": "Caesar's account. Appian has the townspeople seize Domitius at the gates as he tried to escape.",
+      "claims": [
+       "c338",
+       "c337",
+       "c343"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@corfinium",
+        "text": "Domitius held by his own men"
+       },
+       {
+        "kind": "HOLD",
+        "force": "domitius"
+       }
+      ]
+     },
+     {
+      "text": "Caesar let fifty senators, knights and officers go free, Domitius among them. The cohorts he swore in as his own.",
+      "caveat": "Caesar's account; he also gave Domitius back six million sesterces of public money.",
+      "claims": [
+       "c339",
+       "c340"
+      ],
+      "events": [
+       {
+        "kind": "DESTROY",
+        "force": "domitius",
+        "how": "SURRENDERED",
+        "start": 0.2,
+        "end": 0.8
+       },
+       {
+        "kind": "NOTE",
+        "at": "@corfinium",
+        "text": "Fifty senators and knights let go"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Domitius at Corfinium",
+        "value": "surrendered; the cohorts sworn to Caesar",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "To the sea",
+    "when": "21 February to early March",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_south",
+     "spanKm": 340
+    },
+    "shots": [
+     {
+      "text": "Pompey left Canusium for Brundisium on the morning of 21 February. Caesar left Corfinium that afternoon.",
+      "caveat": "Cicero for the day; Caesar for the route, Luceria to Canusium to Brundisium, and his own through the Larinates into Apulia. The tracks are drawn, and when the consuls reached Brundisium is not given.",
+      "claims": [
+       "rp_05",
+       "c292",
+       "c341"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "legions",
+        "to": "@brundisium",
+        "via": [
+         "@canusium"
+        ],
+        "start": 0,
+        "end": 0.85
+       },
+       {
+        "kind": "MOVE",
+        "force": "senate",
+        "to": "@quay2",
+        "start": 0,
+        "end": 0.85
+       },
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@apulia1",
+        "via": [
+         "@larinum"
+        ],
+        "start": 0.1,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "xii",
+        "to": "@apulia2",
+        "via": [
+         "@larinum"
+        ],
+        "start": 0.15,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "viii",
+        "to": "@apulia3",
+        "via": [
+         "@larinum"
+        ],
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@canusium",
+        "text": "Pompey leaves, 21 February"
+       }
+      ]
+     },
+     {
+      "text": "There were ships at Brundisium. Pompey sent the consuls ahead to Dyrrachium with thirty cohorts, and kept twenty to hold the town until the ships came back.",
+      "caveat": "Six legions, three of them veteran, and the twenty cohorts are Caesar's figures; he says only that the consuls had taken \"a great part of the army\". Thirty cohorts is Plutarch's number. The roads the armies took are not given and the tracks are drawn.",
+      "claims": [
+       "rp_06",
+       "c351",
+       "rp_09"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "fleet",
+        "to": "@quay",
+        "start": 0,
+        "end": 0.1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "senate",
+        "to": "@dyrr",
+        "start": 0.1,
+        "end": 0.6
+       },
+       {
+        "kind": "LEAVE",
+        "force": "fleet",
+        "to": "@dyrr",
+        "start": 0.12,
+        "end": 0.62
+       },
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@camp_w",
+        "via": [
+         "@canusium"
+        ],
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "xii",
+        "to": "@camp_n",
+        "via": [
+         "@canusium"
+        ],
+        "start": 0.32,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "viii",
+        "to": "@camp_s",
+        "via": [
+         "@canusium"
+        ],
+        "start": 0.34,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "Pompey in Brundisium",
+        "value": "20 cohorts",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "Caesar's army in Italy",
+        "value": "six legions",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The harbour",
+    "when": "March: nine days",
+    "light": "DAY",
+    "frame": {
+     "center": "@f_harb",
+     "spanKm": 2.8
+    },
+    "shots": [
+     {
+      "text": "Caesar arrived with six legions and no fleet. From each shore of the harbour's narrow mouth he began a mole, and in deeper water a line of anchored rafts with towers.",
+      "caveat": "Caesar's own description. The moles are drawn at today's harbour mouth and the shore is today's, sketched: where the camps stood is not recorded.",
+      "claims": [
+       "c351",
+       "rp_07",
+       "rp_11"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@channel",
+        "text": "Moles from both shores; rafts with towers"
+       }
+      ]
+     },
+     {
+      "text": "Pompey mounted three-storey towers on merchant ships and fought the works every day with slings and arrows.",
+      "caveat": "Caesar's account. Where the ships lay is drawn.",
+      "claims": [
+       "rp_08"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "towerships",
+        "from": "@quay",
+        "to": "@towers",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "towerships",
+        "at": "@mole_n1",
+        "weapon": "ARROWS",
+        "start": 0.4,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "xii",
+        "target": "towerships",
+        "weapon": "ARROWS",
+        "start": 0.45,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "viii",
+        "target": "towerships",
+        "weapon": "ARROWS",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@channel",
+        "text": "Moles from both shores; rafts with towers"
+       }
+      ]
+     },
+     {
+      "text": "On the ninth day, the moles half built, the transports returned.",
+      "caveat": "Caesar: \"nearly half the work\" and nine days.",
+      "claims": [
+       "rp_09"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "fleet",
+        "from": "@outer",
+        "to": "@quay",
+        "start": 0,
+        "end": 0.9
+       },
+       {
+        "kind": "MOVE",
+        "force": "towerships",
+        "to": "@quay2",
+        "pace": "WITHDRAW",
+        "start": 0.3,
+        "end": 0.9
+       },
+       {
+        "kind": "NOTE",
+        "at": "@channel",
+        "text": "Ninth day: the work half done"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The crossing",
+    "when": "Mid-March, at nightfall",
+    "light": "DUSK",
+    "frame": {
+     "center": "@f_harb",
+     "spanKm": 2.8
+    },
+    "shots": [
+     {
+      "text": "Pompey blocked the gates, trenched the streets and planted sharpened stakes. He left archers and slingers on the wall and embarked the cohorts in silence.",
+      "caveat": "Caesar's account; Plutarch tells the same of the trenches and stakes. Where the men embarked is drawn.",
+      "claims": [
+       "rp_09"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "legions",
+        "to": "@quay2",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@town_n",
+        "text": "Gates blocked, streets trenched and staked"
+       }
+      ]
+     },
+     {
+      "text": "At nightfall he weighed anchor. The men on the wall ran down at the signal and were taken off; two ships fouled Caesar's mole and were captured.",
+      "caveat": "Caesar gives no day. Matius and Trebatius wrote to Cicero that Pompey left with all his forces on 15 March and that Caesar entered the town next day; Holmes (1923) argues from Caesar's nine days for the 17th. Plutarch has every transport away except two with a few soldiers aboard.",
+      "claims": [
+       "rp_10",
+       "c196",
+       "c197"
+      ],
+      "events": [
+       {
+        "kind": "LEAVE",
+        "force": "fleet",
+        "to": "@outer",
+        "start": 0,
+        "end": 0.55
+       },
+       {
+        "kind": "LEAVE",
+        "force": "legions",
+        "to": "@outer",
+        "start": 0.02,
+        "end": 0.55
+       },
+       {
+        "kind": "LEAVE",
+        "force": "towerships",
+        "to": "@outer",
+        "start": 0.05,
+        "end": 0.55
+       },
+       {
+        "kind": "MOVE",
+        "force": "xiii",
+        "to": "@quay2",
+        "via": [
+         "@brundisium"
+        ],
+        "start": 0.35,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@mole_s1",
+        "text": "Two ships taken on the mole"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Pompey in Brundisium",
+        "value": "gone; two ships lost",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Pompey, the consuls and most of the Senate had abandoned first the city, then Italy, and crossed to Dyrrachium. Caesar had no ships to follow.",
+      "caveat": "The first sentence is Velleius's summing-up; Caesar says Pompey had collected every ship. Plutarch reckons that Caesar had become master of Italy in sixty days.",
+      "claims": [
+       "rp_13",
+       "rp_11",
+       "c354"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@brundisium",
+        "text": "Caesar enters Brundisium"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Pompey gave up Rome and then Italy, and carried the consuls and his army across the Adriatic to Dyrrachium.",
+   "claims": [
+    "rp_13",
+    "c196"
+   ]
+  }
+ }
+}

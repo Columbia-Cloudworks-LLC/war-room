@@ -1,0 +1,494 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0c151a;
+  --color-panel: #121d23;
+  --color-rule: #2a3a41;
+  --color-paper: #e8dfc6;
+  --color-paper-dim: #a39f89;
+  --color-sea: #10232d;
+  --color-land: #2d3829;
+  --color-coast: #94a17f;
+  --color-friendly: #86b9ea;
+  --color-enemy: #e8604f;
+  --color-notional: #d8cc8e;
+  --color-neutral: #bcd3db;
+  /* The fourth confidence tier, and every mark of inference. */
+  --color-speculative: #b79be0;
+  /* The fifth tier: a story told by poets, and the tag that says so. */
+  --color-legendary: #6fc7c2;
+  --color-lamp: #f2b441;
+  --color-role-weather: #9ccbe0;
+  --color-role-intel: #e8857a;
+  --color-role-logistics: #e3bd6a;
+  --color-role-ops: #a6c98f;
+  /* Map chrome: painted steel fittings, brass-lit from the top left. */
+  --color-gunmetal-hi: #5d6a5c;
+  --color-gunmetal: #2e3833;
+  --color-gunmetal-lo: #161d1a;
+  --color-khaki: #d8cfa8;
+
+  --font-slab: Rockwell, 'Roboto Slab', 'Zilla Slab', 'Bitstream Charter', Georgia, serif;
+  --font-hand: 'Bradley Hand', 'Segoe Print', 'Ink Free', 'Noteworthy', 'Lucida Handwriting', 'Comic Neue', cursive;
+  --font-type: 'American Typewriter', 'Courier Prime', 'Cutive Mono', 'Courier New', ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+:focus-visible {
+  outline: 2px solid var(--color-lamp);
+  outline-offset: 2px;
+}
+
+@layer components {
+  .room-btn {
+    @apply cursor-pointer rounded-sm border border-rule px-2.5 py-1 font-type text-sm text-paper-dim transition-colors hover:border-paper-dim hover:text-paper;
+  }
+  .icon-btn {
+    @apply grid h-9 w-9 cursor-pointer place-items-center rounded-sm border border-rule text-paper-dim transition-colors hover:border-paper-dim hover:text-paper;
+  }
+  /* An archive portrait as a photo print: thin coloured edge, cropped to the face. */
+  .likeness {
+    @apply block rounded-[2px] border-2 shadow-md shadow-black/40;
+  }
+  .order-btn {
+    @apply cursor-pointer rounded-sm bg-lamp px-4 py-2 font-slab text-base text-ink transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-35;
+  }
+  /* A side's button on the scenario screen: its flag from edge to edge, the name outlined over it. */
+  .flag-btn {
+    @apply relative min-h-12 cursor-pointer overflow-hidden rounded-sm border border-ink px-4 py-2.5 text-left font-slab text-base text-paper transition-[opacity,box-shadow] hover:shadow-[0_0_0_2px_var(--color-paper-dim)] disabled:cursor-not-allowed disabled:opacity-35 disabled:hover:shadow-none aria-pressed:shadow-[0_0_0_2px_var(--color-lamp)];
+  }
+  /* Light text over a flag of any colour: a dark outline drawn behind the letters. */
+  .on-flag {
+    color: var(--color-paper);
+    -webkit-text-stroke: 3px var(--color-ink);
+    letter-spacing: 0.015em;
+    paint-order: stroke fill;
+    text-shadow: 0 0 6px rgb(0 0 0 / 0.7);
+  }
+  .map-btn {
+    @apply h-8 w-8 cursor-pointer text-lg leading-none;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.12),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.5);
+  }
+  .map-btn + .map-btn {
+    border-top: 1px solid #000;
+  }
+  .map-btn:hover {
+    background: rgba(255, 255, 255, 0.09);
+  }
+  .map-btn:active {
+    box-shadow:
+      inset 1px 1px 0 rgba(0, 0, 0, 0.6),
+      inset -1px -1px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  /*
+   * Map chrome. A square, opaque steel panel: 1px black, a 2px band lit from
+   * the top left, 1px black, then a grained gunmetal fill. The frame is all
+   * inset, so a panel docked against the viewport edge keeps its whole bevel.
+   */
+  .hud-panel {
+    border: 1px solid #000;
+    border-radius: 0;
+    background-color: var(--color-gunmetal);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, #37423c 0%, #2a342f 55%, #212925 100%);
+    box-shadow:
+      inset 2px 2px 0 var(--color-gunmetal-hi),
+      inset -2px -2px 0 var(--color-gunmetal-lo),
+      inset 0 0 0 3px #000;
+    /* Clear of the 3px inset frame. */
+    padding: 3px;
+  }
+  /* The tab hanging off a panel's bottom edge: same frame, no top band. */
+  .hud-tab {
+    margin-top: -1px;
+    box-shadow:
+      inset 2px 0 0 var(--color-gunmetal-hi),
+      inset -2px -2px 0 var(--color-gunmetal-lo),
+      inset 3px 0 0 #000,
+      inset -3px -3px 0 #000;
+  }
+  /* A darker strip let into a panel, with a 1px highlight along its top. */
+  .hud-plate {
+    background: #121815;
+    border: 1px solid #000;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.16),
+      inset 0 -1px 0 rgba(0, 0, 0, 0.6);
+  }
+  /* A picture let into a panel (portrait, flag): bevel and shading are laid over the image. */
+  .hud-frame {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #000;
+    border-radius: 0;
+    background: #121815;
+  }
+  .hud-frame::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    box-shadow:
+      inset 1px 1px 0 rgba(255, 255, 255, 0.18),
+      inset -1px -1px 0 rgba(0, 0, 0, 0.6),
+      inset 0 0 9px rgba(0, 0, 0, 0.75);
+  }
+  .hud-portrait::after {
+    background: radial-gradient(ellipse at 50% 38%, transparent 52%, rgba(0, 0, 0, 0.5) 100%);
+  }
+  /* A flag is cloth, not a lit panel: whites are taken down to bunting, and a weave and
+     soft hanging folds are laid over the whole field so a plain one does not read as a blank box. */
+  .hud-flag img {
+    filter: brightness(0.84) sepia(0.14) saturate(0.92);
+  }
+  .hud-flag::after {
+    background:
+      repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.09) 0 1px, transparent 1px 3px),
+      repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.06) 0 1px, transparent 1px 3px),
+      linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.1) 0%,
+        rgba(255, 255, 255, 0.1) 9%,
+        rgba(0, 0, 0, 0.14) 24%,
+        rgba(255, 255, 255, 0.08) 38%,
+        rgba(0, 0, 0, 0.16) 55%,
+        rgba(255, 255, 255, 0.1) 70%,
+        rgba(0, 0, 0, 0.2) 86%,
+        rgba(0, 0, 0, 0.3) 100%
+      ),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, transparent 40%, rgba(0, 0, 0, 0.22) 100%);
+  }
+  /* One tint for every portrait, so monochrome prints and colour photographs sit together. */
+  .portrait-tint {
+    filter: grayscale(1) sepia(0.28) contrast(1.08) brightness(0.96);
+  }
+  .inquiry {
+    @apply flex w-full cursor-pointer items-start gap-2.5 rounded-sm border border-rule px-3 py-2 text-left font-type text-sm transition-colors hover:border-paper-dim;
+  }
+  /* Inline keyword anchor: wax-pencil underline in the colour of the officer it leads to. */
+  .anchor {
+    @apply cursor-pointer;
+    color: var(--anchor);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    font: inherit;
+  }
+  .cite {
+    @apply ml-0.5 cursor-pointer text-paper-dim no-underline hover:text-lamp;
+  }
+  .anchor:hover {
+    background: color-mix(in srgb, var(--anchor) 18%, transparent);
+  }
+}
+
+.sentence-wait {
+  opacity: 0.5;
+  transition: opacity 0.3s;
+}
+.sentence-now {
+  background: color-mix(in srgb, var(--color-lamp) 13%, transparent);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: opacity 0.3s;
+}
+
+@keyframes reticle-lock {
+  from {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  to {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+.reticle-lock {
+  animation: reticle-lock 0.7s ease-out both;
+}
+@keyframes plot-in {
+  from {
+    opacity: 0;
+  }
+}
+.plot-in {
+  animation: plot-in 0.9s ease-out 0.5s both;
+}
+@keyframes gate-in {
+  from {
+    opacity: 0;
+    transform: scaleY(0.96);
+  }
+}
+.gate-in {
+  animation: gate-in 0.35s ease-out both;
+}
+
+
+/* Staging: wax-pencil gestures, the focus halo and the exhibit tray. */
+@keyframes pencil-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.pencil-draw {
+  stroke-dasharray: 1;
+  animation: pencil-draw 0.9s ease-in-out 0.25s both;
+}
+@keyframes pencil-land {
+  from {
+    opacity: 0;
+  }
+}
+.pencil-land {
+  animation: pencil-land 0.4s ease-out 1s both;
+}
+/* Marks that are simply laid down: a track, an earlier event, its date slip. */
+.pencil-fade {
+  animation: pencil-land 0.5s ease-out 0.1s both;
+}
+@keyframes focus-pulse {
+  from {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.55;
+  }
+}
+/* A herd's mobs wander a little while the chart is up (see Herd.tsx). */
+@keyframes herd-drift {
+  50% {
+    transform: translate(var(--herd-dx), var(--herd-dy));
+  }
+}
+.herd-drift {
+  animation: herd-drift 9s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .herd-drift {
+    animation: none;
+  }
+}
+.focus-pulse {
+  animation: focus-pulse 1.4s ease-out both;
+}
+/* Weather comes up over the chart (see Weather.tsx). */
+@keyframes weather-in {
+  from {
+    opacity: 0;
+  }
+}
+.weather-in {
+  animation: weather-in 0.7s ease-out both;
+}
+@keyframes exhibit-in {
+  from {
+    opacity: 0;
+    transform: translateX(2.5rem) rotate(1.2deg);
+  }
+}
+.exhibit-in {
+  animation: exhibit-in 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes exhibit-out {
+  to {
+    opacity: 0;
+    transform: translateX(2.5rem) rotate(-1deg);
+  }
+}
+.exhibit-out {
+  animation: exhibit-out 0.3s ease-in both;
+}
+.paper-slip {
+  background: linear-gradient(175deg, #efe6cb, #e2d6b4);
+  box-shadow:
+    0 1px 0 #fff6 inset,
+    0 6px 18px #0008;
+  transform: rotate(-0.5deg);
+}
+.slip-line,
+.slip-row {
+  transition:
+    opacity 0.4s,
+    background-color 0.4s;
+}
+.slip-line[data-picked='true'],
+.slip-row[data-picked='true'] {
+  background: #a8431b26;
+  box-shadow: inset 3px 0 0 #a8431b;
+}
+.slip-line[data-picked='true'] {
+  padding-left: 0.4rem;
+}
+.sentence-pick {
+  cursor: pointer;
+  border-radius: 2px;
+}
+.sentence-pick:hover {
+  background: color-mix(in srgb, var(--color-lamp) 7%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pencil-draw,
+  .pencil-land,
+  .pencil-fade,
+  .focus-pulse,
+  .exhibit-in,
+  .exhibit-out {
+    animation: none;
+  }
+  .reticle-lock,
+  .plot-in,
+  .weather-in,
+  .gate-in {
+    animation: none;
+  }
+  .reticle-lock {
+    opacity: 0;
+  }
+}
+
+/* The scenario screen, zoomed in on the chosen map, fades off the briefing that has loaded under it. */
+.scenario-leave {
+  animation: scenario-leave 700ms ease-in-out forwards;
+}
+@keyframes scenario-leave {
+  to {
+    opacity: 0;
+  }
+}
+/* The way back: the scenario screen, on the briefing's map, fades in over the briefing. */
+.scenario-enter {
+  animation: scenario-enter 600ms ease-in-out both;
+}
+@keyframes scenario-enter {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scenario-leave,
+  .scenario-enter {
+    animation-duration: 1ms;
+  }
+}
+
+/* Still scrolls (wheel, touch, keyboard); only the bar is hidden. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Inference, wherever a skin marks it: a scholar's reading dotted, the project's own dashed. */
+.sentence-inferred {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--color-speculative);
+}
+.sentence-inferred.inference-scholar {
+  text-decoration-style: dotted;
+}
+.sentence-inferred.inference-project {
+  text-decoration-style: dashed;
+}
+.inference-mark {
+  display: inline-block;
+  border: 1px solid var(--color-speculative);
+  border-radius: 2px;
+  padding: 0 0.35em;
+  font-family: var(--font-type);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: var(--color-speculative);
+  cursor: help;
+}
+.legend-mark {
+  display: inline-block;
+  border: 1px solid var(--color-legendary);
+  border-radius: 2px;
+  padding: 0 0.35em;
+  font-family: var(--font-type);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  white-space: nowrap;
+  color: var(--color-legendary);
+  cursor: help;
+}
+.inference-mark.inference-scholar {
+  border-style: dotted;
+}
+.inference-mark.inference-project {
+  border-style: dashed;
+}
+
+/* The replay: things that arrive on the chart or in the story with a small start. */
+@keyframes replay-pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+.replay-pop {
+  animation: replay-pop 0.45s ease-out both;
+}
+svg .replay-pop {
+  animation-name: replay-pop-svg;
+}
+@keyframes replay-pop-svg {
+  from {
+    opacity: 0;
+  }
+}
+/* An act's title: up, held, and away. */
+@keyframes replay-title {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.08em;
+  }
+  14%,
+  72% {
+    opacity: 1;
+    letter-spacing: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.replay-title {
+  animation: replay-title 3.2s ease-out both;
+}
+.replay-title-in {
+  animation: replay-pop 0.9s ease-out 0.4s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .replay-pop,
+  .replay-title,
+  .replay-title-in {
+    animation-duration: 0.01s;
+  }
+}

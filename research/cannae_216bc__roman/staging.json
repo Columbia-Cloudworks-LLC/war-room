@@ -1,0 +1,769 @@
+{
+ "briefingId": "cannae_216bc__roman",
+ "places": {
+  "vultur": {
+   "lat": 40.9506693,
+   "lon": 15.6356387,
+   "label": "Mount Vultur"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_aemilius_case",
+   "title": "The case Aemilius makes",
+   "caption": "The consul's argument and the placing of the camps, in the words of Paton's translation of Polybius (3.110-112).",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Aemilius on the ground",
+    "lines": [
+     "The district round: “flat and treeless”",
+     "The enemy “superior in cavalry”",
+     "Advice: lure them on “into a country where the battle would be decided rather by the infantry”",
+     "“two-thirds” of the army “on the bank of the river Aufidus”",
+     "The rest “on the farther side of the river, to the east of the ford”",
+     "Hannibal's entrenchments “by the same bank of the river with the larger camp”",
+     "Yesterday Hannibal drew up “along the river”; Aemilius “kept quiet”"
+    ]
+   },
+   "sourceIds": [
+    "livy_22_44",
+    "livy_22_york",
+    "polybius_3"
+   ],
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION"
+  },
+  {
+   "exhibitId": "doc_roman_line",
+   "title": "The Roman line of battle",
+   "caption": "The order of battle as Polybius (3.113-114, 3.117) and Livy (22.45) give it. Polybius names Atilius with Servilius in the centre; Livy says Atilius had gone home.",
+   "sketch": {
+    "form": "TABLE",
+    "columns": [
+     "Place",
+     "Troops",
+     "Command"
+    ],
+    "rows": [
+     [
+      "Right wing, close to the river",
+      "Roman cavalry",
+      "Aemilius"
+     ],
+     [
+      "Centre",
+      "The foot: maniples closer together, each many times deeper than its front",
+      "Servilius"
+     ],
+     [
+      "Left wing",
+      "Cavalry of the allies",
+      "Terentius"
+     ],
+     [
+      "Left in Aemilius's camp",
+      "Ten thousand foot, to take the enemy baggage",
+      ""
+     ]
+    ]
+   },
+   "sourceIds": [
+    "livy_22_45",
+    "livy_22_york",
+    "polybius_3"
+   ],
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION"
+  },
+  {
+   "exhibitId": "doc_roman_strength",
+   "title": "The strength of the army",
+   "caption": "The figures are those of Polybius (3.107, 3.113). Livy says his authorities vary so much that he would hardly venture to assert anything as positively certain.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The army (Polybius)",
+    "lines": [
+     "Eight legions, “a thing which had never been done before”, each “about five thousand men apart from the allies”",
+     "“about eighty thousand foot”",
+     "“rather more than six thousand horse”"
+    ]
+   },
+   "sourceIds": [
+    "livy_22_york",
+    "polybius_3"
+   ],
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION"
+  },
+  {
+   "exhibitId": "doc_enemy",
+   "title": "What is known of the enemy",
+   "caption": "The Roman view of Hannibal, in the words of Polybius (3.106, 3.109) and Livy (22.41, 22.43).",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The enemy",
+    "lines": [
+     "Orders to Servilius: “on no account to risk a general engagement”",
+     "Skirmish “to train the lads and give them confidence for a general battle”",
+     "Late reverses: “newly raised and quite untrained levies”",
+     "“for two years now you have been fighting with them nearly every day”",
+     "“by more than two to one”",
+     "Aemilius checked the pursuit: “he feared an ambuscade”",
+     "Hannibal's camp left with camp-fires lit and “a few tents” in plain sight"
+    ]
+   },
+   "sourceIds": [
+    "livy_22_43",
+    "livy_22_york",
+    "polybius_3"
+   ],
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION"
+  },
+  {
+   "exhibitId": "doc_senate",
+   "title": "Supply and the Senate",
+   "caption": "The loss of the stores and the Senate's decision as Polybius tells them (3.107-108, 3.112), and the advice Livy gives to Fabius (22.39).",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Supply and orders",
+    "lines": [
+     "Cannae citadel: “the corn and other supplies from the country round Canusium”, now Hannibal's",
+     "To Rome: near the enemy “they would not be able to escape a battle”; the country pillaged; the allies uncertain",
+     "“The Senate decided to give the enemy battle”",
+     "Aemilius: “to decide the issue, when the time came, bravely and worthily of his country”",
+     "Fabius, in Livy: “if we sit still we shall get the better of a man who is growing weaker day by day”",
+     "Aemilius: the Carthaginians “would soon have to shift their camp in order to obtain supplies”"
+    ]
+   },
+   "sourceIds": [
+    "livy_22_york",
+    "polybius_3"
+   ],
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION"
+  }
+ ],
+ "beats": {
+  "ops_ground": [
+   {
+    "focus": [
+     "camp_large"
+    ]
+   },
+   {
+    "focus": [
+     "camp_large"
+    ],
+    "gesture": {
+     "kind": "CIRCLE",
+     "refs": [
+      {
+       "featureId": "site_cannae"
+      }
+     ],
+     "radiusKm": 4,
+     "note": "flat and treeless"
+    },
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_large",
+     "camp_hannibal"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_large"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_large"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case"
+    }
+   },
+   {
+    "focus": [
+     "camp_large"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_large"
+      }
+     ],
+     "note": "two thirds of the army"
+    },
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_small"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_small"
+      }
+     ],
+     "note": "beyond the river, east of the ford"
+    },
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_hannibal"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_hannibal"
+      }
+     ],
+     "note": "by this same bank"
+    },
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      6
+     ]
+    },
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_hannibal"
+      }
+     ],
+     "note": "offered battle",
+     "earlier": "yesterday"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      6
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      6
+     ]
+    },
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_large"
+      },
+      {
+       "featureId": "camp_small"
+      }
+     ],
+     "note": "covering forces",
+     "earlier": "yesterday"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_aemilius_case",
+     "highlight": [
+      6
+     ]
+    },
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_hannibal"
+      }
+     ],
+     "note": "waited, then withdrew",
+     "earlier": "yesterday"
+    }
+   }
+  ],
+  "ops_line": [
+   {
+    "focus": [
+     "front_roman_cav",
+     "front_roman_inf",
+     "front_allied_cav"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line"
+    }
+   },
+   {
+    "focus": [
+     "camp_large",
+     "camp_small"
+    ],
+    "gesture": {
+     "kind": "TRACE",
+     "refs": [
+      {
+       "featureId": "route_crossing"
+      }
+     ],
+     "note": "cross and form at once"
+    },
+    "exhibit": {
+     "exhibitId": "doc_roman_line"
+    }
+   },
+   {
+    "focus": [
+     "front_roman_cav"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_roman_inf"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_roman_inf"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_allied_cav"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_roman_inf"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_roman_strength",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "front_roman_cav",
+     "front_roman_inf",
+     "front_allied_cav"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_strength",
+     "highlight": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_large"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_large",
+     "camp_hannibal"
+    ],
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "camp_large"
+      },
+      {
+       "featureId": "camp_hannibal"
+      }
+     ],
+     "note": "to take all his baggage"
+    },
+    "exhibit": {
+     "exhibitId": "doc_roman_line",
+     "highlight": [
+      3
+     ]
+    }
+   }
+  ],
+  "intel_enemy": [
+   {
+    "focus": [
+     "camp_hannibal"
+    ]
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_hannibal"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_hannibal"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_enemy"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_enemy",
+     "highlight": [
+      6
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_cannae"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_cannae"
+      }
+     ],
+     "note": "the citadel taken"
+    }
+   }
+  ],
+  "intel_numidians": [
+   {
+    "focus": [
+     "camp_small"
+    ],
+    "exhibit": {
+     "exhibitId": "photo_ofanto_park"
+    }
+   },
+   {
+    "focus": [
+     "camp_small"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_small"
+      }
+     ],
+     "note": "this bank not held by the enemy"
+    },
+    "exhibit": {
+     "exhibitId": "photo_ofanto_park"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "camp_hannibal"
+      },
+      {
+       "featureId": "camp_small"
+      }
+     ],
+     "side": "ENEMY",
+     "note": "Numidians at the water-bearers",
+     "earlier": "yesterday"
+    },
+    "exhibit": {
+     "exhibitId": "photo_ofanto_park"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_small"
+      }
+     ],
+     "note": "up to the palisade",
+     "earlier": "yesterday"
+    }
+   },
+   {
+    "focus": [
+     "camp_small"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "camp_large"
+      }
+     ],
+     "note": "Aemilius kept quiet",
+     "earlier": "yesterday"
+    }
+   },
+   {
+    "focus": [
+     "camp_large"
+    ]
+   }
+  ],
+  "log_supply": [
+   {
+    "focus": [
+     "site_canusium"
+    ],
+    "exhibit": {
+     "exhibitId": "photo_ofanto_canosa"
+    }
+   },
+   {
+    "focus": [
+     "site_cannae"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_cannae"
+      }
+     ],
+     "note": "the citadel seized"
+    }
+   },
+   {
+    "focus": [
+     "site_cannae",
+     "site_canusium"
+    ],
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "site_canusium"
+      },
+      {
+       "featureId": "site_cannae"
+      }
+     ],
+     "note": "corn and supplies"
+    },
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_cannae"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "camp_hannibal"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_senate",
+     "highlight": [
+      5
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,2229 @@
+{
+  "briefingId": "tenaru_1942__japanese",
+  "battleId": "tenaru_1942",
+  "factionName": "Japanese Ichiki Detachment (Colonel Ichiki, east of the river)",
+  "commanderTitle": "Commander, Ichiki Detachment (28th Infantry Regiment)",
+  "commander": {
+    "rank": "Colonel",
+    "name": "Ichiki Kiyonao",
+    "sourceIds": [
+      "generals_ichiki_kiyonao",
+      "commons_ichiki_portrait"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/tenaru_1942/portraits/ichiki.jpg",
+        "width": 800,
+        "height": 1114,
+        "credit": "Major John L. Zimmerman, USMC (from The Guadalcanal Campaign, Chapter IV). Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:JapaneseColIchiki.gif"
+      },
+      "dated": "before August 1942",
+      "crop": {
+        "x": 0.177,
+        "y": 0.04,
+        "w": 0.646,
+        "h": 0.58
+      },
+      "sourceIds": [
+        "commons_ichiki_portrait"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National flag of Japan (Hinomaru, the sun disc flag), the de facto national flag throughout the Meiji era to 1999",
+    "image": {
+      "file": "exhibits/guadalcanal_landing_1942/portraits/flag-japan.png",
+      "width": 250,
+      "height": 167,
+      "credit": "Vector drawing, Wikimedia Commons (Flag of Japan.svg)",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+    },
+    "sourceIds": [
+      "wikipedia_flag_of_japan"
+    ]
+  },
+  "setting": {
+    "location": "East bank of the river, east of the Lunga airfield, Guadalcanal",
+    "localTime": "Night",
+    "dateLabel": "20 August 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "GUADALCANAL",
+  "accentPool": [
+    "en-JP"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Major General",
+      "name": "Futami Akisaburo",
+      "post": "Chief of Staff, Seventeenth Army (the army's instructions)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 47
+      },
+      "sourceIds": [
+        "pwencycl_futami_akisaburo"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_landing_1942/portraits/futami.jpg",
+          "width": 928,
+          "height": 1152,
+          "credit": "AI-generated image",
+          "license": "Generated for this project"
+        },
+        "generated": {
+          "model": "Gemini (Google)",
+          "basis": "Major General Futami Akisaburo, born 3 January 1895, chief of staff of Seventeenth Army from May 1942, aged 47. No likeness was found in any open archive. The face, the uniform, its collar insignia, ribbons, decorations and sword are not from any source."
+        },
+        "dated": "2026 (AI-generated)",
+        "crop": {
+          "x": 0.14,
+          "y": 0.03,
+          "w": 0.72,
+          "h": 0.725
+        },
+        "sourceIds": [
+          "pwencycl_futami_akisaburo"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Rear Admiral",
+      "name": "Tanaka Raizo",
+      "post": "Commander, Destroyer Squadron 2 (the reinforcement ships)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-JP",
+        "age": 50
+      },
+      "sourceIds": [
+        "erenow_tanaka_rear_admiral",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "pwencycl_tanaka_raizo"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/tenaru_1942/portraits/tanaka.jpg",
+          "width": 960,
+          "height": 1194,
+          "credit": "Unknown photographer; US Naval History and Heritage Command photo NH 63429. Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Raizo_Tanaka.jpg"
+        },
+        "dated": "1939-1945",
+        "crop": {
+          "x": 0.216,
+          "y": 0.06,
+          "w": 0.547,
+          "h": 0.55
+        },
+        "sourceIds": [
+          "commons_tanaka_portrait"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_orders",
+  "nodes": {
+    "ops_orders": {
+      "nodeId": "ops_orders",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The army's instructions",
+      "summaryText": "Quickly recapture and maintain the airfield. The army means to retake it at once with about 6,000 men; yours are the first thousand.",
+      "transcript": "Colonel, these are the Seventeenth Army's instructions, as you carry them. Your orders direct you to quickly recapture and maintain the airfield at Guadalcanal. The army commander has decided to retake the airfield at once, with about six thousand men in all. Yours are the first of them. Your detachment is a combat team of about two thousand men, infantry, artillery and engineers, built around the Second Battalion of the Twenty-eighth Infantry. The first echelon, about one thousand men, sailed with you. What the army believes about the enemy's strength, I will set out for you. And Admiral Tanaka, who carried you here, can speak for the echelon still to come.",
+      "mapState": {
+        "center": {
+          "lat": -9.415,
+          "lon": 160.2
+        },
+        "zoom": 4.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "The airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_orders_0",
+          "triggerTerm": "the enemy's strength",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_estimate"
+        },
+        {
+          "anchorId": "a_ops_orders_1",
+          "triggerTerm": "the echelon still to come",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_echelons"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "unit_ichiki"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_orders"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "recapture the airfield",
+            "refs": [
+              {
+                "featureId": "site_field"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_field"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_ichiki"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_ichiki"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_orders",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_orders"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Tanaka's ships landed you here",
+            "refs": [
+              {
+                "featureId": "site_taivu"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_orders"
+          }
+        }
+      ]
+    },
+    "ops_estimate": {
+      "nodeId": "ops_estimate",
+      "parentId": "ops_orders",
+      "advisorRole": "OPS",
+      "title": "The estimate of the enemy",
+      "summaryText": "Headquarters believes only a small American force landed: perhaps 2,000 men, some say 1,000. There are reports that they are withdrawing to Tulagi.",
+      "transcript": "Colonel, headquarters believes that only a small American force landed on the seventh of August. The staff at Rabaul put the enemy at perhaps two thousand men. Some estimates say that only one thousand American troops came ashore. There are reports, too, that the enemy is withdrawing to Tulagi. The maps your reconnaissance party carried showed the American positions, and showed them clearly. They show one battalion in line, another preparing positions on its right but not occupying them, and beyond that, nothing.",
+      "mapState": {
+        "center": {
+          "lat": -9.425,
+          "lon": 160.06
+        },
+        "zoom": 8,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -9.42055,
+          "lon": 160.06726,
+          "label": "River mouth"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_estimate_0",
+          "triggerTerm": "withdrawing to Tulagi",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_orders"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_japanese_monograph_no",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "zone_enemy"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_enemy"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_enemy"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_enemy"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "side": "ENEMY",
+            "note": "reports: withdrawing to Tulagi",
+            "refs": [
+              {
+                "featureId": "zone_enemy"
+              },
+              {
+                "lat": -9.1031,
+                "lon": 160.1506,
+                "label": "Tulagi"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "front_river"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_maps"
+          }
+        },
+        {
+          "focus": [
+            "front_river"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_maps",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "log_echelons": {
+      "nodeId": "log_echelons",
+      "parentId": "ops_orders",
+      "advisorRole": "LOGISTICS",
+      "title": "What is ashore, and what is coming",
+      "summaryText": "900 to 1,000 men landed at Taivu Point on the night of the 18th, 22 air miles from the Lunga. The second echelon is planned to land on the 22nd.",
+      "transcript": "Colonel, my ships landed you and your forward echelon at Taivu Point during the night of the eighteenth. That is nine hundred or a thousand men. Taivu Point is some twenty-two air miles east of the Lunga. The second echelon of your detachment is planned to land on the twenty-second. I knew you in the Midway operation, Colonel, and I know your leadership. But until the twenty-second, what you have with you is all there is of your detachment on the island.",
+      "mapState": {
+        "center": {
+          "lat": -9.41,
+          "lon": 160.22
+        },
+        "zoom": 5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4,
+          "lon": 160.35,
+          "label": "Taivu Point"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_echelons_0",
+          "triggerTerm": "planned to land on the twenty-second",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_orders"
+        },
+        {
+          "anchorId": "a_log_echelons_1",
+          "triggerTerm": "all there is",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_estimate"
+        }
+      ],
+      "sourceIds": [
+        "erenow_tanaka_rear_admiral",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_japanese_monograph_no",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "night of the eighteenth",
+            "note": "forward echelon landed",
+            "refs": [
+              {
+                "featureId": "site_taivu"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "tab_echelons",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_echelons",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SPAN",
+            "note": "some 22 air miles",
+            "refs": [
+              {
+                "featureId": "site_taivu"
+              },
+              {
+                "lat": -9.4053,
+                "lon": 160.0286,
+                "label": "Lunga Point"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_echelons",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_ichiki"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "all there is on this side",
+            "refs": [
+              {
+                "featureId": "unit_ichiki"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_taivu",
+      "kind": "SITE",
+      "label": "Taivu Point: landed night of 18 August",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4,
+        "lon": 160.35
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "featureId": "unit_ichiki",
+      "kind": "UNIT",
+      "label": "First echelon, about 1,000 men",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4195,
+        "lon": 160.0715
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign"
+      ]
+    },
+    {
+      "featureId": "site_patrol",
+      "kind": "SITE",
+      "label": "Reconnaissance party destroyed, 19 August (east, toward Koli Point)",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4089,
+        "lon": 160.1781
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign"
+      ]
+    },
+    {
+      "featureId": "site_field",
+      "kind": "SITE",
+      "label": "The airfield (objective)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4281,
+        "lon": 160.0547
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine"
+      ]
+    },
+    {
+      "featureId": "front_river",
+      "kind": "FRONT",
+      "label": "American front, as the maps show it",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": -9.4262,
+          "lon": 160.0668
+        },
+        {
+          "lat": -9.42055,
+          "lon": 160.06726
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign"
+      ]
+    },
+    {
+      "featureId": "zone_enemy",
+      "kind": "ZONE",
+      "label": "American force: perhaps 2,000 men",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -9.42,
+        "lon": 160.04
+      },
+      "radiusKm": 3.5,
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "doc_orders",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The army's instructions to the Ichiki detachment",
+      "caption": "Set out for this briefing from the Marine and Army histories' account of the orders and the army's decision.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Seventeenth Army's instructions",
+        "lines": [
+          "Mission: quickly recapture and maintain the airfield at Guadalcanal",
+          "Army commander: retake the airfield at once, with about 6,000 men in all",
+          "Ichiki detachment: a combat team of about 2,000 (infantry, artillery, engineers) built around the 2nd Battalion, 28th Infantry",
+          "First echelon: about 1,000 men, sailed with Ichiki"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "exhibitId": "doc_estimate",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Headquarters' estimate of the enemy",
+      "caption": "Set out for this briefing from the U.S. Army history of what Japanese headquarters believed, and from Japanese Monograph No. 45.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "What headquarters believes",
+        "lines": [
+          "Only a small American force landed on 7 August",
+          "The staff at Rabaul: perhaps 2,000 men",
+          "Some estimates: only 1,000 American troops",
+          "Reports: the enemy is withdrawing to Tulagi"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_japanese_monograph_no",
+        "ibiblio_first_offensive_marine"
+      ]
+    },
+    {
+      "exhibitId": "doc_maps",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What the reconnaissance maps show",
+      "caption": "Set out for this briefing from the Marine history's account of the Japanese maps taken from the patrol dead.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "American positions, from the maps",
+        "lines": [
+          "One battalion in line",
+          "Another preparing positions on its right, not yet occupying them",
+          "Beyond that, nothing"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_zimmerman_guadalcanal_campaign"
+      ]
+    },
+    {
+      "exhibitId": "tab_echelons",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The echelons of the Ichiki detachment",
+      "caption": "Set out for this briefing from the Marine history and Japanese Monograph No. 45.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Echelon",
+          "Landing"
+        ],
+        "rows": [
+          [
+            "First: 900 or 1,000 men, with Ichiki",
+            "Taivu Point, night of 18 August"
+          ],
+          [
+            "Second echelon of the detachment",
+            "Planned for 22 August"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_first_offensive_marine",
+        "ibiblio_japanese_monograph_no"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Your reconnaissance party was destroyed yesterday. The river mouth is in front of you and the second echelon is two days away. Colonel Ichiki, what are your orders?",
+    "choices": [
+      {
+        "choiceId": "attack_now",
+        "label": "Attack tonight, at the river mouth",
+        "rationale": "The orders say quickly. The enemy is few, perhaps 2,000, and is reported to be withdrawing; he has found your patrol and every hour lets him prepare. The airfield lies beyond the river mouth.",
+        "isHistorical": true,
+        "outcome": "This is what Ichiki did. At 03:10 on 21 August a column of some 200 men rushed the sandspit at the river mouth. By 14:00 the force was confined by the river, the beach and an envelopment from the left and rear, made by the Marines' reserve battalion crossing upstream; light tanks then crossed the sandspit at 15:00. Nearly 800 Japanese were killed and 15 taken prisoner. The American histories say Ichiki killed himself; the Japanese monograph says only that the commander was killed. The Marine monograph's verdict: 'Pitting one battalion against five, Ichiki's mission was suicidal in concept, execution, and outcome.'",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_japanese_monograph_no",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "choiceId": "wait",
+        "label": "Hold east of the river and wait for the second echelon",
+        "rationale": "The rest of the detachment is planned to land on the 22nd. Two days brings the rest of your detachment, against an enemy whose strength Rabaul can only estimate, at 1,000 to 2,000 men.",
+        "isHistorical": false,
+        "outcome": "The Marine history records that Admirals Tanaka and Mikawa were working to land the second echelon for what they hoped would be an orderly, well-coordinated effort, and says Ichiki's suicide 'pointed up for the Japanese the impropriety' of trying to dislodge the landing force with only 900 or 1,000 men. No historian consulted says what a wait would have produced. The second echelons, about 1,500 men, did not land as planned: by the U.S. Army history's account the carrier battle that followed postponed the landing. The outcome is unknowable.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "choiceId": "go_round",
+        "label": "Go round inland, where the maps show nothing",
+        "rationale": "Your maps show the American right ending in positions that are being prepared but not occupied, and nothing beyond. Cross the stream inland and come at the airfield from the south-east.",
+        "isHistorical": false,
+        "outcome": "No source consulted assesses this, so the outcome is unknowable. The upper stream bed was dry: on 21 August it was the Marines' reserve battalion that crossed it, 3,000 yards inland by the Marine monograph's account, to envelop Ichiki. That battalion had been standing in reserve on the right rear of the river line.",
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      }
+    ],
+    "historicalOutcome": "Ichiki attacked at once, without waiting for his second echelon. Japanese Monograph No. 45 says his unit was encouraged by reports that the enemy was withdrawing to Tulagi. The assault on the river mouth began at 03:10 on 21 August and his force was destroyed that day. Rear Admiral Tanaka said afterwards that the tragedy should have taught the hopelessness of 'bamboo-spear' tactics.",
+    "sourceIds": [
+      "ibiblio_guadalcanal_first_offensive",
+      "ibiblio_japanese_monograph_no",
+      "ibiblio_pearl_harbor_guadalcanal",
+      "ibiblio_zimmerman_guadalcanal_campaign"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The Americans were a small force: perhaps 2,000 men, by some estimates 1,000.",
+        "actual": "There were about 10,000 Marines on Guadalcanal. In the Marine monograph's words, Ichiki pitted one battalion against five.",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_history_usmc_operations",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "believed": "The enemy was reported to be withdrawing to Tulagi.",
+        "actual": "The Marines were dug in along the river and, alerted by their patrols, were ready. That night their listening posts east of the river reported a strong enemy force and fell back to the line.",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_japanese_monograph_no",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "believed": "The maps showed one battalion at the river mouth, empty positions on its right, and nothing beyond.",
+        "actual": "At midnight the battalion at the river mouth had its right flank several hundred yards upstream, and the battalion from the empty positions stood in reserve to its right rear. The next afternoon that reserve crossed upstream and enveloped the attackers.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "believed": "The second echelon was planned to land on 22 August.",
+        "actual": "It did not. About 1,500 men of the second echelons left Rabaul on 19 August, and the landing was postponed.",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_japanese_monograph_no",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "believed": "The airfield was the objective, to be retaken quickly.",
+        "actual": "By 20 August the field was ready and the first American planes had arrived.",
+        "sourceIds": [
+          "ibiblio_first_offensive_marine",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -9.425,
+          "lon": 160.06
+        },
+        "zoom": 8,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.42055,
+          "lon": 160.06726,
+          "label": "River mouth"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "front_river",
+          "verdict": "AS_PLOTTED",
+          "note": "The battalion was there, with its right flank several hundred yards upstream.",
+          "sourceIds": [
+            "ibiblio_zimmerman_guadalcanal_campaign"
+          ]
+        },
+        {
+          "featureId": "zone_enemy",
+          "verdict": "AS_PLOTTED",
+          "note": "The Americans were there, but about 10,000 of them, not 2,000.",
+          "sourceIds": [
+            "ibiblio_history_usmc_operations"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "unit_reserve",
+          "kind": "UNIT",
+          "label": "American reserve battalion (1/1)",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4275,
+            "lon": 160.0625
+          },
+          "overlays": [],
+          "note": "Not in prepared positions, to the right rear of the river line; it crossed upstream on 21 August and enveloped the attackers.",
+          "sourceIds": [
+            "ibiblio_guadalcanal_first_offensive",
+            "ibiblio_pearl_harbor_guadalcanal",
+            "ibiblio_zimmerman_guadalcanal_campaign"
+          ]
+        },
+        {
+          "featureId": "site_planes",
+          "kind": "SITE",
+          "label": "American aircraft, arrived 20 August",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.4281,
+            "lon": 160.0547
+          },
+          "overlays": [],
+          "note": "The first planes landed on the airfield on 20 August.",
+          "sourceIds": [
+            "ibiblio_pearl_harbor_guadalcanal",
+            "ibiblio_zimmerman_guadalcanal_campaign"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "The river mouth, 21 August",
+    "otherwise": {
+      "text": "That is not the order history records. Ichiki attacked at once, at the river mouth, without waiting for his second echelon to land. His orders were to quickly recapture and maintain the airfield, and his unit was encouraged by reports that the enemy was withdrawing to Tulagi.",
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign",
+        "ibiblio_first_offensive_marine",
+        "ibiblio_japanese_monograph_no"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "m_spit",
+        "label": "2/1 at the sandspit",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.42105,
+          "lon": 160.06645
+        },
+        "front": [
+          {
+            "lat": -9.42078,
+            "lon": 160.06655
+          },
+          {
+            "lat": -9.42135,
+            "lon": 160.0663
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "m_gun",
+        "label": "37 mm gun",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": -9.42058,
+          "lon": 160.06664
+        },
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "m_river",
+        "label": "2/1 river line",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4227,
+          "lon": 160.0669
+        },
+        "front": [
+          {
+            "lat": -9.42155,
+            "lon": 160.06625
+          },
+          {
+            "lat": -9.4239,
+            "lon": 160.0676
+          }
+        ],
+        "featureId": "front_river",
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "forceId": "m_beach",
+        "label": "2/1 beach positions",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.42015,
+          "lon": 160.0652
+        },
+        "front": [
+          {
+            "lat": -9.42048,
+            "lon": 160.0663
+          },
+          {
+            "lat": -9.41985,
+            "lon": 160.064
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "m_g",
+        "label": "George Company",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4219,
+          "lon": 160.0653
+        },
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "forceId": "m_arty",
+        "label": "75 mm howitzers, 3/11",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": -9.4335,
+          "lon": 160.0545
+        },
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_ab",
+        "label": "1/1: Able and Baker",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4275,
+          "lon": 160.0625
+        },
+        "sourceIds": [
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_c",
+        "label": "Charlie Company",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "m_tanks",
+        "label": "Light tanks",
+        "allegiance": "ENEMY",
+        "kind": "ARMOUR",
+        "strength": 5,
+        "counted": "tanks",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_first_offensive_marine"
+        ]
+      },
+      {
+        "forceId": "m_f4f",
+        "label": "Wildcats, VMF-223",
+        "allegiance": "ENEMY",
+        "kind": "AIRCRAFT",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign"
+        ]
+      },
+      {
+        "forceId": "j_main",
+        "label": "Ichiki's main body",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.4256,
+          "lon": 160.0756
+        },
+        "featureId": "unit_ichiki",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "ibiblio_zimmerman_guadalcanal_campaign",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "forceId": "j_first",
+        "label": "First column",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 200,
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "j_second",
+        "label": "Second company",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "j_break",
+        "label": "Breakout to the east",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "m_lp",
+        "label": "Listening posts",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": -9.423,
+          "lon": 160.0708
+        },
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "j_surv",
+        "label": "Survivors",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "sourceIds": [
+          "ibiblio_japanese_monograph_no",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "Drawn from the histories' words, not from a plan: the sandspit across the river mouth that Ichiki's column rushed, the point of land on the east bank narrowing to it, and the dry upper bed where the reserve battalion crossed, put at Zimmerman's 3,000 yards inland. The river is today's channel as charted, and the coast is today's. The mouth of the Block Four River is placed from the maps in the Marine and Army histories. Every outline is a reconstruction.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.42068,
+              "lon": 160.0669
+            },
+            {
+              "lat": -9.42076,
+              "lon": 160.06735
+            },
+            {
+              "lat": -9.42085,
+              "lon": 160.06778
+            }
+          ],
+          "label": "Sandspit"
+        },
+        {
+          "shape": "AREA",
+          "points": [
+            {
+              "lat": -9.42095,
+              "lon": 160.0679
+            },
+            {
+              "lat": -9.4225,
+              "lon": 160.0706
+            },
+            {
+              "lat": -9.4244,
+              "lon": 160.0738
+            },
+            {
+              "lat": -9.4244,
+              "lon": 160.0693
+            },
+            {
+              "lat": -9.4234,
+              "lon": 160.068
+            },
+            {
+              "lat": -9.42215,
+              "lon": 160.06715
+            },
+            {
+              "lat": -9.42135,
+              "lon": 160.0669
+            }
+          ],
+          "label": "The point"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -9.44098,
+              "lon": 160.06594
+            },
+            {
+              "lat": -9.445,
+              "lon": 160.0662
+            }
+          ],
+          "label": "Upper stream bed, dry"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": -9.427,
+              "lon": 160.0787
+            }
+          ],
+          "label": "Village, mouth of the Block Four"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The approach",
+        "when": "20 August, night",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.4223,
+            "lon": 160.0683
+          },
+          "spanKm": 1.3
+        },
+        "shots": [
+          {
+            "text": "Ichiki did not wait for his second echelon. He brought his men up to the point of land on the east bank of the river, where it narrows to the sandspit.",
+            "caveat": "That he did not wait is Miller's statement; the point of land is the Marine histories'.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "j_main",
+                "to": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_river"
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_echelons",
+              "said": "until the twenty-second, what you have with you is all there is of your detachment on the island",
+              "verdict": "UNHEEDED"
+            },
+            "tally": [
+              {
+                "label": "Ichiki's first echelon",
+                "value": "900 to 1,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "American listening posts on the east bank fired on his men and fell back across the river mouth. The Americans were not withdrawing to Tulagi: they were dug in along the river, and warned.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "m_lp",
+                "target": "j_main",
+                "weapon": "RIFLES",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_lp",
+                "to": {
+                  "lat": -9.4209,
+                  "lon": 160.06672
+                },
+                "via": [
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  },
+                  {
+                    "lat": -9.42076,
+                    "lon": 160.06735
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.4,
+                "end": 0.9
+              },
+              {
+                "kind": "LEAVE",
+                "force": "m_lp",
+                "to": {
+                  "lat": -9.42105,
+                  "lon": 160.06645
+                },
+                "start": 0.9,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_spit",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_estimate",
+              "said": "There are reports, too, that the enemy is withdrawing to Tulagi",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_japanese_monograph_no"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The sandspit",
+        "when": "21 August, 03:10",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.4211,
+            "lon": 160.0674
+          },
+          "spanKm": 0.6
+        },
+        "shots": [
+          {
+            "text": "At 03:10 the first column, some two hundred men, rushed the sandspit. Rifles, machine guns and a gun firing canister met them, and most were stopped on the bar.",
+            "caveat": "The Marine history, Zimmerman and Miller give 03:10; Shaw gives 01:30, and Pollock thought every phase of the night came somewhat earlier than the division's report has it.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.42128,
+                  "lon": 160.068
+                },
+                "from": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "start": 0,
+                "end": 0.15
+              },
+              {
+                "kind": "MOVE",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.42076,
+                  "lon": 160.06735
+                },
+                "via": [
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.15,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_spit",
+                "target": "j_first",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.3,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_gun",
+                "target": "j_first",
+                "weapon": "ARTILLERY",
+                "start": 0.35,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_first",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "The American line had no wire, and a few got across and took some emplacements. The battalion's reserve company counterattacked, and they were killed or driven back over the river.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.4209,
+                  "lon": 160.06672
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "j_first",
+                  "m_spit"
+                ],
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_g",
+                "to": {
+                  "lat": -9.42105,
+                  "lon": 160.06645
+                },
+                "pace": "CHARGE",
+                "start": 0.25,
+                "end": 0.6
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "m_g",
+                  "j_first"
+                ],
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_first",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "ROUT",
+                "force": "j_first",
+                "to": {
+                  "lat": -9.4215,
+                  "lon": 160.0683
+                },
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "Now the main body opened with its mortars and 70 millimetre guns. A second company waded out beyond the breakers, to come in through the surf west of the river mouth.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "j_main",
+                "target": "m_spit",
+                "weapon": "ARTILLERY",
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "m_spit",
+                "start": 0.1,
+                "end": 1
+              },
+              {
+                "kind": "ENTER",
+                "force": "j_second",
+                "to": {
+                  "lat": -9.4196,
+                  "lon": 160.0672
+                },
+                "from": {
+                  "lat": -9.4216,
+                  "lon": 160.069
+                },
+                "start": 0.4,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "It charged when the fire lifted. Machine guns along the beach and canister broke the attack up.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "j_second",
+                "to": {
+                  "lat": -9.42006,
+                  "lon": 160.0655
+                },
+                "pace": "CHARGE",
+                "start": 0.4,
+                "end": 0.75
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_beach",
+                "target": "j_second",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.45,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_gun",
+                "target": "j_second",
+                "weapon": "ARTILLERY",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_second",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.9
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_second",
+                "how": "DISPERSED",
+                "start": 0.9,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "About 04:00 American howitzers began to fall on the point, and again at 05:15. The far bank juts out beside it, and from there the Marines fired into Ichiki's men from the flank.",
+            "caveat": "Zimmerman's hours; Miller has the first concentration at 04:03 and more at 05:15, 07:22, 07:42 and 08:51.",
+            "frame": {
+              "center": {
+                "lat": -9.4223,
+                "lon": 160.0683
+              },
+              "spanKm": 1
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "m_arty",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_river",
+                "target": "j_main",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_zimmerman_guadalcanal_campaign",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Shut in",
+        "when": "21 August, daybreak to 14:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.431,
+            "lon": 160.07
+          },
+          "spanKm": 3.3
+        },
+        "shots": [
+          {
+            "text": "The staff at Rabaul had put the Americans at perhaps two thousand men. There were about ten thousand Marines on the island, and Ichiki had pitted one battalion against five.",
+            "caveat": "Five battalions is Zimmerman's reckoning of the infantry holding Lunga Point.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.445,
+                  "lon": 160.0662
+                },
+                "via": [
+                  {
+                    "lat": -9.438,
+                    "lon": 160.064
+                  }
+                ]
+              },
+              {
+                "kind": "ENTER",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4456,
+                  "lon": 160.068
+                },
+                "from": {
+                  "lat": -9.4275,
+                  "lon": 160.0625
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_arty",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "weapon": "ARTILLERY",
+                "start": 0.2,
+                "end": 0.6
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_estimate",
+              "said": "The staff at Rabaul put the enemy at perhaps two thousand men",
+              "verdict": "WRONG"
+            },
+            "tally": [
+              {
+                "label": "Marines on Guadalcanal",
+                "value": "about 10,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_first_offensive_marine",
+              "ibiblio_history_usmc_operations",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "The American reserve battalion crossed the dry upper bed of the stream before 07:00 and turned north, behind him. It was the battalion his maps had shown out of its positions.",
+            "caveat": "Zimmerman puts the crossing 3,000 yards inland.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.433,
+                  "lon": 160.075
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4345,
+                  "lon": 160.079
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.445,
+                  "lon": 160.0662
+                },
+                "text": "Dry stream bed: crossed before 07:00"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "Its right-hand company struck a Japanese platoon at the mouth of the next stream to the east. By 14:00 the detachment was shut into the point: the river, the beach, and the Americans across its left and rear.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4285,
+                  "lon": 160.0785
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_c",
+                "at": {
+                  "lat": -9.427,
+                  "lon": 160.0787
+                },
+                "weapon": "RIFLES",
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.427,
+                  "lon": 160.0787
+                },
+                "text": "Japanese platoon at the village"
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4272,
+                  "lon": 160.0718
+                },
+                "front": [
+                  {
+                    "lat": -9.427,
+                    "lon": 160.0698
+                  },
+                  {
+                    "lat": -9.4274,
+                    "lon": 160.0738
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4256,
+                  "lon": 160.0752
+                },
+                "front": [
+                  {
+                    "lat": -9.4252,
+                    "lon": 160.0756
+                  },
+                  {
+                    "lat": -9.4264,
+                    "lon": 160.075
+                  }
+                ],
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4252,
+                  "lon": 160.0712
+                },
+                "front": [
+                  {
+                    "lat": -9.4249,
+                    "lon": 160.0693
+                  },
+                  {
+                    "lat": -9.4255,
+                    "lon": 160.073
+                  }
+                ],
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_ab",
+                "target": "j_main",
+                "weapon": "RIFLES",
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "j_main",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "Some tried to get away through the surf. A group that broke out to the east met the company on the beach, and fighters that had reached the airfield only the day before strafed it.",
+            "frame": {
+              "center": {
+                "lat": -9.4223,
+                "lon": 160.0683
+              },
+              "spanKm": 1.5
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "j_break",
+                "to": {
+                  "lat": -9.4248,
+                  "lon": 160.0742
+                },
+                "from": {
+                  "lat": -9.4237,
+                  "lon": 160.0713
+                },
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "j_break",
+                  "m_c"
+                ],
+                "start": 0.35,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "m_f4f",
+                "to": {
+                  "lat": -9.4248,
+                  "lon": 160.0742
+                },
+                "from": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_f4f",
+                "target": "j_break",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_break",
+                "severity": "RUINOUS",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_break",
+                "how": "DESTROYED",
+                "start": 0.85,
+                "end": 0.95
+              },
+              {
+                "kind": "LEAVE",
+                "force": "m_f4f",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The end on the point",
+        "when": "21 August, 15:00 to 17:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.4223,
+            "lon": 160.0683
+          },
+          "spanKm": 1.1
+        },
+        "shots": [
+          {
+            "text": "At 15:00 tanks came over the sandspit into what was now the rear, firing canister and machine guns. Two were disabled; the rest came on.",
+            "caveat": "The Marine history: two tanks disabled, one by a mine, the crews rescued. Zimmerman says one tank was lost; Miller, two lightly damaged. Five is Shaw's count; the Marine history says a platoon.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "m_tanks",
+                "to": {
+                  "lat": -9.42068,
+                  "lon": 160.0669
+                },
+                "from": {
+                  "lat": -9.4215,
+                  "lon": 160.0625
+                },
+                "start": 0,
+                "end": 0.18
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_tanks",
+                "to": {
+                  "lat": -9.4217,
+                  "lon": 160.0683
+                },
+                "via": [
+                  {
+                    "lat": -9.42076,
+                    "lon": 160.06735
+                  },
+                  {
+                    "lat": -9.42085,
+                    "lon": 160.06778
+                  }
+                ],
+                "start": 0.18,
+                "end": 0.48
+              },
+              {
+                "kind": "FIRE",
+                "force": "m_tanks",
+                "target": "j_main",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "HEAVY",
+                "start": 0.36,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "m_tanks",
+                "severity": "LIGHT",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_ab",
+                "to": {
+                  "lat": -9.4242,
+                  "lon": 160.0705
+                },
+                "front": [
+                  {
+                    "lat": -9.424,
+                    "lon": 160.0691
+                  },
+                  {
+                    "lat": -9.4244,
+                    "lon": 160.0719
+                  }
+                ],
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "m_c",
+                "to": {
+                  "lat": -9.4247,
+                  "lon": 160.0733
+                },
+                "front": [
+                  {
+                    "lat": -9.4244,
+                    "lon": 160.0737
+                  },
+                  {
+                    "lat": -9.4253,
+                    "lon": 160.0733
+                  }
+                ],
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "LOSS",
+                "force": "j_main",
+                "severity": "RUINOUS",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_zimmerman_guadalcanal_campaign",
+              "ibiblio_first_offensive_marine"
+            ]
+          },
+          {
+            "text": "By 17:00 it was finished. Nearly eight hundred of Ichiki's men were dead and fifteen were prisoners.",
+            "caveat": "Nearly 800 killed and 15 prisoners is the Marine history's count. Miller: casualties almost 800, 130 survivors, one man surrendered and fourteen taken. Japanese Monograph No. 45: little more than 100 survivors, who withdrew towards Taivu Point.",
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "j_main",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 0.6
+              },
+              {
+                "kind": "DESTROY",
+                "force": "j_first",
+                "how": "DESTROYED",
+                "start": 0.2,
+                "end": 0.6
+              }
+            ],
+            "tally": [
+              {
+                "label": "Japanese killed",
+                "value": "nearly 800",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Prisoners",
+                "value": "15",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Marines killed",
+                "value": "34",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "Ichiki was dead. Little more than a hundred survivors made their way back towards Taivu Point.",
+            "caveat": "The Marine history and Miller say Ichiki killed himself, and Shaw that he burned the regimental colours and shot himself. Japanese Monograph No. 45 says only that the commander was killed in the afternoon's counterattack. The survivors are Japanese Monograph No. 45's count; Miller says 130. 34 killed is the Marine history's and Zimmerman's figure; Miller gives 35.",
+            "frame": {
+              "center": {
+                "lat": -9.431,
+                "lon": 160.07
+              },
+              "spanKm": 3.3
+            },
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Colonel Ichiki",
+                "fate": "KILLED",
+                "at": {
+                  "lat": -9.4232,
+                  "lon": 160.0699
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "ENTER",
+                "force": "j_surv",
+                "to": {
+                  "lat": -9.437,
+                  "lon": 160.083
+                },
+                "from": {
+                  "lat": -9.433,
+                  "lon": 160.075
+                },
+                "start": 0.3,
+                "end": 0.7
+              },
+              {
+                "kind": "LEAVE",
+                "force": "j_surv",
+                "to": {
+                  "lat": -9.429,
+                  "lon": 160.085
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_japanese_monograph_no",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_first_offensive_marine",
+              "ibiblio_zimmerman_guadalcanal_campaign"
+            ]
+          },
+          {
+            "text": "The second echelon, planned to land on the twenty-second, did not land: contact with the advance unit was lost, and the landing was put off.",
+            "frame": {
+              "center": {
+                "lat": -9.41,
+                "lon": 160.21
+              },
+              "spanKm": 46
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.4,
+                  "lon": 160.35
+                },
+                "text": "Second echelon: landing postponed"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_japanese_monograph_no",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Ichiki's first echelon was destroyed at the river mouth on 21 August: nearly 800 killed, and its commander dead.",
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_zimmerman_guadalcanal_campaign",
+        "ibiblio_japanese_monograph_no"
+      ]
+    }
+  },
+  "editorialNote": "No free source records what was said in Ichiki's command post, and no officer of his staff is documented well enough to be given a voice. The two advisers were not present: Major General Futami stands for the Seventeenth Army's instructions and estimates as the official histories give them, and Rear Admiral Tanaka, whose ships landed the detachment, for the shipping plan; their words are reconstructions from the U.S. Army and Marine Corps histories and Japanese Monograph 45. What the maps showed comes from the Marine officer who captured them with the patrol's dead, so that the staff's knowledge of them is itself a reconstruction. Tanaka's remark that he knew Ichiki from the Midway operation is adapted from his postwar recollection. Neither the waiting option nor the inland option is recorded in the sources as having been put to Ichiki; they are alternatives offered for the exercise. The sources disagree on why Ichiki attacked at once and on how he died, and the debrief gives both versions. The Marines called this river the Tenaru; it is the Ilu, or Alligator Creek. The coastline, streams and relief are modern. The papers and tables on the table are reconstructions drawn from the official histories and Japanese Monograph No. 45; no photograph is shown, since none that the colonel could have held is available from a free archive. No period map is laid under the chart; roads and relief on the plain chart are modern open data.",
+  "sources": [
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive",
+      "title": "Guadalcanal: The First Offensive, Chapter IV, Consolidating the Beachhead (HyperWar)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-4.html",
+      "publisher": "US Army Center of Military History (Miller), HyperWar transcription",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal",
+      "title": "Pearl Harbor to Guadalcanal, Part VI, The Battle of the Tenaru (HyperWar)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-4.html",
+      "publisher": "USMC Historical Branch (Hough, Ludwig, Shaw), HyperWar transcription",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_first_offensive_marine",
+      "title": "First Offensive: The Marine Campaign for Guadalcanal (HyperWar)",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Guadalcanal/index.html",
+      "publisher": "USMC History and Museums Division (Shaw), HyperWar transcription",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "erenow_tanaka_rear_admiral",
+      "title": "Tanaka, Rear Admiral Raizo, 1892-1969 (Who's Who in World War II)",
+      "url": "https://erenow.org/ww/whos-who-in-world-war-ii/452.php",
+      "publisher": "erenow.org reproduction of Who's Who in World War II",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_zimmerman_guadalcanal_campaign",
+      "title": "Zimmerman, The Guadalcanal Campaign, ch. IV Establishment of the Perimeter and Battle of the Tenaru",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-Guadalcanal/USMC-M-Guadalcanal-4.html",
+      "publisher": "USMC Historical Division (HyperWar copy)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_history_usmc_operations",
+      "title": "History of USMC Operations in WWII, Vol. I, Part VI, Chapter 2: Guadalcanal, 7-9 August 1942",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-2.html",
+      "publisher": "HyperWar / USMC Historical Branch",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_japanese_monograph_no",
+      "title": "Japanese Monograph No. 45, History of Imperial GHQ, Army Section",
+      "url": "https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/index.html",
+      "publisher": "Japanese Demobilization Bureaus / US Army (HyperWar copy)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "pwencycl_futami_akisaburo",
+      "title": "Futami Akisaburo",
+      "url": "http://pwencycl.kgbudge.com/F/u/Futami_Akisaburo.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "pwencycl_tanaka_raizo",
+      "title": "Tanaka Raizo",
+      "url": "http://pwencycl.kgbudge.com/T/a/Tanaka_Raizo.htm",
+      "publisher": "The Pacific War Online Encyclopedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "generals_ichiki_kiyonao",
+      "title": "Ichiki, Kiyonao",
+      "url": "https://generals.dk/general/Ichiki/Kiyonao/Japan.html",
+      "publisher": "Generals.dk (The Generals of WWII)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ichiki_portrait",
+      "title": "JapaneseColIchiki.gif: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:JapaneseColIchiki.gif",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "wikipedia_flag_of_japan",
+      "title": "Flag of Japan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+      "publisher": "Wikipedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_tanaka_portrait",
+      "title": "Raizo Tanaka.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Raizo_Tanaka.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

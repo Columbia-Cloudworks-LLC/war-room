@@ -1,0 +1,7158 @@
+{
+  "checkedAt": "2026-11-20T21:39:10.237Z",
+  "claims": [
+    {
+      "claimId": "c001",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c002",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c003",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c004",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_38",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=18\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_42",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.18\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c005",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c006",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_43",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=16\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_44",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.16\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_43",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=16\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c007",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_a",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c008",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c009",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_45",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=14\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_46",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.14\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_45",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=14\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c010",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_10_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_4",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_47",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Thuc.+1.10&fromdoc=Perseus:text:1999.01.0105\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_4",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c011",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c012",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c013",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_chs",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_48",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=27\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c014",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c015",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "aristotle_rhetoric_2_24_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c016",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c017",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "plutarch_greek_questions_28_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "plutarch_greek_questions_28_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c018",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_10_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c019",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c020",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c021",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c022",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c023",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_49",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=28\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_50",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.28\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_49",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=28\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c024",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_51",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Apollod.+Epit.+E.3.29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c025",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c026",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_2_118_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c027",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_b",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c028",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_b",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c029",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3:card=191\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_2",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D3%3Acard%3D191\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3:card=191\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c030",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c031",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c032",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c033",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c034",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_4",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c035",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c036",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c037",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c038",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c039",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_4_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c040",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_b",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c041",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "maclean_aitken_heroikos_sbl",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c042",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "lucian_dialogues_dead_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lucian_dialogues_dead_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c043",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_4",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c044",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c045",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c046",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_5",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=30\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_6",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D30\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_5",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=30\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c047",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c048",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c049",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c050",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c051",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c052",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c053",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c054",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "quintus_4_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c055",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_b",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c056",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c057",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c058",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c059",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c060",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c061",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "evelyn_white_intro_1914",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c062",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_apollodorus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c063",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_hyginus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c064",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_ovid_met",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c065",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_thucydides",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_thucydides",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c066",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "livius_herodotus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c067",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_aristotle",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c068",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_plutarch",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c069",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_pausanias",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_lucian",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c070",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c071",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c072",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_quintus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c073",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "maclean_aitken_heroikos_sbl",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "maclean_aitken_heroikos_sbl",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c074",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "maclean_aitken_heroikos_sbl",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c075",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c076",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_7",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=560\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_8",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D546\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_9",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=569\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c077",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c078",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c079",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c080",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_10",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_10",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_11",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_10",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c081",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c082",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_9_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_9_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c083",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c084",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_10",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_12",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=12\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_11",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_13",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D12\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_10",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=581\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c085",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c086",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c087",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_14",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=631\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_15",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D625\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c088",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c089",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c090",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c091",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_19_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c092",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ausonius_evelyn_white_1919",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ausonius_evelyn_white_1919",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ausonius_evelyn_white_1919",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_6",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D30\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "frazer_notes_epitome_b",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c093",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c094",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_16",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=301\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_17",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D301\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_17",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D301\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c095",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_16",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=301\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_17",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D301\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c096",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c097",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c098",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_library_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_18",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=3:chapter=13:section=8\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_19",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DLibrary%3Abook%3D3%3Achapter%3D13%3Asection%3D8\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_19",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DLibrary%3Abook%3D3%3Achapter%3D13%3Asection%3D8\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c099",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c100",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c101",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c102",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_20",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=681\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_21",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D681\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c103",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c104",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c105",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c106",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c107",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c108",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c109",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c110",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c111",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c112",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c113",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c114",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c115",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c116",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_3_30_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c117",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_3_30_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c118",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_3_30_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c119",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c120",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c121",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_22",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=557\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_23",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=3:card=225\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_8",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D546\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_24",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D557\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c122",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_22",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=557\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_25",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=9:card=50\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_8",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D546\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_26",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D9%3Acard%3D50\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_27",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D559\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_26",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D9%3Acard%3D50\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c123",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_28",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=2:card=645\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_29",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=13\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_30",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D2%3Acard%3D645\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_31",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0022%3Atext%3DEpitome%3Abook%3DE%3Achapter%3D3%3Asection%3D13\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c124",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_library_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c125",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c126",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c127",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c128",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c129",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c130",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c131",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "evelyn_white_intro_1914",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "evelyn_white_intro_1914",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c132",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c133",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_apollodorus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c134",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_hyginus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c135",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_ovid_heroides",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c136",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_7_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c137",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_21_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_21_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c138",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c139",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_5_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_32",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=5:card=627\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_33",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D5%3Acard%3D627\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c140",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_24_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_34",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=24:card=468\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_35",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0134%3Abook%3D24%3Acard%3D468\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c141",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_6_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c142",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c143",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c144",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_36",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=34\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c145",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c146",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_10_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c147",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c148",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c149",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c150",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c151",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c152",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c153",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c154",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c155",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "bacchylides_15_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "bacchylides_15_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c156",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c157",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c158",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c159",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c160",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_3",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=29\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c161",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c162",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c163",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c164",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c165",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_library_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c166",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c167",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c168",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c169",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_2",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_37",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1:card=68\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c170",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c171",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "lycophron_alexandra_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lycophron_alexandra_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lycophron_alexandra_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lycophron_alexandra_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lycophron_alexandra_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c172",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_notes_epitome_a",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "frazer_notes_epitome_a",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c173",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c174",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c175",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c176",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c177",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c178",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c179",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c180",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c181",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c182",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c183",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c184",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c185",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_7_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_7_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c186",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c187",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_1_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c188",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c189",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c190",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c191",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_bacchylides",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_bacchylides",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c192",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_lycophron",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_lycophron",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c193",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c194",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c195",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_695_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c196",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c197",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_chs",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c198",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c199",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c200",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c201",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c202",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c203",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c204",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c205",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c206",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c207",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c208",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_met_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c209",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c210",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c211",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c212",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_thelatinlibrary",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c213",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "quintus_4_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c214",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_3_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c215",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_3_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c216",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pindar_isthmian_5_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c217",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_2_118_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "herodotus_2_118_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c218",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_14_27_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_14_27_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_14_27_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c219",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_1_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_8_212_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c220",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_13_673_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_15_702_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c221",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_7_313_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_7_433_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_7_433_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c222",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_12_1_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_12_1_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c223",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c224",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c225",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c226",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c227",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_9_328_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c228",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_13_1_1_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c229",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_21_34_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_24_228_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c230",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c231",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c232",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c233",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_9_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_9_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c234",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_10_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_10_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c235",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_2_120_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "herodotus_2_120_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c236",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dio_chrysostom_11_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dio_chrysostom_11_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dio_chrysostom_11_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c237",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dio_chrysostom_11_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dio_chrysostom_11_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c238",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_9_116_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "herodotus_9_116_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c239",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_9_120_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c240",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_7_fragments_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c241",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pliny_nh_16_88_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "pliny_nh_16_88_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c242",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "philostratus_heroikos_chs",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "philostratus_heroikos_chs",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c243",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_1c_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "pausanias_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c244",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_4_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c245",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c246",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "lucian_dialogues_dead_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c247",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_12_1_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_11_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_3",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_4",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c248",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_38",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=18\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_38",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=3:section=18\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c249",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c250",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c251",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c252",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_2_145_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c253",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "thucydides_1_12_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "thucydides_1_12_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c254",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c255",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "evelyn_white_intro_1914",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c256",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_apollodorus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c257",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pindar_isthmian_5_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "livius_herodotus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c258",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "theoi_note_ovid_met",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_hyginus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c259",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "livius_pliny",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "livius_dio_chrysostom",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_pausanias",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "catholic_encyclopedia_clement",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c260",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "philostratus_heroikos_chs",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_quintus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c261",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_14_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_classics_5",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_14_27_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_14_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c262",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c263",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_5_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c264",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_20_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c265",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c266",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c267",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c268",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_10_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_11_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c269",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_14_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_14_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c270",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_24_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c271",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_22_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_22_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c272",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_6_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c273",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_22_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_5_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c274",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_6_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c275",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_5_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_24_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c276",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_20_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_20_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c277",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c278",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_13_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c279",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_8_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c280",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_10_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c281",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_7_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c282",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "odyssey_24_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c283",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c284",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c285",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_20_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c286",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_3_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c287",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_24_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c288",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c289",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c290",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c291",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c292",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c293",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c294",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c295",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c296",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c297",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c298",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c299",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c300",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c301",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_13_1_28_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_39",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_39",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=36\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c302",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c303",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c304",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_40",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=46\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_40",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=46\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        },
+        {
+          "sourceId": "extra_perseus_40",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=13:chapter=1:section=46\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c305",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c306",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c307",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c308",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pliny_nh_5_33_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "pliny_nh_5_33_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c309",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pliny_nh_5_33_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "pliny_nh_5_33_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_penelope",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c310",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pliny_nh_5_39_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c311",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "aeneid_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c312",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "iliad_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c313",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c314",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "livius_pliny",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c315",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "aeneid_1_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c316",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c317",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c318",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c319",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c320",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c321",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c322",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c323",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c324",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c325",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c326",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "chandler_aramco_2005",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "chandler_aramco_2005",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c327",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kraft_et_al_2001_gsa",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c328",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kraft_et_al_2001_gsa",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c329",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kraft_et_al_2001_gsa",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c330",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "cook_troy_and_the_sea",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c331",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "udel_kraft_2003",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "udel_kraft_2003",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kraft_et_al_2001_gsa",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "sciencenews_2001",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c332",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "sciencenews_2001",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "sciencenews_2001",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c333",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c334",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c335",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c336",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "burgess_tumuli_of_achilles",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c337",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c338",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c339",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c340",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "chandler_aramco_2005",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "chandler_aramco_2005",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c341",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c342",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "leaf_troy_1912",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c343",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c344",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_troy_vi_post",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c345",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c346",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c347",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c348",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "unesco_whc_1998",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "unesco_whc_1998",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c349",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c350",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "penn_gazette_2010",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "penn_gazette_2010",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c351",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "penn_gazette_2010",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "penn_gazette_2010",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c352",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "livius_troy",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "livius_troy",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c353",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c354",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c355",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c356",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_23",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c357",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c358",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c359",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_archaeology",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c360",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c361",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c362",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c363",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c364",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c365",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c366",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_23",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c367",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c368",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c369",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c370",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c371",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "jablonka_rose_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c372",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c373",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c374",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c375",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c376",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c377",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c378",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c379",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c380",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c381",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hawkins_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hawkins_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c382",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hawkins_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hawkins_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c383",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c384",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "livius_troy_vi_vii",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c385",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c386",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kolb_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c387",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "nikoloudis_2025",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "nikoloudis_2025",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c388",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "nikoloudis_2025",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c389",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c390",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "latacz_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "latacz_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c391",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hawkins_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c392",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c393",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c394",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c395",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c396",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "beckman_bryce_cline_2011",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c397",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c398",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "herodotus_2_145_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_perseus_41",
+          "status": "UNREACHABLE",
+          "reason": "Command failed: curl -sS -L --max-time 30 -A Mozilla/5.0 (compatible; war-room-source-check) -H Accept: text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.5 -o - -w \n%{http_code} %{content_type}\n%{url_effective} https://perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D145\ncurl: (6) Could not resolve host: perseus.tufts.edu\n"
+        }
+      ]
+    },
+    {
+      "claimId": "c399",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "latacz_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "latacz_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c400",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "korfmann_2004",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c401",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "nagy_2015",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c402",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "nagy_2015",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "nagy_2015",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c403",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "rutter_lesson_27",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c404",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "holmberg_1998",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "holmberg_1998",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_cycle",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_cycle",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c405",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "rose_2004_aia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c406",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dickinson_trojan_war",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c407",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_homer",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_homer",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_homer",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c408",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_lesches",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c409",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_arctinus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_arctinus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c410",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_proclus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_cycle",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "way_intro_quintus_1913",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c411",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_cycle",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_proclus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_homer",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c412",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_intro_library_1921",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "frazer_intro_library_1921",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "frazer_intro_library_1921",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_apollodorus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c413",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "frazer_intro_library_1921",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "frazer_intro_library_1921",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c414",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_thucydides",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_thucydides",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_thucydides",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c415",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_herodotus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c416",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_euripides",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c417",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_virgil",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_virgil",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c418",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_ovid",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_ovid",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_ovid",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c419",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_hyginus_gaius_julius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_hyginus_gaius_julius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "theoi_note_hyginus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c420",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_quintus_smyrnaeus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "way_intro_quintus_1913",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c421",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "mair_intro_tryphiodorus_1928",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "mair_intro_tryphiodorus_1928",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c422",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_dictys_cretensis",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c423",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_dares_phrygius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_dares_phrygius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_dares_phrygius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c424",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_strabo",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c425",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_pausanias_traveller",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c426",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_stesichorus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_stesichorus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_stesichorus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c427",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_plautus_titus_maccius",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_plautus_titus_maccius",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c428",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "clement_stromata_1",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_ccel",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c429",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dionysius_1_72_cary_lacus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_eratosthenes_of_alexandria",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c430",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "parian_marble_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "parian_marble_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "parian_marble_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c431",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "herodotus_2_145_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c432",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "eb1911_eratosthenes_of_alexandria",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_chronology",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "eb1911_eratosthenes_of_alexandria",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c433",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_100_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c434",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ovid_heroides_13_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_poetryintranslation",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "extra_poetryintranslation",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c435",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "lucian_dialogues_dead_fowler",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lucian_dialogues_dead_fowler",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "lucian_dialogues_dead_fowler",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c436",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "catullus_68_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c437",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "pausanias_4_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c438",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c439",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c440",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c441",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c442",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c443",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c444",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dares_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c445",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c446",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "dictys_2_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c447",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c448",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c449",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "hyginus_fabulae_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c450",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c451",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "epic_cycle_evelyn_white_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c452",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "apollodorus_epitome_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c453",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c454",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c455",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tryphiodorus_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c456",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c457",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "quintus_12_theoi",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c458",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "euripides_trojan_women_511_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "euripides_trojan_women_511_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "euripides_trojan_women_511_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c459",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "euripides_trojan_women_531_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "euripides_trojan_women_531_perseus",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "euripides_trojan_women_551_perseus",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c460",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "strabo_topostext",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c461",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "osm_nominatim_tavsan",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c462",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "osm_nominatim_kesik_tepe",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c463",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "osm_nominatim_seddulbahir",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c464",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "tuebingen_troia_project",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tuebingen_troia_project",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c465",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "tuebingen_troia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tuebingen_troia",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "tuebingen_troia",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c466",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "ktb_troya_ruins",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ktb_troya_ruins",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "ktb_troya_ruins",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "c467",
+      "usable": false,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "kvmgm_troy_brochure",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kvmgm_troy_brochure",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kvmgm_troy_brochure",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "kvmgm_troy_brochure",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "portrait_commander",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_lekanis_agamemnon_taranto",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_lekanis_agamemnon_taranto",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "portrait_weather",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "vatican_mirror_calchas",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_calchas_mirror_vatican",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_calchas_mirror_vatican",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "portrait_intel",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_head_odysseus_sperlonga",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_head_odysseus_sperlonga",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "portrait_logistics",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_nestor_sacrifice_meleager_painter",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_nestor_sacrifice_meleager_painter",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_nestor_sacrifice_meleager_painter",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "portrait_ops",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_achilles_patroclus_sosias_cup",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_achilles_patroclus_sosias_cup",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "flag_national",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "odysseus_culture_mycenae",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "odysseus_culture_mycenae",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_lions_gate_detail",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_lions_gate_detail",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_iphigenia_fresco",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_iphigenia_fresco_naples_9112",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_iphigenia_fresco_naples_9112",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_iphigenia_fresco_naples_9112",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_iphigenia_fresco_naples_9112",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_hisarlik_mound",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_troy_mound_1991",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_troy_mound_1991",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_troy_vi_east_tower",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_troy_vi_east_tower_1991",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_troy_vi_east_tower_1991",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_country_round_troy",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_troy_surroundings_2755",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_troy_surroundings_2755",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_thebes_drachm_protesilaos",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_thebes_drachm_protesilaos",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_thebes_drachm_protesilaos",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_thebes_drachm_protesilaos",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_admiralty_chart_1608",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_admiralty_chart_1608",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_admiralty_chart_1608",
+          "status": "FOUND"
+        }
+      ]
+    },
+    {
+      "claimId": "exhibit_met_wounded_warrior",
+      "usable": true,
+      "trusted": true,
+      "evidence": [
+        {
+          "sourceId": "commons_met_wounded_warrior",
+          "status": "FOUND"
+        },
+        {
+          "sourceId": "commons_met_wounded_warrior",
+          "status": "FOUND"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+ "briefingId": "tenaru_1942__japanese",
+ "places": {
+  "lunga_point": {
+   "lat": -9.4053,
+   "lon": 160.0286,
+   "label": "Lunga Point"
+  },
+  "tulagi": {
+   "lat": -9.1031,
+   "lon": 160.1506,
+   "label": "Tulagi"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_orders",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The army's instructions to the Ichiki detachment",
+   "caption": "Set out for this briefing from the Marine and Army histories' account of the orders and the army's decision.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Seventeenth Army's instructions",
+    "lines": [
+     "Mission: quickly recapture and maintain the airfield at Guadalcanal",
+     "Army commander: retake the airfield at once, with about 6,000 men in all",
+     "Ichiki detachment: a combat team of about 2,000 (infantry, artillery, engineers) built around the 2nd Battalion, 28th Infantry",
+     "First echelon: about 1,000 men, sailed with Ichiki"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_first_offensive_marine",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "doc_estimate",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Headquarters' estimate of the enemy",
+   "caption": "Set out for this briefing from the U.S. Army history of what Japanese headquarters believed, and from Japanese Monograph No. 45.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "What headquarters believes",
+    "lines": [
+     "Only a small American force landed on 7 August",
+     "The staff at Rabaul: perhaps 2,000 men",
+     "Some estimates: only 1,000 American troops",
+     "Reports: the enemy is withdrawing to Tulagi"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_japanese_monograph_no",
+    "ibiblio_first_offensive_marine"
+   ]
+  },
+  {
+   "exhibitId": "doc_maps",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What the reconnaissance maps show",
+   "caption": "Set out for this briefing from the Marine history's account of the Japanese maps taken from the patrol dead.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "American positions, from the maps",
+    "lines": [
+     "One battalion in line",
+     "Another preparing positions on its right, not yet occupying them",
+     "Beyond that, nothing"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_zimmerman_guadalcanal_campaign"
+   ]
+  },
+  {
+   "exhibitId": "tab_echelons",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The echelons of the Ichiki detachment",
+   "caption": "Set out for this briefing from the Marine history and Japanese Monograph No. 45.",
+   "sketch": {
+    "form": "TABLE",
+    "columns": [
+     "Echelon",
+     "Landing"
+    ],
+    "rows": [
+     [
+      "First: 900 or 1,000 men, with Ichiki",
+      "Taivu Point, night of 18 August"
+     ],
+     [
+      "Second echelon of the detachment",
+      "Planned for 22 August"
+     ]
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_first_offensive_marine",
+    "ibiblio_japanese_monograph_no"
+   ]
+  }
+ ],
+ "beats": {
+  "ops_orders": [
+   {
+    "focus": [
+     "unit_ichiki"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "recapture the airfield"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_ichiki"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_ichiki"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_taivu"
+      }
+     ],
+     "note": "Tanaka's ships landed you here"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   }
+  ],
+  "ops_estimate": [
+   {
+    "focus": [
+     "zone_enemy"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_estimate",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_enemy"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_estimate",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_enemy"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_estimate",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_enemy"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_estimate",
+     "highlight": [
+      3
+     ]
+    },
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "BOUND",
+     "side": "ENEMY",
+     "refs": [
+      {
+       "featureId": "zone_enemy"
+      },
+      "@tulagi"
+     ],
+     "note": "reports: withdrawing to Tulagi"
+    }
+   },
+   {
+    "focus": [
+     "front_river"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_maps"
+    }
+   },
+   {
+    "focus": [
+     "front_river"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_maps",
+     "highlight": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
+  ],
+  "log_echelons": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_taivu"
+      }
+     ],
+     "earlier": "night of the eighteenth",
+     "note": "forward echelon landed"
+    },
+    "exhibit": {
+     "exhibitId": "tab_echelons",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "tab_echelons",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SPAN",
+     "refs": [
+      {
+       "featureId": "site_taivu"
+      },
+      "@lunga_point"
+     ],
+     "note": "some 22 air miles"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "tab_echelons",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_ichiki"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "unit_ichiki"
+      }
+     ],
+     "note": "all there is on this side"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+X1, X2 = 'c156', 'c157'
+FIELD = dict(lat=-9.4281, lon=160.0547); ILU_MOUTH = dict(lat=-9.42055, lon=160.06726)
+KOLI = dict(lat=-9.4089, lon=160.1781); TAIVU = dict(lat=-9.4, lon=160.35)
+EAST_BANK = dict(lat=-9.4195, lon=160.0715)
+SPEC = dict(
+  factionName='Japanese Ichiki Detachment (Colonel Ichiki, east of the river)',
+  commanderTitle='Commander, Ichiki Detachment (28th Infantry Regiment)',
+  setting=dict(location='East bank of the river, east of the Lunga airfield, Guadalcanal', localTime='Night', dateLabel='20 August 1942'),
+  theaterId='GUADALCANAL', accentPool=['en-JP'],
+  advisors=[
+    dict(role='OPS', rank='Major General', name='Futami Akisaburo', post='Chief of Staff, Seventeenth Army (the army\'s instructions)', age=47, claims=['c132']),
+    dict(role='LOGISTICS', rank='Rear Admiral', name='Tanaka Raizo', post='Commander, Destroyer Squadron 2 (the reinforcement ships)', age=50, claims=['c137', 'c138', 'c021']),
+  ],
+  nodes=[
+    dict(nodeId='ops_orders', role='OPS', title="The army's instructions", summary='Quickly recapture and maintain the airfield. The army means to retake it at once with about 6,000 men; yours are the first thousand.',
+      transcript=[
+        "Colonel, these are the Seventeenth Army's instructions, as you carry them.",
+        "Your orders direct you to quickly recapture and maintain the airfield at Guadalcanal.",
+        "The army commander has decided to retake the airfield at once, with about six thousand men in all.",
+        "Yours are the first of them.",
+        "Your detachment is a combat team of about two thousand men, infantry, artillery and engineers, built around the Second Battalion of the Twenty-eighth Infantry.",
+        "The first echelon, about one thousand men, sailed with you.",
+        "What the army believes about the enemy's strength, I will set out for you.",
+        "And Admiral Tanaka, who carried you here, can speak for the echelon still to come.",
+      ],
+      map=(-9.415, 160.2, 4.5, 'NONE', -9.4281, 160.0547, 'The airfield'),
+      anchors=[("the enemy's strength", 'ops_estimate'), ('the echelon still to come', 'log_echelons')],
+      claims=['c096', 'c030', 'c001', 'c005']),
+    dict(nodeId='ops_estimate', parentId='ops_orders', role='OPS', title='The estimate of the enemy', summary='Headquarters believes only a small American force landed: perhaps 2,000 men, some say 1,000. There are reports that they are withdrawing to Tulagi.',
+      transcript=[
+        "Colonel, headquarters believes that only a small American force landed on the seventh of August.",
+        "The staff at Rabaul put the enemy at perhaps two thousand men.",
+        "Some estimates say that only one thousand American troops came ashore.",
+        "There are reports, too, that the enemy is withdrawing to Tulagi.",
+        "The maps your reconnaissance party carried showed the American positions, and showed them clearly.",
+        "They show one battalion in line, another preparing positions on its right but not occupying them, and beyond that, nothing.",
+      ],
+      map=(-9.425, 160.06, 8, 'ENEMY_DISPOSITIONS', -9.42055, 160.06726, 'River mouth'),
+      anchors=[('withdrawing to Tulagi', 'ops_orders')],
+      claims=['c026', 'c083', 'c027', 'c095', 'c024', 'c049']),
+    dict(nodeId='log_echelons', parentId='ops_orders', role='LOGISTICS', title='What is ashore, and what is coming', summary='900 to 1,000 men landed at Taivu Point on the night of the 18th, 22 air miles from the Lunga. The second echelon is planned to land on the 22nd.',
+      transcript=[
+        "Colonel, my ships landed you and your forward echelon at Taivu Point during the night of the eighteenth.",
+        "That is nine hundred or a thousand men.",
+        "Taivu Point is some twenty-two air miles east of the Lunga.",
+        "The second echelon of your detachment is planned to land on the twenty-second.",
+        "I knew you in the Midway operation, Colonel, and I know your leadership.",
+        "But until the twenty-second, what you have with you is all there is of your detachment on the island.",
+      ],
+      map=(-9.41, 160.22, 5, 'NONE', -9.4, 160.35, 'Taivu Point'),
+      anchors=[('planned to land on the twenty-second', 'ops_orders'), ('all there is', 'ops_estimate')],
+      claims=['c007', 'c042', X1, 'c021', 'c030']),
+  ],
+  features=[
+    dict(featureId='site_taivu', kind='SITE', label='Taivu Point: landed night of 18 August', allegiance='FRIENDLY', confidence='CONFIRMED', position=TAIVU, overlays=[], claims=['c007', 'c042']),
+    dict(featureId='unit_ichiki', kind='UNIT', label='First echelon, about 1,000 men', allegiance='FRIENDLY', confidence='CONFIRMED', position=EAST_BANK, overlays=[], claims=[X2, 'c005']),
+    dict(featureId='site_patrol', kind='SITE', label='Reconnaissance party destroyed, 19 August (east, toward Koli Point)', allegiance='FRIENDLY', confidence='CONFIRMED', position=KOLI, overlays=[], claims=['c012', 'c036', 'c048']),
+    dict(featureId='site_field', kind='SITE', label='The airfield (objective)', allegiance='ENEMY', confidence='CONFIRMED', position=FIELD, overlays=[], claims=['c096']),
+    dict(featureId='front_river', kind='FRONT', label='American front, as the maps show it', allegiance='ENEMY', confidence='PROBABLE', path=[dict(lat=-9.4262, lon=160.0668), ILU_MOUTH], overlays=[], claims=['c049', 'c024']),
+    dict(featureId='zone_enemy', kind='ZONE', label='American force: perhaps 2,000 men', allegiance='ENEMY', confidence='PROBABLE', position=dict(lat=-9.42, lon=160.04), radiusKm=3.5, overlays=['ENEMY_DISPOSITIONS'], claims=['c083', 'c027']),
+  ],
+  gate=dict(
+    prompt="Your reconnaissance party was destroyed yesterday. The river mouth is in front of you and the second echelon is two days away. Colonel Ichiki, what are your orders?",
+    claims=['c012', 'c036', X1, 'c095', 'c071', 'c090'],
+    choices=[
+      dict(choiceId='attack_now', label='Attack tonight, at the river mouth', isHistorical=True,
+        rationale="The orders say quickly. The enemy is few, perhaps 2,000, and is reported to be withdrawing; he has found your patrol and every hour lets him prepare. The airfield lies beyond the river mouth.",
+        outcome="This is what Ichiki did. At 03:10 on 21 August a column of some 200 men rushed the sandspit at the river mouth. By 14:00 the force was confined by the river, the beach and an envelopment from the left and rear, made by the Marines' reserve battalion crossing upstream; light tanks then crossed the sandspit at 15:00. Nearly 800 Japanese were killed and 15 taken prisoner. The American histories say Ichiki killed himself; the Japanese monograph says only that the commander was killed. The Marine monograph's verdict: 'Pitting one battalion against five, Ichiki's mission was suicidal in concept, execution, and outcome.'",
+        claims=['c071', 'c075', 'c076', 'c077', 'c081', 'c121', 'c099']),
+      dict(choiceId='wait', label='Hold east of the river and wait for the second echelon', isHistorical=False,
+        rationale="The rest of the detachment is planned to land on the 22nd. Two days brings the rest of your detachment, against an enemy whose strength Rabaul can only estimate, at 1,000 to 2,000 men.",
+        outcome="The Marine history records that Admirals Tanaka and Mikawa were working to land the second echelon for what they hoped would be an orderly, well-coordinated effort, and says Ichiki's suicide 'pointed up for the Japanese the impropriety' of trying to dislodge the landing force with only 900 or 1,000 men. No historian consulted says what a wait would have produced. The second echelons, about 1,500 men, did not land as planned: by the U.S. Army history's account the carrier battle that followed postponed the landing. The outcome is unknowable.",
+        claims=['c106', 'c105', 'c087']),
+      dict(choiceId='go_round', label='Go round inland, where the maps show nothing', isHistorical=False,
+        rationale="Your maps show the American right ending in positions that are being prepared but not occupied, and nothing beyond. Cross the stream inland and come at the airfield from the south-east.",
+        outcome="No source consulted assesses this, so the outcome is unknowable. The upper stream bed was dry: on 21 August it was the Marines' reserve battalion that crossed it, 3,000 yards inland by the Marine monograph's account, to envelop Ichiki. That battalion had been standing in reserve on the right rear of the river line.",
+        claims=['c064', 'c054', 'c049']),
+    ],
+    historicalOutcome="Ichiki attacked at once, without waiting for his second echelon. Japanese Monograph No. 45 says his unit was encouraged by reports that the enemy was withdrawing to Tulagi. The assault on the river mouth began at 03:10 on 21 August and his force was destroyed that day. Rear Admiral Tanaka said afterwards that the tragedy should have taught the hopelessness of 'bamboo-spear' tactics.",
+    groundTruth=[
+      dict(believed="The Americans were a small force: perhaps 2,000 men, by some estimates 1,000.", actual="There were about 10,000 Marines on Guadalcanal. In the Marine monograph's words, Ichiki pitted one battalion against five.", claims=['c083', 'c027', 'c085', 'c099']),
+      dict(believed="The enemy was reported to be withdrawing to Tulagi.", actual="The Marines were dug in along the river and, alerted by their patrols, were ready. That night their listening posts east of the river reported a strong enemy force and fell back to the line.", claims=['c095', 'c118', 'c059']),
+      dict(believed="The maps showed one battalion at the river mouth, empty positions on its right, and nothing beyond.", actual="At midnight the battalion at the river mouth had its right flank several hundred yards upstream, and the battalion from the empty positions stood in reserve to its right rear. The next afternoon that reserve crossed upstream and enveloped the attackers.", claims=['c049', 'c054', 'c075']),
+      dict(believed="The second echelon was planned to land on 22 August.", actual="It did not. About 1,500 men of the second echelons left Rabaul on 19 August, and the landing was postponed.", claims=[X1, 'c087', 'c107']),
+      dict(believed="The airfield was the objective, to be retaken quickly.", actual="By 20 August the field was ready and the first American planes had arrived.", claims=['c096', 'c066']),
+    ],
+    map=dict(
+      map=(-9.425, 160.06, 8, 'NONE', -9.42055, 160.06726, 'River mouth'),
+      corrections=[
+        dict(featureId='front_river', verdict='AS_PLOTTED', note='The battalion was there, with its right flank several hundred yards upstream.', claims=['c054']),
+        dict(featureId='zone_enemy', verdict='AS_PLOTTED', note='The Americans were there, but about 10,000 of them, not 2,000.', claims=['c085']),
+      ],
+      unplotted=[
+        dict(featureId='unit_reserve', kind='UNIT', label='American reserve battalion (1/1)', allegiance='ENEMY', confidence='CONFIRMED', position=dict(lat=-9.4275, lon=160.0625), overlays=[], note='Not in prepared positions, to the right rear of the river line; it crossed upstream on 21 August and enveloped the attackers.', claims=['c054', 'c075']),
+        dict(featureId='site_planes', kind='SITE', label='American aircraft, arrived 20 August', allegiance='ENEMY', confidence='CONFIRMED', position=FIELD, overlays=[], note='The first planes landed on the airfield on 20 August.', claims=['c066']),
+      ])),
+  editorialNote="No free source records what was said in Ichiki's command post, and no officer of his staff is documented well enough to be given a voice. The two advisers were not present: Major General Futami stands for the Seventeenth Army's instructions and estimates as the official histories give them, and Rear Admiral Tanaka, whose ships landed the detachment, for the shipping plan; their words are reconstructions from the U.S. Army and Marine Corps histories and Japanese Monograph 45. What the maps showed comes from the Marine officer who captured them with the patrol's dead, so that the staff's knowledge of them is itself a reconstruction. Tanaka's remark that he knew Ichiki from the Midway operation is adapted from his postwar recollection. Neither the waiting option nor the inland option is recorded in the sources as having been put to Ichiki; they are alternatives offered for the exercise. The sources disagree on why Ichiki attacked at once and on how he died, and the debrief gives both versions. The Marines called this river the Tenaru; it is the Ilu, or Alligator Creek. The coastline, streams and relief are modern. The papers and tables on the table are reconstructions drawn from the official histories and Japanese Monograph No. 45; no photograph is shown, since none that the colonel could have held is available from a free archive. No period map is laid under the chart; roads and relief on the plain chart are modern open data.",
+)

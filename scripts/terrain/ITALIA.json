@@ -1,0 +1,1832 @@
+{
+  "comment": "Italy, January 49 BC: Caesar at the Rubicon and Pompey leaving Rome. A frame about 800 km across that briefings also hold at about 50 km round Ravenna and Ariminum. ANACHRONISM: every line is a MODERN OpenStreetMap alignment. Rivers are today's channels (the Po delta, the lower Tiber, the Ravenna and Rimini coast and their river mouths have all moved since antiquity: the coast at Ravenna and the Po delta lies kilometres further out than it did, so the lower reaches drawn there run over what was then lagoon or sea). Roads are the modern state roads that follow the consular roads, printed under their Roman names only where the alignment is well established; each road's note says what was used and where the modern road leaves the ancient line. No railways, motorways, canals, reservoirs, woods or town footprints. Relief is the world backdrop's coarse contours (200, 500 m and up) everywhere except a pocket of fine relief round the Ravenna to Pesaro coast (AWS Terrain Tiles, taken as unchanged): 25 m contours from zoom 5 (index every 200 m from zoom 3), and below zoom 3 a coarse 200 m stand-in (`surround`, bounded to the pocket) in the backdrop's manner. Water: OpenStreetMap extracts for the Geofabrik regions nord-est, centro and sud only, so `water` claims only boxes round those regions; Lombardy, Piedmont, Liguria, Corsica, Sardinia, Sicily and the Balkan shore keep the backdrop's Natural Earth rivers. BUILD (20 November 2026, Geofabrik sud, centro and nord-est extracts of 19 November): npm run osm:extract -- --id ITALIA --lean --corridor 3 tmp/sud-261119.osm.pbf tmp/centro-261119.osm.pbf tmp/nord-est-261119.osm.pbf && npm run make:terrain -- --id ITALIA --osm scripts/terrain/.cache/ITALIA-extract.json ; then npm run make:places -- --id ITALIA. ROADS: each is the shortest path along ways selected by ref (SS/SR) or by the street names the old road carries (Via Emilia Levante, Via Flaminia Vecchia, Via Appia Antica ...), with `detour` letting it cross a town's other streets at four times the cost where the selected ways break; waypoints are the towns the road went through (OSM place nodes), so the line goes through their centres rather than round the modern bypass, but the street it takes inside a town is the shortest, not a sourced Roman line. Off the selected ways: Via Aemilia 55 km of 273 (Cesena, Forlì, Faenza, Bologna, Reggio, Parma, where the SS9 is declassified or bypasses), Via Flaminia 24 km (Terni, Foligno, Fossombrone), Via Salaria 14 km (Ascoli to the coast, on the SR235 'Via Salaria'), Via Cassia 7 km (Viterbo, Bolsena), the rest under 3 km. The Via Appia leaves Rome by the Via Appia Antica (the Roman line) to the Alban hills. routeBridge 90 m: a larger value only lets the route jump between parallel carriageways; `detour` does the bridging.",
+  "theaterId": "ITALIA",
+  "bounds": {
+    "west": 9.2,
+    "east": 19.1,
+    "south": 40.3,
+    "north": 45.0
+  },
+  "margin": 0.6,
+  "water": [
+    {
+      "west": 9.95,
+      "east": 18.6,
+      "south": 38.35,
+      "north": 41.95
+    },
+    {
+      "west": 9.95,
+      "east": 16.0,
+      "south": 41.95,
+      "north": 43.0
+    },
+    {
+      "west": 9.95,
+      "east": 14.6,
+      "south": 43.0,
+      "north": 44.45
+    },
+    {
+      "west": 9.45,
+      "east": 13.4,
+      "south": 44.45,
+      "north": 45.1
+    },
+    {
+      "west": 10.95,
+      "east": 13.45,
+      "south": 45.1,
+      "north": 46.7
+    }
+  ],
+  "backdrop": {
+    "rename": {
+      "Po": "Padus",
+      "Tiber": "Tiberis",
+      "Arno": "Arnus",
+      "Volturno": "Volturnus",
+      "Ofanto": "Aufidus"
+    }
+  },
+  "surround": {
+    "bounds": {
+      "west": 12.05,
+      "east": 12.95,
+      "south": 43.85,
+      "north": 44.48
+    },
+    "contours": {
+      "tileZoom": 9,
+      "interval": 200,
+      "indexEvery": 1000,
+      "minZoom": 0,
+      "smooth": 1.2,
+      "tolerance": 200,
+      "minLength": 4000,
+      "minLevel": 1
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2.5,
+    "minLengthKm": 40,
+    "strip": "^(Fiume|Torrente|Canale|Rio|Fosso) ",
+    "rename": {
+      "Etsch - Adige": "Adige",
+      "Meduna / la Midune": "Meduna"
+    },
+    "exclude": [
+      "Fiume"
+    ]
+  },
+  "lineTolerance": 80,
+  "routeBridge": 90,
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Ravenna, Ariminum and Pisaurum: the Rubicon coast",
+      "bounds": {
+        "west": 12.05,
+        "east": 12.95,
+        "south": 43.85,
+        "north": 44.48
+      },
+      "lineTolerance": 10,
+      "contours": {
+        "tileZoom": 12,
+        "interval": 25,
+        "indexEvery": 200,
+        "minZoom": 5,
+        "indexMinZoom": 3,
+        "smooth": 1.3,
+        "tolerance": 20,
+        "minLength": 1200,
+        "minLevel": 1
+      }
+    }
+  ],
+  "roads": [
+    {
+      "name": "Via Aemilia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS9"
+        },
+        {
+          "ref": "SR9"
+        },
+        {
+          "name": "Via Emilia",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "SS9 Via Emilia",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Strada Statale 9 Via Emilia",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Strada Statale 9 via Emilia",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Strada Statale 9 Via Emilia Parmense",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Centro",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Est",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Ovest",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Interna",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Levante",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Ponente",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Ospizio",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia all'Ospizio",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Parmense",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Pavese",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia Santo Stefano",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia a San Pietro",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia all'Angelo",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia per Cesena",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        },
+        {
+          "name": "Via Emilia per Forlì",
+          "within": [
+            9.645,
+            44.013,
+            12.596,
+            45.103
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.5636,
+          44.0634
+        ],
+        [
+          12.446714,
+          44.063403
+        ],
+        [
+          12.399131,
+          44.092512
+        ],
+        [
+          12.242244,
+          44.136352
+        ],
+        [
+          12.125906,
+          44.187305
+        ],
+        [
+          12.041273,
+          44.222728
+        ],
+        [
+          11.883206,
+          44.285556
+        ],
+        [
+          11.714123,
+          44.353515
+        ],
+        [
+          11.585499,
+          44.40127
+        ],
+        [
+          11.342633,
+          44.49382
+        ],
+        [
+          10.925571,
+          44.645889
+        ],
+        [
+          10.6305,
+          44.6979
+        ],
+        [
+          10.327984,
+          44.80153
+        ],
+        [
+          10.061194,
+          44.866522
+        ],
+        [
+          9.910722,
+          44.928084
+        ],
+        [
+          9.694746,
+          45.053475
+        ]
+      ],
+      "note": "Modern SS9 Via Emilia, Rimini (the Tiberius bridge) to Piacenza by Savignano, Cesena, Forlì, Faenza, Imola, Bologna, Modena, Reggio and Parma: the modern road keeps the Roman line closely, though it now bypasses some town centres. The Via Aemilia was built in 187 BC from Ariminum to Placentia.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Popilia",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS16"
+        },
+        {
+          "ref": "SR16"
+        },
+        {
+          "name": "Via Popilia",
+          "within": [
+            12.133,
+            44.012,
+            12.592,
+            44.451
+          ]
+        },
+        {
+          "name": "Strada Statale 16 Adriatica",
+          "within": [
+            12.133,
+            44.012,
+            12.592,
+            44.451
+          ]
+        },
+        {
+          "name": "Via Nazionale Adriatica",
+          "within": [
+            12.133,
+            44.012,
+            12.592,
+            44.451
+          ]
+        },
+        {
+          "name": "Adriatica",
+          "within": [
+            12.133,
+            44.012,
+            12.592,
+            44.451
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.5636,
+          44.0634
+        ],
+        [
+          12.39281,
+          44.19623
+        ],
+        [
+          12.3373,
+          44.25751
+        ],
+        [
+          12.18262,
+          44.40115
+        ]
+      ],
+      "note": "Modern SS16 Adriatica from Rimini to Ravenna by Bellaria, Cesenatico and Cervia, taken as the line of the Via Popilia (132 BC) along this coast; the Roman road ran close to the shore of its day, which lay inland of today's, so the modern road is only an approximation of it.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Flaminia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS3"
+        },
+        {
+          "ref": "SR3"
+        },
+        {
+          "name": "Via Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Strada Statale 3 Via Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Strada Statale 3 Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Strada Statale Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Strada Nazionale Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Nord",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Sud",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Vecchia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia vecchia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Strada Vecchia Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Antica",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Antica Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Romana",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Flaminia",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Ternana",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Calcinelli",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        },
+        {
+          "name": "Via Flaminia Tavernelle",
+          "within": [
+            12.375,
+            41.861,
+            13.051,
+            43.88
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.4765,
+          41.911
+        ],
+        [
+          12.42539,
+          42.29021
+        ],
+        [
+          12.515,
+          42.517
+        ],
+        [
+          12.640547,
+          42.564142
+        ],
+        [
+          12.70031,
+          42.58417
+        ],
+        [
+          12.73235,
+          42.61984
+        ],
+        [
+          12.73521,
+          42.6668
+        ],
+        [
+          12.74186,
+          42.73619
+        ],
+        [
+          12.703478,
+          42.955974
+        ],
+        [
+          12.780962,
+          43.231652
+        ],
+        [
+          12.742316,
+          43.331296
+        ],
+        [
+          12.666064,
+          43.403852
+        ],
+        [
+          12.651777,
+          43.545737
+        ],
+        [
+          12.675974,
+          43.625884
+        ],
+        [
+          12.812612,
+          43.690797
+        ],
+        [
+          13.00095,
+          43.82993
+        ]
+      ],
+      "note": "Modern SS3 Flaminia from Rome (Ponte Milvio) by Civita Castellana, Narni, Terni, Spoleto, Foligno, Gualdo Tadino, Scheggia, Cagli and Fossombrone to Fano. Between Narni and Foligno the SS3 takes the eastern line by Terni and Spoleto; the road of 220 BC is usually traced by the western line through Carsulae and Mevania, and that stretch is approximate. The Furlo tunnel is Vespasian's (AD 76); modern four-lane bypasses are avoided where the old road survives.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Flaminia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS16"
+        },
+        {
+          "ref": "SR16"
+        },
+        {
+          "name": "Via Flaminia",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Strada Nazionale Flaminia",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Strada Statale 16 Adriatica",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Via Adriatica",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Strada Nazionale Adriatica Nord",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Strada Nazionale Adriatica Sud",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        },
+        {
+          "name": "Strada Adriatica",
+          "within": [
+            12.523,
+            43.79,
+            13.063,
+            44.104
+          ]
+        }
+      ],
+      "route": [
+        [
+          13.013,
+          43.84
+        ],
+        [
+          12.90749,
+          43.91348
+        ],
+        [
+          12.72719,
+          43.95634
+        ],
+        [
+          12.57327,
+          44.05374
+        ]
+      ],
+      "note": "Modern SS16 Adriatica from Fano by Pesaro and Cattolica to Rimini (the Arch of Augustus): the coastal last stage of the Via Flaminia, Fanum Fortunae to Ariminum.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Cassia",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS2"
+        },
+        {
+          "ref": "SR2"
+        },
+        {
+          "name": "Via Cassia",
+          "within": [
+            11.919,
+            41.887,
+            12.517,
+            42.7
+          ]
+        },
+        {
+          "name": "Via Cassia Antica",
+          "within": [
+            11.919,
+            41.887,
+            12.517,
+            42.7
+          ]
+        },
+        {
+          "name": "Via Cassia Nord",
+          "within": [
+            11.919,
+            41.887,
+            12.517,
+            42.7
+          ]
+        },
+        {
+          "name": "Strada Cassia Nord",
+          "within": [
+            11.919,
+            41.887,
+            12.517,
+            42.7
+          ]
+        },
+        {
+          "name": "Strada Cassia Sud",
+          "within": [
+            11.919,
+            41.887,
+            12.517,
+            42.7
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.467,
+          41.937
+        ],
+        [
+          12.29214,
+          42.21488
+        ],
+        [
+          12.10703,
+          42.40934
+        ],
+        [
+          11.96857,
+          42.64991
+        ]
+      ],
+      "note": "Modern SS2 Cassia from Rome (Ponte Milvio) by La Storta, Sutri, Vetralla and Viterbo to Bolsena (Volsinii). Drawn only that far: north of Volsinii the Roman road ran by Clusium to Arretium and Florentia, while the SS2 turns away to Siena, and no single modern road keeps the Roman line on to Arezzo.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Appia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS7"
+        },
+        {
+          "ref": "SR7"
+        },
+        {
+          "name": "Via Appia",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Antica",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Nuova",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Strada Statale Appia",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Lato Itri",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Lato Napoli",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Nord",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Sud",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Vecchia",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        },
+        {
+          "name": "Via Appia Nuova Vecchia Sede",
+          "within": [
+            12.463,
+            41.195,
+            13.805,
+            41.933
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.5016,
+          41.8734
+        ],
+        [
+          12.557,
+          41.819
+        ],
+        [
+          12.656,
+          41.731
+        ],
+        [
+          12.92924,
+          41.51988
+        ],
+        [
+          13.248,
+          41.29
+        ],
+        [
+          13.56844,
+          41.25382
+        ],
+        [
+          13.755,
+          41.245
+        ]
+      ],
+      "note": "Rome to Minturno (Minturnae): the Via Appia Antica from Porta San Sebastiano to the Alban hills (the Roman line itself), then the modern SS7 by Albano, Velletri, Cisterna, Terracina, Fondi and Formia. The SS7 goes by Velletri where the Roman road ran straight from Aricia; from Cisterna to Terracina it is the old straight across the Pontine plain. Between Minturnae and Capua the Roman road went by the coast to Sinuessa, and the SS7 inland, so that stretch is not drawn.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Appia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS7"
+        },
+        {
+          "ref": "SS7bis",
+          "within": [
+            14.214,
+            41.099,
+            14.218,
+            41.102
+          ]
+        },
+        {
+          "name": "Piazza San Francesco",
+          "within": [
+            14.253,
+            41.081,
+            14.256,
+            41.083
+          ]
+        },
+        {
+          "name": "Piazza Carlo Poerio",
+          "within": [
+            14.636,
+            41.062,
+            14.64,
+            41.065
+          ]
+        },
+        {
+          "name": "Via Benevento",
+          "within": [
+            14.635,
+            41.05,
+            14.67,
+            41.065
+          ]
+        },
+        {
+          "name": "Strada Statale 7 Via Appia",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Strada Statale Appia",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Via Appia",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Via Nazionale Appia",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Via Appia Antica",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Via Appia Est",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        },
+        {
+          "name": "Via Appia Ovest",
+          "within": [
+            14.162,
+            40.987,
+            14.814,
+            41.169
+          ]
+        }
+      ],
+      "route": [
+        [
+          14.21177,
+          41.1043
+        ],
+        [
+          14.25647,
+          41.08196
+        ],
+        [
+          14.38028,
+          41.03694
+        ],
+        [
+          14.63996,
+          41.0626
+        ],
+        [
+          14.76435,
+          41.11884
+        ]
+      ],
+      "note": "Modern SS7 from Capua (Casilinum) by Santa Maria Capua Vetere (Capua), Maddaloni (Calatia) and Montesarchio (Caudium) to Benevento. Beyond Beneventum the SS7 turns south to Potenza and leaves the Roman road, which went by Venusia to Tarentum; that stretch is not drawn.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Appia",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS7"
+        },
+        {
+          "name": "Strada Statale 7 Appia",
+          "within": [
+            17.169,
+            40.444,
+            17.97,
+            40.676
+          ]
+        },
+        {
+          "name": "Strada Statale 7 Via Appia",
+          "within": [
+            17.169,
+            40.444,
+            17.97,
+            40.676
+          ]
+        },
+        {
+          "name": "Via Appia",
+          "within": [
+            17.169,
+            40.444,
+            17.97,
+            40.676
+          ]
+        }
+      ],
+      "route": [
+        [
+          17.21902,
+          40.4943
+        ],
+        [
+          17.62937,
+          40.53357
+        ],
+        [
+          17.81671,
+          40.56933
+        ],
+        [
+          17.91965,
+          40.62585
+        ]
+      ],
+      "note": "Modern SS7 from Taranto (Tarentum) to Brindisi (Brundisium) by Oria (Uria) and Mesagne: the last stage of the Via Appia. Today a four-lane road that skirts the towns the old road went through.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Latina",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS6"
+        },
+        {
+          "ref": "SR6"
+        },
+        {
+          "name": "Via Casilina",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Strada Statale 6 Casilina",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Via Casilina Nord",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Via Casilina Sud",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Viale Casilina Sud",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Via Latina",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Via Consolare Latina",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        },
+        {
+          "name": "Via Casilina Vecchia",
+          "within": [
+            12.472,
+            41.141,
+            14.222,
+            41.938
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.522,
+          41.888
+        ],
+        [
+          12.92,
+          41.775
+        ],
+        [
+          13.2522,
+          41.68629
+        ],
+        [
+          13.35,
+          41.64
+        ],
+        [
+          13.83,
+          41.49
+        ],
+        [
+          13.98838,
+          41.40719
+        ],
+        [
+          14.10098,
+          41.32207
+        ],
+        [
+          14.1708735,
+          41.1631078
+        ]
+      ],
+      "note": "Modern SS6 Casilina from Rome by Valmontone, Anagni, Frosinone, Ceprano, Cassino and Teano's plain to Capua. Its first stretch out of Rome follows the Via Labicana, joining the Via Latina's line in the Sacco valley; from there to Casilinum it keeps close to the Latina (it passes a few kilometres from Teanum). Ends where the SS6 ends, short of Casilinum.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Valeria",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS5"
+        },
+        {
+          "ref": "SR5"
+        },
+        {
+          "name": "Via Tiburtina",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        },
+        {
+          "name": "Via Tiburtina Valeria",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        },
+        {
+          "name": "Strada Statale 5 Via Tiburtina Valeria",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        },
+        {
+          "name": "Strada Regionale 5 Via Tiburtina Valeria",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        },
+        {
+          "name": "Via Valeria",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        },
+        {
+          "name": "Via Tiburtina Antica",
+          "within": [
+            12.472,
+            41.851,
+            13.675,
+            42.133
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.522,
+          41.901
+        ],
+        [
+          12.80324,
+          41.96402
+        ],
+        [
+          13.06127,
+          42.08335
+        ],
+        [
+          13.36354,
+          42.06995
+        ],
+        [
+          13.44016,
+          42.03939
+        ],
+        [
+          13.6248,
+          42.05774
+        ]
+      ],
+      "note": "Modern SS5 Tiburtina Valeria from Rome by Tivoli (Tibur), Carsoli (Carsioli) and Avezzano, past Alba Fucens, to Collarmele (Cerfennia). Drawn only that far: the road over the Forca Caruso to Corfinium and the Adriatic is the Via Claudia Valeria, built under Claudius.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    },
+    {
+      "name": "Via Salaria",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "SS4"
+        },
+        {
+          "ref": "SR4"
+        },
+        {
+          "name": "Via Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada Statale 4 Via Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada statale 4 Via Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada Statale Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Salaria Vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Via Salaria Vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Via Salaria vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Via Vecchia Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada provinciale 59 Salaria Vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada provinciale 60 Salaria vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada provinciale 61 Salaria vecchia",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Strada Provinciale 14 ex Strada Statale 4 Salaria",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        },
+        {
+          "name": "Via Nazionale (Salaria vecchia)",
+          "within": [
+            12.447,
+            41.864,
+            13.919,
+            42.956
+          ]
+        }
+      ],
+      "route": [
+        [
+          12.49736,
+          41.91435
+        ],
+        [
+          12.59193,
+          42.06418
+        ],
+        [
+          12.86594,
+          42.40059
+        ],
+        [
+          13.079,
+          42.418
+        ],
+        [
+          13.2729,
+          42.75076
+        ],
+        [
+          13.57779,
+          42.84838
+        ],
+        [
+          13.86886,
+          42.90625
+        ]
+      ],
+      "note": "Modern SS4 Salaria from Rome by Rieti (Reate), Antrodoco and Ascoli Piceno (Asculum) to the Adriatic at Porto d'Ascoli (Truentum). Between Rieti and Ascoli much of the SS4 is now a modern four-lane road beside the old one.",
+      "detour": {
+        "highway": "^(trunk|primary|secondary|tertiary|unclassified|residential|living_street)(_link)?$",
+        "cost": 4
+      }
+    }
+  ],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Padus",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Po"
+        },
+        {
+          "name": "Fiume Po"
+        }
+      ],
+      "note": "The modern channel of the Po, printed under its Latin name. Below Ferrara the delta has grown kilometres into the sea since antiquity, and the Roman mouths lay further south (towards Ravenna); the modern Po di Venezia and its branches are drawn as they run today."
+    },
+    {
+      "name": "Tiberis",
+      "minZoom": 0,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Tevere"
+        },
+        {
+          "name": "Fiume Tevere"
+        }
+      ],
+      "note": "The modern channel of the Tevere. Its mouth has advanced several kilometres past Ostia since antiquity; the Fiumicino cut (Trajan's canal) is not part of the river as named here."
+    },
+    {
+      "name": "Arnus",
+      "minZoom": 0.8,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Arno"
+        },
+        {
+          "name": "Fiume Arno"
+        }
+      ],
+      "note": "The modern channel of the Arno."
+    },
+    {
+      "name": "Aternus",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Aterno"
+        },
+        {
+          "name": "Fiume Aterno"
+        },
+        {
+          "name": "Pescara"
+        },
+        {
+          "name": "Fiume Pescara"
+        },
+        {
+          "name": "Aterno-Pescara"
+        }
+      ],
+      "note": "The modern Aterno and, below Popoli, the Pescara: one river in antiquity, the Aternus, whose mouth was Ostia Aterni (Pescara)."
+    },
+    {
+      "name": "Volturnus",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Volturno"
+        },
+        {
+          "name": "Fiume Volturno"
+        }
+      ],
+      "note": "The modern channel of the Volturno, past Capua (Casilinum) to the sea."
+    },
+    {
+      "name": "Aufidus",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ofanto"
+        },
+        {
+          "name": "Fiume Ofanto"
+        }
+      ],
+      "note": "The modern, embanked channel of the Ofanto; its lower course has shifted since antiquity."
+    },
+    {
+      "name": "Metaurus",
+      "minZoom": 1.5,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Metauro"
+        },
+        {
+          "name": "Fiume Metauro"
+        }
+      ],
+      "note": "The modern channel of the Metauro, reaching the sea just south of Fano (Fanum Fortunae)."
+    },
+    {
+      "name": "Aesis",
+      "minZoom": 1.5,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Esino"
+        },
+        {
+          "name": "Fiume Esino"
+        }
+      ],
+      "note": "The modern channel of the Esino, north of Ancona."
+    },
+    {
+      "name": "Ariminus",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Marecchia"
+        },
+        {
+          "name": "Fiume Marecchia"
+        }
+      ],
+      "note": "The modern Marecchia at Rimini (Ariminum). Its lower course was diverted in the 1930s: the old bed through the city (by the Tiberius bridge) is now a park, and the river reaches the sea north of the town by a modern cut."
+    },
+    {
+      "name": "Sapis",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Savio"
+        },
+        {
+          "name": "Fiume Savio"
+        }
+      ],
+      "note": "The modern Savio, past Cesena to the sea south of Ravenna."
+    },
+    {
+      "name": "Rubicone",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Rubicone"
+        },
+        {
+          "name": "Fiume Rubicone"
+        },
+        {
+          "name": "Fiumicino"
+        }
+      ],
+      "note": "The stream at Savignano known as the Fiumicino until 1933, when it was officially renamed Rubicone. Printed under its modern name: it is one of three candidates for the ancient Rubicon (with the Pisciatello and the Uso), which is disputed; the briefings plot the Rubicon as their own feature."
+    },
+    {
+      "name": "Pisciatello",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Pisciatello"
+        },
+        {
+          "name": "Torrente Pisciatello"
+        },
+        {
+          "name": "Fiume Pisciatello"
+        }
+      ],
+      "note": "The modern Pisciatello (called Urgon in its upper course), one of the three candidates for the Rubicon; printed under its modern name."
+    },
+    {
+      "name": "Uso",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Uso"
+        },
+        {
+          "name": "Fiume Uso"
+        },
+        {
+          "name": "Torrente Uso"
+        }
+      ],
+      "note": "The modern Uso, reaching the sea at Bellaria, one of the three candidates for the Rubicon; printed under its modern name."
+    },
+    {
+      "name": "Ronco",
+      "minZoom": 3.5,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Ronco"
+        },
+        {
+          "name": "Fiume Ronco"
+        },
+        {
+          "name": "Bidente"
+        },
+        {
+          "name": "Fiume Bidente"
+        }
+      ],
+      "note": "The modern Ronco (Bidente in its upper course), south of Ravenna; its lower course was moved round the city in the 18th century and joins the Montone in the Fiumi Uniti."
+    },
+    {
+      "name": "Montone",
+      "minZoom": 3.5,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Montone"
+        },
+        {
+          "name": "Fiume Montone"
+        }
+      ],
+      "note": "The modern Montone, past Forlì to Ravenna; with the Ronco it reaches the sea as the Fiumi Uniti, an 18th-century diversion round the city."
+    },
+    {
+      "name": "Fiumi Uniti",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Fiumi Uniti"
+        }
+      ],
+      "note": "The joint channel of the Ronco and Montone to the sea, dug in the 18th century: modern, kept only so the two rivers do not end in mid-air."
+    }
+  ]
+}

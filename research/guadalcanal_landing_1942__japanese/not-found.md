@@ -1,0 +1,40 @@
+# Not found online by the scouts
+
+- (1-setting-staff) Any documented dissent by Futami or other 17th Army staff officers about sending a small force quickly: none found online (only Tanaka's postwar complaint)
+- (1-setting-staff) Who exactly sat in Hyakutake's staff conference at Rabaul on or about 13 August, and the minutes of any discussion of alternatives (wait and mass Ichiki and Kawaguchi; leave Guadalcanal to the Navy): not found online
+- (1-setting-staff) Birthplaces of Hyakutake, Futami, Mikawa (Hiroshima per secondary mirrors only), Tsukahara (Fukui per mirrors only) and Tanaka from an institutional/open page I could open: generals.dk and Pacific War Encyclopedia give birth dates but not places; ww2db is bot-walled and was not worked around
+- (1-setting-staff) Names of 17th Army staff officers (e.g. Colonel Matsumoto Hiroshi) and their roles on 13 August: not found
+- (1-setting-staff) Text of the actual Army-Navy Central Agreement (Guadalcanal) of mid-August: only the Army section history summary found; Miller and JM 45 disagree on the date (13 vs 23 August)
+- (1-setting-staff) Shipping capacity figures (transports available at Rabaul/Truk in mid-August) beyond six destroyers for Ichiki: not found
+- (1-setting-staff) Whether Mikawa or Tsukahara were present at 17th Army HQ on 13 August, and their advice: not found
+- (2-picture) Moscow attache report on American strength: nothing found in free online sources
+- (2-picture) 17th Army or IGHQ documentary basis for the 2,000 estimate beyond Shaw's 'intelligence estimates' (Japanese Monographs not located)
+- (2-picture) Japanese navy claims for Savo itself (what Mikawa reported sunk) and the 5th Air Attack Force's 7-8 August claims (two heavy cruisers, one cruiser, two destroyers, nine transports per an NHHC H-Gram): history.navy.mil unreachable from this environment (certificate/connection errors), DTIC PDF returned 403; only Miller's 'ten transports' claim obtained
+- (2-picture) Japanese belief that the Americans were withdrawing or cut off after Savo: no source found
+- (2-picture) Japanese belief about when the airfield would be usable, and about American carriers (the 8 August assumption of carriers near Guadalcanal): not found
+- (2-picture) Dissent by Futami or navy officers; Tulagi/Guadalcanal garrison fate as known at Rabaul beyond the 7 August radio messages
+- (3-positions) Nominatim returned nothing or was rate limited for Lunga Point, Henderson Field, Kokumbona, Taivu Point, Koli Point, Mount Austen, Davao, Koror (Palau); no coordinates given for these.
+- (3-positions) Ilu mouth, Tenaru mouth and Matanikau mouth exact points: Nominatim gives only the river feature.
+- (3-positions) Quotes marked fragment or 'relayed by fetch summariser' came through a summarising fetch tool and should be re-checked against the page by check:sources.
+- (3-positions) Where the Eighth Fleet (Mikawa) was on 13 August, and the Japanese units at Davao and Shortland: not found in pages read (combinedfleet Chokai page URL 404).
+- (3-positions) A perimeter description specific to 9-12 August (beyond Miller's Ilu-to-Kukum 9,600 yards): not found; Hough ch. 2 covers only 7-9 August.
+- (3-positions) Lunga Roads as a named anchorage and Savo's distance in miles from Guadalcanal: not found in pages read.
+- (4-outcome) Japanese losses at Savo Island (killed/wounded aboard Chokai, Aoba, Kako): no free official page opened that gives a figure; searches returned only Wikipedia and secondary sites, so left uncited.
+- (4-outcome) USSBS interrogations or Japanese Monographs in which Japanese officers admit underestimating American strength in August 1942: only Miyazaki's Personal Account, quoted by Miller, was found; the USSBS volume page Miller cites (Interrogations II, p. 468) was not located as HTML. Interrogation Nav 46 (Yunoki) concerns November, not August.
+- (4-outcome) Hough/Zimmerman text on how much Turner had actually unloaded beyond Miller's 'less than half' (no per-ship or per-ton breakdown found).
+- (4-outcome) Any official source stating the 'Tenaru' battle strength of the Ichiki force beyond 'about 1,000' (Miller) versus 'one reinforced battalion' (Zimmerman); Japanese-side nominal rolls not found online.
+- (4-outcome) Savo Allied casualty total from an NHHC page: H-Gram 009 and navy.gov.au timed out or returned nothing to automated fetch.
+- (4-outcome) Exact two-meals-a-day start: Zimmerman gives 12 August, Miller gives about 15 August inventory then reduction; no further source reconciling them.
+- (5-counterfactuals) Free text of Ohmae's account of Mikawa's reasoning (Naval Institute Proceedings, 1957) and Mikawa's own postwar statements: not found free online.
+- (5-counterfactuals) Tanaka's 'The Struggle for Guadalcanal' full text: only the Marine history's quotations (Hough) found free; USNI Proceedings pages are bot-blocked (not worked around).
+- (5-counterfactuals) Any USSBS interrogation by Hyakutake, Futami or Ohmae on the Ichiki decision: not found; only Okumiya (Nav 16) on landing barges.
+- (5-counterfactuals) Vandegrift's own assessment of the perimeter decision (Once a Marine) is not free online.
+- (5-counterfactuals) A named historian's explicit assessment of a prompt Japanese counter-landing in mid-August: only Hough's air-attack counterfactual, Miller's six-month remark and Zimmerman's now-or-never remark found.
+- (5-counterfactuals) Bates's NWC Savo analysis (Part I) on HyperWar covers only the lead-up chapters; no free section on Mikawa's retirement found.
+- (5-counterfactuals) Quantock text on HyperWar runs words together at line breaks: quotes were whitespace-normalised; the Harmon letter date and Hough/Shaw supply figures (37 vs 17 days) differ and need attribution.
+- (6-bio) Birthplace (prefecture) of Futami Akisaburo, Mikawa Gunichi, Tsukahara Nishizo, Ichiki Kiyonao, Oka Akinosuke (search results gave Wakayama only via Wikipedia mirrors, not cited), Kimura Susumu, Hashimoto Shintaro, Kuroshima Kameto, Kusaka Jinichi; NDL Portraits holds only Yamamoto among these officers
+- (6-bio) Birth year, birthplace and rank of Watanabe Yasuji, Miwa Yoshitake, Kuroshima Kameto (only a stock-photo site gave 1893/Hiroshima, not cited), and of any named 17th Army staff officer (Matsumoto Hiroshi), 8th Fleet staff (Ohmae, Kami), Ichiki Detachment officers, Kawaguchi battalion commanders (Kokusho, Tamura, Watanabe, Mizuno) and brigade staff
+- (6-bio) Whether Futami, Mikawa, Tsukahara or Tanaka were physically with Hyakutake at Rabaul on 13 Aug 1942: not stated in any page opened (Mikawa's flag was ashore at Rabaul on 10 Aug per the Chokai record; Tanaka's location on 13 Aug not found)
+- (6-bio) Whether Ugaki, Kuroshima, Watanabe and Miwa were physically aboard Yamato with Yamamoto at Truk on 13 Nov 1942: Yamato was Combined Fleet flagship at Truk from 28 Aug but no page opened names the staff aboard on that date
+- (6-bio) generals.dk gave no entry for Futami or Tsukahara; pwencycl pages for Ichiki, Oka and Kuroshima do not exist; combinedfleet.com officer pages are absent; generals.dk and pwencycl give no birthplaces for army colonels
+- (6-bio) Tsukahara's 11 Air Fleet service record (to 1 Dec 1942) and Kusaka's (from 1 Oct 1942) overlap in the encyclopedia: unresolved

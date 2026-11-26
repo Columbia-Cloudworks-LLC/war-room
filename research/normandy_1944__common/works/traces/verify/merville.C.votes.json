@@ -1,0 +1,397 @@
+{
+ "votes": [
+  {
+   "claimId": "merville-001",
+   "vote": "SUPPORT",
+   "reason": "The cartes.gouv.fr page itself is a script-rendered shell with no licence text; the same words appear in the Geoplateforme CSW record (data.geopf.fr/csw GetRecordById, cached: 'Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)') and in the CGU page. The quote is as printed there.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-002",
+   "vote": "SUPPORT",
+   "reason": "PNG is 2182 x 2592 px (file), sidecar ign-1947-merville-battery-site.bbox.json gives west -0.207 east -0.189 south 49.262 north 49.276, matching the claim and the GetMap URL. Linear lon/lat grid by construction. Hedge/bridge pixels re-derived from the formula reproduce every claimed lon/lat.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-003",
+   "vote": "SUPPORT",
+   "reason": "PNG 4096 x 2833; sidecar bbox -0.29 to -0.235, 49.23 to 49.255. Matches. Bridge ends computed from the linear formula match claims 027-030; they lie within about 12 m of OSM Pegasus Bridge (49.242383,-0.274217) and Pont de Ranville (49.240298,-0.266783).",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-004",
+   "vote": "SUPPORT",
+   "reason": "PNG 2920 x 1853; sidecar bbox -0.2 to -0.14, 49.24 to 49.265. Matches claim text.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-005",
+   "vote": "SUPPORT",
+   "reason": "PNG 3072 x 3898; sidecar bbox -0.22 to -0.19, 49.27 to 49.295. Matches claim text.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-006",
+   "vote": "SUPPORT",
+   "reason": "Quote is the IWM caption of MH 24804 as recorded in maps-airphotos-tides.md (with the 'PHOTOGRAPHIC INTELLIGENCE FOR OPERATION OVERLORD' heading) and on the Commons file page; the photograph on disk (1280x986, IWM mark lower right) shows a cratered battery site with bombed casemate area.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-007",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at pixel (1058, 1181) there is a clear L-plan concrete block with a dark shadow. Pixel to lon/lat recomputed from the bbox gives the claimed coordinates exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-008",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at pixel (1136, 1169) there is a clear L-plan concrete block with a dark shadow. Pixel to lon/lat recomputed from the bbox gives the claimed coordinates exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-009",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at pixel (1017, 1260) there is a clear L-plan concrete block with a dark shadow. Pixel to lon/lat recomputed from the bbox gives the claimed coordinates exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-010",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at (1203,1312) a pale bar-shaped wall with a broad dark shadow, no clear L plan; claim hedges correctly as a candidate. Coordinates recompute exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-011",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at (1114,1360) a pale bar with a shadow, no L plan; candidate wording is right. Coordinates recompute exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-012",
+   "vote": "SUPPORT",
+   "reason": "Crop 850,1000,550x450: at (1252,1168) a pale wall with a dark shadow; it looks nearer an L plan than 4a/4b, but 'candidate, not certain' is the safe wording. Coordinates recompute exactly.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-013",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge A lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-014",
+   "vote": "REFUTE",
+   "reason": "Overlay crop wb (600,1150): the upper part, from the corner at (697,1437) down to about y 1650, is a dark hedge on the trace; below y 1650 the trace follows only a thin line or track (de/cL crops, x 570-620, y 1650-2029), no hedge or tree line is visible. The project's own README says 'Hedge B below y 1650 is a thin fence or track line'. The claim calls the whole 368 m a hedge or tree line.",
+   "suggestedText": "In the IGN air photograph of August 1947 a hedge or tree line runs from 49.26824 N, 0.20124 W (pixel 698,1436) south for about 200 m, continuing as a thin fence or track line to 49.26504 N, 0.20228 W.",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-015",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge C lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-016",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge D lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-017",
+   "vote": "REFUTE",
+   "reason": "Crop de (400,1950): the dark hedge is on the trace from (537,2031) to about (880,2085); the last stretch east of x about 900 (to 988,2093) lies on pale ground with no hedge visible, so about 55 m of the claimed 284 m is not a hedge. Left part and place are right.",
+   "suggestedText": "In the IGN air photograph of August 1947 a hedge or tree line runs about 230 m from 49.26503 N, 0.20257 W (pixel 537,2031) east to about pixel (890,2085); beyond that to (988,2093) the trace follows a pale lane or track-end, no hedge.",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-018",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge E lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-019",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge E2 lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-020",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge E3 lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-021",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge H lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-022",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge I lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-023",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge T2a lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-024",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge T2b lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-025",
+   "vote": "SUPPORT",
+   "reason": "Overlay crops of merville-site.json on the 1947 sheet: trace for hedge T2c lies on the dark hedge/tree line along its length; endpoint lon/lat recompute from pixels exactly; length checks to within 2 m. Distance 'at nearest' measured by me from the casemate-group centre (casemates 1-3) is close to the claimed figure; to the nearest single casemate it is shorter.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-026",
+   "vote": "REFUTE",
+   "reason": "Crop wb0 (600,1150) shows the thin dark line W1 on the trace from (913,1200) to about (885,1500), where it meets hedge A. Place is right. But the stated 113 m 'at nearest from the casemate group' is wrong by my measure: nearest point is about 65 m from casemate 3 (88 m from casemate 1) and 94 m from the centre of casemates 1-3.",
+   "suggestedText": "In the IGN air photograph of August 1947 a hedge or tree line runs about 200 m from 49.26952 N, 0.19947 W to 49.26774 N, 0.19967 W (6 points), about 65 m at nearest from casemate 3.",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-027",
+   "vote": "SUPPORT",
+   "reason": "Crop cb1/bv1 with overlay: marker at (1141, 1417) sits on the west edge of the canal at the road where the bridge deck meets it (within about 6 px). Coordinates recompute exactly. Fit: bridge midpoint lies about 12 m (canal) and 10 m (Orne) from OSM bridge positions via gaz (Pegasus Bridge 49.242383,-0.274217; Pont de Ranville 49.240298,-0.266783), inside tolerance. Wording says 'the canal/the Orne is at', which is loose.",
+   "suggestedText": "In the IGN air photograph of August 1947 the canal bridge west end deck meets the bank at 49.242496 N, 0.274679 W (pixel 1141, 1417).",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-028",
+   "vote": "SUPPORT",
+   "reason": "Crop cb1/bv1 with overlay: marker at (1187, 1435) sits on the east edge of the canal where the bridge deck meets it (within about 6 px). Coordinates recompute exactly. Fit: bridge midpoint lies about 12 m (canal) and 10 m (Orne) from OSM bridge positions via gaz (Pegasus Bridge 49.242383,-0.274217; Pont de Ranville 49.240298,-0.266783), inside tolerance. Wording says 'the canal/the Orne is at', which is loose.",
+   "suggestedText": "In the IGN air photograph of August 1947 the canal bridge east end deck meets the bank at 49.242337 N, 0.274061 W (pixel 1187, 1435).",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-029",
+   "vote": "SUPPORT",
+   "reason": "Crop cb1/bv1 with overlay: marker at (1696, 1650) sits on the west bank where the bridge deck meets it (within about 6 px). Coordinates recompute exactly. Fit: bridge midpoint lies about 12 m (canal) and 10 m (Orne) from OSM bridge positions via gaz (Pegasus Bridge 49.242383,-0.274217; Pont de Ranville 49.240298,-0.266783), inside tolerance. Wording says 'the canal/the Orne is at', which is loose.",
+   "suggestedText": "In the IGN air photograph of August 1947 the Orne bridge west end deck meets the bank at 49.240439 N, 0.267227 W (pixel 1696, 1650).",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-030",
+   "vote": "SUPPORT",
+   "reason": "Crop cb1/bv1 with overlay: marker at (1782, 1682) sits on the east bank where the bridge deck meets it (within about 6 px). Coordinates recompute exactly. Fit: bridge midpoint lies about 12 m (canal) and 10 m (Orne) from OSM bridge positions via gaz (Pegasus Bridge 49.242383,-0.274217; Pont de Ranville 49.240298,-0.266783), inside tolerance. Wording says 'the canal/the Orne is at', which is loose.",
+   "suggestedText": "In the IGN air photograph of August 1947 the Orne bridge east end deck meets the bank at 49.240157 N, 0.266072 W (pixel 1782, 1682).",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-031",
+   "vote": "SUPPORT",
+   "reason": "Crop cb1: a dark soft-edged patch within pixels (1241,1514)-(1277,1568), south of the road and about 75 px east of the bridge east end. Claim hedges properly (possibly a pond, not shown to be water). Coordinates given are about 20 m from the patch centre, fine for 'around'.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-032",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 1 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-033",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 2 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-034",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 3 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-035",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop cb1: bv hedge 4 runs down the edge of a dark tree strip at x about 1345-1355; line is visible near the top, thinner below (y 1400-1450) where the strip's shade makes it hard to separate. Place right.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-036",
+   "vote": "SUPPORT",
+   "reason": "Crop vs no-overlay: bv hedge 5 follows a long straight thin dark line (fence/ditch beside the lane) from (1505,1249) to (1359,1526); on the trace. Length 311 m checks.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-037",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 6 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-038",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 7 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-039",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 8 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-040",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 9 lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-041",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 10a lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-042",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 10b lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-043",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 10c lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-044",
+   "vote": "SUPPORT",
+   "reason": "Overlay crop (1250,1180,600x560) vs the same crop without overlay: trace for bv hedge 10d lies on a visible hedge, field-boundary fence/ditch or tree line along its length; endpoint lon/lat recompute exactly; 'hedge, fence or ditch' wording is suitable.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-045",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: ditch band: crop of whole photograph shows the pale band with a dark line on its outer edge, kinked twice, from about (630,180) via (855,350), (930,520) to (820,822); endpoints match. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-046",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: double dark line from top-left corner (100,90) to (230,255) visible; endpoints match. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-047",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: zigzag dark line at (440,595) to (487,672) visible (crop 380-730 x 330-730); endpoints match. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-048",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: angled dark line from (588,385) via (620,405) to (650,398) visible; endpoints match. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-049",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: curved dark bank arc from about (440,430) over (470,390) to (525,380) visible in the 1.8x crop; endpoints within a few px. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-050",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: craters are dense around (640,520); a radius of 330 px takes in most of the central bombed ground; acceptable as a reconstruction centre. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-051",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: craters round (780,110): several large craters at the top, radius 210 px reasonable. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-052",
+   "vote": "UNCLEAR",
+   "reason": "Crop raf_c3 (880,100,400x480): round (1110,330) most dark blobs are soft, roughly regular spots among tree rows (orchard), with only one or two pale-rimmed craters near (1100,300); I cannot tell bomb craters from trees here. Craters are clear only around (1040,95), (1090,155), (1160,110).",
+   "suggestedText": "The RAF photograph shows dark round spots, possibly orchard trees or craters, centred near pixel (1110,330); craters are clear only near its top.",
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-053",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: craters round (610,880): several large craters at bottom centre; reasonable. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-054",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: pale track entering from the left runs (70,680) through (200,640) and (400,590) to (480,555); matches. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-055",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: pale lane with tree line from (870,335) to (1280,200) visible at upper right; matches. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  },
+  {
+   "claimId": "merville-056",
+   "vote": "SUPPORT",
+   "reason": "RAF photograph (MH 24804) on disk, 1280x986, gridded crops: curved pale road through an orchard from (870,985) to (1280,600) visible at lower right; matches. Claim correctly says unscaled and not fitted.",
+   "suggestedText": null,
+   "extraEvidence": []
+  }
+ ],
+ "notReached": []
+}

@@ -1,0 +1,613 @@
+{
+ "briefingId": "guadalcanal_naval_1942__japanese",
+ "places": {
+  "savo": {
+   "lat": -9.1308,
+   "lon": 159.8125,
+   "label": "Savo Island"
+  },
+  "henderson": {
+   "lat": -9.4281,
+   "lon": 160.0547,
+   "label": "Henderson Field"
+  },
+  "shortlands": {
+   "lat": -7.0728,
+   "lon": 155.8803,
+   "label": "Shortlands (Faisi)"
+  },
+  "rabaul": {
+   "lat": -4.2003,
+   "lon": 152.1631,
+   "label": "Rabaul"
+  },
+  "guadalcanal": {
+   "lat": -9.62,
+   "lon": 160.2,
+   "label": "Guadalcanal"
+  },
+  "slot": {
+   "lat": -7.9625,
+   "lon": 158.0,
+   "label": "The Slot"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_plan",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The plan as ordered",
+   "caption": "Set out for this briefing from the Marine Corps and Army histories of the operation and the October precedent.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The plan",
+    "lines": [
+     "Two bombardment forces to hammer Henderson Field while Tanaka lands the troops",
+     "Bombardment group: reduce the airfield and the fighter strip to uselessness, so the enemy's aircraft cannot interfere with the reinforcements",
+     "Precedent, 13-14 October: Haruna and Kongo shelled the field for eighty minutes",
+     "Premise: once aircraft and supplies are destroyed and the airfield pitted, the troops can be carried to Guadalcanal in safety"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_guadalcanal_first_offensive_2",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "doc_hiei_night",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Hiei, night of 12-13 November",
+   "caption": "Set out for this briefing from the accounts of the bombardment force's officers and the histories; what the officers thought, they thought that night.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Hiei's night",
+    "lines": [
+     "Planned: bombard the airfield while the transports unload their men",
+     "Met American ships: bombarded them instead",
+     "Several thought sunk, but not sure: the guns had bombardment ammunition",
+     "More than eighty shells hit Hiei; she retired with the rest of the force",
+     "Daylight: American aircraft found her near Savo, crippled and on fire",
+     "Bombed and strafed by Henderson Field aircraft on 13 November"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_first_offensive_marine",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal",
+    "ibiblio_ussbs_interrogations_japanese",
+    "ibiblio_ussbs_interrogations_japanese_2"
+   ]
+  },
+  {
+   "exhibitId": "doc_convoy",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The convoy",
+   "caption": "Set out for this briefing from the Army and Marine Corps histories.",
+   "sketch": {
+    "form": "TABLE",
+    "heading": "Reinforcement convoy",
+    "columns": [
+     "Item",
+     "Strength"
+    ],
+    "rows": [
+     [
+      "Ships",
+      "11 transports and cargo ships, 12 destroyers"
+     ],
+     [
+      "Troops",
+      "About 10,000: 229th and 230th Regiments, 38th Division, and others"
+     ],
+     [
+      "Supplies",
+      "10,000 tons"
+     ],
+     [
+      "Sailed",
+      "1800, 12 November, from the Shortlands (flagship Hayashio)"
+     ],
+     [
+      "Cover",
+      "No carriers in close support; air cover weak"
+     ]
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "doc_assumptions",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What the plan assumed",
+   "caption": "Set out for this briefing from Capt. Ohmae's statement and the Army and Marine Corps histories.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Assumptions",
+    "lines": [
+     "26 October: Japanese headquarters believed a heavy blow dealt to American carrier strength",
+     "That would make large-scale reinforcement of Guadalcanal easier",
+     "Bombardment ships and aircraft to knock out Henderson Field once and for all",
+     "Airfield pitted, aircraft and supplies destroyed: the troops carried in safely",
+     "Then Hyakutake lands more troops against a garrison without air support",
+     "This evening: the airfield has not been bombarded and is still operating",
+     "The bombardment force's officers believe they sank several of the ships they met"
+    ]
+   },
+   "sourceIds": [
+    "archive_reports_general_macarthur",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal",
+    "ibiblio_ussbs_interrogations_japanese"
+   ]
+  }
+ ],
+ "beats": {
+  "ops_plan": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@henderson"
+     ],
+     "note": "the airfield to be hammered",
+     "then": {
+      "kind": "SWEEP",
+      "refs": [
+       "@shortlands",
+       "@slot",
+       "@guadalcanal"
+      ],
+      "note": "Tanaka lands the soldiers"
+     }
+    },
+    "exhibit": {
+     "exhibitId": "doc_plan",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "CIRCLE",
+     "radiusKm": 5,
+     "refs": [
+      "@henderson"
+     ],
+     "note": "the airfield and the fighter strip"
+    },
+    "exhibit": {
+     "exhibitId": "doc_plan",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@henderson"
+     ],
+     "earlier": "October",
+     "note": "Haruna and Kongo: shelled for eighty minutes"
+    },
+    "exhibit": {
+     "exhibitId": "doc_plan",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@henderson"
+     ],
+     "earlier": "last night",
+     "note": "not done"
+    },
+    "exhibit": {
+     "exhibitId": "doc_plan"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@savo"
+     ],
+     "earlier": "last night",
+     "note": "Hiei hit by more than eighty shells"
+    }
+   },
+   {
+    "focus": [
+     "unit_hiei"
+    ],
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "site_field"
+      },
+      {
+       "featureId": "unit_hiei"
+      }
+     ],
+     "side": "ENEMY",
+     "earlier": "at daylight",
+     "note": "found by the enemy's aircraft",
+     "then": {
+      "kind": "CIRCLE",
+      "radiusKm": 20,
+      "refs": [
+       "@savo"
+      ],
+      "note": "crippled and on fire, cruising in circles"
+     }
+    },
+    "frame": {
+     "center": {
+      "lat": -9.2,
+      "lon": 159.9
+     },
+     "zoom": 5.5
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "RECALLED",
+     "refs": [
+      {
+       "featureId": "site_shortland"
+      },
+      "@slot",
+      "@guadalcanal"
+     ],
+     "earlier": "last night",
+     "note": "the convoy ordered back to the Shortlands",
+     "then": {
+      "kind": "MOVE",
+      "leg": "BOUND",
+      "refs": [
+       {
+        "featureId": "site_shortland"
+       },
+       "@slot",
+       "@guadalcanal"
+      ],
+      "note": "south again this afternoon"
+     }
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@henderson"
+     ],
+     "note": "still in operation"
+    }
+   }
+  ],
+  "intel_night": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@henderson"
+     ],
+     "earlier": "last night",
+     "note": "the airfield to be bombarded"
+    },
+    "exhibit": {
+     "exhibitId": "photo_hiei_jul1942"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "photo_hiei_jul1942"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_hiei_night",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_hiei_night",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_hiei_night"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_hiei_night",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_hiei"
+    ],
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "site_field"
+      },
+      {
+       "featureId": "unit_hiei"
+      }
+     ],
+     "side": "ENEMY",
+     "earlier": "at daylight",
+     "note": "found by the enemy's aircraft",
+     "then": {
+      "kind": "CIRCLE",
+      "radiusKm": 20,
+      "refs": [
+       "@savo"
+      ],
+      "note": "crippled and on fire, cruising in circles"
+     }
+    },
+    "exhibit": {
+     "exhibitId": "doc_hiei_night",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "unit_hiei"
+    ],
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "site_field"
+      },
+      {
+       "featureId": "unit_hiei"
+      }
+     ],
+     "side": "ENEMY",
+     "note": "bombed and strafed through the day"
+    },
+    "exhibit": {
+     "exhibitId": "doc_hiei_night",
+     "highlight": [
+      5
+     ]
+    }
+   }
+  ],
+  "log_convoy": [
+   {
+    "focus": [
+     "site_shortland"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_convoy",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_shortland"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_convoy",
+     "highlight": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "BOUND",
+     "refs": [
+      {
+       "featureId": "site_shortland"
+      },
+      "@slot",
+      "@guadalcanal"
+     ],
+     "earlier": "18:00, the twelfth",
+     "note": "Hayashio leading the convoy out"
+    },
+    "exhibit": {
+     "exhibitId": "doc_convoy",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "RECALLED",
+     "refs": [
+      {
+       "featureId": "site_shortland"
+      },
+      "@slot",
+      "@guadalcanal"
+     ],
+     "earlier": "last night",
+     "note": "ordered back",
+     "then": {
+      "kind": "MOVE",
+      "leg": "BOUND",
+      "refs": [
+       {
+        "featureId": "site_shortland"
+       },
+       "@slot",
+       "@guadalcanal"
+      ],
+      "note": "south again this afternoon"
+     }
+    },
+    "exhibit": {
+     "exhibitId": "doc_convoy",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_shortland"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_convoy",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@rabaul"
+     ],
+     "earlier": "after October",
+     "note": "defenses pulled back closer to Rabaul"
+    },
+    "exhibit": {
+     "exhibitId": "doc_convoy"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@guadalcanal"
+     ],
+     "note": "these men critically needed"
+    },
+    "exhibit": {
+     "exhibitId": "doc_convoy"
+    }
+   }
+  ],
+  "ops_enemy": [
+   {
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      "@shortlands",
+      "@slot",
+      "@guadalcanal"
+     ],
+     "note": "the troops carried in safety"
+    },
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      "@savo"
+     ],
+     "earlier": "last night",
+     "note": "several believed sunk"
+    },
+    "exhibit": {
+     "exhibitId": "doc_assumptions",
+     "highlight": [
+      6
+     ]
+    }
+   }
+  ]
+ }
+}

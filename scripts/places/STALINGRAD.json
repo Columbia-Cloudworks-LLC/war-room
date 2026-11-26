@@ -1,0 +1,312 @@
+{
+  "comment": "Stalingrad and the land between the rivers, 1942. Towns and villages under their Latin-script names, less any Wikidata dates after 1942; stations only on the railways the terrain file draws. Checked against each place's Russian Wikipedia article (founding date, former names): settlements founded or renamed after 1942 are dropped or printed under their 1942 name, each with its source. Not checked one by one: the many small villages whose article gives no date.",
+  "theaterId": "STALINGRAD",
+  "year": 1942,
+  "policy": "SETTLED",
+  "areas": [
+    "STALINGRAD",
+    "STALINGRAD_WIDE"
+  ],
+  "settlements": [
+    "city",
+    "town",
+    "village"
+  ],
+  "latin": true,
+  "far": {
+    "pad": 6,
+    "minPop": 20000
+  },
+  "add": [
+    {
+      "name": "Malaya Rossoshka",
+      "lat": 48.834105,
+      "lon": 44.110037,
+      "kind": "VILLAGE",
+      "source": "research/stalingrad_evacuation_1942__soviet/gazetteer.md: OpenStreetMap node/2984990194 (урочище Малая Россошка, the former village)",
+      "minZoom": 2
+    },
+    {
+      "name": "Beketovka",
+      "lat": 48.580824,
+      "lon": 44.440871,
+      "kind": "VILLAGE",
+      "source": "research/stalingrad_city_1942__german/gazetteer.md: OpenStreetMap node/1155494883 (Бекетовская station)"
+    },
+    {
+      "name": "Spartakovka",
+      "lat": 48.818777,
+      "lon": 44.606923,
+      "kind": "VILLAGE",
+      "minZoom": 3,
+      "source": "research/stalingrad_city_1942__german/gazetteer.md: OpenStreetMap node/2492812434 (Спартановка station; the briefing's sources write Spartakovka)"
+    },
+    {
+      "name": "Dmitrievka",
+      "lat": 48.772559,
+      "lon": 43.916251,
+      "kind": "VILLAGE",
+      "source": "research/stalingrad_surrender_1943__german/gazetteer.md: OpenStreetMap node/1468621050 (Дмитриевка, place=hamlet)"
+    },
+    {
+      "name": "Serafimovich",
+      "lat": 49.58353,
+      "lon": 42.732782,
+      "kind": "TOWN",
+      "minZoom": 0.5,
+      "source": "OpenStreetMap node/356772279, as the DON_VOLGA basemap's hand-set place (gaz DON_VOLGA)"
+    },
+    {
+      "name": "Tatsinskaya",
+      "lat": 48.193871,
+      "lon": 41.280865,
+      "kind": "TOWN",
+      "minZoom": 0.5,
+      "source": "OpenStreetMap node/356772629, as the DON_VOLGA basemap's hand-set place (gaz DON_VOLGA)"
+    },
+    {
+      "name": "Morozovsk",
+      "lat": 48.352379,
+      "lon": 41.828762,
+      "kind": "TOWN",
+      "minZoom": 0.5,
+      "source": "OpenStreetMap node/356772687, as the DON_VOLGA basemap's hand-set place (gaz DON_VOLGA)"
+    }
+  ],
+  "rename": {
+    "Apsheronsk": {
+      "name": "Apsheronskaya",
+      "source": "https://en.wikipedia.org/wiki/Apsheronsk"
+    },
+    "Atyrau": {
+      "name": "Guryev",
+      "source": "https://en.wikipedia.org/wiki/Atyrau"
+    },
+    "Berdyansk": {
+      "name": "Osipenko",
+      "source": "https://en.wikipedia.org/wiki/Berdiansk"
+    },
+    "Blagodarnyy": {
+      "name": "Blagodarnoye",
+      "source": "https://en.wikipedia.org/wiki/Blagodarny,_Stavropol_Krai"
+    },
+    "Bol'shie Chapurniki": {
+      "name": "Bolshiye Chapurniki",
+      "source": "https://ru.wikipedia.org/wiki/Большие_Чапурники (Большие Чапурники, основан в 1785)"
+    },
+    "Dnipro": {
+      "name": "Dnepropetrovsk",
+      "source": "https://en.wikipedia.org/wiki/Dnipro"
+    },
+    "Donetsk": {
+      "name": "Stalino",
+      "source": "https://en.wikipedia.org/wiki/Donetsk"
+    },
+    "Horlivka": {
+      "name": "Gorlovka",
+      "source": "https://en.wikipedia.org/wiki/Horlivka"
+    },
+    "Ilovlya": {
+      "name": "Ilovlinskaya",
+      "source": "https://ru.wikipedia.org/wiki/Иловля_(Волгоградская_область) (до 1961 — Иловлинская)"
+    },
+    "Kamensk Shakhtinskiy": {
+      "name": "Kamensk-Shakhtinsky",
+      "source": "https://en.wikipedia.org/wiki/Kamensk-Shakhtinsky"
+    },
+    "Kanal'naya": {
+      "name": "Tundutovo",
+      "source": "https://ru.wikipedia.org/wiki/Канальная (до 1953 — Тундутово)"
+    },
+    "Kharkiv": {
+      "name": "Kharkov",
+      "source": "https://en.wikipedia.org/wiki/Kharkiv"
+    },
+    "Krasnodonskiy": {
+      "name": "Shishikino",
+      "source": "https://ru.wikipedia.org/wiki/Краснодонский_(Волгоградская_область) (до 1962 — Шишикино)"
+    },
+    "Krasnoslobodsk": {
+      "name": "Krasnaya Sloboda",
+      "source": "https://ru.wikipedia.org/wiki/Краснослободск_(Волгоградская_область) (до 1955 — Красная Слобода)"
+    },
+    "Labinsk": {
+      "name": "Labinskaya",
+      "source": "https://en.wikipedia.org/wiki/Labinsk"
+    },
+    "Luhansk": {
+      "name": "Voroshilovgrad",
+      "source": "https://en.wikipedia.org/wiki/Luhansk"
+    },
+    "Lysychansk": {
+      "name": "Lisichansk",
+      "source": "https://en.wikipedia.org/wiki/Lysychansk"
+    },
+    "Makiyivka": {
+      "name": "Makeyevka",
+      "source": "https://en.wikipedia.org/wiki/Makiivka"
+    },
+    "Maykop": {
+      "name": "Maikop",
+      "source": "https://en.wikipedia.org/wiki/Maykop"
+    },
+    "Nizhniy Chir": {
+      "name": "Nizhne-Chirskaya",
+      "source": "https://ru.wikipedia.org/wiki/Нижний_Чир (до 1960 — Нижне-Чирская)"
+    },
+    "Oral": {
+      "name": "Uralsk",
+      "source": "https://en.wikipedia.org/wiki/Oral,_Kazakhstan"
+    },
+    "Primorsky": {
+      "name": "Stalindorf",
+      "source": "https://ru.wikipedia.org/wiki/Приморский_(Калачёвский_район) (основан 1930; до 1962 — Сталиндорф)"
+    },
+    "Samara": {
+      "name": "Kuibyshev",
+      "source": "https://en.wikipedia.org/wiki/Samara"
+    },
+    "Severnyi": {
+      "name": "Zety",
+      "source": "https://ru.wikipedia.org/wiki/Северный_(Светлоярский_район) (до 1949 — Зёты)"
+    },
+    "Sirotinskiy": {
+      "name": "Sirotinskaya",
+      "source": "https://ru.wikipedia.org/wiki/Сиротинская_(станица) (станица Сиротинская; the form the stalingrad_city_1942__german briefing uses)"
+    },
+    "Starsy Oskol": {
+      "name": "Stary Oskol",
+      "source": "https://en.wikipedia.org/wiki/Stary_Oskol"
+    },
+    "Stavropol": {
+      "name": "Voroshilovsk",
+      "source": "https://en.wikipedia.org/wiki/Stavropol"
+    },
+    "Svetlyy Yar": {
+      "name": "Svetly Yar",
+      "source": "https://en.wikipedia.org/wiki/Svetly_Yar ; research/uranus_1942__soviet/gazetteer.md"
+    },
+    "Timashevsk": {
+      "name": "Timashevskaya",
+      "source": "https://ru.wikipedia.org/wiki/Тимашёвск"
+    },
+    "Tryokhostrovskaya": {
+      "name": "Trekhostrovskaya",
+      "source": "https://ru.wikipedia.org/wiki/Трёхостровская (станица Трёхостровская, in the transliteration without ё)"
+    },
+    "Verkhnekumskiy": {
+      "name": "Verkhne-Kumsky",
+      "source": "https://ru.wikipedia.org/wiki/Верхнекумский (the form the winter_storm_1942__german transcript uses; research/winter_storm_1942__german/gazetteer.md)"
+    },
+    "Volgograd-1": {
+      "name": "Stalingrad-I",
+      "source": "https://ru.wikipedia.org/wiki/Волгоград_I (прежние названия: Царицын, Сталинград I)"
+    },
+    "Volgograd-2": {
+      "name": "Stalingrad-II",
+      "source": "https://ru.wikipedia.org/wiki/Волгоград_II (прежние названия: Царицын-Владикавказский, Сталинград II)"
+    },
+    "Zaplavnoe": {
+      "name": "Zaplavnoye",
+      "source": "research/uranus_1942__soviet/gazetteer.md (the form the briefing plots)"
+    },
+    "Zaporizhzhya": {
+      "name": "Zaporozhye",
+      "source": "https://en.wikipedia.org/wiki/Zaporizhzhia"
+    },
+    "Zelenokumsk": {
+      "name": "Vorontsovo-Aleksandrovskoye",
+      "source": "https://ru.wikipedia.org/wiki/Зеленокумск"
+    }
+  },
+  "drop": [
+    {
+      "name": "Akhtubinsk",
+      "why": "Not there in 1942: founded 1959 (https://en.wikipedia.org/wiki/Akhtubinsk)"
+    },
+    {
+      "name": "Novokuybishevsk",
+      "why": "Not there in 1942: founded 1946 (https://en.wikipedia.org/wiki/Novokuybyshevsk)"
+    },
+    {
+      "name": "Volgodonsk",
+      "why": "Not there in 1942: founded 1950 (https://en.wikipedia.org/wiki/Volgodonsk)"
+    },
+    {
+      "name": "Zheleznogorsk",
+      "why": "Not there in 1942: founded 1957 (https://en.wikipedia.org/wiki/Zheleznogorsk,_Kursk_Oblast)"
+    },
+    {
+      "name": "Пятиморск",
+      "why": "Not there in 1942: the settlement of the staff of the Karpovka works of the Volga-Don canal (1952) (https://ru.wikipedia.org/wiki/Пятиморск)"
+    },
+    {
+      "name": "Волгодонской",
+      "why": "Not there in 1942: it arose from the building of the Volga-Don canal, registered 1953 (https://ru.wikipedia.org/wiki/Волгодонской)"
+    },
+    {
+      "name": "Заря",
+      "why": "Not there in 1942: founded 1964 (https://ru.wikipedia.org/wiki/Заря_(Калачёвский_район))"
+    },
+    {
+      "name": "Овражный",
+      "why": "Not there in 1942: founded 1963 (https://ru.wikipedia.org/wiki/Овражный_(Волгоградская_область))"
+    },
+    {
+      "name": "Советский",
+      "why": "First recorded 1939 as the stock-fattening state farm's settlement, named Sovetsky only in 1962; and not the khutor Sovetsky of November 1942 (research/uranus_1942__soviet/gazetteer.md) (https://ru.wikipedia.org/wiki/Советский_(Волгоградская_область))"
+    },
+    {
+      "name": "Привольный",
+      "why": "Named Privolny in 1958 (before that the Yurkin state farm); its 1942 name is not sourced in Latin script (https://ru.wikipedia.org/wiki/Привольный_(Волгоградская_область))"
+    },
+    {
+      "name": "Прудовый",
+      "why": "A farm of the Yurkin state farm until 1957-62; the name is later than the battle (https://ru.wikipedia.org/wiki/Прудовый_(Волгоградская_область))"
+    },
+    {
+      "name": "Луговой",
+      "why": "A section of the Privolzhsky state farm until 1966; the name is later than the battle (https://ru.wikipedia.org/wiki/Луговой_(Волгоградская_область))"
+    },
+    {
+      "name": "Приволжский",
+      "why": "The central estate of State Farm No. 8 until 1957; the name is later than the battle (https://ru.wikipedia.org/wiki/Приволжский_(Волгоградская_область))"
+    },
+    {
+      "name": "Рассвет",
+      "why": "Named Rassvet in 1957 (before that 'imeni Voroshilova'); the name is later than the battle (https://ru.wikipedia.org/wiki/Рассвет_(Ленинский_район))"
+    },
+    {
+      "name": "Коммунар",
+      "why": "Formerly 'imeni Kaganovicha'; the present name is later than the battle (https://ru.wikipedia.org/wiki/Коммунар_(Волгоградская_область))"
+    },
+    {
+      "name": "Степной",
+      "why": "Two settlements renamed Stepnoy in 1957 and 1962 (before that 'imeni Budyonnogo' and 'Stalinsky'); the name is later than the battle (https://ru.wikipedia.org/wiki/Степной_(Калачёвский_район))"
+    },
+    {
+      "name": "Новоникольское",
+      "why": "Formerly Solyanoye; renamed by a decree of 1963 (https://ru.wikipedia.org/wiki/Новоникольское_(Волгоградская_область))"
+    },
+    {
+      "name": "Ики-Бухус",
+      "why": "Krasnoselsky until the 1990s; the name is later than the battle (https://ru.wikipedia.org/wiki/Ики-Бухус)"
+    },
+    {
+      "name": "Новосад",
+      "why": "First marked, without a name, on a map of 1950 (https://ru.wikipedia.org/wiki/Новосад_(Волгоградская_область))"
+    },
+    {
+      "name": "Спортбаза",
+      "why": "OpenStreetMap node/6545043545: a modern halt named for a sports base on the post-1952 Marinovka-Kalach line; no source shows it in 1942"
+    },
+    {
+      "name": "Гора Шихан",
+      "why": "OpenStreetMap node/12323651386: its only Latin-script name is \"pereval\" (Russian for a pass), a tagging slip, not a name to print"
+    },
+    {
+      "name": "Александровский грбен",
+      "why": "OpenStreetMap node/12323651387: its only Latin-script name is \"pereval\" (Russian for a pass), a tagging slip, not a name to print"
+    }
+  ]
+}

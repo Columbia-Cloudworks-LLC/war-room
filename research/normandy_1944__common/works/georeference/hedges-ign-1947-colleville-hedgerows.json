@@ -1,0 +1,30 @@
+{
+ "image": "research/normandy_1944__common/works/maps/ign-1947-colleville-hedgerows.png",
+ "width": 3072,
+ "height": 3513,
+ "method": "bbox-linear (no control points: the sheet is an exact EPSG:4326 rectangle, per its .bbox.json sidecar)",
+ "bbox": {
+  "west": -0.85,
+  "east": -0.83,
+  "south": 49.335,
+  "north": 49.35
+ },
+ "lon": [
+  6.510416666666672e-06,
+  0.0,
+  -0.85
+ ],
+ "lat": [
+  0.0,
+  -4.269854824936114e-06,
+  49.35
+ ],
+ "note": "lon = a*x + b*y + c, lat = a*x + b*y + c with the constant last; x, y in image pixels from the top-left corner. Metres per pixel: 0.472 across, 0.475 down.",
+ "fit": {
+  "points": 0,
+  "rmsMetres": null,
+  "worstMetres": null,
+  "holdoutRmsMetres": null,
+  "why": "georeferenced by construction; no fit"
+ }
+}

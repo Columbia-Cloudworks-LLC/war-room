@@ -1,0 +1,569 @@
+{
+  "comment": "Central Europe, 1939. Natural Earth's populated places out to the edge of the theater's own ground (0.6 of the frame; beyond it nothing is printed, since the names there were not checked against 1939). Names as the basemap's own places give them: towns inside the Germany of September 1939 (with the Sudetenland and Memel) and the towns of the former Prussian partition under their German names, other Polish towns in Polish, Soviet towns under their 1939 names, Hungarian-held Kassa and Ungvár, Italian Fiume, Pola and Zara. Each rename and drop carries its source; scripts for the table are not kept in the project.",
+  "theaterId": "CENTRAL_EUROPE",
+  "year": 1939,
+  "policy": "SETTLED",
+  "areas": [],
+  "far": {
+    "pad": 0.6,
+    "minPop": 40000
+  },
+  "add": [
+    {
+      "name": "Bad Polzin",
+      "lat": 53.7649,
+      "lon": 16.0953,
+      "kind": "TOWN",
+      "minZoom": 1.5,
+      "source": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html (Kennedy, The German Campaign in Poland, ch. 5 'The Concentration of Forces'); coordinates: research/poland_1939__german/dossier.json claim c092 (Połczyn-Zdrój, OSM relation 3089949)"
+    },
+    {
+      "name": "Jastrow",
+      "lat": 53.4205,
+      "lon": 16.815,
+      "kind": "TOWN",
+      "minZoom": 1.5,
+      "source": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html (Kennedy, The German Campaign in Poland, ch. 5 'The Concentration of Forces'); coordinates: research/poland_1939__german/dossier.json claim c093 (Jastrowie, OSM relation 2860713)"
+    },
+    {
+      "name": "Neisse",
+      "lat": 50.4738,
+      "lon": 17.3325,
+      "kind": "TOWN",
+      "minZoom": 1.5,
+      "source": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html (Kennedy, The German Campaign in Poland, ch. 5 'The Concentration of Forces'); coordinates: research/poland_1939__german/dossier.json claim c095 (Nysa, OSM relation 2710472)"
+    },
+    {
+      "name": "Neutitschein",
+      "lat": 49.5949,
+      "lon": 18.0103,
+      "kind": "TOWN",
+      "minZoom": 1.5,
+      "source": "https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-II.html (Kennedy, The German Campaign in Poland, ch. 5 'The Concentration of Forces'); coordinates: research/poland_1939__german/dossier.json claim c098 (Nový Jičín, OSM relation 436988)"
+    }
+  ],
+  "rename": {
+    "Afyon": {
+      "name": "Afyonkarahisar",
+      "source": "https://en.wikipedia.org/wiki/Afyonkarahisar"
+    },
+    "Alba Lulia": {
+      "name": "Alba Iulia",
+      "source": "https://en.wikipedia.org/wiki/Alba_Iulia"
+    },
+    "Apsheronsk": {
+      "name": "Apsheronskaya",
+      "source": "https://en.wikipedia.org/wiki/Apsheronsk"
+    },
+    "Ağrı": {
+      "name": "Karaköse",
+      "source": "https://en.wikipedia.org/wiki/A%C4%9Fr%C4%B1"
+    },
+    "Babruysk": {
+      "name": "Bobruisk",
+      "source": "https://en.wikipedia.org/wiki/Babruysk"
+    },
+    "Baranavichy": {
+      "name": "Baranowicze",
+      "source": "https://en.wikipedia.org/wiki/Baranavichy"
+    },
+    "Barysaw": {
+      "name": "Borisov",
+      "source": "https://en.wikipedia.org/wiki/Barysaw"
+    },
+    "Belaya Kalitva": {
+      "name": "Ust-Belokalitvenskaya",
+      "source": "https://ru.wikipedia.org/wiki/Белая_Калитва"
+    },
+    "Berdyansk": {
+      "name": "Osipenko",
+      "source": "https://en.wikipedia.org/wiki/Berdiansk"
+    },
+    "Bila Tserkva": {
+      "name": "Belaya Tserkov",
+      "source": "https://en.wikipedia.org/wiki/Bila_Tserkva"
+    },
+    "Bingöl": {
+      "name": "Çapakçur",
+      "source": "https://en.wikipedia.org/wiki/Bing%C3%B6l"
+    },
+    "Brest": {
+      "name": "Brest-Litovsk",
+      "source": "https://en.wikipedia.org/wiki/Brest,_Belarus"
+    },
+    "Bydgoszcz": {
+      "name": "Bromberg",
+      "source": "https://en.wikipedia.org/wiki/Bydgoszcz"
+    },
+    "Bytom": {
+      "name": "Beuthen",
+      "source": "https://en.wikipedia.org/wiki/Bytom"
+    },
+    "Cherkasy": {
+      "name": "Cherkassy",
+      "source": "https://en.wikipedia.org/wiki/Cherkasy"
+    },
+    "Chernihiv": {
+      "name": "Chernigov",
+      "source": "https://en.wikipedia.org/wiki/Chernihiv"
+    },
+    "Chernivtsi": {
+      "name": "Cernăuți",
+      "source": "https://en.wikipedia.org/wiki/Chernivtsi"
+    },
+    "Chernyakhovsk": {
+      "name": "Insterburg",
+      "source": "https://en.wikipedia.org/wiki/Chernyakhovsk"
+    },
+    "Cluj-Napoca": {
+      "name": "Cluj",
+      "source": "https://en.wikipedia.org/wiki/Cluj-Napoca"
+    },
+    "Dnipro": {
+      "name": "Dnepropetrovsk",
+      "source": "https://en.wikipedia.org/wiki/Dnipro"
+    },
+    "Dobrich": {
+      "name": "Bazargic",
+      "source": "https://en.wikipedia.org/wiki/Dobrich"
+    },
+    "Drobeta-Turnu Severin": {
+      "name": "Turnu Severin",
+      "source": "https://en.wikipedia.org/wiki/Drobeta-Turnu_Severin"
+    },
+    "Drohobych": {
+      "name": "Drohobycz",
+      "source": "https://en.wikipedia.org/wiki/Drohobych"
+    },
+    "Elbląg": {
+      "name": "Elbing",
+      "source": "https://en.wikipedia.org/wiki/Elbl%C4%85g"
+    },
+    "Ełk": {
+      "name": "Lyck",
+      "source": "https://en.wikipedia.org/wiki/E%C5%82k"
+    },
+    "Ganca": {
+      "name": "Kirovabad",
+      "source": "https://en.wikipedia.org/wiki/Ganja,_Azerbaijan"
+    },
+    "Gatchina": {
+      "name": "Krasnogvardeysk",
+      "source": "https://en.wikipedia.org/wiki/Gatchina"
+    },
+    "Gdynia": {
+      "name": "Gdingen",
+      "source": "https://en.wikipedia.org/wiki/Gdynia"
+    },
+    "Grudziądz": {
+      "name": "Graudenz",
+      "source": "https://en.wikipedia.org/wiki/Grudzi%C4%85dz"
+    },
+    "Gyumri": {
+      "name": "Leninakan",
+      "source": "https://en.wikipedia.org/wiki/Gyumri"
+    },
+    "Homyel": {
+      "name": "Gomel",
+      "source": "https://en.wikipedia.org/wiki/Gomel"
+    },
+    "Horlivka": {
+      "name": "Gorlovka",
+      "source": "https://en.wikipedia.org/wiki/Horlivka"
+    },
+    "Hrodna": {
+      "name": "Grodno",
+      "source": "https://en.wikipedia.org/wiki/Grodno"
+    },
+    "Inowrocław": {
+      "name": "Hohensalza",
+      "source": "https://en.wikipedia.org/wiki/Inowroc%C5%82aw"
+    },
+    "Ioanina": {
+      "name": "Ioannina",
+      "source": "https://en.wikipedia.org/wiki/Ioannina"
+    },
+    "Ivano-Frankivsk": {
+      "name": "Stanisławów",
+      "source": "https://en.wikipedia.org/wiki/Ivano-Frankivsk"
+    },
+    "Izmayil": {
+      "name": "Ismail",
+      "source": "https://en.wikipedia.org/wiki/Izmail"
+    },
+    "Kamensk Shakhtinskiy": {
+      "name": "Kamensk-Shakhtinsky",
+      "source": "https://en.wikipedia.org/wiki/Kamensk-Shakhtinsky"
+    },
+    "Kamyanets-Podilskyy": {
+      "name": "Kamenets-Podolsk",
+      "source": "https://en.wikipedia.org/wiki/Kamianets-Podilskyi"
+    },
+    "Kapan": {
+      "name": "Kafan",
+      "source": "https://en.wikipedia.org/wiki/Kapan"
+    },
+    "Kaspiysk": {
+      "name": "Dvigatelstroy",
+      "source": "https://en.wikipedia.org/wiki/Kaspiysk"
+    },
+    "Katowice": {
+      "name": "Kattowitz",
+      "source": "https://en.wikipedia.org/wiki/Katowice"
+    },
+    "Kharkiv": {
+      "name": "Kharkov",
+      "source": "https://en.wikipedia.org/wiki/Kharkiv"
+    },
+    "Khmelnytskyy": {
+      "name": "Proskurov",
+      "source": "https://en.wikipedia.org/wiki/Khmelnytskyi"
+    },
+    "Kirovohrad": {
+      "name": "Kirovograd",
+      "source": "https://en.wikipedia.org/wiki/Kropyvnytskyi"
+    },
+    "Klaipėda": {
+      "name": "Memel",
+      "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da"
+    },
+    "Komatini": {
+      "name": "Komotini",
+      "source": "https://en.wikipedia.org/wiki/Komotini"
+    },
+    "Koszalin": {
+      "name": "Köslin",
+      "source": "https://en.wikipedia.org/wiki/Koszalin"
+    },
+    "Kovel": {
+      "name": "Kowel",
+      "source": "https://en.wikipedia.org/wiki/Kovel"
+    },
+    "Košice": {
+      "name": "Kassa",
+      "source": "https://en.wikipedia.org/wiki/Ko%C5%A1ice"
+    },
+    "Kremenchuk": {
+      "name": "Kremenchug",
+      "source": "https://en.wikipedia.org/wiki/Kremenchuk"
+    },
+    "Kryvyy Rih": {
+      "name": "Krivoy Rog",
+      "source": "https://en.wikipedia.org/wiki/Kryvyi_Rih"
+    },
+    "Kyiv": {
+      "name": "Kiev",
+      "source": "https://en.wikipedia.org/wiki/Kyiv"
+    },
+    "Labinsk": {
+      "name": "Labinskaya",
+      "source": "https://en.wikipedia.org/wiki/Labinsk"
+    },
+    "Liberec": {
+      "name": "Reichenberg",
+      "source": "https://en.wikipedia.org/wiki/Liberec"
+    },
+    "Liepaga": {
+      "name": "Liepāja",
+      "source": "https://en.wikipedia.org/wiki/Liep%C4%81ja"
+    },
+    "Lovec": {
+      "name": "Lovech",
+      "source": "https://en.wikipedia.org/wiki/Lovech"
+    },
+    "Luhansk": {
+      "name": "Voroshilovgrad",
+      "source": "https://en.wikipedia.org/wiki/Luhansk"
+    },
+    "Lutsk": {
+      "name": "Łuck",
+      "source": "https://en.wikipedia.org/wiki/Lutsk"
+    },
+    "Lviv": {
+      "name": "Lwów",
+      "source": "https://en.wikipedia.org/wiki/Lviv"
+    },
+    "Lysychansk": {
+      "name": "Lisichansk",
+      "source": "https://en.wikipedia.org/wiki/Lysychansk"
+    },
+    "Mahilyow": {
+      "name": "Mogilev",
+      "source": "https://en.wikipedia.org/wiki/Mogilev"
+    },
+    "Makiyivka": {
+      "name": "Makeyevka",
+      "source": "https://en.wikipedia.org/wiki/Makiivka"
+    },
+    "Maladzyechna": {
+      "name": "Mołodeczno",
+      "source": "https://en.wikipedia.org/wiki/Maladzyechna"
+    },
+    "Maykop": {
+      "name": "Maikop",
+      "source": "https://en.wikipedia.org/wiki/Maykop"
+    },
+    "Mazyr": {
+      "name": "Mozyr",
+      "source": "https://en.wikipedia.org/wiki/Mazyr"
+    },
+    "Miercurea Cuic": {
+      "name": "Miercurea Ciuc",
+      "source": "https://en.wikipedia.org/wiki/Miercurea_Ciuc"
+    },
+    "Montana": {
+      "name": "Ferdinand",
+      "source": "https://en.wikipedia.org/wiki/Montana,_Bulgaria"
+    },
+    "Mykolayiv": {
+      "name": "Nikolayev",
+      "source": "https://en.wikipedia.org/wiki/Mykolaiv"
+    },
+    "Naxcivan": {
+      "name": "Nakhichevan",
+      "source": "https://en.wikipedia.org/wiki/Nakhchivan_(city)"
+    },
+    "Nizhny Novgorod": {
+      "name": "Gorky",
+      "source": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"
+    },
+    "Nizhyn": {
+      "name": "Nezhin",
+      "source": "https://en.wikipedia.org/wiki/Nizhyn"
+    },
+    "Novomoskovsk": {
+      "name": "Stalinogorsk",
+      "source": "https://en.wikipedia.org/wiki/Novomoskovsk,_Russia"
+    },
+    "Olsztyn": {
+      "name": "Allenstein",
+      "source": "https://en.wikipedia.org/wiki/Olsztyn"
+    },
+    "Opole": {
+      "name": "Oppeln",
+      "source": "https://en.wikipedia.org/wiki/Opole"
+    },
+    "Patra": {
+      "name": "Patras",
+      "source": "https://en.wikipedia.org/wiki/Patras"
+    },
+    "Pec": {
+      "name": "Peć",
+      "source": "https://en.wikipedia.org/wiki/Peja"
+    },
+    "Piatra-Neamt": {
+      "name": "Piatra Neamț",
+      "source": "https://en.wikipedia.org/wiki/Piatra_Neam%C8%9B"
+    },
+    "Pinsk": {
+      "name": "Pińsk",
+      "source": "https://en.wikipedia.org/wiki/Pinsk"
+    },
+    "Pizen": {
+      "name": "Plzeň",
+      "source": "https://en.wikipedia.org/wiki/Plze%C5%88"
+    },
+    "Polatsk": {
+      "name": "Polotsk",
+      "source": "https://en.wikipedia.org/wiki/Polotsk"
+    },
+    "Pristina": {
+      "name": "Priština",
+      "source": "https://en.wikipedia.org/wiki/Pristina"
+    },
+    "Pula": {
+      "name": "Pola",
+      "source": "https://en.wikipedia.org/wiki/Pula"
+    },
+    "Rijeka": {
+      "name": "Fiume",
+      "source": "https://en.wikipedia.org/wiki/Rijeka"
+    },
+    "Rimnicu Vilcea": {
+      "name": "Râmnicu Vâlcea",
+      "source": "https://en.wikipedia.org/wiki/R%C3%A2mnicu_V%C3%A2lcea"
+    },
+    "Rivne": {
+      "name": "Równe",
+      "source": "https://en.wikipedia.org/wiki/Rivne"
+    },
+    "Sakarya": {
+      "name": "Adapazarı",
+      "source": "https://en.wikipedia.org/wiki/Adapazar%C4%B1"
+    },
+    "Seres": {
+      "name": "Serres",
+      "source": "https://en.wikipedia.org/wiki/Serres"
+    },
+    "Sergiyev Posad": {
+      "name": "Zagorsk",
+      "source": "https://en.wikipedia.org/wiki/Sergiyev_Posad"
+    },
+    "Severodvinsk": {
+      "name": "Molotovsk",
+      "source": "https://en.wikipedia.org/wiki/Severodvinsk"
+    },
+    "Sfintu-Gheorghe": {
+      "name": "Sfântu Gheorghe",
+      "source": "https://en.wikipedia.org/wiki/Sf%C3%A2ntu_Gheorghe"
+    },
+    "Sovetsk": {
+      "name": "Tilsit",
+      "source": "https://en.wikipedia.org/wiki/Sovetsk,_Kaliningrad_Oblast"
+    },
+    "St.  Petersburg": {
+      "name": "Leningrad",
+      "source": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+    },
+    "Starsy Oskol": {
+      "name": "Stary Oskol",
+      "source": "https://en.wikipedia.org/wiki/Stary_Oskol"
+    },
+    "Stavropol": {
+      "name": "Voroshilovsk",
+      "source": "https://en.wikipedia.org/wiki/Stavropol"
+    },
+    "Szczecin": {
+      "name": "Stettin",
+      "source": "https://en.wikipedia.org/wiki/Szczecin"
+    },
+    "Ternopil": {
+      "name": "Tarnopol",
+      "source": "https://en.wikipedia.org/wiki/Ternopil"
+    },
+    "Thessaloniki": {
+      "name": "Salonika",
+      "source": "https://en.wikipedia.org/wiki/Thessaloniki"
+    },
+    "Timashevsk": {
+      "name": "Timashevskaya",
+      "source": "https://ru.wikipedia.org/wiki/Тимашёвск"
+    },
+    "Tirgu Mures": {
+      "name": "Târgu Mureș",
+      "source": "https://en.wikipedia.org/wiki/T%C3%A2rgu_Mure%C8%99"
+    },
+    "Tver": {
+      "name": "Kalinin",
+      "source": "https://en.wikipedia.org/wiki/Tver"
+    },
+    "Usti Nad Labem": {
+      "name": "Aussig",
+      "source": "https://en.wikipedia.org/wiki/%C3%9Ast%C3%AD_nad_Labem"
+    },
+    "Uzhgorod": {
+      "name": "Ungvár",
+      "source": "https://en.wikipedia.org/wiki/Uzhhorod"
+    },
+    "Vanadzor": {
+      "name": "Kirovakan",
+      "source": "https://en.wikipedia.org/wiki/Vanadzor"
+    },
+    "Velikiy Novgorod": {
+      "name": "Novgorod",
+      "source": "https://en.wikipedia.org/wiki/Veliky_Novgorod"
+    },
+    "Vilnius": {
+      "name": "Wilno",
+      "source": "https://en.wikipedia.org/wiki/Vilnius"
+    },
+    "Vinnytsya": {
+      "name": "Vinnitsa",
+      "source": "https://en.wikipedia.org/wiki/Vinnytsia"
+    },
+    "Vitsyebsk": {
+      "name": "Vitebsk",
+      "source": "https://en.wikipedia.org/wiki/Vitebsk"
+    },
+    "Vladikavkaz": {
+      "name": "Ordzhonikidze",
+      "source": "https://en.wikipedia.org/wiki/Vladikavkaz"
+    },
+    "Volgograd": {
+      "name": "Stalingrad",
+      "source": "https://en.wikipedia.org/wiki/Volgograd"
+    },
+    "Volkhov": {
+      "name": "Volkhovstroy",
+      "source": "https://en.wikipedia.org/wiki/Volkhov"
+    },
+    "Vyborg": {
+      "name": "Viipuri",
+      "source": "https://en.wikipedia.org/wiki/Vyborg"
+    },
+    "Vyshnniy Volochek": {
+      "name": "Vyshny Volochyok",
+      "source": "https://en.wikipedia.org/wiki/Vyshny_Volochyok"
+    },
+    "Vyska": {
+      "name": "Vyksa",
+      "source": "https://en.wikipedia.org/wiki/Vyksa"
+    },
+    "Yevlax": {
+      "name": "Yevlakh",
+      "source": "https://en.wikipedia.org/wiki/Yevlakh"
+    },
+    "Yoshkar Ola": {
+      "name": "Yoshkar-Ola",
+      "source": "https://en.wikipedia.org/wiki/Yoshkar-Ola"
+    },
+    "Zadar": {
+      "name": "Zara",
+      "source": "https://en.wikipedia.org/wiki/Zadar"
+    },
+    "Zaporizhzhya": {
+      "name": "Zaporozhye",
+      "source": "https://en.wikipedia.org/wiki/Zaporizhzhia"
+    },
+    "Zelenokumsk": {
+      "name": "Vorontsovo-Aleksandrovskoye",
+      "source": "https://ru.wikipedia.org/wiki/Зеленокумск"
+    },
+    "Zhytomyr": {
+      "name": "Zhitomir",
+      "source": "https://en.wikipedia.org/wiki/Zhytomyr"
+    },
+    "Zielona Góra": {
+      "name": "Grünberg",
+      "source": "https://en.wikipedia.org/wiki/Zielona_G%C3%B3ra"
+    },
+    "Zrenjanin": {
+      "name": "Petrovgrad",
+      "source": "https://en.wikipedia.org/wiki/Zrenjanin"
+    }
+  },
+  "drop": [
+    {
+      "name": "Illichivsk",
+      "why": "Not there in 1939: founded 1952 (https://en.wikipedia.org/wiki/Chornomorsk)"
+    },
+    {
+      "name": "Akhtubinsk",
+      "why": "Not there in 1939: founded 1959 (https://en.wikipedia.org/wiki/Akhtubinsk)"
+    },
+    {
+      "name": "Obninsk",
+      "why": "Not there in 1939: founded 1946 (https://en.wikipedia.org/wiki/Obninsk)"
+    },
+    {
+      "name": "Volgodonsk",
+      "why": "Not there in 1939: founded 1950 (https://en.wikipedia.org/wiki/Volgodonsk)"
+    },
+    {
+      "name": "Volzhskiy",
+      "why": "Not there in 1939: founded 1951 (https://en.wikipedia.org/wiki/Volzhsky,_Volgograd_Oblast)"
+    },
+    {
+      "name": "Zheleznogorsk",
+      "why": "Not there in 1939: founded 1957 (https://en.wikipedia.org/wiki/Zheleznogorsk,_Kursk_Oblast)"
+    },
+    {
+      "name": "Rustavi",
+      "why": "Not there in 1939: founded 1948 (https://en.wikipedia.org/wiki/Rustavi)"
+    },
+    {
+      "name": "Tatabánya",
+      "why": "Not there in 1939: formed 1947 (https://en.wikipedia.org/wiki/Tatab%C3%A1nya)"
+    }
+  ]
+}

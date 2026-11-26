@@ -1,0 +1,4303 @@
+{
+  "briefingId": "gettysburg_1863__confederate",
+  "battleId": "gettysburg_1863",
+  "factionName": "Confederate Army of Northern Virginia (Lee)",
+  "commanderTitle": "General commanding the Army of Northern Virginia",
+  "commander": {
+    "rank": "General",
+    "name": "Robert E. Lee",
+    "sourceIds": [
+      "loc_2018666540"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/gettysburg_1863/portraits/lee.jpg",
+        "width": 712,
+        "height": 1024,
+        "credit": "Julian Vannerson. Library of Congress, Prints and Photographs Division",
+        "license": "No known restrictions on publication",
+        "pageUrl": "https://www.loc.gov/item/2018666540/"
+      },
+      "dated": "March 1864",
+      "crop": {
+        "x": 0.197,
+        "y": 0.117,
+        "w": 0.562,
+        "h": 0.488
+      },
+      "sourceIds": [
+        "loc_2018666540"
+      ]
+    }
+  },
+  "flag": {
+    "name": "Second national flag of the Confederate States (in use from 1 May 1863)",
+    "image": {
+      "file": "exhibits/gettysburg_1863/portraits/flag-csa-1863.png",
+      "width": 250,
+      "height": 125,
+      "credit": "After William Tappan Thompson's design; vector drawing by Fornax, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Confederate_States_(1863%E2%80%931865).svg"
+    },
+    "sourceIds": [
+      "commons_flag_csa_1863"
+    ]
+  },
+  "setting": {
+    "location": "Seminary Ridge, on Longstreet's front, Gettysburg",
+    "localTime": "Soon after sunrise",
+    "dateLabel": "3 July 1863"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "SOUTHERN_PENNSYLVANIA",
+  "accentPool": [
+    "en-US"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Lieutenant General",
+      "name": "James Longstreet",
+      "post": "Commanding the First Corps",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US-south",
+        "age": 42
+      },
+      "sourceIds": [
+        "nps_army_northern_virginia",
+        "encyclopediavirginia_james_longstreet_18"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/gettysburg_1863/portraits/longstreet.png",
+          "width": 790,
+          "height": 1120,
+          "credit": "E. & H. T. Anthony (publisher), SMU Digital Collection via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Longstreet_crop.png"
+        },
+        "dated": "1862",
+        "sourceIds": [
+          "commons_james_longstreet_crop"
+        ],
+        "crop": {
+          "x": 0.15,
+          "y": 0.05,
+          "w": 0.7,
+          "h": 0.617
+        }
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Colonel",
+      "name": "Armistead L. Long",
+      "post": "Military Secretary to General Lee",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US-south",
+        "age": 35
+      },
+      "sourceIds": [
+        "nps_army_northern_virginia",
+        "hd_long_armistead_lindsay"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/gettysburg_1863/portraits/long.jpg",
+          "width": 960,
+          "height": 1203,
+          "credit": "Tintype, Library of Congress Prints and Photographs Division, via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brig.-Gen._A.L._Long,_Va._LCCN91793717.jpg"
+        },
+        "dated": "1861-1865",
+        "sourceIds": [
+          "commons_armistead_long_loc"
+        ],
+        "crop": {
+          "x": 0.275,
+          "y": 0.2,
+          "w": 0.433,
+          "h": 0.432
+        }
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Brigadier General",
+      "name": "William N. Pendleton",
+      "post": "Chief of Artillery, Army of Northern Virginia",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US-south",
+        "age": 53
+      },
+      "sourceIds": [
+        "nps_army_northern_virginia",
+        "encyclopediavirginia_william_nelson_pend"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/gettysburg_1863/portraits/pendleton.png",
+          "width": 651,
+          "height": 874,
+          "credit": "Lee Gallery, Richmond, Va. Confederate Memorial Literary Society, via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bust_portrait_of_William_Nelson_Pendleton.png"
+        },
+        "dated": "before 1883",
+        "sourceIds": [
+          "commons_pendleton_bust"
+        ],
+        "crop": {
+          "x": 0.13,
+          "y": 0.06,
+          "w": 0.7,
+          "h": 0.652
+        }
+      }
+    }
+  ],
+  "rootNodeId": "ops_longstreet",
+  "nodes": {
+    "ops_longstreet": {
+      "nodeId": "ops_longstreet",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "Longstreet's objection",
+      "summaryText": "His scouts have found a way round the Federal left. He does not believe fifteen thousand men can carry the centre.",
+      "transcript": "General, I had no orders in the night, so I sent scouting parties out in search of a way by which we might strike the enemy's left and push it down towards his centre. I have found a way that gives some promise of results, and I am much inclined to think the best thing is to move to the Federal left. You wish me to take Pickett's division and make the attack. I must object. That point was fully tested yesterday, by more men, when all were fresh. Thirty thousand men is the minimum necessary for the work. The column as you propose it would have only about thirteen thousand, and it would have to march a mile under concentrating battery fire. I do not believe there ever was a body of fifteen thousand men who could make that attack successfully. Hood and McLaws cannot go. A force occupies the high, rocky hills on the enemy's extreme left, and from there my troops could be attacked in reverse as they advanced. Colonel Long can speak to the enemy's centre, and General Pendleton can answer for the guns.",
+      "mapState": {
+        "center": {
+          "lat": 39.808,
+          "lon": -77.24
+        },
+        "zoom": 9,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 39.8009514,
+          "lon": -77.2495813,
+          "label": "Longstreet's front"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ls_plan",
+          "triggerTerm": "no orders in the night",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_ls_centre",
+          "triggerTerm": "speak to the enemy's centre",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_centre"
+        },
+        {
+          "anchorId": "a_ls_guns",
+          "triggerTerm": "answer for the guns",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_guns"
+        }
+      ],
+      "sourceIds": [
+        "archive_from_manassas_appomattox",
+        "archive_battles_leaders_civil",
+        "nps_official_report_general",
+        "archive_military_memoirs_confederate"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "push it down towards his centre",
+            "refs": [
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101,
+                "label": "Round Top"
+              },
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397,
+                "label": "the enemy's centre"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the Federal left",
+            "refs": [
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101,
+                "label": "Round Top"
+              },
+              {
+                "lat": 39.7910945,
+                "lon": -77.2357439,
+                "label": "Little Round Top"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "Pickett's division",
+            "refs": [
+              {
+                "featureId": "cs_seminary"
+              },
+              {
+                "lat": 39.8217575,
+                "lon": -77.2295011,
+                "label": "Cemetery Hill"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_peach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "yesterday",
+            "note": "fully tested, by more men",
+            "refs": [
+              {
+                "lat": 39.8217575,
+                "lon": -77.2295011,
+                "label": "Cemetery Hill"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_peach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "high, rocky hills",
+            "refs": [
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101,
+                "label": "Round Top"
+              },
+              {
+                "lat": 39.7910945,
+                "lon": -77.2357439,
+                "label": "Little Round Top"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_little_round_top"
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "focus": [
+            "cs_gun_line"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "refs": [
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397,
+                "label": "the enemy's centre"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_plan": {
+      "nodeId": "ops_plan",
+      "parentId": "ops_longstreet",
+      "advisorRole": "OPS",
+      "title": "The plan, and what has become of it",
+      "summaryText": "Longstreet and Ewell were to attack together this morning. Johnson is already engaged; Pickett is not yet in line.",
+      "transcript": "General, as I understand your intention, the general plan is unchanged. I was to attack this morning, reinforced by Pickett's three brigades, and General Ewell was to assail the enemy's right at the same time. General Ewell reinforced Johnson during the night with two brigades from Rodes's division and one from Early's, and Johnson was attacked by the enemy at daylight. He is engaged now, sir, and it is too late to recall him. My own dispositions are not completed. I am still waiting for Pickett's division and Dearing's battalion of artillery. Pickett's is the only fresh division I shall have. The rest of this corps was in a severe battle yesterday. If the attack is to be made on the centre while Hood and McLaws hold my flank and rear, then the column must be found elsewhere. You have spoken of Heth's division and two brigades of Pender's from General Hill's corps, under General Trimble. Those troops fought two days ago. So I ask again, sir, whether the better course is not the one my scouts have found.",
+      "mapState": {
+        "center": {
+          "lat": 39.815,
+          "lon": -77.235
+        },
+        "zoom": 8,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 39.8198058,
+          "lon": -77.2211481,
+          "label": "Culp's Hill"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_plan_guns",
+          "triggerTerm": "Dearing's battalion of artillery",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_guns"
+        },
+        {
+          "anchorId": "a_plan_centre",
+          "triggerTerm": "made on the centre",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_centre"
+        }
+      ],
+      "sourceIds": [
+        "nps_official_report_general",
+        "home_official_report_general",
+        "archive_military_memoirs_confederate",
+        "nps_official_report_lieut",
+        "npshistory_nps_historical_handbook"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "cs_peach",
+            "cs_johnson"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "at the same time",
+            "refs": [
+              {
+                "featureId": "cs_peach"
+              },
+              {
+                "featureId": "cs_johnson"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "earlier": "during the night",
+            "note": "three brigades",
+            "refs": [
+              {
+                "lat": 39.8308973,
+                "lon": -77.231012,
+                "label": "Gettysburg"
+              },
+              {
+                "featureId": "cs_johnson"
+              }
+            ],
+            "then": {
+              "kind": "CIRCLE",
+              "radiusKm": 0.6,
+              "earlier": "at daylight",
+              "note": "attacked by the enemy at daylight",
+              "refs": [
+                {
+                  "featureId": "cs_johnson"
+                }
+              ]
+            }
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              3
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "focus": [
+            "cs_johnson"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_peach",
+            "cs_gun_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MOVE",
+            "leg": "BOUND",
+            "note": "Pickett, from Chambersburg",
+            "refs": [
+              {
+                "lat": 39.9375112,
+                "lon": -77.6612586,
+                "label": "Chambersburg"
+              },
+              {
+                "featureId": "cs_seminary"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 39.88,
+              "lon": -77.45
+            },
+            "zoom": 1.6
+          },
+          "underlay": [
+            "map_franklin_1858",
+            "map_adams_1858_west"
+          ]
+        },
+        {
+          "focus": [
+            "cs_pickett"
+          ],
+          "frame": {
+            "center": {
+              "lat": 39.88,
+              "lon": -77.45
+            },
+            "zoom": 1.6
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "yesterday",
+            "note": "a severe battle",
+            "refs": [
+              {
+                "featureId": "cs_peach"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "the centre",
+            "refs": [
+              {
+                "featureId": "cs_seminary"
+              },
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397,
+                "label": "the enemy's centre"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_seminary"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_plan",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "the way my scouts found",
+            "refs": [
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101,
+                "label": "Round Top"
+              },
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397,
+                "label": "the enemy's centre"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_longstreet_objections",
+            "highlight": [
+              0
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        }
+      ]
+    },
+    "intel_centre": {
+      "nodeId": "intel_centre",
+      "parentId": "ops_longstreet",
+      "advisorRole": "INTEL",
+      "title": "The enemy's centre",
+      "summaryText": "Wright gained the crest yesterday. There is a weak point on the ridge, and the Round Top guns can be suppressed.",
+      "transcript": "General, you have made your own reconnaissance of the enemy's position, and I will speak to what it shows. There is a weak point upon which an attack can be made with a reasonable prospect of success. It is where the ridge, sloping westward, forms the depression through which the Emmitsburg road passes. Yesterday General Wright gained the crest of that ridge itself and drove the enemy down the opposite side. He was attacked in front and on both flanks and compelled to retire. The result of the day induces the belief that with proper concert of action, and with the increased support that the positions gained on the right will enable the artillery to render the assaulting columns, we should ultimately succeed. General Longstreet objects that the guns on Round Top might be brought to bear on his right. My answer is that the guns on Round Top can be suppressed by our batteries. I must add that the absence of the cavalry left us without accurate information of the enemy's movements before this battle. General Stuart arrived only yesterday afternoon, and took position on General Ewell's left.",
+      "mapState": {
+        "center": {
+          "lat": 39.806,
+          "lon": -77.24
+        },
+        "zoom": 10,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 39.8124547,
+          "lon": -77.2357397,
+          "label": "The weak point"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_centre_guns",
+          "triggerTerm": "can be suppressed by our batteries",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_guns"
+        },
+        {
+          "anchorId": "a_centre_concert",
+          "triggerTerm": "proper concert of action",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        }
+      ],
+      "sourceIds": [
+        "archive_memoirs_robert_e",
+        "nps_official_report_general",
+        "home_official_report_general"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "en_centre",
+            "en_round_top",
+            "en_cemetery_hill"
+          ],
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "focus": [
+            "en_centre"
+          ],
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 0.35,
+            "note": "the weak point",
+            "refs": [
+              {
+                "featureId": "en_centre"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "sketch_long_centre",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "en_centre"
+          ],
+          "exhibit": {
+            "exhibitId": "sketch_long_centre",
+            "highlight": [
+              2,
+              3
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "Wright gained the crest",
+            "earlier": "yesterday",
+            "refs": [
+              {
+                "featureId": "en_centre"
+              }
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "underlay": [
+            "map_adams_1858"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "yesterday",
+            "note": "compelled to retire",
+            "refs": [
+              {
+                "featureId": "en_centre"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "en_centre"
+          ],
+          "exhibit": {
+            "exhibitId": "sketch_long_centre",
+            "highlight": [
+              1,
+              3
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "guns on Round Top",
+            "refs": [
+              {
+                "featureId": "en_round_top"
+              },
+              {
+                "featureId": "cs_peach"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "sketch_long_centre",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "SWEEP",
+            "note": "suppressed by our batteries",
+            "refs": [
+              {
+                "featureId": "cs_peach"
+              },
+              {
+                "featureId": "en_round_top"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "sketch_long_centre",
+            "highlight": [
+              1,
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_cavalry",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_cavalry",
+            "highlight": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "log_guns": {
+      "nodeId": "log_guns",
+      "parentId": "ops_longstreet",
+      "advisorRole": "LOGISTICS",
+      "title": "The guns",
+      "summaryText": "Nearly sixty guns are placed on the right, where it is believed they can silence the enemy. Ammunition must not be wasted.",
+      "transcript": "General, by your direction the artillery along our entire line is to be prepared to open, as early as possible this morning, a concentrated and destructive fire, and a general advance is to follow upon it. I visited the lines at a very early hour. On the right much is already accomplished by Colonel Alexander's energy. There are nearly sixty guns for that wing, all well advanced in a sweeping curve of about a mile. The ground General Longstreet secured yesterday has been carefully examined, and his batteries are placed in positions which, it is believed, will enable them to silence those of the enemy. General Hill's artillery and part of General Ewell's will open at the same time, and the assaulting column will advance under cover of the combined fire of the three. I have cautioned the battalion and battery commanders how to fire, so as to waste as little ammunition as possible. That caution matters, sir. I can tell you why when you wish to hear how we stand for supply.",
+      "mapState": {
+        "center": {
+          "lat": 39.808,
+          "lon": -77.245
+        },
+        "zoom": 10,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 39.8118707,
+          "lon": -77.250927,
+          "label": "Spangler's wood"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_guns_supply",
+          "triggerTerm": "how we stand for supply",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        },
+        {
+          "anchorId": "a_guns_advance",
+          "triggerTerm": "a general advance is to follow",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        }
+      ],
+      "sourceIds": [
+        "nps_official_report_brig",
+        "home_official_report_general"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the guns",
+            "refs": [
+              {
+                "featureId": "cs_gun_line"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              0,
+              1
+            ]
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "earlier": "a very early hour",
+            "note": "visited the lines",
+            "refs": [
+              {
+                "featureId": "cs_gun_line"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_gun_line",
+            "cs_peach"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "TRACE",
+            "note": "nearly sixty guns",
+            "refs": [
+              {
+                "featureId": "cs_gun_line"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_gun_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_seminary",
+            "cs_gun_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_gun_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_gun_line"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "log_supply": {
+      "nodeId": "log_supply",
+      "parentId": "log_guns",
+      "advisorRole": "LOGISTICS",
+      "title": "Supply, and why the army cannot wait",
+      "summaryText": "Two hundred miles by wagon from Staunton. The trains make a withdrawal dangerous, and the army cannot forage in the face of the enemy.",
+      "transcript": "General, we are a long way from our arsenals and depots. Our only communication with them is by an unguarded wagon road to Staunton, in Virginia, about two hundred miles. Our artillery ammunition is inferior, especially that of the rifles. I have cautioned the batteries against waste. As to waiting, sir, you have judged the matter yourself, and I can only repeat your reasons. We came unexpectedly upon the whole Federal army. To withdraw through the mountains with our extensive trains would be difficult and dangerous. And we cannot await an attack, because the country is unfavorable for collecting supplies in the presence of the enemy, who can restrain our foraging parties by holding the mountain passes with local and other troops. A battle has thus become, in a measure, unavoidable. Whether it is to be fought against his centre, or by General Longstreet's movement to the right, is for you to say.",
+      "mapState": {
+        "center": {
+          "lat": 39.82,
+          "lon": -77.4
+        },
+        "zoom": 2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 39.884538,
+          "lon": -77.3594303,
+          "label": "Cashtown pass"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_supply_right",
+          "triggerTerm": "General Longstreet's movement to the right",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_longstreet"
+        },
+        {
+          "anchorId": "a_supply_centre",
+          "triggerTerm": "against his centre",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_centre"
+        }
+      ],
+      "sourceIds": [
+        "archive_battles_leaders_civil",
+        "home_official_report_general",
+        "nps_official_report_brig"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "cs_seminary"
+          ],
+          "exhibit": {
+            "exhibitId": "map_johnson_1862"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "map_johnson_1862"
+          }
+        },
+        {
+          "focus": [
+            "cs_peach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_peach"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_artillery",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              2,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "focus": [
+            "cs_seminary"
+          ],
+          "frame": {
+            "center": {
+              "lat": 39.88,
+              "lon": -77.45
+            },
+            "zoom": 1.6
+          },
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              3
+            ]
+          },
+          "underlay": [
+            "map_franklin_1858",
+            "map_adams_1858_west"
+          ]
+        },
+        {
+          "focus": [
+            "cs_seminary"
+          ],
+          "frame": {
+            "center": {
+              "lat": 39.88,
+              "lon": -77.45
+            },
+            "zoom": 1.6
+          },
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              4
+            ]
+          },
+          "underlay": [
+            "map_franklin_1858",
+            "map_adams_1858_west"
+          ]
+        },
+        {
+          "focus": [
+            "cs_seminary"
+          ],
+          "exhibit": {
+            "exhibitId": "doc_supply",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the centre, or the right?",
+            "refs": [
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397,
+                "label": "the enemy's centre"
+              },
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101,
+                "label": "Round Top"
+              }
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": 39.807,
+              "lon": -77.24
+            },
+            "zoom": 7
+          },
+          "underlay": [
+            "map_adams_1858"
+          ]
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "cs_seminary",
+      "kind": "UNIT",
+      "label": "Army of Northern Virginia: Seminary Ridge",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 39.8215146,
+        "lon": -77.2472657
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_battles_leaders_civil"
+      ]
+    },
+    {
+      "featureId": "cs_peach",
+      "kind": "UNIT",
+      "label": "Longstreet's guns: the Peach Orchard",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 39.8009514,
+        "lon": -77.2495813
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_military_memoirs_confederate"
+      ]
+    },
+    {
+      "featureId": "cs_gun_line",
+      "kind": "FRONT",
+      "label": "First Corps guns: Peach Orchard to Spangler's wood",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": 39.8009514,
+          "lon": -77.2495813
+        },
+        {
+          "lat": 39.8118707,
+          "lon": -77.250927
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "archive_military_memoirs_confederate",
+        "nps_official_report_brig"
+      ]
+    },
+    {
+      "featureId": "cs_johnson",
+      "kind": "UNIT",
+      "label": "Johnson's division: Culp's Hill, engaged since daylight",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 39.8198058,
+        "lon": -77.2211481
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_military_memoirs_confederate",
+        "home_official_report_general"
+      ]
+    },
+    {
+      "featureId": "cs_pickett",
+      "kind": "ROUTE",
+      "label": "Pickett's division, up from Chambersburg",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 39.9375112,
+          "lon": -77.6612586
+        },
+        {
+          "lat": 39.8215146,
+          "lon": -77.2472657
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "archive_battles_leaders_civil"
+      ]
+    },
+    {
+      "featureId": "en_centre",
+      "kind": "UNIT",
+      "label": "Federal centre: the weak point",
+      "allegiance": "ENEMY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": 39.8124547,
+        "lon": -77.2357397
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_memoirs_robert_e"
+      ]
+    },
+    {
+      "featureId": "en_round_top",
+      "kind": "UNIT",
+      "label": "Federal force on the high rocky hills: the Round Tops",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": 39.7910945,
+        "lon": -77.2357439
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_memoirs_robert_e",
+        "nps_official_report_general"
+      ]
+    },
+    {
+      "featureId": "en_cemetery_hill",
+      "kind": "SITE",
+      "label": "Cemetery Hill",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 39.8217575,
+        "lon": -77.2295011
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "archive_military_memoirs_confederate",
+        "archive_battles_leaders_civil"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "map_adams_1858",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Map of Adams Co., Pennsylvania, 1858: Gettysburg and the roads west and south of it",
+      "caption": "Part of the county map credited to G. M. Hopkins and published in Philadelphia by M.S. & E. Converse in 1858, with the roads, streams, mills and householders' names around Gettysburg. The Library of Congress copy is imperfect and was later annotated in ink with underlines and place-name changes, which are not part of the printed map.",
+      "dated": "1858",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/gettysburg_1863/adams-county-1858.jpg",
+        "width": 2548,
+        "height": 3150,
+        "credit": "G. M. Hopkins; M.S. & E. Converse, publishers. Library of Congress, Geography and Map Division",
+        "license": "Public domain (Library of Congress: free to use and reuse)",
+        "pageUrl": "https://www.loc.gov/item/2004629148/"
+      },
+      "georeference": {
+        "lon": [
+          0.00004908399614,
+          0.000001293939259,
+          -77.32297076
+        ],
+        "lat": [
+          -0.000001133685196,
+          -0.00003729189459,
+          39.88885195
+        ],
+        "controlPoints": 13,
+        "rmsMetres": 64
+      },
+      "sourceIds": [
+        "loc_map_adams_1858"
+      ]
+    },
+    {
+      "exhibitId": "map_adams_1858_west",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Map of Adams Co., Pennsylvania, 1858: Cashtown, Hilltown and the pike from the mountain to Gettysburg",
+      "caption": "Western part of another Library of Congress copy of the county map credited to G. M. Hopkins and published in Philadelphia by M.S. & E. Converse in 1858, hand coloured, with relief shown by hachures, from the Franklin County line to Gettysburg.",
+      "dated": "1858",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/gettysburg_1863/adams-county-1858-west.jpg",
+        "width": 4000,
+        "height": 1890,
+        "credit": "G. M. Hopkins; M.S. & E. Converse, publishers. Library of Congress, Geography and Map Division",
+        "license": "Public domain (published 1858)",
+        "pageUrl": "https://www.loc.gov/item/2004629149/"
+      },
+      "georeference": {
+        "lon": [
+          0.00006701204865,
+          9.213072219e-7,
+          -77.47831228
+        ],
+        "lat": [
+          2.73389345e-7,
+          -0.0000543159947,
+          39.9220879
+        ],
+        "controlPoints": 8,
+        "rmsMetres": 20
+      },
+      "sourceIds": [
+        "loc_map_adams_1858_copy2"
+      ]
+    },
+    {
+      "exhibitId": "map_franklin_1858",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Map of Franklin County, Pennsylvania, 1858: Chambersburg and the pike east to the Adams County line",
+      "caption": "Part of the county map from actual survey by D. H. Davison, published at Greencastle by Riley & Hoffman in 1858, showing townships, rural buildings and householders' names from Chambersburg through Fayetteville and Greenwood to the Adams County line.",
+      "dated": "1858",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/gettysburg_1863/franklin-county-1858.jpg",
+        "width": 4000,
+        "height": 2592,
+        "credit": "D. H. Davison; Riley & Hoffman, publishers; lithographed by W. H. Rease. Library of Congress, Geography and Map Division",
+        "license": "Public domain (published 1858)",
+        "pageUrl": "https://www.loc.gov/item/2012592178/"
+      },
+      "georeference": {
+        "lon": [
+          0.00006458485146,
+          -0.00000326634228,
+          -77.69796864
+        ],
+        "lat": [
+          -0.000002267556014,
+          -0.00004953455094,
+          40.00571135
+        ],
+        "controlPoints": 8,
+        "rmsMetres": 56
+      },
+      "sourceIds": [
+        "loc_map_franklin_1858"
+      ]
+    },
+    {
+      "exhibitId": "map_johnson_1862",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Johnson's Pennsylvania, Virginia, Delaware, and Maryland: from Gettysburg to Staunton",
+      "caption": "Detail of the atlas map of Pennsylvania, Virginia, Delaware and Maryland published by Johnson & Browning about 1862, showing counties and railroads. This copy is in the Map Collection of the Library of Virginia.",
+      "dated": "about 1862",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/gettysburg_1863/johnson-pennsylvania-virginia-1862.jpg",
+        "width": 2000,
+        "height": 1900,
+        "credit": "Johnson & Browning. Map Collection of the Library of Virginia; digital image from the Library of Congress, Geography and Map Division",
+        "license": "Public domain (published about 1862)",
+        "pageUrl": "https://www.loc.gov/item/lva0000077/"
+      },
+      "sourceIds": [
+        "loc_map_johnson_1862"
+      ]
+    },
+    {
+      "exhibitId": "photo_little_round_top",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "View of Little Round Top",
+      "caption": "The rocky slope catalogued as Little Round Top at Gettysburg, from a glass negative dated July 1863.",
+      "dated": "July 1863",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/gettysburg_1863/little-round-top.jpg",
+        "width": 1600,
+        "height": 1302,
+        "credit": "Civil war photographs, 1861-1865, Library of Congress, Prints and Photographs Division",
+        "license": "Public domain (Library of Congress: no known restrictions on publication)",
+        "pageUrl": "https://www.loc.gov/item/2018666301/"
+      },
+      "sourceIds": [
+        "loc_photo_little_round_top"
+      ]
+    },
+    {
+      "exhibitId": "doc_longstreet_objections",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "General Longstreet's objections",
+      "caption": "Longstreet's case against the attack on the centre, in the words of his own post-war accounts, which are contested.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Objections (Longstreet)",
+        "lines": [
+          "Scouts out in the night: a way to strike the enemy's left and push it down towards his centre",
+          "The point fully tested the day before, by more men, when all were fresh",
+          "Thirty thousand men the minimum of force necessary for the work",
+          "The column as proposed: only about thirteen thousand men",
+          "A mile to march under concentrating battery fire",
+          "Never a body of fifteen thousand men who could make that attack successfully"
+        ]
+      },
+      "sourceIds": [
+        "archive_from_manassas_appomattox",
+        "archive_battles_leaders_civil"
+      ]
+    },
+    {
+      "exhibitId": "doc_plan",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The plan for the morning",
+      "caption": "The plan for 3 July and the changes to it spoken of this morning, in the words of General Lee's official reports.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The general plan",
+        "lines": [
+          "The general plan unchanged",
+          "Longstreet, re-enforced by Pickett's three brigades, to attack in the morning",
+          "Ewell to assail the enemy's right at the same time",
+          "In the night Ewell re-enforced Johnson with two brigades from Rodes's division and one from Early's",
+          "Longstreet's dispositions not completed; Johnson already engaged, too late to recall him",
+          "Longstreet to defend his flank and rear with the divisions of Hood and McLaws",
+          "The column re-enforced by Heth's division and two brigades of Pender's, under Major-General Trimble"
+        ]
+      },
+      "sourceIds": [
+        "nps_official_report_general",
+        "home_official_report_general"
+      ]
+    },
+    {
+      "exhibitId": "sketch_long_centre",
+      "kind": "SKETCH",
+      "provenance": "RECONSTRUCTION",
+      "title": "The enemy's centre",
+      "caption": "Colonel Long's reading of the ground, sketched on the positions plotted here: the weak point where the ridge slopes to the Emmitsburg road, the guns on Round Top, and our batteries from the Peach Orchard to Spangler's wood.",
+      "sketch": {
+        "form": "DIAGRAM",
+        "marks": [
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 39.8215146,
+                "lon": -77.2472657
+              }
+            ],
+            "label": "Seminary Ridge",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "LINE",
+            "points": [
+              {
+                "lat": 39.8009514,
+                "lon": -77.2495813
+              },
+              {
+                "lat": 39.8118707,
+                "lon": -77.250927
+              }
+            ],
+            "label": "our batteries",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "LINE",
+            "points": [
+              {
+                "lat": 39.81137,
+                "lon": -77.24025
+              },
+              {
+                "lat": 39.8108,
+                "lon": -77.24084
+              },
+              {
+                "lat": 39.80617,
+                "lon": -77.24654
+              },
+              {
+                "lat": 39.80184,
+                "lon": -77.24996
+              }
+            ],
+            "label": "Emmitsburg road"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 39.8124547,
+                "lon": -77.2357397
+              }
+            ],
+            "label": "the weak point",
+            "allegiance": "ENEMY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 39.8217575,
+                "lon": -77.2295011
+              }
+            ],
+            "label": "Cemetery Hill",
+            "allegiance": "ENEMY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 39.786749,
+                "lon": -77.2394101
+              }
+            ],
+            "label": "guns on Round Top",
+            "allegiance": "ENEMY"
+          }
+        ]
+      },
+      "sourceIds": [
+        "archive_memoirs_robert_e",
+        "home_official_report_general",
+        "archive_military_memoirs_confederate"
+      ]
+    },
+    {
+      "exhibitId": "doc_cavalry",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The cavalry",
+      "caption": "What the army knew for want of its cavalry, in the words of General Lee's report.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Cavalry",
+        "lines": [
+          "Near Chambersburg, 27 June: no report that the Federal army had crossed the Potomac",
+          "The absence of the cavalry rendered it impossible to obtain accurate information",
+          "General Stuart: at Carlisle on 1 July; arrived the afternoon of the 2d; position on General Ewell's left"
+        ]
+      },
+      "sourceIds": [
+        "home_official_report_general"
+      ]
+    },
+    {
+      "exhibitId": "doc_artillery",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The artillery",
+      "caption": "The orders and dispositions for the guns, in the words of General Pendleton's report and General Lee's.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Artillery, 3 July",
+        "lines": [
+          "Artillery along our entire line to be prepared to open, as early as possible, a concentrated and destructive fire",
+          "A general advance to be made upon it",
+          "On the right, by Colonel Alexander's energy: nearly sixty guns, well advanced in a sweeping curve of about a mile",
+          "Longstreet's batteries placed where, it is believed, they will silence those of the enemy",
+          "Hill's artillery and part of Ewell's to open at the same time; the column to advance under the combined fire",
+          "Battalion and battery commanders cautioned to waste as little ammunition as possible"
+        ]
+      },
+      "sourceIds": [
+        "nps_official_report_brig",
+        "home_official_report_general"
+      ]
+    },
+    {
+      "exhibitId": "doc_supply",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "How the army stands",
+      "caption": "Supply, in Colonel Alexander's words, and the reasons General Lee's report gives for neither waiting nor withdrawing.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Supply, and why we cannot wait",
+        "lines": [
+          "Artillery ammunition inferior, especially that of the rifles",
+          "Only communication with our arsenals and depots: an unguarded wagon road to Staunton, Virginia, about two hundred miles",
+          "Came unexpectedly upon the whole Federal army",
+          "To withdraw through the mountains with our extensive trains: difficult and dangerous",
+          "Country unfavorable for collecting supplies; the enemy can restrain our foraging parties by holding the passes of the mountains",
+          "A battle has become, in a measure, unavoidable"
+        ]
+      },
+      "sourceIds": [
+        "archive_battles_leaders_civil",
+        "home_official_report_general"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "General Longstreet asks to move round the Federal left. General Lee, what are your orders for this day?",
+    "choices": [
+      {
+        "choiceId": "assault_centre",
+        "label": "Assault the Federal centre with Pickett's division and Hill's troops, after a cannonade.",
+        "rationale": "Wright gained the crest yesterday. With proper concert of action and the artillery on the ground gained on the right, the attack should succeed. Long answers that the Round Top guns can be suppressed, and Pickett's division is fresh.",
+        "isHistorical": true,
+        "outcome": "Longstreet records Lee's answer: \"I am going to take them where they are on Cemetery Hill.\" Alexander's signal guns opened the cannonade at one o'clock. Hunt, the Federal chief of artillery, writes that most of the Confederate projectiles passed overhead, and that when he ordered his own fire to cease the Confederates ceased too, \"under the mistaken impression\" that they had silenced his guns. Lee's report says his artillery had nearly exhausted its ammunition, a fact \"unknown to me when the assault\" took place. The National Park Service says some 7,000 Union soldiers repulsed the bulk of the 12,000-man charge. Alexander says Garnett and Armistead were killed and Kemper dangerously wounded. Longstreet records Lee saying, \"It was all my fault.\" The Park Service gives total casualties for the three days as 23,000 for the Union army and as many as 28,000 for the Confederate. Lee's report says the army began to retire on the night of 4 July.",
+        "sourceIds": [
+          "archive_battles_leaders_civil",
+          "home_official_report_general",
+          "nps_official_report_general",
+          "nps_high_water_mark",
+          "nps_official_report_brig",
+          "archive_military_memoirs_confederate"
+        ]
+      },
+      {
+        "choiceId": "move_left",
+        "label": "Move round the Federal left, as Longstreet proposes.",
+        "rationale": "Longstreet's scouts have found a way with some promise of results. The point Lee means to attack was fully tested yesterday, and Longstreet does not believe fifteen thousand men can carry it.",
+        "isHistorical": false,
+        "outcome": "No source establishes what the march would have met. Longstreet claimed afterwards that a march round Meade's left would have broken up his stronghold, thrown him off to his supplies at Westminster, and quite cut off his guard of Washington, so that he would have been obliged to attack the Confederates wherever they pleased. A National Park Service seminar paper observes that the plan was never communicated to any subordinate officer, and that the First Corps was unready to attack at the hour Lee had appointed. The Federal army was at hand in strength: William Allan records that the Sixth Corps had reached the field by 2 p.m. on 2 July, and Alexander that 43 of the 51 Federal infantry brigades were on the ground by 8 a.m. on 2 July.",
+        "sourceIds": [
+          "archive_from_manassas_appomattox_2",
+          "archive_battles_leaders_civil_2",
+          "npshistory_gettysburg_seminar_papers",
+          "archive_battles_leaders_civil",
+          "archive_military_memoirs_confederate"
+        ]
+      },
+      {
+        "choiceId": "stand_defensive",
+        "label": "Stand on the defensive on Seminary Ridge, or withdraw.",
+        "rationale": "The army has fought for two days, two hundred miles by wagon from its depots, and only Pickett's division is fresh. Against it are Lee's own reasons: the trains make withdrawal dangerous, and the army cannot await an attack where it cannot forage.",
+        "isHistorical": false,
+        "outcome": "The outcome is unknowable. A National Park Service seminar paper says the idea of disengaging and manoeuvring to another battlefield did not occur to Lee, or if it did there is no record of it. It adds that after the repulse he took up defensive positions along Seminary and Warfield ridges, not so much to offer a defensive battle as to prepare for the retreat to Virginia. Before the cannonade Alexander wrote to Longstreet that any alternative to the attack should be carefully considered, because the attack would take all the artillery ammunition left. On the Federal side, Meade testified that his council had agreed to hold its lines and see whether Lee attacked again before assuming the offensive, and Hunt judged that an advance of 20,000 men from Cemetery Ridge after the repulse, in the face of the 140 Confederate guns in position would have been stark madness.",
+        "sourceIds": [
+          "npshistory_gettysburg_seminar_papers",
+          "archive_military_memoirs_confederate_2",
+          "archive_report_joint_committee",
+          "archive_battles_leaders_civil_2"
+        ]
+      }
+    ],
+    "historicalOutcome": "Lee ordered the assault on the Federal centre. It was made that afternoon by Pickett's, Heth's and part of Pender's divisions after a cannonade, and was repulsed. Lee's report says the army began to retire on the night of 4 July.",
+    "groundTruth": [
+      {
+        "believed": "The batteries were placed where, it was believed, they would silence those of the enemy.",
+        "actual": "Hunt writes that most of the Confederate projectiles passed overhead and swept the open ground behind the ridge. He ordered the Federal fire to cease because ammunition was running low, and says the Confederates then ceased \"under the mistaken impression\" that they had silenced his guns.",
+        "sourceIds": [
+          "home_official_report_general",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "believed": "Colonel Long: the guns on Round Top could be suppressed by the Confederate batteries.",
+        "actual": "Hunt says Pickett's men drifted under flanking fire from McGilvery's and Rittenhouse's guns. Alexander later called it remarkable that Long's assumption passed unchallenged, that guns in open and inferior positions could \"suppress\" Federal artillery fortified upon commanding ridges.",
+        "sourceIds": [
+          "archive_memoirs_robert_e",
+          "archive_battles_leaders_civil",
+          "archive_military_memoirs_confederate"
+        ]
+      },
+      {
+        "believed": "There was a weak point on Cemetery Ridge on which an attack could be made with a reasonable prospect of success.",
+        "actual": "Hunt counts 77 guns on the Second Corps line within the space of a mile, with McGilvery's forty-one more on the crest to the south. The National Park Service says some 7,000 Union soldiers posted around the copse of trees and the Angle repulsed the bulk of the 12,000-man charge.",
+        "sourceIds": [
+          "archive_memoirs_robert_e",
+          "archive_battles_leaders_civil",
+          "nps_high_water_mark"
+        ]
+      },
+      {
+        "believed": "Proper concert of action: Ewell would assail the enemy's right at the same time as Longstreet attacked.",
+        "actual": "Lee's report says Longstreet's dispositions were not completed as early as was expected, and Johnson had already become engaged before notice could be sent to Ewell. Hunt says the fight on Culp's Hill lasted until near eleven; the cannonade did not open until one.",
+        "sourceIds": [
+          "nps_official_report_general",
+          "home_official_report_general",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "believed": "The batteries had been cautioned to waste as little ammunition as possible.",
+        "actual": "Pendleton found many batteries getting out of or low in ammunition, and says that to keep up supply at the rate required proved practically impossible. Lee's report says the guns had nearly exhausted their ammunition in the cannonade, which was \"unknown to me when the assault\" took place.",
+        "sourceIds": [
+          "nps_official_report_brig",
+          "home_official_report_general"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 39.812,
+          "lon": -77.225
+        },
+        "zoom": 7,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": 39.8124547,
+          "lon": -77.2357397,
+          "label": "The clump of trees"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "en_centre",
+          "verdict": "AS_PLOTTED",
+          "note": "There, but not weak. Hunt counts 77 guns on the Second Corps line within the space of a mile.",
+          "sourceIds": [
+            "archive_battles_leaders_civil"
+          ]
+        },
+        {
+          "featureId": "en_round_top",
+          "verdict": "AS_PLOTTED",
+          "note": "Hunt says Pickett's men drifted under flanking fire from McGilvery's and Rittenhouse's guns. Alexander later doubted that Confederate guns in open, inferior positions could suppress Federal artillery on commanding ridges.",
+          "sourceIds": [
+            "archive_battles_leaders_civil",
+            "archive_military_memoirs_confederate"
+          ]
+        },
+        {
+          "featureId": "cs_johnson",
+          "verdict": "AS_PLOTTED",
+          "note": "Hunt says the Confederates failed to regain the works, the conflict lasted until near eleven o'clock, and Johnson withdrew to Rock Creek.",
+          "sourceIds": [
+            "archive_battles_leaders_civil"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_leister",
+          "kind": "SITE",
+          "label": "Meade's headquarters (Leister house)",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 39.8144862,
+            "lon": -77.2320944
+          },
+          "overlays": [],
+          "sourceIds": [
+            "nps_lydia_leister_farm",
+            "archive_report_joint_committee"
+          ],
+          "note": "Meade had his headquarters here from early on 2 July. His council that night agreed to hold its lines and wait to see whether Lee attacked again."
+        },
+        {
+          "featureId": "gt_east_cavalry",
+          "kind": "UNIT",
+          "label": "Stuart's cavalry against Gregg",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": 39.8329404,
+            "lon": -77.1661123
+          },
+          "overlays": [],
+          "sourceIds": [
+            "archive_military_memoirs_confederate"
+          ],
+          "note": "On the afternoon of 3 July the bulk of Stuart's cavalry engaged Gregg's division about two miles east of Gettysburg."
+        }
+      ]
+    },
+    "sourceIds": [
+      "nps_official_report_lieut",
+      "nps_official_report_general"
+    ]
+  },
+  "replay": {
+    "title": "The third of July",
+    "otherwise": {
+      "text": "History records a different order. On the morning of 3 July 1863 Lee ordered an assault on the Federal centre by Pickett's division and troops of Hill's corps, after a cannonade. He believed that with proper concert of action, and with the artillery on the ground gained the day before, the attack would succeed.",
+      "sourceIds": [
+        "archive_battles_leaders_civil",
+        "nps_official_report_general",
+        "home_official_report_general"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "johnson",
+        "label": "Johnson's division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.818668,
+          "lon": -77.217505
+        },
+        "front": [
+          {
+            "lat": 39.820537,
+            "lon": -77.21683
+          },
+          {
+            "lat": 39.816799,
+            "lon": -77.21818
+          }
+        ],
+        "featureId": "cs_johnson",
+        "sourceIds": [
+          "archive_military_memoirs_confederate",
+          "home_official_report_general"
+        ]
+      },
+      {
+        "forceId": "geary",
+        "label": "Geary and Ruger",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.818649,
+          "lon": -77.220053
+        },
+        "front": [
+          {
+            "lat": 39.819822,
+            "lon": -77.220177
+          },
+          {
+            "lat": 39.817476,
+            "lon": -77.219929
+          }
+        ],
+        "sourceIds": [
+          "archive_battles_leaders_civil",
+          "extra_archive"
+        ]
+      },
+      {
+        "forceId": "csa_guns",
+        "label": "Alexander's guns",
+        "allegiance": "FRIENDLY",
+        "kind": "ARTILLERY",
+        "strength": 75,
+        "counted": "guns",
+        "position": {
+          "lat": 39.806411,
+          "lon": -77.250254
+        },
+        "front": [
+          {
+            "lat": 39.811871,
+            "lon": -77.250927
+          },
+          {
+            "lat": 39.800951,
+            "lon": -77.249581
+          }
+        ],
+        "featureId": "cs_gun_line",
+        "sourceIds": [
+          "archive_military_memoirs_confederate",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "garnett",
+        "label": "Garnett's brigade",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.813472,
+          "lon": -77.251405
+        },
+        "front": [
+          {
+            "lat": 39.814281,
+            "lon": -77.251405
+          },
+          {
+            "lat": 39.812663,
+            "lon": -77.251405
+          }
+        ],
+        "sourceIds": [
+          "archive_from_manassas_appomattox_2",
+          "nps_official_report_lieut",
+          "archive_battles_leaders_civil",
+          "nps_official_report_general"
+        ]
+      },
+      {
+        "forceId": "kemper",
+        "label": "Kemper's brigade",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.811863,
+          "lon": -77.252743
+        },
+        "front": [
+          {
+            "lat": 39.812672,
+            "lon": -77.252743
+          },
+          {
+            "lat": 39.811054,
+            "lon": -77.252743
+          }
+        ],
+        "sourceIds": [
+          "archive_from_manassas_appomattox_2",
+          "nps_official_report_lieut",
+          "archive_battles_leaders_civil",
+          "nps_official_report_general"
+        ]
+      },
+      {
+        "forceId": "armistead",
+        "label": "Armistead's brigade",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.812456,
+          "lon": -77.254074
+        },
+        "front": [
+          {
+            "lat": 39.813445,
+            "lon": -77.254074
+          },
+          {
+            "lat": 39.811467,
+            "lon": -77.254074
+          }
+        ],
+        "sourceIds": [
+          "archive_from_manassas_appomattox_2",
+          "nps_official_report_lieut",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "pettigrew",
+        "label": "Pettigrew's division",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.817097,
+          "lon": -77.248877
+        },
+        "front": [
+          {
+            "lat": 39.819481,
+            "lon": -77.247257
+          },
+          {
+            "lat": 39.814713,
+            "lon": -77.250497
+          }
+        ],
+        "sourceIds": [
+          "nps_official_report_general",
+          "archive_from_manassas_appomattox_2",
+          "nps_official_report_lieut",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "trimble",
+        "label": "Trimble: Lane and Scales",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.817097,
+          "lon": -77.251219
+        },
+        "front": [
+          {
+            "lat": 39.818289,
+            "lon": -77.250409
+          },
+          {
+            "lat": 39.815905,
+            "lon": -77.252029
+          }
+        ],
+        "sourceIds": [
+          "nps_official_report_general"
+        ]
+      },
+      {
+        "forceId": "wilcox",
+        "label": "Wilcox and Perry",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.808897,
+          "lon": -77.255155
+        },
+        "front": [
+          {
+            "lat": 39.809886,
+            "lon": -77.255155
+          },
+          {
+            "lat": 39.807908,
+            "lon": -77.255155
+          }
+        ],
+        "sourceIds": [
+          "nps_official_report_general",
+          "archive_battles_leaders_civil",
+          "civilwar_or_27_1_p350"
+        ]
+      },
+      {
+        "forceId": "train",
+        "label": "Wagon train of wounded",
+        "allegiance": "FRIENDLY",
+        "kind": "TRANSPORT",
+        "sourceIds": [
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "hays",
+        "label": "Hays's division",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.814724,
+          "lon": -77.23547
+        },
+        "front": [
+          {
+            "lat": 39.815508,
+            "lon": -77.2355
+          },
+          {
+            "lat": 39.813941,
+            "lon": -77.23544
+          }
+        ],
+        "sourceIds": [
+          "archive_battles_leaders_civil",
+          "extra_archive",
+          "civilwar_or_27_1_p373"
+        ]
+      },
+      {
+        "forceId": "webb",
+        "label": "Webb's brigade",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.813036,
+          "lon": -77.236324
+        },
+        "front": [
+          {
+            "lat": 39.813423,
+            "lon": -77.236384
+          },
+          {
+            "lat": 39.812649,
+            "lon": -77.236264
+          }
+        ],
+        "featureId": "en_centre",
+        "sourceIds": [
+          "civilwar_or_27_1_p374",
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "hall",
+        "label": "Hall and Harrow",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.811595,
+          "lon": -77.235848
+        },
+        "front": [
+          {
+            "lat": 39.812455,
+            "lon": -77.23574
+          },
+          {
+            "lat": 39.810736,
+            "lon": -77.235956
+          }
+        ],
+        "sourceIds": [
+          "archive_battles_leaders_civil",
+          "civilwar_or_27_1_p374",
+          "civilwar_or_27_1_p428"
+        ]
+      },
+      {
+        "forceId": "stannard",
+        "label": "Stannard's Vermonters",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 39.809247,
+          "lon": -77.236379
+        },
+        "front": [
+          {
+            "lat": 39.809665,
+            "lon": -77.236226
+          },
+          {
+            "lat": 39.808829,
+            "lon": -77.236532
+          }
+        ],
+        "sourceIds": [
+          "civilwar_or_27_1_p350",
+          "civilwar_or_27_1_p373"
+        ]
+      },
+      {
+        "forceId": "mcgilvery",
+        "label": "McGilvery's guns",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "strength": 41,
+        "counted": "guns",
+        "position": {
+          "lat": 39.805915,
+          "lon": -77.235323
+        },
+        "front": [
+          {
+            "lat": 39.807813,
+            "lon": -77.235962
+          },
+          {
+            "lat": 39.804016,
+            "lon": -77.234684
+          }
+        ],
+        "sourceIds": [
+          "archive_battles_leaders_civil"
+        ]
+      },
+      {
+        "forceId": "rittenhouse",
+        "label": "Rittenhouse's battery",
+        "allegiance": "ENEMY",
+        "kind": "ARTILLERY",
+        "position": {
+          "lat": 39.791095,
+          "lon": -77.235744
+        },
+        "featureId": "en_round_top",
+        "sourceIds": [
+          "archive_battles_leaders_civil",
+          "encyc_meades_report_gettysburg"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "A reconstruction. The stone wall is drawn through the monuments that stand along it today (the 69th Pennsylvania, the Angle, Arnold's battery, the Bryan barn); Hancock's report calls it a low stone wall. The fences are drawn along the modern Emmitsburg Road, where Rice saw the skirmishers reach them. The battery is marked at its monument; Webb's report says three of its guns were run down to the wall.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": 39.812649,
+              "lon": -77.236264
+            },
+            {
+              "lat": 39.813423,
+              "lon": -77.236384
+            },
+            {
+              "lat": 39.813552,
+              "lon": -77.235495
+            },
+            {
+              "lat": 39.815508,
+              "lon": -77.2355
+            }
+          ],
+          "label": "Stone wall",
+          "allegiance": "ENEMY"
+        },
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": 39.808485,
+              "lon": -77.244002
+            },
+            {
+              "lat": 39.811088,
+              "lon": -77.240524
+            },
+            {
+              "lat": 39.812796,
+              "lon": -77.23922
+            },
+            {
+              "lat": 39.813871,
+              "lon": -77.238447
+            },
+            {
+              "lat": 39.815873,
+              "lon": -77.237013
+            }
+          ],
+          "label": "Emmitsburg road fences"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 39.812455,
+              "lon": -77.23574
+            }
+          ],
+          "label": "Clump of trees"
+        },
+        {
+          "shape": "POINT",
+          "points": [
+            {
+              "lat": 39.813293,
+              "lon": -77.235827
+            }
+          ],
+          "label": "Cushing's battery",
+          "allegiance": "ENEMY"
+        }
+      ],
+      "sourceIds": [
+        "civilwar_or_27_1_p374",
+        "archive_battles_leaders_civil",
+        "civilwar_or_27_1_p428"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The order",
+        "when": "3 July, sunrise to about 11:00",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.812163,
+            "lon": -77.243334
+          },
+          "spanKm": 3.2
+        },
+        "shots": [
+          {
+            "text": "Soon after sunrise on the third of July, Lee rode to Longstreet on the right of his line. \"I am going to take them where they are on Cemetery Hill,\" he said. \"I want you to take Pickett's division and make the attack.\"",
+            "caveat": "Lee's words are as Longstreet printed them in Battles and Leaders; no one else records the exchange. Alexander also has Lee joining Longstreet soon after sunrise.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.812455,
+                  "lon": -77.23574
+                },
+                "text": "The Federal centre"
+              },
+              {
+                "kind": "HOLD",
+                "force": "webb"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hall"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hays"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "archive_from_manassas_appomattox",
+              "archive_military_memoirs_confederate"
+            ]
+          },
+          {
+            "text": "Longstreet answered that no fifteen thousand men could make that attack. Lee seemed impatient, and Longstreet said nothing more.",
+            "caveat": "Longstreet's own post-war account, which is contested; his later memoir gives the objections at greater length.",
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_longstreet",
+              "said": "I do not believe there ever was a body of fifteen thousand men who could make that attack successfully",
+              "verdict": "UNHEEDED"
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "garnett"
+              },
+              {
+                "kind": "HOLD",
+                "force": "kemper"
+              },
+              {
+                "kind": "HOLD",
+                "force": "armistead"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.811871,
+                  "lon": -77.250927
+                },
+                "text": "Pickett's division"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "archive_from_manassas_appomattox"
+            ]
+          },
+          {
+            "text": "Ewell was to strike the Federal right at the same hour. But Longstreet was not ready, and on Culp's Hill the enemy had attacked Johnson at daylight.",
+            "caveat": "Lee's report for the plan and for Longstreet's dispositions not being completed; Hunt for the Federal guns opening on Johnson at dawn.",
+            "frame": {
+              "center": {
+                "lat": 39.819806,
+                "lon": -77.221148
+              },
+              "spanKm": 1.6
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "geary",
+                "target": "johnson",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "geary",
+                "to": {
+                  "lat": 39.818649,
+                  "lon": -77.219468
+                },
+                "pace": "CHARGE",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "johnson",
+                "severity": "LIGHT",
+                "start": 0.2,
+                "end": 0.6
+              }
+            ],
+            "sourceIds": [
+              "home_official_report_general",
+              "archive_military_memoirs_confederate",
+              "nps_official_report_general",
+              "archive_battles_leaders_civil"
+            ]
+          },
+          {
+            "text": "Johnson's men were driven from the works they had taken, tried once or twice to win them back, and failed. Near eleven o'clock they drew off to Rock Creek. It had been too late to recall them, and the guns for the main attack had not yet fired.",
+            "caveat": "The hour is Hunt's. Lee's report has Johnson retiring to his original position about 1 p.m. The cannonade opened at one by Alexander's watch.",
+            "frame": {
+              "center": {
+                "lat": 39.819806,
+                "lon": -77.221148
+              },
+              "spanKm": 1.6
+            },
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_plan",
+              "said": "it is too late to recall him",
+              "verdict": "BORNE_OUT"
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "johnson",
+                "to": {
+                  "lat": 39.818649,
+                  "lon": -77.218706
+                },
+                "front": [
+                  {
+                    "lat": 39.819822,
+                    "lon": -77.21883
+                  },
+                  {
+                    "lat": 39.817476,
+                    "lon": -77.218582
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "geary",
+                  "johnson"
+                ],
+                "start": 0.3,
+                "end": 0.65
+              },
+              {
+                "kind": "LOSS",
+                "force": "johnson",
+                "severity": "HEAVY",
+                "start": 0.35,
+                "end": 0.65
+              },
+              {
+                "kind": "LOSS",
+                "force": "geary",
+                "severity": "LIGHT",
+                "start": 0.35,
+                "end": 0.65
+              },
+              {
+                "kind": "MOVE",
+                "force": "johnson",
+                "to": {
+                  "lat": 39.819076,
+                  "lon": -77.214114
+                },
+                "pace": "WITHDRAW",
+                "start": 0.68,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "geary",
+                "to": {
+                  "lat": 39.818649,
+                  "lon": -77.218648
+                },
+                "start": 0.75,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.816799,
+                  "lon": -77.21818
+                },
+                "text": "Works lost again",
+                "start": 0.8
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "encyc_meades_report_gettysburg",
+              "nps_official_report_general",
+              "home_official_report_general",
+              "archive_military_memoirs_confederate"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The guns",
+        "when": "3 July, 10:00 to the early afternoon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.812163,
+            "lon": -77.243334
+          },
+          "spanKm": 2.6
+        },
+        "shots": [
+          {
+            "text": "By ten o'clock Alexander had seventy-five guns in line from the Peach Orchard to Spangler's wood, and Longstreet left it to him to judge the moment and signal Pickett. Alexander wrote back that any alternative should be carefully considered first, for the attack would take all the artillery ammunition left.",
+            "caveat": "Alexander's own accounts, in Battles and Leaders and in his Military Memoirs.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.806411,
+                  "lon": -77.250254
+                },
+                "text": "Alexander: 75 guns"
+              },
+              {
+                "kind": "HOLD",
+                "force": "garnett"
+              },
+              {
+                "kind": "HOLD",
+                "force": "kemper"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Alexander's guns",
+                "value": "75",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "archive_military_memoirs_confederate",
+              "archive_military_memoirs_confederate_2"
+            ]
+          },
+          {
+            "text": "General Wright, who had reached that ridge the day before, stood with him looking at it. \"The trouble is to stay there,\" Wright said. \"The whole Yankee army is there in a bunch.\"",
+            "caveat": "Wright's words as Alexander gives them in Battles and Leaders; his Military Memoirs word them a little differently. Lee's report says Wright's brigade gained the crest on 2 July. The gun counts are Hunt's.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.812455,
+                  "lon": -77.23574
+                },
+                "text": "Cemetery Ridge"
+              },
+              {
+                "kind": "HOLD",
+                "force": "webb"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hays"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hall"
+              },
+              {
+                "kind": "HOLD",
+                "force": "mcgilvery"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Federal guns on the Second Corps line",
+                "value": "77",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "McGilvery's guns",
+                "value": "41",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "archive_military_memoirs_confederate",
+              "archive_battles_leaders_civil",
+              "home_official_report_general"
+            ]
+          },
+          {
+            "text": "At one o'clock two signal guns fired, and the Confederate line opened.",
+            "caveat": "The hour is by Alexander's watch, and Meade's report agrees. Hunt counts nearly 150 Confederate guns bearing on the Second Corps.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "csa_guns",
+                "target": "webb",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "csa_guns",
+                "target": "hays",
+                "weapon": "ARTILLERY",
+                "start": 0.2
+              },
+              {
+                "kind": "HOLD",
+                "force": "webb"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hays"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hall"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Confederate guns in the cannonade",
+                "value": "nearly 150 (Hunt)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "encyc_meades_report_gettysburg",
+              "home_official_report_general"
+            ]
+          },
+          {
+            "text": "Most of the shot passed over the ridge and fell on the open ground behind it. The Federal batteries answered slowly, by their chief's order, saving their ammunition for the infantry.",
+            "caveat": "Hunt, the Federal chief of artillery, on both points. Lee's report says the batteries had been placed where it was believed they would silence those of the enemy.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "csa_guns",
+                "at": {
+                  "lat": 39.813137,
+                  "lon": -77.231391
+                },
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "csa_guns",
+                "weapon": "ARTILLERY",
+                "start": 0.15
+              },
+              {
+                "kind": "HOLD",
+                "force": "stannard"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "home_official_report_general"
+            ]
+          },
+          {
+            "text": "Alexander let twenty-five minutes pass. Then he wrote to Pickett: \"If you are coming at all you must come at once, or I cannot give you proper support; but the enemy's fire has not slackened at all.\"",
+            "caveat": "The note as Alexander printed it in Battles and Leaders; it goes on to say that at least eighteen guns were still firing from the cemetery itself.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "csa_guns",
+                "target": "webb",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "csa_guns",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.811871,
+                  "lon": -77.250927
+                },
+                "text": "Alexander's first note to Pickett"
+              },
+              {
+                "kind": "HOLD",
+                "force": "garnett"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil"
+            ]
+          },
+          {
+            "text": "Five minutes later the Federal fire slackened, and the eighteen guns Alexander had been watching limbered up and left. Alexander wrote again: \"For God's sake, come quick. The eighteen guns are gone; come quick, or my ammunition won't let me support you properly.\"",
+            "caveat": "Alexander's account for the notes; Hunt's for his order. Hunt says the Confederates ceased under the mistaken impression that they had silenced his guns; Alexander says he had never before seen the Federals withdraw guns simply to save them for the infantry fight.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "csa_guns",
+                "target": "hall",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "csa_guns",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "HOLD",
+                "force": "mcgilvery",
+                "start": 0.3
+              },
+              {
+                "kind": "HOLD",
+                "force": "webb",
+                "start": 0.3
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.811871,
+                  "lon": -77.250927
+                },
+                "text": "Alexander to Pickett: \"come quick\""
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil"
+            ]
+          },
+          {
+            "text": "Pickett took the first note to Longstreet and asked, \"General, shall I advance?\" Longstreet turned his face away. Pickett saluted and said, \"I am going to move forward, sir.\"",
+            "caveat": "Alexander was not present and says he heard this afterwards from others.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "garnett"
+              },
+              {
+                "kind": "HOLD",
+                "force": "kemper"
+              },
+              {
+                "kind": "HOLD",
+                "force": "armistead"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.811863,
+                  "lon": -77.252743
+                },
+                "text": "\"General, shall I advance?\""
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "archive_military_memoirs_confederate",
+              "archive_from_manassas_appomattox"
+            ]
+          },
+          {
+            "text": "Longstreet came out alone to the guns. \"Stop Pickett immediately and replenish your ammunition,\" he said. But there was very little left to replenish with, for all Pendleton's caution to the batteries against waste.",
+            "caveat": "Alexander, who puts this at about 1:40 p.m. Pendleton's report says the First Corps ordnance train was very limited and that to keep up supply proved practically impossible. Lee's report says the guns had nearly exhausted their ammunition, a fact unknown to him when the assault took place.",
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_guns",
+              "said": "That caution matters, sir.",
+              "verdict": "BORNE_OUT"
+            },
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.806411,
+                  "lon": -77.250254
+                },
+                "text": "Ammunition nearly spent"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "nps_official_report_brig",
+              "archive_military_memoirs_confederate",
+              "home_official_report_general"
+            ]
+          },
+          {
+            "text": "\"I don't want to make this attack,\" Longstreet said. \"I would stop it now but that General Lee ordered it and expects it to go on.\" While he was still speaking, Pickett's division came out of the wood.",
+            "caveat": "Longstreet's words as Alexander recorded them in Battles and Leaders; he has Longstreet add, \"I don't see how it can succeed.\"",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              },
+              {
+                "kind": "MOVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813472,
+                  "lon": -77.247541
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.811863,
+                  "lon": -77.247825
+                },
+                "start": 0.6,
+                "end": 1
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812456,
+                  "lon": -77.249156
+                },
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The advance",
+        "when": "3 July, afternoon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.812163,
+            "lon": -77.243334
+          },
+          "spanKm": 2.4
+        },
+        "shots": [
+          {
+            "text": "Pickett's division came on the right, Garnett and Kemper leading and Armistead behind. Pettigrew's division came on the left, with two brigades under Trimble following. Only Pickett's men were fresh, and before them lay nearly three-quarters of a mile of open ground.",
+            "caveat": "The order of the column is from Lee's and Longstreet's reports. The hour is disputed: Alexander has the infantry out soon after 1:40 p.m., Webb's report says the line left the woods at 3 o'clock, and the American Battlefield Trust says near 3 p.m. The distance is Lee's and Alexander's; the Trust says about a mile.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813112,
+                  "lon": -77.243208
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.812043,
+                  "lon": -77.243844
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812456,
+                  "lon": -77.245175
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.817097,
+                  "lon": -77.245364
+                },
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.816557,
+                  "lon": -77.241851
+                },
+                "start": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.817097,
+                  "lon": -77.247706
+                },
+                "start": 0.1,
+                "end": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.816557,
+                  "lon": -77.244193
+                },
+                "start": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "wilcox",
+                "to": {
+                  "lat": 39.808897,
+                  "lon": -77.251642
+                },
+                "start": 0.3
+              },
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Assault column",
+                "value": "12,000 (Park Service) to 15,000 (Long)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Pickett's division",
+                "value": "4,900 (Longstreet); about 5,400 (Battlefield Trust)",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Federal defenders",
+                "value": "some 7,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "nps_official_report_general",
+              "archive_from_manassas_appomattox_2",
+              "nps_official_report_lieut",
+              "archive_battles_leaders_civil",
+              "battlefields_picketts_charge",
+              "civilwar_or_27_1_p428",
+              "nps_high_water_mark",
+              "battlefields_gettysburg_battle_facts",
+              "archive_memoirs_robert_e",
+              "archive_military_memoirs_confederate",
+              "archive_from_manassas_appomattox"
+            ]
+          },
+          {
+            "text": "As soon as the infantry reached the open, the whole Federal line broke out again with all its batteries. Alexander found fifteen or eighteen guns with ammunition enough to follow; the rest could not reply.",
+            "caveat": "Alexander for the guns that followed (his own estimate) and for the Federal line reopening; Lee's and Longstreet's reports for the batteries being unable to reply. The fire from the Second Corps front is drawn from its batteries, which stood with the infantry.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "kemper",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "webb",
+                "target": "garnett",
+                "weapon": "ARTILLERY",
+                "start": 0.1
+              },
+              {
+                "kind": "FIRE",
+                "force": "hays",
+                "target": "pettigrew",
+                "weapon": "ARTILLERY",
+                "start": 0.15
+              },
+              {
+                "kind": "MOVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813155,
+                  "lon": -77.241069
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.811765,
+                  "lon": -77.242016
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812467,
+                  "lon": -77.243385
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.815604,
+                  "lon": -77.239869
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.815604,
+                  "lon": -77.242036
+                }
+              },
+              {
+                "kind": "LOSS",
+                "force": "pettigrew",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.806411,
+                  "lon": -77.250254
+                },
+                "text": "Fifteen or eighteen guns follow"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Guns able to follow the infantry",
+                "value": "15 or 18",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "nps_official_report_brig",
+              "archive_military_memoirs_confederate",
+              "home_official_report_general",
+              "nps_official_report_lieut",
+              "nps_official_report_general"
+            ]
+          },
+          {
+            "text": "From the right, McGilvery's forty-one guns and the battery on Little Round Top raked the line, and Pickett's men drifted to their left. Colonel Long had answered for the guns on Round Top: they could be suppressed. They had not been.",
+            "caveat": "Hunt for the flanking fire of McGilvery's and Rittenhouse's guns; Long's own memoir for his answer to Longstreet. Alexander later called it remarkable that Long's assumption passed unchallenged.",
+            "frame": {
+              "center": {
+                "lat": 39.808485,
+                "lon": -77.244002
+              },
+              "spanKm": 4.6
+            },
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_centre",
+              "said": "the guns on Round Top can be suppressed by our batteries",
+              "verdict": "WRONG"
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "rittenhouse",
+                "target": "kemper",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "kemper",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "LOSS",
+                "force": "kemper",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "LOSS",
+                "force": "garnett",
+                "severity": "LIGHT"
+              },
+              {
+                "kind": "MOVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813199,
+                  "lon": -77.23893
+                },
+                "front": [
+                  {
+                    "lat": 39.813602,
+                    "lon": -77.23864
+                  },
+                  {
+                    "lat": 39.812796,
+                    "lon": -77.23922
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.811486,
+                  "lon": -77.240187
+                },
+                "front": [
+                  {
+                    "lat": 39.811884,
+                    "lon": -77.23985
+                  },
+                  {
+                    "lat": 39.811088,
+                    "lon": -77.240524
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812479,
+                  "lon": -77.241594
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.81465,
+                  "lon": -77.237888
+                },
+                "front": [
+                  {
+                    "lat": 39.81543,
+                    "lon": -77.23733
+                  },
+                  {
+                    "lat": 39.813871,
+                    "lon": -77.238447
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.81465,
+                  "lon": -77.239879
+                }
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "encyc_meades_report_gettysburg",
+              "archive_memoirs_robert_e",
+              "archive_military_memoirs_confederate"
+            ]
+          },
+          {
+            "text": "At the Emmitsburg road the fences broke up the brigade lines.",
+            "caveat": "Rice of the 19th Massachusetts, watching from the Federal ridge; Longstreet also says several fences lay in the way.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "garnett",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "HOLD",
+                "force": "kemper",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.812796,
+                  "lon": -77.23922
+                },
+                "text": "The fences"
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812839,
+                  "lon": -77.240262
+                },
+                "start": 0.2
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The repulse",
+        "when": "3 July, afternoon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.812455,
+            "lon": -77.23574
+          },
+          "spanKm": 1.6
+        },
+        "shots": [
+          {
+            "text": "On the left, canister and musketry from Hays's division mowed Pettigrew's men down. They broke, leaving fifteen colors and nearly two thousand prisoners behind.",
+            "caveat": "Hancock's report. Lee's report says the enemy was able to throw a strong force of infantry against his left, already wavering under a concentrated fire of artillery.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.814724,
+                  "lon": -77.236173
+                },
+                "front": [
+                  {
+                    "lat": 39.815328,
+                    "lon": -77.236203
+                  },
+                  {
+                    "lat": 39.814121,
+                    "lon": -77.236143
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "MOVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.81465,
+                  "lon": -77.237888
+                },
+                "front": [
+                  {
+                    "lat": 39.81543,
+                    "lon": -77.23733
+                  },
+                  {
+                    "lat": 39.813871,
+                    "lon": -77.238447
+                  }
+                ],
+                "start": 0.05,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "hays",
+                "target": "pettigrew",
+                "weapon": "MUSKETRY",
+                "start": 0.2,
+                "end": 0.7
+              },
+              {
+                "kind": "LOSS",
+                "force": "pettigrew",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 0.65
+              },
+              {
+                "kind": "ROUT",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.817097,
+                  "lon": -77.245364
+                },
+                "start": 0.65
+              },
+              {
+                "kind": "LOSS",
+                "force": "trimble",
+                "severity": "HEAVY",
+                "start": 0.5,
+                "end": 0.75
+              },
+              {
+                "kind": "ROUT",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.817097,
+                  "lon": -77.247706
+                },
+                "start": 0.75
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners lost before Hays's line",
+                "value": "nearly 2,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "civilwar_or_27_1_p373",
+              "nps_official_report_brig",
+              "archive_military_memoirs_confederate",
+              "home_official_report_general"
+            ]
+          },
+          {
+            "text": "On the right, Stannard swung two Vermont regiments out into the field and fired into the flank of Pickett's division at short range.",
+            "caveat": "Stannard's report: the 13th and 16th Vermont.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "stannard",
+                "to": {
+                  "lat": 39.811515,
+                  "lon": -77.237608
+                },
+                "front": [
+                  {
+                    "lat": 39.811515,
+                    "lon": -77.236613
+                  },
+                  {
+                    "lat": 39.811515,
+                    "lon": -77.238604
+                  }
+                ],
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813036,
+                  "lon": -77.236734
+                },
+                "front": [
+                  {
+                    "lat": 39.813423,
+                    "lon": -77.236794
+                  },
+                  {
+                    "lat": 39.812649,
+                    "lon": -77.236674
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.811983,
+                  "lon": -77.236443
+                },
+                "front": [
+                  {
+                    "lat": 39.812275,
+                    "lon": -77.236443
+                  },
+                  {
+                    "lat": 39.811691,
+                    "lon": -77.236443
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.813036,
+                  "lon": -77.237554
+                },
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "stannard",
+                "target": "kemper",
+                "weapon": "MUSKETRY",
+                "start": 0.5
+              },
+              {
+                "kind": "LOSS",
+                "force": "kemper",
+                "severity": "HEAVY",
+                "start": 0.6
+              }
+            ],
+            "sourceIds": [
+              "civilwar_or_27_1_p350",
+              "civilwar_or_27_1_p373"
+            ]
+          },
+          {
+            "text": "The right of the line crowded in on its left, and the whole weight came against the stone wall at the Angle. Garnett was killed and Kemper went down wounded. Armistead put his cap on his sword and crossed the wall with a hundred men or more.",
+            "caveat": "Hancock's report for the crowding to the left and for the wall; Alexander for Garnett and Kemper; Longstreet and J. B. Smith for the cap on the sword; Webb's report for \"probably over 100\". Hancock says most of Webb's men at that place fell back to the crest.",
+            "frame": {
+              "center": {
+                "lat": 39.813423,
+                "lon": -77.236384
+              },
+              "spanKm": 0.9
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "webb",
+                "target": "garnett",
+                "weapon": "MUSKETRY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "hall",
+                "target": "kemper",
+                "weapon": "MUSKETRY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "LOSS",
+                "force": "garnett",
+                "severity": "HEAVY",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "FALL",
+                "name": "Brigadier General Garnett",
+                "fate": "KILLED",
+                "force": "garnett",
+                "start": 0.3,
+                "end": 0.55
+              },
+              {
+                "kind": "FALL",
+                "name": "Brigadier General Kemper",
+                "fate": "WOUNDED",
+                "force": "kemper",
+                "start": 0.4,
+                "end": 0.65
+              },
+              {
+                "kind": "MOVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.813115,
+                  "lon": -77.235961
+                },
+                "pace": "CHARGE",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "armistead",
+                  "webb"
+                ],
+                "start": 0.8,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "webb",
+                "severity": "HEAVY",
+                "start": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.813423,
+                  "lon": -77.236384
+                },
+                "text": "The Angle"
+              }
+            ],
+            "sourceIds": [
+              "civilwar_or_27_1_p374",
+              "archive_battles_leaders_civil",
+              "archive_from_manassas_appomattox_2",
+              "civilwar_or_27_1_p428"
+            ]
+          },
+          {
+            "text": "Fresh Federal brigades closed on the gap. Armistead fell beside the wheels of the enemy's guns, and after a few moments of desperate fighting his men threw down their arms or fled.",
+            "caveat": "Hancock's report: Hall's and Harrow's brigades. Longstreet for where Armistead fell; Webb's report says he was left mortally wounded in the Federal lines, though Lee's report and Alexander count him killed. Rice says Pickett's division lost nearly six-sevenths of its officers and men.",
+            "frame": {
+              "center": {
+                "lat": 39.813423,
+                "lon": -77.236384
+              },
+              "spanKm": 0.9
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hall",
+                "to": {
+                  "lat": 39.812673,
+                  "lon": -77.235587
+                },
+                "front": [
+                  {
+                    "lat": 39.81289,
+                    "lon": -77.235551
+                  },
+                  {
+                    "lat": 39.812455,
+                    "lon": -77.235623
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "hall",
+                  "armistead",
+                  "webb"
+                ],
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "FALL",
+                "name": "Brigadier General Armistead",
+                "fate": "MORTALLY_WOUNDED",
+                "at": {
+                  "lat": 39.813115,
+                  "lon": -77.235961
+                },
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "armistead",
+                "severity": "RUINOUS",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "garnett",
+                "severity": "RUINOUS",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "kemper",
+                "severity": "RUINOUS",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.812456,
+                  "lon": -77.249156
+                },
+                "start": 0.8
+              },
+              {
+                "kind": "ROUT",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.813472,
+                  "lon": -77.247541
+                },
+                "start": 0.85
+              },
+              {
+                "kind": "ROUT",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.811863,
+                  "lon": -77.247825
+                },
+                "start": 0.85
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners taken by the Federal Second Corps",
+                "value": "about 4,500",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Pickett's division, lost",
+                "value": "nearly six-sevenths (Rice)",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "civilwar_or_27_1_p374",
+              "civilwar_or_27_1_p428",
+              "archive_from_manassas_appomattox_2",
+              "archive_battles_leaders_civil"
+            ]
+          },
+          {
+            "text": "Wilcox and Perry came forward on the right after the rest had broken. The Vermonters struck their flank in turn, and they fell back.",
+            "caveat": "Hunt, who adds Wright's brigade, and Alexander, who says they were soon halted and moved back. Stannard's report says the 16th Vermont took the colors of the 2nd Florida and 8th Virginia.",
+            "frame": {
+              "center": {
+                "lat": 39.812163,
+                "lon": -77.243334
+              },
+              "spanKm": 2.6
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "wilcox",
+                "to": {
+                  "lat": 39.808289,
+                  "lon": -77.239108
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "stannard",
+                "to": {
+                  "lat": 39.809247,
+                  "lon": -77.236379
+                },
+                "front": [
+                  {
+                    "lat": 39.809665,
+                    "lon": -77.236226
+                  },
+                  {
+                    "lat": 39.808829,
+                    "lon": -77.236532
+                  }
+                ],
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "FIRE",
+                "force": "stannard",
+                "target": "wilcox",
+                "weapon": "MUSKETRY",
+                "start": 0.4,
+                "end": 0.8
+              },
+              {
+                "kind": "FIRE",
+                "force": "mcgilvery",
+                "target": "wilcox",
+                "weapon": "ARTILLERY",
+                "start": 0.2,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "wilcox",
+                "severity": "LIGHT",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "MOVE",
+                "force": "wilcox",
+                "to": {
+                  "lat": 39.808897,
+                  "lon": -77.255155
+                },
+                "pace": "WITHDRAW",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "civilwar_or_27_1_p350",
+              "encyc_meades_report_gettysburg"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Seminary Ridge",
+        "when": "3 July, after the repulse",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 39.812163,
+            "lon": -77.243334
+          },
+          "spanKm": 2.6
+        },
+        "shots": [
+          {
+            "text": "The broken brigades came back across the fields to Seminary Ridge. Lee rode among them. \"It was all my fault,\" he said; \"get together, and let us do the best we can toward saving that which is left us.\"",
+            "caveat": "Lee's words as Longstreet recorded them in Battles and Leaders.",
+            "events": [
+              {
+                "kind": "RALLY",
+                "force": "garnett",
+                "start": 0.5
+              },
+              {
+                "kind": "RALLY",
+                "force": "kemper",
+                "start": 0.5
+              },
+              {
+                "kind": "RALLY",
+                "force": "armistead",
+                "start": 0.6
+              },
+              {
+                "kind": "RALLY",
+                "force": "pettigrew",
+                "start": 0.6
+              },
+              {
+                "kind": "RALLY",
+                "force": "trimble",
+                "start": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.811871,
+                  "lon": -77.250927
+                },
+                "text": "Lee: \"It was all my fault\""
+              }
+            ],
+            "sourceIds": [
+              "archive_battles_leaders_civil",
+              "nps_official_report_general"
+            ]
+          },
+          {
+            "text": "The troops were rallied and re-formed along the ridge. The enemy did not pursue, and when the last of the fugitives had passed, Lee rode off.",
+            "caveat": "Lee's report, and Alexander for Lee riding off. A National Park Service seminar paper says the defensive positions on Seminary and Warfield ridges were meant less to offer battle than to prepare the retreat.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              },
+              {
+                "kind": "HOLD",
+                "force": "wilcox"
+              },
+              {
+                "kind": "HOLD",
+                "force": "hays"
+              },
+              {
+                "kind": "HOLD",
+                "force": "webb"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.821515,
+                  "lon": -77.247266
+                },
+                "text": "Defensive line"
+              }
+            ],
+            "sourceIds": [
+              "nps_official_report_general",
+              "archive_military_memoirs_confederate_2",
+              "npshistory_gettysburg_seminar_papers"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The retreat",
+        "when": "4 July, afternoon and night",
+        "light": "DUSK",
+        "frame": {
+          "center": {
+            "lat": 39.835,
+            "lon": -77.305
+          },
+          "spanKm": 13
+        },
+        "shots": [
+          {
+            "text": "Through the fourth of July the army stayed where it was, in rain that came down in blinding sheets after noon. The wounded went first, in a train of wagons seventeen miles long on the Cashtown road.",
+            "caveat": "Lee's report for the day; Imboden, who commanded the train, for the rain and for the length, which is his own estimate.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "johnson",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "HOLD",
+                "force": "csa_guns"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.821515,
+                  "lon": -77.247266
+                },
+                "text": "Lee's army, 4 July"
+              },
+              {
+                "kind": "ENTER",
+                "force": "train",
+                "to": {
+                  "lat": 39.8399,
+                  "lon": -77.256246
+                },
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "kind": "LEAVE",
+                "force": "train",
+                "to": {
+                  "lat": 39.884538,
+                  "lon": -77.35943
+                },
+                "start": 0.5
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.884538,
+                  "lon": -77.35943
+                },
+                "text": "The wounded: seventeen miles of wagons",
+                "start": 0.5
+              }
+            ],
+            "sourceIds": [
+              "nps_official_report_general",
+              "archive_battles_leaders_civil"
+            ]
+          },
+          {
+            "text": "That night the army followed in the storm by the Fairfield road, taking about four thousand prisoners with it.",
+            "caveat": "Lee's report. Meade's report says that on the morning of 5 July the enemy was found to be in full retreat by the Fairfield and Cashtown roads. The casualty totals are the National Park Service's for all three days.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "pettigrew",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0
+              },
+              {
+                "kind": "LEAVE",
+                "force": "trimble",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.05
+              },
+              {
+                "kind": "LEAVE",
+                "force": "garnett",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "kemper",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "armistead",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.15
+              },
+              {
+                "kind": "LEAVE",
+                "force": "wilcox",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.15
+              },
+              {
+                "kind": "LEAVE",
+                "force": "csa_guns",
+                "to": {
+                  "lat": 39.787317,
+                  "lon": -77.368598
+                },
+                "start": 0.2
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 39.825068,
+                  "lon": -77.259002
+                },
+                "text": "Fairfield road"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Confederate casualties, three days",
+                "value": "as many as 28,000",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Federal casualties, three days",
+                "value": "23,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "nps_official_report_general",
+              "archive_battles_leaders_civil",
+              "civilwar_official_records_series_6",
+              "nps_high_water_mark",
+              "battlefields_gettysburg_battle_facts"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The assault on the Federal centre was repulsed, and on the night of 4 July Lee's army began its retreat.",
+      "sourceIds": [
+        "encyc_meades_report_gettysburg",
+        "nps_high_water_mark",
+        "battlefields_gettysburg_battle_facts",
+        "nps_official_report_general"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions. Longstreet's words follow his own post-war accounts, which are contested, and Long's follow his 1886 memoir of Lee; Lee's reasoning is taken from his official reports. Long places the conference during the morning, not at sunrise, and does not name Pendleton among those present; the advisors are gathered here at one moment for the sake of the game. Pendleton's words are drawn from his official report and from Alexander. Long's birth year is given variously as 1825 and 1827. The chart is drawn in the Second World War plotting-room style, with positions at the places the sources name; Lee's headquarters is not plotted because no gazetteer locates it. Its roads, railway, streams and relief are modern open data and show the present-day line of roads that existed in 1863. The period maps are Library of Congress scans of the Adams and Franklin County maps of 1858, fitted to the ground with a root-mean-square error of about 20 to 65 metres at their control points, and more in places, and Johnson's map of Pennsylvania and Virginia of about 1862, shown as it is. The photographs are from negatives dated 1863, are marked as after the fact, and do not show this morning. Papers and sketches marked as reconstructions are drawn for this briefing from the cited sources and are not surviving documents.",
+  "sources": [
+    {
+      "sourceId": "archive_battles_leaders_civil",
+      "title": "Battles and Leaders of the Civil War, vol. 3 (Century, 1887-88): Longstreet, \"Lee's Right Wing at Gettysburg\"; Alexander, \"The Great Charge and Artillery Fighting at Gettysburg\" (archive.org full text)",
+      "url": "https://archive.org/stream/battlesleadersof03john/battlesleadersof03john_djvu.txt",
+      "publisher": "Internet Archive",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_battles_leaders_civil_2",
+      "title": "Battles and Leaders of the Civil War, vol. 3 (Hunt, Longstreet, F. A. Walker and others), full text",
+      "url": "https://archive.org/stream/battlesleadersof03johnuoft/battlesleadersof03johnuoft_djvu.txt",
+      "publisher": "Internet Archive (Century Co., 1888)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_from_manassas_appomattox",
+      "title": "From Manassas to Appomattox: Memoirs of the Civil War in America (1896), James Longstreet (archive.org full text)",
+      "url": "https://archive.org/stream/frommanassastoap00longuoft/frommanassastoap00longuoft_djvu.txt",
+      "publisher": "Internet Archive",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_from_manassas_appomattox_2",
+      "title": "From Manassas to Appomattox (James Longstreet, 1896), full text",
+      "url": "https://archive.org/stream/frommanassastoa00long/frommanassastoa00long_djvu.txt",
+      "publisher": "Internet Archive (J. B. Lippincott, 1896)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_memoirs_robert_e",
+      "title": "Memoirs of Robert E. Lee (1886), A. L. Long, ch. XV \"Gettysburg\" (archive.org full text)",
+      "url": "https://archive.org/stream/memoirsofroberte00inlong/memoirsofroberte00inlong_djvu.txt",
+      "publisher": "Internet Archive",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_military_memoirs_confederate",
+      "title": "Military Memoirs of a Confederate (1907), E. Porter Alexander, ch. XVIII \"Gettysburg: Third Day\" (archive.org full text)",
+      "url": "https://archive.org/stream/militarymemoirso00alex/militarymemoirso00alex_djvu.txt",
+      "publisher": "Internet Archive",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_military_memoirs_confederate_2",
+      "title": "Military Memoirs of a Confederate (E. P. Alexander, 1907), full text",
+      "url": "https://archive.org/stream/militarymemoirso01alex/militarymemoirso01alex_djvu.txt",
+      "publisher": "Internet Archive (Charles Scribner's Sons, 1907)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_report_joint_committee",
+      "title": "Report of the Joint Committee on the Conduct of the War, vol. 1 (Army of the Potomac; Meade, Hancock, Butterfield, Howe testimony), full text",
+      "url": "https://archive.org/stream/reportofjointcom01unit/reportofjointcom01unit_djvu.txt",
+      "publisher": "Internet Archive (US Government Printing Office, 1865)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "encyclopediavirginia_james_longstreet_18",
+      "title": "James Longstreet (1821-1904)",
+      "url": "https://encyclopediavirginia.org/entries/longstreet-james-1821-1904/",
+      "publisher": "Encyclopedia Virginia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "encyclopediavirginia_william_nelson_pend",
+      "title": "William Nelson Pendleton (1809-1883)",
+      "url": "https://encyclopediavirginia.org/entries/pendleton-william-nelson-1809-1883/",
+      "publisher": "Encyclopedia Virginia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "hd_long_armistead_lindsay",
+      "title": "Long, Armistead Lindsay",
+      "url": "https://hd.housedivided.dickinson.edu/node/6112",
+      "publisher": "House Divided (Dickinson College)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "home_official_report_general",
+      "title": "Official Report of General Robert E. Lee (report of 31 July 1863 and report of January 1864)",
+      "url": "https://home.nps.gov/gett/learn/historyculture/official-report-of-general-robert-e-lee.htm",
+      "publisher": "National Park Service, Gettysburg National Military Park",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nps_army_northern_virginia",
+      "title": "The Army of Northern Virginia at Gettysburg (order of battle)",
+      "url": "https://www.nps.gov/gett/learn/historyculture/anv-orderofbattle.htm",
+      "publisher": "National Park Service, Gettysburg NMP",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nps_high_water_mark",
+      "title": "The High Water Mark",
+      "url": "https://www.nps.gov/places/the-high-water-mark.htm",
+      "publisher": "National Park Service",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nps_lydia_leister_farm",
+      "title": "Lydia Leister Farm: Meade's Headquarters",
+      "url": "https://www.nps.gov/places/lydia-leister-farm.htm",
+      "publisher": "National Park Service",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nps_official_report_brig",
+      "title": "Official Report of Brig. General William N. Pendleton (OR vol. 27 pt 2, transcription)",
+      "url": "https://www.nps.gov/gett/learn/historyculture/official-report-of-brig-general-william-n-pendleton.htm",
+      "publisher": "National Park Service, Gettysburg NMP",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nps_official_report_general",
+      "title": "Official Report of General Robert E. Lee (OR vol. 27 pt 2, transcription)",
+      "url": "https://www.nps.gov/gett/learn/historyculture/official-report-of-general-robert-e-lee.htm",
+      "publisher": "National Park Service, Gettysburg NMP",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "nps_official_report_lieut",
+      "title": "Official Report of Lieut. General James Longstreet",
+      "url": "https://www.nps.gov/gett/learn/historyculture/official-report-of-lieut-general-james-longstreet.htm",
+      "publisher": "National Park Service, Gettysburg NMP",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "npshistory_gettysburg_seminar_papers",
+      "title": "Gettysburg Seminar Papers: The Third Day: The Fate of a Nation, July 3, 1863",
+      "url": "https://npshistory.com/series/symposia/gettysburg_seminars/12/third_day.htm",
+      "publisher": "National Park Service (Gettysburg seminar papers)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "npshistory_nps_historical_handbook",
+      "title": "NPS Historical Handbook 9: Gettysburg, 'The Third Day (continued): Lee Plans a Final Thrust'",
+      "url": "https://npshistory.com/handbooks/historical/9/hh9e1.htm",
+      "publisher": "National Park Service (mirrored at npshistory.com)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_map_adams_1858",
+      "title": "Map of Adams Co., Pennsylvania (G. M. Hopkins, 1858): catalogue record",
+      "url": "https://www.loc.gov/item/2004629148/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_map_adams_1858_copy2",
+      "title": "Map of Adams Co., Pennsylvania (G. M. Hopkins, 1858), hand-coloured copy: catalogue record",
+      "url": "https://www.loc.gov/item/2004629149/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_map_franklin_1858",
+      "title": "Map of Franklin County, Pennsylvania: from actual survey (D. H. Davison; Riley & Hoffman, 1858): catalogue record",
+      "url": "https://www.loc.gov/item/2012592178/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_map_johnson_1862",
+      "title": "Johnson's Pennsylvania, Virginia, Delaware, and Maryland (Johnson & Browning, ca. 1862; Library of Virginia copy): catalogue record",
+      "url": "https://www.loc.gov/item/lva0000077/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_photo_little_round_top",
+      "title": "[Gettysburg, Pa. View of Little Round Top] (photograph, July 1863): catalogue record",
+      "url": "https://www.loc.gov/item/2018666301/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc_2018666540",
+      "title": "[Portrait of Gen. Robert E. Lee, officer of the Confederate Army] (1864): catalogue record",
+      "url": "https://www.loc.gov/item/2018666540/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_csa_1863",
+      "title": "Flag of the Confederate States (1863–1865).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Confederate_States_(1863%E2%80%931865).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_armistead_long_loc",
+      "title": "Brig.-Gen. A.L. Long, Va. LCCN91793717.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Brig.-Gen._A.L._Long,_Va._LCCN91793717.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_james_longstreet_crop",
+      "title": "James Longstreet crop.png: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:James_Longstreet_crop.png",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_pendleton_bust",
+      "title": "Bust portrait of William Nelson Pendleton.png: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bust_portrait_of_William_Nelson_Pendleton.png",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "encyc_meades_report_gettysburg",
+      "title": "Meade's Report on the Gettysburg Campaign (transcription of OR vol. 27 pt 1, 1 Oct 1863; wiki-hosted transcription, cross-check against OR)",
+      "url": "https://encyc.org/wiki/Meade%27s_Report_on_the_Gettysburg_Campaign",
+      "publisher": "Encyc (wiki transcription)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "battlefields_gettysburg_battle_facts",
+      "title": "Gettysburg Battle Facts and Summary",
+      "url": "https://www.battlefields.org/learn/civil-war/battles/gettysburg",
+      "publisher": "American Battlefield Trust",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "civilwar_or_27_1_p374",
+      "title": "Official Records, Series I, vol. 27, part 1, p. 374 (Hancock's report, continued)",
+      "url": "https://civilwar.com/official-record/930-gettysburg-campaign-part-i/188996-374-series-i-volume-xxvii-i-serial-43-gettysburg-campaign-part-i.html",
+      "publisher": "US War Department, transcribed at civilwar.com",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "civilwar_or_27_1_p428",
+      "title": "Official Records, Series I, vol. 27, part 1, p. 428 (Webb's report, Second Brigade, Second Division, Second Corps)",
+      "url": "https://civilwar.com/official-record/930-gettysburg-campaign-part-i/189050-428-series-i-volume-xxvii-i-serial-43-gettysburg-campaign-part-i.html",
+      "publisher": "US War Department, transcribed at civilwar.com",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "extra_archive",
+      "title": "https://archive.org/download/battlesleadersof03john/battlesleadersof03john_djvu.txt",
+      "url": "https://archive.org/download/battlesleadersof03john/battlesleadersof03john_djvu.txt",
+      "publisher": "archive.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "civilwar_or_27_1_p350",
+      "title": "Official Records, Series I, vol. 27, part 1, p. 350 (Stannard's report, continued)",
+      "url": "https://civilwar.com/official-record/930-gettysburg-campaign-part-i/188972-350-series-i-volume-xxvii-i-serial-43-gettysburg-campaign-part-i.html",
+      "publisher": "US War Department, transcribed at civilwar.com",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "civilwar_or_27_1_p373",
+      "title": "Official Records, Series I, vol. 27, part 1, p. 373 (Hancock's report, Second Corps)",
+      "url": "https://civilwar.com/official-record/930-gettysburg-campaign-part-i/188995-373-series-i-volume-xxvii-i-serial-43-gettysburg-campaign-part-i.html",
+      "publisher": "US War Department, transcribed at civilwar.com",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "battlefields_picketts_charge",
+      "title": "Pickett's Charge",
+      "url": "https://www.battlefields.org/learn/articles/picketts-charge",
+      "publisher": "American Battlefield Trust",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "civilwar_official_records_series_6",
+      "title": "Official Records, Series I, vol. 27, part 1, p. 117 (Meade's report)",
+      "url": "https://civilwar.com/official-record/930-gettysburg-campaign-part-i/188739-117-series-i-volume-xxvii-i-serial-43-gettysburg-campaign-part-i.html",
+      "publisher": "US War Department, transcribed at civilwar.com",
+      "kind": "PRIMARY"
+    }
+  ]
+}

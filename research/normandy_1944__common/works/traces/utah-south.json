@@ -1,0 +1,3164 @@
+{
+ "sheet": {
+  "title": "UTAH BEACH-SOUTH (La Madeleine)",
+  "tracedFrom": "Commander Task Force 122, Utah Beach-South (La Madeleine), 1:10,000, prepared 21 April 1944, \"Beach obstacles and defenses based on aerial photos up to 22 May 1944\" (NARA RG 38 photographic copy)",
+  "whose": "ALLIED_BEFORE",
+  "image": "research/normandy_1944__common/works/maps/loc-nara-nara-tf122-utah-south-defences-map.jpg",
+  "pageUrl": "https://catalog.archives.gov/id/152914253",
+  "imageUrl": "https://catalog.archives.gov/medialz/cartographic/rg-038/1488132/Batch002/rg-038_66953712_16_07.jpg",
+  "informationDated": "22 May 1944",
+  "fit": {
+   "points": 15,
+   "holdoutPoints": 4,
+   "rmsMetres": 6,
+   "worstMetres": 9,
+   "holdoutRmsMetres": 7.1,
+   "note": "re-fitted: 15 control points on the NARA copy (11 in the fit, 4 hold-out); RMS and hold-out RMS here are the copy-to-copy and junction residuals. Ground control is OpenStreetMap road junctions matched to the sheet (utah-loc-south-base.json on the clean LoC copy: 9 junctions across the whole sheet, x 466 to 5324 and y 397 to 1573, RMS 5.9 m; 4 hold-out features (road end at the beach, drain mouth, two canal crossings) 39 m RMS, which is mostly real change on the ground, not fit error). The scale is 0.85 m/px, which is the printed 1 km grid (1168 px on the clean copy) and the printed scale bar; the previous fit (0.595 m/px) came from road centrelines only and was 30 percent too small, so every position moved. Today's coast lies on the sheet's sea wall in the middle of the sheet and 100 to 250 m seaward of it at the Beau Guillot end (see README-utah.md)."
+  },
+  "georeference": {
+   "lon": [
+    -7.316403508e-06,
+    8.974302521e-06,
+    -1.172500873
+   ],
+   "lat": [
+    6.155596481e-06,
+    4.707598446e-06,
+    49.38970548
+   ]
+  }
+ },
+ "lines": [
+  {
+   "id": "utah_s_wire_west",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks)",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks)",
+   "printedAs": null,
+   "note": "west of La Grande Dune, in front of the row of mines; the line is longer to the west and was not read there. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    [
+     2000,
+     1811
+    ],
+    [
+     2093,
+     1829
+    ],
+    [
+     2193,
+     1843
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.410542,
+     "lon": -1.170881
+    },
+    {
+     "lat": 49.411199,
+     "lon": -1.1714
+    },
+    {
+     "lat": 49.411881,
+     "lon": -1.172006
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_seawall_1",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks) along the dune crest behind the sea wall",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks) along the dune crest behind the sea wall",
+   "printedAs": null,
+   "note": "one line from x=3380 to the seaward end at the strongpoint; broken under symbols between x=4630 and x=5140. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    [
+     3382,
+     1937
+    ],
+    [
+     3404,
+     1943
+    ],
+    [
+     3464,
+     1952
+    ],
+    [
+     3527,
+     1954
+    ],
+    [
+     3599,
+     1956
+    ],
+    [
+     3664,
+     1962
+    ],
+    [
+     3733,
+     1975
+    ],
+    [
+     3795,
+     1986
+    ],
+    [
+     3873,
+     1996
+    ],
+    [
+     3954,
+     2007
+    ],
+    [
+     4034,
+     2018
+    ],
+    [
+     4118,
+     2020
+    ],
+    [
+     4207,
+     2025
+    ],
+    [
+     4286,
+     2029
+    ],
+    [
+     4364,
+     2032
+    ],
+    [
+     4443,
+     2037
+    ],
+    [
+     4518,
+     2039
+    ],
+    [
+     4593,
+     2039
+    ],
+    [
+     4629,
+     2057
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.419642,
+     "lon": -1.179862
+    },
+    {
+     "lat": 49.419806,
+     "lon": -1.179969
+    },
+    {
+     "lat": 49.420218,
+     "lon": -1.180327
+    },
+    {
+     "lat": 49.420615,
+     "lon": -1.18077
+    },
+    {
+     "lat": 49.421068,
+     "lon": -1.181279
+    },
+    {
+     "lat": 49.421496,
+     "lon": -1.181701
+    },
+    {
+     "lat": 49.421982,
+     "lon": -1.182089
+    },
+    {
+     "lat": 49.422415,
+     "lon": -1.182444
+    },
+    {
+     "lat": 49.422942,
+     "lon": -1.182925
+    },
+    {
+     "lat": 49.423493,
+     "lon": -1.183419
+    },
+    {
+     "lat": 49.424037,
+     "lon": -1.183905
+    },
+    {
+     "lat": 49.424564,
+     "lon": -1.184502
+    },
+    {
+     "lat": 49.425135,
+     "lon": -1.185108
+    },
+    {
+     "lat": 49.42564,
+     "lon": -1.18565
+    },
+    {
+     "lat": 49.426134,
+     "lon": -1.186194
+    },
+    {
+     "lat": 49.426644,
+     "lon": -1.186727
+    },
+    {
+     "lat": 49.427115,
+     "lon": -1.187258
+    },
+    {
+     "lat": 49.427577,
+     "lon": -1.187807
+    },
+    {
+     "lat": 49.427883,
+     "lon": -1.187908
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_seawall_2",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks) along the dune crest",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks) along the dune crest",
+   "printedAs": null,
+   "note": "continues the line to the west after a gap under the pillbox symbols",
+   "px": [
+    [
+     5146,
+     2034
+    ],
+    [
+     5214,
+     2034
+    ],
+    [
+     5300,
+     2029
+    ],
+    [
+     5379,
+     2029
+    ],
+    [
+     5461,
+     2034
+    ],
+    [
+     5571,
+     2039
+    ],
+    [
+     5650,
+     2041
+    ],
+    [
+     5736,
+     2044
+    ],
+    [
+     5796,
+     2049
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.430957,
+     "lon": -1.191897
+    },
+    {
+     "lat": 49.431376,
+     "lon": -1.192395
+    },
+    {
+     "lat": 49.431882,
+     "lon": -1.193069
+    },
+    {
+     "lat": 49.432368,
+     "lon": -1.193647
+    },
+    {
+     "lat": 49.432896,
+     "lon": -1.194202
+    },
+    {
+     "lat": 49.433597,
+     "lon": -1.194962
+    },
+    {
+     "lat": 49.434093,
+     "lon": -1.195522
+    },
+    {
+     "lat": 49.434636,
+     "lon": -1.196124
+    },
+    {
+     "lat": 49.435029,
+     "lon": -1.196518
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_mid_inner",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks), inner line behind La Madeleine strongpoint",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks), inner line behind La Madeleine strongpoint",
+   "printedAs": null,
+   "note": "runs from the open ground west of the dune road down to the corner at x=4007",
+   "px": [
+    [
+     3254,
+     1854
+    ],
+    [
+     3286,
+     1846
+    ],
+    [
+     3364,
+     1839
+    ],
+    [
+     3396,
+     1837
+    ],
+    [
+     3454,
+     1861
+    ],
+    [
+     3529,
+     1886
+    ],
+    [
+     3607,
+     1911
+    ],
+    [
+     3686,
+     1914
+    ],
+    [
+     3761,
+     1918
+    ],
+    [
+     3850,
+     1939
+    ],
+    [
+     3943,
+     1964
+    ],
+    [
+     4007,
+     1982
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.418464,
+     "lon": -1.17967
+    },
+    {
+     "lat": 49.418623,
+     "lon": -1.179976
+    },
+    {
+     "lat": 49.41907,
+     "lon": -1.18061
+    },
+    {
+     "lat": 49.419258,
+     "lon": -1.180862
+    },
+    {
+     "lat": 49.419728,
+     "lon": -1.181071
+    },
+    {
+     "lat": 49.420307,
+     "lon": -1.181395
+    },
+    {
+     "lat": 49.420905,
+     "lon": -1.181741
+    },
+    {
+     "lat": 49.421405,
+     "lon": -1.182292
+    },
+    {
+     "lat": 49.421886,
+     "lon": -1.182805
+    },
+    {
+     "lat": 49.422533,
+     "lon": -1.183268
+    },
+    {
+     "lat": 49.423223,
+     "lon": -1.183724
+    },
+    {
+     "lat": 49.423701,
+     "lon": -1.184031
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_vertical_4010",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks), cross line",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks), cross line",
+   "printedAs": null,
+   "note": "joins the inner line to the line along the dune crest",
+   "px": [
+    [
+     4029,
+     1806
+    ],
+    [
+     4022,
+     1875
+    ],
+    [
+     4010,
+     1940
+    ],
+    [
+     4007,
+     1982
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.423008,
+     "lon": -1.185771
+    },
+    {
+     "lat": 49.42329,
+     "lon": -1.185101
+    },
+    {
+     "lat": 49.423522,
+     "lon": -1.18443
+    },
+    {
+     "lat": 49.423701,
+     "lon": -1.184031
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_north_run",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks), field boundary line",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks), field boundary line",
+   "printedAs": null,
+   "note": "runs east from the cross line and ends at x=4546 with an x",
+   "px": [
+    [
+     4029,
+     1807
+    ],
+    [
+     4079,
+     1799
+    ],
+    [
+     4146,
+     1791
+    ],
+    [
+     4214,
+     1784
+    ],
+    [
+     4293,
+     1779
+    ],
+    [
+     4371,
+     1782
+    ],
+    [
+     4457,
+     1829
+    ],
+    [
+     4546,
+     1873
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.423013,
+     "lon": -1.185762
+    },
+    {
+     "lat": 49.423283,
+     "lon": -1.1862
+    },
+    {
+     "lat": 49.423658,
+     "lon": -1.186762
+    },
+    {
+     "lat": 49.424044,
+     "lon": -1.187322
+    },
+    {
+     "lat": 49.424506,
+     "lon": -1.187945
+    },
+    {
+     "lat": 49.425001,
+     "lon": -1.188489
+    },
+    {
+     "lat": 49.425751,
+     "lon": -1.188696
+    },
+    {
+     "lat": 49.426506,
+     "lon": -1.188952
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_diag",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks)",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks)",
+   "printedAs": null,
+   "note": "comes down from the north at x=4496, turns west at y=1900 and joins the corner at (4039,1987)",
+   "px": [
+    [
+     4496,
+     1754
+    ],
+    [
+     4464,
+     1793
+    ],
+    [
+     4450,
+     1821
+    ],
+    [
+     4414,
+     1843
+    ],
+    [
+     4364,
+     1901
+    ],
+    [
+     4268,
+     1896
+    ],
+    [
+     4182,
+     1929
+    ],
+    [
+     4114,
+     1957
+    ],
+    [
+     4039,
+     1987
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.425638,
+     "lon": -1.189654
+    },
+    {
+     "lat": 49.425625,
+     "lon": -1.18907
+    },
+    {
+     "lat": 49.42567,
+     "lon": -1.188717
+    },
+    {
+     "lat": 49.425552,
+     "lon": -1.188256
+    },
+    {
+     "lat": 49.425518,
+     "lon": -1.18737
+    },
+    {
+     "lat": 49.424903,
+     "lon": -1.186712
+    },
+    {
+     "lat": 49.424529,
+     "lon": -1.185787
+    },
+    {
+     "lat": 49.424242,
+     "lon": -1.185038
+    },
+    {
+     "lat": 49.423922,
+     "lon": -1.18422
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_pecherie",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks) north of the drainage outlet",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks) north of the drainage outlet",
+   "printedAs": null,
+   "note": "heavy line with x marks; its west part joins a second line at y=1770 that was not traced",
+   "px": [
+    [
+     5614,
+     1814
+    ],
+    [
+     5704,
+     1839
+    ],
+    [
+     5768,
+     1836
+    ],
+    [
+     5807,
+     1832
+    ],
+    [
+     5893,
+     1832
+    ],
+    [
+     5957,
+     1818
+    ],
+    [
+     5993,
+     1779
+    ],
+    [
+     6030,
+     1760
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.432803,
+     "lon": -1.197296
+    },
+    {
+     "lat": 49.433474,
+     "lon": -1.19773
+    },
+    {
+     "lat": 49.433854,
+     "lon": -1.198225
+    },
+    {
+     "lat": 49.434075,
+     "lon": -1.198546
+    },
+    {
+     "lat": 49.434605,
+     "lon": -1.199176
+    },
+    {
+     "lat": 49.434933,
+     "lon": -1.199769
+    },
+    {
+     "lat": 49.434971,
+     "lon": -1.200383
+    },
+    {
+     "lat": 49.435109,
+     "lon": -1.200824
+    }
+   ]
+  },
+  {
+   "id": "utah_s_wire_east_box",
+   "kind": "WIRE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "wire barrier (x marks) enclosing a field at the north-east edge",
+   "means": "wire barrier (legend \"WIRE BARRIER\", xxxx)",
+   "label": "wire barrier (x marks) enclosing a field at the north-east edge",
+   "printedAs": null,
+   "note": "encloses a rectangle of open ground at the right-hand edge of the sheet; \"WK\" printed beside it twice",
+   "px": [
+    [
+     6283,
+     1802
+    ],
+    [
+     6320,
+     1830
+    ],
+    [
+     6340,
+     1880
+    ],
+    [
+     6330,
+     1960
+    ],
+    [
+     6350,
+     2020
+    ],
+    [
+     6380,
+     2040
+    ],
+    [
+     6500,
+     2035
+    ],
+    [
+     6600,
+     2030
+    ],
+    [
+     6700,
+     2020
+    ],
+    [
+     6800,
+     2035
+    ],
+    [
+     6850,
+     2033
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.436864,
+     "lon": -1.202298
+    },
+    {
+     "lat": 49.437224,
+     "lon": -1.202318
+    },
+    {
+     "lat": 49.437582,
+     "lon": -1.202015
+    },
+    {
+     "lat": 49.437897,
+     "lon": -1.201224
+    },
+    {
+     "lat": 49.438303,
+     "lon": -1.200832
+    },
+    {
+     "lat": 49.438582,
+     "lon": -1.200872
+    },
+    {
+     "lat": 49.439297,
+     "lon": -1.201795
+    },
+    {
+     "lat": 49.439889,
+     "lon": -1.202571
+    },
+    {
+     "lat": 49.440457,
+     "lon": -1.203393
+    },
+    {
+     "lat": 49.441143,
+     "lon": -1.20399
+    },
+    {
+     "lat": 49.441442,
+     "lon": -1.204373
+    }
+   ]
+  },
+  {
+   "id": "utah_s_mines_west_row",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "row of mines (curved marks)",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "row of mines (curved marks)",
+   "printedAs": null,
+   "note": "a row of eight curved marks; \"?\" printed above the third. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    [
+     2025,
+     1793
+    ],
+    [
+     2057,
+     1799
+    ],
+    [
+     2086,
+     1804
+    ],
+    [
+     2121,
+     1811
+    ],
+    [
+     2145,
+     1818
+    ],
+    [
+     2171,
+     1821
+    ],
+    [
+     2195,
+     1827
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.410611,
+     "lon": -1.171226
+    },
+    {
+     "lat": 49.410837,
+     "lon": -1.171406
+    },
+    {
+     "lat": 49.411039,
+     "lon": -1.171573
+    },
+    {
+     "lat": 49.411287,
+     "lon": -1.171767
+    },
+    {
+     "lat": 49.411468,
+     "lon": -1.171879
+    },
+    {
+     "lat": 49.411642,
+     "lon": -1.172043
+    },
+    {
+     "lat": 49.411818,
+     "lon": -1.172164
+    }
+   ]
+  },
+  {
+   "id": "utah_s_mines_crest_row",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "short row of mines (curved marks)",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "short row of mines (curved marks)",
+   "printedAs": null,
+   "note": "four marks near a \"?\"",
+   "px": [
+    [
+     3914,
+     1904
+    ],
+    [
+     3942,
+     1906
+    ],
+    [
+     3966,
+     1908
+    ],
+    [
+     3985,
+     1910
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.422762,
+     "lon": -1.18405
+    },
+    {
+     "lat": 49.422944,
+     "lon": -1.184237
+    },
+    {
+     "lat": 49.423101,
+     "lon": -1.184395
+    },
+    {
+     "lat": 49.423227,
+     "lon": -1.184516
+    }
+   ]
+  },
+  {
+   "id": "utah_s_mines_seawall_row",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "row of mines (curved marks) along the foot of the dune",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "row of mines (curved marks) along the foot of the dune",
+   "printedAs": null,
+   "note": "fifteen marks in a line along the sea wall from x=4075 to 4570",
+   "px": [
+    [
+     4075,
+     2057
+    ],
+    [
+     4111,
+     2057
+    ],
+    [
+     4146,
+     2057
+    ],
+    [
+     4179,
+     2057
+    ],
+    [
+     4214,
+     2059
+    ],
+    [
+     4250,
+     2059
+    ],
+    [
+     4286,
+     2059
+    ],
+    [
+     4321,
+     2059
+    ],
+    [
+     4359,
+     2059
+    ],
+    [
+     4395,
+     2059
+    ],
+    [
+     4431,
+     2059
+    ],
+    [
+     4471,
+     2059
+    ],
+    [
+     4504,
+     2061
+    ],
+    [
+     4536,
+     2062
+    ],
+    [
+     4568,
+     2062
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.424473,
+     "lon": -1.183855
+    },
+    {
+     "lat": 49.424695,
+     "lon": -1.184118
+    },
+    {
+     "lat": 49.42491,
+     "lon": -1.184375
+    },
+    {
+     "lat": 49.425113,
+     "lon": -1.184616
+    },
+    {
+     "lat": 49.425338,
+     "lon": -1.184854
+    },
+    {
+     "lat": 49.42556,
+     "lon": -1.185117
+    },
+    {
+     "lat": 49.425781,
+     "lon": -1.185381
+    },
+    {
+     "lat": 49.425997,
+     "lon": -1.185637
+    },
+    {
+     "lat": 49.426231,
+     "lon": -1.185915
+    },
+    {
+     "lat": 49.426452,
+     "lon": -1.186178
+    },
+    {
+     "lat": 49.426674,
+     "lon": -1.186442
+    },
+    {
+     "lat": 49.42692,
+     "lon": -1.186734
+    },
+    {
+     "lat": 49.427133,
+     "lon": -1.186958
+    },
+    {
+     "lat": 49.427334,
+     "lon": -1.187183
+    },
+    {
+     "lat": 49.427531,
+     "lon": -1.187417
+    }
+   ]
+  },
+  {
+   "id": "utah_s_mines_pecherie_field",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "field of mines (curved marks) west of the drainage outlet",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "field of mines (curved marks) west of the drainage outlet",
+   "printedAs": null,
+   "note": "about 30 curved marks in five rows, between the wire at y=1840 and the sea wall; the outline is not printed",
+   "radiusKm": 0.1,
+   "px": [
+    5890,
+    1930
+   ],
+   "position": {
+    "lat": 49.435048,
+    "lon": -1.198274
+   }
+  },
+  {
+   "id": "utah_s_mines_outlet_col",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "column of mines (curved marks)",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "column of mines (curved marks)",
+   "printedAs": null,
+   "note": "a vertical column east of the drainage-outlet strongpoint, with \"WK\" beside it",
+   "px": [
+    [
+     6290,
+     1801
+    ],
+    [
+     6293,
+     1850
+    ],
+    [
+     6296,
+     1900
+    ],
+    [
+     6296,
+     1964
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.436903,
+     "lon": -1.202358
+    },
+    {
+     "lat": 49.437152,
+     "lon": -1.201941
+    },
+    {
+     "lat": 49.437406,
+     "lon": -1.201514
+    },
+    {
+     "lat": 49.437707,
+     "lon": -1.200939
+    }
+   ]
+  },
+  {
+   "id": "utah_s_mines_outlet_diag",
+   "kind": "MINEFIELD",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "row of mines (curved marks), diagonal",
+   "means": "land mines (legend \"LAND MINES\", curved marks)",
+   "label": "row of mines (curved marks), diagonal",
+   "printedAs": null,
+   "note": "a diagonal row of curved marks along the north side of the strongpoint at the drainage outlet",
+   "px": [
+    [
+     6043,
+     1807
+    ],
+    [
+     6090,
+     1822
+    ],
+    [
+     6130,
+     1840
+    ],
+    [
+     6171,
+     1850
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.43541,
+     "lon": -1.200497
+    },
+    {
+     "lat": 49.43577,
+     "lon": -1.200707
+    },
+    {
+     "lat": 49.436101,
+     "lon": -1.200838
+    },
+    {
+     "lat": 49.436401,
+     "lon": -1.201048
+    }
+   ]
+  },
+  {
+   "id": "utah_s_case_grandedune_1",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2266,
+    1864
+   ],
+   "position": {
+    "lat": 49.412429,
+    "lon": -1.172352
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_2",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2507,
+    1916
+   ],
+   "position": {
+    "lat": 49.414157,
+    "lon": -1.173648
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_3",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2561,
+    1921
+   ],
+   "position": {
+    "lat": 49.414513,
+    "lon": -1.173999
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_4",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2743,
+    1943
+   ],
+   "position": {
+    "lat": 49.415737,
+    "lon": -1.175133
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_5",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2784,
+    1959
+   ],
+   "position": {
+    "lat": 49.416065,
+    "lon": -1.175289
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_6",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2850,
+    1968
+   ],
+   "position": {
+    "lat": 49.416513,
+    "lon": -1.175691
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_7",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2901,
+    1971
+   ],
+   "position": {
+    "lat": 49.416842,
+    "lon": -1.176037
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_8",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    2939,
+    1977
+   ],
+   "position": {
+    "lat": 49.417104,
+    "lon": -1.176262
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_grandedune_9",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    3056,
+    1991
+   ],
+   "position": {
+    "lat": 49.41789,
+    "lon": -1.176992
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_1",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    3845,
+    2062
+   ],
+   "position": {
+    "lat": 49.423081,
+    "lon": -1.182127
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_2",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    4668,
+    2056
+   ],
+   "position": {
+    "lat": 49.428119,
+    "lon": -1.188203
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_3",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    4795,
+    2057
+   ],
+   "position": {
+    "lat": 49.428905,
+    "lon": -1.189123
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_4",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    4860,
+    2055
+   ],
+   "position": {
+    "lat": 49.429296,
+    "lon": -1.189616
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_5",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    4905,
+    2052
+   ],
+   "position": {
+    "lat": 49.429559,
+    "lon": -1.189973
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_6",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5130,
+    2052
+   ],
+   "position": {
+    "lat": 49.430944,
+    "lon": -1.191619
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_7",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5196,
+    2056
+   ],
+   "position": {
+    "lat": 49.431369,
+    "lon": -1.192066
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_8",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5330,
+    2056
+   ],
+   "position": {
+    "lat": 49.432194,
+    "lon": -1.193046
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_9",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5530,
+    2056
+   ],
+   "position": {
+    "lat": 49.433425,
+    "lon": -1.194509
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_10",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5850,
+    2060
+   ],
+   "position": {
+    "lat": 49.435413,
+    "lon": -1.196815
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_wall_11",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    5935,
+    2062
+   ],
+   "position": {
+    "lat": 49.435946,
+    "lon": -1.197419
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_sp_outlet",
+   "kind": "STRONGPOINT",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "group of about fifteen squares at the drainage outlet",
+   "means": "a defended locality as drawn on the sheet",
+   "label": "group of about fifteen squares at the drainage outlet",
+   "printedAs": null,
+   "note": "about fifteen squares (some with arrows, some hollow) packed between a wire line and a column of mines, the largest group of squares on the sheet; the sheet draws no outline, the radius is that of the group",
+   "radiusKm": 0.16,
+   "px": [
+    6150,
+    1960
+   ],
+   "position": {
+    "lat": 49.436789,
+    "lon": -1.199907
+   }
+  },
+  {
+   "id": "utah_s_case_outlet_1",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6082,
+    1904
+   ],
+   "position": {
+    "lat": 49.436107,
+    "lon": -1.199912
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_2",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6175,
+    1896
+   ],
+   "position": {
+    "lat": 49.436642,
+    "lon": -1.200664
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_3",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6232,
+    1939
+   ],
+   "position": {
+    "lat": 49.437195,
+    "lon": -1.200696
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_4",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6204,
+    2043
+   ],
+   "position": {
+    "lat": 49.437512,
+    "lon": -1.199557
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_5",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6125,
+    2054
+   ],
+   "position": {
+    "lat": 49.437078,
+    "lon": -1.198881
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_6",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6018,
+    2054
+   ],
+   "position": {
+    "lat": 49.436419,
+    "lon": -1.198098
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_case_outlet_7",
+   "kind": "CASEMATE",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "pillbox / casemate symbol",
+   "means": "pillbox or A/T gun casemate (legend: a square with an arrow or line)",
+   "label": "pillbox / casemate symbol",
+   "printedAs": null,
+   "note": "square on the sea wall with one to three arrows drawn pointing out to sea; the legend gives pillbox (square, arrow) and A/T gun casemate (square, line), and the two cannot be told apart on this copy",
+   "px": [
+    6300,
+    2054
+   ],
+   "position": {
+    "lat": 49.438155,
+    "lon": -1.200161
+   },
+   "bearingDeg": 51,
+   "bearingNote": "arrow(s) printed on the sheet pointing straight down the sheet (out to sea); no arc or range is printed"
+  },
+  {
+   "id": "utah_s_sp_pecherie_dune",
+   "kind": "STRONGPOINT",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "drawn strongpoint: a ringed polygon with radial ticks (the sheet prints no name)",
+   "means": "a defended locality as drawn on the sheet",
+   "label": "drawn strongpoint: a ringed polygon with radial ticks (the sheet prints no name)",
+   "printedAs": null,
+   "note": "a polygon about 180 px across with short radial ticks and two squares inside; the road to the beach exit runs past its east side",
+   "radiusKm": 0.09,
+   "px": [
+    4814,
+    1836
+   ],
+   "position": {
+    "lat": 49.427982,
+    "lon": -1.191245
+   }
+  },
+  {
+   "id": "utah_s_sp_la_madeleine_complex",
+   "kind": "STRONGPOINT",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "cluster of squares, arrows and wire at La Madeleine hamlet",
+   "means": "a defended locality as drawn on the sheet",
+   "label": "cluster of squares, arrows and wire at La Madeleine hamlet",
+   "printedAs": null,
+   "note": "a dense cluster of squares and arrow symbols north of the dune road in the hamlet of La Madeleine (x 3600-4400, y 1330-1560); read as a defended locality but not outlined by the sheet",
+   "radiusKm": 0.29,
+   "px": [
+    3830,
+    1450
+   ],
+   "position": {
+    "lat": 49.420107,
+    "lon": -1.18751
+   }
+  },
+  {
+   "id": "utah_s_sp_grande_dune_area",
+   "kind": "STRONGPOINT",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "La Grande Dune: squares, arrows, a trench line and a \"?\"",
+   "means": "a defended locality as drawn on the sheet",
+   "label": "La Grande Dune: squares, arrows, a trench line and a \"?\"",
+   "printedAs": null,
+   "note": "the lettering \"la Grande Dune\" lies inside a group of five squares with arrows on the sea wall and a trench line behind; the sheet prints no outline",
+   "radiusKm": 0.17,
+   "px": [
+    2650,
+    1880
+   ],
+   "position": {
+    "lat": 49.414868,
+    "lon": -1.175018
+   }
+  },
+  {
+   "id": "utah_s_post_big_hollow",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "large hollow rectangle (about 100 px = 85 m on a side)",
+   "means": "a printed symbol or lettering",
+   "label": "large hollow rectangle (about 100 px = 85 m on a side)",
+   "printedAs": null,
+   "note": "not a symbol of the legend; read as a building or an enclosure marked on the base map",
+   "px": [
+    3305,
+    1965
+   ],
+   "position": {
+    "lat": 49.4193,
+    "lon": -1.179047
+   }
+  },
+  {
+   "id": "utah_s_post_square_1",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2530,
+    1871
+   ],
+   "position": {
+    "lat": 49.414087,
+    "lon": -1.17422
+   }
+  },
+  {
+   "id": "utah_s_post_square_2",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2696,
+    1904
+   ],
+   "position": {
+    "lat": 49.415264,
+    "lon": -1.175139
+   }
+  },
+  {
+   "id": "utah_s_post_square_3",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2825,
+    1884
+   ],
+   "position": {
+    "lat": 49.415964,
+    "lon": -1.176262
+   }
+  },
+  {
+   "id": "utah_s_post_square_4",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2836,
+    1936
+   ],
+   "position": {
+    "lat": 49.416277,
+    "lon": -1.175876
+   }
+  },
+  {
+   "id": "utah_s_post_square_5",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2881,
+    1934
+   ],
+   "position": {
+    "lat": 49.416544,
+    "lon": -1.176223
+   }
+  },
+  {
+   "id": "utah_s_post_square_6",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2903,
+    1901
+   ],
+   "position": {
+    "lat": 49.416524,
+    "lon": -1.17668
+   }
+  },
+  {
+   "id": "utah_s_post_square_7",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    2950,
+    1943
+   ],
+   "position": {
+    "lat": 49.417011,
+    "lon": -1.176647
+   }
+  },
+  {
+   "id": "utah_s_post_square_8",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow; the legend gives \"shelter\" as a small hollow square. monochrome photographic copy: the confirmed / not-confirmed colours are not visible",
+   "px": [
+    3052,
+    1914
+   ],
+   "position": {
+    "lat": 49.417503,
+    "lon": -1.177654
+   }
+  },
+  {
+   "id": "utah_s_post_square_dune_1",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow, inside the Pecherie dune group",
+   "px": [
+    4778,
+    1960
+   ],
+   "position": {
+    "lat": 49.428344,
+    "lon": -1.189869
+   }
+  },
+  {
+   "id": "utah_s_post_square_dune_2",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square",
+   "printedAs": null,
+   "note": "hollow square without an arrow, inside the Pecherie dune group",
+   "px": [
+    4855,
+    1992
+   ],
+   "position": {
+    "lat": 49.428968,
+    "lon": -1.190145
+   }
+  },
+  {
+   "id": "utah_s_post_square_5030",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hollow square with \"?\"",
+   "means": "a printed symbol or lettering",
+   "label": "hollow square with \"?\"",
+   "printedAs": null,
+   "note": "hollow square, \"?\" printed below it: an unconfirmed symbol",
+   "px": [
+    5029,
+    1929
+   ],
+   "position": {
+    "lat": 49.429743,
+    "lon": -1.191984
+   }
+  },
+  {
+   "id": "utah_s_exit_partial",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "BEACH EXIT (PARTIALLY BLOCKED)",
+   "means": "a printed symbol or lettering",
+   "label": "BEACH EXIT (PARTIALLY BLOCKED)",
+   "printedAs": null,
+   "note": "the exit road meets the sea wall here; the road beyond it is shown running on to the beach",
+   "px": [
+    2790,
+    2040
+   ],
+   "position": {
+    "lat": 49.416483,
+    "lon": -1.174606
+   }
+  },
+  {
+   "id": "utah_s_exit_blocked",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "BEACH EXIT (BLOCKED)",
+   "means": "a printed symbol or lettering",
+   "label": "BEACH EXIT (BLOCKED)",
+   "printedAs": null,
+   "note": "the main road from Le Mesnil meets the sea wall here",
+   "px": [
+    4930,
+    2100
+   ],
+   "position": {
+    "lat": 49.429939,
+    "lon": -1.189725
+   }
+  },
+  {
+   "id": "utah_s_drainage_outlet",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "DRAINAGE OUTLET",
+   "means": "a printed symbol or lettering",
+   "label": "DRAINAGE OUTLET",
+   "printedAs": null,
+   "note": "lettering under the drainage-outlet strongpoint; \"Ditch Blocked\" is printed at (6150,1890)",
+   "px": [
+    6000,
+    2110
+   ],
+   "position": {
+    "lat": 49.436572,
+    "lon": -1.197464
+   }
+  },
+  {
+   "id": "utah_s_ditch_blocked",
+   "kind": "DITCH",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "\"Ditch Blocked\"",
+   "means": "ditch",
+   "label": "\"Ditch Blocked\"",
+   "printedAs": null,
+   "note": "the words are printed along a short stretch of ditch at the drainage outlet; the sheet does not say whether it is a drainage ditch or an anti-tank ditch, and \"Underground\" is printed near (6320,1930) on the clean base",
+   "px": [
+    [
+     5980,
+     1890
+    ],
+    [
+     6050,
+     1892
+    ],
+    [
+     6140,
+     1893
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.435413,
+     "lon": -1.199292
+    },
+    {
+     "lat": 49.435854,
+     "lon": -1.199786
+    },
+    {
+     "lat": 49.436412,
+     "lon": -1.200435
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_element_c_west",
+   "kind": "OBSTACLES",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "Element \"C\" (rows of black dots)",
+   "means": "beach obstacles (beach obstacle legend)",
+   "label": "Element \"C\" (rows of black dots)",
+   "printedAs": null,
+   "note": "dots in two to three rows forming a band about 80 px wide, running into the hedgehog row at x=3700 to 4300",
+   "obstacle": "GATES",
+   "px": [
+    [
+     2720,
+     2208
+    ],
+    [
+     2900,
+     2218
+    ],
+    [
+     3100,
+     2235
+    ],
+    [
+     3300,
+     2255
+    ],
+    [
+     3500,
+     2275
+    ],
+    [
+     3700,
+     2300
+    ],
+    [
+     3900,
+     2312
+    ],
+    [
+     4300,
+     2310
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.416843,
+     "lon": -1.172586
+    },
+    {
+     "lat": 49.417998,
+     "lon": -1.173813
+    },
+    {
+     "lat": 49.419309,
+     "lon": -1.175124
+    },
+    {
+     "lat": 49.420635,
+     "lon": -1.176408
+    },
+    {
+     "lat": 49.42196,
+     "lon": -1.177692
+    },
+    {
+     "lat": 49.423309,
+     "lon": -1.178931
+    },
+    {
+     "lat": 49.424596,
+     "lon": -1.180286
+    },
+    {
+     "lat": 49.427049,
+     "lon": -1.183231
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_hedgehog_row",
+   "kind": "OBSTACLES",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "hedgehogs, tetrahedra or unidentified obstacles (heavy line with x marks)",
+   "means": "beach obstacles (beach obstacle legend)",
+   "label": "hedgehogs, tetrahedra or unidentified obstacles (heavy line with x marks)",
+   "printedAs": null,
+   "note": "one unbroken row from the bracket at x=3720 to the sheet edge at x=6850; the leader printed beside it reads \"HEDGEHOGS & UNIDENTIFIED OBSTACLES\"",
+   "obstacle": "HEDGEHOGS",
+   "px": [
+    [
+     3720,
+     2303
+    ],
+    [
+     3850,
+     2305
+    ],
+    [
+     4000,
+     2306
+    ],
+    [
+     4150,
+     2306
+    ],
+    [
+     4300,
+     2306
+    ],
+    [
+     4400,
+     2308
+    ],
+    [
+     4500,
+     2290
+    ],
+    [
+     4620,
+     2282
+    ],
+    [
+     4780,
+     2272
+    ],
+    [
+     4900,
+     2262
+    ],
+    [
+     5000,
+     2262
+    ],
+    [
+     5200,
+     2285
+    ],
+    [
+     5240,
+     2310
+    ],
+    [
+     5400,
+     2300
+    ],
+    [
+     5600,
+     2285
+    ],
+    [
+     5800,
+     2270
+    ],
+    [
+     6100,
+     2255
+    ],
+    [
+     6400,
+     2232
+    ],
+    [
+     6700,
+     2215
+    ],
+    [
+     6850,
+     2205
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.423446,
+     "lon": -1.17905
+    },
+    {
+     "lat": 49.424256,
+     "lon": -1.179983
+    },
+    {
+     "lat": 49.425184,
+     "lon": -1.181072
+    },
+    {
+     "lat": 49.426107,
+     "lon": -1.182169
+    },
+    {
+     "lat": 49.42703,
+     "lon": -1.183267
+    },
+    {
+     "lat": 49.427655,
+     "lon": -1.18398
+    },
+    {
+     "lat": 49.428186,
+     "lon": -1.184874
+    },
+    {
+     "lat": 49.428887,
+     "lon": -1.185823
+    },
+    {
+     "lat": 49.429825,
+     "lon": -1.187084
+    },
+    {
+     "lat": 49.430516,
+     "lon": -1.188051
+    },
+    {
+     "lat": 49.431132,
+     "lon": -1.188783
+    },
+    {
+     "lat": 49.432471,
+     "lon": -1.19004
+    },
+    {
+     "lat": 49.432835,
+     "lon": -1.190108
+    },
+    {
+     "lat": 49.433773,
+     "lon": -1.191369
+    },
+    {
+     "lat": 49.434934,
+     "lon": -1.192966
+    },
+    {
+     "lat": 49.436094,
+     "lon": -1.194564
+    },
+    {
+     "lat": 49.43787,
+     "lon": -1.196894
+    },
+    {
+     "lat": 49.439609,
+     "lon": -1.199295
+    },
+    {
+     "lat": 49.441375,
+     "lon": -1.201643
+    },
+    {
+     "lat": 49.442252,
+     "lon": -1.20283
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_element_c_east",
+   "kind": "OBSTACLES",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "13 ELEMENT \"C\" (dots and squares)",
+   "means": "beach obstacles (beach obstacle legend)",
+   "label": "13 ELEMENT \"C\" (dots and squares)",
+   "printedAs": null,
+   "note": "the label \"13 ELEMENT C\" on the sheet points at a group of squares at (6200,2380); the dot rows lie along the hedgehog row on its seaward side",
+   "obstacle": "GATES",
+   "px": [
+    [
+     5240,
+     2325
+    ],
+    [
+     5600,
+     2310
+    ],
+    [
+     6000,
+     2285
+    ],
+    [
+     6400,
+     2262
+    ],
+    [
+     6850,
+     2235
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.432906,
+     "lon": -1.189974
+    },
+    {
+     "lat": 49.435051,
+     "lon": -1.192742
+    },
+    {
+     "lat": 49.437396,
+     "lon": -1.195893
+    },
+    {
+     "lat": 49.43975,
+     "lon": -1.199026
+    },
+    {
+     "lat": 49.442393,
+     "lon": -1.202561
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_element_c_13",
+   "kind": "OBSTACLES",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "13 ELEMENT \"C\" (the squares the label points to)",
+   "means": "beach obstacles (beach obstacle legend)",
+   "label": "13 ELEMENT \"C\" (the squares the label points to)",
+   "printedAs": null,
+   "note": "a short zig-zag of squares south of the hedgehog row",
+   "obstacle": "GATES",
+   "px": [
+    [
+     6180,
+     2375
+    ],
+    [
+     6240,
+     2380
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.438928,
+     "lon": -1.196402
+    },
+    {
+     "lat": 49.43932,
+     "lon": -1.196796
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_ramps",
+   "kind": "OBSTACLES",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "curved rail or ramp (black triangles)",
+   "means": "beach obstacles (beach obstacle legend)",
+   "label": "curved rail or ramp (black triangles)",
+   "printedAs": null,
+   "note": "seven black triangles in a loose row south of the Element C band; more triangles are scattered at (4585,2431), (4649,2393), (4712,2401), (4828,2456) and (4840,2315)",
+   "obstacle": "RAMPS",
+   "px": [
+    [
+     2810,
+     2360
+    ],
+    [
+     2894,
+     2360
+    ],
+    [
+     3063,
+     2350
+    ],
+    [
+     3207,
+     2353
+    ],
+    [
+     3263,
+     2346
+    ],
+    [
+     3343,
+     2344
+    ],
+    [
+     3403,
+     2341
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.418113,
+     "lon": -1.171881
+    },
+    {
+     "lat": 49.41863,
+     "lon": -1.172495
+    },
+    {
+     "lat": 49.419623,
+     "lon": -1.173821
+    },
+    {
+     "lat": 49.420523,
+     "lon": -1.174848
+    },
+    {
+     "lat": 49.420835,
+     "lon": -1.175321
+    },
+    {
+     "lat": 49.421318,
+     "lon": -1.175924
+    },
+    {
+     "lat": 49.421673,
+     "lon": -1.17639
+    }
+   ]
+  },
+  {
+   "id": "utah_s_obs_note_mines",
+   "kind": "POST",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "note on the sheet: \"SPOTS IN THIS AREA REPORTED AS POSSIBLE MINES HAVE SINCE HAD OBSTACLE PLACED ON THEM. OBJECTS REPORTED AS 'MOUNDS' NOW UNIDENTIFIED OBSTACLES.\"",
+   "means": "a printed symbol or lettering",
+   "label": "note on the sheet: \"SPOTS IN THIS AREA REPORTED AS POSSIBLE MINES HAVE SINCE HAD OBSTACLE PLACED ON THEM. OBJECTS REPORTED AS 'MOUNDS' NOW UNIDENTIFIED OBSTACLES.\"",
+   "printedAs": null,
+   "note": "printed text about the dotted field between the Element C band and the hedgehog row; the dots are therefore not mines on this sheet",
+   "px": [
+    5800,
+    2480
+   ],
+   "position": {
+    "lat": 49.437083,
+    "lon": -1.19268
+   }
+  },
+  {
+   "id": "utah_s_trench_grande_dune",
+   "kind": "TRENCH",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "trench line (heavy zigzag) at La Grande Dune",
+   "means": "trench (legend \"TRENCH\", a V)",
+   "label": "trench line (heavy zigzag) at La Grande Dune",
+   "printedAs": null,
+   "note": "heavy broken line linking the squares on the sea wall; the legend gives a \"V\" for a trench",
+   "px": [
+    [
+     2455,
+     1838
+    ],
+    [
+     2490,
+     1866
+    ],
+    [
+     2480,
+     1900
+    ],
+    [
+     2530,
+     1895
+    ],
+    [
+     2580,
+     1925
+    ],
+    [
+     2680,
+     1910
+    ],
+    [
+     2700,
+     1930
+    ],
+    [
+     2745,
+     1943
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.41347,
+     "lon": -1.173968
+    },
+    {
+     "lat": 49.413817,
+     "lon": -1.173973
+    },
+    {
+     "lat": 49.413916,
+     "lon": -1.173594
+    },
+    {
+     "lat": 49.4142,
+     "lon": -1.174005
+    },
+    {
+     "lat": 49.414649,
+     "lon": -1.174102
+    },
+    {
+     "lat": 49.415194,
+     "lon": -1.174968
+    },
+    {
+     "lat": 49.415411,
+     "lon": -1.174935
+    },
+    {
+     "lat": 49.415749,
+     "lon": -1.175147
+    }
+   ]
+  },
+  {
+   "id": "utah_s_trench_pecherie",
+   "kind": "TRENCH",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "trench line (heavy zigzag) at the beach exit",
+   "means": "trench (legend \"TRENCH\", a V)",
+   "label": "trench line (heavy zigzag) at the beach exit",
+   "printedAs": null,
+   "note": "heavy broken line between the pillbox symbols east of x=4660",
+   "px": [
+    [
+     4660,
+     2040
+    ],
+    [
+     4700,
+     2048
+    ],
+    [
+     4740,
+     2035
+    ],
+    [
+     4790,
+     2040
+    ],
+    [
+     4850,
+     2050
+    ],
+    [
+     4880,
+     2048
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.427994,
+     "lon": -1.188288
+    },
+    {
+     "lat": 49.428278,
+     "lon": -1.188509
+    },
+    {
+     "lat": 49.428463,
+     "lon": -1.188918
+    },
+    {
+     "lat": 49.428794,
+     "lon": -1.189239
+    },
+    {
+     "lat": 49.429211,
+     "lon": -1.189588
+    },
+    {
+     "lat": 49.429386,
+     "lon": -1.189826
+    }
+   ]
+  },
+  {
+   "id": "utah_s_trench_outlet",
+   "kind": "TRENCH",
+   "side": "GERMAN",
+   "whose": "ALLIED_BEFORE",
+   "date": "1944-05-22",
+   "legend": "trench line near the drainage outlet",
+   "means": "trench (legend \"TRENCH\", a V)",
+   "label": "trench line near the drainage outlet",
+   "printedAs": null,
+   "note": "short zigzag east of the group of squares",
+   "px": [
+    [
+     6240,
+     2010
+    ],
+    [
+     6262,
+     2025
+    ],
+    [
+     6290,
+     2012
+    ],
+    [
+     6310,
+     2030
+    ],
+    [
+     6330,
+     2045
+    ]
+   ],
+   "path": [
+    {
+     "lat": 49.437579,
+     "lon": -1.200117
+    },
+    {
+     "lat": 49.437785,
+     "lon": -1.200143
+    },
+    {
+     "lat": 49.437896,
+     "lon": -1.200465
+    },
+    {
+     "lat": 49.438104,
+     "lon": -1.20045
+    },
+    {
+     "lat": 49.438297,
+     "lon": -1.200461
+    }
+   ]
+  }
+ ],
+ "shores": [
+  {
+   "id": "utah_s_shore",
+   "legend": "LOW LOW WATER MARK / HIGH HIGH WATER MARK",
+   "note": "lowWater: the heavy line lettered \"LOW LOW WATER MARK\" (x 3600-3900, y 3200), read as one line from the left neatline to the right edge. highWater: the dashed line the sheet points at with \"HIGH HIGH WATER MARK\" (x 4000-4500, y 2150), carried west and east along the same dashed line; it is not the sea wall, which is the hatched line some 80 px landward. The sheet also prints beach contours above LLW (19.8, 12.1, 7.6, 6.2, 5.16, 3.6, 2.5 ft).",
+   "lowWater": {
+    "px": [
+     [
+      625,
+      3950
+     ],
+     [
+      1000,
+      3800
+     ],
+     [
+      1458,
+      3667
+     ],
+     [
+      1875,
+      3596
+     ],
+     [
+      2375,
+      3492
+     ],
+     [
+      2833,
+      3387
+     ],
+     [
+      3208,
+      3287
+     ],
+     [
+      3625,
+      3200
+     ],
+     [
+      4042,
+      3129
+     ],
+     [
+      4458,
+      3054
+     ],
+     [
+      4875,
+      3025
+     ],
+     [
+      5292,
+      3025
+     ],
+     [
+      5708,
+      3021
+     ],
+     [
+      6333,
+      3017
+     ],
+     [
+      6875,
+      3004
+     ]
+    ],
+    "path": [
+     {
+      "lat": 49.412148,
+      "lon": -1.141625
+     },
+     {
+      "lat": 49.41375,
+      "lon": -1.145715
+     },
+     {
+      "lat": 49.415943,
+      "lon": -1.150259
+     },
+     {
+      "lat": 49.418176,
+      "lon": -1.153948
+     },
+     {
+      "lat": 49.420764,
+      "lon": -1.158539
+     },
+     {
+      "lat": 49.423089,
+      "lon": -1.162832
+     },
+     {
+      "lat": 49.424927,
+      "lon": -1.166473
+     },
+     {
+      "lat": 49.427084,
+      "lon": -1.170305
+     },
+     {
+      "lat": 49.429316,
+      "lon": -1.173993
+     },
+     {
+      "lat": 49.431524,
+      "lon": -1.17771
+     },
+     {
+      "lat": 49.433954,
+      "lon": -1.181021
+     },
+     {
+      "lat": 49.436521,
+      "lon": -1.184072
+     },
+     {
+      "lat": 49.439063,
+      "lon": -1.187152
+     },
+     {
+      "lat": 49.442892,
+      "lon": -1.19176
+     },
+     {
+      "lat": 49.446167,
+      "lon": -1.195842
+     }
+    ]
+   },
+   "highWater": {
+    "px": [
+     [
+      2330,
+      2060
+     ],
+     [
+      2500,
+      2070
+     ],
+     [
+      2700,
+      2090
+     ],
+     [
+      2900,
+      2100
+     ],
+     [
+      3100,
+      2108
+     ],
+     [
+      3300,
+      2125
+     ],
+     [
+      3500,
+      2140
+     ],
+     [
+      3700,
+      2150
+     ],
+     [
+      4000,
+      2157
+     ],
+     [
+      4300,
+      2160
+     ],
+     [
+      4600,
+      2140
+     ],
+     [
+      4900,
+      2118
+     ],
+     [
+      5200,
+      2125
+     ],
+     [
+      5500,
+      2135
+     ],
+     [
+      5800,
+      2142
+     ],
+     [
+      6100,
+      2130
+     ],
+     [
+      6400,
+      2120
+     ],
+     [
+      6700,
+      2115
+     ],
+     [
+      6850,
+      2108
+     ]
+    ],
+    "path": [
+     {
+      "lat": 49.413746,
+      "lon": -1.171061
+     },
+     {
+      "lat": 49.414839,
+      "lon": -1.172215
+     },
+     {
+      "lat": 49.416164,
+      "lon": -1.173499
+     },
+     {
+      "lat": 49.417443,
+      "lon": -1.174872
+     },
+     {
+      "lat": 49.418711,
+      "lon": -1.176264
+     },
+     {
+      "lat": 49.420023,
+      "lon": -1.177575
+     },
+     {
+      "lat": 49.421324,
+      "lon": -1.178903
+     },
+     {
+      "lat": 49.422603,
+      "lon": -1.180277
+     },
+     {
+      "lat": 49.424482,
+      "lon": -1.182409
+     },
+     {
+      "lat": 49.426343,
+      "lon": -1.184577
+     },
+     {
+      "lat": 49.428095,
+      "lon": -1.186951
+     },
+     {
+      "lat": 49.429839,
+      "lon": -1.189344
+     },
+     {
+      "lat": 49.431718,
+      "lon": -1.191476
+     },
+     {
+      "lat": 49.433612,
+      "lon": -1.193581
+     },
+     {
+      "lat": 49.435492,
+      "lon": -1.195713
+     },
+     {
+      "lat": 49.437282,
+      "lon": -1.198016
+     },
+     {
+      "lat": 49.439081,
+      "lon": -1.2003
+     },
+     {
+      "lat": 49.440905,
+      "lon": -1.20254
+     },
+     {
+      "lat": 49.441795,
+      "lon": -1.2037
+     }
+    ]
+   }
+  }
+ ]
+}

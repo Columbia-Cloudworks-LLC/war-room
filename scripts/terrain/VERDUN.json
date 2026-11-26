@@ -1,0 +1,1388 @@
+{
+  "comment": "Verdun, 1916: both banks of the Meuse from Avocourt to the Woëvre, the German rear north to Damvillers and Spincourt, and the French line of supply south-west to Bar-le-Duc and south to Saint-Mihiel. ANACHRONISM: every line is the MODERN OpenStreetMap alignment of a road, railway or river that existed in 1916; printed names are period names. Roads: the departmental roads that carry the routes nationales of 1916, each numbered in 1824 from a route impériale of 1811 (D603 and the Marne's D3, the N3 Paris-Metz, drawn west of Verdun only; D603 to Étain and D618 beyond, the N18 Verdun-Longwy, which is what the Étain road was in 1916: the N3 itself went by Mars-la-Tour; D964, D8043, D764 and D164, the N64 Neufchâteau-Mézières up and down the Meuse), and the D1916 'Voie Sacrée' from Bar-le-Duc, which had no national number in 1916 (N35 only from 1978 to 2006). Each national road is carried past the frame to the edge of the margined frame or to its own end if that is nearer: the N3 to the west edge beyond Dormans, the N18 to Longwy, the N64 to Mézières and to Neufchâteau. Bypasses and modern roundabouts are on the drawn line where the old road ran through them or where today's numbering follows them; through Verdun itself the roads stop at the town edge (OSM's modern one-way and roundabout layout does not join up). Unnumbered roundabouts are not in a local extract unless the config names them by way id, so each one on a line is listed. Railways: standard-gauge lines of 1916 only, routed as far as OSM still maps them (several now abandoned, mapped as railway=abandoned trackbed): the Châlons-Verdun-Metz line from Châlons-sur-Marne by Saint-Hilaire-au-Temple (Ligne de Saint-Hilaire-au-Temple à Hagondange from there) through Sainte-Menehould, Clermont-en-Argonne, Verdun and Étain to Conflans-Jarny, where it stops because OSM does not map the lifted line of 1873 on to Metz without gaps; the Paris-Nancy main line (Paris-Strasbourg) as one line across the whole margined frame, through Épernay, Châlons, Revigny, Bar-le-Duc, Lérouville, Commercy, Toul, Nancy and Sarrebourg; the Meuse valley line (Ligne de Lérouville à Sedan/Pont-Maugis) from Lérouville through Saint-Mihiel to Verdun, and from Thierville north on the left bank through Charny, Consenvoye, Sivry, Dun, Stenay and Mouzon to Sedan. Rivers the config does not name are drawn under their OpenStreetMap names in the French form (Moselle and Sarre below the frontier too, where OSM has Mosel and Saar). MISSING: the metre-gauge Chemin de fer meusien (Bar-le-Duc-Verdun, the 'Meusien' of 1916) is not in OSM as a line: no way carries its name, so it is not drawn (the short heritage 'Chemin de Fer Historique de la Voie Sacrée' near Bar-le-Duc, 4.5 km of ways 399181085 etc., is a modern tourist line and is left out); the 2.7 km of the Meuse valley line between Thierville and Verdun station is lifted and unmapped, so that line has a gap there; the Verdun-Montmédy and other light railways are not drawn. Left out as later work: the A4 motorway, the LGV Est, Lac de Madine (a 1960s reservoir south-east of the frame centre, near 48.92 N 5.73 E: the contours there show the modern water level), modern bypasses, woods and towns. Relief (AWS Terrain Tiles, SRTM) is taken as unchanged, although the 1916 bombardment lowered several crests (Côte 304, Mort-Homme) by a few metres and the battlefield is cratered: the DEM is the modern ground. The closed depressions reported (Woëvre ponds near Étain, the Meuse flood-plain near Samogneux-Brabant, the Argonne edge) are left to the script, which drops their loops.",
+  "theaterId": "VERDUN",
+  "bounds": {
+    "west": 4.6,
+    "east": 6.24,
+    "south": 48.72,
+    "north": 49.4
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 100,
+      "indexEvery": 100,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 15,
+    "strip": "^([Ll]es|[Ll]a|[Ll]e|[Ll]['’]) ?",
+    "rename": {
+      "Mosel": "Moselle",
+      "Saar": "Sarre",
+      "Nied allemande": "Nied Allemande",
+      "Sauer - Sûre": "Sûre"
+    }
+  },
+  "backdrop": {
+    "rename": {
+      "Maas": "Meuse",
+      "Mosel": "Moselle"
+    }
+  },
+  "lineTolerance": 40,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 50,
+    "indexEvery": 100,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.1,
+    "tolerance": 90,
+    "minLength": 2000
+  },
+  "details": [
+    {
+      "name": "The Verdun battlefield on both banks: Avocourt to Vaux, Marre to Consenvoye",
+      "bounds": {
+        "west": 5.12,
+        "east": 5.5,
+        "south": 49.15,
+        "north": 49.3
+      },
+      "lineTolerance": 8,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 20,
+        "indexEvery": 100,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.4,
+        "tolerance": 12,
+        "minLength": 500
+      }
+    },
+    {
+      "name": "Pocket of detail round Chantilly, which a briefing names from afar",
+      "bounds": {
+        "west": 2.244,
+        "east": 2.684,
+        "south": 49.053,
+        "north": 49.333
+      },
+      "lineTolerance": 40,
+      "contours": {
+        "tileZoom": 10,
+        "interval": 50,
+        "indexEvery": 100,
+        "minZoom": 2,
+        "indexMinZoom": 1,
+        "smooth": 1.1,
+        "tolerance": 90,
+        "minLength": 2000
+      }
+    },
+    {
+      "name": "Pocket of detail round Avize, which a briefing names from afar",
+      "bounds": {
+        "west": 3.79,
+        "east": 4.23,
+        "south": 48.832,
+        "north": 49.112
+      },
+      "lineTolerance": 40,
+      "contours": {
+        "tileZoom": 10,
+        "interval": 50,
+        "indexEvery": 100,
+        "minZoom": 2,
+        "indexMinZoom": 1,
+        "smooth": 1.1,
+        "tolerance": 90,
+        "minLength": 2000
+      }
+    },
+    {
+      "name": "Pocket of detail round Mézières, which a briefing names from afar",
+      "bounds": {
+        "west": 4.498,
+        "east": 4.938,
+        "south": 49.621,
+        "north": 49.901
+      },
+      "lineTolerance": 40,
+      "contours": {
+        "tileZoom": 10,
+        "interval": 50,
+        "indexEvery": 100,
+        "minZoom": 2,
+        "indexMinZoom": 1,
+        "smooth": 1.1,
+        "tolerance": 90,
+        "minLength": 2000
+      }
+    }
+  ],
+  "roads": [
+    {
+      "name": "Bar-le-Duc road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 1916"
+        },
+        {
+          "ref": "D 603",
+          "within": [
+            5.28,
+            49.12,
+            5.4,
+            49.17
+          ]
+        },
+        {
+          "way": 37916120
+        },
+        {
+          "way": 1112891041
+        },
+        {
+          "way": 33678420
+        }
+      ],
+      "route": [
+        [
+          5.17219,
+          48.77298
+        ],
+        [
+          5.28584,
+          49.02795
+        ],
+        [
+          5.29624,
+          49.12723
+        ],
+        [
+          5.3758329,
+          49.1627605
+        ]
+      ],
+      "note": "Modern D1916 'Voie Sacrée' from the D1916 at Marbeaumont in Bar-le-Duc (700 m north-east of the town node; OSM ways 155766475 and 69118062 do not share a node there) through Souilly to the Moulin-Brûlé roundabout (ways 37916120, 1112891041), then the D603 (old N3) into Verdun, ended on the west bank by the Carrefour du Souvenir Français (way 33678420). In 1916 this road had no route-nationale number: it had none before 1978, was the N35 from 1978 to 2006 and is the D1916 since (https://fr.wikipedia.org/wiki/Route_nationale_35_(France)). The D1916 is the 1916 road widened; local deviations are not known to this file. Not carried past Bar-le-Duc: the road the briefings speak of begins there."
+    },
+    {
+      "name": "Clermont road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 603"
+        },
+        {
+          "way": 33678420
+        },
+        {
+          "way": 37916120
+        },
+        {
+          "way": 1112891041
+        },
+        {
+          "ref": "D 3",
+          "within": [
+            3.5,
+            48.9,
+            5.0,
+            49.15
+          ]
+        },
+        {
+          "ref": "D 1003"
+        },
+        {
+          "way": 4066890
+        },
+        {
+          "way": 4803302
+        },
+        {
+          "way": 1335092494
+        },
+        {
+          "way": 119937256
+        },
+        {
+          "way": 762375860
+        },
+        {
+          "way": 119937251
+        },
+        {
+          "way": 111988866
+        },
+        {
+          "way": 111988858
+        },
+        {
+          "way": 931800202
+        },
+        {
+          "way": 206019749
+        },
+        {
+          "way": 4810595
+        },
+        {
+          "way": 388523990
+        },
+        {
+          "way": 893730919
+        },
+        {
+          "way": 172191809
+        },
+        {
+          "way": 31730853
+        },
+        {
+          "way": 89955708
+        },
+        {
+          "way": 23728005
+        },
+        {
+          "way": 368592072
+        },
+        {
+          "way": 467289126
+        },
+        {
+          "way": 368592074
+        },
+        {
+          "way": 339828311
+        },
+        {
+          "way": 5193686
+        },
+        {
+          "way": 339842466
+        },
+        {
+          "way": 5195906
+        },
+        {
+          "way": 5195904
+        },
+        {
+          "way": 367787033
+        },
+        {
+          "way": 881511135
+        },
+        {
+          "way": 197995115
+        },
+        {
+          "way": 22751927
+        }
+      ],
+      "route": [
+        [
+          5.375833,
+          49.16276
+        ],
+        [
+          5.070479,
+          49.105509
+        ],
+        [
+          4.897274,
+          49.092403
+        ],
+        [
+          4.451738,
+          48.974126
+        ],
+        [
+          3.959993,
+          49.045567
+        ],
+        [
+          3.608856,
+          49.06027
+        ]
+      ],
+      "note": "The route nationale 3 Paris-Metz of 1916 (route impériale 4 of 1811, 'Paris - Châlons-sur-Marne - Verdun - Metz', numbered 3 in 1824: https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811), on its modern alignment: the D603 from the Verdun west-bank roundabout through the Moulin-Brûlé roundabout and Dombasle to Clermont-en-Argonne, then on west past the old frame edge by Les Islettes to the departmental boundary, and the Marne's D3 through Sainte-Menehould, Châlons-sur-Marne, Épernay and Dormans to the west edge of the margined frame (the communes and the D603/D3 numbering are those of https://fr.wikipedia.org/wiki/Route_nationale_3_(France)). Unnumbered roundabouts and town squares on the line are selected by way id. Where the D3 numbering skirts a town centre today (Châlons, Épernay) the drawn line does too: the 1916 street through the centre is not known to this file. The road to Varennes leaves this one at Clermont and is not drawn."
+    },
+    {
+      "name": "Étain road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 603"
+        },
+        {
+          "way": 21412031
+        },
+        {
+          "ref": "D 618",
+          "within": [
+            5.55,
+            49.2,
+            5.8,
+            49.56
+          ]
+        },
+        {
+          "way": 1110772300
+        },
+        {
+          "way": 1110772301
+        },
+        {
+          "way": 31350164
+        },
+        {
+          "way": 1108020097
+        },
+        {
+          "way": 1108020092
+        },
+        {
+          "way": 1108020096
+        },
+        {
+          "way": 1108020099
+        },
+        {
+          "way": 1111945173
+        },
+        {
+          "way": 22122006
+        },
+        {
+          "way": 1300865249
+        },
+        {
+          "way": 1025548218
+        },
+        {
+          "way": 1300865248
+        },
+        {
+          "way": 1120101927
+        },
+        {
+          "way": 1120101926
+        },
+        {
+          "way": 1298612337
+        }
+      ],
+      "route": [
+        [
+          5.386907,
+          49.167709
+        ],
+        [
+          5.635934,
+          49.213565
+        ],
+        [
+          5.66624,
+          49.328891
+        ],
+        [
+          5.602738,
+          49.442048
+        ],
+        [
+          5.75145,
+          49.518087
+        ]
+      ],
+      "note": "The route nationale 18 of 1916 (route impériale 21 of 1811, 'Verdun - Étain - Longwy - Luxembourg', numbered 18 in 1824; until the 1970s the N18 began at Verdun: https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811, https://fr.wikipedia.org/wiki/Route_nationale_18_(France)), on its modern alignment: the D603 from the north-east edge of Verdun (the roundabout shared with the D964) through Eix (roundabout way 21412031) and Abaucourt to Étain, through the town (not the bypass of 2005), then the D618 by Spincourt, Nouillonpont and Longuyon to the edge of Longwy-Haut, where the D618 numbering breaks off 700 m short of the town centre and 4 km short of the 1916 frontier at Mont-Saint-Martin. NOT the N3: in 1916 the N3 left Verdun by Haudiomont, Manheulles and Mars-la-Tour (today's D903) and is not drawn east of Verdun. The modern D603 from Étain by Conflans to Gravelotte and Metz was classed national only in the 1930s (as N390, https://fr.wikipedia.org/wiki/Route_nationale_3_(France)); no free source consulted shows its state in 1916, so it is not drawn."
+    },
+    {
+      "name": "Saint-Mihiel road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "D 964"
+        },
+        {
+          "way": 449062880
+        },
+        {
+          "way": 24288282
+        },
+        {
+          "ref": "D 164",
+          "within": [
+            5.55,
+            48.2,
+            5.85,
+            48.5
+          ]
+        },
+        {
+          "way": 125407153
+        },
+        {
+          "way": 96644606
+        },
+        {
+          "way": 1337958857
+        },
+        {
+          "way": 299644883
+        },
+        {
+          "way": 43180591
+        },
+        {
+          "way": 43180589
+        },
+        {
+          "way": 128504689
+        },
+        {
+          "way": 1228477680
+        },
+        {
+          "way": 1545100493
+        },
+        {
+          "way": 160620941
+        },
+        {
+          "way": 1545111645
+        },
+        {
+          "way": 1228407604
+        },
+        {
+          "way": 1228407603
+        },
+        {
+          "way": 160620987
+        },
+        {
+          "way": 606456900
+        },
+        {
+          "way": 668381418
+        },
+        {
+          "way": 668381421
+        },
+        {
+          "way": 379809571
+        },
+        {
+          "way": 504471146
+        },
+        {
+          "way": 606456898
+        },
+        {
+          "way": 504471145
+        },
+        {
+          "way": 606456893
+        },
+        {
+          "way": 606456896
+        },
+        {
+          "way": 606456890
+        },
+        {
+          "way": 606456887
+        },
+        {
+          "way": 26808391
+        },
+        {
+          "way": 26157849
+        },
+        {
+          "way": 1228407602
+        },
+        {
+          "way": 1228407601
+        },
+        {
+          "way": 668381425
+        },
+        {
+          "way": 85251478
+        },
+        {
+          "way": 504471142
+        },
+        {
+          "way": 25102330
+        }
+      ],
+      "route": [
+        [
+          5.41085,
+          49.140326
+        ],
+        [
+          5.541244,
+          48.89232
+        ],
+        [
+          5.583444,
+          48.758852
+        ],
+        [
+          5.669422,
+          48.602129
+        ],
+        [
+          5.692631,
+          48.35365
+        ]
+      ],
+      "note": "The route nationale 64 of 1916 (route impériale 82 of 1811, 'Neufchâteau - Commercy - Verdun - Sedan - Mézières', numbered 64 in 1824: https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811), on its modern alignment: the D964 up the right bank of the Meuse from Haudainville (2.5 km south-east of Verdun; the D964 does not connect through the town in OSM) opposite Dugny, through Génicourt and Troyon to Saint-Mihiel, with roundabouts 449062880 and 24288282 near Dieue; then on south past the old frame edge by Sampigny, Lérouville, Commercy, Void and Vaucouleurs to the Vosges boundary, and the D164 by Domrémy and Coussey into Neufchâteau (Rue de France), where the road of 1811 began (communes and numbering: https://fr.wikipedia.org/wiki/Route_nationale_64_(France)). It ends there, 5 km short of the margined frame's south edge. Unnumbered roundabouts are selected by way id; modern roundabouts and any short bypass that carries the D964 number are on the line."
+    },
+    {
+      "name": "Stenay road",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "ref": "D 964"
+        },
+        {
+          "way": 196775993
+        },
+        {
+          "way": 196775992
+        },
+        {
+          "way": 1124867439
+        },
+        {
+          "way": 1124867440
+        },
+        {
+          "way": 1124867441
+        },
+        {
+          "way": 1124867442
+        },
+        {
+          "way": 1124867444
+        },
+        {
+          "way": 71576145
+        },
+        {
+          "way": 38042574
+        },
+        {
+          "way": 1210922651
+        },
+        {
+          "way": 1210922652
+        },
+        {
+          "way": 1210922653
+        },
+        {
+          "way": 1210922654
+        },
+        {
+          "way": 1210922655
+        },
+        {
+          "way": 1210922656
+        },
+        {
+          "way": 1210922657
+        },
+        {
+          "way": 1210922658
+        },
+        {
+          "way": 1210922659
+        },
+        {
+          "way": 1210922660
+        },
+        {
+          "ref": "D 8043",
+          "within": [
+            4.97,
+            49.66,
+            5.06,
+            49.69
+          ]
+        },
+        {
+          "ref": "D 764"
+        },
+        {
+          "ref": "D 8043A"
+        },
+        {
+          "ref": "D 8043a",
+          "within": [
+            4.7,
+            49.72,
+            4.76,
+            49.765
+          ]
+        },
+        {
+          "way": 167355208
+        },
+        {
+          "way": 51179690
+        },
+        {
+          "way": 931343846
+        },
+        {
+          "way": 1165909664
+        },
+        {
+          "way": 1165909663
+        },
+        {
+          "way": 1290189955
+        },
+        {
+          "way": 1329294899
+        },
+        {
+          "way": 126402038
+        },
+        {
+          "way": 31349643
+        },
+        {
+          "way": 176382285
+        },
+        {
+          "way": 525921848
+        },
+        {
+          "way": 176382188
+        },
+        {
+          "way": 885345312
+        },
+        {
+          "way": 176938956
+        },
+        {
+          "way": 100468803
+        },
+        {
+          "way": 815678082
+        },
+        {
+          "way": 468732769
+        },
+        {
+          "way": 468732770
+        },
+        {
+          "way": 1230789293
+        },
+        {
+          "way": 468732762
+        },
+        {
+          "way": 1411865045
+        },
+        {
+          "way": 983855216
+        },
+        {
+          "way": 176873382
+        },
+        {
+          "way": 570306928
+        },
+        {
+          "way": 187069414
+        },
+        {
+          "way": 93883271
+        },
+        {
+          "way": 95204399
+        },
+        {
+          "way": 95204403
+        },
+        {
+          "way": 913211054
+        },
+        {
+          "way": 95204413
+        },
+        {
+          "way": 95204410
+        }
+      ],
+      "route": [
+        [
+          5.386704,
+          49.16769
+        ],
+        [
+          5.286524,
+          49.287785
+        ],
+        [
+          5.19344,
+          49.490924
+        ],
+        [
+          5.078606,
+          49.609723
+        ],
+        [
+          4.978812,
+          49.67597
+        ],
+        [
+          4.908721,
+          49.694854
+        ],
+        [
+          4.767464,
+          49.708788
+        ],
+        [
+          4.719062,
+          49.759503
+        ]
+      ],
+      "note": "The same route nationale 64 northwards (route impériale 82 of 1811, 'Neufchâteau - Commercy - Verdun - Sedan - Mézières': https://fr.wikipedia.org/wiki/Liste_des_routes_impériales_françaises_de_1811), on its modern alignment: the D964 down the right bank of the Meuse from the north edge of Verdun through Bras, Vacherauville, Samogneux and Brabant to Consenvoye, with the roundabouts at Thierville (way 196775993; ways 196775992, 1124867439-1124867444), Thierville north (71576145) and Bras (38042574, 1210922651-1210922660); then on north past the old frame edge by Sivry, Dun-sur-Meuse, Stenay and Mouzon to Douzy, the D8043 to Bazeilles, the D8043A through Balan (one way there is still named 'Route Nationale 64 de Mézières à Neufchâteau') into Sedan, town streets across Sedan and the Torcy bridge chosen by way id, the D764 by Dom-le-Mesnil and Flize to Villers-Semeuse, and the D8043a (Chaussée de Sedan) into Mézières, ended at the Place de l'Hôtel de Ville, where the road ended (communes and numbering: https://fr.wikipedia.org/wiki/Route_nationale_64_(France)). Which streets the road took through Sedan in 1916 is not known to this file: the line there is the shortest way through today's streets."
+    }
+  ],
+  "rails": [
+    {
+      "name": "Châlons-Verdun-Metz railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ligne de Saint-Hilaire-au-Temple à Hagondange"
+        },
+        {
+          "name": "Ligne de Châlons-en-Champagne à Reims",
+          "within": [
+            4.3,
+            48.94,
+            4.42,
+            49.07
+          ]
+        }
+      ],
+      "route": [
+        [
+          4.347856,
+          48.95666
+        ],
+        [
+          4.612095,
+          49.108353
+        ],
+        [
+          4.899389,
+          49.08755
+        ],
+        [
+          5.069409,
+          49.10793
+        ],
+        [
+          5.379302,
+          49.165524
+        ],
+        [
+          5.63971,
+          49.20751
+        ],
+        [
+          5.861466,
+          49.168044
+        ]
+      ],
+      "note": "From Châlons-sur-Marne to Conflans-Jarny. OSM 'Ligne de Châlons-en-Champagne à Reims' from Châlons station to Saint-Hilaire-au-Temple (opened 1857: https://fr.wikipedia.org/wiki/Ligne_de_Châlons-en-Champagne_à_Reims-Cérès), then OSM 'Ligne de Saint-Hilaire-au-Temple à Hagondange' (rail east of Verdun, disused west of it) by Suippes, Sainte-Menehould, Clermont-en-Argonne, Verdun and Étain to 500 m short of Conflans-Jarny station (the selected ways stop there); opened Saint-Hilaire to Sainte-Menehould 1867, to Verdun 1870, Verdun to Conflans-Jarny 1873 (https://fr.wikipedia.org/wiki/Ligne_de_Saint-Hilaire-au-Temple_à_Hagondange). NOT carried on to Metz: the line of 1873 from Conflans-Jarny by Batilly and Amanvillers to Metz (https://fr.wikipedia.org/wiki/Ligne_de_Conflans_-_Jarny_à_Metz-Ville) is lifted, and OSM maps its trackbed only from Batilly eastwards, with a second gap at Moulins-lès-Metz (8 km and 2 km unmapped); the line OSM carries on from Conflans to Hagondange down the Orne was not joined through between Homécourt and Moyeuvre before the war (same article as the Saint-Hilaire line), so it is not the Metz line of 1916. Which stretches were usable in 1916 is for each briefing to source."
+    },
+    {
+      "name": "Paris-Nancy railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ligne de Noisy-le-sec à Strasbourg-Ville"
+        },
+        {
+          "way": 390975077
+        },
+        {
+          "way": 385701733
+        }
+      ],
+      "route": [
+        [
+          3.599895,
+          49.061218
+        ],
+        [
+          4.985561,
+          48.824048
+        ],
+        [
+          5.167213,
+          48.773647
+        ],
+        [
+          5.538662,
+          48.797181
+        ],
+        [
+          5.58876,
+          48.765968
+        ],
+        [
+          7.239993,
+          48.727004
+        ]
+      ],
+      "note": "OSM 'Ligne de Noisy-le-sec à Strasbourg-Ville' (the Paris-Strasbourg main line, SNCF line 70000; two unnamed ways of it by id), one line from the west edge of the margined frame near Dormans by Épernay, Châlons-sur-Marne, Vitry-le-François, Revigny, Bar-le-Duc, Lérouville, Commercy, Toul, Nancy, Lunéville and Sarrebourg to the east edge. Opened in stages from 1849 to 12 August 1852 (Nancy to Sarrebourg), so whole in 1916 (https://fr.wikipedia.org/wiki/Ligne_de_Paris-Est_à_Strasbourg-Ville); east of the 1871 frontier at Avricourt it was a German line in 1916. The printed name is the stretch the briefings speak of."
+    },
+    {
+      "name": "Meuse valley railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 252861261
+        },
+        {
+          "way": 583748678
+        },
+        {
+          "way": 252894805
+        },
+        {
+          "way": 252970461
+        },
+        {
+          "way": 252970451
+        },
+        {
+          "way": 252970448
+        },
+        {
+          "way": 990541165
+        },
+        {
+          "way": 1108947915
+        },
+        {
+          "way": 1108947914
+        },
+        {
+          "way": 1108947913
+        },
+        {
+          "way": 252812278
+        },
+        {
+          "way": 990541164
+        },
+        {
+          "way": 480376950
+        },
+        {
+          "way": 480376949
+        },
+        {
+          "way": 325147740
+        },
+        {
+          "way": 480376947
+        },
+        {
+          "way": 480376946
+        },
+        {
+          "way": 480376945
+        },
+        {
+          "way": 480376944
+        },
+        {
+          "way": 325147741
+        },
+        {
+          "way": 183888475
+        },
+        {
+          "way": 183888474
+        },
+        {
+          "way": 96652660
+        },
+        {
+          "way": 96652640
+        },
+        {
+          "way": 329543402
+        },
+        {
+          "way": 975947167
+        },
+        {
+          "way": 975947168
+        },
+        {
+          "way": 329543398
+        },
+        {
+          "way": 1111779046
+        },
+        {
+          "way": 1111779047
+        },
+        {
+          "way": 1412752903
+        },
+        {
+          "way": 1389785869
+        },
+        {
+          "way": 1412752905
+        },
+        {
+          "way": 1412752902
+        },
+        {
+          "way": 1389785870
+        },
+        {
+          "way": 1412752910
+        },
+        {
+          "way": 1412752901
+        },
+        {
+          "way": 1389785872
+        },
+        {
+          "way": 1412752908
+        },
+        {
+          "way": 1111779049
+        },
+        {
+          "way": 1111779050
+        },
+        {
+          "way": 237187352
+        },
+        {
+          "way": 1498523756
+        },
+        {
+          "way": 1424958014
+        },
+        {
+          "way": 990505617
+        },
+        {
+          "way": 331133383
+        },
+        {
+          "way": 976998523
+        },
+        {
+          "way": 976998522
+        },
+        {
+          "way": 331133384
+        },
+        {
+          "way": 73167037
+        },
+        {
+          "way": 73075762
+        },
+        {
+          "way": 73030406
+        },
+        {
+          "way": 237184606
+        },
+        {
+          "way": 237184605
+        },
+        {
+          "way": 978660293
+        },
+        {
+          "way": 386482939
+        },
+        {
+          "way": 232356581
+        },
+        {
+          "way": 1545346979
+        },
+        {
+          "way": 1545346981
+        },
+        {
+          "way": 95110594
+        },
+        {
+          "way": 325861997
+        }
+      ],
+      "route": [
+        [
+          5.538686,
+          48.797197
+        ],
+        [
+          5.53751,
+          48.894818
+        ],
+        [
+          5.379338,
+          49.165496
+        ]
+      ],
+      "note": "Lérouville to Verdun up the Meuse by Saint-Mihiel: OSM 'Ligne de Lérouville à Pont-Maugis' where named, otherwise unnamed rail, abandoned trackbed and a 'voie verte' on the trackbed, chosen by way id from a shortest-path route through the gazetteer's railways between Lérouville station, Saint-Mihiel and Verdun station. Way ids valid for both the Overpass data of 19 November 2026 and the Geofabrik extract of the same date, in which part of the trackbed had been re-split (ids 1545…)."
+    },
+    {
+      "name": "Meuse valley railway",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "way": 1146434034
+        },
+        {
+          "way": 1146434035
+        },
+        {
+          "way": 974943123
+        },
+        {
+          "way": 1146434029
+        },
+        {
+          "way": 1146434030
+        },
+        {
+          "way": 974943120
+        },
+        {
+          "way": 974943121
+        },
+        {
+          "way": 974943122
+        },
+        {
+          "way": 1146434024
+        },
+        {
+          "way": 1146434022
+        },
+        {
+          "way": 1146434023
+        },
+        {
+          "way": 1146434025
+        },
+        {
+          "way": 95111132
+        },
+        {
+          "way": 1146434020
+        },
+        {
+          "way": 1146434021
+        },
+        {
+          "way": 1146434015
+        },
+        {
+          "way": 1146434016
+        },
+        {
+          "way": 1146434011
+        },
+        {
+          "way": 1146434009
+        },
+        {
+          "way": 1146434010
+        },
+        {
+          "way": 1146434012
+        },
+        {
+          "way": 1146434005
+        },
+        {
+          "way": 1146434006
+        },
+        {
+          "way": 1146434004
+        },
+        {
+          "way": 1545378864
+        },
+        {
+          "way": 1545382930
+        },
+        {
+          "way": 93710216
+        },
+        {
+          "way": 203083943
+        },
+        {
+          "way": 532321085
+        },
+        {
+          "way": 1146434007
+        },
+        {
+          "way": 1146434037
+        },
+        {
+          "way": 1332455125
+        },
+        {
+          "way": 1332455134
+        },
+        {
+          "way": 1332455135
+        },
+        {
+          "way": 1544033260
+        },
+        {
+          "way": 1544033261
+        },
+        {
+          "way": 1544033265
+        },
+        {
+          "way": 1544033266
+        },
+        {
+          "way": 1544033267
+        },
+        {
+          "way": 1545378843
+        },
+        {
+          "way": 1545378850
+        },
+        {
+          "way": 1545378851
+        },
+        {
+          "way": 1545382933
+        },
+        {
+          "way": 1545382934
+        },
+        {
+          "way": 1545382935
+        },
+        {
+          "way": 1546900108
+        },
+        {
+          "way": 1546900109
+        },
+        {
+          "name": "Ligne de Lérouville à Pont-Maugis",
+          "within": [
+            4.9,
+            49.37,
+            5.25,
+            49.7
+          ]
+        },
+        {
+          "name": "Ligne de Mohon à Thionville",
+          "within": [
+            4.92,
+            49.66,
+            5.0,
+            49.71
+          ]
+        },
+        {
+          "way": 241896021
+        },
+        {
+          "way": 241804962
+        },
+        {
+          "way": 516868702
+        }
+      ],
+      "route": [
+        [
+          5.344604,
+          49.181325
+        ],
+        [
+          5.254443,
+          49.307641
+        ],
+        [
+          5.177156,
+          49.382708
+        ],
+        [
+          5.171039,
+          49.491639
+        ],
+        [
+          4.931216,
+          49.694487
+        ]
+      ],
+      "note": "Verdun to Sedan: the abandoned trackbed of the Lérouville-Sedan line on the left bank (Thierville, Charny, Consenvoye, Sivry), by way id from the gazetteer, from Thierville (2.7 km short of Verdun station: lifted and unmapped there) to Dun-sur-Meuse; then on north past the old frame edge by OSM 'Ligne de Lérouville à Pont-Maugis' (disused, abandoned and, near Sedan, still rail; three unnamed links by way id) through Stenay and Mouzon to its junction at Pont-Maugis, and the last 4 km of OSM 'Ligne de Mohon à Thionville' into Sedan station (Donchery to Sedan opened 1859, Sedan to Carignan 1861: https://fr.wikipedia.org/wiki/Ligne_de_Mohon_à_Thionville). The Lérouville line was declared of public utility in 1868 and worked by the Est company from 1881, its own from 1883 (https://fr.wikipedia.org/wiki/Ligne_de_Lérouville_à_Pont-Maugis). Way ids valid for both the Overpass data of 19 November 2026 and the Geofabrik extract of the same date, in which part of the trackbed had been re-split (ids 1545…)."
+    }
+  ],
+  "streams": [
+    {
+      "name": "Meuse",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "La Meuse"
+        }
+      ],
+      "note": "OSM 'La Meuse'; modern channel (canalised in places; the Canal de l'Est runs beside it and is not drawn)."
+    },
+    {
+      "name": "Orne",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "L'Orne"
+        }
+      ],
+      "note": "OSM 'L'Orne', rising in the Woëvre below the Côtes de Meuse and passing Étain."
+    },
+    {
+      "name": "Aire",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "L'Aire"
+        }
+      ],
+      "note": "OSM 'L'Aire', west of the Argonne heights through Clermont and Varennes."
+    },
+    {
+      "name": "Ornain",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "L'Ornain"
+        }
+      ],
+      "note": "OSM 'L'Ornain', through Bar-le-Duc."
+    },
+    {
+      "name": "Loison",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Le Loison"
+        }
+      ],
+      "note": "OSM 'Le Loison', north of Damvillers."
+    },
+    {
+      "name": "Thinte",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Thinte"
+        }
+      ],
+      "note": "OSM 'La Thinte', relation 9509513, by Damvillers."
+    },
+    {
+      "name": "Ruisseau de Forges",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Ruisseau de Forges"
+        }
+      ],
+      "note": "OSM 'Ruisseau de Forges', relation 9173225, the stream at the foot of the Mort-Homme on the left bank."
+    },
+    {
+      "name": "Scance",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "La Scance"
+        }
+      ],
+      "note": "OSM 'La Scance', the stream through Regret into Verdun."
+    },
+    {
+      "name": "Ruisseau de Vaux",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Ruisseau de Vaux",
+          "within": [
+            5.4,
+            49.15,
+            5.7,
+            49.3
+          ]
+        }
+      ],
+      "note": "OSM 'Ruisseau de Vaux', relation 9818471, the stream below Fort de Vaux in the ravine to the Woëvre (selected within the battlefield, not the namesake near Nancy)."
+    }
+  ]
+}

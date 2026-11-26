@@ -1,0 +1,167 @@
+{
+  "comment": "Big rivers for the CENTRAL_EUROPE basemap (London to Brest-Litovsk, 1939). Natural Earth 10m centerlines (public domain): modern courses. Reservoir centerlines are kept where the reservoir is modern and not drawn (Goczałkowice on the upper Vistula, Sulejów on the Pilica, Solina on the San, Siemianówka on the Narew); the Rhine skips Lake Constance, which the basemap draws. Printed names are the English forms of a 1939 map. No contours, roads or railways at this scale.",
+  "theaterId": "CENTRAL_EUROPE",
+  "bounds": {
+    "west": -1,
+    "east": 30,
+    "south": 45.4,
+    "north": 57.7
+  },
+  "pad": 0.6,
+  "tolerance": 120,
+  "fill": true,
+  "rivers": [
+    {
+      "name": "Vistula",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Vistula"
+        }
+      ]
+    },
+    {
+      "name": "Bug",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Bug",
+          "within": [
+            20,
+            49.5,
+            25.5,
+            53
+          ]
+        }
+      ],
+      "note": "The Western Bug, source near Lwów to the Narew/Vistula above Modlin."
+    },
+    {
+      "name": "Oder",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Oder"
+        }
+      ]
+    },
+    {
+      "name": "Elbe",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Elbe"
+        }
+      ]
+    },
+    {
+      "name": "Rhine",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Rhine",
+          "riverOnly": true
+        },
+        {
+          "name": "Rhein",
+          "riverOnly": true
+        },
+        {
+          "name": "Rhin",
+          "riverOnly": true
+        }
+      ],
+      "note": "Natural Earth labels its reaches Rhine, Rhein and Rhin; ends at the Waal near Gorinchem; the crossing of Lake Constance is left out."
+    },
+    {
+      "name": "Danube",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Danube"
+        }
+      ]
+    },
+    {
+      "name": "Niemen",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Nemunas"
+        },
+        {
+          "layer": "europe",
+          "rivernum": 403383,
+          "within": [
+            23.5,
+            53,
+            27.5,
+            55
+          ]
+        }
+      ],
+      "note": "Below Kaunas from the world layer; the upper course (Stolpce, Grodno) is the europe layer's rivernum 403383, which Natural Earth mislabels 'Usha' (a tributary)."
+    },
+    {
+      "name": "Narew",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Narew"
+        }
+      ]
+    },
+    {
+      "name": "San",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "San"
+        }
+      ]
+    },
+    {
+      "name": "Warta",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Warta"
+        }
+      ]
+    },
+    {
+      "name": "Pilica",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Pilica"
+        }
+      ]
+    },
+    {
+      "name": "Bzura",
+      "minZoom": 3,
+      "rank": 2,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Bzura"
+        }
+      ]
+    }
+  ]
+}

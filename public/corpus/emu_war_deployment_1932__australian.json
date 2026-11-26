@@ -1,0 +1,2408 @@
+{
+  "briefingId": "emu_war_deployment_1932__australian",
+  "battleId": "emu_war_deployment_1932",
+  "factionName": "Commonwealth of Australia (Sir George Pearce, Minister for Defence)",
+  "commanderTitle": "Minister",
+  "commander": {
+    "rank": "Sir",
+    "name": "George Pearce",
+    "sourceIds": [
+      "pickering_brook_emu_war"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/emu_war_1932/portraits/pearce.jpg",
+        "width": 811,
+        "height": 1135,
+        "credit": "Fairfax Corporation. National Library of Australia",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:George_Pearce_1927.jpg"
+      },
+      "dated": "3 February 1927",
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 0.893
+      },
+      "sourceIds": [
+        "commons_pearce_1927"
+      ]
+    }
+  },
+  "flag": {
+    "name": "Australian (blue) Ensign, the Commonwealth flag used by the Defence Department; formally the national flag only from 1954",
+    "image": {
+      "file": "exhibits/emu_war_1932/portraits/flag-australia-blue-ensign.png",
+      "width": 250,
+      "height": 125,
+      "credit": "Vector drawing by Ian Fieggen, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+    },
+    "sourceIds": [
+      "wiki_flag_australia"
+    ]
+  },
+  "setting": {
+    "location": "The Minister for Defence's office",
+    "localTime": "with the wheat harvest approaching",
+    "dateLabel": "October 1932"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "WA_WHEATBELT",
+  "accentPool": [
+    "en-AU"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Major",
+      "name": "G. P. W. Meredith",
+      "post": "Seventh Heavy Battery, Royal Australian Artillery; to command the party",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-AU",
+        "age": 45
+      },
+      "sourceIds": [
+        "harbour_trust_meredith",
+        "pickering_brook_emu_war",
+        "collector_emu_war"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/emu_war_1932/portraits/meredith.jpg",
+          "width": 640,
+          "height": 427,
+          "credit": "Donor J. Whitelaw. Australian War Memorial (P02729.061)",
+          "license": "Public domain",
+          "pageUrl": "https://www.awm.gov.au/collection/C357997"
+        },
+        "dated": "about 1936",
+        "crop": {
+          "x": 0.375,
+          "y": 0.1452,
+          "w": 0.15,
+          "h": 0.281
+        },
+        "sourceIds": [
+          "awm_p02729_061"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_request",
+  "mapFeatures": [
+    {
+      "featureId": "site_campion",
+      "kind": "SITE",
+      "label": "Campion (district worst affected)",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -31.0261112,
+        "lon": 118.5049693
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_campion",
+        "harbour_trust_meredith",
+        "pickering_brook_emu_war"
+      ]
+    },
+    {
+      "featureId": "site_walgoolan",
+      "kind": "SITE",
+      "label": "Walgoolan",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -31.3802538,
+        "lon": 118.564752
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_walgoolan",
+        "wiki_emu_war",
+        "pickering_brook_emu_war"
+      ]
+    },
+    {
+      "featureId": "site_chandler",
+      "kind": "SITE",
+      "label": "Chandler",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -31.0462025,
+        "lon": 118.4316595
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_chandler",
+        "wiki_emu_war"
+      ]
+    },
+    {
+      "featureId": "site_perth",
+      "kind": "SITE",
+      "label": "Perth",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -31.9558967,
+        "lon": 115.8605784
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_perth",
+        "ausgeo_emu_wars"
+      ]
+    },
+    {
+      "featureId": "site_kalgoorlie",
+      "kind": "SITE",
+      "label": "Kalgoorlie",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -30.7464139,
+        "lon": 121.473223
+      },
+      "overlays": [],
+      "sourceIds": [
+        "nominatim_kalgoorlie",
+        "ausgeo_emu_wars"
+      ]
+    },
+    {
+      "featureId": "herd_emus",
+      "kind": "HERD",
+      "label": "Emus, about 20,000 (as reported)",
+      "allegiance": "ENEMY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -31.2032,
+        "lon": 118.5349
+      },
+      "radiusKm": 30,
+      "headcount": 20000,
+      "overlays": [],
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "ausgeo_emu_wars",
+        "nominatim_campion",
+        "nominatim_walgoolan",
+        "nominatim_chandler"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_emu_fence_coomalbidgup",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Emus at a wire fence, Coomalbidgup, Western Australia",
+      "caption": "Two emus on open ground beside a wire fence at the western boundary of Stokes National Park, Coomalbidgup, Western Australia. A modern photograph shown to illustrate the bird on farm country; it is not of the district named in the briefing.",
+      "dated": "20 January 2024",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-emu-fence-coomalbidgup.jpg",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Calistemon, via Wikimedia Commons",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Emus_(Dromaius_novaehollandiae)_at_the_boundary_of_Stokes_National_Park,_January_2024_01.jpg"
+      },
+      "sourceIds": [
+        "commons_emu_coomalbidgup"
+      ]
+    },
+    {
+      "exhibitId": "photo_emu_whiteman_park",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "An emu, Whiteman Park, Western Australia",
+      "caption": "Head and neck of an emu photographed at Whiteman Park, Western Australia, in January 2006. A modern photograph of the bird itself, shown as an illustration; it is not from the wheatbelt.",
+      "dated": "26 January 2006",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-emu-whiteman-park.jpg",
+        "width": 1294,
+        "height": 1600,
+        "credit": "Nachoman-au, via Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Emu_closeup.jpg"
+      },
+      "sourceIds": [
+        "commons_emu_whiteman"
+      ]
+    },
+    {
+      "exhibitId": "photo_wheat_fields_dowerin",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Wheat fields near Dowerin, Western Australia",
+      "caption": "Wheat fields near the wheatbelt town of Dowerin, Western Australia, photographed in 2013. A modern photograph shown to illustrate cleared wheatbelt farmland; Dowerin is not in the Campion district.",
+      "dated": "22 November 2013",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-wheat-stubble-dowerin.jpg",
+        "width": 1600,
+        "height": 1200,
+        "credit": "Orderinchaos, via Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wheatbelt_view_near_Dowerin.jpg"
+      },
+      "sourceIds": [
+        "commons_dowerin"
+      ]
+    },
+    {
+      "exhibitId": "photo_wubin_bagged_wheat_1922",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Checking bagged wheat after harvest, Wubin, 1922",
+      "caption": "Two men checking bagged grain after harvest at Wubin, Western Australia, in 1922; a glass negative by Ernest Lund Mitchell. Wubin is a different wheatbelt town from the ones named in the briefing.",
+      "dated": "January 1922",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-wubin-bagged-wheat-1922.jpg",
+        "width": 760,
+        "height": 562,
+        "credit": "Ernest Lund Mitchell; State Library of Western Australia (via Wikimedia Commons)",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wubin_bagging_wheat_1922.jpg"
+      },
+      "sourceIds": [
+        "commons_wubin_bagging"
+      ]
+    },
+    {
+      "exhibitId": "photo_wubin_wheat_train_1922",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Wheat train leaving Wubin, 1922",
+      "caption": "A train loaded with bags of wheat leaving Wubin, Western Australia, in 1922; a glass negative from the State Library of Western Australia. Shown to illustrate how bagged wheat left a wheatbelt siding.",
+      "dated": "January 1922",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-wubin-wheat-train-1922.jpg",
+        "width": 760,
+        "height": 559,
+        "credit": "State Library of Western Australia (via Wikimedia Commons)",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wheat_train_Wubin_1922.jpg"
+      },
+      "sourceIds": [
+        "commons_wubin_train"
+      ]
+    },
+    {
+      "exhibitId": "photo_rabbit_proof_fence_1926",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The long fence: No. 1 rabbit-proof fence, looking south, 1926",
+      "caption": "The No. 1 rabbit-proof fence in Western Australia, looking south, photographed in 1926 and captioned \"The long fence\". Shown to illustrate wheatbelt fencing; it is not necessarily the stretch near Campion, and the sources do not say which fences the emus broke.",
+      "dated": "1926",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-rabbit-proof-fence-1926.jpg",
+        "width": 1600,
+        "height": 1075,
+        "credit": "F. H. Broomhall; State Library of Western Australia",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://purl.slwa.wa.gov.au/slwa_b1961586_8"
+      },
+      "sourceIds": [
+        "slwa_rpf_1926",
+        "commons_rpf_1926"
+      ]
+    },
+    {
+      "exhibitId": "photo_george_pearce_1927",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "George Pearce, 3 February 1927",
+      "caption": "Portrait of the Australian politician George Pearce, photographed on 3 February 1927 by the Fairfax Corporation; National Library of Australia.",
+      "dated": "3 February 1927",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-george-pearce-1927.jpg",
+        "width": 811,
+        "height": 1135,
+        "credit": "Fairfax Corporation; National Library of Australia (via Wikimedia Commons)",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:George_Pearce_1927.jpg"
+      },
+      "sourceIds": [
+        "commons_pearce_1927"
+      ]
+    },
+    {
+      "exhibitId": "photo_lewis_gunner_magdhaba_1916",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "An Australian soldier firing a Lewis gun, Magdhaba, 1916",
+      "caption": "An Australian soldier firing a Lewis gun during the Battle of Magdhaba, 23 December 1916 (Australian War Memorial P00812.011). A First World War photograph shown to illustrate the weapon.",
+      "dated": "23 December 1916",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-lewis-gunner-magdhaba-1916.jpg",
+        "width": 1600,
+        "height": 1046,
+        "credit": "Donated to the Australian War Memorial by A. C. Moore (via Wikimedia Commons)",
+        "license": "Public domain (AWM: copyright expired)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Australian_Lewis_gunner_Magdhaba.jpg"
+      },
+      "sourceIds": [
+        "commons_lewis_magdhaba"
+      ]
+    },
+    {
+      "exhibitId": "photo_movietone_camera_1929",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Sydney cameraman Ray Vaughan with a Movietone News camera, August 1929",
+      "caption": "A film crew and Sydney cameraman Ray Vaughan at Circular Quay in August 1929, at the welcome for Australia's first Movietone News truck; from the Samuel J. Hood Studio collection, Australian National Maritime Museum. Shown to illustrate a newsreel camera of the period; the sources do not name the cameraman sent to Campion, and it is not he.",
+      "dated": "August 1929",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-movietone-camera-1929.jpg",
+        "width": 1417,
+        "height": 1102,
+        "credit": "Samuel J. Hood Studio; Australian National Maritime Museum (via Wikimedia Commons)",
+        "license": "No known copyright restrictions (ANMM, The Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ray_Vaughan_filming_at_a_Movietone_event_in_Circular_Quay,_Sydney_(8618628686).jpg"
+      },
+      "sourceIds": [
+        "commons_movietone_1929"
+      ]
+    },
+    {
+      "exhibitId": "photo_water_bore_dam_1902",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Water bore and dam on a property, Townsville district, about 1902",
+      "caption": "A water bore and dam on a property in the Townsville district, Queensland, about 1902; John Oxley Library, State Library of Queensland. Shown to illustrate farm water for stock; it is not Western Australia.",
+      "dated": "about 1902",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-water-bore-dam-1902.jpg",
+        "width": 1000,
+        "height": 691,
+        "credit": "John Oxley Library, State Library of Queensland (via Wikimedia Commons)",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_293727_Water_bore_and_dam_on_a_property_in_the_Townsville_district,_ca._1902.jpg"
+      },
+      "sourceIds": [
+        "commons_slq_dam_1902"
+      ]
+    },
+    {
+      "exhibitId": "photo_oban_carting_posts_1921",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Carting posts, Oban Soldiers' Settlement Estate, by 1921",
+      "caption": "Horses and cart carting posts at the Oban Soldiers' Settlement Estate, New South Wales, dated by 31 December 1921; State Archives and Records NSW. Shown to illustrate soldier-settler farming; it is not Western Australia.",
+      "dated": "by 31 December 1921",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-oban-carting-posts-1921.jpg",
+        "width": 1000,
+        "height": 712,
+        "credit": "Photographic Collection, State Archives and Records NSW (via Wikimedia Commons)",
+        "license": "CC BY 2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Carting_posts_-_Oban_Soldiers_Settlement_(3660995263).jpg"
+      },
+      "sourceIds": [
+        "commons_oban_posts"
+      ]
+    },
+    {
+      "exhibitId": "photo_macquarie_vale_homestead_1921",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Homestead, Macquarie Vale Soldiers' Settlement Estate, by 1921",
+      "caption": "A homestead with wire fencing at the Macquarie Vale Soldiers' Settlement Estate, New South Wales, dated by 1921; State Archives and Records NSW. Shown to illustrate a soldier settler's farm; it is not Western Australia.",
+      "dated": "by 1921",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/photo-macquarie-vale-homestead-1921.jpg",
+        "width": 1000,
+        "height": 773,
+        "credit": "Photographic Collection, State Archives and Records NSW (via Wikimedia Commons)",
+        "license": "CC BY 2.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Macquarie_Vale_Soldiers_Settlement_(2825892495).jpg"
+      },
+      "sourceIds": [
+        "commons_macquarie_vale"
+      ]
+    },
+    {
+      "exhibitId": "map_campion_townsite_1929",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Location plan of the Townsite of Campion, 1929",
+      "caption": "Location plan of the Townsite of Campion, Western Australia, dated 1929; State Library of Western Australia. A town plan, not georeferenced.",
+      "dated": "1929",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/plan-campion-townsite-1929.jpg",
+        "width": 3000,
+        "height": 2342,
+        "credit": "State Library of Western Australia (via Wikimedia Commons)",
+        "license": "Public domain (PD-Australia, as tagged on Wikimedia Commons)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Townsite_of_Campion,_1929.png"
+      },
+      "sourceIds": [
+        "commons_campion_1929"
+      ]
+    },
+    {
+      "exhibitId": "map_railway_wa_1931",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "Railway map of Western Australia, 1931 (eastern wheatbelt and Southern Cross to Kalgoorlie)",
+      "caption": "Part of the \"Railway map of Western Australia 1931\", from Wongan Hills and Northam east to Kalgoorlie, showing the wheatbelt lines with their stations. The sheet is on a projection one affine fit cannot match exactly: the fit is good to about 2 km in the wheatbelt and worse near Southern Cross and Kalgoorlie.",
+      "dated": "1931",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/emu_war_deployment_1932/railway-wa-1931-wheatbelt.jpg",
+        "width": 3040,
+        "height": 2000,
+        "credit": "State Library of Western Australia",
+        "license": "Published 1931; the catalogue page gives no rights statement",
+        "pageUrl": "https://purl.slwa.wa.gov.au/slwa_b1915552_80"
+      },
+      "sourceIds": [
+        "slwa_railway_map_1931"
+      ],
+      "georeference": {
+        "lon": [
+          0.001755575557,
+          -0.000001850438975,
+          116.4697039
+        ],
+        "lat": [
+          0.00001633928672,
+          -0.00152962956,
+          -29.97370144
+        ],
+        "controlPoints": 15,
+        "rmsMetres": 2077
+      }
+    },
+    {
+      "exhibitId": "note_deputation",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The settlers' case, October 1932",
+      "caption": "A summary set out for this briefing of what the deputation of soldier settlers put to the Minister, from the accounts cited.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Deputation of soldier settlers, W.A.",
+        "lines": [
+          "Soldier settlers, Western Australian wheat country",
+          "Took up farms after the war, often on marginal land",
+          "Wheat prices fallen since 1929",
+          "Promised subsidies not paid",
+          "Threaten not to deliver the harvest",
+          "Emus: about 20,000",
+          "Ask: machine guns against the emus",
+          "Bounty on the birds: said to be to no avail",
+          "Said to be unable to get the ammunition they need",
+          "Worst hit: Campion, more than a quarter of farmers abandoning"
+        ]
+      },
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "wiki_emu_war",
+        "harbour_trust_meredith",
+        "ausgeo_emu_wars",
+        "sciam_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "table_party",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The party proposed",
+      "caption": "A return of the party as the accounts cited give it: Major Meredith of the Seventh Heavy Battery and two other soldiers, two Lewis guns, ammunition, and a newsreel cameraman.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Proposed"
+        ],
+        "rows": [
+          [
+            "Commanding",
+            "Maj. G. P. W. Meredith, 7th Heavy Bty, RAA"
+          ],
+          [
+            "Sergeant",
+            "S. McMurray"
+          ],
+          [
+            "Gunner",
+            "J. O'Halloran"
+          ],
+          [
+            "Guns",
+            "2 Lewis"
+          ],
+          [
+            "Ammunition",
+            "10,000 rounds"
+          ],
+          [
+            "Film",
+            "Fox Movietone cinematographer"
+          ],
+          [
+            "Emus reported",
+            "about 20,000"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "collector_emu_war",
+        "wiki_emu_war",
+        "ausgeo_emu_wars",
+        "harbour_trust_meredith"
+      ]
+    },
+    {
+      "exhibitId": "note_terms",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Terms proposed",
+      "caption": "The conditions on which the guns would go, as the accounts cited give them.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Terms",
+        "lines": [
+          "Guns to be used by military personnel only",
+          "W.A. Government to pay the troops' transport",
+          "Farmers to find food and accommodation",
+          "Farmers to pay for the ammunition"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "note_vermin",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Measures already in being",
+      "caption": "What the State already does about the emu, as the accounts cited give it.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The emu: measures in being",
+        "lines": [
+          "Classed as vermin since 1922",
+          "A bounty on the birds",
+          "Bounties said to be to no avail",
+          "Settlers said to lack ammunition, hence the appeal to the Army"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "sciam_emu_war"
+      ]
+    },
+    {
+      "exhibitId": "note_options",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "For decision",
+      "caption": "The three courses open, as put in this briefing.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "For the Minister's decision",
+        "lines": [
+          "Send the guns, on these terms",
+          "Leave the matter to the bounty",
+          "See the settlers get ammunition; they shoot"
+        ]
+      },
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "sciam_emu_war"
+      ]
+    }
+  ],
+  "nodes": {
+    "ops_request": {
+      "nodeId": "ops_request",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The deputation's request",
+      "summaryText": "Soldier settlers in the Western Australian wheat country ask for machine guns against some twenty thousand emus.",
+      "transcript": "Minister, the deputation you received this month speaks for the soldier settlers of the Western Australian wheat country. They are men who took up farms after the war, often on marginal land. Wheat has fallen since 1929, the subsidies they were promised have not been paid, and they are preparing to harvest a crop they threaten not to deliver. To these difficulties are now added the emus, put at about twenty thousand birds. The settlers served in the war and know what a machine gun can do. They ask that machine guns be sent against the emus. It is said that the bounty on the birds has been to no avail, and that the settlers cannot get the ammunition they need. The district that has suffered most is Campion, where more than a quarter of the farmers are abandoning their farms. The question for you is whether the Department sends the guns, and on what terms.",
+      "mapState": {
+        "center": {
+          "lat": -31.6,
+          "lon": 118.5
+        },
+        "zoom": 1.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -31.0261112,
+          "lon": 118.5049693,
+          "label": "Campion"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_request_0",
+          "triggerTerm": "about twenty thousand birds",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        },
+        {
+          "anchorId": "a_ops_request_1",
+          "triggerTerm": "machine guns be sent",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_ops_request_2",
+          "triggerTerm": "on what terms",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_terms"
+        }
+      ],
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "wiki_emu_war",
+        "harbour_trust_meredith",
+        "sciam_emu_war"
+      ],
+      "beats": [
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "soldier settlers' farms",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "note_deputation",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "took up farms",
+            "earlier": "after the war",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_macquarie_vale_homestead_1921"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_wubin_bagged_wheat_1922"
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_deputation",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_lewis_gunner_magdhaba_1916"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 30,
+            "note": "machine guns against the emus",
+            "refs": [
+              {
+                "featureId": "herd_emus"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "note_deputation",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_deputation",
+            "highlight": [
+              7,
+              8
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 12,
+            "note": "over a quarter abandoning",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "map_campion_townsite_1929"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "send the guns? on what terms?",
+            "refs": [
+              {
+                "featureId": "herd_emus"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_george_pearce_1927"
+          }
+        }
+      ]
+    },
+    "ops_enemy": {
+      "nodeId": "ops_enemy",
+      "parentId": "ops_request",
+      "advisorRole": "OPS",
+      "title": "The emu",
+      "summaryText": "The birds have come in from the inland on to the wheat around Campion, Chandler and Walgoolan, eating the crop and breaking the fences.",
+      "transcript": "Minister, the enemy is the emu. After the breeding season the birds move from the inland towards the coast, as they do regularly. This year they have found the farms to their liking. The settlers have cleared the land and laid on water for their stock, and the cultivated country makes good habitat. The birds have come in numbers put at about twenty thousand, chiefly on to the marginal wheat land around Campion, Chandler and Walgoolan. Campion lies about halfway between Perth and Kalgoorlie. The emus eat the crop and spoil what they do not eat. They also leave large gaps in the fences, and the rabbits come in through the gaps and do further damage. The emu has been classed as vermin since 1922. That is the position on the ground as it is reported to us.",
+      "mapState": {
+        "center": {
+          "lat": -31.2032,
+          "lon": 118.5349
+        },
+        "zoom": 4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -31.2032,
+          "lon": 118.5349,
+          "label": "Emus on the wheat"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_enemy_0",
+          "triggerTerm": "the marginal wheat land",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_ops_enemy_1",
+          "triggerTerm": "classed as vermin since 1922",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_terms"
+        }
+      ],
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "harbour_trust_meredith",
+        "ausgeo_emu_wars",
+        "sciam_emu_war"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_emu_fence_coomalbidgup"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MIGRATE",
+            "note": "after breeding: inland → coast",
+            "refs": [],
+            "flows": [
+              [
+                {
+                  "lat": -27.4242648,
+                  "lon": 117.8971651,
+                  "label": "Murchison pastoral country (Cue)"
+                },
+                {
+                  "featureId": "site_perth"
+                }
+              ]
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": -29.4,
+              "lon": 117.3
+            },
+            "zoom": 0.8
+          }
+        },
+        {
+          "gesture": {
+            "kind": "MIGRATE",
+            "note": "this year: onto the farms",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              }
+            ],
+            "flows": [
+              [
+                {
+                  "lat": -27.4242648,
+                  "lon": 117.8971651,
+                  "label": "Murchison pastoral country (Cue)"
+                },
+                {
+                  "featureId": "site_campion"
+                }
+              ]
+            ]
+          },
+          "frame": {
+            "center": {
+              "lat": -29.4,
+              "lon": 117.3
+            },
+            "zoom": 0.8
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_water_bore_dam_1902"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "about 20,000 birds",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "focus": [
+            "herd_emus"
+          ],
+          "underlay": [
+            "map_railway_wa_1931"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "about halfway",
+            "refs": [
+              {
+                "featureId": "site_perth"
+              },
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_kalgoorlie"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_wubin_wheat_train_1922"
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_wheat_fields_dowerin"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "gaps in the fences",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_rabbit_proof_fence_1926"
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_vermin",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 30,
+            "note": "as reported to us",
+            "refs": [
+              {
+                "featureId": "herd_emus"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "ops_plan": {
+      "nodeId": "ops_plan",
+      "parentId": "ops_request",
+      "advisorRole": "OPS",
+      "title": "The party and the guns",
+      "summaryText": "Major Meredith, two other soldiers, two Lewis guns and ten thousand rounds, with a newsreel cameraman.",
+      "transcript": "Minister, if you approve, the party is small. I would command it, from the Seventh Heavy Battery, Royal Australian Artillery, with Sergeant McMurray and Gunner O'Halloran. We would take two Lewis guns and ten thousand rounds of ammunition. The men who ask for these guns are old soldiers. They served in the war and they are well aware of what a machine gun can do, which is why they ask for them. It is said that you favour it on the grounds that the birds would make good target practice for the gunners. It is said, too, that the feathers could be made into hats for the Light Horse. A cinematographer from Fox Movietone is to go with the party and film the operation. Against some twenty thousand birds, that is the whole of the force proposed.",
+      "mapState": {
+        "center": {
+          "lat": -31.2,
+          "lon": 118.2
+        },
+        "zoom": 2.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -31.0261112,
+          "lon": 118.5049693,
+          "label": "Campion"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_plan_0",
+          "triggerTerm": "two Lewis guns and ten thousand rounds",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_terms"
+        },
+        {
+          "anchorId": "a_ops_plan_1",
+          "triggerTerm": "some twenty thousand birds",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        }
+      ],
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "collector_emu_war",
+        "wiki_emu_war",
+        "ausgeo_emu_wars",
+        "harbour_trust_meredith"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "table_party"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "old soldiers",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_oban_carting_posts_1921"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_lewis_gunner_magdhaba_1916"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 30,
+            "note": "\"good target practice\"",
+            "refs": [
+              {
+                "featureId": "herd_emus"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "photo_george_pearce_1927"
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "photo_emu_whiteman_park"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_movietone_camera_1929"
+          }
+        },
+        {
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 30,
+            "note": "about 20,000 birds",
+            "refs": [
+              {
+                "featureId": "herd_emus"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              3,
+              4,
+              6
+            ]
+          }
+        }
+      ]
+    },
+    "ops_terms": {
+      "nodeId": "ops_terms",
+      "parentId": "ops_request",
+      "advisorRole": "OPS",
+      "title": "Terms and alternatives",
+      "summaryText": "Soldiers only on the guns, the State pays the transport, the farmers pay for the rounds; otherwise the bounty, or ammunition for the settlers.",
+      "transcript": "Minister, the terms proposed are these. The guns are to be used by military personnel only. The Western Australian government is to pay for the transport of the troops. The farmers are to find food and accommodation for the party, and they are to pay for the ammunition. The alternatives are the measures already in being. The emu has been vermin since 1922, and there is a bounty on the birds. It is said the bounties have been to no avail. It is also said that the settlers cannot get the ammunition they need, and that this is why they have come to the Army. So you may send the guns on these terms, leave the matter to the bounty, or see that the settlers get their ammunition and do the shooting themselves.",
+      "mapState": {
+        "center": {
+          "lat": -31.6,
+          "lon": 118.5
+        },
+        "zoom": 1.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -31.9558967,
+          "lon": 115.8605784,
+          "label": "Perth"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_terms_0",
+          "triggerTerm": "pay for the ammunition",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_plan"
+        },
+        {
+          "anchorId": "a_ops_terms_1",
+          "triggerTerm": "a bounty on the birds",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_enemy"
+        }
+      ],
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "sciam_emu_war"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "note_terms"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_terms",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "focus": [
+            "site_perth"
+          ],
+          "exhibit": {
+            "exhibitId": "note_terms",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "food, quarters, ammunition",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "note_terms",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_vermin"
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_vermin",
+            "highlight": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_vermin",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "no ammunition",
+            "refs": [
+              {
+                "featureId": "site_campion"
+              },
+              {
+                "featureId": "site_chandler"
+              },
+              {
+                "featureId": "site_walgoolan"
+              }
+            ]
+          },
+          "exhibit": {
+            "exhibitId": "note_vermin",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "focus": [
+            "herd_emus"
+          ],
+          "exhibit": {
+            "exhibitId": "note_options",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "decisionGate": {
+    "prompt": "The soldier settlers have asked for machine guns against some twenty thousand emus. Major Meredith can take two Lewis guns and ten thousand rounds to the wheat country on the terms proposed. The bounty is already in being. What is your decision, Minister?",
+    "choices": [
+      {
+        "choiceId": "send_guns",
+        "label": "Send the soldiers and the Lewis guns, on the stated terms.",
+        "isHistorical": true,
+        "rationale": "The settlers are old soldiers who know what machine guns do, and they have asked for them. The birds are put at twenty thousand and are spoiling the crop. Only soldiers would handle the guns, the State pays for the transport and the farmers pay for the rounds. The gunners get target practice.",
+        "outcome": "This is what Pearce did. Rain scattered the birds and delayed the first engagement to 2 November. That day about fifty emus were sighted near Campion; settlers tried to herd them into an ambush, but the birds split into small groups and ran. On 4 November more than a thousand emus were sighted heading for an ambush at a dam, and the gun jammed after about a dozen were killed. A gun mounted on a truck could not gain on the birds, and the ride was too rough to fire. By 8 November 2,500 rounds had been fired for a kill given variously as 50, 200 or, by the settlers, up to 500, and Pearce withdrew the party that day. By 12 November he had approved a resumption, and the party fought on until 10 December.",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war",
+          "collector_emu_war",
+          "ausgeo_emu_wars"
+        ]
+      },
+      {
+        "choiceId": "leave_to_bounty",
+        "label": "Refuse the guns and leave the emus to the bounty.",
+        "isHistorical": false,
+        "rationale": "The emu has been classed as vermin since 1922 and a bounty has been put on the birds, though it is said the bounties have so far been to no avail.",
+        "outcome": "Nobody can know. What the sources do say is that the bounty system was continued after the guns came home, and that 57,034 bounties were claimed over six months in 1934. When farmers asked for soldiers again in later years, the government refused each time. Australian Geographic judges that in the end the bounty proved most effective; the Sydney Harbour Federation Trust says the only truly effective defence proved to be the expansion of fencing.",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war",
+          "sciam_emu_war",
+          "ausgeo_emu_wars",
+          "harbour_trust_meredith",
+          "collector_emu_war"
+        ]
+      },
+      {
+        "choiceId": "supply_ammunition",
+        "label": "Keep the soldiers at home and see that the settlers get ammunition.",
+        "isHistorical": false,
+        "rationale": "It is said the settlers came to the Army because they could not get the ammunition they needed. They served in the war themselves, and they are on the ground already.",
+        "outcome": "Nobody can know what it would have done in 1932. Bec Crew writes in Scientific American that after the campaign the government decided to provide the ammunition the locals needed to deal with the problem themselves, and that some 57,034 emus were killed over six months in 1934.",
+        "sourceIds": [
+          "sciam_emu_war",
+          "wiki_emu_war"
+        ]
+      }
+    ],
+    "historicalOutcome": "Pearce agreed, on conditions: only military personnel were to use the guns, Western Australia paid for the transport, and the farmers found food, accommodation and the cost of the ammunition. Major Meredith's party, with two Lewis guns and 10,000 rounds, first engaged the emus near Campion on 2 November 1932. The campaign ran, with a break, until Meredith's recall on 10 December. He claimed 986 kills for 9,860 rounds, a figure that is disputed. Asked in Parliament whether a medal would be struck, a Western Australian Labor member answered that any medals should go to the emus, who had 'won every round so far', and Pearce came to be called the 'Minister for the Emu War'.",
+    "sourceIds": [
+      "wiki_emu_war",
+      "pickering_brook_emu_war",
+      "collector_emu_war",
+      "ausgeo_emu_wars",
+      "sciam_emu_war",
+      "harbour_trust_meredith"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The settlers served in the war and know what a machine gun can do.",
+        "actual": "The ornithologist Dominic Serventy later wrote that the machine-gunners' dreams of point-blank fire into serried masses of emus were soon dissipated: the birds split into innumerable small units that made the use of the military equipment uneconomic.",
+        "sourceIds": [
+          "wiki_emu_war",
+          "collector_emu_war"
+        ]
+      },
+      {
+        "believed": "The birds would make good target practice for the gunners.",
+        "actual": "The targets did not stand. The emus scattered at the first sign of danger, so that it was nearly impossible to aim at more than one or two at a time, and observers reported that each mob kept a lookout, a big black-plumed bird fully six feet high. Meredith is quoted as saying they could face machine guns with the invulnerability of tanks.",
+        "sourceIds": [
+          "harbour_trust_meredith",
+          "wiki_emu_war",
+          "sciam_emu_war",
+          "ausgeo_emu_wars"
+        ]
+      },
+      {
+        "believed": "Two Lewis guns and ten thousand rounds, against some twenty thousand birds.",
+        "actual": "After three days about 30 emus had been killed. Meredith's own claim at the end was 986 kills for 9,860 rounds, ten rounds to a bird, and that figure is disputed and thought likely to be inflated.",
+        "sourceIds": [
+          "harbour_trust_meredith",
+          "collector_emu_war",
+          "wiki_emu_war",
+          "pickering_brook_emu_war"
+        ]
+      },
+      {
+        "believed": "The bounties have been to no avail.",
+        "actual": "The bounty system was continued, and 57,034 bounties were claimed over six months in 1934. Accounts differ on what finally worked: Australian Geographic says the bounty, the Sydney Harbour Federation Trust says fencing.",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war",
+          "ausgeo_emu_wars",
+          "harbour_trust_meredith",
+          "sciam_emu_war"
+        ]
+      },
+      {
+        "believed": "A cinematographer from Fox Movietone is to go with the party and film the operation.",
+        "actual": "What it earned was ridicule: in Parliament it was said that any medals should go to the emus.",
+        "sourceIds": [
+          "sciam_emu_war",
+          "wiki_emu_war",
+          "ausgeo_emu_wars",
+          "pickering_brook_emu_war"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -31.2032,
+          "lon": 118.5349
+        },
+        "zoom": 4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -31.2032,
+          "lon": 118.5349,
+          "label": "Emus on the wheat"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "herd_emus",
+          "verdict": "DISPERSED",
+          "note": "The emus scattered at the first sign of danger. The ornithologist Dominic Serventy wrote that they split into innumerable small units that made the use of the military equipment uneconomic.",
+          "sourceIds": [
+            "wiki_emu_war",
+            "collector_emu_war",
+            "harbour_trust_meredith"
+          ]
+        }
+      ],
+      "unplotted": []
+    }
+  },
+  "replay": {
+    "title": "Two Lewis guns at Campion",
+    "otherwise": {
+      "text": "History records a different order. Pearce sent the soldiers and the Lewis guns, on the stated terms. The settlers had asked for machine guns, and he held that the birds would make good target practice for the gunners.",
+      "sourceIds": [
+        "pickering_brook_emu_war",
+        "wiki_emu_war"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "herd",
+        "label": "Emus, put at 20,000",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "strength": 20000,
+        "counted": "birds",
+        "position": {
+          "lat": -31.2032,
+          "lon": 118.5349
+        },
+        "featureId": "herd_emus",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war",
+          "ausgeo_emu_wars"
+        ]
+      },
+      {
+        "forceId": "party",
+        "label": "Meredith's party",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "strength": 3,
+        "sourceIds": [
+          "pickering_brook_emu_war",
+          "collector_emu_war",
+          "wiki_emu_war",
+          "ausgeo_emu_wars",
+          "harbour_trust_meredith"
+        ]
+      },
+      {
+        "forceId": "settlers",
+        "label": "Settlers",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war"
+        ]
+      },
+      {
+        "forceId": "mob50",
+        "label": "About 50 emus",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "strength": 50,
+        "counted": "birds",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war"
+        ]
+      },
+      {
+        "forceId": "flock",
+        "label": "A small flock",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war"
+        ]
+      },
+      {
+        "forceId": "mob1000",
+        "label": "More than 1,000 emus",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "strength": 1000,
+        "counted": "birds",
+        "sourceIds": [
+          "wiki_emu_war",
+          "pickering_brook_emu_war",
+          "collector_emu_war"
+        ]
+      },
+      {
+        "forceId": "quarry",
+        "label": "A mob of emus",
+        "allegiance": "ENEMY",
+        "kind": "ANIMALS",
+        "sourceIds": [
+          "wiki_emu_war",
+          "sciam_emu_war",
+          "harbour_trust_meredith",
+          "ausgeo_emu_wars"
+        ]
+      },
+      {
+        "forceId": "truck",
+        "label": "Gun on a truck",
+        "allegiance": "FRIENDLY",
+        "kind": "TRANSPORT",
+        "sourceIds": [
+          "wiki_emu_war",
+          "ausgeo_emu_wars"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "To the wheat country",
+        "when": "October to 2 November 1932",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -31.2,
+            "lon": 118.55
+          },
+          "spanKm": 130
+        },
+        "shots": [
+          {
+            "text": "Pearce sent the guns. Major Meredith of the Seventh Heavy Battery took Sergeant McMurray, Gunner O'Halloran, two Lewis guns and ten thousand rounds, with a newsreel cameraman to film it.",
+            "caveat": "The Pickering Brook account names the two soldiers; the Harbour Trust has Meredith with three members of the Royal Australian Artillery. The cameraman was from Fox Movietone. The emus were put at about 20,000 (\"at least\" in Australian Geographic).",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "text": "Campion: the district worst hit"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Emus, as reported",
+                "value": "about 20,000",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Rounds brought",
+                "value": "10,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "collector_emu_war",
+              "ausgeo_emu_wars",
+              "harbour_trust_meredith"
+            ]
+          },
+          {
+            "text": "Then it rained. The birds scattered over a wider country, and the first shoot waited until the second of November.",
+            "caveat": "Wikipedia and the Pickering Brook account. How far the birds spread is not recorded.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.2032,
+                  "lon": 118.5349
+                },
+                "text": "Rain: the emus scatter"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war"
+            ]
+          },
+          {
+            "text": "That day the party got down at Campion, about halfway between Perth and Kalgoorlie, and unpacked the guns.",
+            "caveat": "Australian Geographic. No source used here says where the party set out from or how it travelled, so it is shown only on arrival.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "party",
+                "to": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                }
+              }
+            ],
+            "sourceIds": [
+              "ausgeo_emu_wars",
+              "wiki_emu_war",
+              "harbour_trust_meredith",
+              "pickering_brook_emu_war"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The first day",
+        "when": "2 November 1932",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -31.03,
+            "lon": 118.535
+          },
+          "spanKm": 9
+        },
+        "shots": [
+          {
+            "text": "About fifty emus were sighted near Campion, out of range of the guns. The settlers went out to drive them on to an ambush.",
+            "caveat": "Wikipedia and the Pickering Brook account; Australian Geographic has Meredith's own men circling the birds. Where the birds and the guns stood is not recorded: both are drawn.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "mob50",
+                "to": {
+                  "lat": -31.016,
+                  "lon": 118.552
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -31.02,
+                  "lon": 118.522
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "ENTER",
+                "force": "settlers",
+                "from": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "to": {
+                  "lat": -31.014,
+                  "lon": 118.566
+                },
+                "start": 0.15,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war"
+            ]
+          },
+          {
+            "text": "The birds split into small groups and ran. The first burst was wasted at that range; a second killed a number of them.",
+            "caveat": "\"A number\" is the sources' own phrase; no count for this shoot survives in them.",
+            "events": [
+              {
+                "kind": "ROUT",
+                "force": "mob50",
+                "to": {
+                  "lat": -31.018,
+                  "lon": 118.54
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "FIRE",
+                "force": "party",
+                "target": "mob50",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.25,
+                "end": 0.85
+              },
+              {
+                "kind": "LOSS",
+                "force": "mob50",
+                "severity": "LIGHT",
+                "start": 0.6,
+                "end": 0.85
+              },
+              {
+                "kind": "DESTROY",
+                "force": "mob50",
+                "how": "DISPERSED",
+                "start": 0.86,
+                "end": 1
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_plan",
+              "said": "the birds would make good target practice for the gunners",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "harbour_trust_meredith"
+            ]
+          },
+          {
+            "text": "Later that day they met a small flock and killed perhaps a dozen.",
+            "caveat": "\"Perhaps a dozen\" is quoted in Wikipedia and the Pickering Brook account. The size of the flock and the place are not recorded.",
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "settlers",
+                "to": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "ENTER",
+                "force": "flock",
+                "to": {
+                  "lat": -31.05,
+                  "lon": 118.532
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -31.045,
+                  "lon": 118.525
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "party",
+                "target": "flock",
+                "weapon": "MACHINE_GUNS",
+                "start": 0.5,
+                "end": 0.8
+              },
+              {
+                "kind": "LOSS",
+                "force": "flock",
+                "severity": "LIGHT",
+                "start": 0.6,
+                "end": 0.8
+              },
+              {
+                "kind": "LEAVE",
+                "force": "flock",
+                "start": 0.82,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Emus killed, 2 November",
+                "value": "\"a number\", then perhaps a dozen",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The dam",
+        "when": "4 November 1932",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -31.064,
+            "lon": 118.558
+          },
+          "spanKm": 7
+        },
+        "shots": [
+          {
+            "text": "Two days later Meredith laid an ambush near a dam. More than a thousand emus were sighted heading straight for it.",
+            "caveat": "Wikipedia and the Pickering Brook account. Which dam is not recorded; the dam, the gun and the birds' approach are drawn.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -31.0605,
+                  "lon": 118.541
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.062,
+                  "lon": 118.545
+                },
+                "text": "Dam (site not recorded)"
+              },
+              {
+                "kind": "ENTER",
+                "force": "mob1000",
+                "from": {
+                  "lat": -31.078,
+                  "lon": 118.6
+                },
+                "to": {
+                  "lat": -31.0635,
+                  "lon": 118.553
+                },
+                "start": 0.25,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "collector_emu_war"
+            ]
+          },
+          {
+            "text": "The gun opened, and jammed after about a dozen birds were down. The rest scattered.",
+            "caveat": "Wikipedia says 12; TheCollector says the emus escaped with only a handful of casualties.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "party",
+                "target": "mob1000",
+                "weapon": "MACHINE_GUNS",
+                "start": 0,
+                "end": 0.35
+              },
+              {
+                "kind": "LOSS",
+                "force": "mob1000",
+                "severity": "LIGHT",
+                "start": 0.15,
+                "end": 0.35
+              },
+              {
+                "kind": "DESTROY",
+                "force": "mob1000",
+                "how": "DISPERSED",
+                "start": 0.45,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Killed at the dam",
+                "value": "about 12 of more than 1,000",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "collector_emu_war"
+            ]
+          },
+          {
+            "text": "After three days about thirty emus were dead, of some twenty thousand.",
+            "caveat": "The Harbour Trust and TheCollector for the thirty. The twenty thousand is the figure reported before the guns came.",
+            "frame": {
+              "center": {
+                "lat": -31.2,
+                "lon": 118.55
+              },
+              "spanKm": 130
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "text": "Three days: about 30 birds"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Emus killed in three days",
+                "value": "about 30",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "harbour_trust_meredith",
+              "collector_emu_war",
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "ausgeo_emu_wars"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Lookouts and a truck",
+        "when": "5 to 8 November 1932",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -31.085,
+            "lon": 118.5
+          },
+          "spanKm": 15
+        },
+        "shots": [
+          {
+            "text": "Observers now reported a leader to every mob: a big black-plumed bird, fully six feet high, that kept watch while the others fed and warned them when the guns came near.",
+            "caveat": "This is what observers with the party reported, as quoted in Wikipedia and Scientific American; the Harbour Trust says reports suggested each group had a lookout. It is their report, not a finding about the birds.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "ENTER",
+                "force": "quarry",
+                "to": {
+                  "lat": -31.088,
+                  "lon": 118.5
+                },
+                "start": 0,
+                "end": 0.1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.088,
+                  "lon": 118.5
+                },
+                "text": "A lookout reported with each mob"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "sciam_emu_war",
+              "harbour_trust_meredith"
+            ]
+          },
+          {
+            "text": "Meredith put a gun on a truck. The truck could not gain on the birds, and the ride was too rough for the gunner to fire a shot.",
+            "caveat": "Wikipedia; Australian Geographic says the vehicle could not keep up with the birds. Where it was tried is not recorded: the chase is drawn.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "truck",
+                "from": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "to": {
+                  "lat": -31.072,
+                  "lon": 118.502
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "LEAVE",
+                "force": "quarry",
+                "to": {
+                  "lat": -31.15,
+                  "lon": 118.488
+                },
+                "start": 0.25,
+                "end": 0.85
+              },
+              {
+                "kind": "MOVE",
+                "force": "truck",
+                "to": {
+                  "lat": -31.1,
+                  "lon": 118.498
+                },
+                "start": 0.3,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "ausgeo_emu_wars"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The eighth of November",
+        "when": "8 November 1932",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -31.2,
+            "lon": 118.55
+          },
+          "spanKm": 130
+        },
+        "shots": [
+          {
+            "text": "By the eighth of November the guns had fired twenty-five hundred rounds, a quarter of what they brought. No two counts of the dead agreed, and the lowest was fifty.",
+            "caveat": "Fifty in the Pickering Brook account; 50 to 200 in Australian Geographic; 200 to 500 in other accounts cited by Wikipedia, the highest being the settlers' figure. A Base Commander's report afterwards credited the operation with 300.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "truck",
+                "to": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "start": 0,
+                "end": 0.6
+              }
+            ],
+            "tally": [
+              {
+                "label": "Rounds fired by 8 November",
+                "value": "2,500 of 10,000",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Emus killed by 8 November",
+                "value": "50, 200 or up to 500, by the account",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_plan",
+              "said": "Against some twenty thousand birds, that is the whole of the force proposed.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war",
+              "ausgeo_emu_wars",
+              "harbour_trust_meredith"
+            ]
+          },
+          {
+            "text": "That day a member asked in the House of Representatives who was responsible for \"this farce\". The newspapers had been unkind, and Pearce withdrew the soldiers and the guns.",
+            "caveat": "Hansard for 8 November 1932 has the question; Wikipedia and TheCollector put the withdrawal on the same day, after critical press coverage. The Harbour Trust says members of the House mocked the campaign. Where the party went is not shown.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.0261112,
+                  "lon": 118.5049693
+                },
+                "text": "8 November: the guns withdrawn"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "party",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "truck",
+                "start": 0.4,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "collector_emu_war",
+              "harbour_trust_meredith",
+              "hansard_reps_1932_11_08",
+              "pickering_brook_emu_war"
+            ]
+          },
+          {
+            "text": "Asked in Parliament whether a medal would be struck for the campaign, a member from Western Australia answered that any medals should go to the emus, who had \"won every round so far\".",
+            "caveat": "Australian Geographic names the member as A. E. Green; Scientific American, quoting the historian Murray Johnson, has \"have won every round so far\".",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "herd"
+              }
+            ],
+            "sourceIds": [
+              "ausgeo_emu_wars",
+              "sciam_emu_war"
+            ]
+          },
+          {
+            "text": "Meredith said that a division with \"the bullet-carrying capacity of these birds\" would face any army in the world. \"They can face machine guns with the invulnerability of tanks.\"",
+            "caveat": "As quoted in Australian Geographic, Wikipedia and the Harbour Trust.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "herd"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "ausgeo_emu_wars",
+              "harbour_trust_meredith"
+            ]
+          },
+          {
+            "text": "The emus went on at the crops. By the twelfth of November, pressed by the farmers and the Premier of Western Australia, Pearce had approved sending the guns back.",
+            "caveat": "Wikipedia; the Pickering Brook account says Pearce changed his mind four days after the withdrawal. The second campaign is another briefing's story.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -31.2032,
+                  "lon": 118.5349
+                },
+                "text": "The emus still on the wheat"
+              }
+            ],
+            "sourceIds": [
+              "wiki_emu_war",
+              "pickering_brook_emu_war"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "The party was withdrawn on 8 November 1932 after 2,500 rounds, with the emus still on the wheat; by 12 November Pearce had approved its return.",
+      "sourceIds": [
+        "wiki_emu_war",
+        "pickering_brook_emu_war",
+        "ausgeo_emu_wars"
+      ]
+    }
+  },
+  "editorialNote": "The report is a reconstruction. No record of a staff briefing to Pearce was found online, and the sources do not say that Major Meredith advised him before the decision: Meredith, who was given the command, is used here as the voice for what the sources say of the request, the birds and the terms, and the day in October and the place of the meeting are not given. Contemporary newspapers on Trove and Murray Johnson's 2006 article could not be read by the research tools, so this draft rests on secondary accounts; its HIGH-risk claims passed three independent verification runs, but mostly against the same secondary pages, and the suggestion that the deployment was propaganda for the government was cut for want of a second source. Every sentence is staged. Period photographs come from the State Library of Western Australia, the National Library, the Australian War Memorial, the Australian National Maritime Museum, State Archives NSW and the State Library of Queensland; the dam and soldier-settler photographs are from Queensland and New South Wales and are shown only to illustrate, as their captions say, and the two emu photographs and the Dowerin wheat field are modern and marked as made afterwards. Papers on the table (the settlers' case, the party, the terms, the measures in being, the choices) are reconstructions from the sources cited. The 1931 railway map laid under the chart fits the ground to about 2 km. The migration arrows are illustrative: the inland-to-coast movement and its origin in the Murchison pastoral country come from later sources (a general statement in the Wikipedia article on the Emu War, a 1976 Journal of Agriculture article and the Department's barrier-fence page), not from anything the Minister held in 1932; the sources say only 'to the coast', so Perth is drawn as the coast, and the route the birds took to Campion that year is not recorded; Cue stands for the Murchison. The map uses the modern coastline and gazetteer positions; the extent of the emu zone is drawn around the three named districts, not from a survey.",
+  "sources": [
+    {
+      "sourceId": "wiki_emu_war",
+      "title": "Emu War",
+      "url": "https://en.wikipedia.org/wiki/Emu_War",
+      "publisher": "Wikipedia",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "harbour_trust_meredith",
+      "title": "Brigadier Gwynydd Meredith: First commanding officer of the School of Artillery",
+      "url": "https://www.harbourtrust.gov.au/discover-and-learn/harbour-history/historical-people-and-landmarks/brigadier-gwynydd-meredith/",
+      "publisher": "Sydney Harbour Federation Trust",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "pickering_brook_emu_war",
+      "title": "The Emu War",
+      "url": "https://pickeringbrookheritagegroup.com.au/?p=18692",
+      "publisher": "Pickering Brook Heritage Group",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "collector_emu_war",
+      "title": "The Great Emu War: When Australians Lost to Flightless Birds (Greg Beyer)",
+      "url": "https://www.thecollector.com/great-emu-war/",
+      "publisher": "TheCollector",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ausgeo_emu_wars",
+      "title": "On this day: the Emu Wars begin (Jasper Garner Gore)",
+      "url": "https://www.australiangeographic.com.au/topics/wildlife/2016/10/on-this-day-the-emu-wars-begin/",
+      "publisher": "Australian Geographic",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "sciam_emu_war",
+      "title": "The Great Emu War: In which some large, flightless birds unwittingly foiled the Australian Army (Bec Crew, 2014; archived copy)",
+      "url": "https://web.archive.org/web/20230208193043/https://blogs.scientificamerican.com/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+      "publisher": "Scientific American",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "nominatim_campion",
+      "title": "OpenStreetMap Nominatim: Campion, Western Australia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Campion%2C+Western+Australia&format=json",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nominatim_walgoolan",
+      "title": "OpenStreetMap Nominatim: Walgoolan, Western Australia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Walgoolan%2C+Western+Australia&format=json",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nominatim_chandler",
+      "title": "OpenStreetMap Nominatim: Chandler, Western Australia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Chandler%2C+Western+Australia&format=json",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nominatim_perth",
+      "title": "OpenStreetMap Nominatim: Perth, Western Australia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Perth%2C+Western+Australia&format=json",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nominatim_kalgoorlie",
+      "title": "OpenStreetMap Nominatim: Kalgoorlie, Western Australia",
+      "url": "https://nominatim.openstreetmap.org/search?q=Kalgoorlie%2C+Western+Australia&format=json",
+      "publisher": "OpenStreetMap contributors",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_emu_coomalbidgup",
+      "title": "Emus at the boundary of Stokes National Park, January 2024 (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Emus_(Dromaius_novaehollandiae)_at_the_boundary_of_Stokes_National_Park,_January_2024_01.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_emu_whiteman",
+      "title": "Emu closeup (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Emu_closeup.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_dowerin",
+      "title": "Wheatbelt view near Dowerin (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wheatbelt_view_near_Dowerin.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_wubin_bagging",
+      "title": "Wubin bagging wheat 1922, State Library of Western Australia (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wubin_bagging_wheat_1922.jpg",
+      "publisher": "Wikimedia Commons / State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_wubin_train",
+      "title": "Wheat train Wubin 1922, State Library of Western Australia (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Wheat_train_Wubin_1922.jpg",
+      "publisher": "Wikimedia Commons / State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "slwa_rpf_1926",
+      "title": "The long fence - no.1 R.P.F. looking south, 1926 (State Library of Western Australia, slwa_b1961586_8)",
+      "url": "https://purl.slwa.wa.gov.au/slwa_b1961586_8",
+      "publisher": "State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_rpf_1926",
+      "title": "Rabbit-proof-fence-000876d (Wikimedia Commons file page, SLWA item)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rabbit-proof-fence-000876d.jpg",
+      "publisher": "Wikimedia Commons / State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_pearce_1927",
+      "title": "George Pearce 1927, National Library of Australia (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Pearce_1927.jpg",
+      "publisher": "Wikimedia Commons / National Library of Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_lewis_magdhaba",
+      "title": "Australian Lewis gunner Magdhaba, AWM P00812.011 (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Australian_Lewis_gunner_Magdhaba.jpg",
+      "publisher": "Wikimedia Commons / Australian War Memorial",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_movietone_1929",
+      "title": "Ray Vaughan filming at a Movietone event, Circular Quay, 1929 (Wikimedia Commons file page, ANMM record)",
+      "url": "https://commons.wikimedia.org/wiki/File:Ray_Vaughan_filming_at_a_Movietone_event_in_Circular_Quay,_Sydney_(8618628686).jpg",
+      "publisher": "Wikimedia Commons / Australian National Maritime Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_slq_dam_1902",
+      "title": "Water bore and dam on a property in the Townsville district, ca. 1902 (Wikimedia Commons file page, SLQ record)",
+      "url": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_293727_Water_bore_and_dam_on_a_property_in_the_Townsville_district,_ca._1902.jpg",
+      "publisher": "Wikimedia Commons / State Library of Queensland",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_oban_posts",
+      "title": "Carting posts - Oban Soldiers' Settlement (Wikimedia Commons file page, State Records NSW)",
+      "url": "https://commons.wikimedia.org/wiki/File:Carting_posts_-_Oban_Soldiers_Settlement_(3660995263).jpg",
+      "publisher": "Wikimedia Commons / State Archives and Records NSW",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_macquarie_vale",
+      "title": "Macquarie Vale Soldiers' Settlement (Wikimedia Commons file page, State Records NSW)",
+      "url": "https://commons.wikimedia.org/wiki/File:Macquarie_Vale_Soldiers_Settlement_(2825892495).jpg",
+      "publisher": "Wikimedia Commons / State Archives and Records NSW",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_campion_1929",
+      "title": "Townsite of Campion, 1929, State Library of Western Australia (Wikimedia Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Townsite_of_Campion,_1929.png",
+      "publisher": "Wikimedia Commons / State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "slwa_railway_map_1931",
+      "title": "Railway map of Western Australia 1931 (State Library of Western Australia, slwa_b1915552_80)",
+      "url": "https://purl.slwa.wa.gov.au/slwa_b1915552_80",
+      "publisher": "State Library of Western Australia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "wiki_flag_australia",
+      "title": "Flag of Australia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_Australia",
+      "publisher": "Wikipedia",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "awm_p02729_061",
+      "title": "Rottnest Island, WA. Major Eric George Bennett Scriven (left) ... (photograph P02729.061)",
+      "url": "https://www.awm.gov.au/collection/C357997",
+      "publisher": "Australian War Memorial",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "hansard_reps_1932_11_08",
+      "title": "House of Representatives, Debates, 8 November 1932 (question: Destruction of Emus)",
+      "url": "https://historichansard.net/hofreps/1932/19321108_reps_13_136/",
+      "publisher": "Parliament of Australia (Hansard), via Historic Hansard",
+      "kind": "PRIMARY"
+    }
+  ]
+}

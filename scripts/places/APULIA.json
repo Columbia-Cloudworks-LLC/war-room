@@ -1,0 +1,703 @@
+{
+  "comment": "Apulia, 216 BC: what the briefings name, and the places Pleiades attests at that date, reviewed one by one on 20 November 2026 (each place's own page read as https://pleiades.stoa.org/places/<id>/json). Pleiades dates a name or a location only by whole periods (750-550, 550-330, 330-30 BC), so 'attested across 216 BC' by itself lets in anything first heard of between 330 and 30 BC. Kept: places with an ancient name attested before 330 BC and through 330-30 BC, and those attested only for 330-30 BC whose page shows them standing by 216 BC. Dropped: later foundations, road stations and villas, places Pleiades attests only for 330-30 BC with nothing to show they stood by 216, and every findspot Pleiades can title only by its modern name (the chart is lettered in Latin; 'Sannicandro di Bari' on it would read as a town of that name). pleiadesPad is cut to the terrain margin (0.6): beyond it the first run printed some 210 more places, Dalmatia and Latium included, that nobody has vetted. Ten towns the reviewer remembered from Livy and Polybius but did not re-read (Aesernia, Casilinum, Atella, Bovianum, Caiatia, Telesia, Allifae, Abella, Stabiae, Beneventum) are dropped until a passage is cited for each.",
+  "theaterId": "APULIA",
+  "year": -216,
+  "policy": "ANCIENT",
+  "areas": [
+    "APULIA",
+    "APULIA_WIDE"
+  ],
+  "pleiadesPad": 0.6,
+  "rename": {
+    "Sipous": {
+      "name": "Sipontum",
+      "source": "https://pleiades.stoa.org/places/442797 (Latin name Sipontum, attested 330 to 30 BC; taken by Alexander of Epirus before then by the page's description)"
+    },
+    "Gereonium": {
+      "name": "Geronium?",
+      "source": "https://pleiades.stoa.org/places/442599 (title 'Gereonium?': the site is uncertain); spelt as the briefing cannae_216bc__carthaginian spells it"
+    },
+    "Blera": {
+      "name": "Blera?",
+      "source": "https://pleiades.stoa.org/places/442507 (title 'Blera?')"
+    },
+    "Numistro": {
+      "name": "Numistro?",
+      "source": "https://pleiades.stoa.org/places/442693 (title 'Numistro?')"
+    },
+    "Forentum": {
+      "name": "Forentum?",
+      "source": "https://pleiades.stoa.org/places/442584 (title 'Forentum?')"
+    },
+    "Vescellium": {
+      "name": "Vescellium?",
+      "source": "https://pleiades.stoa.org/places/442849 (title 'Vescellium?')"
+    },
+    "Ac(h)eruntia": {
+      "name": "Acheruntia",
+      "source": "https://pleiades.stoa.org/places/442436 (name record 'Acheruntia')"
+    },
+    "Nuceria (Alfaterna)": {
+      "name": "Nuceria",
+      "source": "https://pleiades.stoa.org/places/432985 (name record 'Nuceria')"
+    },
+    "Caelia (Apulia)": {
+      "name": "Caelia",
+      "source": "https://pleiades.stoa.org/places/442515 (the title's disambiguation removed)"
+    },
+    "Cales (Campania)": {
+      "name": "Cales",
+      "source": "https://pleiades.stoa.org/places/432739 (the title's disambiguation removed)"
+    },
+    "Tifata (mountain)": {
+      "name": "Mount Tifata",
+      "source": "https://pleiades.stoa.org/places/433153 (title 'Tifata (mountain)'), lettered as the basemap letters Mount Vultur"
+    },
+    "Trebula Balli(ni)ensium": {
+      "name": "Trebula",
+      "source": "https://pleiades.stoa.org/places/433164 (name records 'Trebula Balliniensium', 'Trebula Balliensium')"
+    },
+    "Parthenope": {
+      "name": "Neapolis",
+      "source": "https://pleiades.stoa.org/places/433014 (title 'Parthenope/Neapolis'; Neapolis is the city's name from the sixth century BC by the page's description)"
+    },
+    "Poseidonia": {
+      "name": "Paestum",
+      "source": "https://pleiades.stoa.org/places/442733 (Latin name Paestum, attested from 330 to 30 BC)"
+    },
+    "Dikaiarcheia": {
+      "name": "Puteoli",
+      "source": "https://pleiades.stoa.org/places/432815 (title 'Dikaiarcheia/Puteoli'; Latin name record 'Puteoli')"
+    },
+    "Kupelternum": {
+      "name": "Compulteria",
+      "source": "https://pleiades.stoa.org/places/432890 (title 'Kupelternum/Cubulteria'; Latin name record 'Compulteria')"
+    }
+  },
+  "drop": [
+    {
+      "name": "Rione Terra",
+      "why": "Pleiades 127450726: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/127450726)"
+    },
+    {
+      "name": "Villalfonsina",
+      "why": "Pleiades 413385: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/413385)"
+    },
+    {
+      "name": "Ortona",
+      "why": "Pleiades 413234: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/413234)"
+    },
+    {
+      "name": "Pisticci",
+      "why": "Pleiades 442722: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442722)"
+    },
+    {
+      "name": "S. Mola",
+      "why": "Pleiades 442779: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442779)"
+    },
+    {
+      "name": "Pezza Petrosa",
+      "why": "Pleiades 442715: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442715)"
+    },
+    {
+      "name": "Ruoti",
+      "why": "Pleiades 442754: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442754)"
+    },
+    {
+      "name": "S. Mauro Forte",
+      "why": "Pleiades 442778: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442778)"
+    },
+    {
+      "name": "S. Giusto",
+      "why": "Pleiades 442774: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442774)"
+    },
+    {
+      "name": "Potentia",
+      "why": "Pleiades 442735: a Roman colonial foundation of about 184 BC by its Pleiades description: later than 216 BC (https://pleiades.stoa.org/places/442735)"
+    },
+    {
+      "name": "Sannicandro di Bari",
+      "why": "Pleiades 442786: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442786)"
+    },
+    {
+      "name": "Muro Tenente (Scamnum)",
+      "why": "Pleiades 442790: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442790)"
+    },
+    {
+      "name": "Pontecagnano",
+      "why": "Pleiades 442728: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442728)"
+    },
+    {
+      "name": "Ripacandida",
+      "why": "Pleiades 442744: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442744)"
+    },
+    {
+      "name": "Pertosa",
+      "why": "Pleiades 442713: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442713)"
+    },
+    {
+      "name": "S. Brancato",
+      "why": "Pleiades 442766: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442766)"
+    },
+    {
+      "name": "Paterno",
+      "why": "Pleiades 442711: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442711)"
+    },
+    {
+      "name": "Piano dei Tivoli",
+      "why": "Pleiades 442716: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442716)"
+    },
+    {
+      "name": "Oppidovetere",
+      "why": "Pleiades 442700: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442700)"
+    },
+    {
+      "name": "Laterza",
+      "why": "Pleiades 442630: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442630)"
+    },
+    {
+      "name": "Monte Irsi",
+      "why": "Pleiades 442667: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442667)"
+    },
+    {
+      "name": "Matera",
+      "why": "Pleiades 442650: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442650)"
+    },
+    {
+      "name": "Marsico Nuovo",
+      "why": "Pleiades 442646: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442646)"
+    },
+    {
+      "name": "Leonessa",
+      "why": "Pleiades 442631: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442631)"
+    },
+    {
+      "name": "Hyria",
+      "why": "Pleiades 442616: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442616)"
+    },
+    {
+      "name": "Ligures Corneliani",
+      "why": "Pleiades 442636: named for the Ligurians settled in Samnium under the consuls of 181 BC (P. Cornelius, M. Baebius): later than 216 BC; Pleiades attests it only for 330 to 30 BC and after (https://pleiades.stoa.org/places/442636)"
+    },
+    {
+      "name": "Oppido Lucano",
+      "why": "Pleiades 442699: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442699)"
+    },
+    {
+      "name": "Monte Serico",
+      "why": "Pleiades 442679: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442679)"
+    },
+    {
+      "name": "Miglionico",
+      "why": "Pleiades 442659: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442659)"
+    },
+    {
+      "name": "Monte S. Giovanni",
+      "why": "Pleiades 442675: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442675)"
+    },
+    {
+      "name": "Mottola",
+      "why": "Pleiades 442681: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442681)"
+    },
+    {
+      "name": "Monte Sambuco",
+      "why": "Pleiades 442673: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442673)"
+    },
+    {
+      "name": "Natiolum",
+      "why": "Pleiades 442686: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442686)"
+    },
+    {
+      "name": "Masseria Finocchito",
+      "why": "Pleiades 442648: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442648)"
+    },
+    {
+      "name": "Torre Ovo",
+      "why": "Pleiades 442826: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442826)"
+    },
+    {
+      "name": "Turum",
+      "why": "Pleiades 442836: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442836)"
+    },
+    {
+      "name": "Valenzano",
+      "why": "Pleiades 442844: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442844)"
+    },
+    {
+      "name": "Trivici Villa",
+      "why": "Pleiades 442832: known only from Horace's journey to Brundisium (37 BC) by its Pleiades description: not shown to stand in 216 BC (https://pleiades.stoa.org/places/442832)"
+    },
+    {
+      "name": "Aliano",
+      "why": "Pleiades 442460: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442460)"
+    },
+    {
+      "name": "Alburnus Portus",
+      "why": "Pleiades 442457: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442457)"
+    },
+    {
+      "name": "Agropoli",
+      "why": "Pleiades 442454: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442454)"
+    },
+    {
+      "name": "Arenosola",
+      "why": "Pleiades 442475: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442475)"
+    },
+    {
+      "name": "Acerina",
+      "why": "Pleiades 442434: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442434)"
+    },
+    {
+      "name": "Accadia",
+      "why": "Pleiades 442433: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442433)"
+    },
+    {
+      "name": "Aequum Tuticum",
+      "why": "Pleiades 442452: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442452)"
+    },
+    {
+      "name": "Anxia",
+      "why": "Pleiades 442465: Pleiades attests it for 750 to 330 BC and again under Rome, with nothing for 330 to 30 BC (https://pleiades.stoa.org/places/442465)"
+    },
+    {
+      "name": "Cupola",
+      "why": "Pleiades 442562: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442562)"
+    },
+    {
+      "name": "Casone",
+      "why": "Pleiades 442532: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442532)"
+    },
+    {
+      "name": "Cività di Tricarico",
+      "why": "Pleiades 442546: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442546)"
+    },
+    {
+      "name": "Frigento",
+      "why": "Pleiades 442589: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442589)"
+    },
+    {
+      "name": "Garaguso",
+      "why": "Pleiades 442594: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442594)"
+    },
+    {
+      "name": "Erchie",
+      "why": "Pleiades 442577: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442577)"
+    },
+    {
+      "name": "Pescolanciano",
+      "why": "Pleiades 433020: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/433020)"
+    },
+    {
+      "name": "S. Buono",
+      "why": "Pleiades 433083: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/433083)"
+    },
+    {
+      "name": "Pagus Capriculanus",
+      "why": "Pleiades 433001: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/433001)"
+    },
+    {
+      "name": "S. Angelo d’Ogliara",
+      "why": "Pleiades 433080: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/433080)"
+    },
+    {
+      "name": "Surrentum",
+      "why": "Pleiades 433139: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/433139)"
+    },
+    {
+      "name": "Terventum",
+      "why": "Pleiades 433149: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/433149)"
+    },
+    {
+      "name": "Uscosium",
+      "why": "Pleiades 433177: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/433177)"
+    },
+    {
+      "name": "Monte Vairano",
+      "why": "Pleiades 432965: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432965)"
+    },
+    {
+      "name": "Oratino",
+      "why": "Pleiades 432994: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432994)"
+    },
+    {
+      "name": "Monte Castellone 2",
+      "why": "Pleiades 432947: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432947)"
+    },
+    {
+      "name": "Ligures Baebiani",
+      "why": "Pleiades 432907: named for the Ligurians settled in Samnium under the consuls of 181 BC: later than 216 BC; Pleiades attests it only for 330 to 30 BC and after (https://pleiades.stoa.org/places/432907)"
+    },
+    {
+      "name": "Monte Castellone (Torcino)",
+      "why": "Pleiades 432946: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432946)"
+    },
+    {
+      "name": "Aversa",
+      "why": "Pleiades 432713: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432713)"
+    },
+    {
+      "name": "Buca",
+      "why": "Pleiades 432727: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432727)"
+    },
+    {
+      "name": "Aequana",
+      "why": "Pleiades 432649: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432649)"
+    },
+    {
+      "name": "Ad Rotas",
+      "why": "Pleiades 432635: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432635)"
+    },
+    {
+      "name": "Afragola",
+      "why": "Pleiades 432654: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432654)"
+    },
+    {
+      "name": "Fagifulae",
+      "why": "Pleiades 432827: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432827)"
+    },
+    {
+      "name": "Iuvanum",
+      "why": "Pleiades 432887: a municipium founded in 87 BC by its Pleiades description; the earlier Samnite site is not attested under this name (https://pleiades.stoa.org/places/432887)"
+    },
+    {
+      "name": "Fonte Romito",
+      "why": "Pleiades 432838: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432838)"
+    },
+    {
+      "name": "Piano S. Pietro",
+      "why": "Pleiades 452407: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452407)"
+    },
+    {
+      "name": "Chiaromonte",
+      "why": "Pleiades 452300: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452300)"
+    },
+    {
+      "name": "Punta della Carpinina",
+      "why": "Pleiades 442738: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442738)"
+    },
+    {
+      "name": "Samnite Sanctuary at Pietrabbondante",
+      "why": "Pleiades 433025: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/433025)"
+    },
+    {
+      "name": "‘Trebula’",
+      "why": "Pleiades 433163: a pre-Roman site later a church, typed sanctuary and church, attested only for 330 to 30 BC and after; the name is Pleiades' own in quotation marks (https://pleiades.stoa.org/places/433163)"
+    },
+    {
+      "name": "Castelluccio",
+      "why": "Pleiades 452291: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452291)"
+    },
+    {
+      "name": "Melfi",
+      "why": "Pleiades 442651: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442651)"
+    },
+    {
+      "name": "Montella",
+      "why": "Pleiades 442669: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442669)"
+    },
+    {
+      "name": "Tegianum",
+      "why": "Pleiades 442816: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442816)"
+    },
+    {
+      "name": "Aeclanum",
+      "why": "Pleiades 442451: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442451)"
+    },
+    {
+      "name": "Acquaviva",
+      "why": "Pleiades 442438: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442438)"
+    },
+    {
+      "name": "Ferrandina",
+      "why": "Pleiades 442581: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442581)"
+    },
+    {
+      "name": "Crispiano",
+      "why": "Pleiades 442559: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442559)"
+    },
+    {
+      "name": "Bisaccia",
+      "why": "Pleiades 442505: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442505)"
+    },
+    {
+      "name": "Monte Acero",
+      "why": "Pleiades 432944: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432944)"
+    },
+    {
+      "name": "Carovilli",
+      "why": "Pleiades 432759: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432759)"
+    },
+    {
+      "name": "Castropignano",
+      "why": "Pleiades 432771: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432771)"
+    },
+    {
+      "name": "Agnone",
+      "why": "Pleiades 432656: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432656)"
+    },
+    {
+      "name": "Abellinum",
+      "why": "Pleiades 432618: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432618)"
+    },
+    {
+      "name": "Timpone del Ponto",
+      "why": "Pleiades 452478: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452478)"
+    },
+    {
+      "name": "Battifarano",
+      "why": "Pleiades 452270: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452270)"
+    },
+    {
+      "name": "Vacri Italic temple",
+      "why": "Pleiades 126860353: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/126860353)"
+    },
+    {
+      "name": "Roccadaspide",
+      "why": "Pleiades 442747: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442747)"
+    },
+    {
+      "name": "Hera temple",
+      "why": "Pleiades 442611: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442611)"
+    },
+    {
+      "name": "Lincietti",
+      "why": "Pleiades 442638: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442638)"
+    },
+    {
+      "name": "Colle Sparanise",
+      "why": "Pleiades 432796: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432796)"
+    },
+    {
+      "name": "Punta La Penna",
+      "why": "Pleiades 413276: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/413276)"
+    },
+    {
+      "name": "S. Felice",
+      "why": "Pleiades 442769: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442769)"
+    },
+    {
+      "name": "Planisium",
+      "why": "Pleiades 442724: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442724)"
+    },
+    {
+      "name": "Montescaglioso",
+      "why": "Pleiades 442678: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442678)"
+    },
+    {
+      "name": "Timmari",
+      "why": "Pleiades 442820: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442820)"
+    },
+    {
+      "name": "Toritto",
+      "why": "Pleiades 442822: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442822)"
+    },
+    {
+      "name": "Torretta",
+      "why": "Pleiades 442828: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442828)"
+    },
+    {
+      "name": "Altamura",
+      "why": "Pleiades 442461: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442461)"
+    },
+    {
+      "name": "Barduli",
+      "why": "Pleiades 442498: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442498)"
+    },
+    {
+      "name": "Francavilla",
+      "why": "Pleiades 442587: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442587)"
+    },
+    {
+      "name": "Carife",
+      "why": "Pleiades 442528: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442528)"
+    },
+    {
+      "name": "Forum Popili",
+      "why": "Pleiades 442586: a stop on the Via Popilia (built 132 BC): later than 216 BC (https://pleiades.stoa.org/places/442586)"
+    },
+    {
+      "name": "Bitetto",
+      "why": "Pleiades 442506: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442506)"
+    },
+    {
+      "name": "Salernum",
+      "why": "Pleiades 433075: became a Roman colony in 197 BC by its Pleiades description; the earlier settlement is not attested under this name (https://pleiades.stoa.org/places/433075)"
+    },
+    {
+      "name": "Monte Saraceno di Cercemaggiore",
+      "why": "Pleiades 432963: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432963)"
+    },
+    {
+      "name": "Callifae",
+      "why": "Pleiades 432737: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432737)"
+    },
+    {
+      "name": "Frosolone",
+      "why": "Pleiades 432851: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432851)"
+    },
+    {
+      "name": "Monte Coppolo",
+      "why": "Pleiades 452383: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/452383)"
+    },
+    {
+      "name": "Albanella",
+      "why": "Pleiades 442455: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442455)"
+    },
+    {
+      "name": "Nusco",
+      "why": "Pleiades 442694: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442694)"
+    },
+    {
+      "name": "Muro Maurizio",
+      "why": "Pleiades 442683: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442683)"
+    },
+    {
+      "name": "Grumum",
+      "why": "Pleiades 442604: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/442604)"
+    },
+    {
+      "name": "Colle d’Armi",
+      "why": "Pleiades 442548: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442548)"
+    },
+    {
+      "name": "Caruso",
+      "why": "Pleiades 442530: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442530)"
+    },
+    {
+      "name": "Co(n)silinum",
+      "why": "Pleiades 442551: Pleiades attests it for 750 to 330 BC and again under Rome, with nothing for 330 to 30 BC (https://pleiades.stoa.org/places/442551)"
+    },
+    {
+      "name": "Pagus Meflanus",
+      "why": "Pleiades 433002: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/433002)"
+    },
+    {
+      "name": "Capriati",
+      "why": "Pleiades 432753: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432753)"
+    },
+    {
+      "name": "Campobasso",
+      "why": "Pleiades 432745: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432745)"
+    },
+    {
+      "name": "Ferrazzano",
+      "why": "Pleiades 432831: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432831)"
+    },
+    {
+      "name": "Oscata di Sopra",
+      "why": "Pleiades 442701: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442701)"
+    },
+    {
+      "name": "Roccaspromonte",
+      "why": "Pleiades 433067: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/433067)"
+    },
+    {
+      "name": "‘Herculis Rani’",
+      "why": "Pleiades 432875: Pleiades attests it only for the whole period 330 to 30 BC and after, and nothing on its page shows it stood by 216 BC (https://pleiades.stoa.org/places/432875)"
+    },
+    {
+      "name": "Canneto",
+      "why": "Pleiades 442524: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442524)"
+    },
+    {
+      "name": "Mandra Castellone",
+      "why": "Pleiades 572637979: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/572637979)"
+    },
+    {
+      "name": "Torricelli",
+      "why": "Pleiades 442830: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442830)"
+    },
+    {
+      "name": "Zeus Aglaios (temple)",
+      "why": "Pleiades 442859: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442859)"
+    },
+    {
+      "name": "Pizzica",
+      "why": "Pleiades 442723: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442723)"
+    },
+    {
+      "name": "Oplontis",
+      "why": "Pleiades 432992: a villa site buried in AD 79; Pleiades attests it only for 330 to 30 BC and after, and a villa is not a town (https://pleiades.stoa.org/places/432992)"
+    },
+    {
+      "name": "Chiauci",
+      "why": "Pleiades 432778: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/432778)"
+    },
+    {
+      "name": "Ponte delle Monache sanctuary",
+      "why": "Pleiades 353831205: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/353831205)"
+    },
+    {
+      "name": "Mesagne",
+      "why": "Pleiades 442655: no ancient name is recorded; the title is the modern name of the findspot, which a chart of 216 BC lettered in Latin cannot carry (https://pleiades.stoa.org/places/442655)"
+    },
+    {
+      "name": "Stationed in front",
+      "why": "A pencil caption in cannae_216bc__carthaginian (a labelled gesture point), not a place."
+    },
+    {
+      "name": "Aesernia",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Casilinum",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Atella",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Bovianum",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Caiatia",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Telesia",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Allifae",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Abella",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Stabiae",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Beneventum",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC (the reviewer recalled Livy and Polybius but did not re-read them). Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Al(l)ifae",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC. Cut, not hedged: restore with a cited passage."
+    },
+    {
+      "name": "Atella (Campania)",
+      "why": "Pleiades attests it only for 330-30 BC and no source was read that shows it standing in 216 BC. Cut, not hedged: restore with a cited passage."
+    }
+  ],
+  "add": [
+    {
+      "name": "Tarentum",
+      "lat": 40.47378,
+      "lon": 17.23304,
+      "kind": "CITY",
+      "source": "https://pleiades.stoa.org/places/442810 (Taras/Tarentum, names attested 750 BC onward; left out by the script only because Pleiades marks its representative point 'rough')"
+    },
+    {
+      "name": "Rome",
+      "lat": 41.88986,
+      "lon": 12.49168,
+      "kind": "CITY",
+      "source": "https://pleiades.stoa.org/places/423025 (Roma, representative point, marked 'rough'); named in cannae_216bc__roman. It lies just west of the drawn surround (12.5 E)"
+    }
+  ]
+}

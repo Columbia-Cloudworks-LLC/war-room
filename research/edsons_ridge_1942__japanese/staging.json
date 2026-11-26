@@ -1,0 +1,444 @@
+{
+ "briefingId": "edsons_ridge_1942__japanese",
+ "places": {
+  "rabaul": {
+   "lat": -4.2003,
+   "lon": 152.1631,
+   "label": "Rabaul"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_orders",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The orders and the plan",
+   "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Orders and plan",
+    "lines": [
+     "Ordered to reconnoiter and decide: seize the airfield at once, or be reinforced first",
+     "Imperial General Headquarters, mid-August: only 2,000 to 3,000 American troops landed",
+     "Your plan of 6 September: attack at 16:00 on 12 September, from the jungle in the south toward the airfield",
+     "Oka Force: attack from the coastal area toward the west side of the airfield"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal",
+    "nids_battle_guadalcanal_as"
+   ]
+  },
+  {
+   "exhibitId": "doc_force",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The detachment",
+   "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "The detachment",
+    "lines": [
+     "35th Brigade and the 124th Infantry: more than 6,000 men",
+     "Kawaguchi: landed near Tasimboko with the Ichiki rear echelon and the 1st and 3d Battalions, 124th Infantry",
+     "Oka: 2d Battalion, 124th Infantry, landed west of Lunga Point near Kokumbona",
+     "Plan: envelop the Lunga defences from the west, south and east, with air and naval support",
+     "From about 2 September: a trail cut by hand from Tasimboko through the jungle toward a point south of the airfield, to escape observation",
+     "Artillery and most supplies left behind: they could not be hauled over the trail",
+     "One of four battalions detailed to divert along the Tenaru: about 2,500 men for the main assault",
+     "Entered the action with only a few days' rations"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal",
+    "nids_battle_guadalcanal_as",
+    "npshistory_from_makin_bougainville"
+   ]
+  },
+  {
+   "exhibitId": "doc_tasimboko",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Tasimboko, 8 September",
+   "caption": "Set out for this briefing from the Marine, Army and Japanese official histories' accounts; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Tasimboko",
+    "lines": [
+     "8 September: the Americans land at Tasimboko",
+     "The brigade had advanced inland; a rearguard of about 300 men held the village and the supply dumps",
+     "A powerful radio station wrecked",
+     "Stockpiled: food, ammunition and weapons up to 75mm artillery pieces; destroyed or carried off",
+     "The Japanese appear to have thought the landing a fresh body of reinforcements"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal",
+    "nids_battle_guadalcanal_as",
+    "npshistory_from_makin_bougainville_2"
+   ]
+  }
+ ],
+ "beats": {
+  "intel_orders": [
+   {
+    "focus": [
+     "site_field"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "seize it now, or reinforce first"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_enemy"
+      }
+     ],
+     "note": "Tokyo's estimate: 2,000 to 3,000",
+     "earlier": "mid-August"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SIGNAL",
+     "refs": [
+      "@rabaul"
+     ],
+     "earlier": "the sixth",
+     "note": "your plan, to the army"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "site_ridge"
+      },
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "earlier": "plan of the sixth",
+     "note": "16:00 on the twelfth"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "site_oka"
+      },
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "earlier": "plan of the sixth",
+     "note": "Oka: toward the west side"
+    },
+    "exhibit": {
+     "exhibitId": "doc_orders",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_orders"
+    }
+   }
+  ],
+  "ops_brigade": [
+   {
+    "focus": [
+     "zone_main"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "note": "landed near Tasimboko",
+     "earlier": "at the landing"
+    },
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SPAN",
+     "refs": [
+      {
+       "featureId": "site_oka"
+      },
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "earlier": "8 September",
+     "note": "more than thirty miles"
+    },
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_oka"
+      },
+      {
+       "featureId": "site_ridge"
+      }
+     ],
+     "note": "three directions: west, south, east"
+    },
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      3
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      },
+      {
+       "featureId": "zone_main"
+      }
+     ],
+     "earlier": "about 2 September",
+     "note": "trail cut by hand"
+    },
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.4308,
+       "lon": 160.0961,
+       "label": "Tenaru River"
+      }
+     ],
+     "note": "diversion along the Tenaru"
+    },
+    "focus": [
+     "zone_main"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      6
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_force",
+     "highlight": [
+      7
+     ]
+    }
+   }
+  ],
+  "intel_rear": [
+   {
+    "focus": [
+     "site_tasimboko"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_tasimboko"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "note": "the Americans landed",
+     "earlier": "the eighth of September"
+    },
+    "exhibit": {
+     "exhibitId": "doc_tasimboko",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "leg": "BOUND",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      },
+      {
+       "featureId": "zone_main"
+      }
+     ],
+     "earlier": "by the eighth",
+     "note": "brigade already inland"
+    },
+    "exhibit": {
+     "exhibitId": "doc_tasimboko",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_tasimboko",
+     "highlight": [
+      2
+     ]
+    },
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "earlier": "the eighth of September",
+     "note": "radio station wrecked"
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_tasimboko",
+     "highlight": [
+      3
+     ]
+    },
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "earlier": "the eighth of September",
+     "note": "stores destroyed or carried off"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      }
+     ],
+     "note": "thought to be fresh reinforcements"
+    },
+    "exhibit": {
+     "exhibitId": "doc_tasimboko",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "MOVE",
+     "refs": [
+      {
+       "featureId": "site_tasimboko"
+      },
+      {
+       "featureId": "zone_main"
+      }
+     ],
+     "earlier": "about 2 September",
+     "note": "the base you marched from"
+    },
+    "exhibit": {
+     "exhibitId": "doc_tasimboko"
+    }
+   }
+  ]
+ }
+}

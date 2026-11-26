@@ -1,0 +1,352 @@
+{
+  "comment": "The Natal-Zululand border on the Buffalo (Mzinyathi), January 1879: Helpmekaar, Rorke's Drift, Isandlwana, the Mangeni and the country east to oNdini (Ulundi). ANACHRONISM: every line is the MODERN OpenStreetMap alignment of a wagon road or river that existed in 1879; printed names are period names. The roads of 1879 were unmetalled wagon tracks and no survey of them is used here: the modern district roads only stand near their line, and each 'note' says where they are known to part from it (the bridge near the drift, the road north of Isandlwana hill rather than over the nek, the tarred R68/R66 for the track to Ulundi). There were no railways here in 1879 (the Ulundi coal line is modern), so none are drawn. Modern roads, farm dams, plantations, towns (Nqutu, Babanango, Ulundi and Melmoth were all founded after the war) and Lake Phobane (the Goedertrouw Dam on the Mhlathuze, about 28.765 S 31.43 E in the south-east corner, which drowns that valley: its contours there are the modern water level) are left out. The Batshe and the Ngwebeni have no name in OpenStreetMap: they are picked by way id and identified by the GeoNames stream points 1020847 (Batshe, alt. Ibashe) and 970901 (Ngwebeni) at their mouths. The Manzimnyama is not drawn: OSM has no stream of that name. Relief (AWS Terrain Tiles, SRTM) is taken as unchanged; the 'closed depressions' the script reports in the Rorke's Drift box are pools in the bed of the Buffalo, not pits.",
+  "theaterId": "ZULULAND_BORDER",
+  "bounds": {
+    "west": 30.2,
+    "east": 31.5,
+    "south": -28.8,
+    "north": -28.05
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 250,
+      "indexEvery": 500,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 15
+  },
+  "lineTolerance": 40,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 100,
+    "indexEvery": 500,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.1,
+    "tolerance": 110,
+    "minLength": 1500
+  },
+  "details": [
+    {
+      "name": "Rorke's Drift: the mission, Shiyane (Oscarberg) and the drift on the Buffalo",
+      "bounds": {
+        "west": 30.505,
+        "east": 30.575,
+        "south": -28.385,
+        "north": -28.33
+      },
+      "lineTolerance": 4,
+      "contours": {
+        "tileZoom": 14,
+        "interval": 10,
+        "indexEvery": 500,
+        "minZoom": 6,
+        "indexMinZoom": 4,
+        "smooth": 1.2,
+        "tolerance": 6,
+        "minLength": 200
+      }
+    },
+    {
+      "name": "Isandlwana, the Nqutu plateau edge and the ground down to Fugitives' Drift",
+      "bounds": {
+        "west": 30.575,
+        "east": 30.72,
+        "south": -28.42,
+        "north": -28.3
+      },
+      "lineTolerance": 8,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 20,
+        "indexEvery": 500,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.4,
+        "tolerance": 14,
+        "minLength": 400
+      }
+    }
+  ],
+  "roads": [
+    {
+      "name": "Helpmekaar road",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "R33"
+        },
+        {
+          "way": 24304763
+        },
+        {
+          "way": 750754659
+        },
+        {
+          "way": 362712293
+        },
+        {
+          "way": 362712294
+        },
+        {
+          "ref": "P53"
+        },
+        {
+          "ref": "P190"
+        }
+      ],
+      "route": [
+        [
+          30.5855325,
+          -29.2492942
+        ],
+        [
+          30.5898882,
+          -29.065266
+        ],
+        [
+          30.4461448,
+          -28.7482849
+        ],
+        [
+          30.41985,
+          -28.44227
+        ],
+        [
+          30.53577,
+          -28.35877
+        ]
+      ],
+      "note": "The wagon road of the centre column's line of communication: Pietermaritzburg, Greytown, Helpmekaar, then down the Biggarsberg to the mission at Rorke's Drift. From the southern edge of the margined sheet to Helpmekaar it follows the modern R33 through Greytown, over the Mooi at Keate's Drift and the Tugela at Tugela Ferry, and up past Pomeroy; that the road ran there in January 1879 is from the Narrative of the Field Operations connected with the Zulu War of 1879 (https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt): 'Durban, Pietermaritzburg, Greytown, Helpmakaar, 155 miles' and 'The road from Greytown to Helpmakaar was not in general use, and, to make it practicable, ponts had to be placed on the Mooi and Tugela rivers'. The R33 is a tarred, graded twentieth-century road: it stands for the corridor only, its river crossings are today's bridges, not the ponts, and distances must not be measured along it. From Helpmekaar on: modern district roads P53 (from the R33 at Helpmekaar) and P190, ended where P190 passes about 110 m from the mission buildings. The modern roads are graded and may leave the 1879 track by some hundreds of metres on the descent."
+    },
+    {
+      "name": "Wagon track to Isandlwana",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "ref": "P190"
+        },
+        {
+          "ref": "D30"
+        },
+        {
+          "ref": "P372"
+        }
+      ],
+      "route": [
+        [
+          30.53577,
+          -28.35877
+        ],
+        [
+          30.53782,
+          -28.34633
+        ],
+        [
+          30.66048,
+          -28.34449
+        ]
+      ],
+      "note": "Nearest modern alignment only. From the mission back along P190 to the D30 turning, D30 over today's road bridge on the Buffalo (OSM way 195337105, about where the drift and ponts were; no ford is mapped), up the Zulu bank and over the Batshe (bridge, way 509182701), then P372 south-east over the Manzimnyama (bridge, way 509182691) to the L1333 turning north-east of Isandlwana. The modern road passes about 700 m north of the nek and round the north of the hill; the track of 1879 crossed the nek south of the hill. Between the drift and the Batshe it also swings farther north than the old track is drawn on period maps. Not carried past Isandlwana: the track on toward the Isipezi hill and Ulundi has no modern road on its line, and no free online survey of it was found."
+    }
+  ],
+  "streams": [
+    {
+      "name": "Buffalo River (Mzinyathi)",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Buffalo River"
+        }
+      ],
+      "note": "OSM 'Buffalo River' (name:zu uMzinyathi), relation 2628935; modern channel."
+    },
+    {
+      "name": "Tugela River",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Tugela River"
+        }
+      ],
+      "note": "OSM 'Tugela River', relation 2627078; the part inside the frame."
+    },
+    {
+      "name": "White Mfolozi",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "White Mfolozi River"
+        },
+        {
+          "name": "Wit Umfolozi"
+        }
+      ],
+      "note": "OSM 'White Mfolozi River', relation 2778921 (the 'White Umvolosi' of 1879). Its upper course above 30.82 E is named 'Wit Umfolozi' in OSM and is selected with it, so the river carries one name."
+    },
+    {
+      "name": "Batshe",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "way": 775888982
+        }
+      ],
+      "note": "Unnamed OSM stream, way 775888982, which joins the Buffalo at 28.3517 S 30.5718 E, 130 m from GeoNames 1020847 'Batshe' (stream; alt. Ibashe; the 'Bashee' of 1879)."
+    },
+    {
+      "name": "Ngwebeni",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "way": 188954142
+        }
+      ],
+      "note": "Unnamed OSM river, way 188954142, rising by the hamlet OSM names Ngwebini (node 262713409) and ending 900 m from GeoNames 970901 'Ngwebeni' (stream)."
+    },
+    {
+      "name": "Mangeni",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Mangeni"
+        }
+      ],
+      "note": "OSM river 'Mangeni', way 263349906, from above the falls (node 2689692104) to the Buffalo."
+    },
+    {
+      "name": "Blood River (Ncome)",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Bloedrivier"
+        }
+      ],
+      "note": "OSM 'Bloedrivier' (the Afrikaans name). The British of 1879 wrote 'Blood river' (Narrative of the Field Operations, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt: 'the left bank of the Blood river, claimed by the Zulus'); Ncome is its Zulu name, given as for the Buffalo."
+    },
+    {
+      "name": "Black Mfolozi",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Black Umfolozi"
+        }
+      ],
+      "note": "OSM 'Black Umfolozi' (the 'Black Umvolosi' of the 1879 Narrative, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt); spelt to match the White Mfolozi."
+    },
+    {
+      "name": "Mhlathuze",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Mhlatuze"
+        },
+        {
+          "name": "Mhatuze River"
+        }
+      ],
+      "note": "OSM spells the one river 'Mhlatuze' above Lake Phobane and 'Mhatuze River' below it (the 'Umhlatoosi' of the 1879 Narrative, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt). Modern channel; Lake Phobane (the Goedertrouw Dam) is not drawn."
+    },
+    {
+      "name": "Bushman's River",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Bushman's River"
+        },
+        {
+          "name": "Bushmans River"
+        }
+      ],
+      "note": "OSM carries both spellings on the one river through Estcourt."
+    },
+    {
+      "name": "Klip River",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Klipriver"
+        }
+      ],
+      "note": "OSM 'Klipriver', the river of Ladysmith (English form). The other 'Kliprivier' in the north-west corner is a different river, in the Free State, and keeps its OSM name."
+    },
+    {
+      "name": "Wasbank",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Wasbank"
+        },
+        {
+          "name": "Washbank River"
+        }
+      ],
+      "note": "OSM carries both spellings on the one river."
+    },
+    {
+      "name": "Bloukrans River",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Bloukrans River"
+        },
+        {
+          "name": "Bloukransrivier"
+        }
+      ],
+      "note": "OSM carries the English and the Afrikaans form on the one river."
+    },
+    {
+      "name": "Umvoti",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Mvoti"
+        },
+        {
+          "name": "Umvoti River"
+        }
+      ],
+      "note": "OSM 'Mvoti' and, above Greytown, 'Umvoti River': one river, printed under the colonial spelling (Umvoti county; 'Umvoti' in the 1879 Narrative, https://archive.org/download/zuluwar1879/ZuluWar1879_djvu.txt)."
+    },
+    {
+      "name": "Wilge River",
+      "minZoom": 2,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Wilge River"
+        },
+        {
+          "name": "Wilgerivier"
+        }
+      ],
+      "note": "OSM carries the English and the Afrikaans form on the one river (Free State side of the Drakensberg)."
+    }
+  ]
+}

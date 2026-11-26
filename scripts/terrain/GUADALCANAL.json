@@ -1,0 +1,151 @@
+{
+  "comment": "Guadalcanal, August to November 1942. ANACHRONISM: every stream is the MODERN OpenStreetMap channel of a river the 1942 sources name, printed under the name the official histories use (Lunga, Tenaru, Matanikau, Nalimbiu, Poha; 'Alligator Creek' is the tidal stream the Marines of 1942 wrongly called the Tenaru, and which the histories also call the Ilu). River mouths and bars on this coast shift. No roads are drawn: the 1942 coastal track and plantation roads are not the modern Honiara road network, and Honiara itself did not exist. Woods, plantations and built-up areas are left out. Relief (AWS Terrain Tiles) is taken as unchanged, which around Henderson Field (now Honiara International Airport) and Honiara is only roughly true. Automatic streams are in effect off (minLengthKm 25): the five OpenStreetMap rivers of 10 km and more that the config does not name (Tenavatu River, Sutakama River, Kwari'ekwa River on Malaita, Galili on Santa Isabel, and 'Riverway1' on San Cristobal, a mapper's placeholder) carry modern names no 1942 source of the briefings uses.",
+  "theaterId": "GUADALCANAL",
+  "bounds": {
+    "west": 159.45,
+    "east": 160.95,
+    "south": -9.98,
+    "north": -8.85
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 500,
+      "indexEvery": 500,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 25
+  },
+  "lineTolerance": 60,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 250,
+    "indexEvery": 500,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 110,
+    "minLength": 4000
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Lunga perimeter",
+      "bounds": {
+        "west": 159.93,
+        "east": 160.17,
+        "south": -9.5,
+        "north": -9.385
+      },
+      "lineTolerance": 6,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 10,
+        "indexEvery": 500,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.6,
+        "tolerance": 11,
+        "minLength": 700
+      }
+    },
+    {
+      "name": "Pocket of detail round Rabaul, which a briefing names from afar",
+      "bounds": {
+        "west": 151.94,
+        "east": 152.38,
+        "south": -4.34,
+        "north": -4.06
+      },
+      "lineTolerance": 60,
+      "contours": {
+        "tileZoom": 10,
+        "interval": 250,
+        "indexEvery": 500,
+        "minZoom": 2,
+        "indexMinZoom": 1,
+        "smooth": 1.2,
+        "tolerance": 110,
+        "minLength": 4000
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Lunga",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Lungga River"
+        }
+      ],
+      "note": "OSM 'Lungga River', modern channel."
+    },
+    {
+      "name": "Tenaru",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Tenaru River"
+        }
+      ],
+      "note": "OSM 'Tenaru River', modern channel: the true Tenaru, east of the 1942 perimeter."
+    },
+    {
+      "name": "Alligator Creek",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Aligator Creek"
+        }
+      ],
+      "note": "OSM 'Aligator Creek' (sic): the tidal stream at the east end of the August 1942 perimeter, the Ilu of the official histories and the 'Tenaru' of the Marines' map."
+    },
+    {
+      "name": "Matanikau",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Mataniko River"
+        }
+      ],
+      "note": "OSM 'Mataniko River', modern channel through Honiara."
+    },
+    {
+      "name": "Nalimbiu",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Ngalibiu River"
+        }
+      ],
+      "note": "OSM 'Ngalibiu River', modern channel."
+    },
+    {
+      "name": "Poha",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "Poha River"
+        }
+      ],
+      "note": "OSM 'Poha River', modern channel."
+    }
+  ]
+}

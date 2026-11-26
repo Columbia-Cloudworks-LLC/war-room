@@ -1,0 +1,3980 @@
+{
+ "briefingId": "verdun_right_bank_1916__french",
+ "places": {
+  "verdun": {
+   "lat": 49.1589,
+   "lon": 5.3867,
+   "label": "Verdun",
+   "from": "gazetteer.md"
+  },
+  "dugny": {
+   "lat": 49.1075,
+   "lon": 5.3859,
+   "label": "Dugny",
+   "from": "gazetteer.md"
+  },
+  "souilly": {
+   "lat": 49.0277,
+   "lon": 5.2858,
+   "label": "Souilly",
+   "from": "gazetteer.md"
+  },
+  "barleduc": {
+   "lat": 48.7713,
+   "lon": 5.1624,
+   "label": "Bar-le-Duc",
+   "from": "gazetteer.md"
+  },
+  "regret": {
+   "lat": 49.137834,
+   "lon": 5.337751,
+   "label": "Fort de Regret",
+   "from": "gazetteer.md"
+  },
+  "samogneux": {
+   "lat": 49.25438,
+   "lon": 5.33782,
+   "label": "Samogneux",
+   "from": "gazetteer.md"
+  },
+  "talou_n": {
+   "lat": 49.2405,
+   "lon": 5.3495,
+   "label": "North slope of the Côte du Talou",
+   "from": "approximate: 700 m north of the gazetteer's Côte du Talou, on the way from Samogneux (rp_talou_flank)"
+  },
+  "south_louvemont": {
+   "lat": 49.2245,
+   "lon": 5.3985,
+   "label": "South of Louvemont",
+   "from": "approximate: the Crown Prince's 'south of Louvemont' (rp_cp_26), 1.5 km south of the gazetteer's village"
+  },
+  "fosses": {
+   "lat": 49.250034,
+   "lon": 5.429588,
+   "label": "Fosses wood",
+   "from": "gazetteer.md"
+  },
+  "fort": {
+   "lat": 49.2168,
+   "lon": 5.4388,
+   "label": "Fort Douaumont",
+   "from": "gazetteer.md"
+  },
+  "fort_vaux": {
+   "lat": 49.200492,
+   "lon": 5.470162,
+   "label": "Fort Vaux",
+   "from": "npm run -s gaz -- find VERDUN \"Fort de Vaux\" (way/246015001)"
+  },
+  "ornes": {
+   "lat": 49.252814,
+   "lon": 5.471827,
+   "label": "Ornes",
+   "from": "gazetteer.md"
+  },
+  "vacherauville": {
+   "lat": 49.22068,
+   "lon": 5.35964,
+   "label": "Vacherauville",
+   "from": "gazetteer.md"
+  },
+  "cumieres": {
+   "lat": 49.2321,
+   "lon": 5.2805,
+   "label": "Cumières",
+   "from": "npm run -s gaz -- find VERDUN Cumières (node/1708015706)"
+  },
+  "chattancourt": {
+   "lat": 49.217652,
+   "lon": 5.269412,
+   "label": "Chattancourt",
+   "from": "npm run -s gaz -- find VERDUN Chattancourt (node/1133123764)"
+  },
+  "left_guns": {
+   "lat": 49.2249,
+   "lon": 5.275,
+   "label": "Between Cumières and Chattancourt",
+   "from": "midpoint of the two gazetteer points (rp_talou_flank)"
+  },
+  "marre": {
+   "lat": 49.195732,
+   "lon": 5.314753,
+   "label": "Fort de Marre",
+   "from": "npm run -s gaz -- find VERDUN \"Fort de Marre\" (way/417167495)"
+  },
+  "woevre": {
+   "lat": 49.13,
+   "lon": 5.62,
+   "label": "Woëvre lowlands",
+   "from": "gazetteer.md (approximate: the sources name a region)"
+  },
+  "woevre_view": {
+   "lat": 49.17,
+   "lon": 5.53,
+   "label": "The Woëvre below the heights",
+   "from": "camera only"
+  },
+  "command_view": {
+   "lat": 49.1,
+   "lon": 5.36,
+   "label": "Souilly to Verdun",
+   "from": "camera only"
+  },
+  "road_view": {
+   "lat": 48.965,
+   "lon": 5.275,
+   "label": "The road from Bar-le-Duc",
+   "from": "camera only"
+  },
+  "issoncourt": {
+   "lat": 48.967148,
+   "lon": 5.286146,
+   "label": "Issoncourt",
+   "from": "npm run -s gaz -- find VERDUN Issoncourt (node/1131662711)"
+  },
+  "heippes": {
+   "lat": 48.993997,
+   "lon": 5.293798,
+   "label": "Heippes",
+   "from": "npm run -s gaz -- find VERDUN Heippes (node/1590064954)"
+  },
+  "lemmes": {
+   "lat": 49.066454,
+   "lon": 5.285635,
+   "label": "Lemmes",
+   "from": "npm run -s gaz -- find VERDUN Lemmes (node/294112446)"
+  },
+  "haumont": {
+   "lat": 49.278249,
+   "lon": 5.352506,
+   "label": "Haumont",
+   "from": "npm run -s gaz -- find VERDUN Haumont (node/6192635024)"
+  },
+  "caures": {
+   "lat": 49.271002,
+   "lon": 5.394268,
+   "label": "Bois des Caures",
+   "from": "npm run -s gaz -- find VERDUN Caures (node/3757008557)"
+  },
+  "herbebois": {
+   "lat": 49.265376,
+   "lon": 5.450514,
+   "label": "Herbebois",
+   "from": "npm run -s gaz -- find VERDUN Herbebois (node/6183738893)"
+  },
+  "village": {
+   "lat": 49.218512,
+   "lon": 5.432454,
+   "label": "Douaumont village",
+   "from": "npm run -s gaz -- find VERDUN Douaumont (node/915457762, the destroyed village)"
+  },
+  "first_view": {
+   "lat": 49.262,
+   "lon": 5.39,
+   "label": "The first and second positions",
+   "from": "camera only"
+  },
+  "plateau_view": {
+   "lat": 49.217,
+   "lon": 5.425,
+   "label": "The heights north of Verdun",
+   "from": "camera only: set east of the plateau so the forts clear the legend"
+  },
+  "fire_view": {
+   "lat": 49.262,
+   "lon": 5.425,
+   "label": "The first position",
+   "from": "camera only"
+  },
+  "second_view": {
+   "lat": 49.242,
+   "lon": 5.395,
+   "label": "The second and intermediate lines",
+   "from": "camera only"
+  },
+  "talou_view": {
+   "lat": 49.231,
+   "lon": 5.345,
+   "label": "The Côte du Talou and the left-bank batteries",
+   "from": "camera only"
+  },
+  "concentration": {
+   "lat": 49.301,
+   "lon": 5.443,
+   "label": "Damvillers, Ville, Azannes, Gremilly",
+   "from": "computed mean of the four gazetteer points (gazetteer.md), as the briefing's zone_concentration: the region c204 names for the concentration"
+  },
+  "zw_hardaumont": {
+   "lat": 49.21621,
+   "lon": 5.471,
+   "label": "Z.W. Hardaumont",
+   "from": "position of the work as Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000 draws it (sk06_work_zw_hardaumont)"
+  },
+  "w_f_haumont_a": {
+   "lat": 49.284183,
+   "lon": 5.36221,
+   "label": "First position: Bois d'Haumont",
+   "from": "a vertex of the traced line \"First position: Bois d'Haumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_haumont_b": {
+   "lat": 49.278418,
+   "lon": 5.383352,
+   "label": "First position: Bois d'Haumont",
+   "from": "a vertex of the traced line \"First position: Bois d'Haumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_caures_a_a": {
+   "lat": 49.283422,
+   "lon": 5.404312,
+   "label": "Bois des Caures: line a",
+   "from": "a vertex of the traced line \"Bois des Caures: line a\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_caures_a_b": {
+   "lat": 49.284806,
+   "lon": 5.41074,
+   "label": "Bois des Caures: line a",
+   "from": "a vertex of the traced line \"Bois des Caures: line a\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_herbebois_a": {
+   "lat": 49.27501,
+   "lon": 5.447713,
+   "label": "First position: Herbebois",
+   "from": "a vertex of the traced line \"First position: Herbebois\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_herbebois_b": {
+   "lat": 49.267018,
+   "lon": 5.457548,
+   "label": "First position: Herbebois",
+   "from": "a vertex of the traced line \"First position: Herbebois\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_vii_a": {
+   "lat": 49.296317,
+   "lon": 5.374032,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_vii_b": {
+   "lat": 49.283048,
+   "lon": 5.399442,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_vii_m": {
+   "lat": 49.290731,
+   "lon": 5.388296,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_xviii_a": {
+   "lat": 49.290731,
+   "lon": 5.388296,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_xviii_b": {
+   "lat": 49.289793,
+   "lon": 5.412838,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_xviii_m": {
+   "lat": 49.283048,
+   "lon": 5.399442,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_iii_a": {
+   "lat": 49.287306,
+   "lon": 5.433676,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_iii_b": {
+   "lat": 49.289869,
+   "lon": 5.461359,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "g_iii_m": {
+   "lat": 49.282737,
+   "lon": 5.447007,
+   "label": "German front trench, 21 February",
+   "from": "a vertex of the traced line \"German front trench, 21 February\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_s_samogneux_a": {
+   "lat": 49.25332,
+   "lon": 5.353375,
+   "label": "Second position: Samogneux",
+   "from": "a vertex of the traced line \"Second position: Samogneux\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_samogneux_b": {
+   "lat": 49.25326,
+   "lon": 5.357287,
+   "label": "Second position: Samogneux",
+   "from": "a vertex of the traced line \"Second position: Samogneux\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_beaumont_a": {
+   "lat": 49.255144,
+   "lon": 5.413243,
+   "label": "Second position: south of Beaumont",
+   "from": "a vertex of the traced line \"Second position: south of Beaumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_beaumont_b": {
+   "lat": 49.251682,
+   "lon": 5.405061,
+   "label": "Second position: south of Beaumont",
+   "from": "a vertex of the traced line \"Second position: south of Beaumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_fosses_a": {
+   "lat": 49.251146,
+   "lon": 5.424503,
+   "label": "Second position: Fosses wood",
+   "from": "a vertex of the traced line \"Second position: Fosses wood\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_fosses_b": {
+   "lat": 49.254383,
+   "lon": 5.417154,
+   "label": "Second position: Fosses wood",
+   "from": "a vertex of the traced line \"Second position: Fosses wood\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_louvemont_a": {
+   "lat": 49.23799,
+   "lon": 5.39621,
+   "label": "Louvemont",
+   "from": "a vertex of the traced line \"Louvemont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000)"
+  },
+  "w_louvemont_b": {
+   "lat": 49.23699,
+   "lon": 5.40139,
+   "label": "Louvemont",
+   "from": "a vertex of the traced line \"Louvemont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000)"
+  },
+  "w_westost_a": {
+   "lat": 49.21633,
+   "lon": 5.38544,
+   "label": "Ravine north of Bras",
+   "from": "a vertex of the traced line \"Ravine north of Bras\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_westost_b": {
+   "lat": 49.21998,
+   "lon": 5.40153,
+   "label": "Ravine north of Bras",
+   "from": "a vertex of the traced line \"Ravine north of Bras\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_village_a": {
+   "lat": 49.22009,
+   "lon": 5.43053,
+   "label": "Douaumont village",
+   "from": "a vertex of the traced line \"Douaumont village\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_village_b": {
+   "lat": 49.21665,
+   "lon": 5.43506,
+   "label": "Douaumont village",
+   "from": "a vertex of the traced line \"Douaumont village\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_bras_2_a": {
+   "lat": 49.20681,
+   "lon": 5.39211,
+   "label": "Bras road",
+   "from": "a vertex of the traced line \"Bras road\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_bras_2_b": {
+   "lat": 49.20624,
+   "lon": 5.39491,
+   "label": "Bras road",
+   "from": "a vertex of the traced line \"Bras road\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "foot_line_a": {
+   "lat": 49.188626,
+   "lon": 5.506666,
+   "label": "Foot of the heights (undated line)",
+   "from": "a vertex of the traced line \"Foot of the heights (undated line)\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 8, 1:80,000)"
+  },
+  "foot_line_b": {
+   "lat": 49.16798,
+   "lon": 5.516368,
+   "label": "Foot of the heights (undated line)",
+   "from": "a vertex of the traced line \"Foot of the heights (undated line)\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 8, 1:80,000)"
+  },
+  "foot_line_m": {
+   "lat": 49.174796,
+   "lon": 5.506045,
+   "label": "Foot of the heights (undated line)",
+   "from": "a vertex of the traced line \"Foot of the heights (undated line)\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 8, 1:80,000)"
+  },
+  "w_f_brabant_a": {
+   "lat": 49.274486,
+   "lon": 5.320888,
+   "label": "First position: Brabant",
+   "from": "a vertex of the traced line \"First position: Brabant\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_brabant_b": {
+   "lat": 49.276232,
+   "lon": 5.335627,
+   "label": "First position: Brabant",
+   "from": "a vertex of the traced line \"First position: Brabant\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_caures_c_a": {
+   "lat": 49.274214,
+   "lon": 5.404281,
+   "label": "Bois des Caures: line c",
+   "from": "a vertex of the traced line \"Bois des Caures: line c\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_caures_c_b": {
+   "lat": 49.277727,
+   "lon": 5.427945,
+   "label": "Bois des Caures: line c",
+   "from": "a vertex of the traced line \"Bois des Caures: line c\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_ville_a": {
+   "lat": 49.276947,
+   "lon": 5.427696,
+   "label": "First position: Bois de Ville",
+   "from": "a vertex of the traced line \"First position: Bois de Ville\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_ville_b": {
+   "lat": 49.273278,
+   "lon": 5.452193,
+   "label": "First position: Bois de Ville",
+   "from": "a vertex of the traced line \"First position: Bois de Ville\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_ornes_a": {
+   "lat": 49.257527,
+   "lon": 5.472935,
+   "label": "First position: Ornes",
+   "from": "a vertex of the traced line \"First position: Ornes\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_ornes_b": {
+   "lat": 49.255242,
+   "lon": 5.479779,
+   "label": "First position: Ornes",
+   "from": "a vertex of the traced line \"First position: Ornes\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_haumont_m": {
+   "lat": 49.286014,
+   "lon": 5.375052,
+   "label": "First position: Bois d'Haumont",
+   "from": "a vertex of the traced line \"First position: Bois d'Haumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_caures_a_m": {
+   "lat": 49.285988,
+   "lon": 5.4072,
+   "label": "Bois des Caures: line a",
+   "from": "a vertex of the traced line \"Bois des Caures: line a\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_f_herbebois_m": {
+   "lat": 49.27342,
+   "lon": 5.456584,
+   "label": "First position: Herbebois",
+   "from": "a vertex of the traced line \"First position: Herbebois\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000)"
+  },
+  "w_bras_2_m": {
+   "lat": 49.20624,
+   "lon": 5.39491,
+   "label": "Bras road",
+   "from": "a vertex of the traced line \"Bras road\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_s_samogneux_m": {
+   "lat": 49.25326,
+   "lon": 5.357287,
+   "label": "Second position: Samogneux",
+   "from": "a vertex of the traced line \"Second position: Samogneux\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_beaumont_m": {
+   "lat": 49.254268,
+   "lon": 5.408856,
+   "label": "Second position: south of Beaumont",
+   "from": "a vertex of the traced line \"Second position: south of Beaumont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_s_fosses_m": {
+   "lat": 49.252838,
+   "lon": 5.419762,
+   "label": "Second position: Fosses wood",
+   "from": "a vertex of the traced line \"Second position: Fosses wood\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000)"
+  },
+  "w_louvemont_m": {
+   "lat": 49.23813,
+   "lon": 5.40149,
+   "label": "Louvemont",
+   "from": "a vertex of the traced line \"Louvemont\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000)"
+  },
+  "w_village_m": {
+   "lat": 49.21906,
+   "lon": 5.43493,
+   "label": "Douaumont village",
+   "from": "a vertex of the traced line \"Douaumont village\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  },
+  "w_westost_m": {
+   "lat": 49.21935,
+   "lon": 5.39171,
+   "label": "Ravine north of Bras",
+   "from": "a vertex of the traced line \"Ravine north of Bras\" (Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000)"
+  }
+ },
+ "replay": {
+  "title": "The last days of February",
+  "otherwise": {
+   "text": "History records a different order. At Avize, at 05:45 on 25 February 1916, Castelnau ordered that the Meuse be held on the right bank and the enemy checked there, cost what it may. The enemy, having advanced, would have to move his artillery, and that left the day to organise the fighting positions on the right bank.",
+   "claims": [
+    "c066",
+    "c106",
+    "c314"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "fr_362",
+    "label": "362nd Infantry",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@w_f_haumont_m",
+    "front": [
+     "@w_f_haumont_a",
+     "@w_f_haumont_b"
+    ],
+    "into": "w_f_haumont",
+    "claims": [
+     "c341",
+     "c343"
+    ]
+   },
+   {
+    "forceId": "fr_driant",
+    "label": "Driant's chasseurs",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@w_f_caures_a_m",
+    "front": [
+     "@w_f_caures_a_a",
+     "@w_f_caures_a_b"
+    ],
+    "into": "w_f_caures_a",
+    "claims": [
+     "c337",
+     "c393"
+    ]
+   },
+   {
+    "forceId": "fr_164",
+    "label": "164th Infantry, 2nd battalion",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "position": "@w_f_herbebois_m",
+    "front": [
+     "@w_f_herbebois_a",
+     "@w_f_herbebois_b"
+    ],
+    "into": "w_f_herbebois",
+    "claims": [
+     "c354",
+     "c252",
+     "c290"
+    ]
+   },
+   {
+    "forceId": "fr_left",
+    "label": "Thirtieth Corps",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "featureId": "front_24",
+    "claims": [
+     "c320",
+     "c350",
+     "c123",
+     "rp_no_reserves"
+    ]
+   },
+   {
+    "forceId": "fr_xx",
+    "label": "Twentieth Corps",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "claims": [
+     "c295",
+     "c104",
+     "rp_xx_village",
+     "rp_units_in_line"
+    ]
+   },
+   {
+    "forceId": "fr_i",
+    "label": "Guillaumat's group",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "claims": [
+     "rp_units_in_line"
+    ]
+   },
+   {
+    "forceId": "fr_guns_left",
+    "label": "Left-bank batteries",
+    "allegiance": "FRIENDLY",
+    "kind": "ARTILLERY",
+    "position": "@left_guns",
+    "front": [
+     "@cumieres",
+     "@chattancourt"
+    ],
+    "claims": [
+     "rp_talou_flank",
+     "rp_bazelaire"
+    ]
+   },
+   {
+    "forceId": "fr_marre",
+    "label": "Guns of the Marre ridge",
+    "allegiance": "FRIENDLY",
+    "kind": "ARTILLERY",
+    "position": "@marre",
+    "into": "w_marre",
+    "claims": [
+     "rp_marre_guns",
+     "c142"
+    ]
+   },
+   {
+    "forceId": "fr_woevre",
+    "label": "Woëvre troops",
+    "allegiance": "FRIENDLY",
+    "kind": "INFANTRY",
+    "featureId": "zone_woevre",
+    "claims": [
+     "c279",
+     "c101"
+    ]
+   },
+   {
+    "forceId": "fr_lorries",
+    "label": "Motor service",
+    "allegiance": "FRIENDLY",
+    "kind": "TRANSPORT",
+    "strength": 3900,
+    "counted": "vehicles",
+    "claims": [
+     "rp_motor_service",
+     "c229"
+    ]
+   },
+   {
+    "forceId": "de_vii",
+    "label": "Seventh Reserve Corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@g_vii_m",
+    "front": [
+     "@g_vii_a",
+     "@g_vii_b"
+    ],
+    "into": "w_de_start",
+    "claims": [
+     "c206",
+     "c382",
+     "rp_talou_flank",
+     "rp_cp_endline"
+    ]
+   },
+   {
+    "forceId": "de_xviii",
+    "label": "Eighteenth Corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@g_xviii_m",
+    "front": [
+     "@g_xviii_a",
+     "@g_xviii_b"
+    ],
+    "into": "w_de_start",
+    "claims": [
+     "c206",
+     "rp_louvemont",
+     "c140"
+    ]
+   },
+   {
+    "forceId": "de_iii",
+    "label": "Third Corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "position": "@g_iii_m",
+    "front": [
+     "@g_iii_a",
+     "@g_iii_b"
+    ],
+    "into": "w_de_start",
+    "claims": [
+     "c206",
+     "c366",
+     "c289",
+     "rp_fort_1700"
+    ]
+   },
+   {
+    "forceId": "de_24",
+    "label": "24th Brandenburgers",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "c124",
+     "c311"
+    ]
+   },
+   {
+    "forceId": "de_vres",
+    "label": "Fifth Reserve Corps",
+    "allegiance": "ENEMY",
+    "kind": "INFANTRY",
+    "claims": [
+     "rp_hardaumont"
+    ]
+   },
+   {
+    "forceId": "de_guns",
+    "label": "German heavy guns",
+    "allegiance": "ENEMY",
+    "kind": "ARTILLERY",
+    "strength": 493,
+    "counted": "heavy guns",
+    "position": "@concentration",
+    "claims": [
+     "rp_german_guns",
+     "c204"
+    ]
+   }
+  ],
+  "works": [
+   {
+    "workId": "w_de_start",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "ENEMY",
+    "label": "German front trench, 21 February",
+    "path": [
+     {
+      "lat": 49.284197,
+      "lon": 5.310013
+     },
+     {
+      "lat": 49.28294,
+      "lon": 5.312603
+     },
+     {
+      "lat": 49.283479,
+      "lon": 5.314865
+     },
+     {
+      "lat": 49.28228,
+      "lon": 5.323506
+     },
+     {
+      "lat": 49.280479,
+      "lon": 5.325375
+     },
+     {
+      "lat": 49.281793,
+      "lon": 5.32943
+     },
+     {
+      "lat": 49.282249,
+      "lon": 5.332996
+     },
+     {
+      "lat": 49.284356,
+      "lon": 5.333149
+     },
+     {
+      "lat": 49.285679,
+      "lon": 5.334238
+     },
+     {
+      "lat": 49.287937,
+      "lon": 5.335698
+     },
+     {
+      "lat": 49.287382,
+      "lon": 5.338417
+     },
+     {
+      "lat": 49.288782,
+      "lon": 5.339864
+     },
+     {
+      "lat": 49.290103,
+      "lon": 5.341427
+     },
+     {
+      "lat": 49.28993,
+      "lon": 5.346644
+     },
+     {
+      "lat": 49.289686,
+      "lon": 5.349724
+     },
+     {
+      "lat": 49.29046,
+      "lon": 5.351754
+     },
+     {
+      "lat": 49.291869,
+      "lon": 5.350353
+     },
+     {
+      "lat": 49.293579,
+      "lon": 5.352279
+     },
+     {
+      "lat": 49.293884,
+      "lon": 5.354538
+     },
+     {
+      "lat": 49.294025,
+      "lon": 5.359048
+     },
+     {
+      "lat": 49.295348,
+      "lon": 5.360137
+     },
+     {
+      "lat": 49.295874,
+      "lon": 5.366433
+     },
+     {
+      "lat": 49.295317,
+      "lon": 5.369864
+     },
+     {
+      "lat": 49.296317,
+      "lon": 5.374032
+     },
+     {
+      "lat": 49.295921,
+      "lon": 5.376043
+     },
+     {
+      "lat": 49.295205,
+      "lon": 5.380302
+     },
+     {
+      "lat": 49.293948,
+      "lon": 5.382773
+     },
+     {
+      "lat": 49.293548,
+      "lon": 5.385851
+     },
+     {
+      "lat": 49.292684,
+      "lon": 5.387616
+     },
+     {
+      "lat": 49.290731,
+      "lon": 5.388296
+     },
+     {
+      "lat": 49.290177,
+      "lon": 5.390541
+     },
+     {
+      "lat": 49.289154,
+      "lon": 5.393253
+     },
+     {
+      "lat": 49.287978,
+      "lon": 5.394895
+     },
+     {
+      "lat": 49.286256,
+      "lon": 5.396528
+     },
+     {
+      "lat": 49.283991,
+      "lon": 5.397203
+     },
+     {
+      "lat": 49.283048,
+      "lon": 5.399442
+     },
+     {
+      "lat": 49.283816,
+      "lon": 5.403132
+     },
+     {
+      "lat": 49.286226,
+      "lon": 5.405899
+     },
+     {
+      "lat": 49.287618,
+      "lon": 5.409599
+     },
+     {
+      "lat": 49.288864,
+      "lon": 5.41045
+     },
+     {
+      "lat": 49.289793,
+      "lon": 5.412838
+     },
+     {
+      "lat": 49.288773,
+      "lon": 5.4146
+     },
+     {
+      "lat": 49.287596,
+      "lon": 5.416361
+     },
+     {
+      "lat": 49.286031,
+      "lon": 5.417878
+     },
+     {
+      "lat": 49.285315,
+      "lon": 5.422018
+     },
+     {
+      "lat": 49.284996,
+      "lon": 5.42403
+     },
+     {
+      "lat": 49.286161,
+      "lon": 5.425828
+     },
+     {
+      "lat": 49.286924,
+      "lon": 5.431297
+     },
+     {
+      "lat": 49.287306,
+      "lon": 5.433676
+     },
+     {
+      "lat": 49.287376,
+      "lon": 5.436169
+     },
+     {
+      "lat": 49.287135,
+      "lon": 5.438419
+     },
+     {
+      "lat": 49.285724,
+      "lon": 5.440413
+     },
+     {
+      "lat": 49.284001,
+      "lon": 5.442164
+     },
+     {
+      "lat": 49.283603,
+      "lon": 5.444649
+     },
+     {
+      "lat": 49.282737,
+      "lon": 5.447007
+     },
+     {
+      "lat": 49.284369,
+      "lon": 5.449051
+     },
+     {
+      "lat": 49.28639,
+      "lon": 5.451456
+     },
+     {
+      "lat": 49.28771,
+      "lon": 5.453375
+     },
+     {
+      "lat": 49.28903,
+      "lon": 5.455532
+     },
+     {
+      "lat": 49.28988,
+      "lon": 5.458037
+     },
+     {
+      "lat": 49.289869,
+      "lon": 5.461359
+     },
+     {
+      "lat": 49.291189,
+      "lon": 5.463515
+     },
+     {
+      "lat": 49.290246,
+      "lon": 5.465398
+     },
+     {
+      "lat": 49.289532,
+      "lon": 5.469183
+     },
+     {
+      "lat": 49.287968,
+      "lon": 5.470106
+     },
+     {
+      "lat": 49.285936,
+      "lon": 5.470904
+     },
+     {
+      "lat": 49.283994,
+      "lon": 5.4685
+     },
+     {
+      "lat": 49.282897,
+      "lon": 5.469906
+     },
+     {
+      "lat": 49.285149,
+      "lon": 5.473145
+     },
+     {
+      "lat": 49.281944,
+      "lon": 5.474754
+     },
+     {
+      "lat": 49.279759,
+      "lon": 5.474956
+     },
+     {
+      "lat": 49.278829,
+      "lon": 5.473043
+     },
+     {
+      "lat": 49.277653,
+      "lon": 5.474566
+     },
+     {
+      "lat": 49.276945,
+      "lon": 5.476334
+     },
+     {
+      "lat": 49.275305,
+      "lon": 5.476782
+     },
+     {
+      "lat": 49.273503,
+      "lon": 5.479125
+     },
+     {
+      "lat": 49.27139,
+      "lon": 5.481108
+     },
+     {
+      "lat": 49.269518,
+      "lon": 5.48084
+     },
+     {
+      "lat": 49.267566,
+      "lon": 5.481165
+     },
+     {
+      "lat": 49.266869,
+      "lon": 5.479374
+     },
+     {
+      "lat": 49.264993,
+      "lon": 5.480411
+     },
+     {
+      "lat": 49.263432,
+      "lon": 5.480623
+     },
+     {
+      "lat": 49.262111,
+      "lon": 5.478941
+     },
+     {
+      "lat": 49.26047,
+      "lon": 5.479745
+     },
+     {
+      "lat": 49.260137,
+      "lon": 5.486145
+     },
+     {
+      "lat": 49.25911,
+      "lon": 5.489806
+     },
+     {
+      "lat": 49.258012,
+      "lon": 5.491805
+     },
+     {
+      "lat": 49.258235,
+      "lon": 5.49513
+     },
+     {
+      "lat": 49.259477,
+      "lon": 5.497049
+     }
+    ],
+    "claims": [
+     "c425",
+     "c364",
+     "c421",
+     "c423",
+     "c424"
+    ]
+   },
+   {
+    "workId": "w_f_brabant",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "First position: Brabant",
+    "path": [
+     {
+      "lat": 49.274486,
+      "lon": 5.320888
+     },
+     {
+      "lat": 49.274634,
+      "lon": 5.323382
+     },
+     {
+      "lat": 49.276267,
+      "lon": 5.325069
+     },
+     {
+      "lat": 49.277197,
+      "lon": 5.326864
+     },
+     {
+      "lat": 49.277892,
+      "lon": 5.329129
+     },
+     {
+      "lat": 49.278507,
+      "lon": 5.332105
+     },
+     {
+      "lat": 49.278499,
+      "lon": 5.334359
+     },
+     {
+      "lat": 49.277091,
+      "lon": 5.335641
+     },
+     {
+      "lat": 49.276232,
+      "lon": 5.335627
+     }
+    ],
+    "claims": [
+     "c426",
+     "c417",
+     "c421",
+     "c423",
+     "c424"
+    ],
+    "featureId": "works_first"
+   },
+   {
+    "workId": "w_f_haumont",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "First position: Bois d'Haumont",
+    "path": [
+     {
+      "lat": 49.284183,
+      "lon": 5.36221
+     },
+     {
+      "lat": 49.284489,
+      "lon": 5.364232
+     },
+     {
+      "lat": 49.285415,
+      "lon": 5.36745
+     },
+     {
+      "lat": 49.285249,
+      "lon": 5.370294
+     },
+     {
+      "lat": 49.285397,
+      "lon": 5.372788
+     },
+     {
+      "lat": 49.286014,
+      "lon": 5.375052
+     },
+     {
+      "lat": 49.283668,
+      "lon": 5.376556
+     },
+     {
+      "lat": 49.281947,
+      "lon": 5.377952
+     },
+     {
+      "lat": 49.280218,
+      "lon": 5.38172
+     },
+     {
+      "lat": 49.279199,
+      "lon": 5.383127
+     },
+     {
+      "lat": 49.278418,
+      "lon": 5.383352
+     }
+    ],
+    "claims": [
+     "c427",
+     "c417",
+     "c341"
+    ],
+    "featureId": "works_first_haumont"
+   },
+   {
+    "workId": "w_f_caures_a",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bois des Caures: line a",
+    "path": [
+     {
+      "lat": 49.283422,
+      "lon": 5.404312
+     },
+     {
+      "lat": 49.284664,
+      "lon": 5.40623
+     },
+     {
+      "lat": 49.285988,
+      "lon": 5.4072
+     },
+     {
+      "lat": 49.284806,
+      "lon": 5.41074
+     }
+    ],
+    "claims": [
+     "c428",
+     "c417",
+     "c337"
+    ],
+    "featureId": "works_first_caures"
+   },
+   {
+    "workId": "w_f_caures_b",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bois des Caures: line b",
+    "path": [
+     {
+      "lat": 49.284806,
+      "lon": 5.41074
+     },
+     {
+      "lat": 49.283238,
+      "lon": 5.412969
+     },
+     {
+      "lat": 49.282682,
+      "lon": 5.415807
+     },
+     {
+      "lat": 49.281192,
+      "lon": 5.418037
+     },
+     {
+      "lat": 49.280173,
+      "lon": 5.419444
+     },
+     {
+      "lat": 49.278308,
+      "lon": 5.417278
+     }
+    ],
+    "claims": [
+     "c428",
+     "c417"
+    ]
+   },
+   {
+    "workId": "w_f_caures_c",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bois des Caures: line c",
+    "path": [
+     {
+      "lat": 49.274214,
+      "lon": 5.404281
+     },
+     {
+      "lat": 49.27491,
+      "lon": 5.406428
+     },
+     {
+      "lat": 49.276379,
+      "lon": 5.410485
+     },
+     {
+      "lat": 49.277224,
+      "lon": 5.414651
+     },
+     {
+      "lat": 49.278385,
+      "lon": 5.417398
+     },
+     {
+      "lat": 49.278141,
+      "lon": 5.420478
+     },
+     {
+      "lat": 49.278055,
+      "lon": 5.423087
+     },
+     {
+      "lat": 49.278203,
+      "lon": 5.425581
+     },
+     {
+      "lat": 49.277727,
+      "lon": 5.427945
+     }
+    ],
+    "claims": [
+     "c428",
+     "c417"
+    ],
+    "featureId": "works_first_caures_s"
+   },
+   {
+    "workId": "w_f_ville",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "First position: Bois de Ville",
+    "path": [
+     {
+      "lat": 49.276947,
+      "lon": 5.427696
+     },
+     {
+      "lat": 49.276,
+      "lon": 5.431002
+     },
+     {
+      "lat": 49.274667,
+      "lon": 5.433116
+     },
+     {
+      "lat": 49.273803,
+      "lon": 5.434881
+     },
+     {
+      "lat": 49.274262,
+      "lon": 5.437736
+     },
+     {
+      "lat": 49.273938,
+      "lon": 5.441289
+     },
+     {
+      "lat": 49.273072,
+      "lon": 5.443648
+     },
+     {
+      "lat": 49.272909,
+      "lon": 5.445781
+     },
+     {
+      "lat": 49.273292,
+      "lon": 5.447922
+     },
+     {
+      "lat": 49.273278,
+      "lon": 5.452193
+     }
+    ],
+    "claims": [
+     "c429",
+     "c417"
+    ],
+    "featureId": "works_first_ville"
+   },
+   {
+    "workId": "w_f_herbebois",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "First position: Herbebois",
+    "path": [
+     {
+      "lat": 49.27501,
+      "lon": 5.447713
+     },
+     {
+      "lat": 49.275156,
+      "lon": 5.450681
+     },
+     {
+      "lat": 49.275617,
+      "lon": 5.452824
+     },
+     {
+      "lat": 49.274831,
+      "lon": 5.45459
+     },
+     {
+      "lat": 49.27342,
+      "lon": 5.456584
+     },
+     {
+      "lat": 49.272013,
+      "lon": 5.45751
+     },
+     {
+      "lat": 49.269433,
+      "lon": 5.459011
+     },
+     {
+      "lat": 49.268346,
+      "lon": 5.457214
+     },
+     {
+      "lat": 49.267018,
+      "lon": 5.457548
+     }
+    ],
+    "claims": [
+     "c429",
+     "c417",
+     "c354"
+    ],
+    "featureId": "works_first_herbebois"
+   },
+   {
+    "workId": "w_f_ornes",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 1, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "First position: Ornes",
+    "path": [
+     {
+      "lat": 49.257527,
+      "lon": 5.472935
+     },
+     {
+      "lat": 49.258066,
+      "lon": 5.475079
+     },
+     {
+      "lat": 49.256189,
+      "lon": 5.476472
+     },
+     {
+      "lat": 49.256025,
+      "lon": 5.478842
+     },
+     {
+      "lat": 49.255242,
+      "lon": 5.479779
+     }
+    ],
+    "claims": [
+     "c430",
+     "c417"
+    ],
+    "featureId": "works_first_ornes"
+   },
+   {
+    "workId": "w_s_samogneux",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Second position: Samogneux",
+    "path": [
+     {
+      "lat": 49.25332,
+      "lon": 5.353375
+     },
+     {
+      "lat": 49.25326,
+      "lon": 5.357287
+     }
+    ],
+    "claims": [
+     "c435",
+     "c418",
+     "c420",
+     "c431",
+     "c433",
+     "c434"
+    ],
+    "featureId": "works_second"
+   },
+   {
+    "workId": "w_s_344",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Second position: Côte 344",
+    "path": [
+     {
+      "lat": 49.253623,
+      "lon": 5.368905
+     },
+     {
+      "lat": 49.253602,
+      "lon": 5.364281
+     },
+     {
+      "lat": 49.252504,
+      "lon": 5.362384
+     },
+     {
+      "lat": 49.252342,
+      "lon": 5.36108
+     }
+    ],
+    "claims": [
+     "c436",
+     "c418",
+     "c420"
+    ],
+    "featureId": "works_second_344"
+   },
+   {
+    "workId": "w_s_mormont",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Second position: Mormont farm",
+    "path": [
+     {
+      "lat": 49.252442,
+      "lon": 5.383367
+     },
+     {
+      "lat": 49.250579,
+      "lon": 5.38467
+     }
+    ],
+    "claims": [
+     "c437",
+     "c418",
+     "c420"
+    ],
+    "featureId": "works_second_mormont"
+   },
+   {
+    "workId": "w_s_beaumont",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Second position: south of Beaumont",
+    "path": [
+     {
+      "lat": 49.255144,
+      "lon": 5.413243
+     },
+     {
+      "lat": 49.255132,
+      "lon": 5.410516
+     },
+     {
+      "lat": 49.254268,
+      "lon": 5.408856
+     },
+     {
+      "lat": 49.253403,
+      "lon": 5.406959
+     },
+     {
+      "lat": 49.251682,
+      "lon": 5.405061
+     }
+    ],
+    "claims": [
+     "c438",
+     "c418",
+     "c420"
+    ],
+    "featureId": "works_second_beaumont"
+   },
+   {
+    "workId": "w_s_fosses",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 4, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Second position: Fosses wood",
+    "path": [
+     {
+      "lat": 49.251146,
+      "lon": 5.424503
+     },
+     {
+      "lat": 49.252459,
+      "lon": 5.422132
+     },
+     {
+      "lat": 49.252838,
+      "lon": 5.419762
+     },
+     {
+      "lat": 49.254383,
+      "lon": 5.417154
+     }
+    ],
+    "claims": [
+     "c439",
+     "c418",
+     "c420"
+    ],
+    "featureId": "works_second_fosses"
+   },
+   {
+    "workId": "w_i_talou",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Côte du Talou",
+    "path": [
+     {
+      "lat": 49.23289,
+      "lon": 5.36212
+     },
+     {
+      "lat": 49.2337,
+      "lon": 5.36479
+     },
+     {
+      "lat": 49.2338,
+      "lon": 5.36584
+     }
+    ],
+    "claims": [
+     "c444",
+     "c350",
+     "c440",
+     "c442",
+     "c443"
+    ],
+    "featureId": "works_inter_talou"
+   },
+   {
+    "workId": "w_i_poivre",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Côte du Poivre",
+    "path": [
+     {
+      "lat": 49.22483,
+      "lon": 5.38047
+     },
+     {
+      "lat": 49.22628,
+      "lon": 5.38144
+     },
+     {
+      "lat": 49.22682,
+      "lon": 5.38343
+     },
+     {
+      "lat": 49.22743,
+      "lon": 5.3856
+     },
+     {
+      "lat": 49.22824,
+      "lon": 5.38798
+     },
+     {
+      "lat": 49.22864,
+      "lon": 5.38897
+     }
+    ],
+    "claims": [
+     "c445",
+     "c350",
+     "c320"
+    ],
+    "featureId": "works_intermediate"
+   },
+   {
+    "workId": "w_i_378",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "state": "UNFINISHED",
+    "allegiance": "FRIENDLY",
+    "label": "Louvemont to hill 378",
+    "path": [
+     {
+      "lat": 49.23687,
+      "lon": 5.4021
+     },
+     {
+      "lat": 49.23584,
+      "lon": 5.4042
+     },
+     {
+      "lat": 49.236,
+      "lon": 5.40778
+     },
+     {
+      "lat": 49.23635,
+      "lon": 5.41055
+     },
+     {
+      "lat": 49.23657,
+      "lon": 5.41294
+     },
+     {
+      "lat": 49.23686,
+      "lon": 5.41651
+     }
+    ],
+    "claims": [
+     "c448",
+     "c350",
+     "c409"
+    ],
+    "featureId": "works_inter_378"
+   },
+   {
+    "workId": "w_louvemont",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Louvemont",
+    "path": [
+     {
+      "lat": 49.23799,
+      "lon": 5.39621
+     },
+     {
+      "lat": 49.23813,
+      "lon": 5.40149
+     },
+     {
+      "lat": 49.23699,
+      "lon": 5.40139
+     }
+    ],
+    "claims": [
+     "c447",
+     "c360",
+     "rp_louvemont"
+    ]
+   },
+   {
+    "workId": "w_347",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Point 347",
+    "path": [
+     {
+      "lat": 49.23054,
+      "lon": 5.42017
+     },
+     {
+      "lat": 49.2312,
+      "lon": 5.42404
+     },
+     {
+      "lat": 49.23109,
+      "lon": 5.42673
+     },
+     {
+      "lat": 49.23023,
+      "lon": 5.42942
+     },
+     {
+      "lat": 49.23033,
+      "lon": 5.4321
+     }
+    ],
+    "claims": [
+     "c449",
+     "c410"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_hassoule",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Hassoule",
+    "path": [
+     {
+      "lat": 49.22844,
+      "lon": 5.44277
+     },
+     {
+      "lat": 49.22873,
+      "lon": 5.44505
+     },
+     {
+      "lat": 49.22935,
+      "lon": 5.44873
+     },
+     {
+      "lat": 49.23036,
+      "lon": 5.45159
+     },
+     {
+      "lat": 49.23142,
+      "lon": 5.45377
+     },
+     {
+      "lat": 49.23236,
+      "lon": 5.45594
+     },
+     {
+      "lat": 49.23316,
+      "lon": 5.45812
+     }
+    ],
+    "claims": [
+     "c450",
+     "c410"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_t_douaumont",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "state": "BATTERED",
+    "allegiance": "FRIENDLY",
+    "label": "North of Douaumont village",
+    "path": [
+     {
+      "lat": 49.222,
+      "lon": 5.42027
+     },
+     {
+      "lat": 49.22164,
+      "lon": 5.42416
+     },
+     {
+      "lat": 49.22128,
+      "lon": 5.42804
+     },
+     {
+      "lat": 49.22022,
+      "lon": 5.43056
+     },
+     {
+      "lat": 49.22004,
+      "lon": 5.43283
+     },
+     {
+      "lat": 49.21888,
+      "lon": 5.43463
+     },
+     {
+      "lat": 49.21692,
+      "lon": 5.43564
+     },
+     {
+      "lat": 49.21621,
+      "lon": 5.43636
+     }
+    ],
+    "claims": [
+     "c451",
+     "c419",
+     "c353"
+    ],
+    "featureId": "works_third"
+   },
+   {
+    "workId": "w_t_bras",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "state": "BATTERED",
+    "allegiance": "FRIENDLY",
+    "label": "North of Bras",
+    "path": [
+     {
+      "lat": 49.21768,
+      "lon": 5.38662
+     },
+     {
+      "lat": 49.21839,
+      "lon": 5.3887
+     },
+     {
+      "lat": 49.21795,
+      "lon": 5.39079
+     },
+     {
+      "lat": 49.21813,
+      "lon": 5.39392
+     }
+    ],
+    "claims": [
+     "c446",
+     "c419",
+     "c353"
+    ],
+    "featureId": "works_third_bras"
+   },
+   {
+    "workId": "w_westost",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Ravine north of Bras",
+    "path": [
+     {
+      "lat": 49.21633,
+      "lon": 5.38544
+     },
+     {
+      "lat": 49.21834,
+      "lon": 5.38764
+     },
+     {
+      "lat": 49.21902,
+      "lon": 5.3895
+     },
+     {
+      "lat": 49.21935,
+      "lon": 5.39171
+     },
+     {
+      "lat": 49.21925,
+      "lon": 5.3956
+     },
+     {
+      "lat": 49.21988,
+      "lon": 5.39917
+     },
+     {
+      "lat": 49.21998,
+      "lon": 5.40153
+     }
+    ],
+    "claims": [
+     "c456",
+     "c453",
+     "c455",
+     "c443"
+    ]
+   },
+   {
+    "workId": "w_village",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Douaumont village",
+    "path": [
+     {
+      "lat": 49.22009,
+      "lon": 5.43053
+     },
+     {
+      "lat": 49.22021,
+      "lon": 5.43375
+     },
+     {
+      "lat": 49.21906,
+      "lon": 5.43493
+     },
+     {
+      "lat": 49.21665,
+      "lon": 5.43506
+     }
+    ],
+    "claims": [
+     "c457",
+     "rp_xx_village"
+    ]
+   },
+   {
+    "workId": "w_froideterre",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Froide Terre to Douaumont village",
+    "path": [
+     {
+      "lat": 49.19568,
+      "lon": 5.39195
+     },
+     {
+      "lat": 49.19625,
+      "lon": 5.39422
+     },
+     {
+      "lat": 49.19718,
+      "lon": 5.39666
+     },
+     {
+      "lat": 49.19821,
+      "lon": 5.3991
+     },
+     {
+      "lat": 49.19914,
+      "lon": 5.40154
+     },
+     {
+      "lat": 49.20018,
+      "lon": 5.40398
+     },
+     {
+      "lat": 49.20133,
+      "lon": 5.40607
+     },
+     {
+      "lat": 49.20214,
+      "lon": 5.40781
+     },
+     {
+      "lat": 49.20317,
+      "lon": 5.40956
+     },
+     {
+      "lat": 49.20524,
+      "lon": 5.4113
+     },
+     {
+      "lat": 49.20616,
+      "lon": 5.41305
+     },
+     {
+      "lat": 49.20732,
+      "lon": 5.41513
+     },
+     {
+      "lat": 49.20823,
+      "lon": 5.41688
+     },
+     {
+      "lat": 49.20915,
+      "lon": 5.41896
+     },
+     {
+      "lat": 49.21008,
+      "lon": 5.42106
+     },
+     {
+      "lat": 49.211,
+      "lon": 5.42315
+     },
+     {
+      "lat": 49.2117,
+      "lon": 5.42525
+     },
+     {
+      "lat": 49.2127,
+      "lon": 5.42688
+     },
+     {
+      "lat": 49.21433,
+      "lon": 5.42984
+     },
+     {
+      "lat": 49.21584,
+      "lon": 5.43075
+     },
+     {
+      "lat": 49.21735,
+      "lon": 5.43121
+     },
+     {
+      "lat": 49.21885,
+      "lon": 5.43078
+     },
+     {
+      "lat": 49.22009,
+      "lon": 5.43053
+     }
+    ],
+    "claims": [
+     "c458",
+     "c413"
+    ]
+   },
+   {
+    "workId": "w_bras_1",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bras road",
+    "path": [
+     {
+      "lat": 49.20891,
+      "lon": 5.38478
+     },
+     {
+      "lat": 49.20887,
+      "lon": 5.38723
+     },
+     {
+      "lat": 49.20818,
+      "lon": 5.39019
+     }
+    ],
+    "claims": [
+     "c459",
+     "c246"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_bras_2",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bras road",
+    "path": [
+     {
+      "lat": 49.20681,
+      "lon": 5.39211
+     },
+     {
+      "lat": 49.20624,
+      "lon": 5.39491
+     }
+    ],
+    "claims": [
+     "c460",
+     "c246",
+     "c290"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_bras_3",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bras road",
+    "path": [
+     {
+      "lat": 49.20579,
+      "lon": 5.39752
+     },
+     {
+      "lat": 49.20545,
+      "lon": 5.40014
+     }
+    ],
+    "claims": [
+     "c461",
+     "c246"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_bras_4",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Bras road",
+    "path": [
+     {
+      "lat": 49.20459,
+      "lon": 5.40432
+     },
+     {
+      "lat": 49.20454,
+      "lon": 5.40711
+     }
+    ],
+    "claims": [
+     "c462",
+     "c246"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "w_vaux_south",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 7, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "South of Vaux village",
+    "path": [
+     {
+      "lat": 49.20272,
+      "lon": 5.46412
+     },
+     {
+      "lat": 49.20271,
+      "lon": 5.46676
+     },
+     {
+      "lat": 49.20375,
+      "lon": 5.47007
+     },
+     {
+      "lat": 49.20387,
+      "lon": 5.47234
+     },
+     {
+      "lat": 49.20398,
+      "lon": 5.47478
+     }
+    ],
+    "claims": [
+     "c463",
+     "rp_units_in_line"
+    ]
+   },
+   {
+    "workId": "w_foot",
+    "kind": "TRENCH",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 8, 1:80,000",
+    "allegiance": "FRIENDLY",
+    "label": "Foot of the heights (undated line)",
+    "path": [
+     {
+      "lat": 49.215036,
+      "lon": 5.422571
+     },
+     {
+      "lat": 49.214236,
+      "lon": 5.425792
+     },
+     {
+      "lat": 49.212976,
+      "lon": 5.429451
+     },
+     {
+      "lat": 49.21248,
+      "lon": 5.432691
+     },
+     {
+      "lat": 49.211968,
+      "lon": 5.437331
+     },
+     {
+      "lat": 49.211169,
+      "lon": 5.440552
+     },
+     {
+      "lat": 49.209599,
+      "lon": 5.444659
+     },
+     {
+      "lat": 49.208637,
+      "lon": 5.448804
+     },
+     {
+      "lat": 49.208451,
+      "lon": 5.451596
+     },
+     {
+      "lat": 49.210243,
+      "lon": 5.454276
+     },
+     {
+      "lat": 49.209748,
+      "lon": 5.457516
+     },
+     {
+      "lat": 49.206987,
+      "lon": 5.459448
+     },
+     {
+      "lat": 49.204075,
+      "lon": 5.46137
+     },
+     {
+      "lat": 49.202378,
+      "lon": 5.463367
+     },
+     {
+      "lat": 49.201137,
+      "lon": 5.465393
+     },
+     {
+      "lat": 49.200501,
+      "lon": 5.46769
+     },
+     {
+      "lat": 49.199863,
+      "lon": 5.47022
+     },
+     {
+      "lat": 49.200591,
+      "lon": 5.472834
+     },
+     {
+      "lat": 49.201768,
+      "lon": 5.476177
+     },
+     {
+      "lat": 49.202637,
+      "lon": 5.479735
+     },
+     {
+      "lat": 49.203053,
+      "lon": 5.483031
+     },
+     {
+      "lat": 49.202705,
+      "lon": 5.486746
+     },
+     {
+      "lat": 49.202057,
+      "lon": 5.489977
+     },
+     {
+      "lat": 49.200811,
+      "lon": 5.492469
+     },
+     {
+      "lat": 49.198962,
+      "lon": 5.494457
+     },
+     {
+      "lat": 49.197276,
+      "lon": 5.495521
+     },
+     {
+      "lat": 49.193005,
+      "lon": 5.496658
+     },
+     {
+      "lat": 49.190855,
+      "lon": 5.498394
+     },
+     {
+      "lat": 49.190039,
+      "lon": 5.503016
+     },
+     {
+      "lat": 49.188626,
+      "lon": 5.506666
+     },
+     {
+      "lat": 49.185261,
+      "lon": 5.508327
+     },
+     {
+      "lat": 49.180089,
+      "lon": 5.508474
+     },
+     {
+      "lat": 49.176296,
+      "lon": 5.507772
+     },
+     {
+      "lat": 49.174796,
+      "lon": 5.506045
+     },
+     {
+      "lat": 49.172975,
+      "lon": 5.505698
+     },
+     {
+      "lat": 49.170823,
+      "lon": 5.507668
+     },
+     {
+      "lat": 49.168794,
+      "lon": 5.511981
+     },
+     {
+      "lat": 49.16798,
+      "lon": 5.516368
+     }
+    ],
+    "claims": [
+     "c467",
+     "c419",
+     "c464",
+     "c465",
+     "c466"
+    ]
+   },
+   {
+    "workId": "w_haumont",
+    "kind": "STRONGPOINT",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Haumont: concrete redoubt",
+    "featureId": "sp_haumont",
+    "position": "@haumont",
+    "claims": [
+     "c343",
+     "c380"
+    ]
+   },
+   {
+    "workId": "w_boyau",
+    "kind": "COMMUNICATION",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Boyau de Samogneux",
+    "featureId": "boyau_samogneux",
+    "path": [
+     "@samogneux",
+     "@haumont"
+    ],
+    "claims": [
+     "c342"
+    ]
+   },
+   {
+    "workId": "w_fort",
+    "kind": "FORT",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Fort Douaumont",
+    "featureId": "fort_douaumont",
+    "position": "@fort",
+    "claims": [
+     "c123",
+     "rp_fort_1700"
+    ]
+   },
+   {
+    "workId": "w_vaux",
+    "kind": "FORT",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Fort Vaux",
+    "featureId": "fort_vaux",
+    "position": "@fort_vaux",
+    "claims": [
+     "c419",
+     "rp_units_in_line"
+    ]
+   },
+   {
+    "workId": "w_marre",
+    "kind": "FORT",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Fort de Marre",
+    "position": "@marre",
+    "claims": [
+     "rp_marre_guns"
+    ]
+   },
+   {
+    "workId": "w_hardaumont",
+    "kind": "STRONGPOINT",
+    "basis": "SURVEYED",
+    "tracedFrom": "Reichsarchiv, Der Weltkrieg 1914 bis 1918, Band 10 (1936), Skizze 6, 1:40,000",
+    "allegiance": "FRIENDLY",
+    "label": "Hardaumont redoubt (Z.W. Hardaumont)",
+    "position": "@zw_hardaumont",
+    "claims": [
+     "c452",
+     "rp_hardaumont"
+    ]
+   },
+   {
+    "workId": "w_herbebois_wood",
+    "kind": "RUINS",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Herbebois: felled",
+    "featureId": "ruins_herbebois",
+    "position": "@herbebois",
+    "radiusKm": 0.7,
+    "unbuilt": true,
+    "claims": [
+     "c403",
+     "c404"
+    ]
+   },
+   {
+    "workId": "w_bty_gremilly",
+    "kind": "BATTERY",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "ENEMY",
+    "label": "German heavy batteries",
+    "position": "@concentration",
+    "claims": [
+     "c204"
+    ]
+   },
+   {
+    "workId": "w_bty_cumieres",
+    "kind": "BATTERY",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Batteries at Cumières",
+    "position": "@cumieres",
+    "claims": [
+     "rp_talou_flank"
+    ]
+   },
+   {
+    "workId": "w_bty_chattancourt",
+    "kind": "BATTERY",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "FRIENDLY",
+    "label": "Batteries at Chattancourt",
+    "position": "@chattancourt",
+    "claims": [
+     "rp_talou_flank"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "title": "Four days of fire",
+    "when": "21 to 24 February",
+    "light": "DAY",
+    "conditions": [
+     "SNOW_LYING"
+    ],
+    "frame": {
+     "center": "@first_view",
+     "spanKm": 17
+    },
+    "shots": [
+     {
+      "text": "Four days before the order, on the twenty-first of February, close to five hundred German heavy guns opened on the French first position, from Brabant to Ornes. By noon Verdun knew its trenches were wrecked, the woods hacked to pieces, the shelters smashed in. Tear-gas shells fell on the one communication trench up from Samogneux.",
+      "caveat": "The 362nd Infantry's war diary records ordinary and lachrymatory shells on the boyau de Samogneux and the ravine on the 21st: the cloud drawn along that trench is tear gas, and its extent is a reconstruction. Madelin, then at the Verdun headquarters, for the news at noon; the official account Jollivet prints says the first lines were levelled; the 362nd Infantry's outposts telephoned at 07:30 that heavy-calibre shells were falling on the first line and the support line. The Reichsarchiv counts 493 heavy guns in the three attack sectors; Bidou has the heaviest massed in the Gremilly wood, which no source used here locates: Gremilly village lies on the German front trench of the sketch, so the batteries are drawn behind it, in the region Bidou gives for the whole concentration (Damvillers, Ville, Azannes, Gremilly). The Mémorial de Verdun says the positions were turned over to a depth of 5 kilometres. The trenches are traced from sketch 1 of the German official history (1936), which prints the German starting position in blue and French lines in red without a legend entry for the red; where each shell fell is not recorded.",
+      "claims": [
+       "c417",
+       "c376",
+       "c375",
+       "c377",
+       "rp_german_guns",
+       "c204",
+       "c388",
+       "c378",
+       "c342"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "fr_362"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_driant"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_164"
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_brabant_a",
+         "@w_f_brabant_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_haumont_a",
+         "@w_f_haumont_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_caures_a_a",
+         "@w_f_caures_a_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_caures_c_a",
+         "@w_f_caures_c_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_ville_a",
+         "@w_f_ville_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_herbebois_a",
+         "@w_f_herbebois_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_ornes_a",
+         "@w_f_ornes_b"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_brabant_b",
+         "@w_f_haumont_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_haumont_b",
+         "@w_f_caures_a_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_caures_a_b",
+         "@w_f_caures_c_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_caures_c_b",
+         "@w_f_ville_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_ville_b",
+         "@w_f_herbebois_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_herbebois_b",
+         "@w_f_ornes_a"
+        ],
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@samogneux",
+         "@haumont"
+        ],
+        "radiusKm": 0.25,
+        "weight": "HARASSING",
+        "weapon": "GAS_SHELLS",
+        "start": 0.25,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_brabant",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_haumont",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_caures_a",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_caures_b",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_caures_c",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_ville",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_herbebois",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_f_ornes",
+        "state": "LEVELLED",
+        "start": 0.6,
+        "end": 1
+       }
+      ],
+      "tally": [
+       {
+        "label": "German heavy guns, attack sectors",
+        "value": "493",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "In the Caures wood Colonel Driant's chasseurs held small works of gabions behind a belt of wire. On the second day German pioneers burned the abatis with flamethrowers. Driant and a hundred and twenty chasseurs made their last stand on the fallback line, and about 15:00 a German regiment carried one of its works and cut off the centre, where Driant was left with eighty survivors.",
+      "caveat": "The Chemins de mémoire account (Ministère des Armées): grand'gardes on the northern edge behind continuous wire, the S works, the R line; R3 fell about 15:00 on the 22nd, leaving Driant with 80 survivors. The Musée de l'Armée says some 80,000 shells are believed to have fallen on the wood, 3 kilometres by 800 metres, on the 21st, which is drawn as heavy fire, not drumfire: the account does not use the word. That account was read through a summarising fetch, has no second publisher, and dates the second day only as 'le lendemain'; the shell count rests on the one museum page. The S and R works have no known coordinates and are not drawn: the chasseurs are shown on the line the German sketch letters a, in the north of the wood, which no source equates with the grand'gardes.",
+      "claims": [
+       "c337",
+       "c338",
+       "c339",
+       "c387",
+       "c392",
+       "c393",
+       "c394"
+      ],
+      "frame": {
+       "center": "@caures",
+       "spanKm": 7
+      },
+      "events": [
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "front": [
+         "@w_f_caures_a_m",
+         "@caures"
+        ],
+        "radiusKm": 0.8,
+        "weight": "HEAVY",
+        "start": 0,
+        "end": 0.35
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_xviii",
+        "to": "@w_f_caures_a_m",
+        "front": [
+         "@w_f_caures_a_a",
+         "@w_f_caures_a_b"
+        ],
+        "into": "w_f_caures_a",
+        "pace": "CHARGE",
+        "start": 0.3,
+        "end": 0.7
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_driant",
+        "target": "de_xviii",
+        "weapon": "RIFLES",
+        "start": 0.3,
+        "end": 0.65
+       },
+       {
+        "kind": "FIRE",
+        "force": "de_xviii",
+        "target": "fr_driant",
+        "weapon": "FLAMETHROWERS",
+        "start": 0.7,
+        "end": 0.92
+       },
+       {
+        "kind": "LOSS",
+        "force": "fr_driant",
+        "severity": "RUINOUS",
+        "start": 0.7,
+        "end": 0.92
+       },
+       {
+        "kind": "LEAVE",
+        "force": "fr_driant",
+        "start": 0.92,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "At Haumont heavy shells fell eight to ten to the minute on the twenty-second, at times twenty, and about 14:00 the concrete redoubt collapsed on eighty men. In the Herbebois the high wood became an abatis, and the men organised the shell holes among the felled trees. At noon on the twenty-third a work of the support line was attacked with flamethrowers.",
+      "caveat": "The 362nd Infantry's war diary for Haumont: 8 to 10 rounds a minute, at times 20 about 14:00. Bidou for the Herbebois; the 164th Infantry's history has its work K, on the support line, attacked with flamethrowers at noon on the 23rd, and its 2nd battalion holding the wood. The felled wood is drawn as ruins round the gazetteer point of the Herbebois, its extent the skin's. Bidou says the Germans took the first line there on the 21st; no usable source here says what became of the Haumont wood or of the 362nd that evening, so neither is moved. The German VII Reserve Corps reported the Haumont wood's obstacles destroyed and dugouts burning on the afternoon of the 21st.",
+      "claims": [
+       "c379",
+       "c380",
+       "c343",
+       "c341",
+       "c403",
+       "c404",
+       "c401",
+       "c354",
+       "c382"
+      ],
+      "frame": {
+       "center": "@fire_view",
+       "spanKm": 13
+      },
+      "events": [
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "at": "@haumont",
+        "radiusKm": 0.4,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_haumont",
+        "state": "LEVELLED",
+        "start": 0.3,
+        "end": 0.4
+       },
+       {
+        "kind": "LOSS",
+        "force": "fr_362",
+        "severity": "HEAVY",
+        "start": 0.3,
+        "end": 0.45
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "at": "@herbebois",
+        "radiusKm": 0.7,
+        "weight": "HEAVY",
+        "start": 0.4,
+        "end": 0.7
+       },
+       {
+        "kind": "WRECK",
+        "work": "w_herbebois_wood",
+        "state": "LEVELLED",
+        "start": 0.5,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_iii",
+        "to": "@w_f_herbebois_m",
+        "front": [
+         "@w_f_herbebois_a",
+         "@w_f_herbebois_b"
+        ],
+        "into": "w_f_herbebois",
+        "pace": "CHARGE",
+        "start": 0.6,
+        "end": 0.85
+       },
+       {
+        "kind": "FIRE",
+        "force": "de_iii",
+        "target": "fr_164",
+        "weapon": "FLAMETHROWERS",
+        "start": 0.85,
+        "end": 1
+       },
+       {
+        "kind": "LOSS",
+        "force": "fr_164",
+        "severity": "HEAVY",
+        "start": 0.85,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "By the evening of the twenty-fourth the second position had been broken at Samogneux, Beaumont and the Fosses wood. The French still held the Côte du Talou and the crests of Louvemont, with the Côte du Poivre behind them, where a line had been sketched out, and the 164th Infantry's second battalion, down to 253 men, took up position in rifle pits south of the Bras to Douaumont road.",
+      "caveat": "Giraud for Samogneux and Beaumont, the communiqué and Bidou for the Fosses wood at 13:30. Bidou, from the Bulletin des armées, for the second position and for the intermediate line 'esquissée sur la contre-pente' (drawn on the red lines the German sketch for the 25th prints on those hills, unexplained by its legend, which dates only the German starting position of the 25th: that these were the lines held on the evening of the 24th is this project's reading); the official account has the French that evening on the Côte du Talou and the crests of Louvemont with the Côte du Poivre behind. The battalion's strength and its rifle pits are from the 164th Infantry's history; where along the road they lay is not given: they are put on one of the four dashes the German sketch for the 26th prints along the Bras road, a style its legend does not explain.",
+      "claims": [
+       "c273",
+       "c289",
+       "c418",
+       "c320",
+       "c350",
+       "c252",
+       "c290"
+      ],
+      "frame": {
+       "center": "@second_view",
+       "spanKm": 15
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "fr_164",
+        "to": "@w_bras_2_m",
+        "front": [
+         "@w_bras_2_a",
+         "@w_bras_2_b"
+        ],
+        "into": "w_bras_2",
+        "pace": "WITHDRAW",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "DIG",
+        "work": "w_bras_2",
+        "state": "UNFINISHED",
+        "force": "fr_164",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_vii",
+        "to": "@w_s_samogneux_m",
+        "front": [
+         "@w_s_samogneux_a",
+         "@w_s_samogneux_b"
+        ],
+        "into": "w_s_samogneux",
+        "start": 0.1,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_xviii",
+        "to": "@w_s_beaumont_m",
+        "front": [
+         "@w_s_beaumont_a",
+         "@w_s_beaumont_b"
+        ],
+        "into": "w_s_beaumont",
+        "start": 0.1,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_iii",
+        "to": "@w_s_fosses_m",
+        "front": [
+         "@w_s_fosses_a",
+         "@w_s_fosses_b"
+        ],
+        "into": "w_s_fosses",
+        "start": 0.1,
+        "end": 0.7
+       },
+       {
+        "kind": "ENTER",
+        "force": "fr_left",
+        "to": "@w_louvemont_m",
+        "front": [
+         "@w_louvemont_a",
+         "@w_louvemont_b"
+        ],
+        "into": "w_louvemont",
+        "start": 0.4,
+        "end": 0.9
+       }
+      ],
+      "tally": [
+       {
+        "label": "164th Infantry, 2nd battalion",
+        "value": "5 officers and 253 men",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The order",
+    "when": "25 February, 05:45",
+    "light": "NIGHT",
+    "conditions": [
+     "SNOW_LYING"
+    ],
+    "frame": {
+     "center": "@plateau_view",
+     "spanKm": 14
+    },
+    "shots": [
+     {
+      "text": "At Avize, at 05:45 on the twenty-fifth of February, Castelnau wrote his order. \"The Meuse must be held on the right bank.\"",
+      "caveat": "The hour and the words are Pétain's (1930). Mangin puts Castelnau with Langle de Cary at 04:00 and has Langle sign the telegram to Herr at Dugny; Giraud and Bidou make it Castelnau's own message. Avize lies off this chart. The snow on the ground is from Castelnau's own account of that dawn near Verdun, quoted by Giraud.",
+      "claims": [
+       "c066",
+       "c106",
+       "c170",
+       "c221"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "fr_left"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@dugny",
+        "text": "Herr's headquarters"
+       }
+      ]
+     },
+     {
+      "text": "Behind the worn line the Twentieth Corps was coming up, hurried forward without reconnaissance. The reinforcements of those days took their stand where fate led them, without trenches to shelter them.",
+      "caveat": "Pétain: the corps made its way on to the spur of Douaumont, and the reinforcements of those days took their stand 'without trenches to shelter them'. It is set down on the red line the German sketch for the 26th draws along the north of Douaumont village, round which Pétain says it fought all the 25th; the sheet's legend dates only the German starting position of the 26th, and that the red line opposite it is the one held the evening before is this project's reading. The 156th Infantry of that corps was set down at the Fort de Regret at 01:00. The line of the forts is drawn battered: Pétain's later words are that many of its trenches had fallen in and the wire was broken.",
+      "claims": [
+       "c295",
+       "c292",
+       "c411",
+       "c123",
+       "rp_xx_village"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "fr_left"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_164"
+       },
+       {
+        "kind": "ENTER",
+        "force": "fr_xx",
+        "from": "@regret",
+        "to": "@w_village_m",
+        "front": [
+         "@w_village_a",
+         "@w_village_b"
+        ],
+        "into": "w_village"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The fifth day",
+    "when": "25 February, morning to about 17:00",
+    "light": "DAY",
+    "conditions": [
+     "SNOW_LYING"
+    ],
+    "frame": {
+     "center": "@plateau_view",
+     "spanKm": 14
+    },
+    "shots": [
+     {
+      "text": "In the morning a German brigade stormed the Côte du Talou. French batteries at Cumières and Chattancourt, across the river, caught it in flank and rear, and the attack collapsed.",
+      "caveat": "The 77th Infantry Brigade, with the Seventh Reserve Corps. The Reichsarchiv (1936) speaks of very heavy losses and blames insufficient artillery preparation as well; the Crown Prince says the shelling from the west bank brought the brigade to a stand, and that the batteries could not be found and silenced. No source used here says where the brigade went to ground, so it is left where it was stopped. Meanwhile, the Reichsarchiv says, German reconnaissance that morning found fresh French troops digging in by point 347 and in the Hassoule wood: those lines appear as its sketch draws them (the Hassoule line in dashes its legend does not explain).",
+      "claims": [
+       "rp_talou_flank",
+       "rp_talou_storm",
+       "c410"
+      ],
+      "frame": {
+       "center": "@talou_view",
+       "spanKm": 12
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "de_vii",
+        "to": "@talou_n",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_guns_left",
+        "target": "de_vii",
+        "weapon": "ARTILLERY",
+        "start": 0.2,
+        "end": 0.8
+       },
+       {
+        "kind": "LOSS",
+        "force": "de_vii",
+        "severity": "HEAVY",
+        "start": 0.45,
+        "end": 0.7
+       },
+       {
+        "kind": "DIG",
+        "work": "w_347",
+        "state": "UNFINISHED",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "DIG",
+        "work": "w_hassoule",
+        "state": "UNFINISHED",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_left"
+       }
+      ]
+     },
+     {
+      "text": "On the plateau the Eighteenth Corps stormed Louvemont by 16:00, and took the north-eastern slopes of the Côte du Poivre in spite of violent French counter-attacks.",
+      "caveat": "The Reichsarchiv has the 25th Infantry Division take the village and the position east of it by 16:00; the Crown Prince says the Germans had seen freshly dug strong points at Louvemont on the 20th, and has the corps checked south of Louvemont the next day. No source used here says where the French who lost Louvemont fell back to that evening: they are shown going to the line the German sketch for the 26th draws in red in the ravine north of Bras, which is this project's reading and not a recorded movement.",
+      "claims": [
+       "rp_louvemont",
+       "c140",
+       "rp_cp_26",
+       "c360",
+       "c456"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "de_xviii",
+        "to": "@w_louvemont_m",
+        "front": [
+         "@w_louvemont_a",
+         "@w_louvemont_b"
+        ],
+        "into": "w_louvemont",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_left",
+        "target": "de_xviii",
+        "weapon": "RIFLES",
+        "start": 0.1,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "fr_left",
+        "to": "@w_westost_m",
+        "front": [
+         "@w_westost_a",
+         "@w_westost_b"
+        ],
+        "into": "w_westost",
+        "pace": "WITHDRAW",
+        "start": 0.5,
+        "end": 1
+       }
+      ]
+     },
+     {
+      "text": "At Fort Douaumont the order to man the fort had not been carried out: inside were twenty-three gunners. About 17:00 men of the 24th Brandenburg Regiment found the drawbridge down and walked in without firing a shot.",
+      "caveat": "Pétain for the order, given to the Thirtieth Corps on the 24th before the sector passed to the Twentieth, and for the fort lying under newly fallen snow. Twenty-three is Mangin's count; Pétain gives one battery guard and a handful of gunners. The hour is the Reichsarchiv's. Mangin calls them a patrol and gives the drawbridge; the Crown Prince names the regiment's 2nd company under Captain Haupt and Lieutenant Brandis; Falkenhayn says the regiment stormed the fort. Where the patrol set out from is not given: it is drawn coming from the Fosses wood, which the Germans took on the 24th.",
+      "claims": [
+       "c123",
+       "c311",
+       "c122",
+       "rp_fort_1700",
+       "c124",
+       "c125",
+       "c079"
+      ],
+      "frame": {
+       "center": "@fort",
+       "spanKm": 6
+      },
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       },
+       {
+        "kind": "ENTER",
+        "force": "de_24",
+        "from": "@fosses",
+        "to": "@fort",
+        "into": "w_fort",
+        "start": 0.4,
+        "end": 0.9
+       },
+       {
+        "kind": "NOTE",
+        "at": "@fort",
+        "text": "Fort Douaumont: taken",
+        "start": 0.9,
+        "end": 1
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_forts",
+       "said": "the orders to the Thirtieth Corps were to make sure that Fort Douaumont is specially manned and held",
+       "verdict": "UNHEEDED"
+      },
+      "tally": [
+       {
+        "label": "Garrison of Fort Douaumont (Mangin)",
+        "value": "23 gunners",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "Beside it, in the village of Douaumont, the Twentieth Corps had fought all day and still held.",
+      "caveat": "Pétain, of the news that met him at Dugny that evening; the Crown Prince says the Third Corps, holding the fort, could not get into the village.",
+      "claims": [
+       "rp_xx_village",
+       "rp_cp_26"
+      ],
+      "frame": {
+       "center": "@fort",
+       "spanKm": 6
+      },
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "de_iii",
+        "to": "@fort",
+        "into": "w_fort",
+        "start": 0,
+        "end": 0.5
+       },
+       {
+        "kind": "FIRE",
+        "force": "de_iii",
+        "target": "fr_xx",
+        "weapon": "RIFLES",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_xx",
+        "target": "de_iii",
+        "weapon": "RIFLES",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@fort",
+        "text": "Fort Douaumont: taken"
+       }
+      ]
+     },
+     {
+      "text": "East of the heights the troops in the Woëvre plain fell back that day to the foot of the Meuse Heights, unhindered.",
+      "caveat": "Pétain; Langle de Cary had ordered it at 20:00 on the 24th. They are set down by Eix on the red line the German sketch of the Woëvre fighting draws along the foot of the heights; that sheet (1:80,000) has no legend entry for it and does not say whose line it is or of what day: it is French only by the volume's colour convention, and the troops' end position on it is this project's reading.",
+      "claims": [
+       "c101",
+       "c279",
+       "c140",
+       "rp_cp_endline",
+       "c467"
+      ],
+      "frame": {
+       "center": "@woevre_view",
+       "spanKm": 26
+      },
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "fr_woevre",
+        "from": "@woevre",
+        "to": "@foot_line_m",
+        "front": [
+         "@foot_line_a",
+         "@foot_line_b"
+        ],
+        "into": "w_foot"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Pétain takes command",
+    "when": "25 February, 23:00",
+    "light": "NIGHT",
+    "conditions": [
+     "SNOW_LYING"
+    ],
+    "frame": {
+     "center": "@command_view",
+     "spanKm": 26
+    },
+    "shots": [
+     {
+      "text": "That evening Joffre telegraphed that any commander who ordered a retreat would be court-martialled. At 23:00, at Souilly, Castelnau wrote Pétain's commission on a leaf of his notebook: command of both banks of the Meuse.",
+      "caveat": "Mangin for the telegram, addressed to Castelnau, Pétain and Herr. The commission is Pétain's own account; Giraud has him take command at 20:00, Mangin on the 26th. Heuzé writes that from the 25th snow covered everything.",
+      "claims": [
+       "c180",
+       "c127",
+       "c128",
+       "c315",
+       "c317",
+       "c235"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@souilly",
+        "text": "Pétain takes command"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@dugny",
+        "text": "Joffre: no order to retreat"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       }
+      ]
+     },
+     {
+      "text": "Pétain fixed one line of resistance on the right bank, the lines then held, with no ground behind it to give. That evening the 156th Infantry was sent to hold Bras and the road from Bras towards Douaumont, as part of a second line.",
+      "caveat": "Pétain's book: the instructions went out when the Second Army staff arrived on the morning of the 26th; the position faced north through Thiaumont and Souville, as close as possible to Douaumont, and east through the forts of Vaux, Tavannes and Moulainville. His order: 'to check at all costs the attacks of the enemy; to retake at once all lost ground.' The second line is the 156th Infantry's history: its brigade was charged with organising and holding the front from Bras to a calvary 600 metres from Douaumont, and the regiment left Froide-Terre at 18:30 for Bras; it is drawn on the dashes the German sketch prints along the Bras road. The long red line from Froide Terre to Douaumont village is that sketch's too. The sheet gives the starting position of the 26th; that it is the line of the evening before is this project's reading.",
+      "claims": [
+       "c129",
+       "c413",
+       "rp_order1",
+       "c246",
+       "c458"
+      ],
+      "frame": {
+       "center": "@plateau_view",
+       "spanKm": 14
+      },
+      "events": [
+       {
+        "kind": "DIG",
+        "work": "w_bras_1",
+        "state": "UNFINISHED",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "DIG",
+        "work": "w_bras_3",
+        "state": "UNFINISHED",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "DIG",
+        "work": "w_bras_4",
+        "state": "UNFINISHED",
+        "start": 0.2,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_left"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_164"
+       }
+      ]
+     },
+     {
+      "text": "That night the German heavy guns were ordered forward, and jammed the roads behind the front.",
+      "caveat": "The Crown Prince: 'interminable delays and blocks on the roads in rear of the front'. Where the batteries went is not given, so they are not moved on the chart.",
+      "claims": [
+       "c312"
+      ],
+      "frame": {
+       "center": "@plateau_view",
+       "spanKm": 14
+      },
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "de_guns"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@concentration",
+        "text": "Heavy guns ordered forward"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The line holds",
+    "when": "26 and 27 February",
+    "light": "DAY",
+    "frame": {
+     "center": "@plateau_view",
+     "spanKm": 14
+    },
+    "shots": [
+     {
+      "text": "On the morning of the twenty-sixth five French counter-attacks carried the line forward of the fort. A small group of Brandenburgers clung on inside.",
+      "caveat": "Bidou (1916), who has the fort surrounded on three sides. The Crown Prince says the Third Corps kept the fort against violent counter-attacks by fresh troops. Where the line was carried to is not given, so the corps is not moved from the village.",
+      "claims": [
+       "c215",
+       "rp_cp_26"
+      ],
+      "frame": {
+       "center": "@fort",
+       "spanKm": 6
+      },
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "fr_xx",
+        "target": "de_iii",
+        "weapon": "RIFLES"
+       },
+       {
+        "kind": "FIRE",
+        "force": "de_iii",
+        "target": "fr_xx",
+        "weapon": "MACHINE_GUNS"
+       },
+       {
+        "kind": "HOLD",
+        "force": "de_24"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@village",
+        "text": "Five counter-attacks"
+       }
+      ]
+     },
+     {
+      "text": "The Third Corps kept the fort but could not get into the village. The Eighteenth Corps was stopped south of Louvemont.",
+      "caveat": "The Crown Prince, of 26 February. Where the corps was stopped is his 'south of Louvemont'.",
+      "claims": [
+       "rp_cp_26"
+      ],
+      "events": [
+       {
+        "kind": "FIRE",
+        "force": "de_iii",
+        "target": "fr_xx",
+        "weapon": "RIFLES"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_xviii",
+        "to": "@south_louvemont",
+        "pace": "CHARGE",
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_left",
+        "target": "de_xviii",
+        "weapon": "RIFLES",
+        "start": 0.1,
+        "end": 0.6
+       }
+      ]
+     },
+     {
+      "text": "East of the fort the Germans climbed the heights and took the Hardaumont redoubt. Balfourier's four divisions held the high ground from Douaumont village to Fort Vaux.",
+      "caveat": "The Crown Prince puts Hardaumont on the 26th, with the trenches south of it; the Reichsarchiv's narrative appears to date the fall of the work to the 27th. The redoubt is put at the work the German sketch letters Z.W. Hardaumont. The French line is Pétain's list of the units in line.",
+      "claims": [
+       "rp_hardaumont",
+       "rp_units_in_line"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "de_vres",
+        "from": "@ornes",
+        "to": "@zw_hardaumont",
+        "into": "w_hardaumont",
+        "start": 0,
+        "end": 0.6
+       },
+       {
+        "kind": "NOTE",
+        "at": "@zw_hardaumont",
+        "text": "Hardaumont redoubt: taken",
+        "start": 0.6,
+        "end": 1
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       }
+      ]
+     },
+     {
+      "text": "Guillaumat's two divisions stood in line astride the Meuse. No reserves remained but some completely exhausted detachments of the Thirtieth Corps.",
+      "caveat": "Pétain: 'no reserves remained except some completely exhausted detachments of the Thirtieth Corps'. The relief itself, its hour and its route are not in a source used here.",
+      "claims": [
+       "rp_units_in_line",
+       "rp_no_reserves"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "fr_i",
+        "from": "@verdun",
+        "to": "@w_westost_m",
+        "front": [
+         "@w_westost_a",
+         "@w_westost_b"
+        ],
+        "into": "w_westost",
+        "start": 0.5,
+        "end": 1
+       },
+       {
+        "kind": "LEAVE",
+        "force": "fr_left",
+        "to": "@verdun",
+        "start": 0,
+        "end": 0.5
+       }
+      ]
+     },
+     {
+      "text": "By evening the Germans were in Vacherauville, and the French guns across the river still fired into their flank. On the twenty-seventh the German high command wrote in its diary that the enemy had for the time being brought the offensive on the Côtes to a standstill.",
+      "caveat": "The Reichsarchiv: the 13th Reserve Division occupied Vacherauville on the evening of the 26th; the German heavy batteries, turned on the Marre ridge that day, could not silence the forts' armoured guns. Pétain had asked de Bazelaire to turn his left-bank batteries to face north-east. The diary entry is the Supreme Command's for 27 February, 'for the time being'. No source used here says what the Germans found or dug in the village, so no work is drawn there.",
+      "claims": [
+       "rp_vacherauville",
+       "rp_marre_guns",
+       "rp_bazelaire",
+       "rp_standstill_diary",
+       "c142"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "de_vii",
+        "to": "@vacherauville",
+        "start": 0,
+        "end": 0.4
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_marre",
+        "target": "de_vii",
+        "weapon": "ARTILLERY",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_guns_left",
+        "target": "de_vii",
+        "weapon": "ARTILLERY",
+        "start": 0.3,
+        "end": 1
+       },
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "at": "@marre",
+        "radiusKm": 0.5,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0.3,
+        "end": 0.8
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_i"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@zw_hardaumont",
+        "text": "Hardaumont redoubt: taken"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The road",
+    "when": "27 February to 6 March",
+    "light": "DAY",
+    "conditions": [
+     "MUD"
+    ],
+    "frame": {
+     "center": "@road_view",
+     "spanKm": 50
+    },
+    "shots": [
+     {
+      "text": "Practically everything came up one road from Bar-le-Duc, about 65 kilometres, reserved to motors. The motor service had 3,900 vehicles.",
+      "caveat": "Heuzé (1918) for the road; the count is Pétain's for the end of February: 300 officers, 8,500 men and 3,900 vehicles. The narrow-gauge Meusien beside the road carried what food it could.",
+      "claims": [
+       "c229",
+       "c302",
+       "rp_motor_service"
+      ],
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "fr_lorries",
+        "from": "@barleduc",
+        "to": "@souilly",
+        "front": [
+         "@heippes",
+         "@lemmes"
+        ]
+       },
+       {
+        "kind": "NOTE",
+        "at": "@barleduc",
+        "text": "Railhead"
+       }
+      ],
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "log_road",
+       "said": "the motor service alone must carry it on, about 65 kilometres by road",
+       "verdict": "BORNE_OUT"
+      },
+      "tally": [
+       {
+        "label": "Vehicles of the motor service",
+        "value": "3,900",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     },
+     {
+      "text": "On the twenty-eighth the thaw came and the road broke up in a few hours; territorials threw down stone, and the lorries crushed it. By the sixth of March the road had brought 190,000 men and 23,000 tons of munitions to Regret, outside Verdun.",
+      "caveat": "Pétain for the date of the thaw and for the figures, counted from 27 February, with 2,500 tons of other stores; Heuzé for the quarries opened along the road and the gangs at work within 48 hours.",
+      "claims": [
+       "c083",
+       "rp_thaw_road",
+       "rp_motor_service",
+       "c292"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "fr_lorries",
+        "to": "@lemmes",
+        "via": [
+         "@issoncourt",
+         "@heippes",
+         "@souilly"
+        ],
+        "front": [
+         "@souilly",
+         "@regret"
+        ]
+       },
+       {
+        "kind": "NOTE",
+        "at": "@heippes",
+        "text": "Thaw, 28 February"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@regret",
+        "text": "Regret"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@barleduc",
+        "text": "Railhead"
+       }
+      ],
+      "tally": [
+       {
+        "label": "Men brought up, 27 February to 6 March",
+        "value": "190,000",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "Munitions brought up",
+        "value": "23,000 tons",
+        "allegiance": "FRIENDLY"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Standstill",
+    "when": "28 and 29 February",
+    "light": "DAY",
+    "frame": {
+     "center": "@plateau_view",
+     "spanKm": 14
+    },
+    "shots": [
+     {
+      "text": "On the twenty-eighth the Germans attacked the work at Point 613 and Douaumont village, repeatedly, after a heavy bombardment that mostly fell too far forward, and failed. By the end of February their attack corps had lost about 25,000 men.",
+      "caveat": "The Reichsarchiv: the 5th Infantry Division's attacks on the work at Point 613 and the village, the heavy fire mostly too far forward for fear of short rounds; the loss is its figure up to 29 February. The Germans took the village on 2 March. The attackers are shown coming from the fort and going back to it; their start line that day is not given.",
+      "claims": [
+       "rp_village_28",
+       "rp_german_losses"
+      ],
+      "frame": {
+       "center": "@fort",
+       "spanKm": 6
+      },
+      "events": [
+       {
+        "kind": "BOMBARD",
+        "force": "de_guns",
+        "at": "@village",
+        "radiusKm": 0.4,
+        "weight": "HEAVY",
+        "weapon": "HEAVY_ARTILLERY",
+        "start": 0,
+        "end": 0.45
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_iii",
+        "to": "@village",
+        "pace": "CHARGE",
+        "start": 0.35,
+        "end": 0.6
+       },
+       {
+        "kind": "FIRE",
+        "force": "fr_xx",
+        "target": "de_iii",
+        "weapon": "RIFLES",
+        "start": 0.35,
+        "end": 0.75
+       },
+       {
+        "kind": "LOSS",
+        "force": "de_iii",
+        "severity": "HEAVY",
+        "start": 0.55,
+        "end": 0.75
+       },
+       {
+        "kind": "MOVE",
+        "force": "de_iii",
+        "to": "@fort",
+        "into": "w_fort",
+        "pace": "WITHDRAW",
+        "start": 0.75,
+        "end": 1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@fort",
+        "text": "Fort Douaumont: German"
+       }
+      ],
+      "tally": [
+       {
+        "label": "German attack corps, losses to 29 February",
+        "value": "about 25,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     },
+     {
+      "text": "The German army gave the twenty-ninth chiefly to ammunition and to mending its roads. The French still held the heights of the right bank.",
+      "caveat": "The Reichsarchiv for the order and for the German commands' impression that the enemy was determined to hold the east bank; the Crown Prince writes that on the heights the attack had come to a standstill. The Germans carried the attack to the left bank on 5 or 6 March.",
+      "claims": [
+       "rp_29_roads",
+       "rp_impression",
+       "rp_cp_standstill",
+       "rp_cp_endline",
+       "c200",
+       "c142"
+      ],
+      "events": [
+       {
+        "kind": "HOLD",
+        "force": "fr_xx"
+       },
+       {
+        "kind": "HOLD",
+        "force": "fr_i"
+       },
+       {
+        "kind": "HOLD",
+        "force": "de_iii"
+       },
+       {
+        "kind": "HOLD",
+        "force": "de_xviii"
+       },
+       {
+        "kind": "HOLD",
+        "force": "de_vres"
+       }
+      ],
+      "advice": {
+       "advisorRole": "OPS",
+       "nodeId": "ops_avize",
+       "said": "I see the necessity of a withdrawal to the left bank of the Meuse",
+       "verdict": "WRONG"
+      }
+     },
+     {
+      "text": "The French took Fort Douaumont back in October. The battle lasted until December and cost the two armies about 700,000 killed, wounded and missing.",
+      "caveat": "The Mémorial de Verdun, citing Rémy Porte: 379,000 French and 333,000 German. Edmonds quotes Wendt's net totals, 362,000 and 336,831, for 21 February to 20 December, and Churchill's gross figures of 535,000 and 426,519.",
+      "claims": [
+       "rp_retaken",
+       "c145",
+       "c201",
+       "c202"
+      ],
+      "events": [],
+      "tally": [
+       {
+        "label": "French casualties, whole battle",
+        "value": "379,000",
+        "allegiance": "FRIENDLY"
+       },
+       {
+        "label": "German casualties, whole battle",
+        "value": "333,000",
+        "allegiance": "ENEMY"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "The right bank was held: by the end of February the German attack had come to a standstill before Douaumont village.",
+   "claims": [
+    "rp_cp_standstill",
+    "rp_cp_endline",
+    "rp_village_28"
+   ]
+  }
+ }
+}

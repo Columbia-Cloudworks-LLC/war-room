@@ -1,0 +1,3123 @@
+{
+  "briefingId": "stalingrad_surrender_1943__german",
+  "battleId": "stalingrad_surrender_1943",
+  "factionName": "German 6th Army (Paulus, at Gumrak inside the Stalingrad pocket)",
+  "commanderTitle": "Commander-in-Chief, 6th Army",
+  "commander": {
+    "rank": "Generaloberst",
+    "name": "Friedrich Paulus",
+    "sourceIds": [
+      "losthistory_oob_1_december",
+      "commons_ba_183_b24575"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/stalingrad_city_1942/portraits/paulus.jpg",
+        "width": 541,
+        "height": 800,
+        "credit": "Heinz Mittelstaedt. Bundesarchiv, Bild 183-B24575",
+        "license": "CC BY-SA 3.0 de",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
+      },
+      "dated": "June 1942",
+      "crop": {
+        "x": 0.18,
+        "y": 0,
+        "w": 0.71,
+        "h": 0.6
+      },
+      "identification": "Photographed in Kharkov in June 1942 as General der Panzertruppen, before his promotion to Generaloberst on 30 November 1942.",
+      "sourceIds": [
+        "commons_ba_183_b24575"
+      ]
+    }
+  },
+  "flag": {
+    "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+    "image": {
+      "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+      "width": 250,
+      "height": 150,
+      "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+    },
+    "sourceIds": [
+      "commons_flag_germany_1935"
+    ]
+  },
+  "setting": {
+    "location": "6th Army command post near Gumrak station, inside the Stalingrad pocket",
+    "localTime": "After General Hube's return, as the corps commanders gather",
+    "dateLabel": "8 January 1943"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "STALINGRAD",
+  "accentPool": [
+    "en-DE"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Generalmajor",
+      "name": "Arthur Schmidt",
+      "post": "Chief of the General Staff, 6th Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 47
+      },
+      "sourceIds": [
+        "lexikon_generalleutnant_arthur_schmidt",
+        "losthistory_oob_1_january",
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "role": "INTEL",
+      "rank": "General der Panzertruppe",
+      "name": "Hans-Valentin Hube",
+      "post": "Commanding General, XIV Panzer Corps, just back from the Führer",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 52
+      },
+      "sourceIds": [
+        "lexikon_generaloberst_hans_valentin"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/winter_storm_1942/portraits/hube.jpg",
+          "width": 120,
+          "height": 162,
+          "credit": "Photographer unknown. Scan from F. De Lannoy, La bataille de Stalingrad (Heimdal), via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:H.Hube.jpg"
+        },
+        "dated": "1942",
+        "crop": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 0.926
+        },
+        "identification": "Low-resolution scan (120 px wide) of a 1942 photograph, the only open-licence likeness found.",
+        "sourceIds": [
+          "commons_h_hube"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Oberst",
+      "name": "Wilhelm Adam",
+      "post": "First Adjutant, 6th Army",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-DE",
+        "age": 49
+      },
+      "sourceIds": [
+        "lexikon_adam_wilhelm"
+      ]
+    }
+  ],
+  "rootNodeId": "ops_terms",
+  "nodes": {
+    "ops_terms": {
+      "nodeId": "ops_terms",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "The Soviet terms: an answer by 10:00 tomorrow",
+      "summaryText": "The envoys' paper, signed by Voronov and Rokossovsky: cease resistance and hand over the army in good order; life, food, medical care and a return home after the war are guaranteed. The answer is wanted in writing by 10:00 Moscow time on 9 January, on the road from Konny siding.",
+      "transcript": "Herr Generaloberst, this is the paper the envoys brought, signed by Colonel-General Voronov for the Soviet High Command and Lieutenant-General Rokossovsky of the Don Front. It calls on all the encircled troops, with you and your staff at their head, to cease resistance. You are to hand over all personnel, weapons and equipment in good order. It guarantees life and safety to all who stop fighting, and after the war a return to Germany or any country they choose. They keep uniforms, badges of rank, decorations and valuables, and senior officers their edged weapons. It promises normal food at once, and medical care for the wounded, the sick and the frostbitten. It says our transport aircraft fly in from far away, and that their help is becoming unreal. Your answer is wanted in writing by 10:00 Moscow time tomorrow, through a representative you appoint yourself. He is to drive a car with a white flag along the road from Konny siding to Kotluban station. If you refuse, the Red Army and the Red Air Fleet will destroy the encircled troops, and the responsibility will be yours.",
+      "mapState": {
+        "center": {
+          "lat": 48.86,
+          "lon": 44.3
+        },
+        "zoom": 3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.853796,
+          "lon": 44.345184,
+          "label": "Konny siding"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_terms_0",
+          "triggerTerm": "a representative you appoint yourself",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_holding"
+        },
+        {
+          "anchorId": "a_ops_terms_1",
+          "triggerTerm": "their help is becoming unreal",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        },
+        {
+          "anchorId": "a_ops_terms_2",
+          "triggerTerm": "the wounded, the sick and the frostbitten",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_men"
+        }
+      ],
+      "sourceIds": [
+        "archive_izvestiya_no_14",
+        "life_minoborony_obnarodovalo_polny",
+        "militera_k_k_rokossovsky",
+        "militera_w_adam_katastrofa"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum"
+          },
+          "focus": [
+            "site_hq"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 2,
+            "note": "you and your staff",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "\"becoming unreal\"",
+            "refs": [
+              {
+                "featureId": "site_pitomnik"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "answer by 10:00, 9 January",
+            "refs": [
+              {
+                "featureId": "site_konny"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              7
+            ]
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "car with a white flag",
+            "refs": [
+              {
+                "featureId": "route_envoy_road"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_ultimatum",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "ops_holding": {
+      "nodeId": "ops_holding",
+      "parentId": "ops_terms",
+      "advisorRole": "OPS",
+      "title": "How it came, and what binds the army",
+      "summaryText": "The envoys were announced by radio on the 7th and appeared on the northern sector today; the Fifty-first Army Corps brought the terms. The commander has asked the Army High Command for a decision. Manstein says follow orders; the corps commanders are gathering.",
+      "transcript": "On the seventh the Russians announced envoys by radio, and the army agreed to receive them. Today the northern sector reported envoys approaching our line. Soviet loudspeakers began reading out the offer, and aircraft with red stars dropped leaflets. Later an officer of the Fifty-first Army Corps brought you the terms. In the west we still hold the point of the pocket, at Marinovka, Karpovka and Dmitrievka. On New Year's Day you said you were still bound by the Führer's order to hold to the last cartridge. Field Marshal von Manstein writes that higher authority can judge the situation better, and that you must follow your orders. You have asked the Army High Command for its decision on the offer, since orders from above leave you no freedom of action. On the twenty-first of December I told Army Group Don that a breakout could begin on the twenty-fourth, but that I did not believe we could hold the pocket afterwards if losses were heavy. When Colonel Selle brought us the picture from outside, I said the battle will go on. The corps commanders are gathering in the next room.",
+      "mapState": {
+        "center": {
+          "lat": 48.77,
+          "lon": 44.1
+        },
+        "zoom": 2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.779517,
+          "lon": 44.377752,
+          "label": "Army headquarters, Gumrak"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_holding_0",
+          "triggerTerm": "no freedom of action",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_hube"
+        },
+        {
+          "anchorId": "a_ops_holding_1",
+          "triggerTerm": "the battle will go on",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        },
+        {
+          "anchorId": "a_ops_holding_2",
+          "triggerTerm": "the point of the pocket",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_men"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "ibiblio_ziemke_stalingrad_berlin",
+        "militera_chapter_9_russian",
+        "militera_k_k_rokossovsky",
+        "militera_samsonov_stalingradskaya_bitva",
+        "militera_voronov_na_sluzhbe",
+        "militera_w_adam_katastrofa"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_envoys",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "envoys announced by radio",
+            "earlier": "on the seventh",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_envoys",
+            "highlight": [
+              1
+            ]
+          },
+          "focus": [
+            "site_hq"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_envoys",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_envoys",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the terms, by an officer of LI Corps",
+            "earlier": "later today",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "zone_nose"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "the point of the pocket",
+            "refs": [
+              {
+                "featureId": "site_marinovka"
+              },
+              {
+                "featureId": "site_karpovka"
+              },
+              {
+                "featureId": "site_dmitrievka"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "site_hq"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_bound",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "radiusKm": 1.5,
+            "note": "corps commanders gathering",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "intel_hube": {
+      "nodeId": "intel_hube",
+      "parentId": "ops_holding",
+      "advisorRole": "INTEL",
+      "title": "What the Führer promised",
+      "summaryText": "Hube is back from the Führer: a new relief offensive with larger forces than Hoth had, not before mid-February, and better air supply at once. The army must keep tying down enemy forces while Army Group A comes out of the Caucasus. Neither Hube nor the Führer's headquarters nor Army Group Don could tell Paulus where the southern front runs.",
+      "transcript": "Herr Generaloberst, I was flown out to receive the Swords, and I have reported to the Führer. I landed at Pitomnik today and came straight here from the airfield. You wanted him told how we stand without embellishment. The Führer plans a new relief offensive with considerably larger forces than General Hoth had. Tanks are to assemble behind the new front in the south. It cannot be expected to begin before the middle of February. He promised to reorganise the air supply at once, and to improve it greatly. All of this depends on a new defence line in the south, and on bringing Army Group A out of the Caucasus without heavy losses. So the Sixth Army must go on tying down as many enemy forces as possible. The Führer agreed only to a reduction of the pocket, if it becomes necessary. When you asked me where the front in the south now runs, I could not tell you; the Führer's headquarters and Army Group Don give only general information. All that is certain is that Army Group A is falling back toward Rostov.",
+      "mapState": {
+        "center": {
+          "lat": 48.76,
+          "lon": 44.29
+        },
+        "zoom": 2.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.734157,
+          "lon": 44.2085,
+          "label": "Pitomnik airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_hube_0",
+          "triggerTerm": "improve it greatly",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_supply"
+        },
+        {
+          "anchorId": "a_intel_hube_1",
+          "triggerTerm": "tying down as many enemy forces",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_holding"
+        }
+      ],
+      "sourceIds": [
+        "lexikon_generaloberst_hans_valentin",
+        "militera_manstein_e_von",
+        "militera_w_adam_katastrofa"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube"
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "Hube, from the airfield",
+            "earlier": "today",
+            "refs": [
+              {
+                "featureId": "site_pitomnik"
+              },
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              5
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "air supply to be improved",
+            "refs": [
+              {
+                "featureId": "site_pitomnik"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              8
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_hube",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "log_supply": {
+      "nodeId": "log_supply",
+      "parentId": "ops_terms",
+      "advisorRole": "LOGISTICS",
+      "title": "Bread, horses and the air bridge",
+      "summaryText": "Bread ration cut to 100 grams a day on 15 December; horses slaughtered; 70 tons flown in on 26 December. Morozovsk and Tatsinskaya are lost and the supply fields lie 350 to 400 kilometres away. Adam has no trust left in promises of better air supply.",
+      "transcript": "Herr Generaloberst, on the fifteenth of December the bread ration was cut to one hundred grams a day. Captain Tepke allowed four thousand horses to be slaughtered. On the twenty-sixth of December only seventy tons came in, and you radioed that the bread would run out next day. Captain Tepke flew out eight days ago to see to our supply, and the situation has hardly changed. Morozovsk and Tatsinskaya are lost, and the flights from the supply airfields have grown much longer. Shakhty, Novocherkassk, Voroshilovgrad and Salsk lie three hundred and fifty to four hundred kilometres from Pitomnik. The airmen report the Russian anti-aircraft defence much stronger, and more aircraft shot down. In December the quartermaster, von Kunowski, told us the last aircraft had brought crates of condoms, five tons of sweets and four tons of marjoram and pepper. Two transport aircraft brought soldiers early this month. The Forty-fourth Infantry Division has had the heaviest losses in these last days. You asked Army Group Don to send food instead of men. I have no trust left in these ever-encouraging promises of better air supply.",
+      "mapState": {
+        "center": {
+          "lat": 48.73,
+          "lon": 44.1
+        },
+        "zoom": 1.6,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.734157,
+          "lon": 44.2085,
+          "label": "Pitomnik airfield"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_supply_0",
+          "triggerTerm": "promises of better air supply",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_hube"
+        },
+        {
+          "anchorId": "a_log_supply_1",
+          "triggerTerm": "The Forty-fourth Infantry Division",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_holding"
+        }
+      ],
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "diag_airfields",
+            "highlight": [
+              1,
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the flights grow longer",
+            "refs": [
+              {
+                "featureId": "site_pitomnik"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "diag_airfields",
+            "highlight": [
+              0,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "350 to 400 km to the supply fields",
+            "refs": [
+              {
+                "featureId": "site_pitomnik"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_adam",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "tab_supply",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_ju52_pitomnik"
+          },
+          "focus": [
+            "site_pitomnik"
+          ]
+        }
+      ]
+    },
+    "log_men": {
+      "nodeId": "log_men",
+      "parentId": "ops_terms",
+      "advisorRole": "LOGISTICS",
+      "title": "Hunger, rumours and the fear of capture",
+      "summaryText": "On New Year's Day the doctors were saying hunger and frost cost more men than the enemy, and the hospitals were full. Soldiers' rumours put SS divisions at Kalach. The Führer's New Year message met doubt. Seydlitz's memorandum warned of two hundred thousand men destroyed; in December Elchlepp said capture means death.",
+      "transcript": "On New Year's Day you told me the doctors say hunger and frost cause more losses than the enemy. You said the hospitals and divisional medical posts were crammed with thousands of wounded, half-frozen and exhausted men, short of the barest necessities. In December Colonel Elchlepp told me the large hospitals lie west of the Don, and that dressings, anaesthetics and medicines are short. In the first days of January I told you that soldiers on the western sector were saying SS divisions had reached Kalach. You called it nonsense, and wanted to wait for General Hube's return before telling the troops the truth. In his New Year message the Führer radioed that he would not abandon the fighters on the Volga. It was received with more doubt than his message six weeks before. General von Seydlitz's memorandum demanded a breakout against the order to hold. It said that complete destruction of two hundred thousand soldiers threatened. In December Colonel Elchlepp told me that capture means death. I am not convinced that the Russians really shoot everyone they take prisoner.",
+      "mapState": {
+        "center": {
+          "lat": 48.72,
+          "lon": 43.95
+        },
+        "zoom": 1.3,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.681876,
+          "lon": 43.538,
+          "label": "Kalach: SS divisions? (rumour)"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_men_0",
+          "triggerTerm": "General Hube's return",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_hube"
+        },
+        {
+          "anchorId": "a_log_men_1",
+          "triggerTerm": "the order to hold",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_holding"
+        }
+      ],
+      "sourceIds": [
+        "deutsche_seydlitz_kurzbach_walther_2",
+        "militera_chapter_8",
+        "militera_w_adam_katastrofa"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_medical",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_medical",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_medical",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "rumour: SS divisions at Kalach?",
+            "refs": [
+              {
+                "featureId": "zone_ss_rumour"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "\"nonsense\"",
+            "refs": [
+              {
+                "featureId": "zone_ss_rumour"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the Führer's New Year message",
+            "earlier": "New Year",
+            "refs": [
+              {
+                "featureId": "site_hq"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_morale",
+            "highlight": [
+              7
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_hq",
+      "kind": "SITE",
+      "label": "6th Army HQ, Gumrak",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.779517,
+        "lon": 44.377752
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "featureId": "site_pitomnik",
+      "kind": "SITE",
+      "label": "Pitomnik airfield",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.734157,
+        "lon": 44.2085
+      },
+      "overlays": [],
+      "sourceIds": [
+        "militera_samsonov_stalingradskaya_bitva",
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "featureId": "zone_nose",
+      "kind": "ZONE",
+      "label": "Western strongpoints",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.722,
+        "lon": 43.905
+      },
+      "radiusKm": 9,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "militera_samsonov_stalingradskaya_bitva"
+      ]
+    },
+    {
+      "featureId": "site_marinovka",
+      "kind": "SITE",
+      "label": "Marinovka",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.692368,
+        "lon": 43.832142
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "militera_samsonov_stalingradskaya_bitva"
+      ]
+    },
+    {
+      "featureId": "site_karpovka",
+      "kind": "SITE",
+      "label": "Karpovka",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.702431,
+        "lon": 43.977371
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "militera_samsonov_stalingradskaya_bitva"
+      ]
+    },
+    {
+      "featureId": "site_dmitrievka",
+      "kind": "SITE",
+      "label": "Dmitrievka",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.772559,
+        "lon": 43.916251
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "militera_samsonov_stalingradskaya_bitva"
+      ]
+    },
+    {
+      "featureId": "route_envoy_road",
+      "kind": "ROUTE",
+      "label": "Konny–Kotluban road",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "path": [
+        {
+          "lat": 48.853796,
+          "lon": 44.345184
+        },
+        {
+          "lat": 48.947864,
+          "lon": 44.22079
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "archive_izvestiya_no_14"
+      ]
+    },
+    {
+      "featureId": "site_konny",
+      "kind": "SITE",
+      "label": "Konny siding",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.853796,
+        "lon": 44.345184
+      },
+      "overlays": [],
+      "sourceIds": [
+        "archive_izvestiya_no_14"
+      ]
+    },
+    {
+      "featureId": "zone_ss_rumour",
+      "kind": "ZONE",
+      "label": "SS divisions? (rumour)",
+      "allegiance": "FRIENDLY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": 48.681876,
+        "lon": 43.538
+      },
+      "radiusKm": 8,
+      "overlays": [],
+      "sourceIds": [
+        "militera_chapter_8",
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "featureId": "site_morozovsk",
+      "kind": "SITE",
+      "label": "Morozovsk (lost)",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": 48.3524,
+        "lon": 41.8288
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_ziemke_bauer_moscow",
+        "militera_w_adam_katastrofa"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_ju52_pitomnik",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Soldiers beside a Ju 52, captioned Pitomnik, 1942-43",
+      "caption": "Captioned by its uploader 'German soldiers next to a JU-52- 3m at Pitomnik Airfield near Stalingrad 1942-43.' The record names no photographer and no day; the place and date rest on that caption alone.",
+      "dated": "1942-43",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/stalingrad_surrender_1943/ju52-pitomnik-1942-43.jpg",
+        "width": 1280,
+        "height": 657,
+        "credit": "Photographer unknown; posted to Flickr by tormentor4555, via Wikimedia Commons",
+        "license": "Creative Commons Public Domain Mark 1.0, applied by the Flickr uploader (Commons: PDM-owner)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:German_soldiers_next_to_a_JU-52-_3m_at_Pitomnik_Airfield_near_Stalingrad_1942-43._(51292520970).jpg"
+      },
+      "sourceIds": [
+        "commons_ju52_pitomnik_flickr"
+      ]
+    },
+    {
+      "exhibitId": "doc_ultimatum",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The ultimatum of 8 January 1943",
+      "caption": "Translated for this briefing from the text Izvestiya printed on 17 January 1943 (no. 14), nine days after the ultimatum was delivered, term by term. Izvestiya gives the deadline as 10:00 Moscow time; the leaflet as Adam quotes it, and a 2021 Ministry of Defence publication as Life.ru reports it, give 15:00.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Ultimatum, 8 January 1943 (Voronov, Rokossovsky)",
+        "lines": [
+          "1) All encircled troops, headed by you and your staff, cease resistance",
+          "2) Hand over all men, weapons, equipment and property in good order",
+          "Life and safety; after the war, return to Germany or any country chosen",
+          "Uniforms, badges, decorations, effects and valuables kept; senior officers their edged weapons",
+          "Normal food at once; care for the wounded, sick and frostbitten",
+          "Your transport aircraft fly from afar: their help \"is becoming unreal\"",
+          "Answer by 10:00 Moscow time, 9 January, in writing, by your own representative",
+          "Car with white flag, Konny siding to Kotluban station road; \"region B\", 0.5 km SE of siding 564",
+          "If refused: destruction by the Red Army and Red Air Fleet; the responsibility yours"
+        ]
+      },
+      "sourceIds": [
+        "archive_izvestiya_no_14",
+        "militera_k_k_rokossovsky",
+        "life_minoborony_obnarodovalo_polny"
+      ]
+    },
+    {
+      "exhibitId": "doc_envoys",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "How the terms came, 7 and 8 January",
+      "caption": "Set out for this briefing from the memoir of Wilhelm Adam, the army's first adjutant (Russian translation).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The envoys, as Adam records it",
+        "lines": [
+          "7 January: the Red Army command announces envoys by radio; the army agrees to receive them",
+          "8 January: the northern sector reports envoys approaching the front line",
+          "Soviet loudspeakers read out the offer; aircraft with red stars drop leaflets",
+          "Later: an officer of LI Corps hands the commander the terms"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "exhibitId": "doc_bound",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "What binds the army",
+      "caption": "Drawn from Adam's memoir and, for 21 December, from the U.S. Army history (Ziemke), which quotes the teleprinter record. Each line names its source.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Orders, letters and answers",
+        "lines": [
+          "1 Jan, Paulus: bound to hold to the last cartridge (Adam)",
+          "Early Jan, Manstein: higher authority judges better; obey (Adam)",
+          "8 Jan: Army High Command asked for a decision (Adam)",
+          "21 Dec, Schmidt to Army Group Don: breakout from the 24th; pocket not to be held after heavy losses (Ziemke)",
+          "Late Dec, Schmidt to Selle: \"The battle will go on, my dear fellow\" (Adam)",
+          "8 Jan: corps commanders gather next door (Adam)"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa",
+        "ibiblio_ziemke_stalingrad_berlin",
+        "ibiblio_ziemke_bauer_moscow"
+      ]
+    },
+    {
+      "exhibitId": "doc_hube",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Hube's report from the Führer",
+      "caption": "Hube's own words are not recorded. These lines are Paulus's summary of his report as Adam gives it (Russian translation of Adam's memoir).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Hube's report (Paulus to Adam)",
+        "lines": [
+          "Flown out for the Swords; reported to the Führer",
+          "Paulus's wish: the facts undisguised",
+          "New relief offensive, far larger forces than Hoth's",
+          "Tanks to assemble behind the new southern front",
+          "Not before mid-February",
+          "Air supply reorganised at once, greatly improved",
+          "Needs a new southern line and Army Group A out of the Caucasus: Sixth Army ties down all it can",
+          "Pocket may be reduced if necessary",
+          "South: Hube could not say where the front runs; only general news; Army Group A falling back on Rostov"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa",
+        "lexikon_generaloberst_hans_valentin"
+      ]
+    },
+    {
+      "exhibitId": "tab_supply",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Bread, horses and aircraft, 15 December to 8 January",
+      "caption": "Figures as Adam's memoir gives them (Russian translation); no army return for early January is online. One source per row.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "When",
+          "What",
+          "Source"
+        ],
+        "rows": [
+          [
+            "from 15 Dec",
+            "bread ration cut to 100 g a day",
+            "Adam"
+          ],
+          [
+            "undated",
+            "4,000 horses slaughtered, on Capt. Tepke's authority",
+            "Adam"
+          ],
+          [
+            "26 Dec",
+            "70 tons flown in; Paulus radios that the bread runs out next day",
+            "Adam"
+          ],
+          [
+            "December",
+            "the last aircraft: crates of condoms, 5 t sweets, 4 t marjoram and pepper (von Kunowski)",
+            "Adam"
+          ],
+          [
+            "early Jan",
+            "two transport aircraft bring soldiers; sent to the 44th Inf. Div., heaviest losses",
+            "Adam"
+          ],
+          [
+            "early Jan",
+            "Paulus to Army Group Don: send food instead of men",
+            "Adam"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "exhibitId": "doc_adam",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Adam to Paulus, 8 January",
+      "caption": "What Adam records telling Paulus on 8 January, from his memoir (Russian translation).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Adam's report, 8 January",
+        "lines": [
+          "Captain Tepke flew out eight days ago to see to supply; the situation has hardly changed",
+          "The airmen: Russian anti-aircraft much stronger, more aircraft shot down, the routes longer",
+          "No trust left in the ever-encouraging promises of better air supply"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "exhibitId": "diag_airfields",
+      "kind": "SKETCH",
+      "provenance": "RECONSTRUCTION",
+      "title": "The airfields outside the pocket",
+      "caption": "Sketched for this briefing on the modern OpenStreetMap positions of the towns, not of the airfields, so distances measured on it differ from Adam's. Adam names the four supply fields and puts them 350 to 400 km in a straight line from Pitomnik; Ziemke and Bauer date the loss of Morozovsk to 5 January.",
+      "sketch": {
+        "form": "DIAGRAM",
+        "marks": [
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.734157,
+                "lon": 44.2085
+              }
+            ],
+            "label": "Pitomnik",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.352379,
+                "lon": 41.828762
+              }
+            ],
+            "label": "Morozovsk (given up 5 Jan)",
+            "allegiance": "NEUTRAL"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.193871,
+                "lon": 41.280865
+              }
+            ],
+            "label": "Tatsinskaya (lost)",
+            "allegiance": "NEUTRAL"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 47.709462,
+                "lon": 40.215486
+              }
+            ],
+            "label": "Shakhty",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 47.41066,
+                "lon": 40.101986
+              }
+            ],
+            "label": "Novocherkassk",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 48.5717084,
+                "lon": 39.2973153
+              }
+            ],
+            "label": "Voroshilovgrad",
+            "allegiance": "FRIENDLY"
+          },
+          {
+            "shape": "POINT",
+            "points": [
+              {
+                "lat": 46.476669,
+                "lon": 41.541008
+              }
+            ],
+            "label": "Salsk",
+            "allegiance": "FRIENDLY"
+          }
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa",
+        "ibiblio_ziemke_bauer_moscow"
+      ]
+    },
+    {
+      "exhibitId": "doc_medical",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The sick and the wounded",
+      "caption": "What Paulus and Colonel Elchlepp told Adam, from his memoir (Russian translation). No medical return for early January is online.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Hunger, frost and the hospitals",
+        "lines": [
+          "1 January, Paulus: the doctors say hunger and frost cause more losses than the enemy",
+          "Hospitals and divisional medical posts crammed with thousands of wounded, half-frozen and exhausted men",
+          "December, Elchlepp: the large hospitals lie west of the Don; dressings, anaesthetics and medicines short"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    {
+      "exhibitId": "doc_morale",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Rumours, promises and fears",
+      "caption": "Drawn from Adam's memoir (Russian translation); Seydlitz's demand for a breakout is as the Neue Deutsche Biographie gives it.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "What is said in the pocket",
+        "lines": [
+          "Early Jan, soldiers' rumour on the western sector: \"SS divisions at Kalach\"",
+          "Paulus: such nonsense; wait for Hube before telling the troops",
+          "New Year, the Führer by radio: will not abandon the fighters on the Volga",
+          "Met with more doubt than his message six weeks before",
+          "Seydlitz's memorandum: break out against the order to hold",
+          "\"Complete destruction of two hundred thousand soldiers\"",
+          "December, Elchlepp: capture means death",
+          "Adam: not convinced the Russians shoot every prisoner"
+        ]
+      },
+      "sourceIds": [
+        "militera_w_adam_katastrofa",
+        "deutsche_seydlitz_kurzbach_walther_2"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Herr Generaloberst, the corps commanders are waiting next door, the Army High Command has not yet answered, and the Russians want a reply by 10:00 tomorrow. What is the army's answer to the ultimatum?",
+    "choices": [
+      {
+        "choiceId": "accept",
+        "label": "Accept the terms: send a representative down the Konny road before the deadline",
+        "rationale": "The paper guarantees life, food at once and care for the wounded. Your own doctors say hunger and frost cost more men than the enemy, the relief cannot start before mid-February, and the airmen report the air bridge growing harder. Seydlitz's memorandum warned of two hundred thousand men destroyed.",
+        "isHistorical": false,
+        "outcome": "What a surrender on 9 January would have saved is unknowable; there are only opinions. Adam, writing in 1965, believed that with a timely capitulation many more than 100,000 men could have survived to go home after the war. The Soviet historian Samsonov writes that the choice left was either to capitulate, preserving the lives of tens of thousands, or to resist to the last soldier. Against that stands the fate of those who did surrender at the end: an NKVD summary of 15 April 1943, cited by Sidorov, counts 55,228 of 92,090 prisoners from the pocket already dead, a figure that includes men taken straight to hospital by Red Army units, and Sidorov puts the roughly 80,000 deaths of 1943 down mainly to the winter, stress and hunger of the encirclement. Accepting would also have meant defying Hitler's order to hold.",
+        "sourceIds": [
+          "archive_izvestiya_no_14",
+          "deutsche_seydlitz_kurzbach_walther_2",
+          "hfrir_s_g_sidorov",
+          "militera_k_k_rokossovsky",
+          "militera_manstein_e_von",
+          "militera_samsonov_stalingradskaya_bitva",
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "choiceId": "ask",
+        "label": "Wait on the High Command: press for freedom of action, and keep the envoys talking",
+        "rationale": "You have already asked the Army High Command for its decision, and the Führer has allowed a smaller pocket if necessary. A relief is promised for mid-February. The Russians have asked for a representative; whether they would have talked or given time is not known.",
+        "isHistorical": false,
+        "outcome": "The answer to Paulus's request came while the corps commanders sat: 'Capitulation is ruled out. Every extra day the army holds helps the whole front and draws Russian divisions away from it' (Adam's account, from Colonel Selle), and Army Group Don shared that view. Wieder recalls that Paulus asked for freedom of action and that Hitler personally forbade capitulation. The Soviet side did not wait: by Rokossovsky's account, the envoys who came again on 9 January were taken blindfold to a command post and told that the German command refused an ultimatum it knew from the radio, and the offensive opened on 10 January. When Paulus asked again on 22 January, Hitler answered: 'Surrender is out of the question.' Whether talks could have won time or better terms is unknowable.",
+        "sourceIds": [
+          "archive_izvestiya_no_14",
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_chapter_9_russian",
+          "militera_k_k_rokossovsky",
+          "militera_manstein_e_von",
+          "militera_samsonov_stalingradskaya_bitva",
+          "militera_voronov_na_sluzhbe",
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "choiceId": "reject",
+        "label": "Reject the ultimatum and fight on, to tie down the Soviet armies",
+        "rationale": "The Führer's order binds the army, and Manstein says higher authority judges best. Hube brings word of a relief with larger forces, not before mid-February, and a promise of better air supply, and every enemy force held here helps bring Army Group A out of the Caucasus.",
+        "isHistorical": true,
+        "outcome": "This is what Paulus did. By Adam's account, from Colonel Selle, the corps commanders all spoke against capitulation; Schmidt ordered the staffs, rear services and hospitals combed for more units and the enemy's envoys met with fire. Wieder recalls an order from army headquarters, radioed to his staff, to fire without warning on Soviet envoys. Paulus rejected the offer in writing on 9 January, Wieder says, and by Adam's account told the troops that afternoon it was enemy propaganda. The Soviet bombardment began at 08:05 on 10 January (Rokossovsky). Pitomnik was lost early on 16 January by Ziemke and Bauer's date (12 January in Ziemke's later volume). Promoted field marshal on 30 January, Paulus surrendered on 31 January; the northern pocket ceased fighting on 2 February.",
+        "sourceIds": [
+          "bundesarchiv_ende_der_schlacht",
+          "dhm_stalingrad_194243_lemo",
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_adam_w_chapter",
+          "militera_chapter_9_russian",
+          "militera_k_k_rokossovsky",
+          "militera_manstein_e_von",
+          "militera_voronov_na_sluzhbe",
+          "militera_w_adam_katastrofa"
+        ]
+      }
+    ],
+    "historicalOutcome": "Paulus rejected the ultimatum, and the Don Front opened Operation Ring (Koltso) on the morning of 10 January against the western nose of the pocket. About 91,000 men were taken prisoner, the figure Voronov, Rokossovsky, Samsonov and the German Historical Museum all give; Hayward gives 108,000 taken into captivity in all, 91,000 of them in the last three days. The totals of the dead differ: the museum gives about 150,000 German soldiers dead in the pocket from fighting, cold or hunger; Ziemke and Bauer report Soviet accounts of 147,000 German dead counted on the battlefield; Samsonov gives about 140,000 lost. None of these figures isolates the deaths between 10 January and 2 February. Of the prisoners, an NKVD summary of 15 April 1943 (cited by Sidorov) records 55,228 of 92,090 already dead, a count that includes men taken straight to hospital, and perhaps 6,000 came home, by 1956 in the museum's account; Hayward also gives six thousand. Whether the three weeks bought anything is disputed, and what acceptance on 9 January would have saved is unknowable.",
+    "sourceIds": [
+      "allworldwars_stalingrad_examination_hitl",
+      "archive_izvestiya_no_14",
+      "dhm_stalingrad_194243_lemo",
+      "hfrir_s_g_sidorov",
+      "ibiblio_ziemke_bauer_moscow",
+      "ibiblio_ziemke_stalingrad_berlin_2",
+      "life_minoborony_obnarodovalo_polny",
+      "militera_chapter_9_russian",
+      "militera_k_k_rokossovsky",
+      "militera_samsonov_stalingradskaya_bitva",
+      "militera_voronov_na_sluzhbe",
+      "militera_w_adam_katastrofa"
+    ],
+    "groundTruth": [
+      {
+        "believed": "Hube brought word of a new relief offensive with larger forces than Hoth's, not before mid-February, and a promise to improve the air supply at once.",
+        "actual": "After the first day of the Soviet offensive Paulus himself reported that there was no longer any prospect of holding until mid-February (Ziemke and Bauer). Ziemke and Bauer give the airlift as averaging 120 tons a day in the first three weeks of January, against what they give as a 300-ton daily minimum; the OKW war diary logs about 250 tons on 4 January and 45 tons on 6 January. Wieder remembers the news differently: no relief before spring, and only a promise of more air supply.",
+        "sourceIds": [
+          "allworldwars_stalingrad_examination_hitl",
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_chapter_9_russian",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      },
+      {
+        "believed": "Soldiers on the western sector said SS divisions had already reached Kalach.",
+        "actual": "Hitler's supplement of 1 January to Operations Order No. 2 named the SS divisions Adolf Hitler, Das Reich and the 7th SS, with Grossdeutschland, for the relief, but even Hitler did not expect them to be deployed before mid-February (Ziemke and Bauer).",
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_chapter_8",
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "believed": "The Soviet paper told the army that the help of its transport aircraft was 'becoming unreal'.",
+        "actual": "Deliveries did fall far short: Ziemke and Bauer give 120 tons a day for the first three weeks of January against a 300-ton minimum. The Soviet side, for its part, was wrong about the pocket's size. Its communique of 17 January put the encircled force at no more than 70 to 80 thousand men; Voronov recalls his intelligence chief naming 86,000; Ziemke and Bauer report that Don Front attacked believing Paulus had 80,000 to 85,000 men, when he had closer to 200,000. Don Front itself held the ring with seven armies and 281,000 troops.",
+        "sourceIds": [
+          "allworldwars_stalingrad_examination_hitl",
+          "archive_izvestiya_no_14",
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_k_k_rokossovsky",
+          "militera_samsonov_stalingradskaya_bitva",
+          "militera_voronov_na_sluzhbe"
+        ]
+      },
+      {
+        "believed": "The army had to keep tying down as many enemy forces as possible while Army Group A came out of the Caucasus.",
+        "actual": "Disputed. Ziemke and Bauer write that Hitler often said Sixth Army tied down several hundred thousand Soviet troops, but that it was a service performed for the wrong reasons. Ziemke records that Zeitzler, answering a request Kleist made on 13 January, thought it too late for Army Group A to escape through Rostov, and that the German command could decide deliberately about Army Group A mainly because the Soviets mounted no more than a token offensive against it. Manstein wrote that there was no need to discuss how events would have gone had Sixth Army not tied down such forces; Samsonov holds that once Pitomnik was lost the resistance lost its strategic meaning. How Army Group A's withdrawal would have gone without the three weeks cannot be known.",
+        "sourceIds": [
+          "ibiblio_stalingrad_berlin_german",
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_manstein_e_von",
+          "militera_samsonov_stalingradskaya_bitva"
+        ]
+      },
+      {
+        "believed": "Colonel Elchlepp held that capture meant death; Adam was not convinced the Russians shot every prisoner, and the terms promised life, food and medical care.",
+        "actual": "An NKVD summary of 15 April 1943, cited by Sidorov, records 55,228 of the 92,090 prisoners taken from the pocket already dead, including men taken straight to hospital by Red Army units. Sidorov puts about 80,000 deaths in 1943 down mainly to the winter, stress and hunger of the encirclement. Perhaps 6,000 returned to Germany, by 1956 in the German Historical Museum's account.",
+        "sourceIds": [
+          "allworldwars_stalingrad_examination_hitl",
+          "dhm_stalingrad_194243_lemo",
+          "hfrir_s_g_sidorov",
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "believed": "The bread ration had been cut to 100 grams a day on 15 December.",
+        "actual": "The OKW war diary for 6 January records food and strength worse at Stalingrad, with fuel and ammunition critical. Greiner's note for 10 January gives the ration as 75 grams of bread, 200 grams of horse meat with bone, 12 grams of fat and 11 grams of sugar. Wieder recalls the bread cut to 50 grams at the New Year.",
+        "sourceIds": [
+          "militera_chapter_9_russian",
+          "militera_w_adam_katastrofa",
+          "znaci_kriegstagebuch_des_oberkommandos"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": 48.74,
+          "lon": 44.05
+        },
+        "zoom": 1.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": 48.681258,
+          "lon": 44.055734,
+          "label": "Karpovskaya station"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "zone_ss_rumour",
+          "verdict": "GHOST",
+          "note": "Only a rumour. Hitler's order of 1 January named SS divisions for the relief, but even he did not expect them deployed before mid-February (Ziemke and Bauer).",
+          "sourceIds": [
+            "ibiblio_ziemke_bauer_moscow",
+            "militera_w_adam_katastrofa"
+          ]
+        },
+        {
+          "featureId": "zone_nose",
+          "verdict": "AS_PLOTTED",
+          "note": "The offensive opened against the western nose on 10 January; Rokossovsky says the 44th, 376th and 3rd Motorised Divisions holding the Marinovka salient were destroyed by the evening of 12 January.",
+          "sourceIds": [
+            "ibiblio_ziemke_bauer_moscow",
+            "militera_k_k_rokossovsky",
+            "militera_samsonov_stalingradskaya_bitva"
+          ]
+        },
+        {
+          "featureId": "site_pitomnik",
+          "verdict": "AS_PLOTTED",
+          "note": "Lost early on 16 January, by Ziemke and Bauer's date; Ziemke's later volume gives 12 January.",
+          "sourceIds": [
+            "ibiblio_ziemke_bauer_moscow",
+            "ibiblio_ziemke_stalingrad_berlin_2",
+            "militera_adam_w_chapter"
+          ]
+        },
+        {
+          "featureId": "site_hq",
+          "verdict": "AS_PLOTTED",
+          "note": "The army staff left for the dugouts near Stalingradsky ('Hartmannstadt') on the morning of 16 January (Adam).",
+          "sourceIds": [
+            "militera_adam_w_chapter"
+          ]
+        },
+        {
+          "featureId": "route_envoy_road",
+          "verdict": "AS_PLOTTED",
+          "note": "The offer was not accepted. Paulus rejected it in writing on 9 January (Wieder), and the Soviet communique of 17 January says the rejection was why the general attack began on 10 January.",
+          "sourceIds": [
+            "archive_izvestiya_no_14",
+            "ibiblio_ziemke_stalingrad_berlin_2",
+            "militera_chapter_9_russian"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_main_blow",
+          "kind": "ROUTE",
+          "label": "Main blow, 10 January",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "path": [
+            {
+              "lat": 48.772559,
+              "lon": 43.916251
+            },
+            {
+              "lat": 48.681258,
+              "lon": 44.055734
+            }
+          ],
+          "overlays": [],
+          "note": "The Stavka directive of 28 December that Samsonov quotes sent the main blow from the Dmitrievka area south to Karpovskaya station; Ziemke and Bauer give it to the 65th Army, thrusting from the north-west toward Karpovskaya.",
+          "sourceIds": [
+            "ibiblio_ziemke_bauer_moscow",
+            "militera_samsonov_stalingradskaya_bitva"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Ring",
+    "otherwise": {
+      "text": "History records a different order. On the ninth of January 1943 Paulus rejected the Soviet ultimatum in writing, and Sixth Army fought on. The Army High Command had ruled capitulation out, on the ground that every extra day the army held helped the whole front and drew Russian divisions away from it.",
+      "sourceIds": [
+        "militera_chapter_9_russian",
+        "ibiblio_ziemke_stalingrad_berlin_2",
+        "militera_w_adam_katastrofa"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "p_west",
+        "label": "Western strongpoints",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.7325,
+          "lon": 43.8742
+        },
+        "front": [
+          {
+            "lat": 48.772559,
+            "lon": 43.916251
+          },
+          {
+            "lat": 48.692368,
+            "lon": 43.832142
+          }
+        ],
+        "featureId": "zone_nose",
+        "sourceIds": [
+          "militera_samsonov_stalingradskaya_bitva",
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_k_k_rokossovsky"
+        ]
+      },
+      {
+        "forceId": "p_north",
+        "label": "North face",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.8733,
+          "lon": 44.4064
+        },
+        "front": [
+          {
+            "lat": 48.9,
+            "lon": 44.28
+          },
+          {
+            "lat": 48.846539,
+            "lon": 44.532845
+          }
+        ],
+        "sourceIds": [
+          "archive_izvestiya_no_14",
+          "militera_samsonov_stalingradskaya_bitva",
+          "ibiblio_ziemke_bauer_moscow"
+        ]
+      },
+      {
+        "forceId": "p_south",
+        "label": "South face",
+        "allegiance": "FRIENDLY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.6662,
+          "lon": 44.2087
+        },
+        "front": [
+          {
+            "lat": 48.702431,
+            "lon": 43.977371
+          },
+          {
+            "lat": 48.63,
+            "lon": 44.44
+          }
+        ],
+        "sourceIds": [
+          "militera_samsonov_stalingradskaya_bitva",
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_k_k_rokossovsky",
+          "militera_voronov_na_sluzhbe"
+        ]
+      },
+      {
+        "forceId": "hq",
+        "label": "Paulus's headquarters",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "position": {
+          "lat": 48.779517,
+          "lon": 44.377752
+        },
+        "featureId": "site_hq",
+        "sourceIds": [
+          "militera_w_adam_katastrofa"
+        ]
+      },
+      {
+        "forceId": "envoys",
+        "label": "Soviet envoys",
+        "allegiance": "ENEMY",
+        "kind": "PEOPLE",
+        "sourceIds": [
+          "militera_k_k_rokossovsky",
+          "militera_samsonov_stalingradskaya_bitva",
+          "militera_voronov_na_sluzhbe"
+        ]
+      },
+      {
+        "forceId": "df_west",
+        "label": "Sixty-fifth, Twenty-first and Twenty-fourth Armies",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.745,
+          "lon": 43.82
+        },
+        "front": [
+          {
+            "lat": 48.79,
+            "lon": 43.865
+          },
+          {
+            "lat": 48.7,
+            "lon": 43.775
+          }
+        ],
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_samsonov_stalingradskaya_bitva"
+        ]
+      },
+      {
+        "forceId": "df_north",
+        "label": "Don Front, north",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.93,
+          "lon": 44.42
+        },
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_samsonov_stalingradskaya_bitva",
+          "ibiblio_ziemke_stalingrad_berlin_2"
+        ]
+      },
+      {
+        "forceId": "s62",
+        "label": "Sixty-second Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.752,
+          "lon": 44.57
+        },
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_samsonov_stalingradskaya_bitva"
+        ]
+      },
+      {
+        "forceId": "s64",
+        "label": "Sixty-fourth Army",
+        "allegiance": "ENEMY",
+        "kind": "INFANTRY",
+        "position": {
+          "lat": 48.6,
+          "lon": 44.46
+        },
+        "sourceIds": [
+          "militera_voronov_na_sluzhbe",
+          "ibiblio_ziemke_bauer_moscow",
+          "militera_samsonov_stalingradskaya_bitva",
+          "ibiblio_ziemke_stalingrad_berlin_2"
+        ]
+      },
+      {
+        "forceId": "prisoners",
+        "label": "Prisoners",
+        "allegiance": "FRIENDLY",
+        "kind": "PEOPLE",
+        "strength": 91000,
+        "sourceIds": [
+          "ibiblio_ziemke_bauer_moscow",
+          "ibiblio_ziemke_stalingrad_berlin_2",
+          "militera_k_k_rokossovsky",
+          "militera_voronov_na_sluzhbe",
+          "militera_samsonov_stalingradskaya_bitva"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The answer",
+        "when": "9 January 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.76,
+            "lon": 44.2
+          },
+          "spanKm": 80
+        },
+        "shots": [
+          {
+            "text": "On the ninth of January Paulus rejected the ultimatum in writing. That afternoon he told his troops the offer was enemy propaganda, and to hold until the panzers reached them.",
+            "caveat": "Wieder for the written rejection, Adam for the address to the troops; both wrote from memory.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.779517,
+                  "lon": 44.377752
+                },
+                "text": "9 January: ultimatum rejected"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "sourceIds": [
+              "militera_chapter_9_russian",
+              "ibiblio_ziemke_stalingrad_berlin_2",
+              "militera_w_adam_katastrofa"
+            ]
+          },
+          {
+            "text": "Schmidt had the staffs and field hospitals combed for more men, and ordered Russian envoys met with fire. The High Command's word was that capitulation was ruled out.",
+            "caveat": "Adam, from Colonel Selle, for both; Wieder remembers the order about envoys reaching his corps staff by radio.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "hq"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "sourceIds": [
+              "militera_w_adam_katastrofa",
+              "militera_chapter_9_russian"
+            ]
+          },
+          {
+            "text": "The envoys came once more that morning, on the southern face. They were led blindfold to a command post and told that the German command refused the ultimatum.",
+            "caveat": "Rokossovsky's account. Where on the southern face they crossed is not given; the spot is drawn.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "envoys",
+                "to": {
+                  "lat": 48.655,
+                  "lon": 44.25
+                },
+                "from": {
+                  "lat": 48.6,
+                  "lon": 44.24
+                },
+                "start": 0,
+                "end": 0.45
+              },
+              {
+                "kind": "LEAVE",
+                "force": "envoys",
+                "to": {
+                  "lat": 48.6,
+                  "lon": 44.24
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "militera_k_k_rokossovsky",
+              "militera_samsonov_stalingradskaya_bitva",
+              "militera_voronov_na_sluzhbe"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The western end",
+        "when": "10 to 12 January 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.74,
+            "lon": 43.98
+          },
+          "spanKm": 45
+        },
+        "shots": [
+          {
+            "text": "At 08:05 on the tenth of January the Russian guns opened. Three armies went in against the western end of the pocket, the Sixty-fifth striking for Karpovskaya station.",
+            "caveat": "The minute is Rokossovsky's and Voronov's. Ziemke and Bauer name the 65th, 21st and 24th Armies; the three are drawn as one line.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "df_west",
+                "target": "p_west",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "df_west",
+                "to": {
+                  "lat": 48.736,
+                  "lon": 43.859
+                },
+                "front": [
+                  {
+                    "lat": 48.777,
+                    "lon": 43.9
+                  },
+                  {
+                    "lat": 48.695,
+                    "lon": 43.818
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0.55,
+                "end": 1
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.772559,
+                  "lon": 43.916251
+                },
+                "text": "10 January, 08:05"
+              }
+            ],
+            "sourceIds": [
+              "militera_k_k_rokossovsky",
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_voronov_na_sluzhbe",
+              "militera_samsonov_stalingradskaya_bitva",
+              "archive_izvestiya_no_14",
+              "ibiblio_ziemke_stalingrad_berlin_2"
+            ]
+          },
+          {
+            "text": "Rokossovsky had seven armies and 281,000 men round the pocket. He believed he faced eighty-five thousand Germans at most; there were closer to two hundred thousand.",
+            "caveat": "Ziemke and Bauer, the second figure from the Soviet staff study they cite. The Soviet communique of 17 January still said 70 to 80 thousand.",
+            "events": [
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "df_west",
+                  "p_west"
+                ]
+              },
+              {
+                "kind": "LOSS",
+                "force": "p_west",
+                "severity": "HEAVY"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Don Front",
+                "value": "281,000",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Sixth Army, as the Russians reckoned",
+                "value": "80,000 to 85,000",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Sixth Army, in fact",
+                "value": "closer to 200,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_samsonov_stalingradskaya_bitva",
+              "ibiblio_ziemke_stalingrad_berlin_2"
+            ]
+          },
+          {
+            "text": "That night Paulus reported that there was no longer any prospect of holding out until the middle of February. Relief would have to come much sooner.",
+            "caveat": "His report as Ziemke and Bauer give it. Mid-February was the earliest date Hube had brought back for a new relief offensive.",
+            "frame": {
+              "center": {
+                "lat": 48.76,
+                "lon": 44.2
+              },
+              "spanKm": 80
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.779517,
+                  "lon": 44.377752
+                },
+                "text": "10 January, night: cannot hold to mid-February"
+              },
+              {
+                "kind": "FIRE",
+                "force": "df_west",
+                "target": "p_west",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow"
+            ]
+          },
+          {
+            "text": "By the evening of the twelfth the three divisions in the Marinovka salient were destroyed. The Germans had fallen back nineteen miles, to the Rossoshka.",
+            "caveat": "Rokossovsky names the 44th and 376th Infantry and 3rd Motorized Divisions; Ziemke and Bauer give the retreat. The OKW war diary has the front taken back to a Rossoshka line in the night of 14 to 15 January.",
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "p_west",
+                "severity": "RUINOUS",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.7545,
+                  "lon": 44.099
+                },
+                "front": [
+                  {
+                    "lat": 48.827833,
+                    "lon": 44.142189
+                  },
+                  {
+                    "lat": 48.681258,
+                    "lon": 44.055734
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.3,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.6556,
+                  "lon": 44.2479
+                },
+                "front": [
+                  {
+                    "lat": 48.681258,
+                    "lon": 44.055734
+                  },
+                  {
+                    "lat": 48.63,
+                    "lon": 44.44
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.3,
+                "end": 0.9
+              },
+              {
+                "kind": "MOVE",
+                "force": "df_west",
+                "to": {
+                  "lat": 48.7575,
+                  "lon": 44.0575
+                },
+                "front": [
+                  {
+                    "lat": 48.83,
+                    "lon": 44.1
+                  },
+                  {
+                    "lat": 48.685,
+                    "lon": 44.015
+                  }
+                ],
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.692368,
+                  "lon": 43.832142
+                },
+                "text": "12 January: the salient gone"
+              }
+            ],
+            "sourceIds": [
+              "militera_k_k_rokossovsky",
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_samsonov_stalingradskaya_bitva"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The airfields",
+        "when": "13 to 22 January 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.76,
+            "lon": 44.2
+          },
+          "spanKm": 80
+        },
+        "shots": [
+          {
+            "text": "Early on the sixteenth the army lost Pitomnik, the better of its two airfields.",
+            "caveat": "Ziemke and Bauer; Ziemke's other volume dates the loss of Pitomnik to the twelfth.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.7325,
+                  "lon": 44.315
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.33
+                  },
+                  {
+                    "lat": 48.665,
+                    "lon": 44.3
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.6475,
+                  "lon": 44.37
+                },
+                "front": [
+                  {
+                    "lat": 48.665,
+                    "lon": 44.3
+                  },
+                  {
+                    "lat": 48.63,
+                    "lon": 44.44
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_north",
+                "to": {
+                  "lat": 48.8233,
+                  "lon": 44.4314
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.33
+                  },
+                  {
+                    "lat": 48.846539,
+                    "lon": 44.532845
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "df_west",
+                "to": {
+                  "lat": 48.735,
+                  "lon": 44.2375
+                },
+                "front": [
+                  {
+                    "lat": 48.8,
+                    "lon": 44.25
+                  },
+                  {
+                    "lat": 48.67,
+                    "lon": 44.225
+                  }
+                ],
+                "start": 0.1,
+                "end": 0.8
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.734157,
+                  "lon": 44.2085
+                },
+                "text": "16 January: Pitomnik lost"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_adam_w_chapter",
+              "ibiblio_ziemke_stalingrad_berlin_2"
+            ]
+          },
+          {
+            "text": "Adam had put no trust in promises of better air supply, and he was right. January's flights averaged one hundred and twenty tons a day, against a minimum of three hundred.",
+            "caveat": "Ziemke and Bauer's average for the first three weeks of January, and their figure for the army's daily minimum.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "df_west",
+                "target": "p_west",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_west"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "log_supply",
+              "said": "I have no trust left in these ever-encouraging promises of better air supply.",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Flown in each day, January",
+                "value": "120 tons of 300 needed",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "allworldwars_stalingrad_examination_hitl"
+            ]
+          },
+          {
+            "text": "That morning the staff left Gumrak for dugouts nearer the city. The new front on the west and south ran along the ring railway.",
+            "caveat": "Adam for both. He calls the dugouts Hartmannstadt, in a gully near the settlement of Stalingradsky; the spot and the trace of the front are drawn.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hq",
+                "to": {
+                  "lat": 48.745,
+                  "lon": 44.455
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              }
+            ],
+            "sourceIds": [
+              "militera_adam_w_chapter"
+            ]
+          },
+          {
+            "text": "Gumrak fell, and nothing more could land. On the twenty-second Paulus radioed Hitler: Rations exhausted. Over 12,000 unattended wounded in the pocket.",
+            "caveat": "Ziemke puts the loss of Gumrak in the night after 20 January, Barry on the 22nd. The message is as Ziemke and Bauer print it; it ends by asking what orders he should give to troops with no ammunition left.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "df_west",
+                "to": {
+                  "lat": 48.75,
+                  "lon": 44.41
+                },
+                "front": [
+                  {
+                    "lat": 48.81,
+                    "lon": 44.42
+                  },
+                  {
+                    "lat": 48.69,
+                    "lon": 44.4
+                  }
+                ],
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "LEAVE",
+                "force": "p_west",
+                "to": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_north",
+                "to": {
+                  "lat": 48.8,
+                  "lon": 44.585
+                },
+                "front": [
+                  {
+                    "lat": 48.815,
+                    "lon": 44.592
+                  },
+                  {
+                    "lat": 48.785,
+                    "lon": 44.572
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "p_south",
+                "to": {
+                  "lat": 48.717,
+                  "lon": 44.497
+                },
+                "front": [
+                  {
+                    "lat": 48.727,
+                    "lon": 44.5
+                  },
+                  {
+                    "lat": 48.707,
+                    "lon": 44.494
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "df_north",
+                "to": {
+                  "lat": 48.83,
+                  "lon": 44.575
+                },
+                "start": 0.2,
+                "end": 0.9
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.779517,
+                  "lon": 44.377752
+                },
+                "text": "Gumrak lost: airdrops only"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Wounded unattended, 22 January",
+                "value": "over 12,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_stalingrad_berlin_2",
+              "ibiblio_ziemke_bauer_moscow",
+              "historynet_stopped_cold_at_2",
+              "airuniversity_aerial_logistics_at"
+            ]
+          },
+          {
+            "text": "Hitler's answer came back: Surrender is out of the question.",
+            "caveat": "Ziemke and Bauer give the text. The west face is drawn falling back into the city with the others; no source follows it there.",
+            "frame": {
+              "center": {
+                "lat": 48.755,
+                "lon": 44.54
+              },
+              "spanKm": 30
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.745,
+                  "lon": 44.455
+                },
+                "text": "Surrender is out of the question"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cut in two",
+        "when": "26 to 30 January 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.755,
+            "lon": 44.54
+          },
+          "spanKm": 24
+        },
+        "shots": [
+          {
+            "text": "On the twenty-sixth the Sixty-second Army took Mamai Hill, and tanks of the Twenty-first Army met it there from the west. The pocket was cut in two.",
+            "caveat": "Ziemke and Bauer. Where the 62nd Army stood before that day is drawn, on the river bank.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "s62",
+                "to": {
+                  "lat": 48.742416,
+                  "lon": 44.536936
+                },
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "df_west",
+                "to": {
+                  "lat": 48.7424,
+                  "lon": 44.515
+                },
+                "front": [
+                  {
+                    "lat": 48.75,
+                    "lon": 44.52
+                  },
+                  {
+                    "lat": 48.735,
+                    "lon": 44.51
+                  }
+                ],
+                "pace": "CHARGE",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.742416,
+                  "lon": 44.536936
+                },
+                "text": "26 January: the pocket cut in two"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_ziemke_stalingrad_berlin_2"
+            ]
+          },
+          {
+            "text": "Paulus's headquarters and three corps dug in round the main railway station. In the north, round the tractor works, stood Strecker's Eleventh Corps with 33,000 men.",
+            "caveat": "Ziemke and Bauer: the 51st and 8th Corps and the 14th Panzer Corps in the south. The Bundesarchiv counts a middle pocket as well; it is not drawn apart.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "hq",
+                "to": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north"
+              },
+              {
+                "kind": "MOVE",
+                "force": "s64",
+                "to": {
+                  "lat": 48.7,
+                  "lon": 44.505
+                },
+                "start": 0.2,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Northern pocket",
+                "value": "33,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_ziemke_stalingrad_berlin_2",
+              "bundesarchiv_ende_der_schlacht",
+              "dhm_stalingrad_194243_lemo"
+            ]
+          },
+          {
+            "text": "On the thirtieth of January Hitler made Paulus a field marshal.",
+            "caveat": "The German Historical Museum's account, which calls the promotion demonstrative.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "text": "30 January: field marshal"
+              },
+              {
+                "kind": "FIRE",
+                "force": "s64",
+                "target": "p_south",
+                "weapon": "ARTILLERY"
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_south"
+              }
+            ],
+            "sourceIds": [
+              "dhm_stalingrad_194243_lemo",
+              "bundesarchiv_ende_der_schlacht"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The cellar",
+        "when": "31 January to 2 February 1943",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.755,
+            "lon": 44.54
+          },
+          "spanKm": 24
+        },
+        "shots": [
+          {
+            "text": "At 06:15 on the thirty-first the army's radio operator, in the basement of the Univermag department store, sent the last messages.",
+            "caveat": "Ziemke. The store is lettered at the city-centre point; it is not in the gazetteer.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "text": "31 January, 06:15: the last messages"
+              },
+              {
+                "kind": "FIRE",
+                "force": "s64",
+                "target": "p_south",
+                "weapon": "RIFLES"
+              },
+              {
+                "kind": "LOSS",
+                "force": "p_south",
+                "severity": "HEAVY"
+              }
+            ],
+            "sourceIds": [
+              "archive_stalingrad_berlin_german"
+            ]
+          },
+          {
+            "text": "That day Paulus surrendered with what was left in the southern pocket, and the Sixty-fourth Army reported the field marshal a prisoner.",
+            "caveat": "The German Historical Museum for the surrender; Voronov for the report from the 64th Army's military council.",
+            "events": [
+              {
+                "kind": "FALL",
+                "name": "Field Marshal Paulus",
+                "fate": "CAPTURED",
+                "at": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "DESTROY",
+                "force": "hq",
+                "how": "CAPTURED",
+                "start": 0.3,
+                "end": 0.6
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_south",
+                "how": "SURRENDERED",
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "dhm_stalingrad_194243_lemo",
+              "bundesarchiv_ende_der_schlacht",
+              "militera_voronov_na_sluzhbe",
+              "ibiblio_ziemke_bauer_moscow"
+            ]
+          },
+          {
+            "text": "Strecker's men fought on for forty-eight hours. His last message reached Army Group Don at 08:40 on the second of February, and the fighting stopped.",
+            "caveat": "Ziemke and Bauer for Strecker; the Bundesarchiv for the end of fighting on 2 February.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "df_north",
+                "target": "p_north",
+                "weapon": "ARTILLERY",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "HOLD",
+                "force": "p_north",
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "DESTROY",
+                "force": "p_north",
+                "how": "SURRENDERED",
+                "start": 0.7,
+                "end": 1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.802034,
+                  "lon": 44.606518
+                },
+                "text": "2 February, 08:40: Strecker's last message"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_ziemke_stalingrad_berlin_2",
+              "bundesarchiv_ende_der_schlacht",
+              "dhm_stalingrad_194243_lemo"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The count",
+        "when": "February 1943 and after",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": 48.755,
+            "lon": 44.54
+          },
+          "spanKm": 40
+        },
+        "shots": [
+          {
+            "text": "The ultimatum had said the encircled troops would be destroyed, and they were. About 91,000 men went into captivity, twenty-four generals among them, and the Russians counted 147,000 German dead on the field.",
+            "caveat": "Voronov, Rokossovsky, Samsonov and the German Historical Museum all give about 91,000 prisoners; Hayward gives 108,000 in all. The 147,000 is the Soviet count as Ziemke and Bauer report it; the museum says about 150,000 dead in the pocket, Samsonov about 140,000.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "prisoners",
+                "to": {
+                  "lat": 48.717,
+                  "lon": 44.497
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "HOLD",
+                "force": "s64"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_terms",
+              "said": "If you refuse, the Red Army and the Red Air Fleet will destroy the encircled troops",
+              "verdict": "BORNE_OUT"
+            },
+            "tally": [
+              {
+                "label": "Prisoners",
+                "value": "about 91,000",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "German dead, Soviet count",
+                "value": "147,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "ibiblio_ziemke_stalingrad_berlin_2",
+              "militera_k_k_rokossovsky",
+              "militera_voronov_na_sluzhbe",
+              "militera_samsonov_stalingradskaya_bitva",
+              "dhm_stalingrad_194243_lemo",
+              "allworldwars_stalingrad_examination_hitl"
+            ]
+          },
+          {
+            "text": "By the middle of April more than fifty-five thousand of the prisoners were dead. Perhaps six thousand ever came home.",
+            "caveat": "An NKVD summary of 15 April 1943, cited by Sidorov: 55,228 of 92,090 dead, a count that includes men taken straight to hospital. The six thousand is the German Historical Museum's and Hayward's.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": 48.708191,
+                  "lon": 44.515335
+                },
+                "text": "15 April: 55,228 of 92,090 prisoners dead"
+              },
+              {
+                "kind": "LOSS",
+                "force": "prisoners",
+                "severity": "RUINOUS"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Prisoners dead by 15 April",
+                "value": "55,228 of 92,090",
+                "allegiance": "FRIENDLY"
+              },
+              {
+                "label": "Came home",
+                "value": "perhaps 6,000",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "hfrir_s_g_sidorov",
+              "dhm_stalingrad_194243_lemo",
+              "allworldwars_stalingrad_examination_hitl"
+            ]
+          },
+          {
+            "text": "Hitler said the army had tied down several hundred thousand Russians, and Manstein wrote that it tied down large enemy forces. The American official history calls it a service performed for the wrong reasons, and puts Army Group A's freedom of decision down mainly to the Russians' token offensive against it.",
+            "caveat": "Ziemke and Bauer, and Ziemke's later volume. Samsonov, the Soviet historian, holds that once the relief had failed and Pitomnik was lost the resistance had no strategic meaning left. What the three weeks bought remains disputed.",
+            "events": [],
+            "sourceIds": [
+              "ibiblio_ziemke_bauer_moscow",
+              "militera_manstein_e_von",
+              "ibiblio_stalingrad_berlin_german",
+              "militera_samsonov_stalingradskaya_bitva"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Sixth Army was destroyed by 2 February 1943: about 91,000 men went into captivity, and perhaps 6,000 came home.",
+      "sourceIds": [
+        "bundesarchiv_ende_der_schlacht",
+        "dhm_stalingrad_194243_lemo",
+        "ibiblio_ziemke_bauer_moscow",
+        "ibiblio_ziemke_stalingrad_berlin_2",
+        "hfrir_s_g_sidorov",
+        "allworldwars_stalingrad_examination_hitl"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions; no minutes of 8 January 1943 were found online. The moment follows the memoir of Wilhelm Adam, Paulus's adjutant (read in Russian translation): the terms reach Paulus, Hube reports, Paulus asks the Army High Command for a decision, the corps commanders gather. Adam dates the envoys' approach to 8 January; the rest of the day rests on his sequence. The three options are the briefing's framing; the sources record only the request to the High Command and the rejection. Schmidt's own recorded words are his answer to Army Group Don on 21 December, as Ziemke gives it, and his reply to Colonel Selle, as Adam heard it; his other lines read out the Soviet paper and what Adam records of headquarters. Hube's words are not recorded: his report is Paulus's summary of it to Adam. Manstein has Hube at Army Group Don's headquarters on 8 January, returning, and Wieder recalls the news as no relief before spring and only more air supply; the briefing follows Adam. Adam was the adjutant, not the quartermaster: his lines are what he records seeing or being told. The quartermaster von Kunowski, the medical chief Renoldi, the operations chief Elchlepp and the officer Niemeyer cannot speak: no birth data was found. Seydlitz, Strecker and Heitz have birth data, but none of their words on 8 January is recorded; Adam has only Selle's report that all the corps commanders spoke against capitulation. The terms are read as Izvestiya printed them on 17 January 1943, with a reply due by 10:00 Moscow time on 9 January; Adam's copy of the leaflet and a 2021 Russian Ministry of Defence publication, as Life.ru reports it, give 15:00. The envoys' approach follows Adam, who says nothing of firing; Rokossovsky and Dyatlenko's report say they were fired on. The officers speak accented English by convention. The chart's rivers and railways are modern courses: the Volga above the Tractor Factory and the Don below Kalach are centre lines through modern reservoirs, whose drowned valleys have no contours; the railways west of Marinovka follow post-1952 routes; no roads are drawn. The western strongpoints are shaded round three named places, and the envoys' road is drawn straight. The papers on the table are reconstructions: the ultimatum translated from Izvestiya's text, the rest from Adam's memoir and the U.S. Army history; the airfields sketch sets the fields Adam names on modern positions. The one photograph is an uploader's reproduction, captioned Pitomnik, 1942-43, photographer unknown; no weather is shown. Cut for want of a free source: Hitler's reported promise to Hube of SS panzer divisions and Milch's aircraft, a count of deaths after 10 January, and early-January returns.",
+  "sources": [
+    {
+      "sourceId": "militera_k_k_rokossovsky",
+      "title": "K. K. Rokossovsky, Soldatsky dolg (A Soldier's Duty), chapter on the Stalingrad ring (Russian text)",
+      "url": "http://militera.lib.ru/memo/russian/rokossovsky/13.html",
+      "publisher": "Voenizdat, Moscow, 5th ed. 1988",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_w_adam_katastrofa",
+      "title": "W. Adam, Katastrofa na Volge (Russian translation of Der schwere Entschluss, 1965), chapter 'Between hope and doom'",
+      "url": "http://militera.lib.ru/memo/german/adam/04.html",
+      "publisher": "Rusich, Smolensk, 2001 (Russian translation of W. Adam, Der schwere Entschluss, Verlag der Nation, Berlin, 1965)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_ziemke_bauer_moscow",
+      "title": "Ziemke and Bauer, Moscow to Stalingrad: Decision in the East, ch. XXIII 'Stalingrad, Finale' (CMH Pub 30-12)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Decision/USA-EF-Decision-23.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "life_minoborony_obnarodovalo_polny",
+      "title": "Minoborony obnarodovalo polny tekst ultimatuma 1943 goda feldmarshalu Paulyusu (Russian MoD publication of the ultimatum, reported)",
+      "url": "https://life.ru/p/1450979",
+      "publisher": "Life.ru",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "militera_adam_w_chapter",
+      "title": "Adam, W., Катастрофа на Волге, chapter \"Трагический финал\"",
+      "url": "http://militera.lib.ru/memo/german/adam/05.html",
+      "publisher": "Rusich, Smolensk, 2001 (Russian translation of W. Adam, Der schwere Entschluss, Verlag der Nation, Berlin, 1965)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_manstein_e_von",
+      "title": "Manstein, E. von, Утерянные победы (Verlorene Siege), ch. 12 \"Сталинградская трагедия\"",
+      "url": "http://militera.lib.ru/memo/german/manstein/12.html",
+      "publisher": "AST / Terra Fantastica (Russian edition of E. von Manstein, Verlorene Siege, 1955)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_ziemke_stalingrad_berlin",
+      "title": "Ziemke, Stalingrad to Berlin: The German Defeat in the East, ch. III",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-3.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_ziemke_stalingrad_berlin_2",
+      "title": "Ziemke, Stalingrad to Berlin, ch. IV",
+      "url": "https://ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-4.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "militera_voronov_na_sluzhbe",
+      "title": "Voronov, Na sluzhbe voyennoy (In Military Service), Stalingrad chapter",
+      "url": "https://militera.lib.ru/memo/russian/voronov/09.html",
+      "publisher": "Voenizdat, Moscow",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_samsonov_stalingradskaya_bitva",
+      "title": "Samsonov, Stalingradskaya bitva, chapter 9 \"Final stalingradskoy epopei\"",
+      "url": "https://militera.lib.ru/h/samsonov1/09.html",
+      "publisher": "Nauka, Moscow, 1989 (4th ed.)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "ibiblio_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East, ch. V, The Countermarch (Ziemke), HyperWar copy",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-EF-Defeat/USA-EF-Defeat-5.html",
+      "publisher": "U.S. Army Center of Military History",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "dhm_stalingrad_194243_lemo",
+      "title": "Stalingrad 1942/43 (LeMO, Lebendiges Museum Online)",
+      "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/stalingrad",
+      "publisher": "Deutsches Historisches Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "bundesarchiv_ende_der_schlacht",
+      "title": "Ende der Schlacht von Stalingrad, 2. Februar 1943 (Dokumente zur Zeitgeschichte)",
+      "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/ende-der-schlacht-von-stalingrad/",
+      "publisher": "Bundesarchiv",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "allworldwars_stalingrad_examination_hitl",
+      "title": "Stalingrad: An Examination of Hitler's Decision to Airlift (Joel S. A. Hayward, Airpower Journal, Spring 1997), full text mirrored on allworldwars.com",
+      "url": "https://allworldwars.com/Stalingrad-An-Examination-of-Hitlers-Decision-to-Airlift-by-Joel-Hayward.html",
+      "publisher": "Airpower Journal, Air University (mirror: allworldwars.com)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "hfrir_s_g_sidorov",
+      "title": "S. G. Sidorov, K voprosu o sudbe voennoplennykh iz Stalingradskogo kotla (To the Question of the Fate of Prisoners of War from the Stalingrad Pocket), Vestnik VolGU, History, Area Studies, International Relations, 2023, vol. 28, no. 1",
+      "url": "https://hfrir.jvolsu.com/index.php/en/component/attachments/download/3036",
+      "publisher": "Volgograd State University (peer-reviewed journal)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_izvestiya_no_14",
+      "title": "Izvestiya no. 14 (17 January 1943): Sovinformburo communique 'Liquidation of the encircled German-Fascist troops near Stalingrad is nearing its end' with the full text of the 8 January ultimatum (scan with text layer, archive.org)",
+      "url": "https://archive.org/download/no1280202191943/%D0%93%D0%B0%D0%B7%D0%B5%D1%82%D0%B0%20%C2%AB%D0%98%D0%B7%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%8F%C2%BB%20%E2%84%96014%20%D0%BE%D1%82%2017%20%D1%8F%D0%BD%D0%B2%D0%B0%D1%80%D1%8F%201943%20%D0%B3%D0%BE%D0%B4%D0%B0.pdf",
+      "publisher": "Izvestiya (Soviet government newspaper), digitised on archive.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "znaci_kriegstagebuch_des_oberkommandos",
+      "title": "Kriegstagebuch des Oberkommandos der Wehrmacht (Wehrmachtführungsstab) 1940-1945, vol. 1943 (ed. P. E. Schramm), January-June entries incl. Greiner's notes and Warlimont's commentary",
+      "url": "https://znaci.org/zb/7_3_1.pdf",
+      "publisher": "Bernard & Graefe/Bonn edition, scanned on znaci.org",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_chapter_9_russian",
+      "title": "Видер И. Катастрофа на Волге, chapter 9 (Russian translation of Joachim Wieder's memoir by an intelligence/liaison officer on a corps staff in the pocket)",
+      "url": "http://militera.lib.ru/memo/german/wieder/09.html",
+      "publisher": "Progress, Moscow, 1965 (Russian translation of J. Wieder, Stalingrad und die Verantwortung des Soldaten, Nymphenburger, Munich, 1962)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "militera_chapter_8",
+      "title": "Видер И. Катастрофа на Волге, chapter 8",
+      "url": "http://militera.lib.ru/memo/german/wieder/08.html",
+      "publisher": "Progress, Moscow, 1965 (Russian translation of J. Wieder, Stalingrad und die Verantwortung des Soldaten, Nymphenburger, Munich, 1962)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "lexikon_generalleutnant_arthur_schmidt",
+      "title": "Generalleutnant Arthur Schmidt",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/S/SchmidtArthur-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_adam_wilhelm",
+      "title": "Adam, Wilhelm",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/A/AdamW-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "lexikon_generaloberst_hans_valentin",
+      "title": "Generaloberst Hans-Valentin Hube",
+      "url": "https://www.lexikon-der-wehrmacht.de/Personenregister/H/HubeHV-R.htm",
+      "publisher": "Lexikon der Wehrmacht",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "deutsche_seydlitz_kurzbach_walther_2",
+      "title": "Seydlitz-Kurzbach, Walther von - Deutsche Biographie (NDB 24, 2010)",
+      "url": "https://www.deutsche-biographie.de/118613626.html",
+      "publisher": "Deutsche Biographie (Bayerische Akademie der Wissenschaften / Bayerische Staatsbibliothek)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "losthistory_oob_1_january",
+      "title": "Oob of 1 January 1943 (German 6th Army order of battle)",
+      "url": "https://losthistory.net/stalingrad/oob_bestanden/oob1jan.htm",
+      "publisher": "stalingrad.net / losthistory.net (Geert Rottiers)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ju52_pitomnik_flickr",
+      "title": "German soldiers next to a JU-52- 3m at Pitomnik Airfield near Stalingrad 1942-43. (51292520970).jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:German_soldiers_next_to_a_JU-52-_3m_at_Pitomnik_Airfield_near_Stalingrad_1942-43._(51292520970).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "losthistory_oob_1_december",
+      "title": "Oob of 1 December 1942 (German 6th Army order of battle)",
+      "url": "https://losthistory.net/stalingrad/oob_bestanden/oob1dec.htm",
+      "publisher": "stalingrad.net / losthistory.net (Geert Rottiers)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "commons_ba_183_b24575",
+      "title": "File:Bundesarchiv Bild 183-B24575, Friedrich Paulus.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_germany_1935",
+      "title": "Flag of Germany (1935–1945).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_h_hube",
+      "title": "H.Hube.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:H.Hube.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "historynet_stopped_cold_at_2",
+      "title": "Stopped Cold at Stalingrad, Bill Barry",
+      "url": "https://www.historynet.com/stopped-cold-stalingrad.htm",
+      "publisher": "HistoryNet (Sovereign Media)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "airuniversity_aerial_logistics_at",
+      "title": "Aerial logistics at Stalingrad and Dien Bien Phu (Vaughan and Donoho), Air University Chronicles",
+      "url": "https://www.airuniversity.af.mil/Portals/10/ASPJ/journals/Chronicles/vaughan.pdf",
+      "publisher": "Air University Press",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "archive_stalingrad_berlin_german",
+      "title": "Stalingrad to Berlin: The German Defeat in the East (Ziemke, CMH Pub 30-5), full text (OCR is poor in places)",
+      "url": "https://archive.org/stream/StalingradToBerlinTheGermanDefeatInTheEast/StalingradToBerlinTheGermanDefeatInTheEast_djvu.txt",
+      "publisher": "U.S. Army Center of Military History (archive.org copy)",
+      "kind": "OFFICIAL_HISTORY"
+    }
+  ]
+}

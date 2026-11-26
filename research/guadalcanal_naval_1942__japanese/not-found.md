@@ -1,0 +1,46 @@
+# Not found online by the scouts
+
+- (1-setting-staff) The text and time of any Combined Fleet order of 13 November that postponed the landing (Z-day) to 14 November: no free online source gives it. Hough says only that Tanaka was ordered back to the Shortlands and sailed again on the afternoon of the 13th.
+- (1-setting-staff) The hour of Yamamoto's order for Kondo to bombard on the night of 14-15 November (combinedfleet.com dates it only to 13 November; Hough says 'headquarters at Rabaul' on the 14th). Yamamoto's and Ugaki's own words that day come only from Ugaki's diary 'Fading Victory', which is not free online.
+- (1-setting-staff) Tanaka's own account 'Japan's Losing Struggle for Guadalcanal' (USNI Proceedings, July-August 1956): the usni.org pages are behind a bot wall and no free full text was found. Hough quotes it (footnotes 14 and 22) and those quotes are used.
+- (1-setting-staff) USSBS interrogations of Japanese officials on this decision: the Miller footnote cites Interrogations II, 468-470, but no HyperWar HTML copy was found in the time available.
+- (1-setting-staff) Birth data and appointments for Captain Kuroshima Kameto and Commander Watanabe Yasuji: pwencycl and pacificwrecks have no usable page for them.
+- (1-setting-staff) Birthplace of Mikawa Gunichi (NHHC gives only the date; Hiroshima appears in search summaries but was not read on a page); birthplace of Kondo only to prefecture (Osaka).
+- (1-setting-staff) Kusaka's appointment on 13 November 1942 (11th Air Fleet or other): pacificwrecks gives only the 24 December 1942 Southeast Area Fleet post.
+- (1-setting-staff) The positions of Combined Fleet and Yamato at Truk with coordinates were not looked up; no gazetteer queries were run. NHHC (history.navy.mil) pages refused connection from this environment.
+- (1-setting-staff) Source conflict: Miller and Hough say Hiei was scuttled on the night of 14 November, while combinedfleet.com has her scuttled and sinking on the evening of 13 November. Needs resolving by the shared outcome scout.
+- (1-setting-staff) Hyakutake's own statements on 17th Army supply needs (belongs to scout 2).
+- (2-picture) What the Japanese claimed to have sunk in the night action of 12-13 November in the staff's contemporaneous reports (only 1945 interrogation recollections found).
+- (2-picture) Any contemporaneous Japanese estimate of Henderson Field's air strength on 13-14 November, or of what Mikawa's cruiser bombardment would achieve.
+- (2-picture) Where the Japanese believed the American carrier was on 13 November (only Junyo's 9 November search failure found); no source states what Combined Fleet believed on the 13th.
+- (2-picture) Why Yamato and the other battleships stayed at Truk (fuel): no free source opened states this. Junyo was in fact sent to Ontong Java, so 'Junyo and Hiyo kept north' is not supported; Hiyo's repairs are a Combined Fleet inference.
+- (2-picture) Combined Fleet signals or staff discussion at Truk on 13 November; Ugaki's diary and Tanaka's Proceedings article are not free online (NHHC pages did not connect).
+- (2-picture) 17th Army's reported supply state and its request for the convoy in November 1942 (only December-January rations found).
+- (3-positions) Coordinates for Cape Esperance, Tassafaronga, Lunga Point, Henderson Field, Shortland Islands, Faisi, Truk (Chuuk), Noumea, Ontong Java, New Georgia and Santa Isabel: Nominatim returned HTTP 429 for this IP and the Overpass API timed out or errored; GeoNames needs an account. Only Savo, Tulagi, Rabaul, Espiritu Santo and the Russell Islands were resolved.
+- (3-positions) Where Tanaka's transports turned back on 13 November and the convoy's track from the Shortlands: no free page opened gives it. Miller says only that it stood by near northern New Georgia; ONI gives the B-17 sighting off Vella Lavella.
+- (3-positions) Kondo's and Mikawa's routes and Kondo's waiting area (Ontong Java): not in any HyperWar page opened (Miller ch. VII, ONI parts 1-3, Hough et al. ch. 4-7). combinedfleet.com TROM pages were unreachable at the URLs tried; history.navy.mil failed a certificate check here.
+- (3-positions) Truk and Combined Fleet headquarters aboard Yamato: no page opened placed Yamamoto at Truk on 13 November.
+- (3-positions) Lee about 350 miles away: not found; ONI gives the Enterprise group about 270 miles south of Guadalcanal at 0615 on 13 November and about 125 miles southwest at the next daylight position.
+- (3-positions) Exact hour of Halsey's decision: ONI gives COMSOPAC's order about three hours after 1358 and the log entry 1653; no page opened says where Halsey was that afternoon beyond the Argonne at Noumea in October.
+- (4-outcome) Total killed per side for 12-15 November (the NHHC historical summary and chronology pages would not connect from this environment; no free total obtained).
+- (4-outcome) A free source for about 2,000 men and a few days' rice actually landed; found only 10,000 (Shaw, Hough) and Tanaka's 'all troops' statement, so the sources conflict.
+- (4-outcome) Whether Kinugasa was sunk on 14 November: Hough says only damaged in that passage; the sinking is not in the sources opened.
+- (4-outcome) Kondo's or Yamamoto's own reports on the cruiser identification (only Hough, Shaw and ONI statements on what the Japanese expected); USSBS interrogation text of Kondo/Tanaka not located (IJO index only).
+- (4-outcome) Halsey's or Nimitz's message to the fleet after 15 November; only the later Patch exchange found.
+- (4-outcome) Japanese casualty figures for the 14-15 November transports beyond about 5,000 rescued.
+- (5-counterfactuals) Halsey's own assessment of the decision (he wrote it 'flouted one of the firmest doctrines of the Naval War College') is in Halsey's Story / a USNI article; the free USNI and NHHC pages returned 403 or refused connection from here and were not worked around.
+- (5-counterfactuals) NHHC H-Gram 012-4 (Guadalcanal, the Battle of Saturday the 14th): history.navy.mil refused the connection, so no NHHC assessment was quoted.
+- (5-counterfactuals) Naval War College Review 'The Life of Vice Admiral Willis A. Lee Jr.' and the Fuquea NWC paper (DTIC ADA427566): Cloudflare/403 walls; not fetched.
+- (5-counterfactuals) National WWII Museum (Paridon) article: Cloudflare wall for curl, WebFetch returned only paraphrased fragments; not usable as verbatim quotes.
+- (5-counterfactuals) Frank, Guadalcanal, Dyer's Amphibians Came to Conquer text on Halsey's gamble, Morison: not found free online in quotable form (Morison not citable).
+- (5-counterfactuals) USSBS interrogation of Ohmae (Nav 109) and any Tanaka, Kondo, Ugaki, Yamamoto interrogations on the November convoy: not online as HTML on HyperWar (index lists them commented out); Ohmae and Tanaka appear only as quoted by Hough.
+- (5-counterfactuals) Tanaka's USNI Proceedings article ('Japan's Losing Struggle for Guadalcanal'): quoted only via the Marine history, original not fetched.
+- (5-counterfactuals) Explicit historian assessment of Yamamoto committing only Kirishima rather than more battleships, or of the choice to send the convoy by day under Henderson's aircraft: not found in free text beyond the USSBS and Tanaka passages above.
+- (5-counterfactuals) Lundgren/NavWeaps PDF analyses (restricted waters, South Dakota damage): PDF text could not be extracted here; secondary in any case.
+- (5-counterfactuals) A named historian's assessment of South Dakota's near loss: only Hough's statement that the damage forced her to retire was found (see Scout 4).
+- (6-bio) Birthplace (prefecture) of Futami Akisaburo, Mikawa Gunichi, Tsukahara Nishizo, Ichiki Kiyonao, Oka Akinosuke (search results gave Wakayama only via Wikipedia mirrors, not cited), Kimura Susumu, Hashimoto Shintaro, Kuroshima Kameto, Kusaka Jinichi; NDL Portraits holds only Yamamoto among these officers
+- (6-bio) Birth year, birthplace and rank of Watanabe Yasuji, Miwa Yoshitake, Kuroshima Kameto (only a stock-photo site gave 1893/Hiroshima, not cited), and of any named 17th Army staff officer (Matsumoto Hiroshi), 8th Fleet staff (Ohmae, Kami), Ichiki Detachment officers, Kawaguchi battalion commanders (Kokusho, Tamura, Watanabe, Mizuno) and brigade staff
+- (6-bio) Whether Futami, Mikawa, Tsukahara or Tanaka were physically with Hyakutake at Rabaul on 13 Aug 1942: not stated in any page opened (Mikawa's flag was ashore at Rabaul on 10 Aug per the Chokai record; Tanaka's location on 13 Aug not found)
+- (6-bio) Whether Ugaki, Kuroshima, Watanabe and Miwa were physically aboard Yamato with Yamamoto at Truk on 13 Nov 1942: Yamato was Combined Fleet flagship at Truk from 28 Aug but no page opened names the staff aboard on that date
+- (6-bio) generals.dk gave no entry for Futami or Tsukahara; pwencycl pages for Ichiki, Oka and Kuroshima do not exist; combinedfleet.com officer pages are absent; generals.dk and pwencycl give no birthplaces for army colonels
+- (6-bio) Tsukahara's 11 Air Fleet service record (to 1 Dec 1942) and Kusaka's (from 1 Oct 1942) overlap in the encyclopedia: unresolved

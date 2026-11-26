@@ -1,0 +1,1116 @@
+{
+ "sources": [
+  {
+   "url": "https://cartes.gouv.fr/catalogue/dataset/IGNF_BD-ORTHO-HISTO",
+   "title": "BD ORTHO Historique (IGNF_BD-ORTHO-HISTO), layer ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+   "publisher": "IGN (Institut national de l'information geographique et forestiere)",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+   "title": "IGN air photograph, 1947_F 1411-1612_P_25000, 2182 x 2592 px, 9 to 28 August 1947 (file ign-1947-merville-battery-site.png)",
+   "publisher": "IGN",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+   "title": "IGN air photograph, 1947_F 1411-1612_P_25000, 4096 x 2833 px, 9 to 28 August 1947 (file ign-1947-benouville-ranville-orne.png)",
+   "publisher": "IGN",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.24,-0.2,49.265,-0.14&WIDTH=2920&HEIGHT=1853&FORMAT=image/png",
+   "title": "IGN air photograph, 1947_F 1411-1612_P_25000, 2920 x 1853 px, 9 to 28 August 1947 (file ign-1947-dives-varaville.png)",
+   "publisher": "IGN",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.27,-0.22,49.295,-0.19&WIDTH=3072&HEIGHT=3898&FORMAT=image/png",
+   "title": "IGN air photograph, 1947_F 1411-1612_P_25000, 3072 x 3898 px, 9 to 28 August 1947 (file ign-1947-merville-battery.png)",
+   "publisher": "IGN",
+   "kind": "INSTITUTIONAL"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+   "title": "File:Merville-Bombardement.jpg (IWM MH 24804): overhead aerial of the Merville gun battery after air bombardment, c May 1944",
+   "publisher": "Wikimedia Commons (Imperial War Museums collection)",
+   "kind": "INSTITUTIONAL"
+  }
+ ],
+ "claims": [
+  {
+   "claimKey": "merville-001",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The catalogue record gives the licence of the BD ORTHO Historique as the Licence Ouverte / Open License.",
+   "evidence": [
+    {
+     "url": "https://cartes.gouv.fr/catalogue/dataset/IGNF_BD-ORTHO-HISTO",
+     "quote": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+     "locator": "licence field of the catalogue record"
+    }
+   ],
+   "coordinates": null,
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-002",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The file ign-1947-merville-battery-site.png is the IGN 1947 air photograph of the rectangle 0.207 to 0.189 W (as -0.207 to -0.189 E), 49.262 to 49.276 N, 2182 x 2592 pixels, so that pixel to longitude and latitude is linear.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[WMS GetMap request: BBOX=49.262,-0.207,49.276,-0.189 WIDTH=2182 HEIGHT=2592 CRS=EPSG:4326]",
+     "locator": "the request URL itself; sidecar ign-1947-merville-battery-site.bbox.json"
+    }
+   ],
+   "coordinates": null,
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-003",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The file ign-1947-benouville-ranville-orne.png is the IGN 1947 air photograph of the rectangle 0.290 to 0.235 W (as -0.29 to -0.235 E), 49.23 to 49.255 N, 4096 x 2833 pixels, so that pixel to longitude and latitude is linear.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[WMS GetMap request: BBOX=49.23,-0.29,49.255,-0.235 WIDTH=4096 HEIGHT=2833 CRS=EPSG:4326]",
+     "locator": "the request URL itself; sidecar ign-1947-benouville-ranville-orne.bbox.json"
+    }
+   ],
+   "coordinates": null,
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-004",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The file ign-1947-dives-varaville.png is the IGN 1947 air photograph of the rectangle 0.200 to 0.140 W (as -0.2 to -0.14 E), 49.24 to 49.265 N, 2920 x 1853 pixels, so that pixel to longitude and latitude is linear.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.24,-0.2,49.265,-0.14&WIDTH=2920&HEIGHT=1853&FORMAT=image/png",
+     "quote": "[WMS GetMap request: BBOX=49.24,-0.2,49.265,-0.14 WIDTH=2920 HEIGHT=1853 CRS=EPSG:4326]",
+     "locator": "the request URL itself; sidecar ign-1947-dives-varaville.bbox.json"
+    }
+   ],
+   "coordinates": null,
+   "whose": "AFTER",
+   "image": "ign-1947-dives-varaville.png"
+  },
+  {
+   "claimKey": "merville-005",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The file ign-1947-merville-battery.png is the IGN 1947 air photograph of the rectangle 0.220 to 0.190 W (as -0.22 to -0.19 E), 49.27 to 49.295 N, 3072 x 3898 pixels, so that pixel to longitude and latitude is linear.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.27,-0.22,49.295,-0.19&WIDTH=3072&HEIGHT=3898&FORMAT=image/png",
+     "quote": "[WMS GetMap request: BBOX=49.27,-0.22,49.295,-0.19 WIDTH=3072 HEIGHT=3898 CRS=EPSG:4326]",
+     "locator": "the request URL itself; sidecar ign-1947-merville-battery.bbox.json"
+    }
+   ],
+   "coordinates": null,
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery.png"
+  },
+  {
+   "claimKey": "merville-006",
+   "traceId": null,
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "The Imperial War Museum catalogues the photograph as an overhead aerial of the Merville battery, four medium casemates, after air bombardment, about May 1944, photographic intelligence for Operation Overlord.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "IWM caption (MH 24804) as quoted on the Commons file page"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-007",
+   "traceId": "merville_site_casemate_1",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The IGN air photograph of August 1947 shows at 49.269621 N, 0.198272 W a casemate of the Merville battery: a concrete block with an L plan and a dark shadow (file ign-1947-merville-battery-site.png, pixel 1058, 1181).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1058, 1181)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_1"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.269621,
+    "lon": -0.198272
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-008",
+   "traceId": "merville_site_casemate_2",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The IGN air photograph of August 1947 shows at 49.269686 N, 0.197629 W a casemate of the Merville battery: a concrete block with an L plan and a dark shadow (file ign-1947-merville-battery-site.png, pixel 1136, 1169).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1136, 1169)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_2"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.269686,
+    "lon": -0.197629
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-009",
+   "traceId": "merville_site_casemate_3",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "The IGN air photograph of August 1947 shows at 49.269194 N, 0.198610 W a casemate of the Merville battery: a concrete block with an L plan and a dark shadow (file ign-1947-merville-battery-site.png, pixel 1017, 1260).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1017, 1260)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_3"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.269194,
+    "lon": -0.19861
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-010",
+   "traceId": "merville_site_casemate_4a",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a pale wall with a dark shadow, one of three candidates for the fourth casemate of the Merville battery, lies at 49.268914 N, 0.197076 W (pixel 1203, 1312); it is not certain that it is a casemate.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1203, 1312)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_4a"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.268914,
+    "lon": -0.197076
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-011",
+   "traceId": "merville_site_casemate_4b",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a pale wall with a dark shadow, one of three candidates for the fourth casemate of the Merville battery, lies at 49.268654 N, 0.197810 W (pixel 1114, 1360); it is not certain that it is a casemate.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1114, 1360)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_4b"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.268654,
+    "lon": -0.19781
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-012",
+   "traceId": "merville_site_casemate_4c",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a pale wall with a dark shadow, one of three candidates for the fourth casemate of the Merville battery, lies at 49.269691 N, 0.196672 W (pixel 1252, 1168); it is not certain that it is a casemate.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the object is seen at image pixel (1252, 1168)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_casemate_4c"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.269691,
+    "lon": -0.196672
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-013",
+   "traceId": "merville_site_hedge_A",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 278 m from 49.26824 N, 0.20126 W to 49.26758 N, 0.19759 W (6 points), 198 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (696, 1437) and (1141, 1558)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_A"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.268238,
+    "lon": -0.201258
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-014",
+   "traceId": "merville_site_hedge_B",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 368 m from 49.26824 N, 0.20124 W to 49.26504 N, 0.20228 W (6 points), 273 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (698, 1436) and (572, 2029)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_B"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.268244,
+    "lon": -0.201242
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-015",
+   "traceId": "merville_site_hedge_C",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 809 m from 49.26760 N, 0.20546 W to 49.26663 N, 0.19459 W (23 points), 298 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (187, 1556) and (1504, 1734)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_C"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.267596,
+    "lon": -0.205457
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-016",
+   "traceId": "merville_site_hedge_D",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 231 m from 49.26670 N, 0.19914 W to 49.26467 N, 0.19967 W (8 points), 314 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (953, 1722) and (889, 2098)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_D"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.266699,
+    "lon": -0.199138
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-017",
+   "traceId": "merville_site_hedge_D2",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 284 m from 49.26503 N, 0.20257 W to 49.26470 N, 0.19885 W (13 points), 527 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (537, 2031) and (988, 2093)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_D2"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.26503,
+    "lon": -0.20257
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-018",
+   "traceId": "merville_site_hedge_E",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 150 m from 49.26500 N, 0.20276 W to 49.26369 N, 0.20285 W (8 points), 603 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (514, 2037) and (503, 2279)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_E"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.264998,
+    "lon": -0.20276
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-019",
+   "traceId": "merville_site_hedge_E2",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 183 m from 49.26396 N, 0.20528 W to 49.26371 N, 0.20280 W (5 points), 726 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (208, 2229) and (509, 2276)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_E2"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.263961,
+    "lon": -0.205284
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-020",
+   "traceId": "merville_site_hedge_E3",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 233 m from 49.26475 N, 0.20199 W to 49.26268 N, 0.20184 W (11 points), 596 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (607, 2083) and (626, 2467)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_E3"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.264749,
+    "lon": -0.201993
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-021",
+   "traceId": "merville_site_hedge_H",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 360 m from 49.26514 N, 0.19579 W to 49.26419 N, 0.19111 W (9 points), 499 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (1359, 2010) and (1926, 2187)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_H"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.265144,
+    "lon": -0.195789
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-022",
+   "traceId": "merville_site_hedge_I",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 174 m from 49.26519 N, 0.19833 W to 49.26490 N, 0.19605 W (7 points), 470 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (1051, 2001) and (1327, 2055)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_I"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.265192,
+    "lon": -0.19833
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-023",
+   "traceId": "merville_site_hedge_T2a",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 177 m from 49.27374 N, 0.19459 W to 49.27222 N, 0.19533 W (5 points), 365 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (1504, 418) and (1415, 699)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_T2a"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.273742,
+    "lon": -0.194593
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-024",
+   "traceId": "merville_site_hedge_T2b",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 289 m from 49.27219 N, 0.19531 W to 49.27166 N, 0.19148 W (13 points), 363 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (1417, 705) and (1882, 803)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_T2b"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.272192,
+    "lon": -0.195311
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-025",
+   "traceId": "merville_site_hedge_T2c",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 125 m from 49.27381 N, 0.19636 W to 49.27342 N, 0.19478 W (8 points), 497 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (1290, 406) and (1482, 477)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_T2c"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.273807,
+    "lon": -0.196358
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-026",
+   "traceId": "merville_site_hedge_W1",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge or tree line runs about 200 m from 49.26952 N, 0.19947 W to 49.26774 N, 0.19967 W (6 points), 113 m at nearest from the casemate group.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.262,-0.207,49.276,-0.189&WIDTH=2182&HEIGHT=2592&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the hedge is seen between image pixels (913, 1200) and (888, 1530)]",
+     "locator": "file ign-1947-merville-battery-site.png, trace entry merville_site_hedge_W1"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.269519,
+    "lon": -0.199468
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-merville-battery-site.png"
+  },
+  {
+   "claimKey": "merville-027",
+   "traceId": "merville_bv_canal_bridge_west_end",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 the canal is at 49.242496 N, 0.274679 W (pixel 1141, 1417).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the bridge end is seen at image pixel (1141, 1417)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_canal_bridge_west_end"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.242496,
+    "lon": -0.274679
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-028",
+   "traceId": "merville_bv_canal_bridge_east_end",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 the canal is at 49.242337 N, 0.274061 W (pixel 1187, 1435).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the bridge end is seen at image pixel (1187, 1435)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_canal_bridge_east_end"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.242337,
+    "lon": -0.274061
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-029",
+   "traceId": "merville_bv_orne_bridge_west_end",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 the Orne is at 49.240439 N, 0.267227 W (pixel 1696, 1650).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the bridge end is seen at image pixel (1696, 1650)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_orne_bridge_west_end"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.240439,
+    "lon": -0.267227
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-030",
+   "traceId": "merville_bv_orne_bridge_east_end",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 the Orne is at 49.240157 N, 0.266072 W (pixel 1782, 1682).",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the bridge end is seen at image pixel (1782, 1682)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_orne_bridge_east_end"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.240157,
+    "lon": -0.266072
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-031",
+   "traceId": "merville_bv_pond_candidate",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a dark soft-edged patch, possibly a pond, lies south of the B\u00e9nouville road about 70 m east of the canal bridge, around 49.24158 N, 0.27326 W; the photograph does not show whether it is water.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the patch is seen within image pixels (1241, 1514) to (1277, 1568)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_pond_candidate"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.241578,
+    "lon": -0.273256
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-032",
+   "traceId": "merville_bv_hedge_1",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 94 m from 49.24345 N, 0.27171 W to 49.24310 N, 0.27056 W (3 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1362, 1309) and (1448, 1348)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_1"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.243449,
+    "lon": -0.271711
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-033",
+   "traceId": "merville_bv_hedge_2",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 71 m from 49.24312 N, 0.27167 W to 49.24282 N, 0.27081 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1365, 1346) and (1429, 1380)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_2"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.243122,
+    "lon": -0.271671
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-034",
+   "traceId": "merville_bv_hedge_3",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 61 m from 49.24273 N, 0.27185 W to 49.24249 N, 0.27109 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1352, 1390) and (1408, 1418)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_3"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.242734,
+    "lon": -0.271846
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-035",
+   "traceId": "merville_bv_hedge_4",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 146 m from 49.24348 N, 0.27160 W to 49.24220 N, 0.27194 W (5 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1370, 1305) and (1345, 1450)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_4"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.243484,
+    "lon": -0.271604
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-036",
+   "traceId": "merville_bv_hedge_5",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 311 m from 49.24398 N, 0.26979 W to 49.24153 N, 0.27175 W (4 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1505, 1249) and (1359, 1526)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_5"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.243978,
+    "lon": -0.269791
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-037",
+   "traceId": "merville_bv_hedge_6",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 94 m from 49.24337 N, 0.26853 W to 49.24303 N, 0.26739 W (3 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1599, 1318) and (1684, 1356)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_6"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.243369,
+    "lon": -0.268529
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-038",
+   "traceId": "merville_bv_hedge_7",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 467 m from 49.24450 N, 0.26602 W to 49.24089 N, 0.26908 W (12 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1786, 1190) and (1558, 1599)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_7"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.244499,
+    "lon": -0.266018
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-039",
+   "traceId": "merville_bv_hedge_8",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 99 m from 49.24223 N, 0.26954 W to 49.24177 N, 0.26838 W (3 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1524, 1447) and (1610, 1499)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_8"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.242231,
+    "lon": -0.269536
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-040",
+   "traceId": "merville_bv_hedge_9",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 146 m from 49.24336 N, 0.26852 W to 49.24222 N, 0.26951 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1600, 1319) and (1526, 1448)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_9"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.24336,
+    "lon": -0.268516
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-041",
+   "traceId": "merville_bv_hedge_10a",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 92 m from 49.24118 N, 0.27215 W to 49.24091 N, 0.27096 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1329, 1566) and (1418, 1597)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_10a"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.241181,
+    "lon": -0.272155
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-042",
+   "traceId": "merville_bv_hedge_10b",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 70 m from 49.24116 N, 0.27218 W to 49.24054 N, 0.27225 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1327, 1568) and (1322, 1639)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_10b"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.241163,
+    "lon": -0.272181
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-043",
+   "traceId": "merville_bv_hedge_10c",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 67 m from 49.24053 N, 0.27225 W to 49.24035 N, 0.27136 W (2 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1322, 1640) and (1388, 1660)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_10c"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.240528,
+    "lon": -0.272249
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-044",
+   "traceId": "merville_bv_hedge_10d",
+   "topic": "GROUND_TRUTH",
+   "timeframe": "HINDSIGHT",
+   "text": "In the IGN air photograph of August 1947 a hedge, fence or ditch line runs about 136 m from 49.24112 N, 0.27054 W to 49.24010 N, 0.27148 W (5 points) between the canal bridge and the Orne bridge at B\u00e9nouville.",
+   "evidence": [
+    {
+     "url": "https://data.geopf.fr/wms-r?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLES=&CRS=EPSG:4326&BBOX=49.23,-0.29,49.255,-0.235&WIDTH=4096&HEIGHT=2833&FORMAT=image/png",
+     "quote": "[air photograph, no printed text: the line is seen between image pixels (1449, 1573) and (1379, 1688)]",
+     "locator": "file ign-1947-benouville-ranville-orne.png, trace entry merville_bv_hedge_10d"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.241119,
+    "lon": -0.270543
+   },
+   "whose": "AFTER",
+   "image": "ign-1947-benouville-ranville-orne.png"
+  },
+  {
+   "claimKey": "merville-045",
+   "traceId": "merville_raf_ditch_band",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (dark line along the outer edge of a pale band, kinked twice) running between photograph pixels (635, 167) and (824, 822); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_ditch_band (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-046",
+   "traceId": "merville_raf_ditch_second_line",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (dark double line from the top-left corner) running between photograph pixels (95, 85) and (232, 258); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_ditch_second_line (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-047",
+   "traceId": "merville_raf_trench_1",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (zigzag dark line) running between photograph pixels (435, 590) and (487, 672); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_trench_1 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-048",
+   "traceId": "merville_raf_trench_2",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (angled dark line) running between photograph pixels (588, 385) and (650, 398); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_trench_2 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-049",
+   "traceId": "merville_raf_bank_arc",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (curved dark bank) running between photograph pixels (440, 425) and (525, 380); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_bank_arc (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-050",
+   "traceId": "merville_raf_craters_1",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a field of bomb craters centred at photograph pixel (640, 520), radius 330 px; the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_craters_1 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-051",
+   "traceId": "merville_raf_craters_2",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a field of bomb craters centred at photograph pixel (780, 110), radius 210 px; the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_craters_2 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-052",
+   "traceId": "merville_raf_craters_3",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a field of bomb craters centred at photograph pixel (1110, 330), radius 200 px; the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_craters_3 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-053",
+   "traceId": "merville_raf_craters_4",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a field of bomb craters centred at photograph pixel (610, 880), radius 190 px; the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_craters_4 (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-054",
+   "traceId": "merville_raf_road_west",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (pale road or track entering from the left) running between photograph pixels (70, 675) and (478, 554); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_road_west (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-055",
+   "traceId": "merville_raf_lane_north_east",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (pale lane with a tree line) running between photograph pixels (860, 340) and (1280, 190); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_lane_north_east (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  },
+  {
+   "claimKey": "merville-056",
+   "traceId": "merville_raf_road_south_east",
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "The RAF photograph of about May 1944 shows a feature (pale curved road through an orchard) running between photograph pixels (870, 985) and (1280, 600); the photograph prints no scale and is not fitted to the ground.",
+   "evidence": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Merville-Bombardement.jpg",
+     "quote": "Overhead aerial of the gun battery at Merville (3km east of Ouistreham) consisting of four medium casemates, after air bombardment, c May 1944.",
+     "locator": "image content, file commons-merville-battery-raf-may44-bombardment.jpg, trace entry merville_raf_road_south_east (the caption identifies the photograph; the feature is seen at the pixels named)"
+    }
+   ],
+   "coordinates": null,
+   "whose": "ALLIED_BEFORE",
+   "image": "commons-merville-battery-raf-may44-bombardment.jpg"
+  }
+ ],
+ "notFound": [
+  "Any fit of the RAF photograph (IWM MH 24804) to the ground: not achieved, see merville-raf.json sheet.fit.why.",
+  "The anti-tank ditch, wire, mines and trenches of 1944 in the 1947 photographs: the ground was levelled and ploughed by August 1947; only pale scars and spoil remain, none that could be read as a line.",
+  "Minefields and the outer cattle fence: not visible in either photograph.",
+  "Which of three candidates is the fourth casemate (merville_site_casemate_4a, 4b, 4c).",
+  "Which parcel was glider field X or Y: the 1947 photograph does not say.",
+  "Standing water or flood in the Dives marsh toward Varaville: none shows in the photograph of August 1947 (ign-1947-dives-varaville.png): east of Varaville the ground is small drained paddocks with ditches and a meandering stream; no sheet water, no inundation outline traced."
+ ]
+}

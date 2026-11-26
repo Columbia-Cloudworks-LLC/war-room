@@ -1,0 +1,3203 @@
+{
+  "briefingId": "guadalcanal_naval_1942__allied",
+  "battleId": "guadalcanal_naval_1942",
+  "factionName": "U.S. South Pacific Force (Halsey, at Noumea)",
+  "commanderTitle": "Commander South Pacific Force and South Pacific Area",
+  "commander": {
+    "rank": "Vice Admiral",
+    "name": "William F. Halsey Jr.",
+    "sourceIds": [
+      "ibiblio_combat_narratives_battle_2"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/halsey-staff-1941-42.jpg",
+        "width": 739,
+        "height": 546,
+        "credit": "U.S. Navy photograph (Naval Historical Center / National Archives)",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Vice_Admiral_William_F._Halsey_with_members_of_his_staff.jpg"
+      },
+      "dated": "late 1941 or early 1942",
+      "crop": {
+        "x": 0.3897,
+        "y": 0.2747,
+        "w": 0.1894,
+        "h": 0.3205
+      },
+      "identification": "Cropped from a staff group photograph; the record places Halsey at the centre. In November 1942 he was a Vice Admiral.",
+      "sourceIds": [
+        "commons_halsey_staff"
+      ]
+    }
+  },
+  "flag": {
+    "name": "The 48-star flag of the United States (in use 1912 to 1959)",
+    "image": {
+      "file": "exhibits/guadalcanal_landing_1942/portraits/flag-us-48star.png",
+      "width": 250,
+      "height": 132,
+      "credit": "Vector drawing by jacobolus, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg"
+    },
+    "sourceIds": [
+      "commons_flag_us_48star"
+    ]
+  },
+  "setting": {
+    "location": "Flagship USS Argonne, Noumea harbor, New Caledonia",
+    "localTime": "Afternoon",
+    "dateLabel": "13 November 1942"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "SOLOMON_ISLANDS",
+  "accentPool": [
+    "en-US"
+  ],
+  "advisors": [
+    {
+      "role": "OPS",
+      "rank": "Captain",
+      "name": "Miles R. Browning",
+      "post": "Chief of Staff, South Pacific Force",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 45
+      },
+      "sourceIds": [
+        "ibiblio_dyer_amphibians_came",
+        "ww2gravestone_browning_miles_rutherford"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_naval_1942/portraits/browning.jpg",
+          "width": 960,
+          "height": 1162,
+          "credit": "United States Navy",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Captain_Miles_Browning.jpg"
+        },
+        "dated": "circa 1944",
+        "crop": {
+          "x": 0.2396,
+          "y": 0.0086,
+          "w": 0.5417,
+          "h": 0.5594
+        },
+        "identification": "Dated circa 1944 by the archive; he held the rank of Captain in 1942 and the nameplate reads Capt. U.S.N.",
+        "sourceIds": [
+          "commons_browning"
+        ]
+      }
+    },
+    {
+      "role": "INTEL",
+      "rank": "Rear Admiral",
+      "name": "Richmond Kelly Turner",
+      "post": "Commander, Amphibious Force South Pacific (his estimate, by dispatch)",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 57
+      },
+      "sourceIds": [
+        "ibiblio_admiral_richmond_k",
+        "ibiblio_pearl_harbor_guadalcanal_3"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_naval_1942/portraits/turner.jpg",
+          "width": 960,
+          "height": 773,
+          "credit": "US Navy photograph 80-CF-112-4-63. National Archives",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:80-CF-112-4-63_Rear_Admiral_Richmond_Kelly_Turner,_USN_(left),_and_Major_General_Alexander_A._Vandegrift,_USMC.jpg"
+        },
+        "dated": "July-August 1942",
+        "crop": {
+          "x": 0.3542,
+          "y": 0.1164,
+          "w": 0.3333,
+          "h": 0.5174
+        },
+        "identification": "Cropped from a two-man photograph; the record names Turner as the man on the left.",
+        "sourceIds": [
+          "commons_turner_mccawley"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Rear Admiral",
+      "name": "Thomas C. Kinkaid",
+      "post": "Commander, Task Force KING (Enterprise), at sea",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-US",
+        "age": 54
+      },
+      "sourceIds": [
+        "ibiblio_admiral_thomas_c",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/guadalcanal_naval_1942/portraits/kinkaid.jpg",
+          "width": 587,
+          "height": 745,
+          "credit": "Official U.S. Navy photograph. National Archives",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kinkaid_July_1942.jpg"
+        },
+        "dated": "22 July 1942",
+        "crop": {
+          "x": 0.3918,
+          "y": 0.2013,
+          "w": 0.4089,
+          "h": 0.4027
+        },
+        "sourceIds": [
+          "commons_kinkaid_jul_1942"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "ops_remnant",
+  "nodes": {
+    "ops_remnant": {
+      "nodeId": "ops_remnant",
+      "parentId": null,
+      "advisorRole": "OPS",
+      "title": "What is left after last night",
+      "summaryText": "Callaghan's ships are in no condition to fight another battle. The proposal is to commit the two battleships of Task Force KING to the waters off Savo tonight.",
+      "transcript": "Admiral, the dispatches of this morning make it plain that what remains of Admiral Callaghan's force is in no condition to fight another battle. Portland reports her steering room flooded and her rudder jammed. Helena reports every ship in her group damaged. The proposal before you is to take Washington, South Dakota and four destroyers from Admiral Kinkaid, put them under Admiral Lee, and have them lay an ambush east of Savo Island tonight. It flouts one of the firmest doctrines of the War College: those narrow waters north of Guadalcanal are utterly unsuited to the maneuvering of capital ships, especially in darkness. Many officers of this headquarters doubt the wisdom of committing two new sixteen-inch battleships to waters so restricted.",
+      "mapState": {
+        "center": {
+          "lat": -9.6,
+          "lon": 160.2
+        },
+        "zoom": 3.2,
+        "overlayType": "SEA_LANES",
+        "crosshairTarget": {
+          "lat": -9.1308,
+          "lon": 159.8125,
+          "label": "Savo Island"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_remnant_0",
+          "triggerTerm": "another battle",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        },
+        {
+          "anchorId": "a_ops_remnant_1",
+          "triggerTerm": "Washington, South Dakota and four destroyers",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_force"
+        },
+        {
+          "anchorId": "a_ops_remnant_2",
+          "triggerTerm": "east of Savo Island",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_island"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_pearl_harbor_guadalcanal",
+        "penelope_admiral_halseys_story"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "photo_halsey_staff"
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "earlier": "this morning",
+            "note": "dispatches received",
+            "refs": [
+              {
+                "lat": -22.2745264,
+                "lon": 166.442419,
+                "label": "Noumea"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_dispatches",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Portland reports",
+            "refs": [
+              {
+                "lat": -22.2745264,
+                "lon": 166.442419,
+                "label": "Noumea"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_dispatches",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "SIGNAL",
+            "note": "Helena reports",
+            "refs": [
+              {
+                "lat": -22.2745264,
+                "lon": 166.442419,
+                "label": "Noumea"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_lee_washington"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "ambush proposed east of Savo",
+            "refs": [
+              {
+                "featureId": "site_savo"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_proposal",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the narrow waters north of Guadalcanal",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "site_savo"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_washington_aug_1942"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "restricted waters",
+            "refs": [
+              {
+                "featureId": "site_savo"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "intel_enemy": {
+      "nodeId": "intel_enemy",
+      "parentId": "ops_remnant",
+      "advisorRole": "INTEL",
+      "title": "The enemy's force and timetable",
+      "summaryText": "Estimated: 2 carriers, 4 battleships, 5 heavy cruisers, about 30 destroyers, and transports. Twelve transports were found this morning, withdrawing slowly.",
+      "transcript": "Admiral, by the twelfth our estimate put two carriers, four battleships, five heavy cruisers and about thirty destroyers, with transports, in the Rabaul and Buin area. Aircraft counted at least sixty ships in the Buin, Faisi and Tonolei anchorages. My own judgment was that the enemy would use two to four carriers and possibly two to four fast battleships to the northward of Guadalcanal, as protection for at least one division of troops in eight to twelve transports. We expected bombing on Tuesday, perhaps a bombardment by surface craft on Wednesday night, probably a carrier air attack on Thursday, and landings perhaps after midnight on Thursday night, near Cape Esperance or Koli Point. This morning a B-17 from Espiritu Santo located twelve transports, escorted by four light cruisers and six destroyers, still withdrawing slowly, off the northwestern tip of Vella Lavella. An Army search plane has reported a carrier resembling the Saratoga, with an Ise-class battleship and three destroyers, to the north. Guadalcanal reports another carrier east of Malaita. The transports have not been destroyed, Admiral; they are withdrawing, and slowly.",
+      "mapState": {
+        "center": {
+          "lat": -7.6,
+          "lon": 157.8
+        },
+        "zoom": 1.9,
+        "overlayType": "ENEMY_DISPOSITIONS",
+        "crosshairTarget": {
+          "lat": -7.5,
+          "lon": 156.5,
+          "label": "Transports sighted"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_intel_enemy_0",
+          "triggerTerm": "twelve transports",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_island"
+        },
+        {
+          "anchorId": "a_intel_enemy_1",
+          "triggerTerm": "a carrier resembling the Saratoga",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_force"
+        },
+        {
+          "anchorId": "a_intel_enemy_2",
+          "triggerTerm": "a bombardment by surface craft",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_remnant"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle",
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_guadalcanal_first_offensive"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Rabaul and Buin area",
+            "earlier": "by the twelfth",
+            "refs": [
+              {
+                "lat": -4.2003,
+                "lon": 152.1631,
+                "label": "Rabaul"
+              },
+              {
+                "featureId": "zone_buin"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              1
+            ]
+          },
+          "focus": [
+            "zone_buin"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              2
+            ]
+          },
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_estimate",
+            "highlight": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "landings expected",
+            "earlier": "Thursday night",
+            "refs": [
+              {
+                "lat": -9.25,
+                "lon": 159.7167,
+                "label": "Cape Esperance"
+              },
+              {
+                "lat": -9.4089,
+                "lon": 160.1781,
+                "label": "Koli Point"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "this morning",
+            "note": "twelve transports, four light cruisers, six destroyers, off Vella Lavella",
+            "refs": [
+              {
+                "featureId": "unit_transports"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_carrier"
+          ],
+          "gesture": {
+            "kind": "POINT",
+            "note": "carrier 'resembling the Saratoga' (Army search plane)",
+            "refs": [
+              {
+                "featureId": "unit_carrier"
+              }
+            ]
+          }
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "another carrier reported east of Malaita",
+            "refs": [
+              {
+                "lat": -8.9551687,
+                "lon": 160.9514413,
+                "label": "Malaita"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "unit_transports"
+          ]
+        }
+      ]
+    },
+    "log_force": {
+      "nodeId": "log_force",
+      "parentId": "ops_remnant",
+      "advisorRole": "LOGISTICS",
+      "title": "Task Force KING",
+      "summaryText": "Enterprise is the only carrier and is not fully fit; South Dakota's No. 1 turret is out.",
+      "transcript": "Admiral, Task Force KING sailed from Noumea at noon on Wednesday the eleventh. Enterprise went to sea with eighty-five repairmen still aboard, one of her tanks leaking oil, and her forward elevator, as far as we knew, still jammed. She will not be fully ready for action until the twenty-first. She is the only operational carrier in the South Pacific. South Dakota's number one turret is completely out of commission. And there are the carrier reports to weigh, with a ship whose forward elevator we believe is still jammed.",
+      "mapState": {
+        "center": {
+          "lat": -10.5,
+          "lon": 160
+        },
+        "zoom": 2.6,
+        "overlayType": "SEA_LANES",
+        "crosshairTarget": {
+          "lat": -9.1308,
+          "lon": 159.8125,
+          "label": "Savo Island"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_log_force_0",
+          "triggerTerm": "the only operational carrier",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "ops_remnant"
+        },
+        {
+          "anchorId": "a_log_force_1",
+          "triggerTerm": "the carrier reports",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle",
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "penelope_admiral_halseys_story"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "photo_kinkaid_jul_1942"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "earlier": "noon, Wednesday the eleventh",
+            "note": "Task Force KING sailed",
+            "refs": [
+              {
+                "lat": -22.2745264,
+                "lon": 166.442419,
+                "label": "Noumea"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_tfk",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_tfk",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_enterprise_jul_1942"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "photo_south_dakota_jul_1942"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_tfk",
+            "highlight": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "ops_island": {
+      "nodeId": "ops_island",
+      "parentId": "ops_remnant",
+      "advisorRole": "OPS",
+      "title": "Guadalcanal and the stake",
+      "summaryText": "Henderson had 34 fighters, 20 dive bombers and 13 torpedo planes on the 12th but is short of gasoline. If the convoys cannot be protected, we retire from the Solomons.",
+      "transcript": "Admiral, on the island the reinforcement is ashore: about six thousand men debarked yesterday. As of yesterday Henderson Field had thirty-four F4F fighters, twenty SBD dive bombers and thirteen TBF torpedo planes, with thirteen Army P-39s and two P-400s. Gasoline has been short there, so short that Flying Fortresses could not be refuelled at the field. The stake is this. If our combatant forces cannot protect our own convoys and at the same time counter this offensive, we shall be obliged to retire from the Solomons. If the enemy is let into those waters unmolested tonight, he bombards the troops, their positions and the airfield, and he lands his reinforcements.",
+      "mapState": {
+        "center": {
+          "lat": -9.35,
+          "lon": 160
+        },
+        "zoom": 5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.4281,
+          "lon": 160.0547,
+          "label": "Henderson Field"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_ops_island_0",
+          "triggerTerm": "lands his reinforcements",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "intel_enemy"
+        },
+        {
+          "anchorId": "a_ops_island_1",
+          "triggerTerm": "our combatant forces",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "log_force"
+        }
+      ],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle",
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_guadalcanal_first_offensive",
+        "penelope_admiral_halseys_story"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "photo_henderson_7_aug"
+          },
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_henderson",
+            "highlight": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_henderson",
+            "highlight": [
+              6
+            ]
+          },
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "gesture": {
+            "kind": "POINT",
+            "note": "the stake",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "site_savo"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_stake",
+            "highlight": [
+              0
+            ]
+          },
+          "focus": [
+            "site_field"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "doc_stake",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "bombardment and landing",
+            "refs": [
+              {
+                "featureId": "site_field"
+              },
+              {
+                "featureId": "site_savo"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "site_field",
+      "kind": "SITE",
+      "label": "Henderson Field",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.4281,
+        "lon": 160.0547
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle"
+      ]
+    },
+    {
+      "featureId": "site_savo",
+      "kind": "SITE",
+      "label": "Savo Island: ambush proposed to the east",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -9.1308,
+        "lon": 159.8125
+      },
+      "overlays": [],
+      "sourceIds": [
+        "penelope_admiral_halseys_story"
+      ]
+    },
+    {
+      "featureId": "zone_buin",
+      "kind": "ZONE",
+      "label": "Buin-Faisi-Tonolei: at least 60 ships counted",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -6.9,
+        "lon": 155.8
+      },
+      "radiusKm": 35,
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    {
+      "featureId": "unit_transports",
+      "kind": "UNIT",
+      "label": "12 transports, withdrawing (B-17, this morning)",
+      "allegiance": "ENEMY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -7.5,
+        "lon": 156.5
+      },
+      "overlays": [],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle"
+      ]
+    },
+    {
+      "featureId": "unit_carrier",
+      "kind": "UNIT",
+      "label": "Carrier 'resembling the Saratoga' (Army search plane)",
+      "allegiance": "ENEMY",
+      "confidence": "SUSPECTED",
+      "position": {
+        "lat": -5.75,
+        "lon": 161.3333
+      },
+      "overlays": [
+        "ENEMY_DISPOSITIONS"
+      ],
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "photo_halsey_staff",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Halsey and his staff on the bridge of USS Enterprise",
+      "caption": "Vice Admiral Halsey (centre) with members of his staff, among them Commander Miles R. Browning, Chief of Staff. The catalogue dates it only to late 1941 or the first months of 1942, when Halsey commanded Task Force 16.",
+      "dated": "late 1941 or early 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/halsey-staff-1941-42.jpg",
+        "width": 739,
+        "height": 546,
+        "credit": "U.S. Navy photograph (Naval Historical Center / National Archives), via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Vice_Admiral_William_F._Halsey_with_members_of_his_staff.jpg"
+      },
+      "sourceIds": [
+        "commons_halsey_staff"
+      ]
+    },
+    {
+      "exhibitId": "photo_lee_washington",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Rear Admiral Willis A. Lee aboard USS Washington",
+      "caption": "Rear Admiral Lee on board his flagship, a halftone reproduction of a U.S. Navy photograph the catalogue dates to about 1942-43. The date is not closer, so it may have been made after this afternoon; it shows a man, nothing of what followed.",
+      "dated": "circa 1942-43",
+      "afterTheFact": true,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/lee-washington-1942-43.jpg",
+        "width": 590,
+        "height": 747,
+        "credit": "U.S. Navy photograph (Naval Historical Center / National Archives), via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Rear_Admiral_Willis_A._Lee_aboard_USS_Washington_%28BB-56%29._1942-1943.jpg"
+      },
+      "sourceIds": [
+        "commons_lee_washington"
+      ]
+    },
+    {
+      "exhibitId": "photo_washington_aug_1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "USS Washington off New York City, 21 August 1942",
+      "caption": "A U.S. Navy photograph of the battleship USS Washington (BB-56) off New York City on 21 August 1942.",
+      "dated": "21 August 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/washington-aug-1942.jpg",
+        "width": 740,
+        "height": 574,
+        "credit": "Bureau of Ships Collection, Naval Historical Center, via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Washington_%28BB-56%29_off_New_York_City%2C_August_1942.jpg"
+      },
+      "sourceIds": [
+        "commons_washington_aug_1942"
+      ]
+    },
+    {
+      "exhibitId": "photo_south_dakota_jul_1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "USS South Dakota underway, July 1942",
+      "caption": "A U.S. Navy photograph (80-G-466248) of the battleship USS South Dakota (BB-57) underway in the Atlantic during her shakedown period, July 1942.",
+      "dated": "July 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/south-dakota-jul-1942.jpg",
+        "width": 740,
+        "height": 586,
+        "credit": "U.S. Navy photograph 80-G-466248, via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_South_Dakota_%28BB-57%29_underway_in_the_Atlantic_Ocean%2C_in_July_1942_%2880-G-466248%29.jpg"
+      },
+      "sourceIds": [
+        "commons_south_dakota_jul_1942"
+      ]
+    },
+    {
+      "exhibitId": "photo_enterprise_jul_1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "USS Enterprise at Ford Island, 12 July 1942",
+      "caption": "A U.S. Navy photograph (NH 83990) of the carrier USS Enterprise (CV-6) moored at Ford Island, Pearl Harbor, on 12 July 1942, four months before this afternoon.",
+      "dated": "12 July 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/enterprise-jul-1942.jpg",
+        "width": 1920,
+        "height": 1518,
+        "credit": "U.S. Navy photograph NH 83990, Naval History and Heritage Command, via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Enterprise_%28CV-6%29_moored_at_Ford_Island_in_July_1942.jpg"
+      },
+      "sourceIds": [
+        "commons_enterprise_jul_1942"
+      ]
+    },
+    {
+      "exhibitId": "photo_kinkaid_jul_1942",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Rear Admiral Kinkaid on board USS Enterprise, 22 July 1942",
+      "caption": "A U.S. Navy photograph of Rear Admiral Thomas C. Kinkaid on board USS Enterprise (CV-6), 22 July 1942.",
+      "dated": "22 July 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/kinkaid-jul-1942.jpg",
+        "width": 587,
+        "height": 745,
+        "credit": "Official U.S. Navy photograph (National Archives), via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kinkaid_July_1942.jpg"
+      },
+      "sourceIds": [
+        "commons_kinkaid_jul_1942"
+      ]
+    },
+    {
+      "exhibitId": "photo_henderson_7_aug",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Henderson Field from the air, 7 August 1942",
+      "caption": "A U.S. Navy aerial photograph of Henderson Field, dated 7 August 1942, three months before this afternoon.",
+      "dated": "7 August 1942",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/guadalcanal_naval_1942/henderson-aerial-7-aug-1942.jpg",
+        "width": 640,
+        "height": 424,
+        "credit": "U.S. Navy photograph, reproduced in The Army Air Forces in World War II, Vol. IV (HyperWar); via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Henderson_Field_on_Guadalcanal,_7_August_1942.jpg"
+      },
+      "sourceIds": [
+        "commons_henderson_aerial_1942"
+      ]
+    },
+    {
+      "exhibitId": "doc_dispatches",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Dispatches received on 13 November",
+      "caption": "Set out for this briefing from the dispatches Halsey records; not a facsimile.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Dispatches, 13 November",
+        "lines": [
+          "Portland: steering room flooded, rudder jammed",
+          "Helena: all ships in her group damaged; asks maximum air coverage"
+        ]
+      },
+      "sourceIds": [
+        "penelope_admiral_halseys_story"
+      ]
+    },
+    {
+      "exhibitId": "doc_proposal",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The proposal and the doctrine against it",
+      "caption": "Drawn from Halsey's own account of the order and from the Marine Corps history; not a record of any meeting.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The proposal",
+        "lines": [
+          "Washington, South Dakota and four destroyers, under Admiral Lee, to lay an ambush east of Savo Island tonight",
+          "Doctrine: the waters north of Guadalcanal are unsuited to capital ships in darkness; many officers at headquarters doubt the wisdom of it"
+        ]
+      },
+      "sourceIds": [
+        "penelope_admiral_halseys_story",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "exhibitId": "doc_estimate",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The enemy estimate and expected timetable",
+      "caption": "Set out for this briefing from the Office of Naval Intelligence narrative; Turner's judgment is as the narrative gives it.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Estimate"
+        ],
+        "rows": [
+          [
+            "Rabaul and Buin area, by the 12th",
+            "2 carriers, 4 battleships, 5 heavy cruisers, about 30 destroyers, with transports"
+          ],
+          [
+            "Air count, Buin-Faisi-Tonolei",
+            "at least 60 ships"
+          ],
+          [
+            "Turner's judgment",
+            "2 to 4 carriers, 2 to 4 fast battleships; 8 to 12 transports"
+          ],
+          [
+            "Tuesday",
+            "air bombing"
+          ],
+          [
+            "Wednesday night",
+            "perhaps surface bombardment"
+          ],
+          [
+            "Thursday",
+            "probably carrier air attack"
+          ],
+          [
+            "Thursday night",
+            "landings, perhaps after midnight, near Cape Esperance or Koli Point"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    {
+      "exhibitId": "doc_tfk",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Task Force KING",
+      "caption": "Set out for this briefing from Halsey's account, the Office of Naval Intelligence narrative and the Marine Corps history.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "Task Force KING",
+        "lines": [
+          "Sailed from Noumea at noon, Wednesday 11 November",
+          "Enterprise: 85 repairmen aboard, a tank leaking oil, forward elevator jammed as far as known",
+          "Not fully ready for action until the 21st",
+          "Enterprise: the South Pacific's only operational carrier",
+          "South Dakota: No. 1 turret out of commission"
+        ]
+      },
+      "sourceIds": [
+        "penelope_admiral_halseys_story",
+        "ibiblio_combat_narratives_battle",
+        "ibiblio_combat_narratives_battle_2",
+        "ibiblio_pearl_harbor_guadalcanal"
+      ]
+    },
+    {
+      "exhibitId": "doc_henderson",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Henderson Field, as of 12 November",
+      "caption": "Set out for this briefing from the Office of Naval Intelligence narrative and the Army history.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Item",
+          "Strength"
+        ],
+        "rows": [
+          [
+            "Reinforcement ashore",
+            "about 6,000 men debarked on 12 November (182d Infantry among them)"
+          ],
+          [
+            "F4F fighters",
+            "34"
+          ],
+          [
+            "SBD dive bombers",
+            "20"
+          ],
+          [
+            "TBF torpedo bombers",
+            "13"
+          ],
+          [
+            "Army P-39s",
+            "13"
+          ],
+          [
+            "P-400s",
+            "2"
+          ],
+          [
+            "Gasoline",
+            "short: B-17s could not refuel at the field"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle",
+        "ibiblio_guadalcanal_first_offensive"
+      ]
+    },
+    {
+      "exhibitId": "doc_stake",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The stake",
+      "caption": "Drawn from the Office of Naval Intelligence narrative and Halsey's account.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The stake",
+        "lines": [
+          "If our forces cannot protect our convoys and counter this offensive, we would be obliged to retire from the Solomons",
+          "If the enemy enters those waters unmolested tonight he bombards the troops, their positions and the airfield, and lands reinforcements"
+        ]
+      },
+      "sourceIds": [
+        "ibiblio_combat_narratives_battle_2",
+        "penelope_admiral_halseys_story"
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "The cruisers are spent and the transports have not been destroyed. Admiral Halsey, what do you do with the two battleships of Task Force KING?",
+    "choices": [
+      {
+        "choiceId": "send_lee",
+        "label": "Send Lee with the battleships into the waters off Savo",
+        "rationale": "Lee's ships are the only recourse left: if the enemy is let into the combat zone unmolested he bombards the troops, their positions and the airfield, and lands reinforcements. Doctrine says capital ships do not belong in those narrow waters at night.",
+        "isHistorical": true,
+        "outcome": "Halsey sent the order that afternoon. Kinkaid answered that Lee could not reach Savo before 08:00 next day: the task force was too far south. That night Japanese cruisers and destroyers shelled Henderson Field, without serious damage. An Office of Naval Intelligence footnote calls it 'perhaps fortunate' that Lee could not arrive in time to prevent that bombardment, since the transports might otherwise have stayed in the safety of the Buin-Faisi anchorages. On the 14th aircraft hit nine transports and sank seven. That night Lee met the bombardment force off Savo: three of his four destroyers were sunk and the fourth damaged, and South Dakota was damaged, but the battleship Kirishima took nine 16-inch hits in less than ten minutes and staggered away in flames. The U.S. Army history calls the November battle as a whole the most decisive engagement of the Guadalcanal campaign.",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11",
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "penelope_admiral_halseys_story"
+        ]
+      },
+      {
+        "choiceId": "keep_with_carrier",
+        "label": "Keep the battleships with Enterprise; fight the convoy from the air",
+        "rationale": "Doctrine says capital ships do not belong in those narrow waters at night. Henderson Field has fighters, dive bombers and torpedo planes, and Enterprise, though not fully ready for action until the 21st, is the only carrier.",
+        "isHistorical": false,
+        "outcome": "No historian consulted assesses this course, so the outcome is unknowable. Halsey's own account is that Lee's ships were his 'only recourse': not to act was to let the enemy bombard and land. What did happen is that aircraft hit nine transports and sank seven on the 14th, and that the bombardment force that came on that night was met by Lee's battleships.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_combat_narratives_battle_2",
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "penelope_admiral_halseys_story"
+        ]
+      },
+      {
+        "choiceId": "hold_south",
+        "label": "Hold all heavy ships to the south until Enterprise is fit",
+        "rationale": "Enterprise will not be fully ready until the 21st and South Dakota has a turret out. Preserve the only carrier and the two new battleships, and fight when they are whole.",
+        "isHistorical": false,
+        "outcome": "No historian consulted assesses this course either; its outcome is unknowable. The view at Halsey's headquarters before the battle, as the Office of Naval Intelligence recorded it, was that if his forces could not protect the reinforcement convoys and counter the offensive, the Americans would be obliged to retire from the Solomons. Halsey did send Enterprise south, out of range of Japanese aircraft, while Lee went north.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle_2",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "penelope_admiral_halseys_story"
+        ]
+      }
+    ],
+    "historicalOutcome": "Halsey ordered the two battleships and four destroyers put under the command of Rear Admiral Lee and sent north, with complete freedom of action on reaching Guadalcanal. They were too far south to arrive that night. On the night of 14 to 15 November Lee met the Japanese bombardment force off Savo, and on the morning of the 15th four surviving Japanese transports lay at Tassafaronga. After November the Japanese never again used transports to reinforce or supply Guadalcanal.",
+    "sourceIds": [
+      "ibiblio_battle_guadalcanal_11",
+      "ibiblio_combat_narratives_battle",
+      "ibiblio_guadalcanal_first_offensive",
+      "ibiblio_guadalcanal_first_offensive_2",
+      "ibiblio_pearl_harbor_guadalcanal",
+      "penelope_admiral_halseys_story"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The enemy's force included two carriers, and on the 13th carriers were reported east of Malaita and to the north.",
+        "actual": "No Japanese carrier was directly involved in the action. Later reports suggested that the 'carrier' east of Malaita may have been a seaplane tender.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_combat_narratives_battle_2",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "believed": "Lee would lay his ambush east of Savo that same night.",
+        "actual": "Task Force KING had stayed too far south: Lee could not reach Guadalcanal before 08:00 on the 14th. Japanese cruisers and destroyers shelled Henderson Field after midnight without serious damage.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "penelope_admiral_halseys_story"
+        ]
+      },
+      {
+        "believed": "Twelve transports, escorted by four light cruisers and six destroyers, had been sighted that morning still withdrawing slowly.",
+        "actual": "The convoy came on again on the 14th: eleven transports and cargo ships and twelve destroyers, with about 10,000 troops and 10,000 tons of supplies.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      },
+      {
+        "believed": "Narrow waters at night were no place for capital ships.",
+        "actual": "Lee reported that radar let him navigate with some confidence at high speed in restricted and unfamiliar waters. The cost was real all the same: three of his four destroyers were sunk and the fourth damaged, and South Dakota was damaged. The two battleships' sole experience of steaming in division had been the 30 hours of high-speed running just completed.",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11",
+          "penelope_admiral_halseys_story"
+        ]
+      },
+      {
+        "believed": "Turner's judgment was that the enemy would bring two to four carriers and possibly two to four fast battleships to the northward of Guadalcanal.",
+        "actual": "Japanese intelligence reported the American force at Guadalcanal to Tanaka on the 14th as four cruisers and four destroyers. The Japanese found out only when the firing began that they were up against U.S. battleships, not just cruisers as they had expected.",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle_2",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -9.2,
+          "lon": 159.9
+        },
+        "zoom": 4.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -9.1308,
+          "lon": 159.8125,
+          "label": "Savo Island"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "unit_carrier",
+          "verdict": "GHOST",
+          "note": "No Japanese carrier was directly involved; later reports suggested a seaplane tender.",
+          "sourceIds": [
+            "ibiblio_combat_narratives_battle",
+            "ibiblio_combat_narratives_battle_2",
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        },
+        {
+          "featureId": "unit_transports",
+          "verdict": "AS_PLOTTED",
+          "note": "The convoy stood by and came on again on the 14th: 11 transports and cargo ships and 12 destroyers, about 10,000 troops.",
+          "sourceIds": [
+            "ibiblio_combat_narratives_battle",
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "unit_hiei",
+          "kind": "UNIT",
+          "label": "Hiei, crippled north of Savo, 13 November",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -8.964,
+            "lon": 159.8125
+          },
+          "overlays": [],
+          "note": "Guadalcanal reported a Kongo-class battleship ten miles north of Savo late that afternoon. She was the Hiei, and the Japanese had to scuttle her on the 14th.",
+          "sourceIds": [
+            "ibiblio_pearl_harbor_guadalcanal",
+            "penelope_admiral_halseys_story"
+          ]
+        },
+        {
+          "featureId": "unit_tfk",
+          "kind": "UNIT",
+          "label": "Task Force KING at 06:15, 13 November",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -14.7333,
+            "lon": 161.4667
+          },
+          "overlays": [],
+          "note": "About 270 miles south of Guadalcanal when the dawn search was launched; Lee could not reach Savo that night.",
+          "sourceIds": [
+            "ibiblio_combat_narratives_battle"
+          ]
+        },
+        {
+          "featureId": "site_tassafaronga",
+          "kind": "SITE",
+          "label": "Tassafaronga: four surviving transports, morning of 15 November",
+          "allegiance": "ENEMY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.3681,
+            "lon": 159.8642
+          },
+          "overlays": [],
+          "note": "Miller has three beached and unloading and the fourth pulling north toward Doma Reef; the naval narrative has all four beached.",
+          "sourceIds": [
+            "ibiblio_battle_guadalcanal_11_2",
+            "ibiblio_guadalcanal_first_offensive"
+          ]
+        },
+        {
+          "featureId": "unit_lee",
+          "kind": "UNIT",
+          "label": "Lee's battleships at midnight, 14-15 November",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "position": {
+            "lat": -9.33,
+            "lon": 159.97
+          },
+          "overlays": [],
+          "note": "13.5 miles southeast of the southernmost point of Savo at 00:00, the position Halsey had set.",
+          "sourceIds": [
+            "ibiblio_battle_guadalcanal_11"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Three days in November",
+    "otherwise": {
+      "text": "History records a different order. On the afternoon of 13 November Halsey put Washington, South Dakota and four destroyers under Rear Admiral Lee and sent them to the waters off Savo. He judged that Lee's ships were his only recourse, because to hold them back was to let the enemy bombard the airfield and land his reinforcements.",
+      "sourceIds": [
+        "penelope_admiral_halseys_story"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "washington",
+        "label": "Washington",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": -14.7333,
+          "lon": 161.4667
+        },
+        "sourceIds": [
+          "penelope_admiral_halseys_story",
+          "ibiblio_combat_narratives_battle"
+        ]
+      },
+      {
+        "forceId": "south_dakota",
+        "label": "South Dakota",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "position": {
+          "lat": -14.8646,
+          "lon": 161.4906
+        },
+        "sourceIds": [
+          "penelope_admiral_halseys_story",
+          "ibiblio_combat_narratives_battle"
+        ]
+      },
+      {
+        "forceId": "walke",
+        "label": "Walke",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11"
+        ]
+      },
+      {
+        "forceId": "benham",
+        "label": "Benham",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11"
+        ]
+      },
+      {
+        "forceId": "preston",
+        "label": "Preston",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11"
+        ]
+      },
+      {
+        "forceId": "gwin",
+        "label": "Gwin",
+        "allegiance": "FRIENDLY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11"
+        ]
+      },
+      {
+        "forceId": "henderson_air",
+        "label": "Henderson Field aircraft",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "position": {
+          "lat": -9.4281,
+          "lon": 160.0547
+        },
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "enterprise_air",
+        "label": "Enterprise aircraft",
+        "allegiance": "FRIENDLY",
+        "kind": "AIRCRAFT",
+        "sourceIds": [
+          "ibiblio_combat_narratives_battle",
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "convoy",
+        "label": "Tanaka's transports",
+        "allegiance": "ENEMY",
+        "kind": "TRANSPORT",
+        "strength": 11,
+        "counted": "transports",
+        "position": {
+          "lat": -7.5,
+          "lon": 156.5
+        },
+        "featureId": "unit_transports",
+        "sourceIds": [
+          "ibiblio_guadalcanal_first_offensive",
+          "ibiblio_combat_narratives_battle"
+        ]
+      },
+      {
+        "forceId": "jp_cruisers",
+        "label": "Japanese cruisers",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal"
+        ]
+      },
+      {
+        "forceId": "sendai",
+        "label": "Sendai",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_guadalcanal_first_offensive",
+          "extra_ibiblio_2"
+        ]
+      },
+      {
+        "forceId": "nagara",
+        "label": "Nagara and destroyers",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_battle_guadalcanal_11",
+          "combinedfleet_ijn_battleship_kirishima",
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_ayanami_tabular"
+        ]
+      },
+      {
+        "forceId": "ayanami",
+        "label": "Ayanami",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "combinedfleet_ijn_ayanami_tabular",
+          "combinedfleet_ijn_battleship_kirishima"
+        ]
+      },
+      {
+        "forceId": "atago_takao",
+        "label": "Atago and Takao",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "extra_ibiblio"
+        ]
+      },
+      {
+        "forceId": "kirishima",
+        "label": "Kirishima",
+        "allegiance": "ENEMY",
+        "kind": "WARSHIP",
+        "sourceIds": [
+          "ibiblio_pearl_harbor_guadalcanal",
+          "combinedfleet_ijn_battleship_kirishima",
+          "extra_ibiblio",
+          "ibiblio_guadalcanal_first_offensive"
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Too far south",
+        "when": "13 November, afternoon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -12,
+            "lon": 160.8
+          },
+          "spanKm": 800
+        },
+        "shots": [
+          {
+            "text": "On the afternoon of the thirteenth Halsey sent his order. Washington, South Dakota and four destroyers were to go north under Rear Admiral Lee and lay an ambush east of Savo that night.",
+            "caveat": "Halsey's own account of the dispatch; the Office of Naval Intelligence narrative times it at about 16:53. Lee had complete freedom of action once at Guadalcanal (Marine history).",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.1308,
+                  "lon": 159.8125
+                },
+                "text": "Ambush ordered: tonight"
+              }
+            ],
+            "sourceIds": [
+              "penelope_admiral_halseys_story",
+              "ibiblio_combat_narratives_battle",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "It could not be done. The task force had stayed too far south, and Kinkaid answered that Lee could not reach Savo before 08:00 next morning.",
+            "caveat": "The ships are drawn where the task force was at 06:15 that morning, about 270 miles south of Guadalcanal; no source found gives its position when the order arrived.",
+            "events": [
+              {
+                "kind": "HOLD",
+                "force": "washington"
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_dakota"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -14.7333,
+                  "lon": 161.4667
+                },
+                "text": "About 270 miles south at dawn"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_remnant",
+              "said": "lay an ambush east of Savo Island tonight",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "penelope_admiral_halseys_story",
+              "ibiblio_combat_narratives_battle"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Henderson Field shelled",
+        "when": "Night of 13 to 14 November",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.3,
+            "lon": 160
+          },
+          "spanKm": 70
+        },
+        "shots": [
+          {
+            "text": "So nothing heavy stood in the way. After midnight Japanese cruisers and destroyers came into the channel and shelled Henderson Field for about half an hour. They did no serious damage, and at dawn the field was still working.",
+            "caveat": "The Marine history's account. The Office of Naval Intelligence narrative has the shelling from about 02:20 to 03:40 and cut short by torpedo boats from Tulagi. Where the ships lay is not given: they are drawn off Lunga Point.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "jp_cruisers",
+                "to": {
+                  "lat": -9.33,
+                  "lon": 160.04
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "jp_cruisers",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.3,
+                "end": 0.75,
+                "at": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                }
+              },
+              {
+                "kind": "LEAVE",
+                "force": "jp_cruisers",
+                "start": 0.8,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_combat_narratives_battle"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The convoy in the Slot",
+        "when": "14 November, daylight",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -8.6,
+            "lon": 158.4
+          },
+          "spanKm": 420
+        },
+        "shots": [
+          {
+            "text": "That morning the transports turned back down the Slot. There were eleven of them with twelve destroyers, carrying about ten thousand men.",
+            "caveat": "Miller's figures. The sighting at 08:30 north of New Georgia reported twelve transports.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -7.9167,
+                  "lon": 157.75
+                }
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "11",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_enemy",
+              "said": "The transports have not been destroyed",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_combat_narratives_battle"
+            ]
+          },
+          {
+            "text": "No Japanese carrier covered them. The carrier resembling the Saratoga, reported to Halsey the day before, took no part in the battle.",
+            "caveat": "No Japanese carriers were directly involved (Office of Naval Intelligence, Miller); the convoy had only shore-based fighters (Strategic Bombing Survey). What the Army search plane really saw is not established.",
+            "frame": {
+              "center": {
+                "lat": -7.4,
+                "lon": 159.6
+              },
+              "spanKm": 650
+            },
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -5.75,
+                  "lon": 161.3333
+                },
+                "text": "No carrier in the battle"
+              },
+              {
+                "kind": "HOLD",
+                "force": "convoy"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "intel_enemy",
+              "said": "An Army search plane has reported a carrier resembling the Saratoga",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "ibiblio_combat_narratives_battle_2",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_ussbs_campaigns_pacific",
+              "ibiblio_combat_narratives_battle"
+            ]
+          },
+          {
+            "text": "Soon after noon, Marine and Enterprise planes from Henderson Field went at the convoy with bombs and torpedoes.",
+            "caveat": "The Office of Naval Intelligence timeline puts this attack at 12:50 and the convoy at about 08 degrees 30 minutes south, 158 degrees 40 minutes east at 13:00. The convoy's track between sighted positions is approximate.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -8.5,
+                  "lon": 158.6667
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -8.5866,
+                  "lon": 158.7173
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "BOMBS",
+                "start": 0.6,
+                "end": 0.8,
+                "target": "convoy"
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "TORPEDOES",
+                "start": 0.8,
+                "end": 1,
+                "target": "convoy"
+              },
+              {
+                "kind": "BURN",
+                "force": "convoy",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_combat_narratives_battle",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Enterprise sent a second strike from the south-west. The attacks went on all day, as the Henderson fliers shuttled back and forth from their field.",
+            "caveat": "Enterprise is placed where she was at 05:18, about 200 miles south-west of Guadalcanal; she retired south at 13:48 and her position at the launch is not given. Her second group struck at about 16:30.",
+            "frame": {
+              "center": {
+                "lat": -10.2,
+                "lon": 158.7
+              },
+              "spanKm": 520
+            },
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "enterprise_air",
+                "from": {
+                  "lat": -11.98,
+                  "lon": 157.8
+                },
+                "to": {
+                  "lat": -8.8888,
+                  "lon": 159.2112
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -8.825,
+                  "lon": 159.157
+                },
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "enterprise_air",
+                "weapon": "BOMBS",
+                "start": 0.6,
+                "end": 0.9,
+                "target": "convoy"
+              },
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "LEAVE",
+                "force": "enterprise_air",
+                "to": {
+                  "lat": -9.4281,
+                  "lon": 160.0547
+                },
+                "start": 0.9,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_combat_narratives_battle",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "By evening four transports lay dead in the water and burning north of the Russell Islands. Nine had been hit and seven were sunk. Destroyers took some five thousand men out of the water.",
+            "caveat": "Nine hit, seven sunk and 5,000 rescued are the Marine history's figures. The Office of Naval Intelligence counted, at 19:00, four dead in the water, four damaged and four probably sunk; the Strategic Bombing Survey says eight were sunk or gutted.",
+            "events": [
+              {
+                "kind": "LOSS",
+                "force": "convoy",
+                "remaining": 4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -8.825,
+                  "lon": 159.157
+                },
+                "text": "Four burning, dead in the water"
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "4",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Transports sunk",
+                "value": "7 (Marine history)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_combat_narratives_battle"
+            ]
+          },
+          {
+            "text": "Tanaka kept on for Guadalcanal with the four that were left. And Lee was coming up from the south: at noon his battleships were fifty miles south-west of the island.",
+            "caveat": "Lee's noon position is the Office of Naval Intelligence's 'about 50 miles southwest of Guadalcanal', drawn on that bearing from the middle of the island; Miller has him passing its south-eastern tip about noon.",
+            "frame": {
+              "center": {
+                "lat": -11.6,
+                "lon": 160.3
+              },
+              "spanKm": 800
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -10.21,
+                  "lon": 159.6
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -10.257,
+                  "lon": 159.6174
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "convoy"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_combat_narratives_battle",
+              "ibiblio_battle_guadalcanal_11",
+              "extra_ibiblio"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Round Savo",
+        "when": "14 November, 21:00 to midnight",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.15,
+            "lon": 159.85
+          },
+          "spanKm": 75
+        },
+        "shots": [
+          {
+            "text": "After dark Lee rounded the western end of Guadalcanal and stood north, with Savo eighteen miles to starboard. Four destroyers led the column: Walke, Benham, Preston and Gwin. Washington and South Dakota followed five thousand yards astern.",
+            "caveat": "The column formed at 21:20. The destroyers kept station 300 yards apart; they are drawn wider so that each can be seen. Tracks between the named positions are approximate.",
+            "frame": {
+              "center": {
+                "lat": -9.55,
+                "lon": 159.6
+              },
+              "spanKm": 180
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.13,
+                  "lon": 159.509
+                },
+                "via": [
+                  {
+                    "lat": -9.6,
+                    "lon": 159.38
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.1425,
+                  "lon": 159.5044
+                },
+                "via": [
+                  {
+                    "lat": -9.6,
+                    "lon": 159.38
+                  }
+                ]
+              },
+              {
+                "kind": "ENTER",
+                "force": "walke",
+                "from": {
+                  "lat": -9.6,
+                  "lon": 159.38
+                },
+                "to": {
+                  "lat": -9.0674,
+                  "lon": 159.5321
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "benham",
+                "from": {
+                  "lat": -9.6,
+                  "lon": 159.38
+                },
+                "to": {
+                  "lat": -9.0752,
+                  "lon": 159.5292
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "preston",
+                "from": {
+                  "lat": -9.6,
+                  "lon": 159.38
+                },
+                "to": {
+                  "lat": -9.083,
+                  "lon": 159.5263
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "gwin",
+                "from": {
+                  "lat": -9.6,
+                  "lon": 159.38
+                },
+                "to": {
+                  "lat": -9.0908,
+                  "lon": 159.5234
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "He turned east eleven miles north of Savo, then south-east between Savo and Florida. The two battleships had never worked together before this run.",
+            "caveat": "Course changes at 21:30 and 22:49. The narrative says their sole experience in division formation was the 30 hours of high-speed steaming just completed.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "walke",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9034
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9119
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "preston",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9203
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9288
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.971
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.324,
+                  "lon": 159.9845
+                },
+                "via": [
+                  {
+                    "lat": -8.9475,
+                    "lon": 159.8125
+                  },
+                  {
+                    "lat": -9,
+                    "lon": 159.93
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "At midnight he was thirteen and a half miles south-east of Savo, where Halsey had told him to be, and turning west. Then Washington's radar found ships east of Savo, in the water he had just come through.",
+            "caveat": "Hough identifies the ship as the light cruiser Sendai; the Japanese record adds the destroyer Uranami.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "sendai",
+                "from": {
+                  "lat": -9.05,
+                  "lon": 159.85
+                },
+                "to": {
+                  "lat": -9.16,
+                  "lon": 159.92
+                }
+              },
+              {
+                "kind": "HOLD",
+                "force": "washington"
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_dakota"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_guadalcanal_first_offensive",
+              "extra_ibiblio_2"
+            ]
+          },
+          {
+            "text": "At 00:16 Washington opened fire from 18,500 yards, ranging by radar. South Dakota joined a minute later, and the Japanese ships turned away out of range.",
+            "caveat": "Clock times are the Office of Naval Intelligence narrative's (Zone minus 12); the Marine history and the Japanese record run an hour earlier for the same events. The 1944 narrative presumed Washington's target sunk; Hough and the Japanese record say Sendai retired undamaged. Which way she turned is not given.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "walke",
+                "to": {
+                  "lat": -9.296,
+                  "lon": 159.865
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.3001,
+                  "lon": 159.8723
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "preston",
+                "to": {
+                  "lat": -9.3043,
+                  "lon": 159.8796
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.3085,
+                  "lon": 159.8869
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.3293,
+                  "lon": 159.9235
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.336,
+                  "lon": 159.9352
+                }
+              },
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.1,
+                "end": 0.6,
+                "target": "sendai"
+              },
+              {
+                "kind": "FIRE",
+                "force": "south_dakota",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.25,
+                "end": 0.6,
+                "target": "sendai"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "sendai",
+                "to": {
+                  "lat": -9.05,
+                  "lon": 159.85
+                },
+                "start": 0.6,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_guadalcanal_first_offensive",
+              "extra_ibiblio_2"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "South of Savo",
+        "when": "15 November, 00:20 to 02:20",
+        "light": "NIGHT",
+        "frame": {
+          "center": {
+            "lat": -9.17,
+            "lon": 159.76
+          },
+          "spanKm": 40
+        },
+        "shots": [
+          {
+            "text": "Then more ships came round the south-west corner of Savo, close under the shore: cruisers and destroyers. Walke, leading, opened fire at 00:22.",
+            "caveat": "The Office of Naval Intelligence estimated 6 to 10 ships; the Japanese record names the light cruiser Nagara and the destroyer Ayanami. That Ayanami was in this group joins the two accounts. The American destroyers are placed south of Savo, where their survivors were in the water; no source gives a position.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "walke",
+                "to": {
+                  "lat": -9.225,
+                  "lon": 159.8
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.2292,
+                  "lon": 159.8073
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "preston",
+                "to": {
+                  "lat": -9.2333,
+                  "lon": 159.8146
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.2375,
+                  "lon": 159.8219
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.2583,
+                  "lon": 159.8585
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.265,
+                  "lon": 159.8702
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "nagara",
+                "from": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "to": {
+                  "lat": -9.168,
+                  "lon": 159.778
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "ENTER",
+                "force": "ayanami",
+                "from": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "to": {
+                  "lat": -9.175,
+                  "lon": 159.805
+                },
+                "start": 0,
+                "end": 0.6
+              },
+              {
+                "kind": "FIRE",
+                "force": "walke",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.6,
+                "end": 1,
+                "target": "ayanami"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          },
+          {
+            "text": "In ten minutes the destroyers were wrecked. Preston, her after part a mass of flaming wreckage, rolled over and sank. Walke took a torpedo and then a salvo, and went down at 00:42.",
+            "caveat": "The timeline has Preston sinking, Gwin hit and Walke and Benham torpedoed at 00:32. Which Japanese ship hit which destroyer is not established: the narrative credits cruiser gunfire for Preston.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "nagara",
+                "weapon": "NAVAL_GUNS",
+                "start": 0,
+                "end": 0.4,
+                "target": "preston"
+              },
+              {
+                "kind": "FIRE",
+                "force": "ayanami",
+                "weapon": "TORPEDOES",
+                "start": 0.2,
+                "end": 0.6,
+                "target": "walke"
+              },
+              {
+                "kind": "BURN",
+                "force": "preston",
+                "start": 0.2
+              },
+              {
+                "kind": "DESTROY",
+                "force": "preston",
+                "how": "SUNK",
+                "start": 0.45,
+                "end": 0.6
+              },
+              {
+                "kind": "BURN",
+                "force": "walke",
+                "start": 0.55
+              },
+              {
+                "kind": "DESTROY",
+                "force": "walke",
+                "how": "SUNK",
+                "start": 0.85,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Lee's destroyers sunk",
+                "value": "2",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          },
+          {
+            "text": "Benham, torpedoed forward and nearly dead in the water, crept away toward Guadalcanal. Gwin was hit in the engine room and kept firing with three guns. Five-inch shells from the battleships crippled Ayanami.",
+            "caveat": "Ayanami is drawn where the Japanese record says she sank, south-east of Savo. Benham's track runs to the position she reported at 03:00.",
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "nagara",
+                "weapon": "TORPEDOES",
+                "start": 0,
+                "end": 0.3,
+                "target": "benham"
+              },
+              {
+                "kind": "LOSS",
+                "force": "benham",
+                "severity": "RUINOUS",
+                "start": 0.25,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "benham",
+                "to": {
+                  "lat": -9.5,
+                  "lon": 159.5
+                },
+                "via": [
+                  {
+                    "lat": -9.22,
+                    "lon": 159.66
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.4,
+                "end": 1
+              },
+              {
+                "kind": "LOSS",
+                "force": "gwin",
+                "severity": "HEAVY",
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "gwin",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.5,
+                "end": 0.9,
+                "target": "nagara"
+              },
+              {
+                "kind": "MOVE",
+                "force": "ayanami",
+                "to": {
+                  "lat": -9.1667,
+                  "lon": 159.8667
+                },
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.4,
+                "end": 0.8,
+                "target": "ayanami"
+              },
+              {
+                "kind": "BURN",
+                "force": "ayanami",
+                "start": 0.7
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "combinedfleet_ijn_ayanami_tabular"
+            ]
+          },
+          {
+            "text": "At 00:33 South Dakota's power failed. For three minutes every turret was dead. With her search radar broken down she could no longer be sure where she was, or see the ships Washington was now tracking beyond Savo.",
+            "caveat": "A short circuit and a locked circuit breaker. Lee ordered his destroyers to retire at about 00:46 and only Gwin answered.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.238,
+                  "lon": 159.765
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.205,
+                  "lon": 159.775
+                }
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.205,
+                  "lon": 159.775
+                },
+                "text": "South Dakota: power lost, 00:33"
+              },
+              {
+                "kind": "LEAVE",
+                "force": "gwin",
+                "to": {
+                  "lat": -9.5,
+                  "lon": 159.5
+                },
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "nagara",
+                "to": {
+                  "lat": -9.13,
+                  "lon": 159.765
+                },
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Eleven miles west of Savo, Kondo's heavy ships came out from behind the island: the cruisers Atago and Takao, with the battleship Kirishima in their wake. South Dakota, half blind, closed to within five thousand yards of them.",
+            "caveat": "The order of Kondo's column is Hough's; the American narrative took the battleship for the leading ship. Positions are worked from Washington's range and bearing at 01:00 and are approximate.",
+            "frame": {
+              "center": {
+                "lat": -9.12,
+                "lon": 159.69
+              },
+              "spanKm": 40
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.14,
+                  "lon": 159.627
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.118,
+                  "lon": 159.655
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "atago_takao",
+                "from": {
+                  "lat": -9.09,
+                  "lon": 159.755
+                },
+                "to": {
+                  "lat": -9.085,
+                  "lon": 159.668
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "kirishima",
+                "from": {
+                  "lat": -9.075,
+                  "lon": 159.74
+                },
+                "to": {
+                  "lat": -9.0715,
+                  "lon": 159.6367
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_guadalcanal_first_offensive"
+            ]
+          },
+          {
+            "text": "At 01:00 Japanese searchlights caught her. Three or four ships fired on her at once and hit her again and again. Thirty of her men were killed and sixty wounded.",
+            "caveat": "The Office of Naval Intelligence's casualty figures; no second free source gives them.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "ILLUMINATE",
+                "force": "atago_takao",
+                "target": "south_dakota",
+                "start": 0,
+                "end": 0.7
+              },
+              {
+                "kind": "FIRE",
+                "force": "atago_takao",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.15,
+                "end": 1,
+                "target": "south_dakota"
+              },
+              {
+                "kind": "FIRE",
+                "force": "kirishima",
+                "weapon": "NAVAL_GUNS",
+                "start": 0.2,
+                "end": 1,
+                "target": "south_dakota"
+              },
+              {
+                "kind": "LOSS",
+                "force": "south_dakota",
+                "severity": "HEAVY"
+              },
+              {
+                "kind": "BURN",
+                "force": "south_dakota",
+                "start": 0.5
+              }
+            ],
+            "tally": [
+              {
+                "label": "South Dakota",
+                "value": "30 killed, 60 wounded",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "No light fell on Washington. From 8,400 yards, unseen, she laid her sixteen-inch guns on Kirishima by radar and opened fire.",
+            "caveat": "The Marine history gives about 8,000 yards and the Japanese record 5,800.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "target": "kirishima"
+              },
+              {
+                "kind": "ILLUMINATE",
+                "force": "atago_takao",
+                "target": "south_dakota",
+                "start": 0,
+                "end": 0.5
+              },
+              {
+                "kind": "HOLD",
+                "force": "south_dakota"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima"
+            ]
+          },
+          {
+            "text": "In seven minutes it was over. Kirishima took nine sixteen-inch shells and staggered away in flames.",
+            "caveat": "Nine 16-inch and nearly fifty 5-inch hits in less than ten minutes is the Marine history's count; the Office of Naval Intelligence said about eight, the Strategic Bombing Survey about nine and forty. Washington fired from 01:00 to 01:07, with a pause.",
+            "frame": {
+              "center": {
+                "lat": -9.11,
+                "lon": 159.66
+              },
+              "spanKm": 28
+            },
+            "events": [
+              {
+                "kind": "FIRE",
+                "force": "washington",
+                "weapon": "NAVAL_GUNS",
+                "start": 0,
+                "end": 0.5,
+                "target": "kirishima"
+              },
+              {
+                "kind": "LOSS",
+                "force": "kirishima",
+                "severity": "RUINOUS",
+                "start": 0.2,
+                "end": 0.5
+              },
+              {
+                "kind": "BURN",
+                "force": "kirishima",
+                "start": 0.3
+              },
+              {
+                "kind": "MOVE",
+                "force": "kirishima",
+                "to": {
+                  "lat": -9.0833,
+                  "lon": 159.7
+                },
+                "pace": "WITHDRAW",
+                "start": 0.5,
+                "end": 1
+              },
+              {
+                "kind": "LEAVE",
+                "force": "atago_takao",
+                "to": {
+                  "lat": -9.09,
+                  "lon": 159.755
+                },
+                "start": 0.5,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Kirishima",
+                "value": "nine 16-inch hits",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_pearl_harbor_guadalcanal",
+              "ibiblio_battle_guadalcanal_11",
+              "combinedfleet_ijn_battleship_kirishima"
+            ]
+          },
+          {
+            "text": "South Dakota, her radars and radio knocked out, turned away at 01:10. Washington had not been touched. She went on alone to the north-west.",
+            "caveat": "Captain Gatch judged his ship more of a liability than anything else to the task force commander.",
+            "frame": {
+              "center": {
+                "lat": -9.15,
+                "lon": 159.6
+              },
+              "spanKm": 60
+            },
+            "events": [
+              {
+                "kind": "LEAVE",
+                "force": "south_dakota",
+                "to": {
+                  "lat": -9.42,
+                  "lon": 159.42
+                }
+              },
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.046,
+                  "lon": 159.5924
+                }
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_battleship_kirishima",
+              "extra_ibiblio"
+            ]
+          },
+          {
+            "text": "At 01:33 Lee turned back, wary of a torpedo trap. For three quarters of an hour torpedoes came after Washington; four or five ran close and none hit. His radar had let him handle battleships at speed in the narrow waters that doctrine said were no place for them.",
+            "caveat": "Seventeen torpedoes were reported, some of them counted twice. Lee wrote that the SG radar permitted him to navigate with some confidence at high speed in restricted and unfamiliar waters. The cost was real all the same: three destroyers lost and South Dakota damaged. The chart cannot show who fired the torpedoes: the narrative says a single ship and several destroyers.",
+            "frame": {
+              "center": {
+                "lat": -9.2,
+                "lon": 159.55
+              },
+              "spanKm": 70
+            },
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "washington",
+                "to": {
+                  "lat": -9.42,
+                  "lon": 159.42
+                },
+                "pace": "WITHDRAW"
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.0967,
+                  "lon": 159.6017
+                },
+                "text": "Torpedoes: 4 or 5 close, none hit"
+              }
+            ],
+            "advice": {
+              "advisorRole": "OPS",
+              "nodeId": "ops_remnant",
+              "said": "those narrow waters north of Guadalcanal are utterly unsuited to the maneuvering of capital ships, especially in darkness",
+              "verdict": "WRONG"
+            },
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11",
+              "penelope_admiral_halseys_story"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tassafaronga",
+        "when": "15 November, before dawn to noon",
+        "light": "DAY",
+        "frame": {
+          "center": {
+            "lat": -9.27,
+            "lon": 159.82
+          },
+          "spanKm": 55
+        },
+        "shots": [
+          {
+            "text": "Before daylight Kirishima rolled over and sank north-west of Savo, and Ayanami was scuttled. Of Lee's destroyers Walke and Preston were gone, and Benham had to be sunk by Gwin's guns the next evening.",
+            "caveat": "Kirishima's position and her 212 dead are from the Japanese tabular record alone. Benham was sunk on the way to Espiritu Santo; she is shown at her last reported position.",
+            "frame": {
+              "center": {
+                "lat": -9.25,
+                "lon": 159.68
+              },
+              "spanKm": 90
+            },
+            "events": [
+              {
+                "kind": "DESTROY",
+                "force": "kirishima",
+                "how": "SUNK",
+                "start": 0.1,
+                "end": 0.35
+              },
+              {
+                "kind": "DESTROY",
+                "force": "ayanami",
+                "how": "SUNK",
+                "start": 0.3,
+                "end": 0.5
+              },
+              {
+                "kind": "DESTROY",
+                "force": "benham",
+                "how": "SUNK",
+                "start": 0.7,
+                "end": 0.95
+              }
+            ],
+            "tally": [
+              {
+                "label": "Japanese ships sunk",
+                "value": "Kirishima, Ayanami",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Lee's destroyers sunk",
+                "value": "3 of 4",
+                "allegiance": "FRIENDLY"
+              }
+            ],
+            "sourceIds": [
+              "combinedfleet_ijn_battleship_kirishima",
+              "ibiblio_pearl_harbor_guadalcanal",
+              "combinedfleet_ijn_ayanami_tabular",
+              "ibiblio_battle_guadalcanal_11"
+            ]
+          },
+          {
+            "text": "At first light Tanaka ran his last four transports onto the beach near Tassafaronga.",
+            "caveat": "Miller has three beached at Tassafaronga and the fourth making for Doma Reef. Their track in from the north is not recorded.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "convoy",
+                "to": {
+                  "lat": -9.3681,
+                  "lon": 159.8642
+                },
+                "via": [
+                  {
+                    "lat": -9.2,
+                    "lon": 159.74
+                  }
+                ]
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_battle_guadalcanal_11_2",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "Planes from Henderson Field, guns on shore and the destroyer Meade, over from Tulagi, set all four on fire. Some thousands of men got ashore, and very little else.",
+            "caveat": "Miller says about 4,000 men and five tons of supplies were landed; an Army estimate he cites gives 3,000 men; Tanaka wrote that all the troops, light arms, ammunition and part of the provisions were landed. The narrative calls the shore guns Marine 155-millimetre batteries; the Army history gives the 155s to an Army coast artillery battery. Meade began firing at about 10:00.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "henderson_air",
+                "to": {
+                  "lat": -9.3681,
+                  "lon": 159.8642
+                },
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "FIRE",
+                "force": "henderson_air",
+                "weapon": "BOMBS",
+                "start": 0.3,
+                "end": 0.6,
+                "target": "convoy"
+              },
+              {
+                "kind": "BURN",
+                "force": "convoy",
+                "start": 0.4
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -9.3208,
+                  "lon": 159.8053
+                },
+                "text": "Meade shelling from 10:00"
+              },
+              {
+                "kind": "DESTROY",
+                "force": "convoy",
+                "how": "DESTROYED",
+                "start": 0.7,
+                "end": 1
+              }
+            ],
+            "tally": [
+              {
+                "label": "Transports afloat",
+                "value": "0",
+                "allegiance": "ENEMY"
+              },
+              {
+                "label": "Troops landed",
+                "value": "about 4,000 (Miller)",
+                "allegiance": "ENEMY"
+              }
+            ],
+            "sourceIds": [
+              "ibiblio_battle_guadalcanal_11_2",
+              "ibiblio_guadalcanal_first_offensive",
+              "ibiblio_pearl_harbor_guadalcanal"
+            ]
+          },
+          {
+            "text": "After November the Japanese never again sent transports to Guadalcanal.",
+            "events": [],
+            "sourceIds": [
+              "ibiblio_guadalcanal_first_offensive_2"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Kirishima was sunk and the convoy destroyed; the Army's history calls it the most decisive engagement of the Guadalcanal campaign.",
+      "sourceIds": [
+        "ibiblio_guadalcanal_first_offensive",
+        "combinedfleet_ijn_battleship_kirishima",
+        "ibiblio_pearl_harbor_guadalcanal",
+        "ibiblio_battle_guadalcanal_11_2"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions in the officers' voices from Admiral Halsey's own published account, the Office of Naval Intelligence combat narrative and the U.S. Marine Corps and Army official histories. Which officers briefed Halsey, and what each said, is not recorded: Captain Browning speaks as chief of staff on the strength of his post, and Rear Admirals Turner and Kinkaid were not in the room. Turner's report is his documented estimate; Kinkaid's is the state of his task force as Halsey's account and the naval narrative give it when it sailed. His position on the 13th appears only in the debrief. Halsey's account dates his order to the afternoon of 13 November and the naval narrative times it at 16:53; the briefing follows Halsey. Dispatches that the sources do not place before the order, such as Vandegrift's tribute and the late-afternoon report of the crippled battleship, are kept out of the briefing. The sources also differ on how long the bombardment of Henderson Field lasted, so no duration is given. Captain Browning's birth date rests on a single genealogical page. The two courses not taken are framed from the documented doubts at headquarters, not from a recorded debate. Noumea lies off the chart to the south. The coastline is modern; no period map is laid under it. The photographs are U.S. Navy public-domain prints from Wikimedia Commons and show the ships and men as they were months earlier (Halsey's staff, late 1941 or early 1942; the ships and Admiral Kinkaid, July and August 1942; Henderson Field, 7 August 1942); the portrait of Admiral Lee is dated only to about 1942-43 and is marked as possibly made afterwards. The dispatch, estimate, force and airfield papers are reconstructions drawn from the cited sources, not facsimiles.",
+  "sources": [
+    {
+      "sourceId": "penelope_admiral_halseys_story",
+      "title": "Admiral Halsey's Story, ch. 8 (W. F. Halsey and J. Bryan III, 1947)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Gazetteer/People/William_Halsey/HALAHS/8*.html",
+      "publisher": "LacusCurtius / Univ. of Chicago",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_combat_narratives_battle",
+      "title": "Combat Narratives: Battle of Guadalcanal, 11-15 Nov 1942, 'Air Attacks on the 13th and 14th'",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-2.html",
+      "publisher": "ONI / HyperWar",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_combat_narratives_battle_2",
+      "title": "Combat Narratives: Battle of Guadalcanal, 'The Cruiser Night Action'",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-1.html",
+      "publisher": "ONI / HyperWar",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal",
+      "title": "Pearl Harbor to Guadalcanal, Part VI ch. 8",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-8.html",
+      "publisher": "USMC Historical Branch / HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive",
+      "title": "Guadalcanal: The First Offensive, ch. 7",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-7.html",
+      "publisher": "US Army Center of Military History / HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_admiral_thomas_c",
+      "title": "Admiral Thomas C. Kinkaid, USN (1888-1972)",
+      "url": "https://ibiblio.org/hyperwar/OnlineLibrary/photos/pers-us/uspers-k/t-kinkad.htm",
+      "publisher": "Naval Historical Center / HyperWar",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "ww2gravestone_browning_miles_rutherford",
+      "title": "Browning, Miles Rutherford",
+      "url": "https://ww2gravestone.com/people/browning-miles-rutherford/",
+      "publisher": "ww2gravestone.com",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_battle_guadalcanal_11",
+      "title": "The Battle of Guadalcanal, 11-15 November 1942, Part III (ONI Combat Narrative)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-3.html",
+      "publisher": "Office of Naval Intelligence, 1944 (HyperWar)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_guadalcanal_first_offensive_2",
+      "title": "Guadalcanal: The First Offensive, Chapter 15 (Miller)",
+      "url": "https://www.ibiblio.org/hyperwar/USA/USA-P-Guadalcanal/USA-P-Guadalcanal-15.html",
+      "publisher": "US Army Center of Military History (via HyperWar)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_battle_guadalcanal_11_2",
+      "title": "The Battle of Guadalcanal, 11-15 November 1942, Epilogue: Last of the Transports (ONI Combat Narrative)",
+      "url": "https://www.ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/USN-CN-Guadalcanal-epi.html",
+      "publisher": "Office of Naval Intelligence, 1944 (NHC reprint, via HyperWar)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "ibiblio_dyer_amphibians_came",
+      "title": "Dyer, The Amphibians Came to Conquer, Chapter 14",
+      "url": "https://www.ibiblio.org/hyperwar/USN/ACTC/actc-14.html",
+      "publisher": "US Navy (Naval History Division) via HyperWar",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_pearl_harbor_guadalcanal_3",
+      "title": "Pearl Harbor to Guadalcanal, Part VI, Chapter 1",
+      "url": "https://www.ibiblio.org/hyperwar/USMC/I/USMC-I-VI-1.html",
+      "publisher": "US Marine Corps Historical Branch (via HyperWar)",
+      "kind": "OFFICIAL_HISTORY"
+    },
+    {
+      "sourceId": "ibiblio_admiral_richmond_k",
+      "title": "Admiral Richmond K. Turner, USN (1885-1961) (US People page, NHHC text)",
+      "url": "https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/pers-us/uspers-t/rk-turnr.htm",
+      "publisher": "Naval History and Heritage Command (via HyperWar)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_halsey_staff",
+      "title": "Vice Admiral William F. Halsey with members of his staff (Wikimedia Commons file page; U.S. Navy 80-G-464485)",
+      "url": "https://commons.wikimedia.org/wiki/File:Vice_Admiral_William_F._Halsey_with_members_of_his_staff.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_lee_washington",
+      "title": "Rear Admiral Willis A. Lee aboard USS Washington (BB-56), 1942-1943 (Wikimedia Commons file page; Naval Historical Center)",
+      "url": "https://commons.wikimedia.org/wiki/File:Rear_Admiral_Willis_A._Lee_aboard_USS_Washington_(BB-56)._1942-1943.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_washington_aug_1942",
+      "title": "USS Washington (BB-56) off New York City, August 1942 (Wikimedia Commons file page; Naval Historical Center)",
+      "url": "https://commons.wikimedia.org/wiki/File:USS_Washington_(BB-56)_off_New_York_City,_August_1942.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_south_dakota_jul_1942",
+      "title": "USS South Dakota (BB-57) underway in the Atlantic Ocean, July 1942 (Wikimedia Commons file page; U.S. Navy 80-G-466248)",
+      "url": "https://commons.wikimedia.org/wiki/File:USS_South_Dakota_(BB-57)_underway_in_the_Atlantic_Ocean,_in_July_1942_(80-G-466248).jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_enterprise_jul_1942",
+      "title": "USS Enterprise (CV-6) moored at Ford Island in July 1942 (Wikimedia Commons file page; NHHC NH 83990)",
+      "url": "https://commons.wikimedia.org/wiki/File:USS_Enterprise_(CV-6)_moored_at_Ford_Island_in_July_1942.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_kinkaid_jul_1942",
+      "title": "Rear Admiral Thomas C. Kinkaid, July 1942 (Wikimedia Commons file page; U.S. Navy photograph)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kinkaid_July_1942.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_henderson_aerial_1942",
+      "title": "Aerial view of Henderson Field on Guadalcanal, 7 August 1942 (Wikimedia Commons file page; U.S. Navy)",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Henderson_Field_on_Guadalcanal,_7_August_1942.jpg",
+      "publisher": "Wikimedia Commons / U.S. Navy",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_flag_us_48star",
+      "title": "Flag of the United States (1912-1959).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_browning",
+      "title": "Captain Miles Browning.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Captain_Miles_Browning.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_turner_mccawley",
+      "title": "80-CF-112-4-63 Rear Admiral Richmond Kelly Turner, USN (left), and Major General Alexander A. Vandegrift, USMC.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:80-CF-112-4-63_Rear_Admiral_Richmond_Kelly_Turner,_USN_(left),_and_Major_General_Alexander_A._Vandegrift,_USMC.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "combinedfleet_ijn_battleship_kirishima",
+      "title": "IJN Battleship KIRISHIMA: Tabular Record of Movement",
+      "url": "https://www.combinedfleet.com/Kirishima.htm",
+      "publisher": "combinedfleet.com",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_ibiblio_2",
+      "title": "https://ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/index.html",
+      "url": "https://ibiblio.org/hyperwar/USN/USN-CN-Guadalcanal/index.html",
+      "publisher": "ibiblio.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "combinedfleet_ijn_ayanami_tabular",
+      "title": "IJN Ayanami: Tabular Record of Movement (Long Lancers)",
+      "url": "http://www.combinedfleet.com/ayanam_t.htm",
+      "publisher": "combinedfleet.com (Allyn D. Nevitt)",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "extra_ibiblio",
+      "title": "https://ibiblio.org/hyperwar/USN/ships/dafs/BB/bb57.html",
+      "url": "https://ibiblio.org/hyperwar/USN/ships/dafs/BB/bb57.html",
+      "publisher": "ibiblio.org",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "ibiblio_ussbs_campaigns_pacific",
+      "title": "USSBS: The Campaigns of the Pacific War, Chapter 7 (Battle of Guadalcanal, 12-15 November 1942)",
+      "url": "http://www.ibiblio.org/hyperwar/AAF/USSBS/PTO-Campaigns/USSBS-PTO-7.html",
+      "publisher": "United States Strategic Bombing Survey (Naval Analysis Division), HyperWar copy",
+      "kind": "OFFICIAL_HISTORY"
+    }
+  ]
+}

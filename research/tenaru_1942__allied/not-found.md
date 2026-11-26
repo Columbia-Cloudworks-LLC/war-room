@@ -1,0 +1,44 @@
+# Not found online by the scouts
+
+- (1-setting-staff) Which officers urged an advance east on 19-20 August: none of Hough, Zimmerman or Miller names anyone; they say only that 'the division considered two courses'. Shaw's First Offensive and Vandegrift's memoir were not reachable free (marines.mil/usmcu PDF blocked, Gutenberg down).
+- (1-setting-staff) Who proposed a third course (shifting troops from the Matanikau side): not found online.
+- (1-setting-staff) Birth year and birthplace for Buckley (Arlington site gave 19 Feb 1900 but page failed to open), Thomas, Cresswell, del Valle and Clemens: USMC History Division biography pages return 403 and were not worked around.
+- (1-setting-staff) Pollock's birth date/place: Citadel page opened but gives only hometown Augusta, Ga.
+- (1-setting-staff) Rank discrepancy: Hough's staff photo caption calls Thomas and Pate 'Col'/'LtCol' variously; App. C lists Thomas and Pate as LtCol in August (del Valle shown as BriGen, a later rank).
+- (1-setting-staff) Dates differ: Hough App. C says Buckley D-2 from 14 Aug, his Legion of Merit citation says 13 Aug, scope said 12 Aug (that is Goettge's MIA date).
+- (1-setting-staff) Exact D-2 report text on 20 August (CGSoPac Summary of Situation 20Aug42 is cited by Hough but not online), and the content of the Clemens/Vouza scouts' reports beyond Zimmerman's brief mention.
+- (1-setting-staff) Rations: no source found beyond the two-meals program; the 37mm gun count and placement at the sandbar not found as a firm number; ammunition levels only 'adequate'.
+- (1-setting-staff) A source for Taivu landing coastwatcher reports on 18-19 August (who reported it) not found; Hough says Vouza lived near Tetere but not that he reported the landing.
+- (2-picture) Any contemporary division D-2 estimate giving a number of Japanese landed in the east on 20 August: the official histories say only that the size was unknown (Miller) or give no figure (Hough).
+- (2-picture) Any evidence that Vandegrift knew of the 18-19 August destroyer landings as such at the time; the histories give them only in hindsight. Only the shelling of Company I's craft on 19 August is described as seen.
+- (2-picture) The text of the captured Brush-patrol documents beyond the ship-to-shore code and Brush's recollection of the maps; no free online translation or D-2 report was found.
+- (2-picture) Why the Marines' map confused the Ilu and Tenaru beyond Hough's footnote and its reference to an earlier explanation (that earlier passage was not located in this chapter).
+- (2-picture) Where the Navy was on 20 August and what Vandegrift knew of Japanese fleet movements (not covered in the two chapters read; not searched further).
+- (2-picture) A named proposer of the advance east (Cates or Thomas); the two chapters credit the decision to the division and Vandegrift without naming advocates.
+- (3-positions) Nominatim returned no place for Taivu Point, Koli Point, Lunga Point, or the Tetere village (only a palm-oil mill and a WWII museum named Tetere, not the place); Nominatim then rate-limited (HTTP 429), so GeoNames and an Overpass geometry lookup for the creek mouth were not completed. No coordinates are given for these.
+- (3-positions) Exact river-mouth coordinates for the Ilu/Alligator Creek and the Tenaru proper: only the OSM way centre point was obtained.
+- (3-positions) Hough, Zimmerman and Miller name no coconut grove at the Tenaru fight; Zimmerman mentions only 'coconut groves' generally along the coastal plain. Not placed.
+- (3-positions) Location of Vandegrift's command post on 20 August: the Hough chapter does not state it.
+- (3-positions) No opened source gave the location of the tank crossing beyond 'across the sandspit' (Hough) and 'across the bar' (Zimmerman, Miller).
+- (3-positions) The Japanese belief about Marine positions at the time (what Ichiki thought lay east of the Tenaru) is not stated in these sources; Miller only infers 'defective intelligence work, or sublime confidence'.
+- (4-outcome) Vandegrift's remark on the Japanese refusing to surrender: not found in Hough, Miller, Zimmerman or Shaw HyperWar texts (only Goettge-patrol white-flag treachery and 'darndest people' letter quote). Possibly in Vandegrift's memoir or Marine accounts; not located free online.
+- (4-outcome) A specific 11,000 figure for Marines on Guadalcanal: Hough gives about 10,000 on Guadalcanal (16,075 incl. Tulagi).
+- (4-outcome) Japanese reaction at Rabaul to the Tenaru defeat itself: Miller says the text does not describe it beyond Hyakutake's plans; a Japanese Monograph or Reports of MacArthur passage was not checked.
+- (4-outcome) Ichiki's birth year and birthplace: Pacific Wrecks does not give them; no reference biography fetched.
+- (4-outcome) Whether Ichiki's belief about Marine strength is recorded in his own words: only historians' inferences found.
+- (4-outcome) Quotes came via a summarising fetcher limited to short excerpts; several marked 're-verify' were not seen as raw page text and must be checked by check:sources.
+- (5-counterfactuals) No free source found that assesses an inland (upstream) approach by Ichiki as an alternative to the sandbar; only the Marine side's own upstream crossing by 1/1 is recorded.
+- (5-counterfactuals) No explicit assessment by a named historian of what waiting for the second echelon would have achieved; only Tanaka's and Hough's remarks that 900-1,000 men were too few, and the second echelon's postponement and fate.
+- (5-counterfactuals) Historian assessments of Vandegrift's choice to stay in the perimeter are limited to the official histories' account of his reasoning; independent academic critique (and Griffith, Frank, Vandegrift memoir) not free online.
+- (5-counterfactuals) Tanaka's quoted remarks come via Hough et al., citing the Tanaka article in the US Naval Institute volume (Tanaka Article, I, 690-691); the original was not found free online.
+- (5-counterfactuals) Japanese Monograph No. 45 gives only a short summary of the Tenaru; no free Japanese-side account of Ichiki's own reasoning was found.
+- (5-counterfactuals) history.army.mil copies (Army campaign pamphlet, MacArthur Reports) not fetched because of the site's bot blocking.
+- (6-bio) Birth year and place of Randolph McC. Pate (only seen in search snippets, no page opened that I could quote; usmcu.edu 403, arlingtoncemetery.net unreachable).
+- (6-bio) Birth year and place of Merrill B. Twining (LoC note opened but gives only Naval Academy class of 1923; usmcu.edu 403).
+- (6-bio) Birthplace (town and state) of Gerald C. Thomas, Merritt A. Edson and Clifton B. Cates beyond what is listed: Thomas and Edson have birth dates only (Hall of Valor, secondary); Edson's Rutland vs Chester VT discrepancy was seen only in search snippets (LoC finding aid 403 via WebFetch, PDF unreadable).
+- (6-bio) Any birth data for Frank B. Goettge, Edmund J. Buckley, William Capers James and Miles R. Browning (usmcu.edu, cmohs.org, history.navy.mil, usni.org, ww2db all blocked or TLS-failed; findagrave excluded).
+- (6-bio) Birthplace town of Pedro A. del Valle (Pacific War Online Encyclopedia says only 'Puerto Rico'; San Juan appears only in a search snippet).
+- (6-bio) Julian P. Brown (USMC colonel, SOPAC intelligence) and any other named SOPAC staff officer (ops, war plans, communications) with role and birth data: nothing found on free pages I could open.
+- (6-bio) Rank of Browning on 13 Nov 1942 stated directly: sources opened give Captain only on 27 Nov and 8 Dec 1942.
+- (6-bio) Task Force 16 / Task Force 64 designations for 13 Nov: ONI narrative uses 'Task Force KING' for Kinkaid's group; TF 64 for Lee seen only in a search snippet (NHHC), not opened.
+- (6-bio) Rank/date conflicts between Hough (LtCol Thomas to 20 Sep; LtCol Goettge) and Zimmerman/Hough photo caption (Col Thomas, Col Goettge, Col Buckley) are unresolved; the briefing should attribute.

@@ -1,0 +1,668 @@
+{
+ "briefingId": "edsons_ridge_1942__allied",
+ "places": {
+  "taivu": {
+   "lat": -9.4,
+   "lon": 160.35,
+   "label": "Taivu Point (Tasimboko)"
+  },
+  "matanikau": {
+   "lat": -9.435,
+   "lon": 159.9669,
+   "label": "Matanikau River"
+  },
+  "lunga_point": {
+   "lat": -9.4053,
+   "lon": 160.0286,
+   "label": "Lunga Point"
+  }
+ },
+ "exhibits": [
+  {
+   "exhibitId": "doc_edson_line",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Edson's line, afternoon of 13 September",
+   "caption": "Set out for this briefing from the Marine official histories' accounts of the new position; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Edson's new line",
+    "lines": [
+     "A slightly stronger, higher position, about 250 yards north of the bivouac",
+     "Right: a tenuous connection with the pioneers. Left flank: open",
+     "Two parachute companies: the eastern spur of the centre knoll, the left",
+     "Raider Company B: the centre of the knoll",
+     "Raider Company A: the west slope toward the Lunga",
+     "Raider Company C: reserve, on the high knoll to the north"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_campaign_ch",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "tab_dispositions",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "Who holds what, afternoon of 13 September",
+   "caption": "Set out for this briefing from the Marine official histories' accounts of the dispositions; not a document of the time.",
+   "sketch": {
+    "form": "TABLE",
+    "columns": [
+     "Unit",
+     "Place"
+    ],
+    "rows": [
+     [
+      "2d Bn, 5th Marines (reserve)",
+      "Assembly area east of the Lunga, between airfield and ridge"
+     ],
+     [
+      "1st Pioneer Bn",
+      "Northwest of the ridge, east bank of the Lunga"
+     ],
+     [
+      "1st Engineer Bn",
+      "Northeast of the ridge"
+     ],
+     [
+      "1st Marines, east flank",
+      "About 4,000 yards inland from the Ilu mouth"
+     ],
+     [
+      "3d Bn, 5th Marines",
+      "A ridge on the west flank, commanding the approaches from the Matanikau"
+     ]
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_campaign_ch",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "doc_guns",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "The guns and the map",
+   "caption": "Set out for this briefing from the Marine official histories; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Guns and maps",
+    "lines": [
+     "One battery of 5th Bn, 11th Marines (105mm): direct support of the ridge",
+     "11th Marines men keep an observation post on the ridge",
+     "Maps not corrected or revised since before the landings",
+     "No reliable maps: accurate plotting impossible",
+     "Concentrations and our own front line must be shot in",
+     "This afternoon: registering on areas to the south",
+     "Enemy warships shell the Lunga area almost nightly"
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_campaign_ch",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  },
+  {
+   "exhibitId": "doc_help",
+   "kind": "DOCUMENT",
+   "provenance": "RECONSTRUCTION",
+   "title": "What help there is",
+   "caption": "Set out for this briefing from the Marine official histories; not a document of the time.",
+   "sketch": {
+    "form": "NOTE",
+    "heading": "Help",
+    "lines": [
+     "7th Marines: ordered to reinforce the garrison as soon as possible; still on its way from Samoa",
+     "Air, after the August arrivals: 86 pilots, 64 planes",
+     "Ghormley to Nimitz: \"The situation as I view it is very critical\""
+    ]
+   },
+   "sourceIds": [
+    "ibiblio_guadalcanal_campaign_ch",
+    "ibiblio_guadalcanal_first_offensive",
+    "ibiblio_pearl_harbor_guadalcanal"
+   ]
+  }
+ ],
+ "beats": {
+  "ops_ridge": [
+   {
+    "focus": [
+     "zone_ridge"
+    ],
+    "exhibit": {
+     "exhibitId": "photo_henderson_7_aug"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      },
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "the approach to the field"
+    },
+    "exhibit": {
+     "exhibitId": "photo_vandegrift_tent"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "the counteroffensive",
+     "earlier": "this morning"
+    }
+   },
+   {
+    "focus": [
+     "zone_ridge"
+    ]
+   },
+   {
+    "focus": [
+     "site_field",
+     "front_east"
+    ],
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "site_field"
+      }
+     ],
+     "note": "the perimeter"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "2/5, division reserve"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      },
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "where the line stands; where the battalion goes"
+    }
+   }
+  ],
+  "intel_edson": [
+   {
+    "focus": [
+     "zone_ridge"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_enemy_south"
+      }
+     ],
+     "note": "they'll be back"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.4,
+       "lon": 160.35,
+       "label": "Taivu Point (Tasimboko)"
+      }
+     ],
+     "note": "Tasimboko",
+     "earlier": "the eighth"
+    },
+    "frame": {
+     "center": {
+      "lat": -9.41,
+      "lon": 160.2
+     },
+     "zoom": 5.5
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.4,
+       "lon": 160.35,
+       "label": "Taivu Point (Tasimboko)"
+      }
+     ],
+     "note": "the staff: 200 or 300",
+     "earlier": "before that raid"
+    },
+    "frame": {
+     "center": {
+      "lat": -9.41,
+      "lon": 160.2
+     },
+     "zoom": 5.5
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.4,
+       "lon": 160.35,
+       "label": "Taivu Point (Tasimboko)"
+      }
+     ],
+     "note": "a newly arrived unit",
+     "earlier": "the eighth"
+    },
+    "frame": {
+     "center": {
+      "lat": -9.41,
+      "lon": 160.2
+     },
+     "zoom": 5.5
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_enemy_south"
+      }
+     ],
+     "note": "exact position unknown"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "could not dislodge them",
+     "earlier": "this morning"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "250 yards north"
+    },
+    "exhibit": {
+     "exhibitId": "doc_edson_line",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "right: pioneers; left open"
+    },
+    "exhibit": {
+     "exhibitId": "doc_edson_line",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_ridge"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_edson_line",
+     "highlight": [
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "ops_reserve": [
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "east of the Lunga"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "SWEEP",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      },
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "to relieve Edson tomorrow"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "pioneers northwest, engineers northeast"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions",
+     "highlight": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "north end of the ridge"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "front_east"
+      }
+     ],
+     "note": "4,000 yards inland from the Ilu"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions",
+     "highlight": [
+      3
+     ]
+    },
+    "focus": [
+     "front_east"
+    ]
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.435,
+       "lon": 159.9669,
+       "label": "Matanikau River"
+      }
+     ],
+     "note": "3/5, west flank"
+    },
+    "exhibit": {
+     "exhibitId": "tab_dispositions",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_enemy_south"
+      }
+     ],
+     "note": "south or southeast likely"
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "the one battalion"
+    }
+   }
+  ],
+  "log_guns": [
+   {
+    "focus": [
+     "zone_ridge"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      }
+     ],
+     "note": "observation post"
+    },
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      2,
+      3
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_ridge"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      4
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_enemy_south"
+      }
+     ],
+     "note": "registering to the south"
+    },
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "focus": [
+     "zone_ridge"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      5
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "lat": -9.4053,
+       "lon": 160.0286,
+       "label": "Lunga Point"
+      }
+     ],
+     "note": "shelled almost nightly"
+    },
+    "exhibit": {
+     "exhibitId": "doc_guns",
+     "highlight": [
+      6
+     ]
+    }
+   }
+  ],
+  "ops_outside": [
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_help",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_help",
+     "highlight": [
+      0
+     ]
+    }
+   },
+   {
+    "focus": [
+     "site_field"
+    ],
+    "exhibit": {
+     "exhibitId": "doc_help",
+     "highlight": [
+      1
+     ]
+    }
+   },
+   {
+    "exhibit": {
+     "exhibitId": "doc_help",
+     "highlight": [
+      2
+     ]
+    }
+   },
+   {
+    "gesture": {
+     "kind": "POINT",
+     "refs": [
+      {
+       "featureId": "zone_ridge"
+      },
+      {
+       "featureId": "unit_reserve"
+      }
+     ],
+     "note": "the ridge tonight"
+    },
+    "exhibit": {
+     "exhibitId": "doc_help"
+    }
+   }
+  ]
+ }
+}

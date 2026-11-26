@@ -1,0 +1,2363 @@
+{
+  "comment": "Normandy, 1944: the D-Day coast from Cherbourg to Le Havre, south to Saint-Lô and Caen. A long-settled country: the communes of the Manche, the Calvados, the Orne, the Eure and the Seine-Inférieure are older than 1944, so OpenStreetMap's cities, towns and villages are taken as standing, less any Wikidata dates later (Graignes-Mesnil-Angot and the post-war churches went that way). Hamlets (place=hamlet) are printed only inside the five pockets of fine relief of the terrain config (Omaha, Pointe du Hoc to Grandcamp, the Orne mouth, Utah and Sainte-Mère-Église, Saint-Lô), from zoom 5, as hand `add`s generated from the NORMANDY_COAST gazetteer (scratch script research/normandy_1944__common/scratch/theater/mkplaces.py): Normandy hamlets are old lieux-dits, but each is not dated one by one, and those named as housing estates, camp sites or business parks, and those named after the landings (OpenStreetMap's hamlet 'Utah-Beach', a post-war name), are left out by name. Names are those of 1944: the communes nouvelles of 2016-2017 and the fusions of 1972-1973 print under the name their chief place had then, each with its source below; the many smaller fusions were not gone through beyond zoom 3 of the frame, so some modern compound names certainly remain among the villages. Batteries, bunkers and strongpoints of the Atlantic Wall are left off (dropPattern): what the defences were is briefing data, and on the Allied briefings a printed battery would show what their staff did not know; war cemeteries, museums and memorials are later and are left off too. Far cities are Natural Earth's, under English names, out to 2 frames.",
+  "theaterId": "NORMANDY_COAST",
+  "year": 1944,
+  "policy": "SETTLED",
+  "areas": [
+    "NORMANDY_COAST",
+    "NORMANDY_COAST_WIDE"
+  ],
+  "settlements": [
+    "city",
+    "town",
+    "village"
+  ],
+  "dropPattern": "[Bb]atterie|Blockhaus|Bunker|Widerstandsnest|^WN ?[0-9]|Stützpunkt|Cimetière|Cemetery|Friedhof|Musée|Museum|Mémorial|Memorial|Monument|^Station radar",
+  "far": {
+    "pad": 2,
+    "minPop": 100000
+  },
+  "notPlaces": [],
+  "drop": [
+    {
+      "name": "Val-de-Reuil",
+      "why": "A ville nouvelle of the late 1960s, peopled from 1981 ('l'une des neuf villes nouvelles créées en France à la fin des années 1960', https://fr.wikipedia.org/wiki/Val-de-Reuil)."
+    },
+    {
+      "name": "Biéville-Beuville",
+      "why": "Made in 1972 from Beuville and Biéville-sur-Orne (https://fr.wikipedia.org/wiki/Biéville-Beuville); no one village of 1944 stands at its point."
+    },
+    {
+      "name": "Terres de Bord",
+      "why": "A commune nouvelle of 1 January 2017 of Montaure and Tostes (https://fr.wikipedia.org/wiki/Terres-de-Bord)."
+    },
+    {
+      "name": "Saint-Germain-de-Tallevende-la-Lande-Vaumont",
+      "why": "Made in 1973 from Saint-Germain-de-Tallevende and La Lande-Vaumont (https://fr.wikipedia.org/wiki/Saint-Germain-de-Tallevende-la-Lande-Vaumont)."
+    }
+  ],
+  "rename": {
+    "Cherbourg-en-Cotentin": {
+      "name": "Cherbourg",
+      "source": "https://fr.wikipedia.org/wiki/Cherbourg-en-Cotentin ('La commune est généralement appelée Cherbourg, du nom de son principal et plus ancien pôle urbain'; commune nouvelle of 2016)"
+    },
+    "Carentan-les-Marais": {
+      "name": "Carentan",
+      "source": "https://fr.wikipedia.org/wiki/Carentan-les-Marais (created 1 January 2016 from Angoville-au-Plain, Carentan, Houesville and Saint-Côme-du-Mont; Carentan its chef-lieu)"
+    },
+    "Vire Normandie": {
+      "name": "Vire",
+      "source": "https://fr.wikipedia.org/wiki/Vire_Normandie ('créée le 1er janvier 2016 par la fusion de huit communes')"
+    },
+    "Grandcamp-Maisy": {
+      "name": "Grandcamp-les-Bains",
+      "source": "https://fr.wikipedia.org/wiki/Grandcamp-Maisy ('En 1972 ... la commune de Grandcamp-les-Bains fusionne avec Maisy pour former l'actuelle Grandcamp-Maisy')"
+    },
+    "Colleville-Montgomery": {
+      "name": "Colleville-sur-Orne",
+      "source": "https://fr.wikipedia.org/wiki/Colleville-Montgomery ('La commune s'est appelée Colleville-sur-Orne jusqu'au 13 juin 1946')"
+    },
+    "Formigny La Bataille": {
+      "name": "Formigny",
+      "source": "https://fr.wikipedia.org/wiki/Formigny_La_Bataille (commune nouvelle of 1 January 2017; 'le déterminant « La Bataille » a été ajouté au nom historique de Formigny')"
+    },
+    "La Haye": {
+      "name": "La Haye-du-Puits",
+      "source": "https://fr.wikipedia.org/wiki/La_Haye_(Manche) (commune nouvelle of 1 January 2016, its name taken from La Haye-du-Puits)"
+    },
+    "Verneuil d'Avre et d'Iton": {
+      "name": "Verneuil-sur-Avre",
+      "source": "https://fr.wikipedia.org/wiki/Verneuil_d'Avre_et_d'Iton (commune nouvelle of 1 January 2017 of Verneuil-sur-Avre and Francheville)"
+    }
+  },
+  "add": [
+    {
+      "name": "Le Joly",
+      "lat": 49.10609,
+      "lon": -1.12821,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/393334037 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Boscq",
+      "lat": 49.10155,
+      "lon": -1.12996,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/393334132 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Communette",
+      "lat": 49.09656,
+      "lon": -1.14822,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/393334401 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Haut Candol",
+      "lat": 49.09667,
+      "lon": -1.10973,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437489240 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Hôtel Hébert",
+      "lat": 49.09485,
+      "lon": -1.09888,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437489282 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Lignerolles",
+      "lat": 49.09529,
+      "lon": -1.09736,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437489299 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Hôtel Vannier",
+      "lat": 49.09458,
+      "lon": -1.09841,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437505034 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Bellourie",
+      "lat": 49.09273,
+      "lon": -1.08515,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437512069 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Nouvelle Canée",
+      "lat": 49.09363,
+      "lon": -1.09031,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/437512085 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Merville",
+      "lat": 49.27308,
+      "lon": -0.19819,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/608115839 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Bas de Bréville",
+      "lat": 49.24897,
+      "lon": -0.20565,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/611729921 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Bénéauville",
+      "lat": 49.24243,
+      "lon": -0.19767,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/611731058 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau de Bricqueville",
+      "lat": 49.22481,
+      "lon": -0.1604,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1270241431 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Ruelle",
+      "lat": 49.1924,
+      "lon": -0.15606,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1270585211 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Longueval",
+      "lat": 49.21665,
+      "lon": -0.28903,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1551812570 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Basse Écarde",
+      "lat": 49.25127,
+      "lon": -0.24733,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1551812837 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Longueville",
+      "lat": 49.23866,
+      "lon": -0.25995,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1551812849 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Haute Écarde",
+      "lat": 49.24867,
+      "lon": -0.24875,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1551812855 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Carrefour Bérigot",
+      "lat": 49.33643,
+      "lon": -0.91992,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1837685527 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Village des Mézières",
+      "lat": 49.42414,
+      "lon": -1.2538,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1897136376 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Croix aux Bertots",
+      "lat": 49.42672,
+      "lon": -1.2454,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1897177055 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Vallée",
+      "lat": 49.4266,
+      "lon": -1.22937,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1897178910 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Au Brix",
+      "lat": 49.40615,
+      "lon": -1.37274,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654279 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Cauquigny",
+      "lat": 49.40323,
+      "lon": -1.37093,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654280 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Flaux",
+      "lat": 49.39913,
+      "lon": -1.3787,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654284 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau de l'Église",
+      "lat": 49.4089,
+      "lon": -1.3914,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654297 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Féricoterie",
+      "lat": 49.41316,
+      "lon": -1.39545,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654301 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Pesquerie",
+      "lat": 49.42362,
+      "lon": -1.3803,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654305 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Cardets",
+      "lat": 49.40685,
+      "lon": -1.38902,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654308 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Helpiquets",
+      "lat": 49.40427,
+      "lon": -1.38893,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654320 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Heutes",
+      "lat": 49.41075,
+      "lon": -1.37854,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654324 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Rue des Ancres",
+      "lat": 49.40652,
+      "lon": -1.39361,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1906654331 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Beaumont",
+      "lat": 49.348,
+      "lon": -1.26191,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1907392646 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Croix Pan",
+      "lat": 49.36207,
+      "lon": -1.28063,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1907392649 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Aigremont",
+      "lat": 49.42173,
+      "lon": -1.23008,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320767 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Asnerie",
+      "lat": 49.41721,
+      "lon": -1.22945,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320769 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Dupanderie",
+      "lat": 49.4126,
+      "lon": -1.22758,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320775 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mesnildot",
+      "lat": 49.42408,
+      "lon": -1.20251,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320785 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Verdier",
+      "lat": 49.41057,
+      "lon": -1.23452,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320786 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Broc",
+      "lat": 49.40566,
+      "lon": -1.25333,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924320788 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Pierreville",
+      "lat": 49.41509,
+      "lon": -1.23828,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1924330324 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Marais du Fos",
+      "lat": 49.35075,
+      "lon": -1.39108,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1951183631 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Port Butor",
+      "lat": 49.35278,
+      "lon": -1.39874,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1951183632 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Telliers",
+      "lat": 49.35402,
+      "lon": -1.3934,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1951183650 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Breuil",
+      "lat": 49.34359,
+      "lon": -1.35417,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1985922624 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Prieurs",
+      "lat": 49.3406,
+      "lon": -1.35938,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/1985922627 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Dunes",
+      "lat": 49.28526,
+      "lon": -0.16616,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2030561721 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Candol",
+      "lat": 49.09272,
+      "lon": -1.11713,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2180352251 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Saint-Thomas",
+      "lat": 49.42409,
+      "lon": -1.28125,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2192780827 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Liveteau",
+      "lat": 49.35278,
+      "lon": -1.36541,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2192842103 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Campagne de la Mare",
+      "lat": 49.37679,
+      "lon": -1.29298,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065717 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Crutte",
+      "lat": 49.37396,
+      "lon": -1.28968,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065719 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Perroterre",
+      "lat": 49.3704,
+      "lon": -1.28566,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065725 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Bout de la Ville",
+      "lat": 49.37929,
+      "lon": -1.29457,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065729 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Fontaines",
+      "lat": 49.3775,
+      "lon": -1.28217,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065748 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Longs Champs",
+      "lat": 49.37454,
+      "lon": -1.28356,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2193065751 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Prés",
+      "lat": 49.39438,
+      "lon": -1.25203,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2194155543 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Bascardron",
+      "lat": 49.36748,
+      "lon": -1.20935,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522351 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Moisson",
+      "lat": 49.36675,
+      "lon": -1.19546,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522365 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Rive",
+      "lat": 49.35979,
+      "lon": -1.19792,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522372 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Rue",
+      "lat": 49.36253,
+      "lon": -1.21586,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522374 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Holdy",
+      "lat": 49.37585,
+      "lon": -1.24089,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522384 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Rousselières",
+      "lat": 49.37308,
+      "lon": -1.21479,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522409 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Moulin de la Mer",
+      "lat": 49.36573,
+      "lon": -1.1922,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522413 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Rochefort",
+      "lat": 49.36613,
+      "lon": -1.21065,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2196522417 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Eturville",
+      "lat": 49.37474,
+      "lon": -1.30886,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2198619371 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau du Port",
+      "lat": 49.36692,
+      "lon": -1.34063,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2198619381 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Hameau",
+      "lat": 49.37444,
+      "lon": -1.33384,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2198619483 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mouchel",
+      "lat": 49.39341,
+      "lon": -1.33891,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2216284863 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Val",
+      "lat": 49.38237,
+      "lon": -1.35283,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2216284867 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Enauds",
+      "lat": 49.3896,
+      "lon": -1.33683,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2216284875 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Haut de la Lande",
+      "lat": 49.45739,
+      "lon": -1.38774,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2232338984 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Corneillerie",
+      "lat": 49.46464,
+      "lon": -1.37947,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2232338989 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Bourg",
+      "lat": 49.46556,
+      "lon": -1.36793,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2232338999 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Hameau",
+      "lat": 49.39945,
+      "lon": -1.28883,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2232369913 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Moulinet",
+      "lat": 49.396,
+      "lon": -1.29651,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2232369920 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Caufour",
+      "lat": 49.4364,
+      "lon": -1.26464,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683836 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Fournel",
+      "lat": 49.4365,
+      "lon": -1.27955,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683838 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Vigier",
+      "lat": 49.44181,
+      "lon": -1.26527,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683840 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau aux Sachets",
+      "lat": 49.44145,
+      "lon": -1.26115,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683841 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau des Cruttes",
+      "lat": 49.4558,
+      "lon": -1.22442,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683842 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Planche au Loup",
+      "lat": 49.44189,
+      "lon": -1.25494,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683845 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Moitiers",
+      "lat": 49.45143,
+      "lon": -1.25666,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683848 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Saint-Hubert",
+      "lat": 49.46174,
+      "lon": -1.23177,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2242683851 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Cussy",
+      "lat": 49.43365,
+      "lon": -1.35697,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131711 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Houlbec",
+      "lat": 49.43412,
+      "lon": -1.31951,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131713 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Lande",
+      "lat": 49.43539,
+      "lon": -1.37407,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131719 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Maloterie",
+      "lat": 49.45199,
+      "lon": -1.36804,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131720 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Vallée",
+      "lat": 49.44786,
+      "lon": -1.38003,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131722 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Frêne Bisson",
+      "lat": 49.44602,
+      "lon": -1.37752,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131727 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Goulet",
+      "lat": 49.4447,
+      "lon": -1.38182,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131728 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Port Brehay",
+      "lat": 49.43389,
+      "lon": -1.39042,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131733 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Val",
+      "lat": 49.43551,
+      "lon": -1.3474,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131735 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Osmonts",
+      "lat": 49.43191,
+      "lon": -1.32688,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131738 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Magneville",
+      "lat": 49.4502,
+      "lon": -1.37002,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2247131740 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Surelles",
+      "lat": 49.42077,
+      "lon": -1.39893,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2268587863 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Caloville",
+      "lat": 49.3705,
+      "lon": -1.24913,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2271832852 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Rabet",
+      "lat": 49.368,
+      "lon": -1.2647,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2271832868 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Village des Gouey",
+      "lat": 49.37344,
+      "lon": -1.2628,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2271832883 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Épine",
+      "lat": 49.34996,
+      "lon": -1.28412,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507401 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Boujamet",
+      "lat": 49.34285,
+      "lon": -1.30165,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507403 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Meslier",
+      "lat": 49.35856,
+      "lon": -1.28478,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507404 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Houlland",
+      "lat": 49.34422,
+      "lon": -1.28024,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507405 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Quesnils",
+      "lat": 49.34927,
+      "lon": -1.28976,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507407 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Simons",
+      "lat": 49.3538,
+      "lon": -1.28612,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507408 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pommier",
+      "lat": 49.34913,
+      "lon": -1.30421,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273507409 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Côte",
+      "lat": 49.35898,
+      "lon": -1.33645,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904516 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Rue de Bas",
+      "lat": 49.35364,
+      "lon": -1.32269,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904518 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Bout aux Loups",
+      "lat": 49.35225,
+      "lon": -1.32623,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904519 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Long Bois",
+      "lat": 49.35273,
+      "lon": -1.30894,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904521 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Moulin",
+      "lat": 49.35477,
+      "lon": -1.32986,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904522 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pré du Becquet",
+      "lat": 49.34661,
+      "lon": -1.31922,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904523 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pré du Pommier",
+      "lat": 49.34852,
+      "lon": -1.30904,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2273904524 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Périnnerie",
+      "lat": 49.42513,
+      "lon": -1.33377,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2294608898 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Bergeries",
+      "lat": 49.42845,
+      "lon": -1.34206,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2294608901 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Vaut du Bois",
+      "lat": 49.42802,
+      "lon": -1.33112,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2294608903 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Campagne Saint-André",
+      "lat": 49.37096,
+      "lon": -1.38896,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120684 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Caponnet",
+      "lat": 49.3878,
+      "lon": -1.36352,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120688 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Founecrop",
+      "lat": 49.37638,
+      "lon": -1.38186,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120693 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Gueutteville",
+      "lat": 49.39167,
+      "lon": -1.38422,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120694 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Angle",
+      "lat": 49.37317,
+      "lon": -1.38034,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120695 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Bastille",
+      "lat": 49.36556,
+      "lon": -1.37428,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120697 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Vienville",
+      "lat": 49.36375,
+      "lon": -1.38186,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120701 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Ais",
+      "lat": 49.38009,
+      "lon": -1.37634,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120708 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Bernaville",
+      "lat": 49.38721,
+      "lon": -1.39946,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120715 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Loges",
+      "lat": 49.37993,
+      "lon": -1.36254,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120716 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Montessy",
+      "lat": 49.36462,
+      "lon": -1.39537,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120721 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Port Filiolet",
+      "lat": 49.37908,
+      "lon": -1.36812,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120726 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Vains",
+      "lat": 49.39578,
+      "lon": -1.39319,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2304120727 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Fontaine Tostain",
+      "lat": 49.14495,
+      "lon": -1.13331,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748587 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Tostainerie de Bas",
+      "lat": 49.14774,
+      "lon": -1.12387,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748608 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Clouet",
+      "lat": 49.14337,
+      "lon": -1.1369,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748611 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Hamel",
+      "lat": 49.13409,
+      "lon": -1.13917,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748615 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Manoir",
+      "lat": 49.14281,
+      "lon": -1.14355,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748623 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Vert Manoir",
+      "lat": 49.13581,
+      "lon": -1.13726,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2311748627 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Cibrantot",
+      "lat": 49.44689,
+      "lon": -1.30224,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2313143139 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Fontaine",
+      "lat": 49.45609,
+      "lon": -1.27112,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2313143145 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Guerre",
+      "lat": 49.45451,
+      "lon": -1.28431,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2313143146 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mesnil",
+      "lat": 49.44688,
+      "lon": -1.2818,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2313143147 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Monteneaux",
+      "lat": 49.45621,
+      "lon": -1.29197,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2313143150 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Faneurie",
+      "lat": 49.34137,
+      "lon": -1.25784,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2328293879 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Haute Addeville",
+      "lat": 49.34026,
+      "lon": -1.26144,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2328293882 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mitouflard",
+      "lat": 49.34102,
+      "lon": -1.27341,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2328293901 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Calais",
+      "lat": 49.39935,
+      "lon": -1.20358,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239341 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Ecalgrain",
+      "lat": 49.37676,
+      "lon": -1.20798,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239350 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Entretenant",
+      "lat": 49.37889,
+      "lon": -1.22374,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239351 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Hospice",
+      "lat": 49.37948,
+      "lon": -1.21665,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239353 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Berterie",
+      "lat": 49.39456,
+      "lon": -1.20036,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239356 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Dune",
+      "lat": 49.40889,
+      "lon": -1.17979,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239366 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Langotterie",
+      "lat": 49.3889,
+      "lon": -1.23587,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239375 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Madeleine",
+      "lat": 49.41608,
+      "lon": -1.18714,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239377 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Moutonnerie",
+      "lat": 49.38207,
+      "lon": -1.20596,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239378 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Petite Gallie",
+      "lat": 49.38196,
+      "lon": -1.22703,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239381 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Princerie",
+      "lat": 49.38544,
+      "lon": -1.23488,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239392 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Chemin",
+      "lat": 49.39707,
+      "lon": -1.23071,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239444 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Chemin",
+      "lat": 49.39361,
+      "lon": -1.2261,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239447 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Grand Vey",
+      "lat": 49.36792,
+      "lon": -1.17768,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239471 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Hard",
+      "lat": 49.40304,
+      "lon": -1.20673,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239493 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Taret",
+      "lat": 49.37682,
+      "lon": -1.18027,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239534 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Grandies",
+      "lat": 49.39032,
+      "lon": -1.19266,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239560 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Hergueries de Haut",
+      "lat": 49.40264,
+      "lon": -1.23204,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239564 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Pouppeville",
+      "lat": 49.38487,
+      "lon": -1.19184,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239593 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Saintho",
+      "lat": 49.40423,
+      "lon": -1.22036,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239600 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Terre de Lavalle",
+      "lat": 49.40575,
+      "lon": -1.21323,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239603 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Village de la Chaussée",
+      "lat": 49.40029,
+      "lon": -1.23733,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329239616 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Baudienville",
+      "lat": 49.42883,
+      "lon": -1.30388,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422885 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Fauville",
+      "lat": 49.39697,
+      "lon": -1.31201,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422887 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Gambosville",
+      "lat": 49.40337,
+      "lon": -1.32248,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422888 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Vienville",
+      "lat": 49.42608,
+      "lon": -1.30939,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422900 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Long Aunay",
+      "lat": 49.40126,
+      "lon": -1.31967,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422904 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Buts",
+      "lat": 49.42615,
+      "lon": -1.29265,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422914 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Crutelles",
+      "lat": 49.40604,
+      "lon": -1.3218,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422915 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Sillerys",
+      "lat": 49.41454,
+      "lon": -1.31157,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422917 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Moulin de Gambosville",
+      "lat": 49.39883,
+      "lon": -1.32242,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422919 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Richedoux",
+      "lat": 49.40557,
+      "lon": -1.31468,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422920 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Vaulaville",
+      "lat": 49.40405,
+      "lon": -1.32929,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2329422922 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Dune",
+      "lat": 49.45083,
+      "lon": -1.21888,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2355746568 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Rivière",
+      "lat": 49.43594,
+      "lon": -1.24346,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2355746571 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mesnil",
+      "lat": 49.42841,
+      "lon": -1.26372,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2355746575 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Dodainville",
+      "lat": 49.46711,
+      "lon": -1.28387,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2357800242 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau de Haut",
+      "lat": 49.38244,
+      "lon": -1.28831,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365491737 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Fontaines",
+      "lat": 49.38708,
+      "lon": -1.28593,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365491744 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Avenue",
+      "lat": 49.40801,
+      "lon": -1.27304,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638753 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Couillardière",
+      "lat": 49.40312,
+      "lon": -1.27624,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638754 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Croix Baron",
+      "lat": 49.40551,
+      "lon": -1.27685,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638755 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Rue de Turqueville",
+      "lat": 49.40636,
+      "lon": -1.28149,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638756 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Loutres",
+      "lat": 49.4091,
+      "lon": -1.26207,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638758 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Reuville",
+      "lat": 49.41429,
+      "lon": -1.27455,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2365638759 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Maisy",
+      "lat": 49.38122,
+      "lon": -1.05568,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2393839137 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Hôtel Vannier",
+      "lat": 49.0927,
+      "lon": -1.0352,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2449524304 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Barbée",
+      "lat": 49.08049,
+      "lon": -1.03428,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2449524312 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Marquerie de Haut",
+      "lat": 49.08715,
+      "lon": -1.04595,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2449524350 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Petitière",
+      "lat": 49.08418,
+      "lon": -1.03364,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2449524357 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Grande Dune",
+      "lat": 49.41969,
+      "lon": -1.18883,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2635788155 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Hubert",
+      "lat": 49.38595,
+      "lon": -1.2096,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2635788293 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Mottet",
+      "lat": 49.44471,
+      "lon": -1.21346,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2636416575 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Gruchy",
+      "lat": 49.38076,
+      "lon": -0.92611,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2684841503 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Cavey",
+      "lat": 49.35892,
+      "lon": -0.83912,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/2684884161 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Raoulerie",
+      "lat": 49.12031,
+      "lon": -1.06382,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663593 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Heuperie",
+      "lat": 49.11955,
+      "lon": -1.05306,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663594 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Clos Vignot",
+      "lat": 49.11908,
+      "lon": -1.05872,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663596 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Barberie",
+      "lat": 49.13412,
+      "lon": -1.07003,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663597 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Hameau Adam",
+      "lat": 49.13482,
+      "lon": -1.06379,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663598 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Cauchais",
+      "lat": 49.1356,
+      "lon": -1.0595,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3613663613 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hamel au Sort",
+      "lat": 49.37387,
+      "lon": -1.38552,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3642668226 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Hamel",
+      "lat": 49.13869,
+      "lon": -1.10351,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/3712632336 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Beaumont",
+      "lat": 49.37312,
+      "lon": -0.9617,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4841109279 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Perriots",
+      "lat": 49.386,
+      "lon": -0.93022,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4841109288 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Haut Chemin",
+      "lat": 49.38873,
+      "lon": -0.93739,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4841109289 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Gros",
+      "lat": 49.33593,
+      "lon": -0.83255,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4842052416 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Canteloup",
+      "lat": 49.1022,
+      "lon": -1.13411,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4940564383 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Fouquelinière",
+      "lat": 49.11437,
+      "lon": -1.14207,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4940564470 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Launay",
+      "lat": 49.09069,
+      "lon": -1.0594,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828167 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Gosseville",
+      "lat": 49.08226,
+      "lon": -1.05567,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828231 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Lande",
+      "lat": 49.08369,
+      "lon": -1.05103,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828240 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Tiquerie",
+      "lat": 49.09554,
+      "lon": -1.05855,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828306 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Hameau de Baudre",
+      "lat": 49.0819,
+      "lon": -1.07347,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828314 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Maison Neuve",
+      "lat": 49.09073,
+      "lon": -1.08112,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4948828386 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Hameau Pied",
+      "lat": 49.12051,
+      "lon": -1.03311,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4951119645 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Hameau Boivin",
+      "lat": 49.12027,
+      "lon": -1.04479,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/4951119647 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mesnil de Haut",
+      "lat": 49.09781,
+      "lon": -1.14664,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/5365696017 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Bretonnière",
+      "lat": 49.10343,
+      "lon": -1.14737,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/5365696155 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Vérendes",
+      "lat": 49.14666,
+      "lon": -1.0553,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/5368492862 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Forges",
+      "lat": 49.14719,
+      "lon": -1.04913,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/5368492863 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Romains",
+      "lat": 49.13922,
+      "lon": -1.06522,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/6777783336 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Bourserie",
+      "lat": 49.14472,
+      "lon": -1.09392,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/6777783492 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pont de Ranville",
+      "lat": 49.24025,
+      "lon": -0.26537,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7143661271 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau des Dumonts",
+      "lat": 49.24718,
+      "lon": -0.21245,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7147141132 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Montigny",
+      "lat": 49.25643,
+      "lon": -0.19286,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7147141144 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Longue Haie",
+      "lat": 49.19611,
+      "lon": -0.15265,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7589908713 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Chevalerie",
+      "lat": 49.10721,
+      "lon": -1.04642,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7717082212 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pont du Gourfaleur",
+      "lat": 49.08626,
+      "lon": -1.09127,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/7717082234 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Église",
+      "lat": 49.2095,
+      "lon": -0.15296,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8118532005 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Basse Émondeville",
+      "lat": 49.45961,
+      "lon": -1.35209,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8625816976 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Piquard",
+      "lat": 49.46709,
+      "lon": -1.34491,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8625816983 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Véret",
+      "lat": 49.46517,
+      "lon": -1.33832,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8625816987 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Tortevas",
+      "lat": 49.40627,
+      "lon": -1.3124,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8730213779 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Gros Chêne",
+      "lat": 49.46331,
+      "lon": -1.32885,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8741203140 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Rivières",
+      "lat": 49.3904,
+      "lon": -1.0151,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/8849847439 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau aux Gots",
+      "lat": 49.38778,
+      "lon": -0.96468,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9065445201 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Lefèvre",
+      "lat": 49.38851,
+      "lon": -0.97071,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9065445226 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Boissel",
+      "lat": 49.38694,
+      "lon": -0.97731,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9069292633 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Guay",
+      "lat": 49.38913,
+      "lon": -0.98857,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9069292634 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pré Baron",
+      "lat": 49.20562,
+      "lon": -0.22953,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9079425194 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Lieu Varet",
+      "lat": 49.37911,
+      "lon": -1.00214,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9821007542 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Presbytère",
+      "lat": 49.37635,
+      "lon": -0.9961,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9821007546 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Montagne",
+      "lat": 49.3896,
+      "lon": -1.00033,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9821007596 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Pont du Hable",
+      "lat": 49.39298,
+      "lon": -1.01869,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9821007598 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Poix",
+      "lat": 49.37409,
+      "lon": -1.0362,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9822742994 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau Adam",
+      "lat": 49.37702,
+      "lon": -1.05616,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9822743152 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Carrefour",
+      "lat": 49.37957,
+      "lon": -1.05049,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9822743178 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Vacqueville",
+      "lat": 49.35995,
+      "lon": -0.90324,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9824928499 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Isles",
+      "lat": 49.36701,
+      "lon": -0.90604,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/9824928500 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Serverie",
+      "lat": 49.12399,
+      "lon": -1.12262,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10706954670 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Nourie",
+      "lat": 49.12703,
+      "lon": -1.12161,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10706954671 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Viardière",
+      "lat": 49.12864,
+      "lon": -1.12378,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10706954672 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Cresme",
+      "lat": 49.12769,
+      "lon": -1.11761,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10706954673 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Montcocq",
+      "lat": 49.12718,
+      "lon": -1.1111,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10706954674 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Petite Paumerie",
+      "lat": 49.1149,
+      "lon": -1.14643,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/10763226469 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Hautes Vignes",
+      "lat": 49.18121,
+      "lon": -0.20232,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/11521264828 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Maizeret",
+      "lat": 49.1889,
+      "lon": -0.20844,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/11521264829 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Dollée",
+      "lat": 49.11902,
+      "lon": -1.09047,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12036314712 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Grande Bruyère",
+      "lat": 49.19783,
+      "lon": -0.2073,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12100108525 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Perruque",
+      "lat": 49.25954,
+      "lon": -0.23122,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12231501041 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Houssaye",
+      "lat": 49.13859,
+      "lon": -1.09955,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12410054902 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Grande Route",
+      "lat": 49.33553,
+      "lon": -0.91731,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12538705231 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mézeray",
+      "lat": 49.13499,
+      "lon": -1.13966,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12750393821 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Rôti",
+      "lat": 49.4625,
+      "lon": -1.35965,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12770722290 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau des Macée",
+      "lat": 49.45544,
+      "lon": -1.33663,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/12869180007 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Barrières",
+      "lat": 49.08099,
+      "lon": -1.07225,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13042554518 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Becquet",
+      "lat": 49.34666,
+      "lon": -1.31425,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13128287892 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Cour",
+      "lat": 49.46412,
+      "lon": -1.32312,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13135329086 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Commune",
+      "lat": 49.4554,
+      "lon": -1.33312,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13135329087 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau de Haut",
+      "lat": 49.46606,
+      "lon": -1.32903,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13135329088 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Hameau des Champs",
+      "lat": 49.2379,
+      "lon": -0.17894,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142016701 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Roncheville",
+      "lat": 49.21313,
+      "lon": -0.18006,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212603 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Prieuré",
+      "lat": 49.22478,
+      "lon": -0.20229,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212604 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Petite Bruyère",
+      "lat": 49.21998,
+      "lon": -0.20186,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212605 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Les Trois Coins",
+      "lat": 49.24975,
+      "lon": -0.18849,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212608 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Chef de Rue",
+      "lat": 49.23816,
+      "lon": -0.18698,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212612 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Grande Bruyère",
+      "lat": 49.21955,
+      "lon": -0.22024,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212614 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "L'Arbre Martin",
+      "lat": 49.22872,
+      "lon": -0.21189,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142212625 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Mesnil",
+      "lat": 49.22435,
+      "lon": -0.22697,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13142514420 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "La Grigelée",
+      "lat": 49.24026,
+      "lon": -0.18746,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13144158746 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Ferme de la Rivière",
+      "lat": 49.24654,
+      "lon": -0.15962,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/13144158750 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    },
+    {
+      "name": "Le Petit Hameau",
+      "lat": 49.46504,
+      "lon": -1.2348,
+      "kind": "HAMLET",
+      "source": "OpenStreetMap node/14088282853 place=hamlet (gazetteer NORMANDY_COAST)",
+      "minZoom": 5
+    }
+  ]
+}

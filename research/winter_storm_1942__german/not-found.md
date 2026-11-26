@@ -1,0 +1,55 @@
+# Not found online by the scouts
+
+- (1-setting) The full wording of Manstein's 19 December 18:00 order (his Appendix 12; numbered points): the militera.lib.ru edition omits the appendices ('Приложения пока не сделаны'), and the clean archive.org Ziemke/Heiber/Kehrig copies are borrow-only or garbled OCR; only Manstein's own description of the two phases was found.
+- (1-setting) Teleprinter/radio texts of the 19 and 20 December Paulus/Schmidt - Manstein/Schulz exchanges: only Manstein's later summary (fuel for 30 km, 6 days' preparation) and Ziemke's text of the 23 December conference were found online.
+- (1-setting) Hitler's refusals on 18-21 December in Zeitzler's, the OKW diary's or a teleprinter record's own words: only Manstein's memoir (18 December refusal; undated telephone call quoting the 20/30 km fuel figure) and Ziemke's 24 December questions were found.
+- (1-setting) Eismann's own report or account of his 18-19 December mission, and Paulus's or Schmidt's contemporary version of the Eismann talks (the 'Easter' remark rests on Manstein alone).
+- (1-setting) Zeitzler's, Adam's and Paulus's own papers on 19 December: no free full text found (militera Adam page not located; Nuremberg testimony of 11-12 February 1946 on Avalon does not discuss the breakout debate).
+- (1-setting) The clean Ziemke 'Stalingrad to Berlin' passage on the 19 December order and Thunderclap: HyperWar's chapter IV is a short summary that does not mention Eismann, Winter Storm's final days or Donnerschlag; the other archive.org text is garbled OCR.
+- (1-setting) Hayward's Airpower Journal article (allworldwars.com copy) deals with the airlift decision of November 1942 and does not cover 18-23 December; DTIC copy returns 403 and was not used; Plocher's USAF Study 154 not found as a free text.
+- (2-staff) Birth year and birthplace of Oberst Werner von Kunowski (Oberstleutnant in Adam): no free biography found; his given name is not in the sources opened.
+- (2-staff) Birth data and 19 December appointment of Oberstleutnant Friedrich Niemeyer (Ic) and Major Hans Georg Eismann: only the Eismann mission itself was found; Lexikon der Wehrmacht pages for them returned 404.
+- (2-staff) Birth data of Oberst Wilhelm Adam (adjutant): only a different General Wilhelm Adam (b. 1877) turned up, so none is claimed.
+- (2-staff) The quartermaster's own figures for 18-19 December (fuel on hand in cubic metres, ammunition, bread ration cuts with each date): only Adam's later memoir (100 g from 15 December) and Ziemke's early-December report were found; Kehrig is not free.
+- (2-staff) Number of wounded who could not be moved on 19 December: only Ziemke 6,000 wounded in the ration strength (18 Dec) and Pickert's 15,000 sick and wounded (22 Nov, via Hayward).
+- (2-staff) Tons delivered per day in the week to 19 December: no free table found (Plocher USAF Study 154 and Morzik were not reachable; apps.dtic.mil returns 403).
+- (2-staff) The corps commanders' own views on a breakout in mid-December (Heitz, Strecker, Jaenicke, Hube): only the 22-25 November record and Adam's generalities; no December statements found.
+- (2-staff) The breakout plan by named divisions: only the Karpovka assembly and a tank corps task (Adam); the south-west corner at Marinovka and the divisions assigned are not named in sources opened.
+- (2-staff) Pickert documented words on a breakout in mid-December: Hayward covers only 22 November; his diary is held at USAFHRA and not online.
+- (2-staff) Paulus's papers and Seydlitz's own postwar account were not found as free full text.
+- (2-staff) Conflicts to note: tanks (Adam 40-50 operational, Manstein about 100, Ziemke 80 moved to the south-west front, about 100 in early December); fuel range (30 km at 6th Army, 18 miles in Hitler's version, 12 miles on 21 December); the Ziemke OCR on archive.org is garbled, so the HyperWar copy was used.
+- (3-picture) Ziemke does not give Sixth Army's operational tank count on 19 December; the figures found conflict (80 in early December per Ziemke; about 100 per Manstein; 40-50 per Adam's Ia).
+- (3-picture) A dated, written Sixth Army strength/fuel/ration return for 18-19 December beyond the 18 December ration strength (Hauck/Arntz material is not free online).
+- (3-picture) Sixth Army's own appreciation of the Soviet ring on the south-west face (armies and tank numbers in front of Marinovka-Karpovka); no free source found.
+- (3-picture) The 19 December Manstein order and the contemporaneous Sixth Army war diary text are not in these sources (other scouts).
+- (3-picture) Day-by-day weather 17-24 December (temperature, fog, flying conditions) beyond Ziemke's general account and Adam's 16 December and 24 December remarks; Hayward's free article has no dated weather for these days; DTIC PDFs return 403.
+- (3-picture) A reliable contemporary figure for the number of wounded who could not be moved (Ziemke gives only 6,000 wounded on the ration strength).
+- (3-picture) Contemporary Sixth Army knowledge of Little Saturn on 19 December beyond Adam's recollection of Schmidt's 16 December briefing.
+- (3-picture) Adam and Manstein quotes are Russian translations of German memoirs; spoken dialogue in Adam is the memoirist's reconstruction. Adam calls von Kunowski acting Oberquartiermeister and Oberstleutnant (scope says Oberst) -- other scouts should check.
+- (4-positions) Rakotino: not in the local gazetteer or Nominatim; no coordinates
+- (4-positions) Pitomnik airfield: only the modern settlement Gospitomnik (OSM node/1305953455) matched, not the airfield itself; no sourced coordinates
+- (4-positions) Nizhne-Chirskaya (railway station/bridge) and Vasilyevka on the Myshkova: Nominatim gives Vasilyevka (way 733733361, 48.135,43.820) but no source places the 6th Panzer Division there on 19 December; no coordinates attached
+- (4-positions) Marinovka: no source found online (in Ziemke, Manstein, Vasilevsky) naming Marinovka in the 6th Army breakout plan
+- (4-positions) An outline of the pocket on 19 December by named places and the position of 6th Army headquarters on 19 December: Ziemke's indexed pages give Gumrak only as an airfield; no free source retrieved
+- (4-positions) Dates of the fighting at Zalivskiy beyond Ziemke's 'second day', and the 6th/17th/23rd Panzer Division locations by day on the Myshkova
+- (4-positions) Army Group Don's 19 December order text and Hayward/Plocher/Morzik air-side positions were not retrieved in this angle (apps.dtic.mil blocked, Hayward text lacked airfield detail)
+- (4-positions) A fourth independent publisher (German or Soviet general staff study, Glantz) for the positions
+- (5-outcome) Which division was taken from Hoth on 23 December: Ziemke's chapter says Manstein took the 11th Panzer Division from Fourth Panzer Army and does not name the 6th Panzer Division; no free source opened here gives the 23 December order for the 6th Panzer (the Manstein translation only mentions it for 3-4 December and 12 December).
+- (5-outcome) The strength (men, tanks) of Second Guards Army on 19 December: Vasilevsky gives only its deployment and the 60 of 165 trains figure for 12 December; no free source gave its numbers.
+- (5-outcome) A free academic (non-memoir, non-magazine) paper judging whether a breakout on 19-23 December could have succeeded and with what losses: the DTIC PDFs return 403 (not worked around), Academia.edu uploads have no stated author, and Glantz/Beevor/Kehrig are not free.
+- (5-outcome) A free independent critique of Manstein's Lost Victories account of 19 December (that the army, not he, failed): only Manstein's own text and McTaggart's mild counter-view were found.
+- (5-outcome) Later-established actual fuel reserves of Sixth Army in mid-December (as opposed to the reported 30 km): only the argument that units held unreported reserves (Manstein, McTaggart); no free quartermaster record giving the actual tonnage.
+- (5-outcome) The Soviet written record of the strength on the south-west face and the date Second Guards Army arrived in full on the Myshkova beyond Vasilevsky's memoir: Rokossovsky/Eremenko chapters were not read for this angle.
+- (5-outcome) Tons delivered by air per day in the week to 19 December (belongs to the airlift/staff angles; not covered here).
+- (6-gaps) Full numbered text of Manstein's 19 December 18:00 order to 6th Army: not found free (Doerr's appendices on militera hold only Directives 41 and 45, the army's Stalingrad order and a command-post list; the OKW diary volume at znaci quotes only the 22 December telex footnote).
+- (6-gaps) Verbatim wording of the 19-20 December Paulus/Schmidt-Manstein/Schulz teleprinter conversations: only Doerr's one-sentence account of the evening query of 20 December and the OKW diary's reports of what Manstein told Hitler (30 km, 21 Dec).
+- (6-gaps) Which division 'Manstein took' on 23 December cannot be settled by one source; Doerr, the OKW diary (25 Dec) and HistoryNet name the 6th Panzer Division, Ziemke names the 11th (the OKW diary shows the 11th already on the Chir/Morozovsk front on 25 Dec). Order text of 23 December not found.
+- (6-gaps) Quartermaster's figures (fuel in cubic metres, ammunition, ration cuts by date, horses): no free table; Doerr gives only the 30 km and a 946 t calculation by Doerr himself.
+- (6-gaps) Second publisher for 246,000 ration strength, about 100 tanks and 4,000 t fuel: not found.
+- (6-gaps) Strength of 2nd Guards Army and its arrival: Yeremenko page opened (militera eremenko_ai2 index) but chapters not read; no figure found.
+- (6-gaps) Birth data and appointment of Kunowski, Niemeyer, Eismann: Lexikon der Wehrmacht pages 404, TracesOfWar returns 403 (not worked around), stalingrad.net blocked by SSL/security block.
+- (6-gaps) Exact position of 6th Army headquarters at Gumrak on 19 December: Doerr names Pitomnik and Gumrak airfields only; OSM has Gumrak suburb node/6404960955 (48.7778, 44.3775) but no source places headquarters.
+- (6-gaps) Rakotino, Tsybenko, Dmitrievka, Nizhne-Kumsky, Pitomnik airfield: not in the local OSM gazetteer.
+- (6-gaps) Day-by-day weather 16-24 December: only the OKH note of a snowstorm halting air supply under 25 December and Doerr's general remark on bad weather; no temperatures.
+- (6-gaps) Free assessment (Army University Press/CSI/Air University) of breakout chances: none found; Doerr's 1955 opinions are the only free assessment located.
+- (6-gaps) Soviet-side (Samsonov, Malinovsky): not located on militera under guessed URLs; not read.

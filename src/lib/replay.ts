@@ -1,0 +1,538 @@
+import type { Allegiance, BombardWeight, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
+import { splitSentences } from './sentences';
+
+/**
+ * The replay as a skin needs it: where every force stands, in what state, at
+ * any instant of any shot. Pure and presentation-agnostic (no pixels, no
+ * colours, no clocks), and stateless like beats: `momentAt` can be asked for
+ * any shot at any progress, so a skin can pause, jump and play again.
+ */
+
+export interface FlatShot {
+  index: number;
+  sceneIndex: number;
+  /** Index within its scene. */
+  shotIndex: number;
+  scene: ReplayScene;
+  shot: ReplayShot;
+}
+
+export function flattenReplay(replay: Replay): FlatShot[] {
+  const out: FlatShot[] = [];
+  replay.scenes.forEach((scene, sceneIndex) => scene.shots.forEach((shot, shotIndex) => out.push({ index: out.length, sceneIndex, shotIndex, scene, shot })));
+  return out;
+}
+
+/** How long a shot's movement takes when nobody is speaking it, in seconds: by its length in words. */
+export function shotSeconds(shot: ReplayShot): number {
+  const words = shot.text.trim().split(/\s+/).length;
+  return Math.max(5, Math.min(14, 1.5 + words * 0.36));
+}
+
+/** The three sentences of `otherwise`, for a skin to show and speak one at a time. */
+export function otherwiseSentences(replay: Replay): string[] {
+  return splitSentences(replay.otherwise.text).map((s) => s.text.trim());
+}
+
+export interface Pose {
+  position: GeoPoint;
+  /** The two ends of its line, when drawn up in line. */
+  front?: [GeoPoint, GeoPoint];
+  /** Compass bearing it last moved on (0 north, 90 east). */
+  headingDeg: number;
+}
+
+/** OFF: not on the field (not yet come, or gone). The `ReplayEnd`s are final. */
+export type ForceStatus = 'OFF' | 'FORMED' | 'ROUTED' | ReplayEnd;
+
+/** Men lost in one blow: the share of the force between `lo` and `hi` fell between pose `a` and pose `b`. */
+export interface FallenBand {
+  hi: number;
+  lo: number;
+  a: Pose;
+  b: Pose;
+  /** Lost on the water: foundered or sunk, with nothing left to lie where it fell. */
+  afloat?: boolean;
+}
+
+export interface ForceMoment {
+  force: ReplayForce;
+  status: ForceStatus;
+  /** How far the change into `status` has run in this shot, 0 to 1 (a rout spreading, a ship going down); 1 once settled. */
+  change: number;
+  pose: Pose;
+  /** Share of its starting strength still standing, 0 to 1. */
+  fraction: number;
+  /** True while `fraction` of its strength is a number the sources bear out: no loss has yet been given only as a severity. */
+  exact: boolean;
+  bands: FallenBand[];
+  /** 0 to 1: coming onto the field or leaving it. */
+  presence: number;
+  /** Set while it is moving in this instant. */
+  pace?: ReplayPace | 'ROUT';
+  /** The shot (index in the replay's order) in which it ended as a force, once it has. */
+  endedAt?: number;
+  /** The work it is in: its men line the trench or lie in the holes. */
+  cover?: string;
+  /** Set while it is leaving a work at the charge: over the top, in waves. `sortieP` is how far the move has run. */
+  sortie?: string;
+  sortieP?: number;
+  /** Not drawn up but spread over ground this far round its position, in km: dropped wide, landed astray, not yet gathered. */
+  scatterKm?: number;
+  /** Set while it is coming down by parachute: how far the descent has run, 0 to 1. */
+  drop?: number;
+}
+
+/** A work as it stands at an instant. */
+export interface WorkMoment {
+  work: ReplayWork;
+  /** False until it is dug. */
+  built: boolean;
+  state: WorkState;
+  /** What it was before the change now running, and how far that change has run (1 once settled). */
+  was: WorkState | 'ABSENT';
+  change: number;
+}
+
+/**
+ * Ground torn by shellfire. Round `at` out to `radiusKm`, or along `front` to that depth; with `to`
+ * the fire crept there. `p` is how much of it has fallen (1 = all, in an earlier shot). Scars last
+ * for the rest of the replay.
+ */
+export interface Scar {
+  key: string;
+  at?: GeoPoint;
+  front?: [GeoPoint, GeoPoint];
+  to?: GeoPoint;
+  radiusKm: number;
+  /** FIRE: the few holes left by aimed fire on a force or a place. */
+  weight: BombardWeight | 'FIRE';
+  heavy: boolean;
+  p: number;
+}
+
+/** A cloud of gas hanging where gas shells fell, or a pall of smoke, until the scene ends. */
+export interface GasCloud {
+  key: string;
+  /** Smoke, not gas. */
+  smoke?: boolean;
+  at: GeoPoint;
+  front?: [GeoPoint, GeoPoint];
+  radiusKm: number;
+  p: number;
+}
+
+export interface Trail {
+  forceId: string;
+  allegiance: Allegiance;
+  points: GeoPoint[];
+  pace: ReplayPace | 'ROUT';
+  /** How much of it has been travelled, 0 to 1. */
+  p: number;
+}
+
+export interface ActiveEvent {
+  event: ReplayEvent;
+  /** Progress through the event, 0 to 1. */
+  p: number;
+  /** Position of the event in its shot, so a skin can key effects to it. */
+  key: string;
+}
+
+export interface ReplayMoment {
+  forces: ForceMoment[];
+  byId: Map<string, ForceMoment>;
+  /** What is happening in this instant: the current shot's events that have begun and not ended. */
+  active: ActiveEvent[];
+  /** Tracks travelled so far in this scene. */
+  trails: Trail[];
+  /** Alight until the scene ends. `p` is how long it has burned in the current shot (1 = since an earlier one). */
+  burns: { at?: GeoPoint; force?: string; p: number; key: string }[];
+  notes: { at: GeoPoint; text: string; key: string }[];
+  falls: { name: string; fate: ReplayFate; at: GeoPoint; allegiance?: Allegiance; key: string }[];
+  /** The running count, up to and including this shot. */
+  tally: { label: string; value: string; allegiance: Allegiance }[];
+  light: ReplayLight;
+  /** Every work of the replay, built or not, as it stands. */
+  works: WorkMoment[];
+  /** All the ground torn so far, this scene's and every earlier one's. */
+  scars: Scar[];
+  gas: GasCloud[];
+  conditions: ReplayCondition[];
+  /** Where the tide stands on the replay's shores, 0 (low water) to 1 (high water); undefined when the replay says nothing of it. */
+  tide?: number;
+}
+
+const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
+const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
+const lerpGeo = (a: GeoPoint, b: GeoPoint, t: number): GeoPoint => ({ lat: lerp(a.lat, b.lat, t), lon: lerp(a.lon, b.lon, t) });
+const easeInOut = (t: number) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+const easeIn = (t: number) => t * t;
+const easeOut = (t: number) => 1 - (1 - t) * (1 - t);
+
+/** Flat-earth distance in km: fine over a battlefield, good enough over a sea. */
+function kmBetween(a: GeoPoint, b: GeoPoint): number {
+  const x = (b.lon - a.lon) * Math.cos((((a.lat + b.lat) / 2) * Math.PI) / 180);
+  const y = b.lat - a.lat;
+  return Math.hypot(x, y) * 111.2;
+}
+
+function bearing(a: GeoPoint, b: GeoPoint): number {
+  const x = (b.lon - a.lon) * Math.cos((((a.lat + b.lat) / 2) * Math.PI) / 180);
+  const y = b.lat - a.lat;
+  return ((Math.atan2(x, y) * 180) / Math.PI + 360) % 360;
+}
+
+/** The point `t` of the way along a line of places, by distance, and the bearing there. */
+function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: number } {
+  if (points.length === 1) return { at: points[0]! };
+  const legs = points.slice(1).map((p, i) => kmBetween(points[i]!, p));
+  const total = legs.reduce((a, b) => a + b, 0);
+  if (total === 0) return { at: points[0]! };
+  let left = total * clamp01(t);
+  for (let i = 0; i < legs.length; i++) {
+    if (left <= legs[i]! || i === legs.length - 1) {
+      const k = legs[i]! > 0 ? Math.min(1, left / legs[i]!) : 1;
+      return { at: lerpGeo(points[i]!, points[i + 1]!, k), headingDeg: legs[i]! > 0 ? bearing(points[i]!, points[i + 1]!) : undefined };
+    }
+    left -= legs[i]!;
+  }
+  return { at: points.at(-1)! };
+}
+
+/** When in its shot an event happens, with the defaults for its kind. */
+function eventSpan(e: ReplayEvent): [number, number] {
+  const blow = e.kind === 'LOSS' || e.kind === 'ROUT' || e.kind === 'DESTROY' || e.kind === 'FALL' || e.kind === 'RALLY';
+  const start = e.start ?? (blow ? 0.5 : 0);
+  const end = e.end ?? 1;
+  return [start, Math.max(end, start + 0.001)];
+}
+
+interface State {
+  forces: Map<string, ForceMoment>;
+  trails: Trail[];
+  burns: ReplayMoment['burns'];
+  notes: ReplayMoment['notes'];
+  falls: ReplayMoment['falls'];
+  tally: ReplayMoment['tally'];
+  active: ActiveEvent[];
+  works: Map<string, WorkMoment>;
+  scars: Scar[];
+  gas: GasCloud[];
+}
+
+const CRATERING: ReplayWeapon[] = ['ARTILLERY', 'HEAVY_ARTILLERY', 'MORTARS', 'NAVAL_GUNS', 'BOMBS', 'ROCKETS'];
+const AFLOAT = new Set(['WARSHIP', 'TRANSPORT', 'LANDING_CRAFT']);
+
+function opening(replay: Replay): State {
+  const forces = new Map<string, ForceMoment>();
+  for (const f of replay.forces) {
+    const at = f.position ?? { lat: 0, lon: 0 };
+    // Until it moves it points the way it will first go (a ship lies with her head to her course).
+    const first = f.position ? replay.scenes.flatMap((sc) => sc.shots.flatMap((sh) => sh.events)).find((e) => e.force === f.forceId && e.to && (e.kind === 'MOVE' || e.kind === 'LEAVE' || e.kind === 'ROUT')) : undefined;
+    const headingDeg = first?.to && kmBetween(at, first.to) > 0 ? bearing(at, first.to) : 0;
+    forces.set(f.forceId, { force: f, status: f.position ? 'FORMED' : 'OFF', change: 1, pose: { position: at, front: f.front, headingDeg }, fraction: 1, exact: f.strength !== undefined, bands: [], presence: f.position ? 1 : 0, cover: f.position ? f.into : undefined, scatterKm: f.position ? f.scatterKm : undefined });
+  }
+  const works = new Map<string, WorkMoment>();
+  for (const w of replay.works ?? []) works.set(w.workId, { work: w, built: !w.unbuilt, state: w.state ?? 'INTACT', was: w.state ?? 'INTACT', change: 1 });
+  return { forces, trails: [], burns: [], notes: [], falls: [], tally: [], active: [], works, scars: [], gas: [] };
+}
+
+function copy(s: State): State {
+  const forces = new Map<string, ForceMoment>();
+  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, sortie: undefined, sortieP: undefined, drop: undefined });
+  const works = new Map<string, WorkMoment>();
+  for (const [id, w] of s.works) works.set(id, { ...w, was: w.state, change: 1 });
+  return {
+    forces,
+    works,
+    scars: s.scars.map((x) => (x.p === 1 ? x : { ...x, p: 1 })),
+    gas: s.gas.map((g) => ({ ...g, p: 1 })),
+    trails: s.trails.map((t) => ({ ...t, p: 1 })),
+    burns: s.burns.map((b) => ({ ...b, p: 1 })),
+    notes: [...s.notes],
+    falls: [...s.falls],
+    tally: [...s.tally],
+    active: [],
+  };
+}
+
+const LOSS_SHARE = { LIGHT: 0.88, HEAVY: 0.62, RUINOUS: 0.3 } as const;
+
+/** Carries its line with it: the same line, about the new place. */
+function carried(front: [GeoPoint, GeoPoint] | undefined, from: GeoPoint, to: GeoPoint): [GeoPoint, GeoPoint] | undefined {
+  if (!front) return undefined;
+  const [dLat, dLon] = [to.lat - from.lat, to.lon - from.lon];
+  return [{ lat: front[0].lat + dLat, lon: front[0].lon + dLon }, { lat: front[1].lat + dLat, lon: front[1].lon + dLon }];
+}
+
+/**
+ * Plays one shot's events onto `s`, as far as `u` (0 to 1) of the way through it.
+ * `bands` is false for the look-ahead that places a LOSS's fallen, which needs only poses.
+ */
+function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boolean, before?: State): void {
+  const events = shot.events.map((event, k) => ({ event, k, span: eventSpan(event) })).sort((a, b) => a.span[0] - b.span[0] || a.k - b.k);
+  for (const { event: e, k, span } of events) {
+    const [start, end] = span;
+    if (u < start) continue;
+    const p = clamp01((u - start) / (end - start));
+    const ekey = `${key}.${k}`;
+    const f = e.force ? s.forces.get(e.force) : undefined;
+    const running = u <= end;
+
+    /** Sends the force along `points`; `frontTo` is its line on arrival. */
+    const travel = (m: ForceMoment, points: GeoPoint[], pace: ReplayPace | 'ROUT', frontTo?: [GeoPoint, GeoPoint]) => {
+      const eased = pace === 'CHARGE' ? easeIn(p) : pace === 'ROUT' ? easeOut(p) : easeInOut(p);
+      const from = m.pose;
+      const here = along(points, eased);
+      const origin = points[0]!;
+      const front = frontTo
+        ? // Unfolds into line from wherever it was: from its old line, or out of column.
+          ([lerpGeo(from.front?.[0] ?? origin, frontTo[0], eased), lerpGeo(from.front?.[1] ?? origin, frontTo[1], eased)] as [GeoPoint, GeoPoint])
+        : carried(from.front, from.position, here.at);
+      m.pose = { position: here.at, front, headingDeg: here.headingDeg ?? from.headingDeg };
+      if (p < 1) m.pace = pace;
+      if (kmBetween(points[0]!, points.at(-1)!) > 0 || points.length > 2) s.trails.push({ forceId: m.force.forceId, allegiance: m.force.allegiance, points, pace, p: eased });
+    };
+
+    switch (e.kind) {
+      case 'ENTER': {
+        if (!f || !e.to) break;
+        f.status = 'FORMED';
+        f.change = 1;
+        f.presence = clamp01(p * 3);
+        // Out of another force: from wherever that one is at this instant.
+        const from = e.from ?? (e.outOf ? s.forces.get(e.outOf)?.pose.position : undefined);
+        if (from) {
+          f.pose = { position: from, headingDeg: kmBetween(from, e.to) > 0 ? bearing(from, e.to) : f.pose.headingDeg };
+          travel(f, [from, ...(e.via ?? []), e.to], 'MARCH', e.front);
+        } else f.pose = { position: e.to, front: e.front, headingDeg: f.pose.headingDeg };
+        f.cover = e.into && (p >= 1 || !from) ? e.into : undefined;
+        f.scatterKm = e.scatterKm;
+        if (e.by === 'PARACHUTE' && p < 1) f.drop = p;
+        break;
+      }
+      case 'MOVE': {
+        if (!f || !e.to) break;
+        // Out of the work it held, and into the next only on arrival.
+        if (f.cover && p < 1 && e.pace === 'CHARGE') [f.sortie, f.sortieP] = [f.cover, p];
+        f.cover = p >= 1 ? e.into : undefined;
+        // It gathers as it goes, unless it is said to arrive still scattered.
+        if (f.scatterKm !== undefined || e.scatterKm !== undefined) f.scatterKm = lerp(f.scatterKm ?? 0, e.scatterKm ?? 0, p) || undefined;
+        travel(f, [f.pose.position, ...(e.via ?? []), e.to], e.pace ?? 'MARCH', e.front);
+        break;
+      }
+      case 'ROUT': {
+        if (!f) break;
+        f.cover = undefined;
+        f.status = 'ROUTED';
+        f.change = p;
+        if (e.to) travel(f, [f.pose.position, e.to], 'ROUT');
+        f.pose = { ...f.pose, front: undefined };
+        break;
+      }
+      case 'RALLY': {
+        if (!f) break;
+        f.status = 'FORMED';
+        f.change = p;
+        break;
+      }
+      case 'LEAVE': {
+        if (!f) break;
+        f.cover = undefined;
+        if (e.to) travel(f, [f.pose.position, e.to], f.status === 'ROUTED' ? 'ROUT' : 'WITHDRAW');
+        f.presence = 1 - p;
+        if (p >= 1) f.status = 'OFF';
+        break;
+      }
+      case 'DESTROY': {
+        if (!f || !e.how) break;
+        f.status = e.how;
+        f.change = p;
+        f.endedAt = Number(key);
+        f.cover = e.how === 'DESTROYED' ? undefined : f.cover;
+        break;
+      }
+      case 'LOSS': {
+        if (!f) break;
+        const hi = f.fraction;
+        const lo = Math.min(hi, e.remaining !== undefined && f.force.strength ? clamp01(e.remaining / f.force.strength) : hi * LOSS_SHARE[e.severity ?? 'HEAVY']);
+        f.fraction = lerp(hi, lo, p);
+        if (e.remaining === undefined) f.exact = false;
+        if (bands && before && hi > lo) {
+          // Where it stood as the blow began and as it ended, so the fallen lie along the way.
+          const [a, b] = [start, end].map((at) => {
+            const look = copy(before);
+            playShot(look, shot, key, at, false);
+            return look.forces.get(f.force.forceId)!.pose;
+          }) as [Pose, Pose];
+          f.bands.push({ hi, lo, a, b, afloat: shot.events.some((x) => x.kind === 'MOVE' && x.force === e.force && x.pace === 'SWIM') || AFLOAT.has(f.force.kind) || undefined });
+        }
+        break;
+      }
+      case 'FALL': {
+        const at = e.at ?? f?.pose.position;
+        if (at && e.name && e.fate) s.falls.push({ name: e.name, fate: e.fate, at, allegiance: f?.force.allegiance, key: ekey });
+        break;
+      }
+      case 'BURN':
+        s.burns.push({ at: e.at, force: e.force, p, key: ekey });
+        break;
+      case 'NOTE':
+        if (e.at && e.text) s.notes.push({ at: e.at, text: e.text, key: ekey });
+        break;
+      case 'BOMBARD': {
+        if (!e.at && !e.front) break;
+        const radiusKm = e.radiusKm ?? 0.4;
+        if (e.weapon === 'GAS_SHELLS') {
+          const from = e.at ?? lerpGeo(e.front![0], e.front![1], 0.5);
+          const at = e.to ? lerpGeo(from, e.to, p) : from;
+          s.gas.push({ key: ekey, at, front: e.front ? carried(e.front, from, at) : undefined, radiusKm, p });
+        } else s.scars.push({ key: ekey, at: e.at, front: e.front, to: e.to, radiusKm, weight: e.weight ?? 'HEAVY', heavy: e.weapon === 'HEAVY_ARTILLERY' || e.weapon === 'NAVAL_GUNS' || e.weapon === 'BOMBS', p });
+        break;
+      }
+      case 'SMOKE': {
+        if (!e.at && !e.front) break;
+        const at = e.at ?? lerpGeo(e.front![0], e.front![1], 0.5);
+        s.gas.push({ key: ekey, smoke: true, at, front: e.front, radiusKm: e.radiusKm ?? 0.4, p });
+        break;
+      }
+      case 'FIRE': {
+        // Aimed shellfire leaves its holes too, where the target stood.
+        if (!e.weapon || !CRATERING.includes(e.weapon)) break;
+        const on = e.at ?? (e.target ? s.forces.get(e.target) : undefined);
+        if (!on) break;
+        const land = 'lat' in on ? on : AFLOAT.has(on.force.kind) || on.force.kind === 'AIRCRAFT' || on.force.kind === 'GLIDERS' || on.pace === 'SWIM' ? undefined : on.pose;
+        if (land && 'lat' in land) s.scars.push({ key: ekey, at: land, radiusKm: 0.25, weight: 'FIRE', heavy: e.weapon === 'HEAVY_ARTILLERY', p });
+        else if (land) s.scars.push({ key: ekey, at: land.front ? undefined : land.position, front: land.front, radiusKm: 0.2, weight: 'FIRE', heavy: e.weapon === 'HEAVY_ARTILLERY', p });
+        break;
+      }
+      case 'WRECK':
+      case 'DIG': {
+        const w = e.work ? s.works.get(e.work) : undefined;
+        if (!w) break;
+        const next = e.state ?? 'INTACT';
+        if (w.state !== next || !w.built) {
+          w.was = w.built ? w.state : 'ABSENT';
+          w.state = next;
+          w.built = true;
+          w.change = p;
+        }
+        break;
+      }
+      default:
+        break;
+    }
+    if (running && (e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE'))
+      s.active.push({ event: e, p, key: ekey });
+  }
+  for (const t of shot.tally ?? []) {
+    const i = s.tally.findIndex((x) => x.label === t.label);
+    if (i >= 0) s.tally[i] = t;
+    else s.tally.push(t);
+  }
+}
+
+/** The state after each whole shot, worked out once per replay. */
+const settled = new WeakMap<Replay, { shots: FlatShot[]; after: State[] }>();
+
+function settle(replay: Replay) {
+  let hit = settled.get(replay);
+  if (!hit) {
+    const shots = flattenReplay(replay);
+    const after: State[] = [];
+    let s = opening(replay);
+    for (const fs of shots) {
+      const before = startOf(s, fs, shots);
+      const next = copy(before);
+      playShot(next, fs.shot, String(fs.index), 1, true, before);
+      after.push(next);
+      s = next;
+    }
+    hit = { shots, after };
+    settled.set(replay, hit);
+  }
+  return hit;
+}
+
+/** The state a shot begins from: the one before it, less what belonged to an earlier scene. */
+function startOf(prev: State, fs: FlatShot, shots: FlatShot[]): State {
+  const s = copy(prev);
+  if (fs.index > 0 && shots[fs.index - 1]!.sceneIndex !== fs.sceneIndex) {
+    s.trails = [];
+    s.burns = [];
+    s.notes = [];
+    s.falls = [];
+    s.gas = [];
+  }
+  return s;
+}
+
+/** Where the tide stands `u` of the way through a shot: from where the last word on it left it, to this shot's own. */
+function tideAt(shots: FlatShot[], fs: FlatShot, u: number): number | undefined {
+  let before: number | undefined;
+  for (let i = 0; i < fs.index; i++) {
+    const x = shots[i]!;
+    if (x.shotIndex === 0 && x.scene.tide !== undefined) before = x.scene.tide;
+    if (x.shot.tide !== undefined) before = x.shot.tide;
+  }
+  if (fs.shotIndex === 0 && fs.scene.tide !== undefined) before = fs.scene.tide;
+  const after = fs.shot.tide ?? before;
+  if (after === undefined) return undefined;
+  return lerp(before ?? after, after, clamp01(u));
+}
+
+/** Everything on the field at `u` (0 to 1) of the way through shot `index`. */
+export function momentAt(replay: Replay, index: number, u: number): ReplayMoment {
+  const { shots, after } = settle(replay);
+  const fs = shots[Math.max(0, Math.min(shots.length - 1, index))]!;
+  const before = startOf(fs.index > 0 ? after[fs.index - 1]! : opening(replay), fs, shots);
+  const s = copy(before);
+  playShot(s, fs.shot, String(fs.index), clamp01(u), true, before);
+  return {
+    forces: replay.forces.map((f) => s.forces.get(f.forceId)!),
+    byId: s.forces,
+    active: s.active,
+    trails: s.trails,
+    burns: s.burns,
+    notes: s.notes,
+    falls: s.falls,
+    tally: s.tally,
+    light: fs.scene.light ?? 'DAY',
+    works: [...s.works.values()],
+    scars: s.scars,
+    gas: s.gas,
+    conditions: fs.scene.conditions ?? [],
+    tide: tideAt(shots, fs, u),
+  };
+}
+
+/** The field as the replay opens, before any shot. */
+export function openingMoment(replay: Replay): ReplayMoment {
+  const s = opening(replay);
+  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.conditions ?? [], tide: replay.scenes[0]?.tide };
+}
+
+/**
+ * The places a shot is about, for a skin to frame: where the forces its events
+ * name stand as it begins and as it ends, and every place the events name.
+ * With no events, every force on the field.
+ */
+export function shotExtent(replay: Replay, index: number): GeoPoint[] {
+  const { shots } = settle(replay);
+  const fs = shots[index];
+  if (!fs) return [];
+  const [a, b] = [momentAt(replay, index, 0), momentAt(replay, index, 1)];
+  const ids = new Set<string>();
+  const points: GeoPoint[] = [];
+  for (const e of fs.shot.events) {
+    for (const id of [e.force, e.target, e.kind === 'ENTER' ? undefined : e.outOf, ...(e.forces ?? [])]) if (id) ids.add(id);
+    // A bombardment is framed by where it falls, not by where it comes from.
+    for (const p of [e.to, e.kind === 'BOMBARD' ? undefined : e.from, e.at, ...(e.via ?? []), ...(e.front ?? [])]) if (p) points.push(p);
+    const work = e.work ? replay.works?.find((w) => w.workId === e.work) : undefined;
+    if (work) points.push(...(work.path ?? work.paths?.flat() ?? (work.position ? [work.position] : [])));
+  }
+  const standing = (m: ReplayMoment, only: boolean) => m.forces.filter((f) => f.status !== 'OFF' && (!only || ids.has(f.force.forceId))).flatMap((f) => [f.pose.position, ...(f.pose.front ?? [])]);
+  const named = [...standing(a, true), ...standing(b, true), ...points];
+  return named.length > 0 ? named : standing(b, false);
+}

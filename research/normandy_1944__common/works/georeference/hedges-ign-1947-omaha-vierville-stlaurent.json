@@ -1,0 +1,30 @@
+{
+ "image": "research/normandy_1944__common/works/maps/ign-1947-omaha-vierville-stlaurent.png",
+ "width": 4096,
+ "height": 3124,
+ "method": "bbox-linear (no control points: the sheet is an exact EPSG:4326 rectangle, per its .bbox.json sidecar)",
+ "bbox": {
+  "west": -0.912,
+  "east": -0.872,
+  "south": 49.362,
+  "north": 49.382
+ },
+ "lon": [
+  9.765625000000009e-06,
+  0.0,
+  -0.912
+ ],
+ "lat": [
+  0.0,
+  -6.402048655568509e-06,
+  49.382
+ ],
+ "note": "lon = a*x + b*y + c, lat = a*x + b*y + c with the constant last; x, y in image pixels from the top-left corner. Metres per pixel: 0.708 across, 0.712 down.",
+ "fit": {
+  "points": 0,
+  "rmsMetres": null,
+  "worstMetres": null,
+  "holdoutRmsMetres": null,
+  "why": "georeferenced by construction; no fit"
+ }
+}

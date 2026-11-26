@@ -1,0 +1,133 @@
+{
+ "image": "research/normandy_1944__common/works/maps/loc-nara-nara-tf122-omaha-east-defences-map-21apr44-info-may44.jpg",
+ "width": 7353,
+ "height": 5828,
+ "note": "TF 122 Omaha Beach-East, 1:7,920, 21 Apr 1944. North is at the bottom and the grid is rotated about 31 degrees from the page. Adopted fit = the sheet's own printed 1 km grid (20 intersections of grid lines E66-E70 x N88-N91 found by line fitting, Lambert Zone I, NTF to WGS84 by 3-parameter Helmert) shifted onto the ground by the 12 control points (shift 166.5, 69.9 px). The free affine fit below is for comparison.",
+ "points": [
+  {
+   "name": "Colleville church (cross symbol on building)",
+   "x": 2220,
+   "y": 548,
+   "lon": -0.84781,
+   "lat": 49.34869,
+   "source": "OSM way/195200130 Eglise Notre-Dame-de-l'Assomption (gaz NORMANDY_COAST)",
+   "holdout": false
+  },
+  {
+   "name": "Colleville crossroads, main road x N-S road (J15)",
+   "x": 1943,
+   "y": 686,
+   "lon": -0.845072,
+   "lat": 49.348581,
+   "source": "OSM named-road junction (Route d'Omaha Beach / Route de la 1re Divi)",
+   "holdout": false
+  },
+  {
+   "name": "Colleville, main road x road south (J16)",
+   "x": 2087,
+   "y": 587,
+   "lon": -0.846685,
+   "lat": 49.348474,
+   "source": "OSM named-road junction",
+   "holdout": false
+  },
+  {
+   "name": "Colleville, fork of beach road (J19)",
+   "x": 2131,
+   "y": 878,
+   "lon": -0.845788,
+   "lat": 49.350155,
+   "source": "OSM named-road junction",
+   "holdout": false
+  },
+  {
+   "name": "Colleville west crossroads (J6)",
+   "x": 1568,
+   "y": 948,
+   "lon": -0.840831,
+   "lat": 49.348905,
+   "source": "OSM named-road junction (X crossing)",
+   "holdout": false
+  },
+  {
+   "name": "Cabourg crossroads (J1)",
+   "x": 1297,
+   "y": 1305,
+   "lon": -0.837062,
+   "lat": 49.349947,
+   "source": "OSM named-road junction",
+   "holdout": true
+  },
+  {
+   "name": "St-Laurent east entry, main road junction (J40)",
+   "x": 5232,
+   "y": 1068,
+   "lon": -0.870527,
+   "lat": 49.36045,
+   "source": "OSM named-road junction (Rue Quincangrogne / Route de Port-en-B)",
+   "holdout": false
+  },
+  {
+   "name": "St-Laurent main road junction (J49)",
+   "x": 5832,
+   "y": 772,
+   "lon": -0.87662,
+   "lat": 49.360642,
+   "source": "OSM named-road junction",
+   "holdout": true
+  },
+  {
+   "name": "Les Moulins road crossing (J65)",
+   "x": 6703,
+   "y": 1885,
+   "lon": -0.878669,
+   "lat": 49.369059,
+   "source": "OSM named-road junction",
+   "holdout": false
+  },
+  {
+   "name": "Les Moulins road crossing east (J71)",
+   "x": 6850,
+   "y": 1880,
+   "lon": -0.879844,
+   "lat": 49.369566,
+   "source": "OSM named-road junction",
+   "holdout": false
+  },
+  {
+   "name": "Colleville, road junction west of church (J13)",
+   "x": 1735,
+   "y": 815,
+   "lon": -0.842708,
+   "lat": 49.348681,
+   "source": "OSM named-road junction",
+   "holdout": false
+  },
+  {
+   "name": "St-Laurent east, side-road fork (J43)",
+   "x": 5393,
+   "y": 722,
+   "lon": -0.873247,
+   "lat": 49.359068,
+   "source": "OSM named-road junction",
+   "holdout": true
+  }
+ ],
+ "adoptedGeoreference": {
+  "lon": [
+   -8.172211714241903e-06,
+   4.497219907803241e-06,
+   -0.8323267353131666
+  ],
+  "lat": [
+   2.988611135922114e-06,
+   5.2506302256851065e-06,
+   49.33918612472551
+  ]
+ },
+ "adoptedFit": {
+  "rmsMetres": 8.8,
+  "holdoutRmsMetres": 8.0,
+  "note": "adopted = grid-constrained (printed 1 km grid shape + translation from the 9 non-hold-out points: RMS 9.2 m, worst 19.6 m; hold-out 3 points RMS 8.0 m). The free affine below (npm run georeference) differs by 20-37 m in the beach strip away from control points."
+ }
+}

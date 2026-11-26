@@ -1,0 +1,45 @@
+# Not found online by the scouts
+
+- (1-setting-staff) Hour of Halsey's decision beyond 'afternoon' (ONI table gives 1653 for constituting Lee's force; the Marine history and Halsey's text give no hour); no free text of the actual CINCPAC/COMSOPAC dispatch with its time group found
+- (1-setting-staff) Which staff officers objected by name: only the unattributed 'many officers at ComSoPac headquarters' (Hough, citing Morison, not free); the claim of a Charles Weaver outburst came from a search summary of a source I did not open
+- (1-setting-staff) Browning's exact appointment and rank on 13 Nov 1942 from an official source (only a genealogy-site biography); Colonel Julian Brown USMC not located
+- (1-setting-staff) Birth year/place for Kelly Turner, Aubrey Fitch, William Calhoun from a free reference (NHHC pages are bot-walled; hyperwar guessed URLs 404)
+- (1-setting-staff) Halsey's 1882 birth year given only by Pacific War Encyclopedia lifespan header
+- (1-setting-staff) Lee's presence in Noumea's decision: Lee was at sea with TF 16 under Kinkaid; no dispatch from Lee or Kinkaid urging or opposing the plan found
+- (1-setting-staff) USNI and NHHC pages (history.navy.mil, usni.org) blocked or challenged automated fetches; not used
+- (2-picture) Halsey's or SOPAC's radio-intelligence (ULTRA/COMINT) estimates of the 38th Division convoy size, troop numbers or landing date: ONI/Army/Marine histories give only air-search and coastwatcher-type reports, not decrypts.
+- (2-picture) Any free online text of SOPAC staff objections or doctrine on risking battleships in narrow waters at night (Halsey's Story is not free; no HyperWar document found).
+- (2-picture) What SOPAC believed on 13 Nov about Japanese losses in the cruiser action, beyond CINCPAC's later 'sober hindsight' reduction; no contemporaneous 13 Nov SOPAC assessment found.
+- (2-picture) Fuel/readiness of Henderson Field on 13 Nov beyond the gasoline-shortage statements and aircraft counts; no document of Halsey's knowledge of Lee's four destroyers being picked for fuel and never having operated together (ONI says only that the battleships had no division experience).
+- (2-picture) Prior US knowledge of the Japanese Long Lance torpedo range in Nov 1942: not found in these sources.
+- (3-positions) Coordinates for Cape Esperance, Tassafaronga, Lunga Point, Henderson Field, Shortland Islands, Faisi, Truk (Chuuk), Noumea, Ontong Java, New Georgia and Santa Isabel: Nominatim returned HTTP 429 for this IP and the Overpass API timed out or errored; GeoNames needs an account. Only Savo, Tulagi, Rabaul, Espiritu Santo and the Russell Islands were resolved.
+- (3-positions) Where Tanaka's transports turned back on 13 November and the convoy's track from the Shortlands: no free page opened gives it. Miller says only that it stood by near northern New Georgia; ONI gives the B-17 sighting off Vella Lavella.
+- (3-positions) Kondo's and Mikawa's routes and Kondo's waiting area (Ontong Java): not in any HyperWar page opened (Miller ch. VII, ONI parts 1-3, Hough et al. ch. 4-7). combinedfleet.com TROM pages were unreachable at the URLs tried; history.navy.mil failed a certificate check here.
+- (3-positions) Truk and Combined Fleet headquarters aboard Yamato: no page opened placed Yamamoto at Truk on 13 November.
+- (3-positions) Lee about 350 miles away: not found; ONI gives the Enterprise group about 270 miles south of Guadalcanal at 0615 on 13 November and about 125 miles southwest at the next daylight position.
+- (3-positions) Exact hour of Halsey's decision: ONI gives COMSOPAC's order about three hours after 1358 and the log entry 1653; no page opened says where Halsey was that afternoon beyond the Argonne at Noumea in October.
+- (4-outcome) Total killed per side for 12-15 November (the NHHC historical summary and chronology pages would not connect from this environment; no free total obtained).
+- (4-outcome) A free source for about 2,000 men and a few days' rice actually landed; found only 10,000 (Shaw, Hough) and Tanaka's 'all troops' statement, so the sources conflict.
+- (4-outcome) Whether Kinugasa was sunk on 14 November: Hough says only damaged in that passage; the sinking is not in the sources opened.
+- (4-outcome) Kondo's or Yamamoto's own reports on the cruiser identification (only Hough, Shaw and ONI statements on what the Japanese expected); USSBS interrogation text of Kondo/Tanaka not located (IJO index only).
+- (4-outcome) Halsey's or Nimitz's message to the fleet after 15 November; only the later Patch exchange found.
+- (4-outcome) Japanese casualty figures for the 14-15 November transports beyond about 5,000 rescued.
+- (5-counterfactuals) Halsey's own assessment of the decision (he wrote it 'flouted one of the firmest doctrines of the Naval War College') is in Halsey's Story / a USNI article; the free USNI and NHHC pages returned 403 or refused connection from here and were not worked around.
+- (5-counterfactuals) NHHC H-Gram 012-4 (Guadalcanal, the Battle of Saturday the 14th): history.navy.mil refused the connection, so no NHHC assessment was quoted.
+- (5-counterfactuals) Naval War College Review 'The Life of Vice Admiral Willis A. Lee Jr.' and the Fuquea NWC paper (DTIC ADA427566): Cloudflare/403 walls; not fetched.
+- (5-counterfactuals) National WWII Museum (Paridon) article: Cloudflare wall for curl, WebFetch returned only paraphrased fragments; not usable as verbatim quotes.
+- (5-counterfactuals) Frank, Guadalcanal, Dyer's Amphibians Came to Conquer text on Halsey's gamble, Morison: not found free online in quotable form (Morison not citable).
+- (5-counterfactuals) USSBS interrogation of Ohmae (Nav 109) and any Tanaka, Kondo, Ugaki, Yamamoto interrogations on the November convoy: not online as HTML on HyperWar (index lists them commented out); Ohmae and Tanaka appear only as quoted by Hough.
+- (5-counterfactuals) Tanaka's USNI Proceedings article ('Japan's Losing Struggle for Guadalcanal'): quoted only via the Marine history, original not fetched.
+- (5-counterfactuals) Explicit historian assessment of Yamamoto committing only Kirishima rather than more battleships, or of the choice to send the convoy by day under Henderson's aircraft: not found in free text beyond the USSBS and Tanaka passages above.
+- (5-counterfactuals) Lundgren/NavWeaps PDF analyses (restricted waters, South Dakota damage): PDF text could not be extracted here; secondary in any case.
+- (5-counterfactuals) A named historian's assessment of South Dakota's near loss: only Hough's statement that the damage forced her to retire was found (see Scout 4).
+- (6-bio) Birth year and place of Randolph McC. Pate (only seen in search snippets, no page opened that I could quote; usmcu.edu 403, arlingtoncemetery.net unreachable).
+- (6-bio) Birth year and place of Merrill B. Twining (LoC note opened but gives only Naval Academy class of 1923; usmcu.edu 403).
+- (6-bio) Birthplace (town and state) of Gerald C. Thomas, Merritt A. Edson and Clifton B. Cates beyond what is listed: Thomas and Edson have birth dates only (Hall of Valor, secondary); Edson's Rutland vs Chester VT discrepancy was seen only in search snippets (LoC finding aid 403 via WebFetch, PDF unreadable).
+- (6-bio) Any birth data for Frank B. Goettge, Edmund J. Buckley, William Capers James and Miles R. Browning (usmcu.edu, cmohs.org, history.navy.mil, usni.org, ww2db all blocked or TLS-failed; findagrave excluded).
+- (6-bio) Birthplace town of Pedro A. del Valle (Pacific War Online Encyclopedia says only 'Puerto Rico'; San Juan appears only in a search snippet).
+- (6-bio) Julian P. Brown (USMC colonel, SOPAC intelligence) and any other named SOPAC staff officer (ops, war plans, communications) with role and birth data: nothing found on free pages I could open.
+- (6-bio) Rank of Browning on 13 Nov 1942 stated directly: sources opened give Captain only on 27 Nov and 8 Dec 1942.
+- (6-bio) Task Force 16 / Task Force 64 designations for 13 Nov: ONI narrative uses 'Task Force KING' for Kinkaid's group; TF 64 for Lee seen only in a search snippet (NHHC), not opened.
+- (6-bio) Rank/date conflicts between Hough (LtCol Thomas to 20 Sep; LtCol Goettge) and Zimmerman/Hough photo caption (Col Thomas, Col Goettge, Col Buckley) are unresolved; the briefing should attribute.

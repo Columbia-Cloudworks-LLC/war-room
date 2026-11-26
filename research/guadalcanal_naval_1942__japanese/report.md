@@ -1,0 +1,14 @@
+# Research report: guadalcanal_naval_1942__japanese
+
+- **Decision moment:** Yamamoto, Combined Fleet, evening of 13 November 1942: bring the convoy on and bombard again?
+- **Advisers:** Ugaki Matome (OPS); Tanaka Raizo (LOGISTICS). No WEATHER adviser: nobody is documented reporting weather.
+- **Counts:** 54 dossier sources, 202 claims (38 verified by 3 votes, 16 cut, the rest sourced only). The briefing cites 17 sources across 4 nodes and 4 map features, and draws on 50 claims (claims-used.json).
+- **Method (lean, shared with the other side):** 2 side-specific scouts plus 3 shared scouts (positions, outcome, counterfactuals) in research/guadalcanal_naval_1942__shared, plus two biography scouts for all four battles; 3-vote verification of the HIGH claims the briefing uses (15 ballots in this dossier's verify folder; claims shared with the other side verified once); one independent fact-check (fact-check.md). All subagents ran on Sonnet. The briefing text is generated from spec.py by research/guadalcanal_1942__common/build.py.
+- **Risk decisions:** appointments and birth details from reference biographies were treated as LOW when the quote was machine-found, as in earlier runs. A HIGH claim resting on a single secondary publisher was sent to verifiers with the instruction to find a second publisher, and cut when none was found.
+- **Skin and map:** `wwii-plotting-room` (the right era). Theater `SOLOMON_ISLANDS` is new: Natural Earth 10m coastline from Papua to the southern Solomons. Coordinates are modern GeoNames/OpenStreetMap points for the places the sources name (research/guadalcanal_1942__common/gazetteer.md).
+- **Staging:** 30 beats, one per sentence; 5 exhibits (1 archival, 4 reconstructed). Archival: Hiei underway in Tokyo Bay, July 1942 (dated 11 July 1942; Public domain). No period map with an open licence and enough control points was found, so nothing is laid under the chart.
+- **Notable cuts and caveats:**
+  - The weakest-sourced of the eight. Every timed Japanese order came from one ship-movement site (combinedfleet.com) and none could be confirmed from a second publisher, so all were cut: Yamamoto relieving Abe and ordering Kondo south, the 1838 order not to scuttle Hiei, the 1530 abandon-ship order, Junyo/Kongo/Haruna as distant cover, the 1,370-shell count.
+  - What remains rests on the U.S. official histories, USSBS interrogations and Tanaka's account as quoted by the Marine history. Those credit the order sending Kondo south to 'headquarters at Rabaul' and the convoy attempt to 'the local commanders'; the briefing puts the decision to the player as Yamamoto's and says so in the note.
+  - Abe was dropped as an adviser: no confirmable source ties his own words to the night. Ugaki's diary is not free online.
+  - Truk is not named in the setting (its only source was the cut site).

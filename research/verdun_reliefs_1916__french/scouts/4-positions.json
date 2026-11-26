@@ -1,0 +1,800 @@
+{
+ "sources": [
+  {
+   "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+   "title": "Pétain, Verdun (English translation, 1930)",
+   "publisher": "Robert M. McBride / archive.org",
+   "kind": "PRIMARY"
+  },
+  {
+   "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+   "title": "Madelin, Verdun (1920s French ed.)",
+   "publisher": "Plon / archive.org",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+   "title": "Paul Heuzé, La Voie sacrée: le service automobile à Verdun, février-août 1916 (Revue des Deux Mondes, 1918), Wikisource transcription",
+   "publisher": "Revue des Deux Mondes",
+   "kind": "ACADEMIC"
+  },
+  {
+   "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+   "title": "Musée du génie d'Angers, fiche 78: Le rôle du Génie dans la logistique de la bataille de Verdun 1915-1916",
+   "publisher": "Musée du génie, Angers",
+   "kind": "INSTITUTIONAL"
+  }
+ ],
+ "claims": [
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé (1918) says the Bar-le-Duc to Verdun road was about 65 km from Bar and that the motor service, using it from Bar, had to answer for the whole supply of the Verdun front; the plan is dated to 19-20 February 1916.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "le Service automobile, en utilisant la route à partir de Bar, — 65 kilomètres environ, — devait, lui seul, répondre de tout.",
+     "locator": "Heuzé, Part II, plan of 19-22 Feb 1916"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé gives the villages the road crossed as Naives, the three Érize, Chaumont-sur-Aire, Issoncourt, Heippes, Souilly and Lemmes. Gazetteer: Naives-Rosières 48.7947,5.2167 (node/411745527); Érize-Saint-Dizier 48.8162,5.2823; Rosnes 48.8714,5.2677; Érize-la-Grande 48.9018,5.2371; Érize-la-Petite 48.9180,5.2408; Chaumont-sur-Aire 48.9278,5.2562; Issoncourt 48.9671,5.2861; Heippes 48.9940,5.2938; Souilly 49.0277,5.2858; Lemmes 49.0665,5.2856 (all place=village/hamlet nodes).",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "elle traverse une douzaine de villages, Naives, les trois Érize, Chaumont-sur-Aire, Issoncourt, Heippes, Souilly, Lemmes, etc.",
+     "locator": "Heuzé, III 'La vie de la route'; coords: local OSM gazetteer (npm run gaz -- find VERDUN) each village is place=village/hamlet. Heuzé does not name Rosnes; it is the scope's addition and is not a claim of his."
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the road was a departmental road, not a national one, and had at best 7 m width that could never be widened.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "avait, dans les meilleurs endroits, 7 mètres de largeur, et on ne put jamais l’élargir davantage",
+     "locator": "Heuzé, III"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin writes that the Bar-Verdun road had been widened to 7 metres since August 1915 (OCR reads 191o), allowing three vehicles abreast.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "Depuis août 191o, la route de Bar à Verdun, avait été élargie à 7 mètres",
+     "locator": "Madelin, ch. 'La situation des deux armées' (OCR text; year printed '191o')"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the guarded road ran from the station of Badonviller (rearmost loading point, chosen to relieve Bar-le-Duc) through Bar-le-Duc station and Verdun to the unloading points on the circuit of the forts, divided into six sections called cantons, each under an officer, with a special telephone line to the Commission; the whole 'route gardée' was about 75 km.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "fut partagée en six tronçons, appelés cantons, où le service était organisé d’une manière analogue à celui des chemins de fer.",
+     "locator": "Heuzé, II; the 75 km figure is the next-but-one sentence ('environ 75 kilomètres'). Badonviller is Heuzé's spelling; the Musée du génie names the station Baudonvilliers, NE of Saint-Dizier; neither is in the gazetteer."
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the whole 'route gardée' was about 75 km.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "L’ensemble de la « route gardée » comprenait environ 75 kilomètres.",
+     "locator": "Heuzé, II"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé places the Regulating Commission's seat opposite the Lycée at Bar-le-Duc and the post of canton no. 1 on the Verdun road at the town's exit, at a crossroads a few hundred metres past the bridge over the canal; Bar-le-Duc is OSM place=town.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "le siège de la Commission régulatrice fut installé en face du Lycée, et le poste du canton no 1 s’établit sur la route de Verdun, à la sortie de Bar",
+     "locator": "Heuzé, II; coords: local OSM gazetteer (npm run gaz -- find VERDUN) 'Bar-le-Duc' -> node/26692509 (place=town)"
+    }
+   ],
+   "coordinates": {
+    "lat": 48.771267,
+    "lon": 5.162381
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé names the principal stores along the road: Heippes, Souilly, Lemmes, fort de Dugny, Moulin-Brûlé, ferme de Frana, Maison-Rouge, Carrière d’Haudainville and fort de Landrecourt, among others. Gazetteer: Moulin Brûlé 49.1222,5.2953 (node/7122736011); Fort de Dugny 49.1128,5.3789 (way/669246197); Frana 49.1208,5.2647 (node/3395457602); Maison Rouge 49.1376,5.3237 (node/893883295); Fort de Landrecourt 49.1120,5.3436 (way/669233656); Haudainville 49.1265,5.4200.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Les principaux dépôts étaient situés à Heippes, Souilly, Lemmes, fort de Dugny, Moulin-Brûlé, ferme de Frana, Maison-Rouge, Carrière d’Haudainville, fort de Landrecourt",
+     "locator": "Heuzé, III; coords: local OSM gazetteer (npm run gaz -- find VERDUN) each entry's OSM type was checked (place or historic=fort)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says troops were taken from rest billets, mostly west of Bar-le-Duc (Brabant-le-Roi, Revigny, Neuville-sur-Orne) or south (between Saint-Dizier and Ligny-en-Barrois), to the debussing 'circuits' of Nixéville or Blercourt. Gazetteer: Brabant-le-Roi 48.8447,4.9825; Revigny-sur-Ornain 48.8285,4.9871; Neuville-sur-Ornain 48.8236,5.0452; Nixéville 49.1098,5.2754; Blercourt 49.1122,5.2378.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "on les menait au « circuit » (boucle de débarquement) de Nixéville ou au « circuit » de Blercourt",
+     "locator": "Heuzé, III 'La vie de la route'; Heuzé writes 'Neuville-sur-Orne'; coords: local OSM gazetteer (npm run gaz -- find VERDUN) Neuville-sur-Ornain is the modern name (assumption flagged)"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Brabant-le-Roi, Revigny, Neuville-sur-Orne, etc. soit au Sud : région entre Saint-Dizier et Ligny-en-Barrois",
+     "locator": "Heuzé, III"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the road was reserved exclusively to motor traffic, with no horse-drawn vehicles from end to end, and adds that without this small measure Verdun was lost.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "d’interdire, d’un bout à l’autre de cette artère principale, la circulation des voitures à chevaux",
+     "locator": "Heuzé, III 'La vie de la route'"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Heuzé says the only line serving Verdun, by Sainte-Menehould, was expected to be cut by the first German fire in the bend at Aubréville (OCR 'Aubrévilie'), and in fact was alternately destroyed and rebuilt for months; the plan of 19 February rested on that expectation. Gazetteer: Aubréville 49.1451,5.0829; Sainte-Menehould 49.0904,4.8968.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "l’unique ligne qui desservait Verdun, par Sainte-Menehould, devant fatalement être coupée par les premiers tirs allemands dans la boucle d’Aubrévilie",
+     "locator": "Heuzé, II; coords: local OSM gazetteer (npm run gaz -- find VERDUN) Aubréville node/1133102700 place=village. Heuzé writes the plan's premise as of 19-20 Feb (before the attack); the 'cut' is a forecast, not a fact on 25 Feb"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.145096,
+    "lon": 5.082896
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that the Sainte-Menehould-Clermont-en-Argonne railway was often shelled as far up as Aubreville and could carry little except engineers' materiel, i.e. it was not cut outright but shelled; he lists the Commercy-Meuse line (through Saint-Mihiel, useless), the Meusien (food and some materiel) and the Bar-le-Duc road as the other routes.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "second, the railroad from Sainte-Menehould and Clermont-en-Argonne, which was often shelled as far up as Aubreville and over which nothing could be carried except some of the engineers’ materiel",
+     "locator": "Pétain, Verdun, ch. 'Organization of the defence' (p. 95 of the translation); undated, written 1930 about the end of February"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin writes that the Châlons-Verdun railway was liable to be cut from Aubréville to Dombasle under German guns; Dombasle-en-Argonne is 49.1381,5.1911 (node/1136513487, place=village).",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "sur toute une partie de son parcours (d'Aubréville à Dombasle), sous le canon allemand",
+     "locator": "Madelin, ch. 'La genèse de l'affaire' (OCR text); coords: local OSM gazetteer (npm run gaz -- find VERDUN) Dombasle-en-Argonne"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.138065,
+    "lon": 5.191085
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the narrow-gauge 'tortillard' Meusien ran roughly alongside the Bar-le-Duc-Verdun road and had a maximum capacity of 800 tons a day.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "sa capacité était, au grand maximum, de 800 tonnes par jour.",
+     "locator": "Heuzé, II; the scope's question on stations: Heuzé names none"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin writes that the Meusien went from Bar-le-Duc to Verdun by Rembercourt with a maximum capacity of 800 tons; Rembercourt-aux-Pots is 48.9102,5.1777 (node/1708015933, place=village).",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "cahin caha de Bar-le-Duc",
+     "locator": "Madelin, ch. 'La genèse de l'affaire' (OCR): 'cheminant cahin caha de Bar-le-Duc / à Verdun par Rembercourt ne représentait ... 800 tonnes'; coords: local OSM gazetteer (npm run gaz -- find VERDUN) Rembercourt-aux-Pots"
+    },
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "à Verdun par Rembercourt ne représentait",
+     "locator": "same sentence, next line"
+    }
+   ],
+   "coordinates": {
+    "lat": 48.91019,
+    "lon": 5.17768
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says the army railway regiment doubled the Meusien track between Rembercourt-aux-Pots and Beauzée-sur-Aire from March 1915 and built a branch south of Verdun, Les Souhesmes / Dugny. Gazetteer: Beauzée-sur-Aire 48.9688,5.1943 (node/7243459733); Dugny-sur-Meuse 49.1075,5.3859 (node/293518942).",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "doublement des voies du Meusien entre Rembercourt-aux-Pots et Beauzée-sur-Aire",
+     "locator": "Musée du génie fiche 78, p. 2; coords: local OSM gazetteer (npm run gaz -- find VERDUN) Les Souhesmes not found"
+    },
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "construction d’un embranchement au sud de Verdun : Les Souhesmes / Dugny",
+     "locator": "same list, item 2"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says that after Pétain's arrival his command post at the town hall of Souilly stood at a crossing of the Bar-Verdun road and the Meusien.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "installe son PC à la mairie de Souilly, à un croisement de la route de Bar à Verdun et du Meusien.",
+     "locator": "Musée du génie fiche 78, p. 4"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.027658,
+    "lon": 5.285761
+   }
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says the new line '6 bis' was built between 23 February and the end of June 1916 from Nettancourt-Sommeilles, on the Saint-Dizier-Vouziers line, to Dugny (57 km), doubled from Souilly to Sommeilles (44 km). Heuzé and Madelin place the start in early March; the Musée's 23 February date is earlier. Gazetteer: Sommeilles 48.9029,4.9522 (node/1131374031); Nettancourt 48.8744,4.9429 (node/1131374098).",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "construction de la ligne « 6 bis » entre le 23 février et fin juin 1916, de Nettancourt-Sommeilles, sur la ligne Saint-Dizier-Vouziers (n° 6), à Dugny (57 km), doublée de Souilly à Sommeilles (44 km)",
+     "locator": "Musée du génie fiche 78, last page; coords: local OSM gazetteer (npm run gaz -- find VERDUN) two Nettancourt nodes: the village at 48.8744,4.9429 is the one beside Sommeilles (the other, 49.0002,5.9940, is a locality far east)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin writes that from the first hour Pétain said he needed a real railway and that work on a new wide-gauge line began in the first days of March.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "Mais dès la première heure, Pétain avait dit : « Il me faut une vraie ligne ferrée !",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR), a retrospective attribution to Pétain; no date for the remark"
+    },
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "dès les premiers jours de mars, on s'y mit",
+     "locator": "next sentences"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the line begun between Revigny and Dugny opened its main section on 21 June, when Souilly station, and those of Evres and Fleury-sur-Aire, took ammunition trains. Gazetteer: Évres 48.9826,5.1248 (node/1708050697); Fleury-sur-Aire 49.0181,5.1595 (node/2091130537).",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Le 21 juin, effectivement, la gare de Souilly était ouverte aux trains de munitions, ainsi que celles d’Evres, de Fleury-sur-Aire, etc.",
+     "locator": "Heuzé, III 'La vie des voitures'; coords: local OSM gazetteer (npm run gaz -- find VERDUN) both place=village/hamlet"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says supplies went by rail mainly to the station of Baudonvilliers, north-east of Saint-Dizier, and that units in the sector were assigned an arrival station such as Dugny, Pierrefitte-sur-Aire, Clermont-en-Argonne, Froidos or Triaucourt.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "principalement à la gare de Baudonvilliers, au Nord-Est de Saint Dizier",
+     "locator": "Musée du génie fiche 78, pp. 4-5; Baudonvilliers not in the gazetteer"
+    },
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "Les régiments en secteur sont abonnés à une gare d’arrivée : Dugny, Pierrefitte-sur-Aire, Clermont-en-Argonne, Froidos, Triaucourt, etc.",
+     "locator": "p. 5, standard-gauge section"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain writes that his post of command, the town hall of Souilly, stood at the crossing of the roads leading to the front. Souilly is OSM node/294115660, place=village.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "which was excellently situated at the crossing of the roads leading to the front",
+     "locator": "Pétain, Verdun, ch. 'Organization of the defence' (p. 122); coords: local OSM gazetteer (npm run gaz -- find VERDUN) Souilly"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.027658,
+    "lon": 5.285761
+   }
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that on the evening of 25 February he reached Souilly and found Castelnau and Langle de Cary together there at about seven o'clock, then went on to General Herr's headquarters at Dugny, south of Verdun. Dugny-sur-Meuse is node/293518942.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "I hurried to Dugny, south of Verdun, where General Herr had his",
+     "locator": "Pétain, Verdun, ch. 'Introduction and beginning of battle' (p. 72); his own later account"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "who were together at Souilly, until seven o’clock that evening.",
+     "locator": "same page, preceding paragraph"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.107504,
+    "lon": 5.385925
+   }
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that at eleven o'clock on the night of 25 February he returned to Souilly, where Castelnau wrote his commission, and took command from an empty room in the town hall.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "At eleven o’clock that evening, as soon as I returned to Souilly, General de Castelnau wrote out my",
+     "locator": "Pétain, Verdun, ch. 'Introduction and beginning of battle' (p. 78); his own later account"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain writes that the staff of the Second Army arrived at Souilly during the morning of 26 February and began to broadcast his first instructions.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "the staff of the Second Army, which arrived during the morning of the 26th, set to work to broadcast my first instructions.",
+     "locator": "Pétain, Verdun, ch. 'Introduction and beginning of battle' (p. 84)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin, who was a witness, writes that Pétain's chief of staff Colonel de Barescut hurried to Souilly by way of Bar-le-Duc.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "déjà son chef d'Etat-major, le colonel de Barescut. par Bar-le-Duc, courait à Souilly",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR; Madelin served at Souilly on the staff as a sous-lieutenant)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin says that on the morning of 27 February Pétain drew the army's sectors in charcoal on the large map and said 'Ici Bazelaire. Ici Guillaumat. Ici Balfourier. Ici Duchêne.', and that Bazelaire would hold from Avocourt to the Meuse.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "Ici Bazelaire. IciGuillaumat. IciBalfourier. IciDuchène.",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR); the 27 Feb date is the paragraph's 'Le 27 février, au matin'"
+    },
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "Bazelaire tiendrait d'Avocourt à la Meuse, Guillaumat, de la Meuse au village de Douaumont,",
+     "locator": "same passage"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain's later account puts the units in line (after his 26-27 February reorganisation) as: Guillaumat's group, two divisions with the First Corps staff, astride the Meuse and east; Balfourier's group, four divisions with the Twentieth Corps staff, on the high ground between Douaumont village and Fort Vaux.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "The Guillaumat group of two divisions with the staff of the First Corps was astride the Meuse and extended to the east.",
+     "locator": "Pétain, Verdun, ch. 'Organization of the defence' (p. 87); undated in the text, placed after Order of Operations No. 1"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "The Balfourier group, amounting to four divisions, with the staff of the Twentieth Corps, was holding the high ground between the village of Douaumont and the fort of Vaux.",
+     "locator": "same paragraph"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that General de Bazelaire held the left bank under orders to hold whatever happened, and that the Fourteenth and Second Corps faced east from Moulainville to Les Éparges holding the Heights of the Meuse. Gazetteer: Moulainville 49.1623,5.4964; Les Éparges 49.0650,5.5941.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "West of the stream, General de Bazelaire was under instructions to hold his front whatever happened.",
+     "locator": "Pétain, Verdun, p. 87; coords: local OSM gazetteer (npm run gaz -- find VERDUN) both place=village"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "The Fourteenth and Second Corps, facing east from Moulainville to Les Eparges, were holding the Heights of the Meuse.",
+     "locator": "same paragraph"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that no reserves remained except exhausted detachments of the Thirtieth Corps, with General Headquarters announcing the staffs of the Thirteenth and Twenty-first Corps and four divisions, then a Thirty-third Corps, to follow.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "No reserves remained except some completely",
+     "locator": "Pétain, Verdun, p. 87-88; undated, about 26-27 Feb"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin gives Herr's dispositions on the left bank as the 29th and 67th Divisions from Avocourt to the river, and on the right bank General Chrétien with the 72nd, 51st and 14th Divisions and territorial troops (north-east sector) while Duchêne held the south sector reinforced by the 192nd; he gives nine divisions in all against seventeen German. No date; the passage precedes Pétain's arrival in Madelin's order.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "occupaient la rive gauche d'Avocourt au fleuve",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR; division numbers garbled as '29<= et 67«' in the text)"
+    },
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "le général Chrétien, avec la 72^ (de la Meuse au Bois-le-Gomte)",
+     "locator": "same passage (OCR)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that on 4-5 March the Twentieth Corps was so exhausted that he replaced it with the Twenty-first Corps under General Maistre, leaving only the Thirteenth Corps to support the Seventh on the left bank, and that GHQ announced the Thirty-third Corps beginning to detrain near Bar-le-Duc.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "to replace it by the Twenty-first, under General Maistre.",
+     "locator": "Pétain, Verdun, p. 101-102; the days are those of the preceding sentence ('throughout the days of the 4th and the 5th')"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "was beginning to detrain in the neighborhood of Bar-le-Duc.",
+     "locator": "p. 102"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that when the German bombardment of the left bank began on the afternoon of 5 March, Bazelaire (Seventh Corps) had the equivalent of four divisions in line and one in reserve.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "on the afternoon of March 5th, General de Bazelaire had the equivalent of",
+     "locator": "Pétain, Verdun, p. 101"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that in the last days of February and early March his thoughts were chiefly on an attack on the left bank, and that each morning he asked Colonel de Barescut 'What is going on west of the Meuse?'.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "Each morning, when Colonel de Barescut arrived to report on the happenings of the previous night, I regularly asked: “What is going on west of the Meuse?”",
+     "locator": "Pétain, Verdun, ch. 'Placing of the Second Army' (p. 91)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin writes that on 28 (February) it was decided that the Twenty-first Corps (Maistre) should follow the Seventh, Twentieth and First to Verdun, and that the 32nd and 33rd Corps and the 76th Division would arrive before the end of March. The month of 'le 28' is inferred from the context.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "Dès le 28, on avait décidé que le 21« corps (Maistre)",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR); the passage is about early March, so '28' is read as 28 February (assumption flagged)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says the motor service gathered 51 groups, over 3,500 lorries, from the reserves and the Second Army's former services (the latter billeted around Vitry-le-François, park at Aulnay-l'Aître); the reserve C... arrived on 24 February and the independent grouping B... was created on 25 February.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "L’ensemble des services ainsi compris représentait cinquante et un groupes, plus de 3 500 camions",
+     "locator": "Heuzé, II; groups are named only by letters in the text"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "arriva le 24 février, après avoir assuré, en cours de route, le transport de l’infanterie du premier Corps, embarqué, au passage, à Ville-en-Tardenois.",
+     "locator": "Heuzé, II"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says Captain Doumenc, then at Chantilly, was sent by Commandant Girard and reached Bar-le-Duc on the morning of Saturday 19 February, set up the first regulating commission at the Bar-le-Duc lycée at 7 p.m. on the 20th, and had it working on the road by noon on Tuesday the 22nd.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "il arrivait à Bar-le-Duc le samedi 19 dans la matinée.",
+     "locator": "Heuzé, II"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Et le 22 à midi, en effet, la Commission régulatrice fonctionnait, sur cette route de Bar-le-Duc à Verdun",
+     "locator": "Heuzé, III"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé names the commission's members: Commandant Girard or his deputy Captain Doumenc, Commandant Ballut, Captain Rigaudias and Captain Laroche (road maintenance), with 19 officers, 30 NCOs and 225 men; Ballut was soon named sole regulating commissioner.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Dans l’organisation définitive, quelques jours après, le commandant Ballut devait être nommé, seul, commissaire régulateur.",
+     "locator": "Heuzé, II"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "le commandant, Ballut et le capitaine Rigaudias",
+     "locator": "Heuzé, II, list of members"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain writes that the Motor Traffic Commission divided the road into six sections, each under an officer, with military police and a 'guide service' at the main forks.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "This road was under the direction of a “Motor Traffic Commission,” and was divided into six sections, each in charge of an officer",
+     "locator": "Pétain, Verdun, p. 95"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "PLOT",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that on 28 February, when the thaw set in, the road suddenly became impassable and that the question was one of life or death for the Second Army.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "On February 28th, when the thaw set in, this road suddenly became impassable.",
+     "locator": "Pétain, Verdun, p. 96"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "CHOICE",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain writes that he had a large number of quarries opened between Bar-le-Duc and Verdun and that labour crews of civilians and territorials began at once to work them, spreading the stone over the six sections.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "so I had a large number of quarries opened between Bar-le-Duc and Verdun, where the soft stone of the country could be",
+     "locator": "Pétain, Verdun, p. 96"
+    },
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "Labor crews of civilians and territorials began at once to work them.",
+     "locator": "same page"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "CHOICE",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says that after the thaw quarries were opened along the road and within forty-eight hours teams of territorials with shovels and picks began to re-metal it, the lorries crushing the stone; his account does not attribute the order to Pétain.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "on ouvrit des carrières de caillou ; et quarante-huit heures ne s’étaient pas écoulées que, déjà, des équipes de territoriaux",
+     "locator": "Heuzé, III 'La vie de la route'; compare Pétain's 'I had ... quarries opened'"
+    },
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "Mais vint le dégel ! En quelques heures, tout fut défoncé",
+     "locator": "Heuzé, III"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "ADVISOR",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says that on 28 February the thaw made the road impassable and that the head of the road service, Commandant Richard, an engineer of the Ponts et Chaussées, restored it by putting maintenance teams in the six cantons to re-gravel it, with soft-stone quarries opened between Bar-le-Duc and Verdun.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "Le 28 février, le dégel rend la route impraticable. Le chef du service des routes, le commandant Richard (ingénieur des Ponts et Chaussée) redresse la situation en répartissant dans les 6 cantons des équipes d’entretien",
+     "locator": "Musée du génie fiche 78, p. 4"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Heuzé says that before the thaw about a thousand workers in day and night teams had been spread along the road to widen it, and that the road-section lorries (about 180) were fit only for short hauls.",
+   "evidence": [
+    {
+     "url": "https://fr.wikisource.org/wiki/La_Voie_sacr%C3%A9e_-_Le_service_automobile_%C3%A0_Verdun_F%C3%A9vrier-Ao%C3%BBt_1916",
+     "quote": "On avait réparti, le long du chemin, un millier de « travailleurs, » — équipes de jour et équipes de nuit",
+     "locator": "Heuzé, III"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "OUTCOME",
+   "timeframe": "HINDSIGHT",
+   "text": "Pétain gives, as his later total, that between 27 February and 6 March the motor service brought to Regret 23,000 tons of munitions, 2,500 tons of materiel and 190,000 men. Regret is OSM node/903457358, place=hamlet.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "Between February 27th and March 6th they brought in to Regret in all twenty-three thousand tons of munitions, two thousand five hundred tons of materiel, and one hundred and ninety thousand men.",
+     "locator": "Pétain, Verdun, p. 97; coords: local OSM gazetteer (npm run gaz -- find VERDUN) Regret"
+    }
+   ],
+   "coordinates": {
+    "lat": 49.14678,
+    "lon": 5.340805
+   }
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "AT_THE_TIME",
+   "text": "Pétain gives the motor service and Bar-le-Duc traffic commission at the end of February as 300 officers, 8,500 men and 3,900 vehicles in 175 units.",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00henr/verdun00henr_djvu.txt",
+     "quote": "eight thousand five hundred enlisted men, and three thousand nine hundred vehicles, composing one hundred and seventy-five automobile units.",
+     "locator": "Pétain, Verdun, p. 97; a figure from his 1930 text for the end of February"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "BELIEF",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie gives railway traffic into the Verdun sector as 22 trains a day at the start of 1916, 31 in March and 35 in April.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "22 trains journaliers au début de 1916, 31 en mars, 35 en avril",
+     "locator": "Musée du génie fiche 78, p. 5"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says that on 26 February 1916 'la relève commence', the Fortified Region of Verdun was dissolved, and Herr left; the sentence belongs to the change of command at Souilly, not to a system of divisional reliefs.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "Le 26 février 1916, la relève commence ; la RFV est dissoute et le général Herr nommé à la tête du centre d'études d'artillerie.",
+     "locator": "Musée du génie fiche 78, p. 4; 'relève' here is read as the relief of Herr's command (assumption flagged)"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "The Musée du génie says that from the end of 1914 only the metre-gauge Meusien and the 60 km Bar-le-Duc to Verdun road were usable, since the Meuse-valley line was cut at Saint-Mihiel and the Châlons-Clermont-Verdun line was under fire in the Argonne.",
+   "evidence": [
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "Il ne reste que la ligne d'intérêt local à voie métrique le Meusien et la route secondaire de Bar-le-Duc à Verdun (60 km)",
+     "locator": "Musée du génie fiche 78, p. 1-2"
+    },
+    {
+     "url": "https://www.musee-du-genie-angers.fr/fpdb/1084133-doc-fiche-78.pdf",
+     "quote": "la ligne 5 Châlons-sur-Marne-Clermont-Verdun, est sous le feu de l'ennemi en Argonne.",
+     "locator": "same list"
+    }
+   ],
+   "coordinates": null
+  },
+  {
+   "topic": "SETTING",
+   "timeframe": "HINDSIGHT",
+   "text": "Madelin says the Meusien, once the army staff took it in hand, carried soon 1,000 tons a day (longer passing loops, better water points, stores in the stations).",
+   "evidence": [
+    {
+     "url": "https://archive.org/download/verdun00made/verdun00made_djvu.txt",
+     "quote": "il transportait bientôt 1.000 tonnes par jour.",
+     "locator": "Madelin, ch. 'La bataille ordonnée' (OCR; no date given beyond 'en mars')"
+    }
+   ],
+   "coordinates": null
+  }
+ ],
+ "notFound": [
+  "Place-by-place cantons (names, officers, posts) other than canton no. 1 at Bar-le-Duc's exit: Heuzé counts six cantons but names no more of them; not found in a free text.",
+  "The Meusien's stations and route by name: only Rembercourt (Madelin), Rembercourt-aux-Pots to Beauzée-sur-Aire (Musée du génie), a branch Les Souhesmes/Dugny were found; a station list is not in the free texts read. Pétain's text names Regret as the receiving point.",
+  "Divisions arriving 27 February to 6 March with their detraining stations and dates: Pétain, Madelin and Heuzé give corps (First, Twentieth, Twenty-first, Thirty-third, Thirteenth, Seventh) but no division-by-division table or stations except 'near Bar-le-Duc'/'région de l'Ornain'. The AFGG annexes were not found in full text online.",
+  "The territorials by name or number on the road: the Musée du génie speaks of 16 battalions (8,200 men) for the whole battle but that line is not on the page text read (not quoted); Heuzé gives no unit numbers.",
+  "Motor groups' circuits by group: Heuzé names only the debussing circuits of Nixéville and Blercourt and the depots; the groups are letters (R..., C..., B...).",
+  "Gazetteer misses: Baudonvilliers (and Heuzé's Badonviller), Les Souhesmes, Seuilly, Lampire, Rozellier (hamlet/fort), Fort du Regret; Pierrefitte-sur-Aire and Froidos hits looked wrong and were left null.",
+  "Why Heuzé's 'Badonviller' (Meurthe-et-Moselle) differs from the Musée du génie's 'Baudonvilliers' (Meuse, north-east of Saint-Dizier): not resolved; Baudonvilliers fits the geography.",
+  "Whether Pétain or the automobile service ordered the quarries: Pétain says 'I had ... opened'; Heuzé and the Musée du génie (Commandant Richard) attribute the work to the road and automobile services. No contemporary order was found online.",
+  "Michelin guide (verdunargonne00manu) and other period texts were only skimmed for the road; no dated 28 Feb-6 Mar order from the Second Army staff was found in a free text (AFGG annexes: no DOWNLOAD entry made, as no free copy was located)."
+ ]
+}

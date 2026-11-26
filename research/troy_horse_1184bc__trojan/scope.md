@@ -1,0 +1,27 @@
+## 2. troy_horse_1184bc__trojan
+- **Battle:** The Wooden Horse
+- **Date:** -1183
+- **Faction:** Trojan (Priam's council)
+- **Decision moment:** The morning after the Achaean camp was found burnt and empty and the fleet gone. A great wooden horse stands where they left it. The Trojans have gathered round it and are of three minds. Priam must decide what is done with it.
+- **Theater:** TROAD. **Skin:** wwii-plotting-room (placeholder).
+- Candidate advisors (confirm text by text): Laocoon (priest; in which texts does he speak before the decision, and of which god is he priest?), Cassandra (her warning), Sinon (the Greek left behind: in which text does he first tell his tale, and what exactly does he say?), Thymoetes and Capys (Virgil), Helen and Deiphobus (Odyssey 4: she circles the horse calling the names), Antenor, Aeneas, Helenus (taken by the Greeks earlier).
+- Options: the Odyssey (8.505-510) gives three counsels: cut the hollow wood open with the bronze, drag it to the height and cast it down the rocks, or let it stand as an offering to appease the gods. Proclus's summary of the Sack of Ilium gives three (throw it from the rocks, burn it, dedicate it to Athena). Virgil gives his own. Return each list exactly. WHERE does the horse stand when the debate takes place in each text (on the plain, at the gates, already on the acropolis)?
+- Premises to test: that the fleet hid behind Tenedos (which texts); that the camp was burnt; the inscription on the horse (Apollodorus); how many men were inside and who, text by text; who built it and whose plan it was (Epeius, Athena, Odysseus); that the wall or gate had to be broken to bring it in; the signal fire (Sinon's, or Helen's); the death of Laocoon and what the Trojans made of it; the state of Troy on that day (Hector, Paris, Memnon, Penthesilea and Eurypylus dead, the Palladium stolen, Helenus's prophecies).
+
+(Full run scope and owner's conventions: research/troy__common/scope.md)
+
+## Corrections after scouting (orchestrator, 20 November 2026)
+The scouts overturned several premises. The author follows these, not the lines above.
+- **Where the horse stands.** In the earliest text (Odyssey 8.499-510) the Trojans have already dragged the horse up to the citadel, and they sit round it in the place of assembly debating. Apollodorus puts it beside Priam's palace. Only Virgil, Quintus and Tryphiodorus set the debate on the shore or plain. Earliest wins: **the decision moment is on the citadel of Troy, the horse standing in the place of assembly**, the burnt camp and the empty shore behind it. The rival settings go in the debrief.
+- **The gate is the Odyssey's three counsels**, word for word in sense: cleave the hollow timber with the bronze; drag it to the height and cast it down the rocks; let it stand as a great offering to appease the gods. The third is the course the story tells. Proclus's Sack of Ilium (burn for cleave), Virgil's and Tryphiodorus's lists are debrief.
+- **No text has Priam choose among the counsels**: the Odyssey has the people, Proclus "this third opinion prevailed", Apollodorus "most". Only Hyginus 108 has Priam order the horse in (and reports no debate). The editorial note says the king is seated as decider by this project's staging.
+- **Who may speak before the decision.** The earliest texts name no speaker. Later texts may fill what earlier ones leave open, never contradict them:
+  - Cassandra and "Laocoon the seer" warn of armed men inside during the debate with the horse already in the city: Apollodorus Epitome 5.17. Usable.
+  - Laocoon's spear, his priesthood by lot, and the serpents BEFORE the decision are Virgil's; in the earlier Sack of Ilium the serpents come after the decision, during the feast. So the serpents are HINDSIGHT here.
+  - Sinon tells no tale before Virgil; in Proclus he "got into the city by pretence" and gives the signal. His tale (Virgil, Quintus, Tryphiodorus) is told on the shore in those texts. The author may give Sinon a seat as the captive Greek whose account the council has heard, resting on the earliest of the three tales that no earlier text contradicts, and must say in the editorial note that the tale is first told seven centuries after Homer. If that cannot be done honestly without moving Virgil's shore scene, leave Sinon out and report it.
+  - Helen's circling of the horse (Odyssey 4) happens at night after the decision: HINDSIGHT.
+  - No text gives a counsel to Aeneas, Antenor, Polydamas, Hecuba, Helenus or Deiphobus.
+- **What the Trojans know that morning**: the huts burnt and the fleet gone (Proclus; Odyssey 8.500-501); the inscription (Apollodorus; Hyginus differs); the losses of ten years. No Trojan in any text looks to Tenedos. The fleet at Tenedos, the men inside and their number (four named in the Odyssey, up to three thousand in the Little Iliad as Apollodorus reports it), and Sinon's beacon are HINDSIGHT.
+- **Weather and hour**: only the Little Iliad's "midnight, and the clear moon was rising" (hindsight, the night of the sack). Nothing else may be stated; no WEATHER picture unless the author finds a told sky before the decision.
+- **Date**: the manifest year (-1183) is the fall as later ancient chronographers reckoned it; the gap scout is sourcing whose reckoning.
+- **Map**: as for the landing: Hisarlik as Ilios, the site of the camp and the Bronze Age shore are scholars' readings and are marked.

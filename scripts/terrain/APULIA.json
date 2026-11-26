@@ -1,0 +1,80 @@
+{
+  "comment": "Cannae, 216 BC. ANACHRONISM: the only line is the MODERN OpenStreetMap channel of the river Ofanto, printed under its ancient name Aufidus; the river's lower course has shifted since antiquity and is embanked today. No roads are drawn: no road of 216 BC in this country is sourced (the Via Traiana is three centuries later). Railways, canals, reservoirs, woods and town footprints are left out. Relief (AWS Terrain Tiles) is taken as unchanged.",
+  "theaterId": "APULIA",
+  "bounds": {
+    "west": 15.2,
+    "east": 17.0,
+    "south": 40.7,
+    "north": 41.75
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.5,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 200,
+      "indexEvery": 200,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 8000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 2,
+    "minLengthKm": 15,
+    "strip": "^(Fiume|Torrente|Canale) "
+  },
+  "lineTolerance": 60,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 100,
+    "indexEvery": 200,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 90,
+    "minLength": 4000
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Cannae battlefield",
+      "bounds": {
+        "west": 16.02,
+        "east": 16.26,
+        "south": 41.2,
+        "north": 41.37
+      },
+      "lineTolerance": 6,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 10,
+        "indexEvery": 200,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.4,
+        "tolerance": 8,
+        "minLength": 400
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Aufidus",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Ofanto"
+        },
+        {
+          "name": "Fiume Ofanto"
+        }
+      ],
+      "note": "The modern channel of the Ofanto (OSM waterway named 'Ofanto'), from where it enters the frame to its mouth on the Adriatic. The ancient lower course is not known exactly and differed from this."
+    }
+  ]
+}
