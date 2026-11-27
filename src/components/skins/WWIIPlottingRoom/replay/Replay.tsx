@@ -42,7 +42,7 @@ const VERDICT: Record<AdviceVerdict, { stamp: string; color: string }> = {
   BORNE_OUT: { stamp: 'Borne out', color: 'var(--color-friendly)' },
   UNHEEDED: { stamp: 'Not heeded', color: 'var(--color-lamp)' },
 };
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const COLOR = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' } as const;
 
 export function Replay({ briefing, replay, casting, committed, onReturn, onRestart, onExit, start, autoplay, silent = false }: Props) {

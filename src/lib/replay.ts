@@ -1,5 +1,5 @@
 import type {
-  ReplaySite, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayClock, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
+  ReplaySite, KillingMeans, PersonFate, ReplayPerson, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayClock, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
 import { splitSentences } from './sentences';
 
 /**
@@ -22,6 +22,52 @@ export function flattenReplay(replay: Replay): FlatShot[] {
   const out: FlatShot[] = [];
   replay.scenes.forEach((scene, sceneIndex) => scene.shots.forEach((shot, shotIndex) => out.push({ index: out.length, sceneIndex, shotIndex, scene, shot })));
   return out;
+}
+
+/** A person a replay follows, as they stand at an instant. */
+export interface PersonMoment {
+  person: ReplayPerson;
+  /** Spoken of in the current shot. */
+  shown: boolean;
+  /** Prison bars over the portrait: 0 none, 1 down. */
+  bars: number;
+  /** The cross stamped over a portrait: 0 none, 1 struck. */
+  cross: number;
+  /** Where the current shot lists this person (they are shown in that order); -1 when it does not. */
+  order: number;
+  /** Every fate so far, in order. */
+  fates: PersonFate[];
+  /** The words under the portrait, as last given. */
+  word?: string;
+}
+
+/**
+ * Where each of a replay's people stands at `u` (0 to 1) through shot `index`: stateless, like
+ * `momentAt`. A shot's fates for a person play one after another across the first four fifths of the shot.
+ */
+export function peopleAt(replay: Replay, index: number, u: number): PersonMoment[] {
+  const shots = flattenReplay(replay);
+  return (replay.people ?? []).map((person): PersonMoment => {
+    const m: PersonMoment = { person, shown: false, order: -1, bars: 0, cross: 0, fates: [] };
+    shots.slice(0, index + 1).forEach((fs) => {
+      const entry = fs.shot.people?.find((x) => x.person === person.personId);
+      if (!entry) return;
+      const now = fs.index === index;
+      if (now) { m.shown = true; m.order = fs.shot.people!.indexOf(entry); }
+      const fates = entry.fates ?? [];
+      fates.forEach((fate, i) => {
+        // Each fate has its own slice of the shot; in an earlier shot it has long since happened.
+        const p = now ? Math.max(0, Math.min(1, ((u / 0.8) * fates.length - i))) : 1;
+        if (p <= 0) return;
+        m.fates.push(fate);
+        if (fate === 'IMPRISONED') m.bars = Math.max(m.bars, p);
+        else if (fate === 'RELEASED') m.bars = Math.min(m.bars, 1 - p);
+        else if (fate === 'DEAD') m.cross = p;
+      });
+      if (entry.word && (!now || u > 0.15 || fates.length === 0)) m.word = entry.word;
+    });
+    return m;
+  });
 }
 
 /** How long a shot's movement takes when nobody is speaking it, in seconds: by its length in words, and the recorded words read after it. */
@@ -199,10 +245,48 @@ export interface SiteMoment {
   received: number;
   /** True once a transport came whose number no source gives: `received` is then a floor. */
   uncounted: boolean;
+  /** People that sources count as murdered here by KILL events so far. */
+  killed: number;
+  /** A source's own total of everyone murdered here, once a COUNT has given one: it stands in place of the running sum. */
+  total?: number;
+  /** POPULATION: the number a source counts murdered of it, once a COUNT has given one. */
+  dead?: number;
+  /** True once `held` has come down by this project's subtraction and not by a number a source gives as left. */
+  reckoned: boolean;
+  /** 0 to 1 while a KILL is happening here in this shot, else 0. */
+  killing: number;
   /** 0 to 1 while a transport is arriving in this shot, else 0. */
   arriving: number;
   /** 0 to 1 through the shot it opened or closed in; 1 afterwards. */
   change: number;
+}
+
+/**
+ * How many people a site's events count as murdered there so far: a source's own total once one is
+ * given, else those deported to a killing centre to be murdered plus those a KILL counts.
+ */
+export function tollOf(x: SiteMoment): number {
+  return x.total ?? (x.site.kind === 'KILLING_CENTRE' ? x.received : 0) + x.killed;
+}
+
+/** The count as it stands. Every part is a sum of sourced numbers; the sums are this project's. */
+export interface Reckoning {
+  /** Murdered at killing centres, as counted so far. */
+  centres: number;
+  /** Murdered in shootings and massacres, as counted so far. */
+  shot: number;
+  /** Murdered in ghettos and camps, as counted so far. */
+  held: number;
+  /** Murdered otherwise, once a source gives a figure. */
+  other: number;
+  /** The ways for which a source's own total now stands in place of the sum of the places told. */
+  sourced: KillingMeans[];
+  /** A source's own figure for everyone, once a COUNT with no site has given one, and whose it is. */
+  overall?: { count: number; text: string };
+  /** The larger of the sum and the overall figure. */
+  counted: number;
+  /** True while some transport or killing told so far had no number: the sum is a floor. */
+  floor: boolean;
 }
 
 export interface ActiveEvent {
@@ -245,6 +329,8 @@ export interface ReplayMoment {
   gauges: Gauge[];
   /** Holding places and destinations of a deportation, in the replay's order. */
   sites: SiteMoment[];
+  /** The running count of the murdered, when the replay has sites: what its events have counted so far. */
+  reckoning?: Reckoning;
   /** Where the tide stands on the replay's shores, 0 (low water) to 1 (high water); undefined when the replay says nothing of it. */
   tide?: number;
   /** Every burst so far: each lasts to the end of the replay. `p` is how far the one now happening has run (1 = in an earlier shot). */
@@ -362,6 +448,8 @@ interface State {
   roster: RosterEntry[];
   gauges: Gauge[];
   sites: Map<string, SiteMoment>;
+  overall?: { count: number; text: string };
+  byMeans: Partial<Record<KillingMeans, number>>;
   blasts: Blast[];
 }
 
@@ -386,8 +474,8 @@ function opening(replay: Replay): State {
   for (const w of replay.works ?? []) works.set(w.workId, { work: w, built: !w.unbuilt, state: w.state ?? 'INTACT', was: w.state ?? 'INTACT', change: 1 });
   const roster = replay.forces.flatMap((f) => (f.members ?? []).map((name): RosterEntry => ({ forceId: f.forceId, name, fates: [], gone: false })));
   const sites = new Map<string, SiteMoment>();
-  for (const x of replay.sites ?? []) sites.set(x.siteId, { site: x, open: !x.unopened, closed: false, held: x.unopened ? undefined : x.held, peak: x.unopened ? undefined : x.held, received: 0, uncounted: false, arriving: 0, change: 1 });
-  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [], sites, blasts: [] };
+  for (const x of replay.sites ?? []) sites.set(x.siteId, { site: x, open: !x.unopened, closed: false, held: x.unopened ? undefined : x.held, peak: x.unopened ? undefined : x.held, received: 0, uncounted: false, killed: 0, reckoned: false, killing: 0, arriving: 0, change: 1 });
+  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [], sites, byMeans: {}, blasts: [] };
 }
 
 function copy(s: State): State {
@@ -411,9 +499,37 @@ function copy(s: State): State {
     tracks: new Map(s.tracks),
     roster: s.roster.map((r) => ({ ...r, fates: [...r.fates] })),
     gauges: [...s.gauges],
-    sites: new Map([...s.sites].map(([id, x]) => [id, { ...x, arriving: 0, change: 1 }])),
+    sites: new Map([...s.sites].map(([id, x]) => [id, { ...x, arriving: 0, killing: 0, change: 1 }])),
+    overall: s.overall,
+    byMeans: { ...s.byMeans },
     blasts: s.blasts.map((x) => (x.p === 1 ? x : { ...x, p: 1 })),
   };
+}
+
+/** Counts people out of a population: our subtraction from a sourced number, never below nothing. */
+function takeFrom(x: SiteMoment | undefined, n: number) {
+  if (!x || x.site.kind !== 'POPULATION' || x.held === undefined) return;
+  x.held = Math.max(0, x.held - n);
+  x.reckoned = true;
+}
+
+/** What the places told so far add up to, by the way people were murdered there, and whether some killing told had no number. */
+function told(sites: Iterable<SiteMoment>) {
+  const sum = { KILLING_CENTRES: 0, SHOOTINGS: 0, GHETTOS_AND_CAMPS: 0, OTHER: 0, floor: false };
+  for (const x of sites) {
+    if (x.site.kind === 'POPULATION') continue;
+    sum[x.site.kind === 'KILLING_CENTRE' ? 'KILLING_CENTRES' : x.site.kind === 'SHOOTING_SITE' ? 'SHOOTINGS' : 'GHETTOS_AND_CAMPS'] += tollOf(x);
+    if (x.uncounted && x.total === undefined && (x.site.kind === 'KILLING_CENTRE' || x.site.kind === 'SHOOTING_SITE')) sum.floor = true;
+  }
+  return sum;
+}
+
+function reckon(s: State): Reckoning {
+  const t = told(s.sites.values());
+  // A source's own total for a way of murder stands in place of the sum of the places this telling names, never below it.
+  const of = (m: KillingMeans) => Math.max(t[m], s.byMeans[m] ?? 0);
+  const [centres, shot, held, other] = [of('KILLING_CENTRES'), of('SHOOTINGS'), of('GHETTOS_AND_CAMPS'), of('OTHER')];
+  return { centres, shot, held, other, sourced: Object.keys(s.byMeans) as KillingMeans[], floor: t.floor && !s.overall, overall: s.overall, counted: Math.max(centres + shot + held + other, s.overall?.count ?? 0) };
 }
 
 const LOSS_SHARE = { LIGHT: 0.88, HEAVY: 0.62, RUINOUS: 0.3 } as const;
@@ -690,6 +806,9 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         const come = easeInOut(clamp01((p - 0.2) / 0.8));
         // The ring comes down only to a number a source counts as left: a subtraction of our own would print a figure no source gives.
         if (from && from.held !== undefined && e.remaining !== undefined) from.held = lerp(from.held, e.remaining, left);
+        // A whole country's count is the one place a subtraction is made, and skins say that it is ours.
+        else if (from && from.site.kind === 'POPULATION' && e.count !== undefined) takeFrom(from, e.count * left);
+        if (e.of && e.count !== undefined) takeFrom(s.sites.get(e.of), e.count * left);
         if (to) {
           if (e.count !== undefined) to.received += e.count * come;
           else to.uncounted = true;
@@ -697,10 +816,36 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         }
         break;
       }
+      case 'KILL': {
+        const x = e.site ? s.sites.get(e.site) : undefined;
+        if (x) {
+          const done = easeInOut(p);
+          if (e.count !== undefined) x.killed += e.count * done;
+          else x.uncounted = true;
+          if (running) x.killing = Math.max(x.killing, p);
+          if (e.count !== undefined && x.site.kind === 'POPULATION') takeFrom(x, e.count * done);
+          if (e.of && e.count !== undefined) takeFrom(s.sites.get(e.of), e.count * done);
+        }
+        break;
+      }
+      case 'COUNT': {
+        const x = e.site ? s.sites.get(e.site) : undefined;
+        const done = easeInOut(p);
+        if (!e.site && e.count !== undefined && e.means) s.byMeans[e.means] = lerp(s.byMeans[e.means] ?? told(s.sites.values())[e.means], e.count, done);
+        else if (!e.site && e.count !== undefined) s.overall = { count: lerp(s.overall?.count ?? reckon(s).counted, e.count, done), text: e.text ?? '' };
+        else if (x && x.site.kind === 'POPULATION') {
+          if (e.remaining !== undefined && x.held !== undefined) { x.held = lerp(x.held, e.remaining, done); if (p >= 1) x.reckoned = false; }
+          else if (e.count !== undefined && x.held !== undefined && x.peak !== undefined) { x.held = lerp(x.held, Math.max(0, x.peak - e.count), done); x.reckoned = true; x.dead = lerp(x.dead ?? x.peak - x.held, e.count, done); }
+        } else if (x) {
+          if (e.count !== undefined) x.total = lerp(tollOf(x), e.count, done);
+          if (e.remaining !== undefined && x.held !== undefined) x.held = lerp(x.held, e.remaining, done);
+        }
+        break;
+      }
       default:
         break;
     }
-    if (running && (e.kind === 'DEPORT' || e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE' || e.kind === 'DETONATE'))
+    if (running && (e.kind === 'DEPORT' || e.kind === 'KILL' || e.kind === 'COUNT' || e.kind === 'RING' || e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE' || e.kind === 'DETONATE'))
       s.active.push({ event: e, p, key: ekey });
   }
   for (const g of shot.gauges ?? []) {
@@ -806,6 +951,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
     elements: elementsAt(shots, fs),
     gauges: s.gauges,
     sites: [...s.sites.values()],
+    reckoning: replay.sites ? reckon(s) : undefined,
     tide: tideAt(shots, fs, u),
     blasts: s.blasts,
     clock: fs.shot.clock,

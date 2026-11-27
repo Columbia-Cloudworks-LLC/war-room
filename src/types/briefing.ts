@@ -900,7 +900,7 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              words ("almost everything destroyed"). The rings stay to the end of the replay. What stood
  *              inside them is told by the shots and shown by DEVASTATION works, never drawn as people
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE', 'DETONATE', 'FORM'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE', 'KILL', 'COUNT', 'RING', 'DETONATE', 'FORM'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
@@ -998,8 +998,14 @@ export interface Gauge {
  * counts there, a transport is a mark moving along the line, and a killing centre keeps a count of
  * those a source says were sent to it. Every name, place, date and number needs a claim; the line a
  * transport is drawn along is approximate unless its `via` is sourced, and skins say so.
+ *
+ * SHOOTING_SITE is a ravine, forest or fort where people were shot (a KILL event says how many).
+ * POPULATION is the Jews of a whole country or territory: `held` is the number a source counts
+ * before, `tabled` what a document of the perpetrators listed for it; it comes down as DEPORT and
+ * KILL events name it in `of` (the project's subtraction, which skins must say) or as a COUNT
+ * gives the number a source counts murdered of it (`count`) or left of it (`remaining`).
  */
-export const SITE_KINDS = ['GHETTO', 'TRANSIT_CAMP', 'COMMUNITY', 'KILLING_CENTRE', 'CAMP'] as const;
+export const SITE_KINDS = ['GHETTO', 'TRANSIT_CAMP', 'COMMUNITY', 'KILLING_CENTRE', 'CAMP', 'SHOOTING_SITE', 'POPULATION'] as const;
 export type SiteKind = (typeof SITE_KINDS)[number];
 
 export interface ReplaySite extends Cited {
@@ -1011,6 +1017,49 @@ export interface ReplaySite extends Cited {
   held?: number;
   /** Not yet there as the replay opens: an OPEN event brings it onto the chart. */
   unopened?: boolean;
+  /** POPULATION: the figure a document of the time listed for this country (the Wannsee protocol's table), shown beside the sourced count. */
+  tabled?: number;
+}
+
+/**
+ * What a replay's running count is measured against: a figure of the perpetrators' own (the
+ * protocol's "over 11 million"). The count itself is worked out from the replay's events
+ * (`ReplayMoment.reckoning`), never written here.
+ */
+/**
+ * How people were murdered, as a source breaks its total down: a COUNT with no site may give the
+ * source's figure for one of these, which then stands in the running count in place of the sum of
+ * the places the telling happens to name.
+ */
+export const KILLING_MEANS = ['KILLING_CENTRES', 'SHOOTINGS', 'GHETTOS_AND_CAMPS', 'OTHER'] as const;
+export type KillingMeans = (typeof KILLING_MEANS)[number];
+
+/**
+ * What became of a person a replay follows after the action (owner's decision, November 2026, for
+ * the fifteen men of the Wannsee Conference). IMPRISONED: held by a court's sentence or interned;
+ * RELEASED: let out again; DEAD: executed, killed or by his own hand; DIED: any other death, an accident included; FLED:
+ * got away abroad; MISSING. Each needs a claim. A shot lists them in the order they happened and a
+ * skin plays them over the person's portrait in that order (bars come down and lift, a cross is
+ * stamped): the marks are symbols, and say no more than the shot's text does.
+ */
+export const PERSON_FATES = ['IMPRISONED', 'RELEASED', 'DEAD', 'DIED', 'FLED', 'MISSING'] as const;
+export type PersonFate = (typeof PERSON_FATES)[number];
+
+/** Somebody a replay shows by portrait while it tells what became of them. */
+export interface ReplayPerson extends Cited {
+  personId: string;
+  /** As lettered under the portrait, e.g. "Heydrich". */
+  name: string;
+  /** Their office at the time of the briefing, in a few words. */
+  post?: string;
+  portrait?: Portrait;
+}
+
+export interface ReplayReckoning extends Cited {
+  /** The figure. */
+  of: number;
+  /** Whose it is and what it counted, in a few words. */
+  label: string;
 }
 
 /**
@@ -1069,16 +1118,21 @@ export interface ReplayEvent {
   /** FIRE, and BOMBARD (ARTILLERY, HEAVY_ARTILLERY, MORTARS, GAS_SHELLS, NAVAL_GUNS, BOMBS or ROCKETS; absent = ARTILLERY). */
   weapon?: ReplayWeapon;
   /** CAMP: where, when not where the force stands. */
-  /** LOSS: how many are left, when a source counts them. DEPORT: how many a source counts left at the site afterwards. */
+  /** LOSS: how many are left, when a source counts them. DEPORT: how many a source counts left at the site afterwards. COUNT: how many a source counts left in a holding place or a POPULATION. */
   remaining?: number;
   /** LOSS, when no source counts them. */
   severity?: ReplaySeverity;
-  /** DEPORT: the site (`ReplaySite.siteId`) the transports leave. OPEN, CLOSE: the site. */
+  /** DEPORT: the site (`ReplaySite.siteId`) the transports leave. OPEN, CLOSE: the site. KILL: where people were murdered. COUNT: the site a source's reckoning is of (absent: of everything). */
   site?: string;
+  /** RING: a place the shot names, circled for as long as the shot lasts (`at`, and `text` to letter it). A place off the chart is shown on a small sheet of the world. */
+  /** COUNT with no site: the way of murder the figure is a source's total for; absent, it is the total for everyone. */
+  means?: KillingMeans;
+  /** DEPORT, KILL: the POPULATION site these people are counted out of, when a source says which country they were from. */
+  of?: string;
   /** DEPORT: the site they are sent to. */
   toSite?: string;
   /** FORM into SQUARE: how many squares stood among the forces named, when a source counts them (how they are shared out between those forces is the skin's). */
-  /** DEPORT: how many people, when a source counts them. It is added to what the destination has received, which skins print as a floor ("at least"); it is never subtracted from the site left, whose ring changes only with `remaining`. */
+  /** DEPORT: how many people, when a source counts them. It is added to what the destination has received, which skins print as a floor ("at least"); it is never subtracted from the site left, whose ring changes only with `remaining`. KILL: how many people a source counts murdered there, added to the site's toll. COUNT: a source's own total, which replaces the running sum (for a site: everyone murdered there to that date; with no site: everyone, as the source reckons it, with `text` naming whose figure it is). */
   count?: number;
   /** DESTROY. */
   how?: ReplayEnd;
@@ -1128,6 +1182,8 @@ export type AdviceVerdict = (typeof ADVICE_VERDICTS)[number];
 export interface ReplayShot extends Cited {
   /** One to three sentences, spoken aloud. Obeys the same speech rules as a transcript. */
   text: string;
+  /** The people this shot speaks of (`ReplayPerson.personId`), what the shot says became of each, in order, and a few sourced words for under the portrait ("executed, July 1948"). */
+  people?: { person: string; fates?: PersonFate[]; word?: string }[];
   /** Attribution, doubt and disagreement: "Chard's own count; Laband thinks about 600." */
   caveat?: string;
   /**
@@ -1249,6 +1305,10 @@ export interface Replay {
   works?: ReplayWork[];
   /** The places people were held in and sent to, in a replay that tells a deportation. */
   sites?: ReplaySite[];
+  /** The people whose portraits a shot may bring up (`ReplayShot.people`). */
+  people?: ReplayPerson[];
+  /** The perpetrators' own figure the running count of the murdered is drawn against. */
+  reckoning?: ReplayReckoning;
   /** The tidal shores the action crosses: the skin draws the water between their lines where `tide` puts it. */
   shores?: Shore[];
   /**

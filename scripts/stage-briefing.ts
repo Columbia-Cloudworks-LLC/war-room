@@ -329,6 +329,9 @@ if (existsSync(paths.replay)) {
   (r?.forces ?? []).forEach((f) => cites.push({ what: `replay force "${f.forceId}"`, sourceIds: f.sourceIds ?? [] }));
   (r?.works ?? []).forEach((w) => cites.push({ what: `replay work "${w.workId}"`, sourceIds: w.sourceIds ?? [] }));
   (r?.shores ?? []).forEach((x) => cites.push({ what: `replay shore "${x.shoreId}"`, sourceIds: x.sourceIds ?? [] }));
+  (r?.sites ?? []).forEach((x) => cites.push({ what: `replay site "${x.siteId}"`, sourceIds: x.sourceIds ?? [] }));
+  if (r?.reckoning) cites.push({ what: 'replay.reckoning', sourceIds: r.reckoning.sourceIds ?? [] });
+  (r?.people ?? []).forEach((x) => cites.push({ what: `replay person "${x.personId}"`, sourceIds: [...(x.sourceIds ?? []), ...(x.portrait?.sourceIds ?? [])] }));
   (r?.scenes ?? []).forEach((sc, i) => (sc.shots ?? []).forEach((sh, j) => cites.push({ what: `replay scene ${i} shot ${j}`, sourceIds: sh.sourceIds ?? [] })));
 }
 

@@ -782,6 +782,22 @@ function TruthBadge({ n, x, y }: { n: number; x: number; y: number }) {
   );
 }
 
+/**
+ * The chart's key, folded behind a button until asked for (owner, November 2026: the chart should
+ * read without it, but it is never left out). `?key=1` opens it, for screenshots.
+ */
+function KeyFold({ children }: { children: React.ReactNode }) {
+  const [open, setOpen] = useState(() => new URLSearchParams(window.location.search).get('key') === '1');
+  return (
+    <div className="absolute right-3 bottom-3 hidden flex-col items-end gap-1.5 sm:flex">
+      {open && <ul id="chart-key" className="hud-panel pointer-events-none space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">{children}</ul>}
+      <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="chart-key" className="hud-panel cursor-pointer px-2.5! py-1! font-slab text-[0.62rem] tracking-[0.14em] text-paper-dim uppercase hover:text-paper">
+        {open ? 'Hide key' : 'Key: marks, and what is reconstructed'}
+      </button>
+    </div>
+  );
+}
+
 function TruthLegend({ dispersed, story }: { dispersed: boolean; story: boolean }) {
   const row = (mark: React.ReactNode, text: string) => (
     <li className="flex items-center gap-2">
@@ -792,14 +808,14 @@ function TruthLegend({ dispersed, story }: { dispersed: boolean; story: boolean 
     </li>
   );
   return (
-    <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
+    <KeyFold>
       {row(<line x1="0" y1="6" x2="22" y2="6" stroke="var(--color-enemy)" strokeWidth="2" />, story ? `${TRUTH_LABEL.AS_PLOTTED}, and so in the story` : `${TRUTH_LABEL.AS_PLOTTED}, now confirmed`)}
       {row(<line x1="0" y1="6" x2="22" y2="6" stroke="var(--color-lamp)" strokeWidth="1.5" strokeDasharray="4 4" />, story ? `${TRUTH_LABEL.MISPLACED}: moved to where the story or the reading puts it` : `${TRUTH_LABEL.MISPLACED}: moved to where it was`)}
       {row(<path d="M5 1L17 11M5 11L17 1" stroke="var(--color-lamp)" strokeWidth="2.5" />, `${TRUTH_LABEL.GHOST}`)}
       {dispersed && row(<HerdGlyph spread />, `${TRUTH_LABEL.DISPERSED}: broke up into small groups`)}
       {row(<circle cx="11" cy="6" r="5" fill="none" stroke="var(--color-lamp)" strokeWidth="1.5" strokeDasharray="2 2" />, `${TRUTH_LABEL.UNPLOTTED}`)}
       {row(<line x1="0" y1="6" x2="22" y2="6" stroke="var(--color-paper)" strokeOpacity="0.4" strokeWidth="2" />, 'No record either way')}
-    </ul>
+    </KeyFold>
   );
 }
 
@@ -994,7 +1010,7 @@ function Legend({ light, attribution, herd = false, weather, works = [], other, 
     </li>
   );
   return (
-    <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
+    <KeyFold>
       {row('var(--color-friendly)', document ? 'Own side: offices and seats' : 'Own forces')}
       {document && plotted?.has('NEUTRAL') && row('var(--color-neutral)', 'As the document gives it: places and figures')}
       {/* A briefing that names its other side is not a battle's: it lists only what its chart plots. */}
@@ -1034,6 +1050,6 @@ function Legend({ light, attribution, herd = false, weather, works = [], other, 
       {weather && <li className="max-w-[17rem] text-[0.62rem] leading-tight opacity-80">Weather is drawn from what was reported. Its outline is a reconstruction.</li>}
       {light && light !== 'DAY' && <li className="max-w-[17rem] text-[0.62rem] leading-tight opacity-80">{light === 'NIGHT' ? 'Night at this hour: the chart is dimmed.' : 'Half-light at this hour: the chart is dimmed a little.'}</li>}
       {attribution && <li className="max-w-[17rem] pt-1 text-[0.62rem] leading-tight opacity-80">{attribution}</li>}
-    </ul>
+    </KeyFold>
   );
 }

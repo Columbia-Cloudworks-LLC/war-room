@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { Allegiance, DiagramMark, FactionBriefing, ForceKind, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, TheaterId } from '../../../../types/briefing';
-import { flattenReplay, momentAt, openingMoment, shotExtent, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
+import { flattenReplay, momentAt, openingMoment, shotExtent, peopleAt, tollOf, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
 import { BASEMAPS } from '../basemaps';
 import { free, inside, textBox, type Box } from '../labels';
 import { createProjection, graticuleFor, type Camera, type View } from '../projection';
@@ -14,6 +14,8 @@ import { chartOf, exhibitWidth } from './cuts';
 import { EXPEDITION } from './expedition';
 import { Field, type Drawn } from './field';
 import { FATE_WORD, Instruments, INSTRUMENTS_W, instrumentsHeight } from './Instruments';
+import { AbroadSheet, PeopleStrip, peopleBox } from './People';
+import { RECKONING_W, ReckoningPanel, reckoningHeight } from './Reckoning';
 import type { ReplaySound } from './sound';
 
 /**
@@ -72,6 +74,23 @@ const FIND_COLOR = '#e9dfc4';
 
 /** Kinds that do not fight: where a replay has no others, nobody "fell" in it. */
 const PEACEFUL = new Set<string>(['SLEDGE_PARTY', 'PONIES', 'DOG_TEAM', 'MOTOR_SLEDGE', 'PEOPLE', 'ANIMALS']);
+
+/**
+ * A skull on black: a square for a killing centre or a camp where a killing is counted, a disc for a
+ * place where people were shot. It is on no other mark, so it means one thing.
+ */
+function SkullMark({ round, dim }: { round?: boolean; dim?: boolean }) {
+  const paper = dim ? 'var(--color-paper-dim)' : 'var(--color-paper)';
+  return (
+    <g>
+      {round ? <circle r="9" fill="#0b0c0a" stroke={paper} strokeWidth="1.4" /> : <rect x="-8.5" y="-8.5" width="17" height="17" fill="#0b0c0a" stroke={paper} strokeWidth="1.4" />}
+      <path d="M-5.2 -0.6a5.2 5.2 0 1 1 10.4 0v2.3h-1.9v3.1h-6.6v-3.1h-1.9z" fill={paper} />
+      <circle cx="-2.1" cy="-0.9" r="1.45" fill="#0b0c0a" />
+      <circle cx="2.1" cy="-0.9" r="1.45" fill="#0b0c0a" />
+      <path d="M0 1l0.9 1.5h-1.8zM-1.1 3.2v1.6M1.1 3.2v1.6" fill="#0b0c0a" stroke="#0b0c0a" strokeWidth="0.6" />
+    </g>
+  );
+}
 
 /** Ash grey, for the halo at a killing centre. */
 const ASH = '#9c9c96';
@@ -199,6 +218,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const last = useRef({ now: 0, jump });
   const extents = useRef(new Map<string, Drawn>());
   const [, settle] = useState(0);
+  /** The key to the chart's marks: folded away until asked for. `?key=1` opens it, for screenshots. */
+  const [keyOpen, setKeyOpen] = useState(() => new URLSearchParams(window.location.search).get('key') === '1');
   useLayoutEffect(() => {
     const el = canvas.current;
     const ctx = el?.getContext('2d');
@@ -256,6 +277,16 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const onField = moment.roster.filter((r) => (moment.byId.get(r.forceId)?.status ?? 'OFF') !== 'OFF');
   const instrumentsH = instrumentsHeight(moment.elements, moment.gauges, onField, new Set(onField.map((r) => r.forceId)).size);
   if (instrumentsH > 0) taken.push({ x0: w - INSTRUMENTS_W - 20, x1: w, y0: 0, y1: instrumentsH + 20 });
+  // The people a shot speaks of stand under the act's title; places it names are ringed, on the chart or, off it, on a small sheet of the world.
+  const persons = !ghost && replay.people && shot >= 0 ? peopleAt(replay, shot, u) : [];
+  const peopleAre = peopleBox(persons);
+  if (peopleAre) taken.push({ x0: 0, x1: peopleAre.w + 12, y0: 0, y1: peopleAre.h });
+  const { west: bw, east: be, south: bs, north: bn } = base.bounds;
+  const ringed = moment.active.flatMap((a) => (a.event.kind === 'RING' && a.event.at ? [{ at: a.event.at, text: a.event.text ?? '', p: a.p, key: a.key }] : []));
+  const ringsHere = ringed.filter((x) => x.at.lon >= bw && x.at.lon <= be && x.at.lat >= bs && x.at.lat <= bn);
+  const ringsAbroad = ringed.filter((x) => !ringsHere.includes(x));
+  const reckoningH = ghost ? 0 : reckoningHeight(moment.reckoning, moment.sites, replay.reckoning);
+  if (reckoningH > 0) taken.push({ x0: w - RECKONING_W - 20, x1: w, y0: 0, y1: reckoningH + 20 });
   // The act's heading and clock over the top left, and a paper laid beside the telling: nothing is lettered under them.
   taken.push({ x0: 0, x1: Math.min(w * 0.7, 380), y0: 0, y1: 118 });
   const reserved = shot >= 0 ? reserveFor(shots[shot]?.shot.exhibit) : 0;
@@ -385,15 +416,21 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     .filter((x) => x.open)
     .map((x) => {
       const [x0, y0] = at(x.site.position);
-      const holding = x.site.kind === 'GHETTO' || x.site.kind === 'TRANSIT_CAMP' || x.site.kind === 'COMMUNITY';
-      const r = holding ? (x.held !== undefined ? siteRadius(x.held) : 4) : 5;
+      const holding = x.site.kind === 'GHETTO' || x.site.kind === 'TRANSIT_CAMP' || x.site.kind === 'COMMUNITY' || x.site.kind === 'POPULATION';
+      const toll = tollOf(x);
+      // The skull stands only where people were murdered in great numbers: a killing centre, a shooting site, a camp once a killing there is counted.
+      const skull = x.site.kind === 'KILLING_CENTRE' || x.site.kind === 'SHOOTING_SITE' || (x.site.kind === 'CAMP' && (toll > 0 || x.killing > 0));
+      const r = holding ? (x.held !== undefined ? siteRadius(x.held) : 4) : skull ? 9 : 5;
       const peakR = holding && x.peak !== undefined && x.held !== undefined && x.peak > x.held ? siteRadius(x.peak) : undefined;
-      const moving = holding ? x.held !== undefined && x.peak !== undefined && x.held !== Math.round(x.held) : x.received !== Math.round(x.received);
+      const moving = holding ? x.held !== undefined && x.peak !== undefined && x.held !== Math.round(x.held) : toll !== Math.round(toll) || x.received !== Math.round(x.received);
       const figure = holding
-        ? x.held !== undefined ? people(x.held, moving) : ''
-        : // The transports a telling counts are a floor: others came that it does not tell, or that no source numbers.
-          x.received > 0 ? `at least ${people(x.received, moving)}` : '';
-      return { x, x0, y0, holding, r, peakR, text: figure ? `${x.site.name}: ${figure}` : x.site.name };
+        ? x.dead !== undefined ? `${people(x.dead, x.dead !== Math.round(x.dead))} murdered` : x.held !== undefined ? (x.reckoned ? `${people(x.held, moving)} left*` : people(x.held, moving)) : ''
+        : x.total !== undefined ? `${people(toll, moving)} murdered`
+        : x.site.kind === 'SHOOTING_SITE' ? (toll > 0 ? `${people(toll, moving)} murdered` : '')
+        : x.site.kind === 'KILLING_CENTRE' ? (toll > 0 ? `at least ${people(toll, moving)}` : '')
+        : // A camp: the transports a telling counts are a floor, and a killing there is said as one.
+          toll > 0 ? `${people(toll, moving)} murdered` : x.received > 0 ? `at least ${people(x.received, moving)}` : '';
+      return { x, x0, y0, holding, skull, r, peakR, text: figure ? `${x.site.name}: ${figure}` : x.site.name };
     });
   const siteLabels: { key: string; x: number; y: number; text: string; dim: boolean }[] = [];
   for (const s of siteMarks) {
@@ -412,6 +449,15 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (!from || !to) return [];
     const pts = [from, ...(e.via ?? []), to].map((p) => at(p));
     return [{ key: a.key, pts, p: a.p }];
+  });
+  // Every way people have been sent so far stays on the chart, faint: the lines add up to the net that was drawn over Europe.
+  const ways = new Map<string, [number, number][]>();
+  shots.slice(0, Math.max(0, shot)).forEach((fs) => {
+    for (const e of fs.shot.events) {
+      if (e.kind !== 'DEPORT' || !e.site || !e.toSite) continue;
+      const [from, to] = [sitePoint.get(e.site), sitePoint.get(e.toSite)];
+      if (from && to) ways.set(`${e.site}>${e.toSite}`, [from, ...(e.via ?? []), to].map((p) => at(p)));
+    }
   });
   const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
   for (const n of moment.notes) {
@@ -691,6 +737,9 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             }
             return null;
           })}
+          {[...ways].map(([key, pts]) => (
+            <polyline key={key} points={pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ')} fill="none" stroke="var(--color-paper-dim)" strokeOpacity="0.55" strokeWidth="0.9" strokeDasharray="1 5" strokeLinecap="round" />
+          ))}
           {transports.map((t) => (
             <g key={t.key} fill="none" strokeLinecap="round">
               <polyline points={t.pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ')} stroke="var(--color-paper-dim)" strokeWidth="1" strokeDasharray="1 4" />
@@ -707,7 +756,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               {s.holding ? (
                 <>
                   {s.peakR !== undefined && <circle r={s.peakR.toFixed(1)} fill="none" stroke="var(--color-paper-dim)" strokeWidth="0.9" strokeDasharray="2 3" />}
-                  {s.x.held === undefined ? (
+                  {s.x.killing > 0 && s.x.killing < 1 && <circle r={(8 + 30 * s.x.killing).toFixed(1)} fill={ASH} fillOpacity={(0.34 * (1 - s.x.killing)).toFixed(3)} stroke="none" style={{ filter: 'blur(3px)' }} />}
+                  {s.x.site.kind === 'POPULATION' && s.x.held !== undefined ? (
+                    <circle r={s.r.toFixed(1)} fill="var(--color-paper)" fillOpacity="0.07" stroke="var(--color-paper)" strokeOpacity="0.75" strokeWidth="1.1" />
+                  ) : s.x.held === undefined ? (
                     <circle r="4" fill="none" stroke="var(--color-paper)" strokeWidth="1.4" strokeDasharray="1.5 2" />
                   ) : s.x.held > 0 ? (
                     <circle r={s.r.toFixed(1)} fill="var(--color-paper)" fillOpacity="0.16" stroke="var(--color-paper)" strokeWidth="1.4" />
@@ -720,7 +772,14 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
                   {s.x.arriving > 0 && s.x.arriving < 1 && (
                     <circle r={(8 + 34 * s.x.arriving).toFixed(1)} fill={ASH} fillOpacity={(0.34 * (1 - s.x.arriving)).toFixed(3)} stroke="none" style={{ filter: 'blur(3px)' }} />
                   )}
-                  <rect x="-5" y="-5" width="10" height="10" fill={s.x.site.kind === 'KILLING_CENTRE' ? '#0b0c0a' : 'none'} stroke={s.x.closed ? 'var(--color-paper-dim)' : 'var(--color-paper)'} strokeWidth="1.5" />
+                  {s.x.killing > 0 && s.x.killing < 1 && (
+                    <circle r={(8 + 34 * s.x.killing).toFixed(1)} fill={ASH} fillOpacity={(0.34 * (1 - s.x.killing)).toFixed(3)} stroke="none" style={{ filter: 'blur(3px)' }} />
+                  )}
+                  {s.skull ? (
+                    <SkullMark round={s.x.site.kind === 'SHOOTING_SITE'} dim={s.x.closed} />
+                  ) : (
+                    <rect x="-5" y="-5" width="10" height="10" fill="none" stroke={s.x.closed ? 'var(--color-paper-dim)' : 'var(--color-paper)'} strokeWidth="1.5" />
+                  )}
                 </>
               )}
             </g>
@@ -747,6 +806,23 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               <g key={f.key} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} className="replay-pop" stroke={f.allegiance ? COLOR[f.allegiance] : 'var(--color-paper)'} strokeWidth="2">
                 <path d="M0 -8V7M-5 -3H5" stroke="var(--color-sea)" strokeWidth="5" />
                 <path d="M0 -8V7M-5 -3H5" />
+              </g>
+            );
+          })}
+          {ringsHere.map((x) => {
+            const [cx, cy] = at(x.at);
+            const turn = Math.min(1, x.p * 2.5);
+            const right = cx < w * 0.55;
+            return (
+              <g key={x.key} fill="none" stroke="var(--color-lamp)" strokeLinecap="round">
+                {/* A pencil's ring: drawn round once, not quite closed, with a second lighter pass. */}
+                <ellipse cx={cx} cy={cy} rx="19" ry="16" strokeWidth="2.2" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - turn} transform={`rotate(-12 ${cx.toFixed(1)} ${cy.toFixed(1)})`} />
+                <ellipse cx={cx + 1} cy={cy - 1} rx="21" ry="17.5" strokeWidth="1" opacity="0.6" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - Math.max(0, turn * 1.4 - 0.4)} transform={`rotate(9 ${cx.toFixed(1)} ${cy.toFixed(1)})`} />
+                {turn > 0.5 && (
+                  <text x={cx + (right ? 26 : -26)} y={cy + 4.5} textAnchor={right ? 'start' : 'end'} fontSize="13" fill="var(--color-lamp)" stroke="none" style={HALO} data-ink="pencil">
+                    {x.text}
+                  </text>
+                )}
               </g>
             );
           })}
@@ -791,10 +867,17 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
       {!ghost && <ChartFurniture base={base} proj={proj} view={view} clearW={w - reserved} clearLeft={reserved} terrain={terrain} locator={locator} className="absolute bottom-3" style={{ left: 12 + reserved }} />}
 
+      {!ghost && <PeopleStrip people={persons} />}
+      {!ghost && <AbroadSheet places={ringsAbroad} home={base.bounds} left={reserved + FURNITURE.inset + FURNITURE.w + 24} />}
+
+      {!ghost && <ReckoningPanel reckoning={moment.reckoning} sites={moment.sites} against={replay.reckoning} />}
+
       {!ghost && <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />}
 
       {!ghost && (
-      <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
+      <div className="absolute bottom-3 hidden flex-col items-end gap-1.5 sm:flex" style={{ right: reckoningH > 0 ? RECKONING_W + 24 : 12 }}>
+      {keyOpen && (
+      <ul id="replay-key" className="hud-panel pointer-events-none max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">
         {replay.forces.length > 0 && (
           <li className="flex items-center gap-2">
             <Dots color="var(--color-friendly)" />
@@ -879,11 +962,27 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               People held (area = a sourced count; dashed = before, or no count)
             </li>
             <li className="flex items-center gap-2">
-              <svg className="shrink-0" width="26" height="12" aria-hidden="true">
-                <rect x="8" y="1" width="10" height="10" fill="#0b0c0a" stroke="var(--color-paper)" strokeWidth="1.4" />
+              <svg className="shrink-0" width="26" height="20" viewBox="-13 -10 26 20" aria-hidden="true">
+                <SkullMark />
               </svg>
-              Killing centre: at least this many deported there to be murdered. Open square: a camp
+              Killing centre: people deported there to be murdered. Open square: a camp
             </li>
+            {moment.sites.some((x) => x.open && x.site.kind === 'SHOOTING_SITE') && (
+              <li className="flex items-center gap-2">
+                <svg className="shrink-0" width="26" height="20" viewBox="-13 -10 26 20" aria-hidden="true">
+                  <SkullMark round />
+                </svg>
+                A place of massacre: people were shot or killed there
+              </li>
+            )}
+            {moment.sites.some((x) => x.open && x.site.kind === 'POPULATION') && (
+              <li className="flex items-center gap-2">
+                <svg className="shrink-0" width="26" height="14" aria-hidden="true">
+                  <circle cx="13" cy="7" r="6" fill="var(--color-paper)" fillOpacity="0.07" stroke="var(--color-paper)" strokeOpacity="0.75" strokeWidth="1.1" />
+                </svg>
+                The Jews of a country, as a source counts them. * left: this project&rsquo;s subtraction
+              </li>
+            )}
             <li className="flex items-center gap-2">
               <svg className="shrink-0" width="26" height="10" aria-hidden="true">
                 <path d="M1 5H25" stroke="var(--color-paper-dim)" strokeDasharray="1 4" strokeLinecap="round" />
@@ -895,7 +994,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               <svg className="shrink-0" width="26" height="12" aria-hidden="true">
                 <circle cx="13" cy="6" r="6" fill={ASH} fillOpacity="0.4" />
               </svg>
-              Arrival at a killing centre, where the people were murdered. Nobody is drawn
+              Arrival at a killing centre, or a shooting: the people were murdered. Nobody is drawn
             </li>
           </>
         )}
@@ -983,6 +1082,12 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           {(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
         </li>
       </ul>
+      )}
+      {/* The chart is meant to read without its key: it is there for whoever asks, with what is reconstruction said in it. */}
+      <button type="button" onClick={() => setKeyOpen((v) => !v)} aria-expanded={keyOpen} aria-controls="replay-key" className="hud-panel cursor-pointer px-2.5! py-1! font-slab text-[0.62rem] tracking-[0.14em] text-paper-dim uppercase hover:text-paper">
+        {keyOpen ? 'Hide key' : 'Key: marks, and what is reconstructed'}
+      </button>
+      </div>
       )}
     </div>
   );

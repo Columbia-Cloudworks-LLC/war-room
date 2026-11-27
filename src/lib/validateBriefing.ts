@@ -36,6 +36,8 @@ import {
   WEATHER_KINDS,
   type FactionBriefing,
   SITE_KINDS,
+  KILLING_MEANS,
+  PERSON_FATES,
 } from '../types/briefing';
 import { spanSeconds } from './timeline';
 import { splitSentences } from './sentences';
@@ -802,7 +804,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
           });
       }
       /** Deportation sites by id: open as the replay stands, whether a count is known, and whether people are held there. */
-      const sites = new Map<string, { open: boolean; counted: boolean; holding: boolean }>();
+      const sites = new Map<string, { open: boolean; counted: boolean; holding: boolean; population: boolean }>();
       if (r.sites !== undefined) {
         if (!Array.isArray(r.sites) || r.sites.length === 0) err('replay.sites: expected at least one site (omit it rather than leave it empty)');
         else
@@ -815,9 +817,11 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             if (!oneOf(x.kind, SITE_KINDS)) err(`${at}.kind: expected one of ${SITE_KINDS.join(', ')}`);
             if (x.held !== undefined && (!isNum(x.held) || x.held < 0)) err(`${at}.held: expected a number a source counts`);
             if (x.unopened !== undefined && typeof x.unopened !== 'boolean') err(`${at}.unopened: expected true or false`);
+            if (x.kind === 'POPULATION' && x.held === undefined) err(`${at}.held: a POPULATION needs the number a source counts`);
+            if (x.tabled !== undefined && (x.kind !== 'POPULATION' || !isNum(x.tabled) || x.tabled < 0)) err(`${at}.tabled: only a POPULATION takes one, a number a document lists`);
             if (!isStr(x.siteId)) err(`${at}.siteId: expected non-empty string`);
             else if (sites.has(x.siteId)) err(`${at}.siteId: duplicate "${x.siteId}"`);
-            else sites.set(x.siteId, { open: x.unopened !== true, counted: x.held !== undefined, holding: x.kind === 'GHETTO' || x.kind === 'TRANSIT_CAMP' || x.kind === 'COMMUNITY' });
+            else sites.set(x.siteId, { open: x.unopened !== true, counted: x.held !== undefined, holding: x.kind === 'GHETTO' || x.kind === 'TRANSIT_CAMP' || x.kind === 'COMMUNITY' || x.kind === 'POPULATION', population: x.kind === 'POPULATION' });
           });
       }
       const cover = (v: unknown, at: string) => {
@@ -905,6 +909,31 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
         if (!isNum(c.offsetMin) || !Number.isInteger(c.offsetMin) || Math.abs(c.offsetMin) > 840) err(`${at}.offsetMin: expected that clock's whole minutes ahead of GMT`);
         str(c, 'zone', at);
       };
+      const persons = new Set<string>();
+      if (r.people !== undefined) {
+        if (!Array.isArray(r.people) || r.people.length === 0) err('replay.people: expected at least one person (omit it rather than leave it empty)');
+        else
+          r.people.forEach((x, i) => {
+            const at = `replay.people[${i}]`;
+            if (!isObj(x)) return err(`${at}: expected an object`);
+            cite(x, at);
+            str(x, 'name', at);
+            if (x.post !== undefined && !isStr(x.post)) err(`${at}.post: expected a few words`);
+            if (x.portrait !== undefined) portrait(x.portrait, `${at}.portrait`);
+            if (!isStr(x.personId)) err(`${at}.personId: expected non-empty string`);
+            else if (persons.has(x.personId)) err(`${at}.personId: duplicate "${x.personId}"`);
+            else persons.add(x.personId);
+          });
+      }
+      if (r.reckoning !== undefined) {
+        if (!isObj(r.reckoning)) err('replay.reckoning: expected an object');
+        else {
+          cite(r.reckoning, 'replay.reckoning');
+          str(r.reckoning, 'label', 'replay.reckoning');
+          if (!isNum(r.reckoning.of) || r.reckoning.of <= 0) err('replay.reckoning.of: expected the figure');
+          if (r.sites === undefined) err('replay.reckoning: only a replay with sites has a count');
+        }
+      }
       if (r.zero !== undefined) {
         clock(r.zero, 'replay.zero');
         if (isObj(r.zero)) str(r.zero, 'label', 'replay.zero');
@@ -978,6 +1007,15 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             if (sh.span !== undefined) span(sh.span, `${at}.span`);
             if (sh.clock !== undefined) clock(sh.clock, `${at}.clock`);
             if (sh.exhibit !== undefined && (!isStr(sh.exhibit) || !exhibits.has(sh.exhibit))) err(`${at}.exhibit: unknown exhibit "${String(sh.exhibit)}"`);
+            if (sh.people !== undefined) {
+              if (!Array.isArray(sh.people) || sh.people.length === 0) err(`${at}.people: expected at least one person (omit it rather than leave it empty)`);
+              else
+                sh.people.forEach((x, n) => {
+                  if (!isObj(x) || !isStr(x.person) || !persons.has(x.person)) return err(`${at}.people[${n}].person: unknown person "${isObj(x) ? String(x.person) : ''}"`);
+                  if (x.fates !== undefined && (!Array.isArray(x.fates) || x.fates.some((f) => !oneOf(f, PERSON_FATES)))) err(`${at}.people[${n}].fates: expected some of ${PERSON_FATES.join(', ')}`);
+                  if (x.word !== undefined && !isStr(x.word)) err(`${at}.people[${n}].word: expected a few words`);
+                });
+            }
             if (sh.words !== undefined) {
               const w = sh.words;
               if (!isObj(w)) err(`${at}.words: expected { text, by }`);
@@ -1212,13 +1250,32 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                 if (e.remaining !== undefined && (!isNum(e.remaining) || e.remaining < 0)) err(`${eat}.remaining: expected a number a source counts`);
                 if (e.remaining !== undefined && from && !from.counted) err(`${eat}.remaining: "${String(e.site)}" has no sourced count to come down from (give the site held)`);
                 if (e.via !== undefined) { if (!Array.isArray(e.via)) err(`${eat}.via: expected a list of places`); else e.via.forEach((p, n) => geo(p, `${eat}.via[${n}]`)); }
+              } else if (kind === 'RING') {
+                geo(e.at, `${eat}.at`);
+                if (!isStr(e.text)) err(`${eat}.text: a ringed place is lettered`);
+              } else if (kind === 'KILL' || kind === 'COUNT') {
+                const x = isStr(e.site) ? sites.get(e.site) : undefined;
+                if (e.site !== undefined || kind === 'KILL') {
+                  if (!x) err(`${eat}.site: unknown site "${String(e.site)}"`);
+                  else if (!x.open) err(`${eat}.site: "${String(e.site)}" has not been opened`);
+                } else if (!isStr(e.text) && e.means === undefined) err(`${eat}.text: a COUNT of everything says whose figure it is`);
+                if (e.count !== undefined && (!isNum(e.count) || e.count <= 0)) err(`${eat}.count: expected a number a source counts`);
+                if (e.means !== undefined && (kind !== 'COUNT' || e.site !== undefined || !oneOf(e.means, KILLING_MEANS) || e.count === undefined)) err(`${eat}.means: only a COUNT with a count and no site takes one of ${KILLING_MEANS.join(', ')}`);
+                if (kind === 'COUNT' && e.count === undefined && e.remaining === undefined) err(`${eat}: a COUNT gives a count or what remains`);
+                if (e.remaining !== undefined && (kind !== 'COUNT' || !isNum(e.remaining) || e.remaining < 0 || !x || !x.counted)) err(`${eat}.remaining: only a COUNT of a site with a sourced count takes one`);
               } else if (kind === 'WRECK' || kind === 'DIG') {
                 if (!isStr(e.work) || !works.has(e.work)) err(`${eat}.work: unknown work "${String(e.work)}"`);
                 const allowed = kind === 'WRECK' ? ['BATTERED', 'LEVELLED'] : ['UNFINISHED', 'INTACT'];
                 if (kind === 'WRECK' ? !oneOf(e.state, allowed) : e.state !== undefined && !oneOf(e.state, allowed)) err(`${eat}.state: a ${kind} takes ${allowed.join(' or ')}`);
                 if (e.force !== undefined) need('force', 'ON');
               }
-              if (kind !== 'DEPORT' && kind !== 'OPEN' && kind !== 'CLOSE') for (const key of ['site', 'toSite', 'count']) if (e[key] !== undefined && !(key === 'count' && kind === 'FORM')) err(`${eat}.${key}: only a DEPORT (or, for site, an OPEN or CLOSE) takes one`);
+              if (e.of !== undefined) {
+                const pop = isStr(e.of) ? sites.get(e.of) : undefined;
+                if (kind !== 'DEPORT' && kind !== 'KILL') err(`${eat}.of: only a DEPORT or a KILL takes one`);
+                else if (!pop || !pop.population) err(`${eat}.of: "${String(e.of)}" is not a POPULATION site`);
+                else if (e.count === undefined) err(`${eat}.of: nothing can be counted out of a population without a count`);
+              }
+              if (kind !== 'DEPORT' && kind !== 'OPEN' && kind !== 'CLOSE' && kind !== 'KILL' && kind !== 'COUNT') for (const key of ['site', 'toSite', 'count']) if (e[key] !== undefined && !(key === 'count' && kind === 'FORM')) err(`${eat}.${key}: only a DEPORT (or, for site, an OPEN or CLOSE) takes one`);
               if (e.into !== undefined && kind !== 'ENTER' && kind !== 'MOVE') err(`${eat}.into: only ENTER and MOVE put a force into a work`);
               if (kind !== 'ENTER') for (const key of ['outOf', 'by']) if (e[key] !== undefined) err(`${eat}.${key}: only an ENTER takes one`);
             }

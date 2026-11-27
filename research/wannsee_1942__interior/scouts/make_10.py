@@ -1,0 +1,20 @@
+"""Writes scouts/10-trials.json: evidence for the trials act (November 2026): the International Military Tribunal,
+the twelve later American trials and the Ministries Case, as the USHMM gives them. Quotes are cut from texts/."""
+import json, html
+T='research/wannsee_1942__interior/texts/'; U='https://encyclopedia.ushmm.org/content/en/article/'
+PAGES={'imt':('international-military-tribunal-at-nuremberg','International Military Tribunal at Nuremberg'),'nt':('the-nuremberg-trials','The Nuremberg Trials'),
+ 'c11':('subsequent-nuremberg-proceedings-case-11-the-ministries-case','Subsequent Nuremberg Proceedings, Case #11: The Ministries Case'),'eich':('eichmann-trial','Eichmann Trial')}
+def text(k): return html.unescape(open(T+PAGES[k][0]+'.txt').read()).replace('\xa0',' ')
+def q(k,needle):
+    assert needle in text(k),(k,needle); return dict(url=U+PAGES[k][0],quote=needle)
+claims=[]
+def claim(txt,ev): claims.append(dict(topic='GROUND_TRUTH',timeframe='HINDSIGHT',text=txt,evidence=ev))
+claim("The USHMM states that the International Military Tribunal formally opened in Nuremberg on 20 November 1945, and that of its 24 defendants, chosen from the Nazi diplomatic, economic, political and military leadership, 22 stood trial.",[q('imt','It formally opened in Nuremberg, Germany, on November 20, 1945'),q('imt','The 24 defendants (of whom 22 stood trial) were chosen from the Nazi diplomatic, economic, political, and military leadership.')])
+claim("The USHMM states that after the International Military Tribunal the United States held 12 additional trials in Nuremberg, of high-level officials of the German government, military and SS, medical professionals and leading industrialists.",[q('nt','the United States held 12 additional trials in Nuremberg of high-level officials of the German government, military, and SS as well as medical professionals and leading industrialists')])
+claim("The USHMM states that the Ministries Case was the eleventh of the Subsequent Nuremberg Proceedings, tried by a Military Tribunal IV-A created on 11 December 1947, and that its 21 defendants included three Reich Ministers as well as state secretaries and members of the Nazi Party hierarchy.",[q('c11','created Military Tribunal IV-A on December 11, 1947, in order to try the Ministries Case, the 11th Subsequent Nuremberg Proceeding'),q('c11','The 21 defendants included three Reich Ministers as well as state secretaries and members of the Nazi Party hierarchy.')])
+claim("The USHMM states that the tribunal in the Ministries Case returned its judgment between 11 and 13 April 1949, acquitted two of the defendants and found the rest guilty on at least one charge.",[q('c11','The tribunal returned its judgment on six of the eight counts between April 11 and 13, 1949'),q('c11','It acquitted two of the defendants, but found the rest guilty on at least one charge.')])
+claim("The USHMM states that after the war Eichmann was arrested by American authorities and held in detention camps for SS members, and that he eventually fled Europe to Argentina, where he lived under the assumed name Ricardo Klement.",[q('eich','Eichmann was arrested by American authorities and held in detention camps for SS members'),q('eich','He eventually succeeded in fleeing Europe to Argentina, where he lived under the assumed name Ricardo Klement.')])
+json.dump(dict(sources=[dict(url=U+v[0],title=v[1],publisher='United States Holocaust Memorial Museum, Holocaust Encyclopedia',kind='INSTITUTIONAL') for v in PAGES.values()],claims=claims,notFound=[
+ "A source saying in terms that the protocol was not in evidence before the International Military Tribunal: the memorial says only that it was first used as evidence in 1947 in the Ministries Trial, and the telling says no more than that.",
+ "Where Schöngarth was executed, and where Meyer died: the memorial's sheets as read do not say, so neither is marked on the chart."]),open('research/wannsee_1942__interior/scouts/10-trials.json','w'),indent=1,ensure_ascii=False)
+print(len(claims))

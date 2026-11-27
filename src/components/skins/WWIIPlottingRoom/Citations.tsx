@@ -90,6 +90,7 @@ export function ImageCredits({ briefing }: { briefing: FactionBriefing }) {
     ...(briefing.commander?.portrait ? [{ name: `${briefing.commander.rank} ${briefing.commander.name}`, portrait: briefing.commander.portrait }] : []),
     ...briefing.advisors.flatMap((a) => (a.portrait ? [{ name: `${a.rank} ${a.name}`, portrait: a.portrait }] : [])),
     ...Object.values(briefing.nodes).flatMap((n) => (n.records?.portrait ? [{ name: `${n.records.rank} ${n.records.name}`.trim(), portrait: n.records.portrait }] : [])),
+    ...(briefing.replay?.people ?? []).flatMap((x) => (x.portrait ? [{ name: x.name, portrait: x.portrait }] : [])),
   ].filter((p, i, all) => all.findIndex((q) => q.portrait.image.file === p.portrait.image.file) === i);
   const { flag } = briefing;
   if (people.length === 0 && !flag) return null;
