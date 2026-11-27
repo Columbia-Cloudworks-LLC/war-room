@@ -246,9 +246,6 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
                     )}
                     <span className="on-flag relative block font-slab text-xl leading-snug">{name}</span>
                     {decision && <span className="on-flag relative mt-0.5 block font-slab text-base leading-snug text-lamp">{decision}</span>}
-                    {battle.subject && (
-                      <span className="absolute bottom-2 left-4 rounded-sm border-2 border-ink bg-paper px-1.5 font-type text-[0.68rem] leading-5 font-bold text-ink">{battle.subject}</span>
-                    )}
                     {tier.chip ? (
                       <span title={tier.label} className={`absolute right-2.5 bottom-2 rounded-sm border-2 border-ink px-1.5 font-type text-[0.68rem] leading-5 font-bold text-ink ${tier.tone}`}>
                         {tier.chip}

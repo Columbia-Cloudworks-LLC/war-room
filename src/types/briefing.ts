@@ -166,11 +166,6 @@ export interface BattleManifest {
    * Written by `npm run make:sides`; never edited by hand.
    */
   sides?: BattleSide[];
-  /**
-   * A few words for a chip on the card when the scenario is not a battle and a reader should know
-   * so before opening it ("Genocide: the planning"). The briefing itself carries `notice`.
-   */
-  subject?: string;
 }
 
 // ---------------------------------------------------------------------------
