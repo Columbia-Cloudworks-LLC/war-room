@@ -70,9 +70,16 @@ function gaps(manifest: BattleManifest[]): Gap[] {
       const at = { briefingId, battle };
       if (lacks(b.commander?.portrait)) out.push({ ...at, key: `${briefingId}:COMMANDER`, order: 0, role: 'COMMANDER', name: b.commander ? `${b.commander.rank} ${b.commander.name}` : b.commanderTitle, post: b.commanderTitle });
       b.advisors.forEach((a, i) => {
-        if (!lacks(a.portrait)) return;
+        if (a.document || !lacks(a.portrait)) return;
         const s = a.speaker;
         out.push({ ...at, key: `${briefingId}:${a.role}`, order: i + 1, role: a.role, name: `${a.rank} ${a.name}`, post: a.post, traits: `${s.gender === 'FEMALE' ? 'woman' : 'man'}, ${s.age}${s.assumed ? ' (assumed)' : ''}` });
+      });
+      const seen = new Set<string>();
+      Object.values(b.nodes).forEach((n, i) => {
+        const r = n.records;
+        if (!r || !lacks(r.portrait) || seen.has(r.name)) return;
+        seen.add(r.name);
+        out.push({ ...at, key: `${briefingId}:${n.nodeId}`, order: 10 + i, role: 'RECORDED', name: `${r.rank} ${r.name}`.trim(), post: r.post });
       });
     }
   return out.sort(earlier);
@@ -128,7 +135,7 @@ export function renderPortraitsTodo(manifest: BattleManifest[]): { text: string;
     if (section.note) lines.push(section.note, '');
     for (const e of section.entries) {
       lines.push(`### ${e.title}`);
-      const where = e.gaps.map((g) => `\`${g.briefingId}\` (${g.role === 'COMMANDER' ? 'commander' : `advisor, ${g.role}`}${g.traits ? `: ${g.traits}` : ''})`).join('; ');
+      const where = e.gaps.map((g) => `\`${g.briefingId}\` (${g.role === 'COMMANDER' ? 'commander' : g.role === 'RECORDED' ? 'recorded in the document read aloud' : `advisor, ${g.role}`}${g.traits ? `: ${g.traits}` : ''})`).join('; ');
       if (e.brief) {
         lines.push(`- **Save as:** \`${e.brief.saveAs}\``, `- **Shown without a portrait in:** ${where}`, `- **Who:** ${e.brief.who}`, `- **Dress:** ${e.brief.dress}`);
         if (e.brief.searched) lines.push(`- **Searched also:** ${e.brief.searched}`);

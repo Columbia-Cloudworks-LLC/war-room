@@ -1620,5 +1620,40 @@
         }
       }
     ]
+  },
+  {
+    "battleId": "wannsee_1942",
+    "title": "The Wannsee Conference: the question of mixed descent",
+    "date": "1942-01-20T12:00",
+    "coordinates": {
+      "lat": 52.4329212,
+      "lon": 13.1656018
+    },
+    "historicalConfidenceTier": "TIER_1_DOCUMENTED",
+    "subject": "Genocide: the planning",
+    "availableFactions": [
+      {
+        "factionId": "interior",
+        "factionName": "Reich Ministry of the Interior (State Secretary Stuckart, at the conference table)",
+        "briefingFile": "wannsee_1942__interior.json"
+      }
+    ],
+    "sides": [
+      {
+        "name": "Reich Ministry of the Interior (State Secretary Stuckart, at the conference table)",
+        "factionId": "interior",
+        "flag": {
+          "name": "National and merchant flag of the German Reich (Reich Flag Act of 15 September 1935)",
+          "image": {
+            "file": "exhibits/poland_1939/portraits/flag-germany-1935.png",
+            "width": 250,
+            "height": 150,
+            "credit": "German government design (Reich Flag Act, RGBl. I 1935 No. 122); vector file, Wikimedia Commons",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Germany_(1935–1945).svg"
+          }
+        }
+      }
+    ]
   }
 ]

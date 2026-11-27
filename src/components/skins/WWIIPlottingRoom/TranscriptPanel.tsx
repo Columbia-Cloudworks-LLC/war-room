@@ -34,7 +34,9 @@ export function TranscriptPanel(p: Props) {
   const inferredBy = useMemo(() => new Map((node.inferred ?? []).map((m) => [m.sentence, m.by])), [node]);
   const marks = [...new Set(inferredBy.values())].sort();
   const roleColor = ROLE_META[node.advisorRole].color;
-  const speakerName = advisor ? `${advisor.rank} ${advisor.name}` : ROLE_META[node.advisorRole].label;
+  // A document's passage is headed by the person it records; the document, not they, is speaking.
+  const recorded = advisor?.document ? node.records : undefined;
+  const speakerName = recorded ? `${recorded.rank} ${recorded.name}`.trim() : advisor ? `${advisor.rank} ${advisor.name}`.trim() : ROLE_META[node.advisorRole].label;
   const parent = node.parentId ? briefing.nodes[node.parentId] : undefined;
   // Pointer-enter covers mouse and pen; pointer-down gives touch a head start
   // before the click lands; focus covers the keyboard.
@@ -50,10 +52,11 @@ export function TranscriptPanel(p: Props) {
       <header className="flex items-center justify-end gap-3 border-b border-rule px-5 pt-4 pb-3">
         <div className="min-w-0 text-right">
           <p className="font-slab text-xl leading-tight text-paper">{speakerName}</p>
-          {advisor && <p className="font-type text-sm text-paper-dim">{advisor.post}</p>}
+          {advisor && <p className="font-type text-sm text-paper-dim">{recorded ? recorded.post : advisor.post}</p>}
+          {advisor?.document && <p className="font-type text-xs text-paper-dim">As {advisor.name.charAt(0).toLowerCase() + advisor.name.slice(1)} record{/s$/i.test(advisor.name) ? '' : 's'} it. The voice is staging, not his.</p>}
           {advisor?.speaker.assumed && <p className="font-type text-xs text-paper-dim">{briefing.legend ? 'A figure of legend: the voice and age are staging' : 'An unnamed role, not a recorded person'}</p>}
         </div>
-        <Likeness portrait={advisor?.portrait} name={speakerName} frame={roleColor} className="h-20 w-16 shrink-0" />
+        <Likeness portrait={recorded ? recorded.portrait : advisor?.portrait} name={speakerName} frame={roleColor} className="h-20 w-16 shrink-0" />
       </header>
 
       <div className="min-h-0 flex-1 overflow-y-auto px-5 py-4" key={node.nodeId}>
@@ -154,7 +157,7 @@ export function TranscriptPanel(p: Props) {
                   <span>
                     <span className="text-paper">{target.title}</span>
                     <span className="block text-xs text-paper-dim">
-                      {surname(a.targetAdvisorRole)}, {ROLE_META[a.targetAdvisorRole].label.toLowerCase()}
+                      {target.records ? `${target.records.name.split(' ').at(-1)}, as recorded` : `${surname(a.targetAdvisorRole)}, ${ROLE_META[a.targetAdvisorRole].label.toLowerCase()}`}
                       {p.heard.has(a.targetNodeId) ? ' · heard' : ''}
                     </span>
                   </span>

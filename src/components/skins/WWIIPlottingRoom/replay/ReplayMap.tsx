@@ -54,6 +54,27 @@ const FIND_COLOR = '#e9dfc4';
 /** Kinds that do not fight: where a replay has no others, nobody "fell" in it. */
 const PEACEFUL = new Set<string>(['SLEDGE_PARTY', 'PONIES', 'DOG_TEAM', 'MOTOR_SLEDGE', 'PEOPLE', 'ANIMALS']);
 
+/** Ash grey, for the halo at a killing centre. */
+const ASH = '#9c9c96';
+/** A ring whose area is the number of people: 450,000 is about 28 px, and nothing under 3. */
+const siteRadius = (held: number) => Math.max(3, Math.sqrt(held / 1000) * 1.32);
+/** A count of people, to the nearest thousand while it is changing. */
+const people = (n: number, moving: boolean) => (moving ? Math.round(n / 1000) * 1000 : Math.round(n)).toLocaleString('en-GB');
+/** The point `u` (0 to 1) of the way along a line of screen points. */
+function alongPx(pts: [number, number][], u: number): [number, number] {
+  const lens = pts.slice(1).map((p, i) => Math.hypot(p[0] - pts[i]![0], p[1] - pts[i]![1]));
+  let d = u * lens.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < lens.length; i++) {
+    const len = lens[i]!;
+    if (d <= len || i === lens.length - 1) {
+      const t = len > 0 ? Math.min(1, d / len) : 0;
+      return [pts[i]![0] + (pts[i + 1]![0] - pts[i]![0]) * t, pts[i]![1] + (pts[i + 1]![1] - pts[i]![1]) * t];
+    }
+    d -= len;
+  }
+  return pts[0]!;
+}
+
 export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound }: Props) {
   // Played on the briefing's own chart, unless the replay names another.
   const theaterId = replay.theaterId ?? briefing.theaterId;
@@ -233,10 +254,45 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const gone = f.status === 'DISPERSED' ? 1 - f.change * 0.6 : 1;
     labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone });
   }
+  // Site names are placed before notes, so a note never takes a site's name off the chart.
+  // A deportation: holding places as rings (area = the number a source counts there), destinations as squares
+  // with the number sources count as sent to them. Nobody is drawn.
+  const siteMarks = moment.sites
+    .filter((x) => x.open)
+    .map((x) => {
+      const [x0, y0] = at(x.site.position);
+      const holding = x.site.kind === 'GHETTO' || x.site.kind === 'TRANSIT_CAMP' || x.site.kind === 'COMMUNITY';
+      const r = holding ? (x.held !== undefined ? siteRadius(x.held) : 4) : 5;
+      const peakR = holding && x.peak !== undefined && x.held !== undefined && x.peak > x.held ? siteRadius(x.peak) : undefined;
+      const moving = holding ? x.held !== undefined && x.peak !== undefined && x.held !== Math.round(x.held) : x.received !== Math.round(x.received);
+      const figure = holding
+        ? x.held !== undefined ? people(x.held, moving) : ''
+        : // The transports a telling counts are a floor: others came that it does not tell, or that no source numbers.
+          x.received > 0 ? `at least ${people(x.received, moving)}` : '';
+      return { x, x0, y0, holding, r, peakR, text: figure ? `${x.site.name}: ${figure}` : x.site.name };
+    });
+  const siteLabels: { key: string; x: number; y: number; text: string; dim: boolean }[] = [];
+  for (const s of siteMarks) {
+    const off = Math.max(s.r, 6) + 5;
+    const wide = s.text.length * 6.3;
+    const spot = [{ x: s.x0 + off, y: s.y0 + 4 }, { x: s.x0 - off - wide, y: s.y0 + 4 }, { x: s.x0 - wide / 2, y: s.y0 - off - 2 }, { x: s.x0 - wide / 2, y: s.y0 + off + 10 }].find((c) => free(textBox(c.x, c.y, s.text, 11.5), taken) && inside(textBox(c.x, c.y, s.text, 11.5), w, h));
+    if (!spot) continue;
+    taken.push(textBox(spot.x, spot.y, s.text, 11.5));
+    siteLabels.push({ key: s.x.site.siteId, ...spot, text: s.text, dim: s.x.closed });
+  }
+  const sitePoint = new Map(moment.sites.map((x) => [x.site.siteId, x.site.position] as const));
+  const transports = moment.active.flatMap((a) => {
+    const e = a.event;
+    if (e.kind !== 'DEPORT' || !e.site || !e.toSite) return [];
+    const [from, to] = [sitePoint.get(e.site), sitePoint.get(e.toSite)];
+    if (!from || !to) return [];
+    const pts = [from, ...(e.via ?? []), to].map((p) => at(p));
+    return [{ key: a.key, pts, p: a.p }];
+  });
   const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
   for (const n of moment.notes) {
     const [x, y] = at(n.at);
-    const spot = [{ x: x + 9, y: y + 4 }, { x: x + 9, y: y - 10 }, { x: x + 9, y: y + 18 }].find((s) => free(textBox(s.x, s.y, n.text, 12.5), taken)) ?? { x: x + 9, y: y + 4 };
+    const spot = [{ x: x + 9, y: y + 4 }, { x: x + 9, y: y - 10 }, { x: x + 9, y: y + 18 }, { x: x + 9, y: y - 24 }, { x: x + 9, y: y + 32 }, { x: x - 9 - n.text.length * 6.6, y: y + 4 }].find((s) => free(textBox(s.x, s.y, n.text, 12.5), taken)) ?? { x: x + 9, y: y + 4 };
     taken.push(textBox(spot.x, spot.y, n.text, 12.5));
     written.push({ key: n.key, ...spot, text: n.text, color: 'var(--color-lamp)' });
   }
@@ -435,6 +491,45 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             }
             return null;
           })}
+          {transports.map((t) => (
+            <g key={t.key} fill="none" strokeLinecap="round">
+              <polyline points={t.pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ')} stroke="var(--color-paper-dim)" strokeWidth="1" strokeDasharray="1 4" />
+              {[0, 0.14, 0.28].map((lag) => {
+                const u = t.p * 1.28 - lag;
+                if (u <= 0 || u >= 1) return null;
+                const [x, y] = alongPx(t.pts, u);
+                return <rect key={lag} x={(x - 2.5).toFixed(1)} y={(y - 1.5).toFixed(1)} width="5" height="3" fill="var(--color-paper)" stroke="var(--color-ink)" strokeWidth="0.6" />;
+              })}
+            </g>
+          ))}
+          {siteMarks.map((s) => (
+            <g key={s.x.site.siteId} transform={`translate(${s.x0.toFixed(1)} ${s.y0.toFixed(1)})`} opacity={s.x.change < 1 && !s.x.closed ? Math.max(0.15, s.x.change) : 1}>
+              {s.holding ? (
+                <>
+                  {s.peakR !== undefined && <circle r={s.peakR.toFixed(1)} fill="none" stroke="var(--color-paper-dim)" strokeWidth="0.9" strokeDasharray="2 3" />}
+                  {s.x.held === undefined ? (
+                    <circle r="4" fill="none" stroke="var(--color-paper)" strokeWidth="1.4" strokeDasharray="1.5 2" />
+                  ) : s.x.held > 0 ? (
+                    <circle r={s.r.toFixed(1)} fill="var(--color-paper)" fillOpacity="0.16" stroke="var(--color-paper)" strokeWidth="1.4" />
+                  ) : (
+                    <path d="M-3 -3L3 3M3 -3L-3 3" stroke="var(--color-paper-dim)" strokeWidth="1.2" />
+                  )}
+                </>
+              ) : (
+                <>
+                  {s.x.arriving > 0 && s.x.arriving < 1 && (
+                    <circle r={(8 + 34 * s.x.arriving).toFixed(1)} fill={ASH} fillOpacity={(0.34 * (1 - s.x.arriving)).toFixed(3)} stroke="none" style={{ filter: 'blur(3px)' }} />
+                  )}
+                  <rect x="-5" y="-5" width="10" height="10" fill={s.x.site.kind === 'KILLING_CENTRE' ? '#0b0c0a' : 'none'} stroke={s.x.closed ? 'var(--color-paper-dim)' : 'var(--color-paper)'} strokeWidth="1.5" />
+                </>
+              )}
+            </g>
+          ))}
+          {siteLabels.map((l) => (
+            <text key={l.key} x={l.x} y={l.y} fontSize="11.5" fill="var(--color-paper)" fillOpacity={l.dim ? 0.6 : 0.95} style={HALO} data-ink="plot">
+              {l.text}
+            </text>
+          ))}
           {moment.finds.map((n) => {
             const [x, y] = at(n.at);
             const r = n.radiusKm ? kmToPx(n.radiusKm) : 0;
@@ -485,22 +580,26 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />
 
       <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
-        <li className="flex items-center gap-2">
-          <Dots color="var(--color-friendly)" />
-          {briefing.factionName}
-        </li>
+        {replay.forces.length > 0 && (
+          <li className="flex items-center gap-2">
+            <Dots color="var(--color-friendly)" />
+            {briefing.factionName}
+          </li>
+        )}
         {replay.forces.some((f) => f.allegiance === 'ENEMY') && (
           <li className="flex items-center gap-2">
             <Dots color="var(--color-enemy)" />
             {briefing.otherSide ?? 'The enemy'}
           </li>
         )}
-        <li className="flex items-center gap-2">
-          <svg width="22" height="10" aria-hidden="true">
-            <path d="M3 2l5 5M8 2l-5 5M13 2l5 5M18 2l-5 5" stroke="var(--color-paper-dim)" strokeWidth="1" />
-          </svg>
-          {replay.forces.every((f) => PEACEFUL.has(f.kind)) ? 'Died' : 'Fallen, lost or sunk'}
-        </li>
+        {replay.forces.length > 0 && (
+          <li className="flex items-center gap-2">
+            <svg width="22" height="10" aria-hidden="true">
+              <path d="M3 2l5 5M8 2l-5 5M13 2l5 5M18 2l-5 5" stroke="var(--color-paper-dim)" strokeWidth="1" />
+            </svg>
+            {replay.forces.every((f) => PEACEFUL.has(f.kind)) ? 'Died' : 'Fallen, lost or sunk'}
+          </li>
+        )}
         {workKinds.length > 0 && (
           <li className="grid grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
             {workKinds.map((kind) => (
@@ -510,6 +609,36 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               </span>
             ))}
           </li>
+        )}
+        {moment.sites.some((x) => x.open) && (
+          <>
+            <li className="flex items-center gap-2">
+              <svg className="shrink-0" width="26" height="14" aria-hidden="true" fill="none" stroke="var(--color-paper)" strokeWidth="1.3">
+                <circle cx="13" cy="7" r="6" strokeDasharray="2 3" stroke="var(--color-paper-dim)" />
+                <circle cx="13" cy="7" r="3" fill="var(--color-paper)" fillOpacity="0.16" />
+              </svg>
+              People held (area = a sourced count; dashed = before, or no count)
+            </li>
+            <li className="flex items-center gap-2">
+              <svg className="shrink-0" width="26" height="12" aria-hidden="true">
+                <rect x="8" y="1" width="10" height="10" fill="#0b0c0a" stroke="var(--color-paper)" strokeWidth="1.4" />
+              </svg>
+              Killing centre: at least this many deported there to be murdered. Open square: a camp
+            </li>
+            <li className="flex items-center gap-2">
+              <svg className="shrink-0" width="26" height="10" aria-hidden="true">
+                <path d="M1 5H25" stroke="var(--color-paper-dim)" strokeDasharray="1 4" strokeLinecap="round" />
+                <rect x="10" y="3.5" width="5" height="3" fill="var(--color-paper)" />
+              </svg>
+              Transports (a symbol, not a count of trains)
+            </li>
+            <li className="flex items-center gap-2">
+              <svg className="shrink-0" width="26" height="12" aria-hidden="true">
+                <circle cx="13" cy="6" r="6" fill={ASH} fillOpacity="0.4" />
+              </svg>
+              Arrival at a killing centre, where the people were murdered. Nobody is drawn
+            </li>
+          </>
         )}
         {moment.finds.length > 0 && (
           <li className="flex items-center gap-2">
@@ -578,7 +707,9 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
         {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}{(moment.conditions.includes('BLIZZARD') || moment.conditions.includes('DRIFT')) && moment.elements?.wind?.fromDeg === undefined ? ' (where the wind came from is not recorded)' : ''}.</li>}
         {night && <li>{guns ? 'Night: lit by fire and gun flashes.' : 'Night: lit by fire.'}</li>}
         <li className="pt-1 text-[0.62rem] leading-tight opacity-80">
-          {travelling ? (
+          {replay.forces.length === 0 && replay.sites ? (
+            <>Places are where the sources put them, and every number is a source&rsquo;s. The rings, the marks on the lines and the halo are symbols, and the line between two places is not a surveyed route.</>
+          ) : travelling ? (
             <>Parties stand at the camps and places the sources name. The track between them, the figures, the look of the snow, the drift and the blizzard are a reconstruction; temperature, wind, surface, distances and stores are as recorded.</>
           ) : (
             <>

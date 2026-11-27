@@ -34,6 +34,7 @@ import {
   WEATHER_INTENSITIES,
   WEATHER_KINDS,
   type FactionBriefing,
+  SITE_KINDS,
 } from '../types/briefing';
 import { splitSentences } from './sentences';
 import { isNum, isObj, isStr, oneOf, type Obj } from './guards';
@@ -231,6 +232,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
     });
 
   if (b.legend !== undefined && !isStr(b.legend)) err('briefing.legend: say in a sentence whose telling this is and that it is not a record');
+  if (b.notice !== undefined && !isStr(b.notice)) err('briefing.notice: expected a few sentences shown before the briefing');
   if (b.otherSide !== undefined && !isStr(b.otherSide)) err('briefing.otherSide: expected a name for the party plotted as ENEMY, e.g. "The Norwegian party"');
   for (const k of ['briefingId', 'battleId', 'factionName', 'commanderTitle', 'eraSkinId', 'rootNodeId', 'editorialNote']) {
     str(b, k, 'briefing');
@@ -242,6 +244,8 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
 
   // Advisors
   const advisorRoles = new Set<string>();
+  /** Roles whose "advisor" is a document read aloud: their nodes say whom each passage records. */
+  const documentRoles = new Set<string>();
   if (!Array.isArray(b.advisors) || b.advisors.length === 0) err('briefing.advisors: expected a non-empty array');
   else
     b.advisors.forEach((a, i) => {
@@ -250,7 +254,9 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       if (!oneOf(a.role, ADVISOR_ROLES)) err(`${at}.role: invalid role`);
       else if (advisorRoles.has(a.role as string)) err(`${at}.role: duplicate advisor for ${String(a.role)}`);
       else advisorRoles.add(a.role as string);
-      for (const k of ['rank', 'name', 'post']) str(a, k, at);
+      // A document read aloud has a name and a description, and no rank.
+      for (const k of a.document === true ? ['name', 'post'] : ['rank', 'name', 'post']) str(a, k, at);
+      if (a.document === true && typeof a.rank !== 'string') err(`${at}.rank: expected a string (empty for a document)`);
       if (!isObj(a.speaker)) err(`${at}.speaker: expected { gender, accent, age }`);
       else {
         if (!oneOf(a.speaker.gender, SPEAKER_GENDERS)) err(`${at}.speaker.gender: expected one of ${SPEAKER_GENDERS.join(', ')}`);
@@ -260,6 +266,8 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
         if (typeof age !== 'number' || !Number.isInteger(age) || age < 10 || age > 100) err(`${at}.speaker.age: expected whole years, 10 to 100`);
         if (a.speaker.assumed !== undefined && typeof a.speaker.assumed !== 'boolean') err(`${at}.speaker.assumed: expected true or false`);
       }
+      if (a.document !== undefined && typeof a.document !== 'boolean') err(`${at}.document: expected true or false`);
+      if (a.document === true && isStr(a.role)) documentRoles.add(a.role);
       cite(a, at);
       portrait(a.portrait, `${at}.portrait`);
     });
@@ -302,6 +310,17 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       for (const k of ['title', 'summaryText', 'transcript']) str(n, k, at);
       if (!oneOf(n.advisorRole, ADVISOR_ROLES)) err(`${at}.advisorRole: invalid role`);
       else if (!advisorRoles.has(n.advisorRole as string)) err(`${at}.advisorRole: no advisor defined for ${String(n.advisorRole)}`);
+      const ofDocument = documentRoles.has(n.advisorRole as string);
+      if (n.records === undefined) {
+        if (ofDocument) err(`${at}.records: a document's node says whose words the passage records`);
+      } else if (!ofDocument) err(`${at}.records: only a node of a document advisor records someone`);
+      else if (!isObj(n.records)) err(`${at}.records: expected { rank, name, post }`);
+      else {
+        cite(n.records, `${at}.records`);
+        for (const k of ['name', 'post']) str(n.records, k, `${at}.records`);
+        if (typeof n.records.rank !== 'string') err(`${at}.records.rank: expected a string (may be empty)`);
+        portrait(n.records.portrait, `${at}.records.portrait`);
+      }
 
       if (key === b.rootNodeId) {
         if (n.parentId !== null) err(`${at}.parentId: root node must have parentId null`);
@@ -775,6 +794,25 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             else works.set(w.workId, w.kind !== 'WIRE' && w.kind !== 'POST' && w.kind !== 'MINEFIELD' && w.kind !== 'INUNDATION');
           });
       }
+      /** Deportation sites by id: open as the replay stands, whether a count is known, and whether people are held there. */
+      const sites = new Map<string, { open: boolean; counted: boolean; holding: boolean }>();
+      if (r.sites !== undefined) {
+        if (!Array.isArray(r.sites) || r.sites.length === 0) err('replay.sites: expected at least one site (omit it rather than leave it empty)');
+        else
+          r.sites.forEach((x, i) => {
+            const at = `replay.sites[${i}]`;
+            if (!isObj(x)) return err(`${at}: expected an object`);
+            cite(x, at);
+            str(x, 'name', at);
+            geo(x.position, `${at}.position`);
+            if (!oneOf(x.kind, SITE_KINDS)) err(`${at}.kind: expected one of ${SITE_KINDS.join(', ')}`);
+            if (x.held !== undefined && (!isNum(x.held) || x.held < 0)) err(`${at}.held: expected a number a source counts`);
+            if (x.unopened !== undefined && typeof x.unopened !== 'boolean') err(`${at}.unopened: expected true or false`);
+            if (!isStr(x.siteId)) err(`${at}.siteId: expected non-empty string`);
+            else if (sites.has(x.siteId)) err(`${at}.siteId: duplicate "${x.siteId}"`);
+            else sites.set(x.siteId, { open: x.unopened !== true, counted: x.held !== undefined, holding: x.kind === 'GHETTO' || x.kind === 'TRANSIT_CAMP' || x.kind === 'COMMUNITY' });
+          });
+      }
       const cover = (v: unknown, at: string) => {
         if (!isStr(v) || !works.has(v)) err(`${at}: unknown work "${String(v)}"`);
         else if (!works.get(v)) err(`${at}: nothing can be put into "${v}" (wire, a post, a minefield or flooded ground)`);
@@ -792,7 +830,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       const acted = new Set<string>();
       const counted = new Set<string>();
       const membersOf = new Map<string, string[]>();
-      if (!Array.isArray(r.forces) || r.forces.length === 0) err('replay.forces: expected at least one force');
+      if (!Array.isArray(r.forces) || (r.forces.length === 0 && r.sites === undefined)) err('replay.forces: expected at least one force (a replay of a deportation may have only sites)');
       else
         r.forces.forEach((f, i) => {
           const at = `replay.forces[${i}]`;
@@ -1084,12 +1122,33 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                 else line(e.front, `${eat}.front`);
                 if (e.radiusKm !== undefined && (!isNum(e.radiusKm) || e.radiusKm <= 0)) err(`${eat}.radiusKm: expected a positive number`);
                 if (e.force !== undefined) need('force', 'ON');
+              } else if (kind === 'OPEN' || kind === 'CLOSE') {
+                const x = isStr(e.site) ? sites.get(e.site) : undefined;
+                if (!x) err(`${eat}.site: unknown site "${String(e.site)}"`);
+                else if (kind === 'OPEN') {
+                  if (x.open) err(`${eat}.site: "${String(e.site)}" is already on the chart (mark it unopened to bring it on later)`);
+                  x.open = true;
+                } else if (!x.open) err(`${eat}.site: "${String(e.site)}" has not been opened`);
+              } else if (kind === 'DEPORT') {
+                const from = isStr(e.site) ? sites.get(e.site) : undefined;
+                const to = isStr(e.toSite) ? sites.get(e.toSite) : undefined;
+                if (!from) err(`${eat}.site: unknown site "${String(e.site)}"`);
+                else if (!from.open) err(`${eat}.site: "${String(e.site)}" has not been opened`);
+                else if (!from.holding) err(`${eat}.site: transports leave a ghetto, a transit camp or a community`);
+                if (!to) err(`${eat}.toSite: unknown site "${String(e.toSite)}"`);
+                else if (!to.open) err(`${eat}.toSite: "${String(e.toSite)}" has not been opened`);
+                if (e.site === e.toSite) err(`${eat}: a transport goes somewhere else`);
+                if (e.count !== undefined && (!isNum(e.count) || e.count <= 0)) err(`${eat}.count: expected a number a source counts`);
+                if (e.remaining !== undefined && (!isNum(e.remaining) || e.remaining < 0)) err(`${eat}.remaining: expected a number a source counts`);
+                if (e.remaining !== undefined && from && !from.counted) err(`${eat}.remaining: "${String(e.site)}" has no sourced count to come down from (give the site held)`);
+                if (e.via !== undefined) { if (!Array.isArray(e.via)) err(`${eat}.via: expected a list of places`); else e.via.forEach((p, n) => geo(p, `${eat}.via[${n}]`)); }
               } else if (kind === 'WRECK' || kind === 'DIG') {
                 if (!isStr(e.work) || !works.has(e.work)) err(`${eat}.work: unknown work "${String(e.work)}"`);
                 const allowed = kind === 'WRECK' ? ['BATTERED', 'LEVELLED'] : ['UNFINISHED', 'INTACT'];
                 if (kind === 'WRECK' ? !oneOf(e.state, allowed) : e.state !== undefined && !oneOf(e.state, allowed)) err(`${eat}.state: a ${kind} takes ${allowed.join(' or ')}`);
                 if (e.force !== undefined) need('force', 'ON');
               }
+              if (kind !== 'DEPORT' && kind !== 'OPEN' && kind !== 'CLOSE') for (const key of ['site', 'toSite', 'count']) if (e[key] !== undefined) err(`${eat}.${key}: only a DEPORT (or, for site, an OPEN or CLOSE) takes one`);
               if (e.into !== undefined && kind !== 'ENTER' && kind !== 'MOVE') err(`${eat}.into: only ENTER and MOVE put a force into a work`);
               if (kind !== 'ENTER') for (const key of ['outOf', 'by']) if (e[key] !== undefined) err(`${eat}.${key}: only an ENTER takes one`);
             }

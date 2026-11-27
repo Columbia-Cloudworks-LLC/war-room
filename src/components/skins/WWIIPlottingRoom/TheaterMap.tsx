@@ -743,7 +743,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
       {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}
 
-      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
+      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
     </div>
   );
 }
@@ -954,7 +954,7 @@ function WeatherCaption({ picture, frame, raised }: { picture: WeatherPicture; f
   );
 }
 
-function Legend({ attribution, herd = false, weather, works = [], other, plotted }: { attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
+function Legend({ attribution, herd = false, weather, works = [], other, plotted, document = false }: { /** The briefing is a document read aloud: the chart is not a battle's, so it lists only what it plots. */ document?: boolean; attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
   const workKinds = [...new Set(works.map((w) => w.kind))] as WorkKind[];
   const sheets = [...new Set(works.flatMap((w) => (w.basis === 'SURVEYED' && w.tracedFrom ? [w.tracedFrom] : [])))];
   const drawn = works.some((w) => w.basis === 'RECONSTRUCTED');
@@ -968,12 +968,13 @@ function Legend({ attribution, herd = false, weather, works = [], other, plotted
   );
   return (
     <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
-      {row('var(--color-friendly)', 'Own forces')}
+      {row('var(--color-friendly)', document ? 'Own side: offices and seats' : 'Own forces')}
+      {document && plotted?.has('NEUTRAL') && row('var(--color-neutral)', 'As the document gives it: places and figures')}
       {/* A briefing that names its other side is not a battle's: it lists only what its chart plots. */}
-      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, located`)}
-      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, probable`, '7 4')}
-      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, unconfirmed`, '2 4')}
-      {(!other || plotted?.has('NOTIONAL')) && row('var(--color-notional)', 'Notional (cover plan)', '5 3')}
+      {(!(other || document) || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, located`)}
+      {(!(other || document) || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, probable`, '7 4')}
+      {(!(other || document) || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, unconfirmed`, '2 4')}
+      {(!(other || document) || plotted?.has('NOTIONAL')) && row('var(--color-notional)', 'Notional (cover plan)', '5 3')}
       {herd && (
         <li className="flex items-center gap-2">
           <svg width="22" height="12" aria-hidden="true">

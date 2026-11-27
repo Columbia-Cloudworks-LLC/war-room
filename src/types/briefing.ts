@@ -53,12 +53,14 @@ export const OVERLAY_TYPES = [
   'SEA_LANES',
   'HARBOUR_WORKS',
   'FIELD_WORKS',
+  'STATISTICS', // figures a document tables by country or district, plotted where each applies
 ] as const;
 export type OverlayType = (typeof OVERLAY_TYPES)[number];
 
 /** Basemaps a skin knows how to draw. Add an id here when you add geometry. */
 export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST', 'NORTH_CHINA_FRONTIER',
   'ROSS_BARRIER_TO_POLE',
+  'OCCUPIED_EUROPE',
 ] as const;
 export type TheaterId = (typeof THEATER_IDS)[number];
 
@@ -164,6 +166,11 @@ export interface BattleManifest {
    * Written by `npm run make:sides`; never edited by hand.
    */
   sides?: BattleSide[];
+  /**
+   * A few words for a chip on the card when the scenario is not a battle and a reader should know
+   * so before opening it ("Genocide: the planning"). The briefing itself carries `notice`.
+   */
+  subject?: string;
 }
 
 // ---------------------------------------------------------------------------
@@ -183,6 +190,21 @@ export interface AdvisorProfile extends Cited {
    */
   speaker: SpeakerTraits;
   /** A real likeness from an archive; skins draw a plain silhouette without one. */
+  portrait?: Portrait;
+  /**
+   * This "advisor" is a document read aloud (the minutes of a meeting), not a person: `name` is
+   * what the document is called, `post` what it is, and `speaker` is a staging choice of voice,
+   * which skins say. Each of its nodes names in `records` the person whose words it sets down.
+   */
+  document?: boolean;
+}
+
+/** The person whose words or position a document's passage sets down (`BriefingNode.records`). */
+export interface RecordedPerson extends Cited {
+  rank: string;
+  name: string;
+  /** Office on the date, as on a door. */
+  post: string;
   portrait?: Portrait;
 }
 
@@ -289,6 +311,12 @@ export interface BriefingNode extends Cited {
    * What each rests on is in the node's `sourceIds` and the `editorialNote`.
    */
   inferred?: { sentence: number; by: InferenceSource }[];
+  /**
+   * Only on a node of a `document` advisor: whose words this passage of the document records.
+   * Skins head the report with this person and say the document is speaking, not they.
+   * The portrait is written by `npm run stage` from research/<id>/portraits.json (`records`).
+   */
+  records?: RecordedPerson;
   /**
    * What the advisor shows while speaking: exactly one beat per sentence of
    * `transcript`, in order (sentences as `splitSentences` cuts them). Optional
@@ -867,7 +895,7 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              of the replay. For a battle known from its finds: the find is the record, and whatever is
  *              then played over it is a reading
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
@@ -957,6 +985,29 @@ export interface Gauge {
   clear?: boolean;
 }
 
+/**
+ * A place people were held in or sent to, in a replay that tells a deportation (owner's decision,
+ * November 2026, for the Wannsee briefing). GHETTO, TRANSIT_CAMP and COMMUNITY (the Jews of a town
+ * or a country, where no ghetto was made) are where transports left from; KILLING_CENTRE and CAMP
+ * are where they went. Nobody is drawn: a holding place is a ring whose area is the number a source
+ * counts there, a transport is a mark moving along the line, and a killing centre keeps a count of
+ * those a source says were sent to it. Every name, place, date and number needs a claim; the line a
+ * transport is drawn along is approximate unless its `via` is sourced, and skins say so.
+ */
+export const SITE_KINDS = ['GHETTO', 'TRANSIT_CAMP', 'COMMUNITY', 'KILLING_CENTRE', 'CAMP'] as const;
+export type SiteKind = (typeof SITE_KINDS)[number];
+
+export interface ReplaySite extends Cited {
+  siteId: string;
+  kind: SiteKind;
+  name: string;
+  position: GeoPoint;
+  /** How many people a source counts there as the replay opens (or when the site is opened). */
+  held?: number;
+  /** Not yet there as the replay opens: an OPEN event brings it onto the chart. */
+  unopened?: boolean;
+}
+
 /** One thing that happens during a shot. Which fields it takes depends on `kind` (see `REPLAY_EVENT_KINDS`). */
 export interface ReplayEvent {
   kind: ReplayEventKind;
@@ -999,10 +1050,16 @@ export interface ReplayEvent {
   /** FIRE, and BOMBARD (ARTILLERY, HEAVY_ARTILLERY, MORTARS, GAS_SHELLS, NAVAL_GUNS, BOMBS or ROCKETS; absent = ARTILLERY). */
   weapon?: ReplayWeapon;
   /** CAMP: where, when not where the force stands. */
-  /** LOSS: how many are left, when a source counts them. */
+  /** LOSS: how many are left, when a source counts them. DEPORT: how many a source counts left at the site afterwards. */
   remaining?: number;
   /** LOSS, when no source counts them. */
   severity?: ReplaySeverity;
+  /** DEPORT: the site (`ReplaySite.siteId`) the transports leave. OPEN, CLOSE: the site. */
+  site?: string;
+  /** DEPORT: the site they are sent to. */
+  toSite?: string;
+  /** DEPORT: how many people, when a source counts them. It is added to what the destination has received, which skins print as a floor ("at least"); it is never subtracted from the site left, whose ring changes only with `remaining`. */
+  count?: number;
   /** DESTROY. */
   how?: ReplayEnd;
   /** FALL: who, e.g. "Brigadier General Armistead". */
@@ -1120,6 +1177,8 @@ export interface Replay {
    * is SURVEYED from a named period map or RECONSTRUCTED along sourced places, and the skin says which.
    */
   works?: ReplayWork[];
+  /** The places people were held in and sent to, in a replay that tells a deportation. */
+  sites?: ReplaySite[];
   /** The tidal shores the action crosses: the skin draws the water between their lines where `tide` puts it. */
   shores?: Shore[];
   /**
@@ -1179,6 +1238,13 @@ export interface FactionBriefing {
    * in the debrief, and word the debrief as a story's outcome, not a fact's.
    */
   legend?: string;
+  /**
+   * A few sentences a reader must have before the briefing begins, when the subject needs it: what
+   * this scenario is, what the chair they are about to sit in was, and what the record is. Skins
+   * show it before the briefing and above the debrief. Not a place for facts that need a source
+   * beyond those the briefing already cites.
+   */
+  notice?: string;
   /** Sourcing caveat shown in the UI, e.g. that dialogue is reconstructed. */
   editorialNote: string;
   /** Every source cited anywhere in this briefing, and nothing uncited. */

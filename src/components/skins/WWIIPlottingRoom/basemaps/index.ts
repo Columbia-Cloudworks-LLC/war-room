@@ -5,6 +5,7 @@ import { CARMEL_RIDGE } from './carmelRidge';
 import { CENTRAL_EUROPE } from './centralEurope';
 import { DON_VOLGA } from './donVolga';
 import { EASTERN_FRONT } from './easternFront';
+import { OCCUPIED_EUROPE } from './occupiedEurope';
 import { ENGLISH_CHANNEL } from './englishChannel';
 import { GUADALCANAL } from './guadalcanal';
 import { ITALIA } from './italia';
@@ -34,6 +35,7 @@ export const BASEMAPS: Record<TheaterId, Basemap> = {
   SOLOMON_ISLANDS,
   CENTRAL_EUROPE,
   EASTERN_FRONT,
+  OCCUPIED_EUROPE,
   SOUTHERN_RUSSIA,
   DON_VOLGA,
   STALINGRAD,

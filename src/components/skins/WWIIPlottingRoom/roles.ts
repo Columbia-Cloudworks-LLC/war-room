@@ -15,4 +15,5 @@ export const OVERLAY_LABEL: Record<OverlayType, string> = {
   SEA_LANES: 'Convoy routes',
   HARBOUR_WORKS: 'Harbour works',
   FIELD_WORKS: 'Field works',
+  STATISTICS: 'Figures as tabled',
 };

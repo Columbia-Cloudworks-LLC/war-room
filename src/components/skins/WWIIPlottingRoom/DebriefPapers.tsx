@@ -35,6 +35,8 @@ export function DebriefPapers({ briefing, committed, stacked = false }: { briefi
       <InferenceMark inference={committed.inference} className="ml-2" />
     </p>
 
+    {briefing.notice && <p className="mt-4 max-w-[68ch] border-l-2 border-lamp pl-3 font-type text-sm leading-[1.7] text-paper">{briefing.notice}</p>}
+
     {briefing.legend && (
       <p className="mt-4 max-w-[68ch] font-type text-sm leading-[1.7] text-paper-dim">
         <LegendMark legend={briefing.legend} className="mr-2" />

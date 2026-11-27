@@ -176,7 +176,10 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                   .map((fs) => {
                     const live = fs.index === index;
                     const adv = fs.shot.advice;
-                    const who = adv && briefing.advisors.find((a) => a.role === adv.advisorRole);
+                    // A document's advice is headed by the person that passage records, as its report was.
+                    const spoke = adv && briefing.advisors.find((a) => a.role === adv.advisorRole);
+                    const recorded = adv && spoke?.document ? briefing.nodes[adv.nodeId]?.records : undefined;
+                    const who = spoke && (recorded ? { ...spoke, rank: recorded.rank, name: recorded.name, portrait: recorded.portrait } : spoke);
                     return (
                       <li key={fs.index} ref={live ? now : undefined} className={`transition-opacity duration-500 ${live ? '' : 'opacity-45'}`}>
                         <p className={`font-type leading-[1.65] text-paper ${live ? 'text-[1.02rem]' : 'text-sm'}`}>
@@ -197,7 +200,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                                 </span>
                               </figcaption>
                               <blockquote className="mt-1 font-type text-sm leading-snug text-paper-dim">“{adv.said}”</blockquote>
-                              <p className="mt-0.5 font-type text-[0.7rem] text-paper-dim/75">In the briefing: {briefing.nodes[adv.nodeId]?.title}</p>
+                              <p className="mt-0.5 font-type text-[0.7rem] text-paper-dim/75">{recorded ? 'As the document records him. ' : ''}In the briefing: {briefing.nodes[adv.nodeId]?.title}</p>
                             </div>
                           </figure>
                         )}

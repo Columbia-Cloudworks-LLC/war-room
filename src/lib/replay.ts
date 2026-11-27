@@ -1,4 +1,5 @@
-import type { Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
+import type {
+  ReplaySite, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
 import { splitSentences } from './sentences';
 
 /**
@@ -158,6 +159,27 @@ export interface Trail {
   p: number;
 }
 
+/** A holding place or a destination as it stands. */
+export interface SiteMoment {
+  site: ReplaySite;
+  /** On the chart yet. */
+  open: boolean;
+  /** Closed or emptied for good. */
+  closed: boolean;
+  /** People a source counts there now; undefined when no count is known. */
+  held?: number;
+  /** The largest count it has had, for a ghost ring that shows what is gone. */
+  peak?: number;
+  /** People that sources count as sent here so far. */
+  received: number;
+  /** True once a transport came whose number no source gives: `received` is then a floor. */
+  uncounted: boolean;
+  /** 0 to 1 while a transport is arriving in this shot, else 0. */
+  arriving: number;
+  /** 0 to 1 through the shot it opened or closed in; 1 afterwards. */
+  change: number;
+}
+
 export interface ActiveEvent {
   event: ReplayEvent;
   /** Progress through the event, 0 to 1. */
@@ -196,6 +218,8 @@ export interface ReplayMoment {
   /** Temperature, wind and surface as last recorded in this scene. */
   elements?: Elements;
   gauges: Gauge[];
+  /** Holding places and destinations of a deportation, in the replay's order. */
+  sites: SiteMoment[];
   /** Where the tide stands on the replay's shores, 0 (low water) to 1 (high water); undefined when the replay says nothing of it. */
   tide?: number;
 }
@@ -291,6 +315,7 @@ interface State {
   tracks: Map<string, Track>;
   roster: RosterEntry[];
   gauges: Gauge[];
+  sites: Map<string, SiteMoment>;
 }
 
 /** Kinds that leave a track behind them. */
@@ -313,7 +338,9 @@ function opening(replay: Replay): State {
   const works = new Map<string, WorkMoment>();
   for (const w of replay.works ?? []) works.set(w.workId, { work: w, built: !w.unbuilt, state: w.state ?? 'INTACT', was: w.state ?? 'INTACT', change: 1 });
   const roster = replay.forces.flatMap((f) => (f.members ?? []).map((name): RosterEntry => ({ forceId: f.forceId, name, fates: [], gone: false })));
-  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [] };
+  const sites = new Map<string, SiteMoment>();
+  for (const x of replay.sites ?? []) sites.set(x.siteId, { site: x, open: !x.unopened, closed: false, held: x.unopened ? undefined : x.held, peak: x.unopened ? undefined : x.held, received: 0, uncounted: false, arriving: 0, change: 1 });
+  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [], sites };
 }
 
 function copy(s: State): State {
@@ -337,6 +364,7 @@ function copy(s: State): State {
     tracks: new Map(s.tracks),
     roster: s.roster.map((r) => ({ ...r, fates: [...r.fates] })),
     gauges: [...s.gauges],
+    sites: new Map([...s.sites].map(([id, x]) => [id, { ...x, arriving: 0, change: 1 }])),
   };
 }
 
@@ -536,10 +564,43 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         }
         break;
       }
+      case 'OPEN': {
+        const x = e.site ? s.sites.get(e.site) : undefined;
+        if (x) {
+          x.open = true;
+          x.change = p;
+          if (x.held === undefined) x.held = x.site.held;
+          if (x.held !== undefined) x.peak = Math.max(x.peak ?? 0, x.held);
+        }
+        break;
+      }
+      case 'CLOSE': {
+        const x = e.site ? s.sites.get(e.site) : undefined;
+        if (x) {
+          x.closed = p >= 1;
+          x.change = p;
+        }
+        break;
+      }
+      case 'DEPORT': {
+        const from = e.site ? s.sites.get(e.site) : undefined;
+        const to = e.toSite ? s.sites.get(e.toSite) : undefined;
+        // The ring shrinks as the transports leave; the count at the far end grows as they arrive, a little behind.
+        const left = easeInOut(clamp01(p / 0.8));
+        const come = easeInOut(clamp01((p - 0.2) / 0.8));
+        // The ring comes down only to a number a source counts as left: a subtraction of our own would print a figure no source gives.
+        if (from && from.held !== undefined && e.remaining !== undefined) from.held = lerp(from.held, e.remaining, left);
+        if (to) {
+          if (e.count !== undefined) to.received += e.count * come;
+          else to.uncounted = true;
+          if (running && p > 0.2) to.arriving = Math.max(to.arriving, clamp01((p - 0.2) / 0.8));
+        }
+        break;
+      }
       default:
         break;
     }
-    if (running && (e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE'))
+    if (running && (e.kind === 'DEPORT' || e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE'))
       s.active.push({ event: e, p, key: ekey });
   }
   for (const g of shot.gauges ?? []) {
@@ -639,6 +700,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
     roster: s.roster,
     elements: elementsAt(shots, fs),
     gauges: s.gauges,
+    sites: [...s.sites.values()],
     tide: tideAt(shots, fs, u),
   };
 }
@@ -646,7 +708,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
 /** The field as the replay opens, before any shot. */
 export function openingMoment(replay: Replay): ReplayMoment {
   const s = opening(replay);
-  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.shots[0]?.conditions ?? replay.scenes[0]?.conditions ?? [], camps: [], tracks: [], roster: s.roster, gauges: [], tide: replay.scenes[0]?.tide };
+  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.shots[0]?.conditions ?? replay.scenes[0]?.conditions ?? [], camps: [], tracks: [], roster: s.roster, gauges: [], sites: [...s.sites.values()], tide: replay.scenes[0]?.tide };
 }
 
 /**
@@ -667,6 +729,10 @@ export function shotExtent(replay: Replay, index: number): GeoPoint[] {
     for (const p of [e.to, e.kind === 'BOMBARD' ? undefined : e.from, e.at, ...(e.via ?? []), ...(e.front ?? [])]) if (p) points.push(p);
     const work = e.work ? replay.works?.find((w) => w.workId === e.work) : undefined;
     if (work) points.push(...(work.path ?? work.paths?.flat() ?? (work.position ? [work.position] : [])));
+    for (const id of [e.site, e.toSite]) {
+      const site = id ? replay.sites?.find((x) => x.siteId === id) : undefined;
+      if (site) points.push(site.position);
+    }
   }
   const standing = (m: ReplayMoment, only: boolean) => m.forces.filter((f) => f.status !== 'OFF' && (!only || ids.has(f.force.forceId))).flatMap((f) => [f.pose.position, ...(f.pose.front ?? [])]);
   const named = [...standing(a, true), ...standing(b, true), ...points];

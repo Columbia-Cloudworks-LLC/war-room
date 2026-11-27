@@ -1,0 +1,277 @@
+{
+  "comment": "Big rivers for the OCCUPIED_EUROPE basemap (the Atlantic to the Volga, 1942). Natural Earth 10m centerlines (public domain): modern courses; where a river now runs through a later reservoir the line is the reservoir centerline and the reservoir is not drawn. Selectors for the eastern and central rivers are those of EASTERN_FRONT and CENTRAL_EUROPE. Printed names are English forms. No contours, roads or railways at this scale: railways are replay data, sourced.",
+  "theaterId": "OCCUPIED_EUROPE",
+  "bounds": {
+    "west": -12,
+    "east": 50,
+    "south": 35,
+    "north": 62
+  },
+  "pad": 0.6,
+  "tolerance": 240,
+  "fill": true,
+  "rivers": [
+    {
+      "name": "Vistula",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Vistula"
+        }
+      ]
+    },
+    {
+      "name": "Bug",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Bug",
+          "within": [
+            20,
+            49.5,
+            25.5,
+            53
+          ]
+        }
+      ],
+      "note": "The Western Bug, source near Lwów to the Narew/Vistula above Modlin."
+    },
+    {
+      "name": "Oder",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Oder"
+        }
+      ]
+    },
+    {
+      "name": "Elbe",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Elbe"
+        }
+      ]
+    },
+    {
+      "name": "Rhine",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Rhine",
+          "riverOnly": true
+        },
+        {
+          "name": "Rhein",
+          "riverOnly": true
+        },
+        {
+          "name": "Rhin",
+          "riverOnly": true
+        }
+      ],
+      "note": "Natural Earth labels its reaches Rhine, Rhein and Rhin; ends at the Waal near Gorinchem; the crossing of Lake Constance is left out."
+    },
+    {
+      "name": "Danube",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Danube"
+        }
+      ]
+    },
+    {
+      "name": "Niemen",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Nemunas"
+        },
+        {
+          "layer": "europe",
+          "rivernum": 403383,
+          "within": [
+            23.5,
+            53,
+            27.5,
+            55
+          ]
+        }
+      ],
+      "note": "Below Kaunas from the world layer; the upper course (Stolpce, Grodno) is the europe layer's rivernum 403383, which Natural Earth mislabels 'Usha' (a tributary)."
+    },
+    {
+      "name": "Dnieper",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Dnieper"
+        },
+        {
+          "name": "Dnepre"
+        }
+      ],
+      "note": "World layer reaches labelled Dnipro (River and Lake Centerline through the modern reservoirs) plus the upper course labelled Dnepre."
+    },
+    {
+      "name": "Western Dvina",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Zapadnaya Dvina"
+        },
+        {
+          "layer": "europe",
+          "name": "Daugava",
+          "within": [
+            31.5,
+            56.5,
+            32.5,
+            57.5
+          ]
+        }
+      ],
+      "note": "World layer course plus the europe layer's headwater reach."
+    },
+    {
+      "name": "Don",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Don",
+          "within": [
+            37,
+            46.5,
+            45,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Volga",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Volga"
+        }
+      ],
+      "note": "Whole course inside the frame, source to Astrakhan; reservoir centerlines on most of it."
+    },
+    {
+      "name": "Dniester",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Dniester"
+        }
+      ]
+    },
+    {
+      "name": "Pripyat",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Pripyat"
+        }
+      ]
+    },
+    {
+      "name": "Southern Bug",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Southern Bug"
+        }
+      ]
+    },
+    {
+      "name": "Narew",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "Narew"
+        }
+      ]
+    },
+    {
+      "name": "San",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "layer": "europe",
+          "name": "San"
+        }
+      ]
+    },
+    {
+      "name": "Warta",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Warta"
+        }
+      ]
+    },
+    {
+      "name": "Seine",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Seine"
+        }
+      ]
+    },
+    {
+      "name": "Loire",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Loire"
+        }
+      ]
+    },
+    {
+      "name": "Rhône",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Rhône"
+        }
+      ]
+    },
+    {
+      "name": "Po",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "Po"
+        }
+      ]
+    }
+  ]
+}

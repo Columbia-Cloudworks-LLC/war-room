@@ -277,12 +277,24 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
                 {briefing.legend}
               </p>
             )}
-            <p className="mt-4 font-type text-sm leading-[1.7] text-paper">
+            {briefing.notice && (
+              <p className="mt-4 border-l-2 border-lamp pl-3 font-type text-sm leading-[1.7] text-paper" data-notice>
+                {briefing.notice}
+              </p>
+            )}
+            {briefing.advisors.every((a) => a.document) ? (
+              <p className="mt-4 font-type text-sm leading-[1.7] text-paper">
+                You are the {briefing.commanderTitle}. You hear the meeting as {briefing.advisors[0]?.name.charAt(0).toLowerCase()}{briefing.advisors[0]?.name.slice(1)} set it down: each passage is headed by the man it records. Follow up on anything
+                underlined, and say what your office says when you are ready. The map shows only what the document puts before the room.
+              </p>
+            ) : (
+              <p className="mt-4 font-type text-sm leading-[1.7] text-paper">
               You are the {briefing.commanderTitle}. {briefing.advisors.every((a) => a.speaker.assumed) ? (briefing.advisors.length === 1 ? 'One of your people is' : `${briefing.advisors.length} of your people are`) : briefing.advisors.length === 1 ? 'One staff officer is' : `${briefing.advisors.length} staff officers are`} waiting to report. Hear them, follow
               up on anything underlined, and give your order when you are ready. {briefing.legend ? 'The map shows only what your side believes in the story.' : 'The map shows only what your staff believe.'}
             </p>
+            )}
             <ul className="mt-4 space-y-1 font-type text-sm text-paper-dim">
-              {briefing.advisors.map((a) => (
+              {briefing.advisors.filter((a) => !a.document).map((a) => (
                 <li key={a.role} className="flex items-baseline gap-2">
                   <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: ROLE_META[a.role].color }} />
                   {a.rank} {a.name}, {a.post}

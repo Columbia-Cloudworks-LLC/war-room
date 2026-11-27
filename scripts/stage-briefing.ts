@@ -61,6 +61,8 @@ export interface PortraitsFile {
   flag?: FactionFlag;
   /** Keyed by advisor role; a role left out shows a silhouette. */
   advisors: Partial<Record<AdvisorRole, Portrait>>;
+  /** Keyed by node id: the likeness of the person a document's passage records (`BriefingNode.records`). */
+  records?: Record<string, Portrait>;
 }
 
 /**
@@ -210,7 +212,17 @@ const cites: { what: string; sourceIds: string[] }[] = [
 delete briefing.commander;
 delete briefing.flag;
 for (const a of briefing.advisors) delete a.portrait;
+for (const n of Object.values(briefing.nodes)) if (n.records) delete n.records.portrait;
 if (portraits) {
+  for (const [nodeId, p] of Object.entries(portraits.records ?? {})) {
+    const n = briefing.nodes[nodeId];
+    if (!n?.records) problems.push(`portraits.json records.${nodeId}: no such node, or it records nobody`);
+    else {
+      n.records.portrait = p;
+      cites.push({ what: `${nodeId} recorded person's portrait`, sourceIds: p.sourceIds ?? [] });
+      if (!existsSync(resolve(ROOT, 'public', p.image.file))) problems.push(`portraits.json: public/${p.image.file} does not exist`);
+    }
+  }
   if (portraits.briefingId !== id) problems.push(`portraits.json is for "${portraits.briefingId}", not "${id}"`);
   if (portraits.commander) {
     briefing.commander = portraits.commander;

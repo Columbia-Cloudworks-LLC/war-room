@@ -52,6 +52,7 @@ function tasksFor(briefing: FactionBriefing): Promise<unknown>[] {
   for (const x of briefing.exhibits ?? []) if (x.image) files.add(x.image.file);
   if (briefing.commander?.portrait) files.add(briefing.commander.portrait.image.file);
   for (const a of briefing.advisors) if (a.portrait) files.add(a.portrait.image.file);
+  for (const n of Object.values(briefing.nodes)) if (n.records?.portrait) files.add(n.records.portrait.image.file);
   if (briefing.flag) files.add(briefing.flag.image.file);
   // Chrome fetches its list of voices only when first asked; ask now so the first report is cast without a wait.
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.getVoices();
