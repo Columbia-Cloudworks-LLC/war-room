@@ -48,7 +48,8 @@
   "setting": {
     "location": "Le Caillou farm, on the Brussels road",
     "localTime": "about eight o'clock in the morning",
-    "dateLabel": "18 June 1815"
+    "dateLabel": "18 June 1815",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "BELGIAN_BRABANT",
@@ -2697,7 +2698,12 @@
               "nam_waterloo"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T06:00",
+          "to": "1815-06-18T13:00",
+          "approximate": true
+        }
       },
       {
         "title": "D'Erlon's attack",
@@ -3106,7 +3112,12 @@
               "ropes_campaign"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T13:00",
+          "to": "1815-06-18T15:00",
+          "approximate": true
+        }
       },
       {
         "title": "The cavalry and La Haye Sainte",
@@ -3122,7 +3133,7 @@
         "shots": [
           {
             "text": "About four o'clock the cannonade grew violent in the extreme. Ney took movements behind the ridge for the start of a retreat, and led Milhaud's cuirassiers and the light cavalry of the Guard towards the slope, some 5,000 horsemen.",
-            "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's.",
+            "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's. Houssaye has some battalions of the first line fall back a hundred paces to shelter behind the edge of the plateau; he does not say which, and the chart draws the whole line between the roads stepping back.",
             "events": [
               {
                 "kind": "BURN",
@@ -3171,6 +3182,48 @@
                 "severity": "LIGHT",
                 "start": 0.2,
                 "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "alten",
+                "to": {
+                  "lat": 50.680657,
+                  "lon": 4.408014
+                },
+                "front": [
+                  {
+                    "lat": 50.680295,
+                    "lon": 4.4052
+                  },
+                  {
+                    "lat": 50.6809,
+                    "lon": 4.410973
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.25,
+                "end": 0.7
+              },
+              {
+                "kind": "MOVE",
+                "force": "maitland",
+                "to": {
+                  "lat": 50.67841,
+                  "lon": 4.401657
+                },
+                "front": [
+                  {
+                    "lat": 50.677376,
+                    "lon": 4.399671
+                  },
+                  {
+                    "lat": 50.679671,
+                    "lon": 4.403641
+                  }
+                ],
+                "pace": "WITHDRAW",
+                "start": 0.3,
+                "end": 0.75
               }
             ],
             "sourceIds": [
@@ -3183,6 +3236,17 @@
             "text": "The English infantry formed squares, set like a chessboard, and their gunners fired to the last and ran into them. Reille had said it that morning: well posted and attacked from the front, this infantry was not to be broken.",
             "caveat": "Houssaye counts twenty battalions in square between the Nivelles and Charleroi roads. Shaw Kennedy, whose division formed oblongs, says the gunners of two batteries sheltered in them.",
             "events": [
+              {
+                "kind": "FORM",
+                "forces": [
+                  "maitland",
+                  "alten"
+                ],
+                "formation": "SQUARE",
+                "count": 20,
+                "start": 0,
+                "end": 0.35
+              },
               {
                 "kind": "FIRE",
                 "force": "alten",
@@ -3224,6 +3288,15 @@
                 "severity": "LIGHT",
                 "start": 0.3,
                 "end": 1
+              },
+              {
+                "kind": "CLASH",
+                "forces": [
+                  "milhaud",
+                  "alten"
+                ],
+                "start": 0.5,
+                "end": 1
               }
             ],
             "advice": {
@@ -3231,6 +3304,13 @@
               "nodeId": "ops_english",
               "said": "Well posted and attacked from the front, I consider the English infantry to be impregnable",
               "verdict": "BORNE_OUT"
+            },
+            "frame": {
+              "center": {
+                "lat": 50.6776,
+                "lon": 4.4056
+              },
+              "spanKm": 1.25
             },
             "sourceIds": [
               "houssaye_1815",
@@ -3240,7 +3320,7 @@
           },
           {
             "text": "The cuirassiers took the guns, with no horses to draw them off and no spikes to disable them. They rode round the squares and could not break them, and the enemy's cavalry drove them back down the slope.",
-            "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful.",
+            "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful. Houssaye has the horsemen, unable to pierce the first squares, pass to their right and left under cross fire and charge the squares of the second line.",
             "events": [
               {
                 "kind": "CLASH",
@@ -3277,6 +3357,13 @@
                 "end": 1
               }
             ],
+            "frame": {
+              "center": {
+                "lat": 50.6788,
+                "lon": 4.4052
+              },
+              "spanKm": 1
+            },
             "sourceIds": [
               "houssaye_1815",
               "kennedy_notes",
@@ -3388,6 +3475,13 @@
                 "allegiance": "FRIENDLY"
               }
             ],
+            "frame": {
+              "center": {
+                "lat": 50.6768,
+                "lon": 4.4046
+              },
+              "spanKm": 1.45
+            },
             "sourceIds": [
               "houssaye_1815",
               "kennedy_notes"
@@ -3514,7 +3608,12 @@
               "houssaye_1815"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T16:00",
+          "to": "1815-06-18T18:30",
+          "approximate": true
+        }
       },
       {
         "title": "Plancenoit",
@@ -3807,7 +3906,12 @@
               "clausewitz_1815"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T16:30",
+          "to": "1815-06-18T19:00",
+          "approximate": true
+        }
       },
       {
         "title": "The Guard",
@@ -3832,6 +3936,16 @@
               "spanKm": 2.6
             },
             "events": [
+              {
+                "kind": "FORM",
+                "forces": [
+                  "maitland",
+                  "alten"
+                ],
+                "formation": "LINE",
+                "start": 0,
+                "end": 0.3
+              },
               {
                 "kind": "BURN",
                 "at": {
@@ -3996,7 +4110,12 @@
               "kennedy_notes"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T19:00",
+          "to": "1815-06-19T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The rout",
@@ -4375,7 +4494,12 @@
               "chesney_lectures"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1815-06-18T20:00",
+          "to": "1815-06-18T21:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

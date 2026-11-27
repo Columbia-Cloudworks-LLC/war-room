@@ -666,6 +666,42 @@
    "lon": 4.416999,
    "label": "The field at dusk",
    "from": "derived: 350 m north and 250 m east of La Belle Alliance (camera only); formation and track are approximate"
+  },
+  "mai_b": {
+   "lat": 50.67841,
+   "lon": 4.401657,
+   "label": "Maitland's Guards behind the crest",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
+  },
+  "vbb_m": {
+   "lat": 50.677376,
+   "lon": 4.399671,
+   "label": "Behind the Ohain road",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
+  },
+  "vbb_l": {
+   "lat": 50.679671,
+   "lon": 4.403641,
+   "label": "Behind the Ohain road",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
+  },
+  "alt_b": {
+   "lat": 50.680657,
+   "lon": 4.408014,
+   "label": "Alten's division behind the crest",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
+  },
+  "vbb_e": {
+   "lat": 50.680295,
+   "lon": 4.4052,
+   "label": "Behind the Ohain road",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
+  },
+  "rlb_e": {
+   "lat": 50.6809,
+   "lon": 4.410973,
+   "label": "Behind the Ohain road",
+   "from": "derived: about 75 m (a hundred paces, claim rp_step_back) behind the Ohain road, square to the line; which battalions fell back is not given, and formation and track are approximate"
   }
  },
  "replay": {
@@ -1517,9 +1553,10 @@
     "shots": [
      {
       "text": "About four o'clock the French cannonade grew violent in the extreme. Ney took movements behind the ridge for the start of a retreat, and sent Milhaud's cuirassiers and the light cavalry of the Guard up the slope, some 5,000 horsemen.",
-      "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's.",
+      "caveat": "The figure is Houssaye's; Shaw Kennedy counts forty squadrons of heavy cavalry. The hour is Shaw Kennedy's. Houssaye has some battalions of the first line fall back a hundred paces to shelter behind the edge of the plateau; he does not say which, and the chart draws the whole line between the roads stepping back.",
       "claims": [
-       "rp_cav_first"
+       "rp_cav_first",
+       "rp_step_back"
       ],
       "events": [
        {
@@ -1557,6 +1594,30 @@
         "severity": "LIGHT",
         "start": 0.2,
         "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "alten",
+        "to": "@alt_b",
+        "front": [
+         "@vbb_e",
+         "@rlb_e"
+        ],
+        "pace": "WITHDRAW",
+        "start": 0.25,
+        "end": 0.7
+       },
+       {
+        "kind": "MOVE",
+        "force": "maitland",
+        "to": "@mai_b",
+        "front": [
+         "@vbb_m",
+         "@vbb_l"
+        ],
+        "pace": "WITHDRAW",
+        "start": 0.3,
+        "end": 0.75
        }
       ]
      },
@@ -1564,9 +1625,21 @@
       "text": "The infantry between the two roads formed squares, set like a chessboard. The gunners fired until the horsemen were on them, then ran into the squares.",
       "caveat": "Houssaye counts twenty battalions in square between the Nivelles and Charleroi roads. Shaw Kennedy, whose division formed oblongs, says the gunners of two batteries sheltered in them.",
       "claims": [
-       "rp_squares"
+       "rp_squares",
+       "rp_between_squares"
       ],
       "events": [
+       {
+        "kind": "FORM",
+        "forces": [
+         "maitland",
+         "alten"
+        ],
+        "formation": "SQUARE",
+        "count": 20,
+        "start": 0,
+        "end": 0.35
+       },
        {
         "kind": "FIRE",
         "force": "alten",
@@ -1605,14 +1678,31 @@
         "severity": "LIGHT",
         "start": 0.3,
         "end": 1
+       },
+       {
+        "kind": "CLASH",
+        "forces": [
+         "milhaud",
+         "alten"
+        ],
+        "start": 0.5,
+        "end": 1
        }
-      ]
+      ],
+      "frame": {
+       "center": {
+        "lat": 50.6776,
+        "lon": 4.4056
+       },
+       "spanKm": 1.25
+      }
      },
      {
       "text": "The cuirassiers took the guns and had no means to carry them off or spike them. They rode round the squares and could not break them, and the Allied cavalry drove them back down the slope.",
-      "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful.",
+      "caveat": "Wellington's dispatch calls the cavalry attacks uniformly unsuccessful. Houssaye has the horsemen, unable to pierce the first squares, pass to their right and left under cross fire and charge the squares of the second line.",
       "claims": [
-       "rp_squares"
+       "rp_squares",
+       "rp_between_squares"
       ],
       "events": [
        {
@@ -1646,13 +1736,21 @@
         "start": 0.65,
         "end": 1
        }
-      ]
+      ],
+      "frame": {
+       "center": {
+        "lat": 50.6788,
+        "lon": 4.4052
+       },
+       "spanKm": 1.0
+      }
      },
      {
       "text": "Kellermann's cuirassiers and the heavy cavalry of the Guard came up in support, and the charges began again with thousands more horsemen. They went on until about six o'clock, and the squares stood.",
       "caveat": "Houssaye counts more than sixty squadrons, eight or nine thousand horsemen; Shaw Kennedy 77 squadrons and about 12,000 men. Houssaye says several squares were shaken and partly broken; Shaw Kennedy says not one was penetrated or overthrown. Houssaye has Napoleon say to Soult: \"This is a premature movement which may produce fatal results in the issue of this day.\"",
       "claims": [
-       "rp_cav_second"
+       "rp_cav_second",
+       "rp_between_squares"
       ],
       "events": [
        {
@@ -1740,7 +1838,14 @@
         "value": "8,000 to 9,000 (Houssaye); about 12,000 (Shaw Kennedy)",
         "allegiance": "ENEMY"
        }
-      ]
+      ],
+      "frame": {
+       "center": {
+        "lat": 50.6768,
+        "lon": 4.4046
+       },
+       "spanKm": 1.45
+      }
      },
      {
       "text": "About six o'clock the French stormed La Haye Sainte. Baring's Germans had fired their last cartridges, and he came out with forty-two men.",
@@ -2098,6 +2203,16 @@
        "spanKm": 2.6
       },
       "events": [
+       {
+        "kind": "FORM",
+        "forces": [
+         "maitland",
+         "alten"
+        ],
+        "formation": "LINE",
+        "start": 0,
+        "end": 0.3
+       },
        {
         "kind": "BURN",
         "at": "@hgm"
