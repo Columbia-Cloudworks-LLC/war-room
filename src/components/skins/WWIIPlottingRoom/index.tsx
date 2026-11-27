@@ -289,7 +289,11 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
               </p>
             ) : (
               <p className="mt-4 font-type text-sm leading-[1.7] text-paper">
-              You are the {briefing.commanderTitle}. {briefing.advisors.every((a) => a.speaker.assumed) ? (briefing.advisors.length === 1 ? 'One of your people is' : `${briefing.advisors.length} of your people are`) : briefing.advisors.length === 1 ? 'One staff officer is' : `${briefing.advisors.length} staff officers are`} waiting to report. Hear them, follow
+              You are the {briefing.commanderTitle}. {briefing.advisors.every((a) => a.speaker.assumed) ? (briefing.advisors.length === 1 ? 'One of your people is' : `${briefing.advisors.length} of your people are`) : ((people, papers) => {
+                const n = people > 0 ? people : briefing.advisors.length;
+                const who = n === 1 ? 'One staff officer is' : `${n} staff officers are`;
+                return people > 0 && papers > 0 ? `${who} waiting to report, and there are papers to be read aloud.` : `${who} waiting to report.`;
+              })(briefing.advisors.filter((a) => !a.document).length, briefing.advisors.filter((a) => a.document).length)} Hear them, follow
               up on anything underlined, and give your order when you are ready. {briefing.legend ? 'The map shows only what your side believes in the story.' : 'The map shows only what your staff believe.'}
             </p>
             )}

@@ -19,6 +19,9 @@ import { STALINGRAD } from './stalingrad';
 import { SUMER } from './sumer';
 import { TOLLENSE_VALLEY } from './tollenseValley';
 import { TROAD } from './troad';
+import { HIROSHIMA_BAY } from './hiroshimaBay';
+import { NORTHERN_KYUSHU } from './northernKyushu';
+import { WESTERN_PACIFIC } from './westernPacific';
 import { VERDUN } from './verdun';
 import { WA_WHEATBELT } from './waWheatbelt';
 import { ZULULAND_BORDER } from './zululandBorder';
@@ -49,5 +52,8 @@ export const BASEMAPS: Record<TheaterId, Basemap> = {
   NORMANDY_COAST,
   NORTH_CHINA_FRONTIER,
   ROSS_BARRIER_TO_POLE,
+  WESTERN_PACIFIC,
+  HIROSHIMA_BAY,
+  NORTHERN_KYUSHU,
 };
 export type { Basemap };

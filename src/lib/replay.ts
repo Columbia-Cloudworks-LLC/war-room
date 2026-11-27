@@ -1,5 +1,5 @@
 import type {
-  ReplaySite, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
+  ReplaySite, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayClock, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
 import { splitSentences } from './sentences';
 
 /**
@@ -24,10 +24,18 @@ export function flattenReplay(replay: Replay): FlatShot[] {
   return out;
 }
 
-/** How long a shot's movement takes when nobody is speaking it, in seconds: by its length in words. */
+/** How long a shot's movement takes when nobody is speaking it, in seconds: by its length in words, and the recorded words read after it. */
 export function shotSeconds(shot: ReplayShot): number {
   const words = shot.text.trim().split(/\s+/).length;
-  return Math.max(5, Math.min(14, 1.5 + words * 0.36));
+  const own = Math.max(5, Math.min(14, 1.5 + words * 0.36));
+  if (!shot.words) return own;
+  const quoted = `${shot.words.by} ${shot.words.text}`.trim().split(/\s+/).length;
+  return own + Math.min(16, 1 + quoted * 0.36);
+}
+
+/** What the storyteller says for a shot: its telling, then any recorded words, introduced by who said them. */
+export function shotSpoken(shot: ReplayShot): string {
+  return shot.words ? `${shot.text.trim()} ${shot.words.by}: ${shot.words.text.trim()}` : shot.text;
 }
 
 /** The three sentences of `otherwise`, for a skin to show and speak one at a time. */
@@ -222,6 +230,27 @@ export interface ReplayMoment {
   sites: SiteMoment[];
   /** Where the tide stands on the replay's shores, 0 (low water) to 1 (high water); undefined when the replay says nothing of it. */
   tide?: number;
+  /** Every burst so far: each lasts to the end of the replay. `p` is how far the one now happening has run (1 = in an earlier shot). */
+  blasts: Blast[];
+  /** The clock of this shot, when it has one, and how many seconds that is after the replay's `zero` (negative: before). */
+  clock?: ReplayClock;
+  sinceZeroS?: number;
+}
+
+/** A bomb's burst over a place. */
+export interface Blast {
+  key: string;
+  at: GeoPoint;
+  heightM?: number;
+  rings: { radiusKm: number; label: string }[];
+  p: number;
+}
+
+/** Seconds since 1970 GMT of a moment on a place's clock; undefined when it cannot be read. */
+export function clockSeconds(c: ReplayClock): number | undefined {
+  const m = /^(-?\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2}))?$/.exec(c.local);
+  if (!m) return undefined;
+  return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5]), Number(m[6] ?? 0)) / 1000 - c.offsetMin * 60;
 }
 
 const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
@@ -316,6 +345,7 @@ interface State {
   roster: RosterEntry[];
   gauges: Gauge[];
   sites: Map<string, SiteMoment>;
+  blasts: Blast[];
 }
 
 /** Kinds that leave a track behind them. */
@@ -340,7 +370,7 @@ function opening(replay: Replay): State {
   const roster = replay.forces.flatMap((f) => (f.members ?? []).map((name): RosterEntry => ({ forceId: f.forceId, name, fates: [], gone: false })));
   const sites = new Map<string, SiteMoment>();
   for (const x of replay.sites ?? []) sites.set(x.siteId, { site: x, open: !x.unopened, closed: false, held: x.unopened ? undefined : x.held, peak: x.unopened ? undefined : x.held, received: 0, uncounted: false, arriving: 0, change: 1 });
-  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [], sites };
+  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [], sites, blasts: [] };
 }
 
 function copy(s: State): State {
@@ -365,6 +395,7 @@ function copy(s: State): State {
     roster: s.roster.map((r) => ({ ...r, fates: [...r.fates] })),
     gauges: [...s.gauges],
     sites: new Map([...s.sites].map(([id, x]) => [id, { ...x, arriving: 0, change: 1 }])),
+    blasts: s.blasts.map((x) => (x.p === 1 ? x : { ...x, p: 1 })),
   };
 }
 
@@ -516,6 +547,9 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         if (!s.camps.some((c) => c.key === ekey)) s.camps.push({ key: ekey, forceId: f.force.forceId, at: f.pose.position, struck: false });
         break;
       }
+      case 'DETONATE':
+        if (e.at) s.blasts.push({ key: ekey, at: e.at, heightM: e.heightM, rings: e.rings ?? [], p });
+        break;
       case 'BURN':
         s.burns.push({ at: e.at, force: e.force, p, key: ekey });
         break;
@@ -600,7 +634,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
       default:
         break;
     }
-    if (running && (e.kind === 'DEPORT' || e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE'))
+    if (running && (e.kind === 'DEPORT' || e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE' || e.kind === 'DETONATE'))
       s.active.push({ event: e, p, key: ekey });
   }
   for (const g of shot.gauges ?? []) {
@@ -673,6 +707,11 @@ function elementsAt(shots: FlatShot[], fs: FlatShot): Elements | undefined {
   return undefined;
 }
 
+function sinceZero(replay: Replay, c: ReplayClock | undefined): number | undefined {
+  const [z, t] = [replay.zero ? clockSeconds(replay.zero) : undefined, c ? clockSeconds(c) : undefined];
+  return z === undefined || t === undefined ? undefined : t - z;
+}
+
 /** Everything on the field at `u` (0 to 1) of the way through shot `index`. */
 export function momentAt(replay: Replay, index: number, u: number): ReplayMoment {
   const { shots, after } = settle(replay);
@@ -702,13 +741,16 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
     gauges: s.gauges,
     sites: [...s.sites.values()],
     tide: tideAt(shots, fs, u),
+    blasts: s.blasts,
+    clock: fs.shot.clock,
+    sinceZeroS: sinceZero(replay, fs.shot.clock),
   };
 }
 
 /** The field as the replay opens, before any shot. */
 export function openingMoment(replay: Replay): ReplayMoment {
   const s = opening(replay);
-  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.shots[0]?.conditions ?? replay.scenes[0]?.conditions ?? [], camps: [], tracks: [], roster: s.roster, gauges: [], sites: [...s.sites.values()], tide: replay.scenes[0]?.tide };
+  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.shots[0]?.conditions ?? replay.scenes[0]?.conditions ?? [], camps: [], tracks: [], roster: s.roster, gauges: [], sites: [...s.sites.values()], tide: replay.scenes[0]?.tide, blasts: [] };
 }
 
 /**

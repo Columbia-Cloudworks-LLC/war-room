@@ -12,7 +12,7 @@ import { blownIn, crenellate, lineLength, pointAlong, spots, stations, svgPath, 
  */
 
 interface Props {
-  work: Pick<Fieldwork, 'kind' | 'state' | 'obstacle' | 'bearingDeg' | 'arcDeg'>;
+  work: Pick<Fieldwork, 'kind' | 'state' | 'obstacle' | 'bearingDeg' | 'arcDeg'> & { basis?: Fieldwork['basis'] };
   /** The work's path on the chart, or its one position. */
   points: XY[];
   /** A HEDGEROW net: every hedge its own line (in place of `points`). */
@@ -31,6 +31,8 @@ interface Props {
   scale?: number;
   /** Where north points on the chart at the work, in degrees clockwise from its top (`Projection.northAt`): turns a bearing. 0 on a flat sheet. */
   north?: number;
+  /** DEVASTATION coming on: only the part within this circle (chart pixels) is drawn, so it spreads outward from a burst. */
+  spread?: { x: number; y: number; r: number };
 }
 
 const LINE_KINDS = new Set<WorkKind>(['TRENCH', 'COMMUNICATION', 'WIRE', 'WALL', 'DITCH', 'BANK', 'HEDGEROW']);
@@ -39,8 +41,9 @@ const EITHER_KINDS = new Set<WorkKind>(['DUGOUTS', 'OBSTACLES', 'MINEFIELD']);
 const WATER = '#6f9fb8';
 const HEDGE = '#7f9a5c';
 
-export function WorkMark({ work, points, nets, rangePx = 0, radiusPx = 0, color, seed, opacity = 1, dash, scale = 1, north = 0 }: Props) {
+export function WorkMark({ work, points, nets, rangePx = 0, radiusPx = 0, color, seed, opacity = 1, dash, scale = 1, north = 0, spread }: Props) {
   const state: WorkState = work.state ?? 'INTACT';
+  if (work.kind === 'DEVASTATION') return <Devastation state={state} reconstructed={work.basis !== 'SURVEYED'} points={points} radiusPx={radiusPx} seed={seed} opacity={opacity} dash={dash} spread={spread} />;
   const k = Math.max(1, Math.min(2, scale));
   if (nets)
     return (
@@ -169,6 +172,42 @@ function Coastal({ kind, state, pts, color, seed, dash, k, obstacle = 'MIXED' }:
     <g fill="none" strokeLinecap="round">
       <path d={plain} stroke={HEDGE} strokeOpacity={levelled ? 0.25 : 0.5} strokeWidth={levelled ? 0.8 : 2.6 * Math.sqrt(k)} strokeDasharray={levelled ? '1 4' : state === 'BATTERED' ? '10 4' : dash} />
       {!levelled && <path d={st.map((s, i) => `M${s.x.toFixed(1)} ${s.y.toFixed(1)}m${(-s.ty * (i % 2 ? 1.5 : -1.5)).toFixed(1)} ${(s.tx * (i % 2 ? 1.5 : -1.5)).toFixed(1)}h0.01`).join('')} stroke={HEDGE} strokeOpacity="0.95" strokeWidth={2.1 * Math.sqrt(k)} />}
+    </g>
+  );
+}
+
+const ASH = '#7a7771';
+const RUBBLE = '#b4a68c';
+
+/**
+ * Ground laid waste, as a damage survey maps it: BATTERED (damaged) a broken hatch over the ground,
+ * LEVELLED (destroyed or burnt out) a flat ash grey with nothing left on it. The outline is firm where
+ * a survey drew it and dashed where it is this project's reconstruction. Drawn under everything that
+ * stands on the chart, so places, fires and lettering show over it.
+ */
+function Devastation({ state, reconstructed, points, radiusPx, seed, opacity, dash, spread }: { state: WorkState; reconstructed: boolean; points: XY[]; radiusPx: number; seed: string; opacity: number; dash?: string; spread?: { x: number; y: number; r: number } }) {
+  if (points.length === 0) return null;
+  const safe = seed.replace(/[^a-zA-Z0-9_-]/g, '_');
+  const [x, y] = points[0]!;
+  const r = Math.max(5, radiusPx);
+  const d = points.length > 2 ? `${svgPath(points)}Z` : `M${(x - r).toFixed(1)} ${y.toFixed(1)}a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(r * 2).toFixed(1)} 0a${r.toFixed(1)} ${r.toFixed(1)} 0 1 0 ${(-r * 2).toFixed(1)} 0Z`;
+  const levelled = state === 'LEVELLED';
+  const outline = dash ?? (reconstructed ? '5 4' : undefined);
+  return (
+    <g opacity={opacity} clipPath={spread ? `url(#spread-${safe})` : undefined}>
+      {spread && (
+        <clipPath id={`spread-${safe}`}>
+          <circle cx={spread.x.toFixed(1)} cy={spread.y.toFixed(1)} r={Math.max(0, spread.r).toFixed(1)} />
+        </clipPath>
+      )}
+      {!levelled && (
+        <pattern id={`hatch-${safe}`} width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+          <line x1="0" y1="0" x2="0" y2="7" stroke={RUBBLE} strokeWidth="1" strokeOpacity="0.7" strokeDasharray="3.5 1.6 1.2 1.6" />
+        </pattern>
+      )}
+      <path d={d} fill={levelled ? ASH : RUBBLE} fillOpacity={levelled ? 0.66 : 0.1} stroke="none" />
+      {!levelled && <path d={d} fill={`url(#hatch-${safe})`} stroke="none" />}
+      <path d={d} fill="none" stroke={levelled ? '#cdc8be' : RUBBLE} strokeOpacity={levelled ? 0.75 : 0.85} strokeWidth={levelled ? 1.2 : 1} strokeDasharray={outline} strokeLinejoin="round" />
     </g>
   );
 }
@@ -479,7 +518,7 @@ export function ShoreMark({ low, high, tide }: { low: XY[]; high: XY[]; tide?: n
   );
 }
 
-export const WORK_WORD: Record<WorkKind, string> = {
+const WORK_WORD: Record<WorkKind, string> = {
   TRENCH: 'Trench',
   COMMUNICATION: 'Approach',
   WIRE: 'Wire',
@@ -502,7 +541,21 @@ export const WORK_WORD: Record<WorkKind, string> = {
   CAIRN: 'Cairn',
   TENT: 'Tent',
   HUT: 'Hut',
+  DEVASTATION: 'Laid waste',
 };
+
+/** The rows a legend gives the works on a chart: one a kind, but ground laid waste by the state it is in. */
+export function workKeys(works: Pick<Fieldwork, 'kind' | 'state'>[]): { key: string; kind: WorkKind; state?: WorkState; word: string }[] {
+  const out = new Map<string, { key: string; kind: WorkKind; state?: WorkState; word: string }>();
+  for (const w of works) {
+    if (w.kind === 'DEVASTATION') {
+      const levelled = w.state === 'LEVELLED';
+      const key = levelled ? 'DEVASTATION:LEVELLED' : 'DEVASTATION:BATTERED';
+      if (!out.has(key)) out.set(key, { key, kind: w.kind, state: levelled ? 'LEVELLED' : 'BATTERED', word: levelled ? 'Destroyed or burnt out' : 'Damaged' });
+    } else if (!out.has(w.kind)) out.set(w.kind, { key: w.kind, kind: w.kind, word: WORK_WORD[w.kind] });
+  }
+  return [...out.values()];
+}
 
 /** A work's symbol at legend size. */
 export function WorkGlyph({ kind, state, color }: { kind: WorkKind; state?: WorkState; color: string }) {
@@ -513,7 +566,7 @@ export function WorkGlyph({ kind, state, color }: { kind: WorkKind; state?: Work
         <WorkMark work={{ kind, state }} points={[[1, 7], [25, 7]]} color={color} seed={`legend:${kind}`} />
       ) : (
         <g transform={TALL.has(kind) ? 'translate(13 9.5) scale(0.6)' : 'translate(13 7) scale(0.7)'}>
-          <WorkMark work={{ kind, state }} points={[[0, 0]]} radiusPx={8} color={color} seed={`legend:${kind}`} />
+          <WorkMark work={{ kind, state, basis: 'SURVEYED' }} points={[[0, 0]]} radiusPx={8} color={color} seed={`legend:${kind}:${state ?? ''}`} />
         </g>
       )}
     </svg>

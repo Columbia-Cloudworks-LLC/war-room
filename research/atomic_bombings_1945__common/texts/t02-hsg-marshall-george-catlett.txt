@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html data-template="pages:app-root" lang="en" data-app=""><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="history.state.gov 3.0 shell"><link href="/resources/images/favicon.ico" rel="shortcut icon"><script src="">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WBD65RCC');</script><link href="/resources/css/all.css" rel="stylesheet" type="text/css"><title>George Catlett Marshall - People - Department History - Office of the Historian</title></head><body id="body">
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBD65RCC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+        <header class="hsg-header">
+            <section class="hsg-grid hsg-header-inner">
+                <div class="container hsg-header-content">
+                    <div class="row">
+                        <div class="col-sm-7">
+                            <a href="/">
+                                <img src="/resources/images/a-sks-oh-flag-logo-horizontal-navy-medium.png" alt="Office of the Historian" class="img-responsive">
+                            </a>
+                        </div>
+                        <div class="col-sm-5">
+                            
+                                <div class="banner__search">
+                                    <div class="searchbox">
+                                        <form action="/search" method="get" class="main-form" id="navigationSearchForm">
+                                            <p class="form-group">
+                                                <!-- Search: -->
+                                                <input type="text" size="15" name="q" placeholder="Search..." class="form-control" id="search-box">
+                                                <button type="submit" class="hsg-link-button search-button btn">
+                                                    <i class="hsg-search-button-icon"></i>
+                                                </button>
+                                            </p>
+                                        </form>
+                                    </div>
+                                </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </header>
+
+        <nav role="navigation" class="hsg-nav navbar navbar-default">
+            <div class="container hsg-nav-content">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Menu</span>
+                        <i class="fa fa-bars"></i>
+                        <span class="toggle-text">Menu</span>
+                    </button>
+                    <!--<a data-template="config:app-title" class="navbar-brand" href="./index.html">App Title</a>-->
+                </div>
+                <div class="navbar-collapse collapse" id="navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li class="dropdown">
+                            <a href="/" shape="rect">
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/historicaldocuments" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Historical Documents</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/historicaldocuments">
+                                        <em>Foreign Relations of the United States</em>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/about-frus">About the
+                                            <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/status-of-the-series">Status
+                                        of the <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/frus-history">History of the
+                                            <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/ebooks">Ebooks Initiative</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/quarterly-releases">Quarterly
+                                        Releases</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="index_nav" class="dropdown">
+                            <a href="/departmenthistory" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Department History</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/departmenthistory">Overview</a>
+                                </li>
+                                <!--
+                                <li>
+                                    <a href="$app/departmenthistory/timeline">Administrative
+                                        Timeline</a>
+                                </li>
+                                -->
+                                <li>
+                                    <a href="/departmenthistory/people/secretaries">Biographies
+                                        of the Secretaries of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/people/principals-chiefs">Principal Officers and Chiefs of Mission</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/travels/secretary">Travels of
+                                        the Secretary of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/travels/president">Travels of
+                                        the President</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/visits">Visits by Foreign Heads
+                                        of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/wwi">World War I and the
+                                        Department</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/buildings">Buildings of the
+                                        Department of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/diplomatic-couriers">U.S.
+                                        Diplomatic Couriers</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/marine-corps">U.S.
+                                        Marine Corps</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="countries_nav" class="dropdown">
+                            <a href="/countries" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Guide to Countries</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/countries">Guide to Country Recognition and
+                                        Relations</a>
+                                </li>
+                                <li>
+                                    <a href="/countries/archives">World Wide Diplomatic Archives
+                                        Index</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="resources_nav" class="dropdown">
+                            <a href="" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>More Resources</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/tags">Browse Resources by Subject Tag</a>
+                                </li>
+                                <li>
+                                    <a href="/conferences">Conferences</a>
+                                </li>
+                                <li>
+                                    <a href="/about/contact-us">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="/developer">Developer Resources &amp; APIs</a>
+                                </li>
+                                <li>
+                                    <a href="/education">Educational Resources</a>
+                                </li>
+                                <li>
+                                    <a href="/about/faq">Frequently Asked Questions</a>
+                                </li>
+                                <li>
+                                    <a href="/milestones">Key Milestones</a>
+                                </li>
+                                <li>
+                                    <a href="/open">Open Government Initiative</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/short-history">A Short History
+                                        of the Department</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/about" shape="rect">
+                                <span>About Us</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hsg-main">
+            <section class="hsg-grid hsg-main-inner">
+                <div class="container hsg-main-content">
+                    <main id="content">
+        <div data-template-ignore="true">
+            <div class="hidden" id="static-title">
+                <span>George Catlett Marshall</span> - People - Department History</div>
+            <div class="row">
+                <nav class="hsg-breadcrumb hsg-breadcrumb--wrap" aria-label="breadcrumbs"><ol vocab="http://schema.org/" typeof="BreadcrumbList" class="hsg-breadcrumb__list"><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">Home</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/departmenthistory" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">Department History</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/departmenthistory/people" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">People</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/departmenthistory/people/marshall-george-catlett" class="hsg-breadcrumb__link" property="item" typeof="WebPage" aria-current="page"><span property="name">George Catlett Marshall</span></a></li></ol></nav>
+            </div>
+            <div class="row">
+                    <div class="hsg-width-two-thirds">
+                        <div id="content-inner">
+                            <div id="content-container">
+                                <h1>Biographies of the Secretaries of State: <span>George Catlett Marshall (1880–1959)</span>
+                                </h1>
+                                <div class="content"><div class="tei-body2">
+            <div class="tei-div3" id="intro">
+                <h2 class="tei-head7">Introduction</h2>
+                <p class="tei-p3">
+                    <span class="tei-persName">George Catlett Marshall</span> was nominated as Secretary of State
+                    by President <span class="tei-persName">Harry S. Truman</span> on January 8, 1947, and was
+                    confirmed unanimously by the Senate. Marshall entered on duty on January 21,
+                    1947, and served as Secretary of State until January 20, 1949. </p>
+                <div class="tei-figure1 float-left figure-floated smallfloatinline">
+                    <img src="https://static.history.state.gov/secretaries/marshall-george-catlett.jpg" class="tei-graphic" title="">
+                    <div class="tei-head1">George Catlett Marshall, 50th Secretary of State</div>
+                </div>
+            </div>
+            <div class="tei-div3" id="rise">
+                <h2 class="tei-head7">Rise to Prominence</h2>
+                <p class="tei-p3">Marshall was born in Uniontown, Pennsylvania. His family had strong roots in
+                    Virginia, where Marshall returned to attend the Virginia Military Institute.
+                    Following his graduation in 1901, he received his commission as Second
+                    Lieutenant in the U.S. Army. Marshall enjoyed an extremely successful military
+                    career, serving in both World Wars and rising to the rank of five-star general
+                    in 1944.</p>
+                <p class="tei-p3">During World War II, Marshall distinguished himself as Army Chief of Staff, a
+                    position to which he was appointed by President <span class="tei-persName">Franklin D.
+                        Roosevelt</span>. As Chief of Staff, Marshall earned a strong reputation
+                    as an administrator and successfully transformed a small peacetime army into a
+                    strong wartime force while also coordinating Allied operations.</p>
+                <p class="tei-p3">Marshall also proved to be adept at negotiating with Congress and other members
+                    of the executive branch, a talent that would serve him well in his civilian
+                    career. </p>
+            </div>
+            <div class="tei-div3" id="influence">
+                <h2 class="tei-head7">Influence on American Diplomacy</h2>
+                <p class="tei-p3">Following Marshall’s resignation as Chief of Staff, President Truman relied
+                    heavily on Marshall’s expertise to navigate postwar diplomacy. Marshall’s first
+                    assignment was to lead a special mission to China in late 1945 to mediate the
+                    conflict between the Nationalists and the Communists. Although this mission was
+                    ultimately unsuccessful, Marshall’s tenure as Secretary of State was marked by
+                    several notable achievements.</p>
+                <p class="tei-p3"> In 1947 and 1948, Marshall led the effort to formulate and secure congressional
+                    support for the massive aid package to Western Europe that would become known as
+                    the <a href="/milestones/1945-1952/marshall-plan">Marshall Plan</a>. The
+                    United States also negotiated the Inter-American Treaty of Reciprocal Assistance
+                    and the <a href="/milestones/1945-1952/nato">North Atlantic Treaty
+                        Organization</a> under Secretary Marshall. Although Marshall typically
+                    served President Truman without objection, he did strongly disagree with Truman
+                    on the recognition of the State of Israel. </p>
+                <p class="tei-p3"> Marshall resigned as Secretary of State in 1949 and became president of the
+                    American Red Cross. However, he returned to the Truman Cabinet as Secretary of
+                    Defense in 1950 and served briefly in that capacity until 1951. Marshall died in
+                    1959 after receiving the Nobel Peace Prize in 1953 for his work to restore
+                    Europe’s economy in the post-World War II period. </p>
+            </div>
+        </div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hsg-width-sidebar"><aside class="hsg-aside--static">
+                        <div class="hsg-panel" id="pocom-data">
+                            <div class="hsg-panel-heading">
+                                <h2 class="hsg-sidebar-title">From Principal Officers and Chiefs of
+                                    Mission</h2>
+                            </div>
+                            <div class="hsg-panel-body">
+                                <p>Born <span>1880</span>
+                                    <br>
+                                    <span>Died 1959</span>
+                                </p>
+                                <div><div>Non-career appointee<br>State of Residence: Pennsylvania<ol><li id="secr-1947-mars"><strong><a href="/departmenthistory/people/principalofficers/secretary">Secretary of State</a></strong><br>Appointed: January 8, 1947<br>Entry on Duty: January 21, 1947<br>Termination of Appointment: January 20, 1949</li></ol></div></div>
+                            </div>
+                        </div>
+                    </aside><aside id="sections" class="hsg-aside--section"><div class="hsg-panel"><div class="hsg-panel-heading"><h2 class="hsg-sidebar-title">Department History</h2></div><ul class="hsg-list-group"><li class="hsg-list-group-item"><a href="/departmenthistory/buildings"><span property="name">Buildings of the Department</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/people/secretaries"><span property="name">Biographies of the Secretaries of State</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/people/principals-chiefs"><span property="name">Principal Officers and Chiefs of Mission</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/travels/president"><span property="name">Travels of the President</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/travels/secretary"><span property="name">Travels of the Secretary</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/visits"><span property="name">Visits by Foreign Leaders</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/marine-corps"><span property="name">The U.S. Marine Corps and the Department</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/wwi"><span property="name">World War I and the Department</span></a></li><li class="hsg-list-group-item"><a href="/departmenthistory/diplomatic-couriers"><span property="name">U.S. Diplomatic Couriers</span></a></li></ul></div></aside></div>
+                    <!-- Metagrid Widget -->
+                    <aside class="hsg-width-one-third hsg-print" id="metagrid-wrapper"></aside>
+                </div>
+        </div>
+    </main>
+                    <!--
+                    <section class="" data-template="pages:unless-asides">
+                        <button title="Cite this resource" class="hsg-cite__button">Cite this resource</button>
+                    </section>
+                    -->
+                </div>
+            </section>
+        </div>
+
+        <footer class="hsg-footer">
+            <section class="hsg-grid hsg-footer-top">
+                <div class="container">
+                    <nav class="row">
+                        <ul class="hsg-footer-list">
+                            <h4>Learn more</h4>
+                            <li>
+                                <a href="/">Home</a>
+                            </li>
+                            <li>
+                                <a href="/search">Search</a>
+                            </li>
+                            <li>
+                                <a href="/about/faq">FAQ</a>
+                            </li>
+                        </ul>
+
+                        <ul class="hsg-footer-list">
+                            <h4>Topics</h4>
+                            <li>
+                                <a href="/historicaldocuments/">Historical Documents</a>
+                            </li>
+                            <li>
+                                <a href="/departmenthistory/">Department History</a>
+                            </li>
+                            <li>
+                                <a href="/countries/">Countries</a>
+                            </li>
+                        </ul>
+                        <ul class="hsg-footer-list">
+                            <h4>Contact</h4>
+                            <li>
+                                <a href="/about/">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/about/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+
+                        <ul class="hsg-footer-list">
+                            <h4>Policies</h4>
+                            <li>
+                                <a href="https://www.state.gov/section-508-accessibility-statement/">Accessibility Statement</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/privacy-policy/">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/external-link-policy-and-disclaimers/">External Link Policy</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/copyright-information/">Copyright
+                                    Information</a>
+                            </li>
+                            <li>
+                                <a href="/about/content-warning">Content Warning</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+
+            <section class="hsg-grid hsg-footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <address class="col-xs-12 col-sm-12 col-md-12">
+                            <h4>Office of the Historian, Shared Knowledge Services, Bureau of Administration <br>
+                                <a href="https://www.state.gov">United States Department of
+                                State</a></h4>
+                            <p>
+                                <a href="mailto:history@state.gov">history@state.gov</a>
+                            </p>
+                        </address>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="hsg-grid hsg-footer-nether">
+                <div class="container">
+                    <div class="row">
+                        <p><a href="mailto:history@state.gov?subject=Error%20on%20page%20%60%2Fexist%2Fapps%2Fhsg-shell%2Fdepartmenthistory%2Fpeople%2Fmarshall-george-catlett%60&amp;body=%0D%0A_________________________________________________________%0D%0APlease%20provide%20any%20additional%20information%20above%20this%20line%0D%0A%0D%0ARequested%20URL%3A%0D%0A%09https%3A%2F%2Fhistory.state.gov%2Fexist%2Fapps%2Fhsg-shell%2Fdepartmenthistory%2Fpeople%2Fmarshall-george-catlett%0D%0A%0D%0AParameters%3A%0D%0A%09publication-id%3A%20%20people%0D%0A%09person-id%3A%20%20marshall-george-catlett%0D%0A%09requested-url%3A%20%20https%3A%2F%2Fhistory.state.gov%2Fdepartmenthistory%2Fpeople%2Fmarshall-george-catlett%0D%0A%09x-method%3A%20%20get%0D%0A%09document-id%3A%20%20marshall-george-catlett">Report an issue on this page</a></p>
+                    </div>
+                </div>
+            </section>
+        </footer>
+
+        <script src="/resources/scripts/app.all.js" type="text/javascript" async id="cite-script"></script>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-GWKX1LXFD1"></script>
+        <script>
+            window.dataLayer = window.dataLayer ||[];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+
+            gtag('config', 'G-GWKX1LXFD1');
+        </script>
+        <!-- We participate in the US government's analytics program. See the data at analytics.usa.gov. -->
+        <script type="text/javascript" async src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOS" id="_fed_an_ua_tag"></script>
+        <!--
+        <script type="application/json" id="original_citation" data-template="config:csl-json"/>
+        -->
+    </body></html>

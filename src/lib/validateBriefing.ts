@@ -106,7 +106,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       }
     if ((w.arcDeg !== undefined || w.rangeKm !== undefined) && w.bearingDeg === undefined) err(`${at}: an arc or a range needs a bearingDeg`);
     const linear = w.kind === 'TRENCH' || w.kind === 'COMMUNICATION' || w.kind === 'WIRE' || w.kind === 'WALL' || w.kind === 'DITCH' || w.kind === 'BANK';
-    const either = w.kind === 'DUGOUTS' || w.kind === 'OBSTACLES' || w.kind === 'MINEFIELD' || w.kind === 'INUNDATION';
+    const either = w.kind === 'DUGOUTS' || w.kind === 'OBSTACLES' || w.kind === 'MINEFIELD' || w.kind === 'INUNDATION' || w.kind === 'DEVASTATION';
     const hasPath = g.path !== undefined;
     if (g.paths !== undefined) {
       if (w.kind !== 'HEDGEROW') err(`${at}.paths: only a HEDGEROW work is a net of lines`);
@@ -118,7 +118,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
           else line.forEach((p, k) => geo(p, `${at}.paths[${j}][${k}]`));
         });
     } else if (linear || w.kind === 'HEDGEROW' || (either && hasPath)) {
-      const least = w.kind === 'INUNDATION' ? 3 : 2;
+      const least = w.kind === 'INUNDATION' || w.kind === 'DEVASTATION' ? 3 : 2;
       if (!Array.isArray(g.path) || g.path.length < least) err(`${at}: a ${String(w.kind)} needs a path of at least ${least} points`);
       else g.path.forEach((p, j) => geo(p, `${at}.path[${j}]`));
       if (g.position !== undefined) err(`${at}: a work drawn along a path takes no position`);
@@ -126,7 +126,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
     } else {
       if (hasPath) err(`${at}: a ${String(w.kind)} takes a position, not a path`);
       geo(g.position, `${at}.position`);
-      const area = w.kind === 'CRATERS' || w.kind === 'RUINS' || w.kind === 'OBSTACLES' || w.kind === 'MINEFIELD' || w.kind === 'INUNDATION';
+      const area = w.kind === 'CRATERS' || w.kind === 'RUINS' || w.kind === 'OBSTACLES' || w.kind === 'MINEFIELD' || w.kind === 'INUNDATION' || w.kind === 'DEVASTATION';
       if (area && (!isNum(g.radiusKm) || g.radiusKm <= 0)) err(`${at}.radiusKm: ${String(w.kind)} at a position needs a positive radius`);
       if (!area && w.kind === 'STRONGPOINT' ? g.radiusKm !== undefined && (!isNum(g.radiusKm) || g.radiusKm <= 0) : !area && g.radiusKm !== undefined) err(`${at}.radiusKm: only an area work (or a STRONGPOINT's perimeter) takes a radius`);
     }
@@ -679,7 +679,9 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       });
     }
   }
-  for (const id of exhibits.keys()) if (!usedExhibits.has(id)) err(`exhibits: "${id}" is never shown by any beat`);
+  if (isObj(b.replay) && Array.isArray(b.replay.scenes))
+    for (const sc of b.replay.scenes) if (isObj(sc) && Array.isArray(sc.shots)) for (const sh of sc.shots) if (isObj(sh) && isStr(sh.exhibit)) usedExhibits.add(sh.exhibit);
+  for (const id of exhibits.keys()) if (!usedExhibits.has(id)) err(`exhibits: "${id}" is never shown by any beat or replay shot`);
   for (const id of weather.keys()) if (!usedWeather.has(id)) err(`weather: "${id}" is never shown by any beat`);
 
   // Decision gate
@@ -791,7 +793,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             if (w.featureId !== undefined && (!isStr(w.featureId) || !featureIds.has(w.featureId))) err(`${at}.featureId: unknown map feature`);
             if (!isStr(w.workId)) err(`${at}.workId: expected non-empty string`);
             else if (works.has(w.workId)) err(`${at}.workId: duplicate "${w.workId}"`);
-            else works.set(w.workId, w.kind !== 'WIRE' && w.kind !== 'POST' && w.kind !== 'MINEFIELD' && w.kind !== 'INUNDATION');
+            else works.set(w.workId, w.kind !== 'WIRE' && w.kind !== 'POST' && w.kind !== 'MINEFIELD' && w.kind !== 'INUNDATION' && w.kind !== 'DEVASTATION');
           });
       }
       /** Deportation sites by id: open as the replay stands, whether a count is known, and whether people are held there. */
@@ -886,6 +888,16 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
         }
       }
 
+      const clock = (c: unknown, at: string) => {
+        if (!isObj(c)) return err(`${at}: expected { local, offsetMin, zone }`);
+        if (!isStr(c.local) || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(c.local)) err(`${at}.local: expected the place's own time as YYYY-MM-DDTHH:MM or with seconds`);
+        if (!isNum(c.offsetMin) || !Number.isInteger(c.offsetMin) || Math.abs(c.offsetMin) > 840) err(`${at}.offsetMin: expected that clock's whole minutes ahead of GMT`);
+        str(c, 'zone', at);
+      };
+      if (r.zero !== undefined) {
+        clock(r.zero, 'replay.zero');
+        if (isObj(r.zero)) str(r.zero, 'label', 'replay.zero');
+      }
       if (!Array.isArray(r.scenes) || r.scenes.length === 0) err('replay.scenes: expected at least one scene');
       else
         r.scenes.forEach((sc, si) => {
@@ -900,6 +912,14 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             if (shoreIds.size === 0) err(`${sat}.tide: the replay has no shores for a tide to stand on`);
           }
           if (sc.frame !== undefined) frame(sc.frame, `${sat}.frame`);
+          if (sc.place !== undefined) str(sc, 'place', sat);
+          if (sc.theaterId !== undefined && !oneOf(sc.theaterId, THEATER_IDS)) err(`${sat}.theaterId: expected one of ${THEATER_IDS.join(', ')}`);
+          if (sc.offChart !== undefined) {
+            if (sc.offChart !== true) err(`${sat}.offChart: expected true (omit it otherwise)`);
+            if (!isStr(sc.place)) err(`${sat}.offChart: a scene on no chart says where it is in \`place\``);
+            if (sc.theaterId !== undefined || sc.frame !== undefined) err(`${sat}.offChart: a scene on no chart takes no theaterId and no frame`);
+            if (Array.isArray(sc.shots) && sc.shots.some((sh) => isObj(sh) && Array.isArray(sh.events) && sh.events.length > 0)) err(`${sat}.offChart: nothing can happen on a chart that is not shown; its shots take no events`);
+          }
           if (!Array.isArray(sc.shots) || sc.shots.length === 0) return err(`${sat}.shots: expected at least one shot`);
           sc.shots.forEach((sh, hi) => {
             const at = `${sat}.shots[${hi}]`;
@@ -943,6 +963,18 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
               }
             }
             if (sh.when !== undefined) str(sh, 'when', at);
+            if (sh.clock !== undefined) clock(sh.clock, `${at}.clock`);
+            if (sh.exhibit !== undefined && (!isStr(sh.exhibit) || !exhibits.has(sh.exhibit))) err(`${at}.exhibit: unknown exhibit "${String(sh.exhibit)}"`);
+            if (sh.words !== undefined) {
+              const w = sh.words;
+              if (!isObj(w)) err(`${at}.words: expected { text, by }`);
+              else {
+                str(w, 'text', `${at}.words`);
+                str(w, 'by', `${at}.words`);
+                if (w.where !== undefined) str(w, 'where', `${at}.words`);
+                if (w.given !== undefined) str(w, 'given', `${at}.words`);
+              }
+            }
             if (sh.conditions !== undefined && (!Array.isArray(sh.conditions) || !sh.conditions.every((c) => oneOf(c, REPLAY_CONDITIONS)))) err(`${at}.conditions: expected a list of ${REPLAY_CONDITIONS.join(', ')} (it may be empty)`);
             if (sh.elements !== undefined) {
               const el = sh.elements;
@@ -1101,6 +1133,17 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
               } else if (kind === 'NOTE') {
                 geo(e.at, `${eat}.at`);
                 str(e, 'text', eat);
+              } else if (kind === 'DETONATE') {
+                geo(e.at, `${eat}.at`);
+                if (e.heightM !== undefined && (!isNum(e.heightM) || e.heightM <= 0)) err(`${eat}.heightM: expected a positive number of metres`);
+                if (e.rings !== undefined) {
+                  if (!Array.isArray(e.rings) || e.rings.length === 0) err(`${eat}.rings: expected rings (omit it rather than leave it empty)`);
+                  else
+                    e.rings.forEach((g, n) => {
+                      if (!isObj(g) || !isNum(g.radiusKm) || g.radiusKm <= 0) err(`${eat}.rings[${n}].radiusKm: expected a positive number`);
+                      if (isObj(g)) str(g, 'label', `${eat}.rings[${n}]`);
+                    });
+                }
               } else if (kind === 'FIND') {
                 geo(e.at, `${eat}.at`);
                 str(e, 'text', eat);

@@ -50,6 +50,7 @@ export class ReplaySound {
   }
 
   /** Everything stops: the replay is paused or over. */
+  // fallow-ignore-next-line unused-class-member
   hush(): void {
     for (const bed of this.beds.keys()) this.bed(bed, 0);
   }
@@ -126,6 +127,45 @@ export class ReplaySound {
     shake.start(t);
     o.stop(t + seconds + 0.05);
     shake.stop(t + seconds + 0.05);
+  }
+
+  /**
+   * A long, low rumble, as of a great burst heard from far off: it swells over a few seconds and dies
+   * away slowly. Nothing sharp: the flash it follows makes no sound at all.
+   */
+  // fallow-ignore-next-line unused-class-member
+  rumble(): void {
+    const { ctx, master, noise } = this;
+    if (!ctx || !master || !noise || this.muted || ctx.state !== 'running') return;
+    const t = ctx.currentTime;
+    const src = ctx.createBufferSource();
+    src.buffer = noise;
+    src.loop = true;
+    src.playbackRate.value = 0.5;
+    const f = ctx.createBiquadFilter();
+    f.type = 'lowpass';
+    f.frequency.setValueAtTime(220, t);
+    f.frequency.exponentialRampToValueAtTime(70, t + 10);
+    f.Q.value = 0.5;
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.55, t + 2.2);
+    g.gain.exponentialRampToValueAtTime(0.25, t + 5);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 11);
+    src.connect(f).connect(g).connect(master);
+    src.start(t);
+    src.stop(t + 11.2);
+    const o = ctx.createOscillator();
+    o.type = 'sine';
+    o.frequency.setValueAtTime(46, t);
+    o.frequency.exponentialRampToValueAtTime(28, t + 9);
+    const og = ctx.createGain();
+    og.gain.setValueAtTime(0.0001, t);
+    og.gain.exponentialRampToValueAtTime(0.22, t + 2.6);
+    og.gain.exponentialRampToValueAtTime(0.0001, t + 9.5);
+    o.connect(og).connect(master);
+    o.start(t);
+    o.stop(t + 9.6);
   }
 
   /** One report. `loud` 0 to 1 scales it (a distant battery, a near one). */

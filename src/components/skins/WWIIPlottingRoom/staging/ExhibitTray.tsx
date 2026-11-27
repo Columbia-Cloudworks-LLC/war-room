@@ -46,19 +46,20 @@ export function ExhibitTray({ briefing, shown, width }: Props) {
     >
       {leaving && leaving.exhibitId !== shown?.exhibit.exhibitId && (
         <div key={`out-${leaving.exhibitId}`} className="exhibit-out absolute inset-0 flex items-center justify-end">
-          <Card briefing={briefing} exhibit={leaving} />
+          <ExhibitCard briefing={briefing} exhibit={leaving} />
         </div>
       )}
       {shown && (
         <div key={shown.exhibit.exhibitId} className="exhibit-in flex h-full w-full items-center justify-end">
-          <Card briefing={briefing} exhibit={shown.exhibit} highlight={shown.highlight} large={large} onToggleLarge={shown.exhibit.image ? () => setLarge((v) => !v) : undefined} />
+          <ExhibitCard briefing={briefing} exhibit={shown.exhibit} highlight={shown.highlight} large={large} onToggleLarge={shown.exhibit.image ? () => setLarge((v) => !v) : undefined} />
         </div>
       )}
     </div>
   );
 }
 
-function Card({ briefing, exhibit, highlight, large, onToggleLarge }: { briefing: FactionBriefing; exhibit: Exhibit; highlight?: number[]; large?: boolean; onToggleLarge?: () => void }) {
+/** One exhibit as the table shows it: the image or the slip, its caption, date, credit and licence. */
+export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge }: { briefing: FactionBriefing; exhibit: Exhibit; highlight?: number[]; large?: boolean; onToggleLarge?: () => void }) {
   const archival = exhibit.provenance === 'ARCHIVAL';
   return (
     <figure className="pointer-events-auto flex max-h-full w-full flex-col overflow-hidden rounded-sm border border-rule bg-ink/95 shadow-[0_10px_40px_rgba(0,0,0,0.6)]" aria-live="polite">

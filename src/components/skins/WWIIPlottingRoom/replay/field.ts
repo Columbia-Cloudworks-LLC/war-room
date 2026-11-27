@@ -44,6 +44,8 @@ export interface FieldInput {
   northAt: (p: GeoPoint) => number;
   /** Fewer effects and no shake. */
   calm: boolean;
+  /** Aircraft are heavy bombers flying high (a city bombed): long four-engined wings, and no shadow close under them. */
+  high?: boolean;
 }
 
 /** Where a force was drawn, for the lettering laid over the canvas. */
@@ -101,6 +103,8 @@ function markCount(kind: ForceKind, strength: number | undefined, counted: strin
     case 'GLIDERS':
       return Math.max(1, Math.min(24, Math.round(strength ?? 6)));
     case 'AIRCRAFT':
+      // One to three aircraft are each drawn; a larger formation by a mark for every four or so.
+      if (strength !== undefined && strength >= 1 && strength <= 3) return Math.round(strength);
       return Math.max(3, Math.min(12, Math.ceil((strength ?? 12) / 4)));
     case 'ARTILLERY':
       return Math.max(2, Math.min(14, counted === 'guns' && strength ? Math.ceil(strength / 6) : 4));
@@ -966,6 +970,42 @@ export class Field {
       }
       ctx.fill();
     }
+    if (c.includes('BLACK_RAIN')) {
+      // Black rain: heavy, slow, oily drops, darker than the ground they fall on, with a pale rim so they read on a dark chart.
+      ctx.fillStyle = 'rgba(12,10,8,0.16)';
+      ctx.fillRect(0, 0, w, h);
+      const n = calm ? 45 : Math.round(Math.min(190, (w * h) / 6200));
+      const drops = (stroke: string, width: number) => {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = width;
+        ctx.beginPath();
+        for (let i = 0; i < n; i++) {
+          const fall = 190 + hash(i, 31) * 90;
+          const y = (hash(i, 32) * h + this.clock * fall) % h;
+          const x = (hash(i, 33) * w + this.clock * 18 + w * 4) % w;
+          const len = 9 + hash(i, 34) * 7;
+          ctx.moveTo(x, y);
+          ctx.lineTo(x - 0.9, y - len);
+        }
+        ctx.stroke();
+      };
+      ctx.lineCap = 'round';
+      drops('rgba(196,190,176,0.22)', 3.6);
+      drops('rgba(14,12,10,0.92)', 2.2);
+      // Where they strike: dark splashes that spread and fade.
+      ctx.fillStyle = 'rgba(14,12,10,0.5)';
+      ctx.beginPath();
+      for (let i = 0; i < n / 2; i++) {
+        const life = (this.clock * 0.9 + hash(i, 35)) % 1;
+        const x = hash(i, 36) * w;
+        const y = hash(i, 37) * h;
+        const r = 1 + life * 3.2;
+        ctx.moveTo(x + r, y);
+        ctx.ellipse(x, y, r, r * 0.6, 0, 0, TAU);
+      }
+      ctx.fill();
+      ctx.lineCap = 'butt';
+    }
     if (c.includes('RAIN')) {
       const n = calm ? 50 : Math.round(Math.min(220, (w * h) / 5200));
       ctx.strokeStyle = 'rgba(200,214,226,0.34)';
@@ -1120,7 +1160,7 @@ export class Field {
       if (blizzard || wnd.force >= 8) beds.howl = 0.05 + Math.max(0, wnd.force - 7) * 0.025;
       if (blizzard || moment.conditions.includes('DRIFT')) beds.drift = blizzard ? 0.12 : 0.07;
     }
-    if (moment.conditions.includes('RAIN')) beds.rain = 0.06;
+    if (moment.conditions.includes('RAIN') || moment.conditions.includes('BLACK_RAIN')) beds.rain = moment.conditions.includes('BLACK_RAIN') ? 0.08 : 0.06;
     if (moment.conditions.includes('SNOWFALL') || moment.conditions.includes('FOG')) beds.wind = 0.035;
     if (rough) [beds.wind, beds.sea] = [Math.max(beds.wind, 0.05), 0.08];
     const live = new Set<string>();
@@ -1518,7 +1558,7 @@ export class Field {
           // Down, each lies as it slewed to a stop; in tow they all point one way.
           const a = f.pace ? 0 : (body.seed[i]! - 0.5) * 2.4;
           glider(ctx, x, y, lay.fx * Math.cos(a) - lay.fy * Math.sin(a), lay.fx * Math.sin(a) + lay.fy * Math.cos(a), color, !f.pace);
-        } else if (kind === 'AIRCRAFT') plane(ctx, x, y, lay.fx, lay.fy, color);
+        } else if (kind === 'AIRCRAFT') (input.high ? bomber : plane)(ctx, x, y, lay.fx, lay.fy, color);
         else if (kind === 'ARTILLERY') gun(ctx, x, y, lay.fx, lay.fy, color, mag);
         else if (kind === 'ARMOUR') {
           if (f.pace === 'SWIM') swimmer(ctx, x, y, lay.fx, lay.fy, color, this.clock + body.seed[i]! * 9);
@@ -1860,6 +1900,61 @@ function plane(ctx: CanvasRenderingContext2D, x: number, y: number, fx: number, 
   ctx.strokeStyle = 'rgba(8,14,18,0.85)';
   ctx.lineWidth = 0.7;
   ctx.stroke();
+  ctx.restore();
+}
+
+/** A four-engined bomber seen from below its height: straight, long wings, four nacelles, a tall fin; no shadow, being high. */
+function bomber(ctx: CanvasRenderingContext2D, x: number, y: number, fx: number, fy: number, color: string): void {
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.rotate(Math.atan2(fy, fx));
+  ctx.scale(1.25, 1.25);
+  ctx.fillStyle = color;
+  ctx.beginPath();
+  // Fuselage, nose forward (+x).
+  ctx.moveTo(9, 0);
+  ctx.quadraticCurveTo(8.4, -1.1, 6.5, -1.1);
+  ctx.lineTo(-7, -0.8);
+  ctx.lineTo(-9, -0.4);
+  ctx.lineTo(-9, 0.4);
+  ctx.lineTo(-7, 0.8);
+  ctx.lineTo(6.5, 1.1);
+  ctx.quadraticCurveTo(8.4, 1.1, 9, 0);
+  ctx.closePath();
+  // Wings: long and narrow, a little swept on the leading edge.
+  ctx.moveTo(2.6, -1);
+  ctx.lineTo(0.4, -10.5);
+  ctx.lineTo(-0.9, -10.5);
+  ctx.lineTo(-0.6, -1);
+  ctx.closePath();
+  ctx.moveTo(2.6, 1);
+  ctx.lineTo(0.4, 10.5);
+  ctx.lineTo(-0.9, 10.5);
+  ctx.lineTo(-0.6, 1);
+  ctx.closePath();
+  // Tailplane.
+  ctx.moveTo(-6.4, -0.7);
+  ctx.lineTo(-7.6, -4);
+  ctx.lineTo(-8.5, -4);
+  ctx.lineTo(-8.3, -0.6);
+  ctx.closePath();
+  ctx.moveTo(-6.4, 0.7);
+  ctx.lineTo(-7.6, 4);
+  ctx.lineTo(-8.5, 4);
+  ctx.lineTo(-8.3, 0.6);
+  ctx.closePath();
+  ctx.fill();
+  ctx.strokeStyle = 'rgba(8,14,18,0.85)';
+  ctx.lineWidth = 0.55;
+  ctx.stroke();
+  // Four engine nacelles forward of the wing.
+  for (const side of [-1, 1])
+    for (const out of [3.4, 6.6]) {
+      ctx.beginPath();
+      ctx.ellipse(2.6 - out * 0.08, side * out, 1.5, 0.55, 0, 0, TAU);
+      ctx.fill();
+      ctx.stroke();
+    }
   ctx.restore();
 }
 

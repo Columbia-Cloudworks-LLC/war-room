@@ -61,6 +61,9 @@ export type OverlayType = (typeof OVERLAY_TYPES)[number];
 export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST', 'NORTH_CHINA_FRONTIER',
   'ROSS_BARRIER_TO_POLE',
   'OCCUPIED_EUROPE',
+  'WESTERN_PACIFIC',
+  'HIROSHIMA_BAY',
+  'NORTHERN_KYUSHU',
 ] as const;
 export type TheaterId = (typeof THEATER_IDS)[number];
 
@@ -619,8 +622,11 @@ export type FeatureKind = (typeof FEATURE_KINDS)[number];
  *   HEDGEROW       a hedge on its earth bank (a path, or `paths` for the net of hedges round a group of fields)
  *   INUNDATION     flooded ground (its outline as a path of three or more points, or a point and a radius)
  * A STRONGPOINT may take a radius too: the perimeter of a defended locality (a resistance nest).
+ * A city bombed adds:
+ *   DEVASTATION    ground laid waste or burnt out, as a survey mapped it (its outline as a path of three or more
+ *                  points, or a point and a radius). In a replay it is `unbuilt` until a WRECK brings it on.
  */
-export const WORK_KINDS = ['TRENCH', 'COMMUNICATION', 'WIRE', 'DUGOUTS', 'STRONGPOINT', 'BATTERY', 'FORT', 'POST', 'CRATERS', 'RUINS', 'CASEMATE', 'OBSTACLES', 'MINEFIELD', 'WALL', 'DITCH', 'BANK', 'HEDGEROW', 'INUNDATION', 'DEPOT', 'CAIRN', 'TENT', 'HUT'] as const;
+export const WORK_KINDS = ['TRENCH', 'COMMUNICATION', 'WIRE', 'DUGOUTS', 'STRONGPOINT', 'BATTERY', 'FORT', 'POST', 'CRATERS', 'RUINS', 'CASEMATE', 'OBSTACLES', 'MINEFIELD', 'WALL', 'DITCH', 'BANK', 'HEDGEROW', 'INUNDATION', 'DEPOT', 'CAIRN', 'TENT', 'HUT', 'DEVASTATION'] as const;
 export type WorkKind = (typeof WORK_KINDS)[number];
 
 /**
@@ -889,8 +895,12 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              when it is a layer or a scatter, not one object): `text`, a few words. It stays to the end
  *              of the replay. For a battle known from its finds: the find is the record, and whatever is
  *              then played over it is a reading
+ *   DETONATE   a single bomb of a new kind bursts over `at`, `heightM` above the ground when a source gives it:
+ *              a flash, and then `rings`, each a distance a source gives for an effect, in the source's own
+ *              words ("almost everything destroyed"). The rings stay to the end of the replay. What stood
+ *              inside them is told by the shots and shown by DEVASTATION works, never drawn as people
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE', 'DETONATE'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
@@ -920,7 +930,7 @@ export type BombardWeight = (typeof BOMBARD_WEIGHTS)[number];
  * BLIZZARD: wind-driven snow so thick that nothing can be seen or done in it. DRIFT: snow blowing low
  * along the surface under a clearer sky.
  */
-export const REPLAY_CONDITIONS = ['SNOW_LYING', 'SNOWFALL', 'RAIN', 'FOG', 'MUD', 'ROUGH_SEA', 'OVERCAST', 'BLIZZARD', 'DRIFT'] as const;
+export const REPLAY_CONDITIONS = ['SNOW_LYING', 'SNOWFALL', 'RAIN', 'FOG', 'MUD', 'ROUGH_SEA', 'OVERCAST', 'BLIZZARD', 'DRIFT', 'BLACK_RAIN'] as const;
 export type ReplayCondition = (typeof REPLAY_CONDITIONS)[number];
 
 /**
@@ -1065,6 +1075,10 @@ export interface ReplayEvent {
   at?: GeoPoint;
   /** NOTE, FIND: the words, a handful. */
   text?: string;
+  /** DETONATE: the height of the burst above the ground in metres, when a source gives it. */
+  heightM?: number;
+  /** DETONATE: distances from the point under the burst that a source gives for an effect, each lettered in the source's terms. */
+  rings?: { radiusKm: number; label: string }[];
   /**
    * When in the shot it happens, as fractions of the shot from 0 to 1. Absent,
    * a movement or a fight fills the shot and a blow (LOSS, ROUT, DESTROY, FALL)
@@ -1072,6 +1086,18 @@ export interface ReplayEvent {
    */
   start?: number;
   end?: number;
+}
+
+/**
+ * A moment on a clock, where the telling runs to the minute across places that keep different time.
+ * `local` is the time as the place kept it ("1945-08-06T08:15" or with seconds), `offsetMin` that
+ * clock's minutes ahead of GMT (540 for Japan, -240 for Washington on Eastern War Time) and `zone`
+ * its name as a reader would say it ("Japanese time"). Every time needs a claim.
+ */
+export interface ReplayClock {
+  local: string;
+  offsetMin: number;
+  zone: string;
 }
 
 /** How an advisor's words in the briefing held up. */
@@ -1106,6 +1132,17 @@ export interface ReplayShot extends Cited {
   advice?: { advisorRole: AdvisorRole; nodeId: string; said: string; verdict: AdviceVerdict };
   /** Figures for the running count beside the map. A later entry with the same `label` replaces the earlier. */
   tally?: { label: string; value: string; allegiance: Allegiance }[];
+  /** The moment this shot tells, on the clock of the place it happens in. Skins show it, and how long that is before or after `Replay.zero`. */
+  clock?: ReplayClock;
+  /** An exhibit of the briefing (`Exhibit.exhibitId`) laid beside the telling while this shot plays: a photograph, a message, a document. */
+  exhibit?: string;
+  /**
+   * Somebody's own recorded words, shown beside the telling and not spoken by the narrator's voice as
+   * the project's: verbatim from a source (in a named translation where it was not given in English).
+   * `by` is who (with age and calling where the source gives them), `where` is where they were, `given`
+   * is when the account was given.
+   */
+  words?: { text: string; by: string; where?: string; given?: string };
   /** The day or days this shot tells, when the scene's `when` covers many: "11 February". */
   when?: string;
   /** This shot's weather and ground, in place of the scene's `conditions` (an empty list: none). */
@@ -1141,6 +1178,12 @@ export interface ReplayScene {
   light?: ReplayLight;
   /** Snow lying or falling, rain, fog, mud, a rough sea, overcast: whatever a source says of this place and time. */
   conditions?: ReplayCondition[];
+  /** Where this act happens, for a heading when the telling cuts between places: "Tokyo", "Over Kokura". */
+  place?: string;
+  /** The chart this act is played on, when it is not the replay's own: the telling cuts to it. */
+  theaterId?: TheaterId;
+  /** True: the place lies on no chart of this briefing (a ship in another ocean, a distant capital). Skins show its heading and its papers, and no map. Such a scene's shots have no events. */
+  offChart?: boolean;
   /** Where the tide stands as the scene opens (see `ReplayShot.tide`). Absent: where the last scene left it. */
   tide?: number;
   frame?: ReplayFrame;
@@ -1181,6 +1224,8 @@ export interface Replay {
    * map of a whole sea may be fought out on a map of one coast.
    */
   theaterId?: TheaterId;
+  /** The instant the telling counts from, when its shots carry a `clock`: `label` says what it is ("the bomb's release"). */
+  zero?: ReplayClock & { label: string };
   /** At least one. */
   scenes: ReplayScene[];
   /** How it came out, in a line, for the end card: "The assault was repulsed." */

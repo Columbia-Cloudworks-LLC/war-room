@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useStoryteller } from '../../../../hooks/useStoryteller';
-import { otherwiseSentences } from '../../../../lib/replay';
+import { clockSeconds, otherwiseSentences, shotSeconds } from '../../../../lib/replay';
 import { splitSentences } from '../../../../lib/sentences';
-import type { AdviceVerdict, Casting, DecisionChoice, FactionBriefing, Replay as ReplayData, ReplayShot } from '../../../../types/briefing';
+import type { AdviceVerdict, Casting, DecisionChoice, Exhibit, FactionBriefing, Replay as ReplayData, ReplayClock, ReplayShot } from '../../../../types/briefing';
 import { Cite, INFERENCE_LABEL, InferenceMark, LegendMark } from '../Citations';
 import { DebriefPapers, verdictLine } from '../DebriefPapers';
 import { Likeness } from '../Likeness';
 import { ROLE_META } from '../roles';
+import { ExhibitCard } from '../staging/ExhibitTray';
+import { chartOf, clockLine, CUT_S, EXHIBIT_MAX_PX, EXHIBIT_SHARE, placeOf, sinceLine, type Chart } from './cuts';
 import { ReplayMap } from './ReplayMap';
 import { ReplaySound } from './sound';
 import { useReplayClock } from './useReplayClock';
@@ -78,9 +80,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   }, [shots, index, stage]);
 
   // Keep the words being spoken in view.
-  const now = useRef<HTMLLIElement>(null);
+  const nowRef = useRef<HTMLLIElement>(null);
   useEffect(() => {
-    now.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    nowRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }, [index, stage]);
 
   // Space plays and pauses; the arrows step.
@@ -113,6 +115,36 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
     () => [...new Set(shots.filter((fs) => fs.sceneIndex === sceneIndex && fs.index <= index).flatMap((fs) => [...(fs.shot.inferred ?? []).map((m) => m.by), ...(fs.shot.inference ? [fs.shot.inference.by] : [])]))].sort(),
     [shots, sceneIndex, index],
   );
+
+  // The telling may cut between charts, or go where no chart reaches.
+  const chartAt = (i: number): Chart => chartOf(briefing, shots[Math.max(0, i)]?.scene);
+  const chart = chartAt(before ? 0 : index);
+  const cutFrom = stage === 'SHOW' && clock.playing && index > 0 && clock.t < CUT_S && chartAt(index - 1) !== chart ? chartAt(index - 1) : undefined;
+  const fade = cutFrom ? 1 - Math.min(1, clock.t / CUT_S) : 0;
+  const { place, cut } = before ? { place: undefined, cut: false } : placeOf(shots, index);
+  const exhibit = current?.shot.exhibit ? briefing.exhibits?.find((x) => x.exhibitId === current.shot.exhibit) : undefined;
+  const timeOf = (c: ReplayClock | undefined) => {
+    const line = c && clockLine(c);
+    if (!c || !line) return undefined;
+    const since = replay.zero ? sinceOfClock(c, replay.zero) : undefined;
+    return { ...line, since: since !== undefined && replay.zero ? sinceLine(since, replay.zero.label) : undefined };
+  };
+  const now = current ? timeOf(current.shot.clock) : undefined;
+  // Which sentence of the live shot is being read: from the voice when it speaks, else by reading time.
+  const reading = (() => {
+    if (!current) return -1;
+    if (voiceOn) return clock.sentence;
+    const parts = [...splitSentences(current.shot.text).map((x) => x.text), ...(current.shot.words ? [current.shot.words.text] : [])];
+    const counts = parts.map((x) => x.trim().split(/\s+/).length);
+    const total = counts.reduce((a, b) => a + b, 0);
+    let left = (Math.min(1, clock.t / Math.max(0.1, clock.seconds)) * total);
+    for (const [i, n] of counts.entries()) {
+      if (left < n) return i;
+      left -= n;
+    }
+    return counts.length - 1;
+  })();
+  const mapProps = { briefing, replay, sound };
 
   return (
     <div className="gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink md:flex-row" role="dialog" aria-modal="true" aria-label="What happened">
@@ -168,7 +200,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
 
           {!before && current && (
             <>
-              <h3 className="mt-5 font-slab text-xl leading-tight text-paper">{scene.title}</h3>
+              {scene.place && <p className="mt-5 font-slab text-xs tracking-[0.16em] text-lamp uppercase">{scene.offChart ? `${scene.place} · off the chart` : scene.place}</p>}
+              <h3 className={`${scene.place ? 'mt-0.5' : 'mt-5'} font-slab text-xl leading-tight text-paper`}>{scene.title}</h3>
               <p className="font-type text-sm text-lamp">{scene.when}</p>
               <ol className="mt-3 space-y-3">
                 {shots
@@ -180,13 +213,34 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                     const spoke = adv && briefing.advisors.find((a) => a.role === adv.advisorRole);
                     const recorded = adv && spoke?.document ? briefing.nodes[adv.nodeId]?.records : undefined;
                     const who = spoke && (recorded ? { ...spoke, rank: recorded.rank, name: recorded.name, portrait: recorded.portrait } : spoke);
+                    const stamp = timeOf(fs.shot.clock);
+                    const nText = splitSentences(fs.shot.text).length;
+                    const said = live ? reading : -1;
                     return (
-                      <li key={fs.index} ref={live ? now : undefined} className={`transition-opacity duration-500 ${live ? '' : 'opacity-45'}`}>
+                      <li key={fs.index} ref={live ? nowRef : undefined} className={`transition-opacity duration-500 ${live ? '' : 'opacity-45'}`}>
+                        {stamp && (
+                          <p className="mb-0.5 font-type text-[0.72rem] text-lamp tabular-nums">
+                            {stamp.time}, {stamp.zone}
+                            {stamp.since && <span className="text-paper-dim"> · {stamp.since}</span>}
+                          </p>
+                        )}
                         <p className={`font-type leading-[1.65] text-paper ${live ? 'text-[1.02rem]' : 'text-sm'}`}>
-                          <ShotText shot={fs.shot} />
+                          <ShotText shot={fs.shot} now={said} />
                           <InferenceMark inference={fs.shot.inference} className="ml-2" />
                           <LegendMark legend={briefing.legend} className="ml-2" />
                         </p>
+                        {fs.shot.words && (
+                          <figure className={`mt-2.5 border-l-2 border-paper-dim/60 pl-3 ${said >= nText ? '' : said >= 0 ? 'opacity-55' : ''} transition-opacity duration-300`}>
+                            <blockquote className={`font-type italic leading-[1.6] text-paper ${live ? 'text-[0.98rem]' : 'text-sm'}`}>
+                              <span className={said >= nText ? 'sentence-now' : undefined}>“{fs.shot.words.text}”</span>
+                            </blockquote>
+                            <figcaption className="mt-1 font-type text-xs leading-snug text-paper-dim">
+                              <span className="text-paper">{fs.shot.words.by}</span>
+                              {fs.shot.words.where && <>, {fs.shot.words.where}</>}
+                              {fs.shot.words.given && <span className="block">{fs.shot.words.given}</span>}
+                            </figcaption>
+                          </figure>
+                        )}
                         {adv && who && (
                           <figure className="replay-pop mt-2.5 flex gap-3 rounded-sm border border-rule bg-panel p-2.5" style={{ borderLeftColor: VERDICT[adv.verdict].color, borderLeftWidth: 3 }}>
                             <Likeness portrait={who.portrait} name={`${who.rank} ${who.name}`} frame={ROLE_META[who.role].color} className="h-[4.5rem] w-[3.6rem] shrink-0" />
@@ -369,30 +423,60 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
         </div>
       </aside>
 
-      <div className="relative min-h-0 min-w-0 basis-[46dvh] md:flex-1 md:basis-0">
-        <ReplayMap briefing={briefing} replay={replay} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} sound={sound} />
-
-        <div className="pointer-events-none absolute top-3 left-3 flex max-w-[70%] items-stretch">
-          <div className="hud-panel px-2.5! py-1.5!">
-            <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
-            <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
-            {/* On a journey the day of the shot runs on the clock, the act's span under it */}
-            {!before && current?.shot.when ? (
-              <>
-                <div className="font-slab text-base leading-tight text-lamp tabular-nums">{current.shot.when}</div>
-                <div className="font-type text-[0.68rem] text-paper-dim tabular-nums">{scene.when}</div>
-              </>
+      <div className="relative min-h-0 min-w-0 basis-[46dvh] md:flex-1 md:basis-0" data-stage={chart}>
+        {/* The chart (or the desk, where no chart reaches); on a cut the outgoing one fades over the incoming */}
+        {[{ which: chart, out: false }, ...(cutFrom ? [{ which: cutFrom, out: true }] : [])].map(({ which, out }) => (
+          <div key={`stage-${which}`} className="absolute inset-0" style={out ? { opacity: fade, pointerEvents: 'none' } : undefined}>
+            {which === 'OFF' ? (
+              <Desk briefing={briefing} place={(out ? shots[index - 1] : current)?.scene.place} act={ROMAN[(out ? shots[index - 1] : current)?.sceneIndex ?? 0] ?? ''} title={(out ? shots[index - 1] : current)?.scene.title ?? ''} time={timeOf((out ? shots[index - 1] : current)?.shot.clock)} when={(out ? shots[index - 1] : current)?.shot.when ?? (out ? shots[index - 1] : current)?.scene.when} shot={(out ? shots[index - 1] : current)?.shot} />
+            ) : out ? (
+              <ReplayMap {...mapProps} theaterId={which} shot={index - 1} t={shotSeconds(shots[index - 1]!.shot)} seconds={shotSeconds(shots[index - 1]!.shot)} playing={false} jump={clock.jump} ghost />
             ) : (
-              <div className="font-type text-xs text-lamp tabular-nums">{before ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
+              <ReplayMap {...mapProps} theaterId={which} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} />
             )}
           </div>
-        </div>
+        ))}
+
+        {chart !== 'OFF' && (
+          <div className="pointer-events-none absolute top-3 bottom-3 left-3 flex flex-col gap-3" style={{ width: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined, maxWidth: '70%' }}>
+            <div className="hud-panel self-start px-2.5! py-1.5!">
+              <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
+              {!before && place && <div className="font-slab text-lg leading-tight text-lamp">{place}</div>}
+              <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
+              {/* A telling by the clock: the moment as the place kept it, and how long that is from the replay's zero */}
+              {!before && now ? (
+                <>
+                  <div className="mt-0.5 font-slab text-base leading-tight text-paper tabular-nums">
+                    {now.date}, <span className="text-lamp">{now.time}</span>
+                  </div>
+                  <div className="font-type text-[0.7rem] text-paper-dim">{now.zone}</div>
+                  {now.since && <div className="font-type text-xs text-paper">{now.since}</div>}
+                </>
+              ) : !before && current?.shot.when ? (
+                <>
+                  <div className="font-slab text-base leading-tight text-lamp tabular-nums">{current.shot.when}</div>
+                  <div className="font-type text-[0.68rem] text-paper-dim tabular-nums">{scene.when}</div>
+                </>
+              ) : (
+                <div className="font-type text-xs text-lamp tabular-nums">{before ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
+              )}
+            </div>
+            {/* A paper or a photograph laid beside the telling while this shot is told */}
+            {exhibit && !before && (
+              <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto flex min-h-0 flex-1 items-start">
+                <ExhibitCard briefing={briefing} exhibit={exhibit} />
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Each act opens with its title across the chart. */}
-        {opened && (
-          <div key={sceneIndex} className="replay-title pointer-events-none absolute inset-x-0 top-[18%] text-center">
+        {opened && chart !== 'OFF' && (
+          <div key={sceneIndex} className="replay-title pointer-events-none absolute inset-x-0 top-[18%] px-6 text-center" style={exhibit ? { paddingLeft: `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` } : undefined}>
             <p className="font-slab text-sm tracking-[0.3em] text-lamp uppercase">Act {ROMAN[sceneIndex] ?? sceneIndex + 1}</p>
-            <p className="on-flag mt-1 font-slab text-4xl text-paper md:text-5xl">{scene.title}</p>
+            {/* A cut is announced by the place it cuts to */}
+            {cut && place && <p className="on-flag mt-1 font-slab text-5xl text-lamp md:text-6xl">{place}</p>}
+            <p className={`on-flag mt-1 font-slab text-paper ${cut ? 'text-2xl md:text-3xl' : 'text-4xl md:text-5xl'}`}>{scene.title}</p>
             <p className="on-flag mt-2 font-type text-base text-paper">{scene.when}</p>
           </div>
         )}
@@ -420,22 +504,82 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
  * underlines it (dotted for a scholar's, dashed for the project's): all of them when the shot as a
  * whole is one.
  */
-function ShotText({ shot }: { shot: ReplayShot }) {
-  if (!shot.inferred && !shot.inference) return <>{shot.text}</>;
+function ShotText({ shot, now = -1 }: { shot: ReplayShot; /** The sentence being read, to light it as a transcript does; -1 for none. */ now?: number }) {
+  if (!shot.inferred && !shot.inference && now < 0) return <>{shot.text}</>;
   const by = new Map((shot.inferred ?? []).map((m) => [m.sentence, m.by]));
   return (
     <>
       {splitSentences(shot.text).map((s) => {
         const mark = shot.inference?.by ?? by.get(s.index);
+        const lit = now < 0 ? '' : s.index === now ? 'sentence-now' : 'sentence-wait';
         return mark ? (
-          <span key={s.index} className={`sentence-inferred inference-${mark.toLowerCase()}`} title={INFERENCE_LABEL[mark].long}>
+          <span key={s.index} className={`sentence-inferred inference-${mark.toLowerCase()} ${lit}`} title={INFERENCE_LABEL[mark].long}>
             {s.text}
           </span>
         ) : (
-          <span key={s.index}>{s.text}</span>
+          <span key={s.index} className={lit || undefined}>
+            {s.text}
+          </span>
         );
       })}
     </>
+  );
+}
+
+/** Seconds from the replay's zero to a clock, when both can be read. */
+function sinceOfClock(c: ReplayClock, zero: ReplayClock): number | undefined {
+  const [a, b] = [clockSeconds(c), clockSeconds(zero)];
+  return a === undefined || b === undefined ? undefined : a - b;
+}
+
+/**
+ * Where the telling goes that no chart of the briefing reaches: a plain desk, with the place set large,
+ * the clock, and the paper or the words of the shot given the room. Nothing of the place is pictured.
+ */
+function Desk({ briefing, place, act, title, time, when, shot }: { briefing: FactionBriefing; place?: string; act: string; title: string; time?: { date: string; time: string; zone: string; since?: string }; when?: string; shot?: ReplayShot }) {
+  const exhibit: Exhibit | undefined = shot?.exhibit ? briefing.exhibits?.find((x) => x.exhibitId === shot.exhibit) : undefined;
+  return (
+    <div className="absolute inset-0 flex flex-col overflow-hidden bg-panel px-8 pt-7 pb-6">
+      <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2 border-b border-rule pb-4">
+        <div className="min-w-0">
+          <p className="font-slab text-[0.7rem] tracking-[0.2em] text-paper-dim uppercase">
+            Act {act} · off the chart
+          </p>
+          <p className="font-slab text-4xl leading-tight text-lamp md:text-5xl">{place ?? title}</p>
+          {place && <p className="mt-1 font-slab text-base text-paper">{title}</p>}
+        </div>
+        <div className="text-right">
+          {time ? (
+            <>
+              <p className="font-slab text-2xl leading-tight text-paper tabular-nums">
+                {time.date}, <span className="text-lamp">{time.time}</span>
+              </p>
+              <p className="font-type text-xs text-paper-dim">{time.zone}</p>
+              {time.since && <p className="font-type text-sm text-paper">{time.since}</p>}
+            </>
+          ) : (
+            when && <p className="font-type text-sm text-lamp">{when}</p>
+          )}
+        </div>
+      </div>
+      <p className="mt-2 font-type text-xs text-paper-dim">This part of the telling happens where no chart of this briefing reaches. Nothing of the place is drawn.</p>
+      <div className="flex min-h-0 flex-1 items-center justify-center py-4">
+        {exhibit ? (
+          <div key={exhibit.exhibitId} className="replay-pop flex h-full max-h-full w-full max-w-[52rem] items-center justify-center">
+            <ExhibitCard briefing={briefing} exhibit={exhibit} />
+          </div>
+        ) : shot?.words ? (
+          <figure key={shot.text} className="replay-pop max-w-[44rem] border-l-2 border-paper-dim/60 pl-6">
+            <blockquote className="font-type text-2xl leading-snug text-paper italic">“{shot.words.text}”</blockquote>
+            <figcaption className="mt-3 font-type text-sm text-paper-dim">
+              <span className="text-paper">{shot.words.by}</span>
+              {shot.words.where && <>, {shot.words.where}</>}
+              {shot.words.given && <span className="block">{shot.words.given}</span>}
+            </figcaption>
+          </figure>
+        ) : null}
+      </div>
+    </div>
   );
 }
 

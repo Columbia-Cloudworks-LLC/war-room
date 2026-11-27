@@ -1654,5 +1654,101 @@
         }
       }
     ]
+  },
+  {
+    "battleId": "hiroshima_1945",
+    "title": "Hiroshima: the order to use the bomb",
+    "date": "1945-07-25",
+    "coordinates": {
+      "lat": 34.3917,
+      "lon": 132.4518
+    },
+    "historicalConfidenceTier": "TIER_3_CONTESTED",
+    "availableFactions": [
+      {
+        "factionId": "american",
+        "factionName": "United States (President Truman, at Potsdam)",
+        "briefingFile": "hiroshima_1945__american.json"
+      }
+    ],
+    "sides": [
+      {
+        "name": "United States (President Truman, at Potsdam)",
+        "factionId": "american",
+        "flag": {
+          "name": "The 48-star flag of the United States (in use 1912 to 1959)",
+          "image": {
+            "file": "exhibits/guadalcanal_landing_1942/portraits/flag-us-48star.png",
+            "width": 250,
+            "height": 132,
+            "credit": "Vector drawing by jacobolus, Wikimedia Commons",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg"
+          }
+        }
+      },
+      {
+        "name": "Japan",
+        "flag": {
+          "name": "National flag of Japan (Hinomaru, the sun disc flag), the de facto national flag throughout the Meiji era to 1999",
+          "image": {
+            "file": "exhibits/guadalcanal_landing_1942/portraits/flag-japan.png",
+            "width": 250,
+            "height": 167,
+            "credit": "Vector drawing, Wikimedia Commons (Flag of Japan.svg)",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "battleId": "nagasaki_1945",
+    "title": "Nagasaki: Bockscar over Kokura",
+    "date": "1945-08-09T10:30",
+    "coordinates": {
+      "lat": 32.7502,
+      "lon": 129.8781
+    },
+    "historicalConfidenceTier": "TIER_3_CONTESTED",
+    "availableFactions": [
+      {
+        "factionId": "american",
+        "factionName": "United States Army Air Forces (Major Sweeney, in the B twenty-nine Bockscar)",
+        "briefingFile": "nagasaki_1945__american.json"
+      }
+    ],
+    "sides": [
+      {
+        "name": "United States Army Air Forces (Major Sweeney, in the B twenty-nine Bockscar)",
+        "factionId": "american",
+        "flag": {
+          "name": "The 48-star flag of the United States (in use 1912 to 1959)",
+          "image": {
+            "file": "exhibits/guadalcanal_landing_1942/portraits/flag-us-48star.png",
+            "width": 250,
+            "height": 132,
+            "credit": "Vector drawing by jacobolus, Wikimedia Commons",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_(1912-1959).svg"
+          }
+        }
+      },
+      {
+        "name": "Japan",
+        "flag": {
+          "name": "National flag of Japan (Hinomaru, the sun disc flag), the de facto national flag throughout the Meiji era to 1999",
+          "image": {
+            "file": "exhibits/guadalcanal_landing_1942/portraits/flag-japan.png",
+            "width": 250,
+            "height": 167,
+            "credit": "Vector drawing, Wikimedia Commons (Flag of Japan.svg)",
+            "license": "Public domain",
+            "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan.svg"
+          }
+        }
+      }
+    ]
   }
 ]

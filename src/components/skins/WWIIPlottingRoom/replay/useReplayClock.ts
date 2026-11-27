@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Storyteller } from '../../../../hooks/useStoryteller';
-import { flattenReplay, shotSeconds, type FlatShot } from '../../../../lib/replay';
+import { flattenReplay, shotSeconds, shotSpoken, type FlatShot } from '../../../../lib/replay';
 import type { Replay } from '../../../../types/briefing';
 import type { ReplaySound } from './sound';
 
@@ -12,9 +12,9 @@ import type { ReplaySound } from './sound';
  * three sentences read to a user who chose another order, over the field as it stood; END holds
  * the last frame.
  */
-export type ReplayStage = 'FRAME' | 'PRELUDE' | 'SHOW' | 'END';
+type ReplayStage = 'FRAME' | 'PRELUDE' | 'SHOW' | 'END';
 
-export interface ReplayClock {
+interface ReplayPlayhead {
   stage: ReplayStage;
   /** SHOW and END: the shot. FRAME and PRELUDE: unused. */
   index: number;
@@ -25,7 +25,7 @@ export interface ReplayClock {
   playing: boolean;
   /** Bumped at every jump, so a skin eases nothing across one. */
   jump: number;
-  /** PRELUDE: the sentence being read, or -1. */
+  /** PRELUDE and SHOW: the sentence being read (of the shot's telling and then its recorded words), or -1. */
   sentence: number;
   shots: FlatShot[];
   play(): void;
@@ -49,7 +49,7 @@ interface State {
 const HOLD_S = 0.55;
 const readingSeconds = (text: string) => Math.max(3, 1.2 + text.trim().split(/\s+/).length * 0.36);
 
-export function useReplayClock({ replay, prelude, framing, teller, voiceOn, sound, start, autoplay = true }: { replay: Replay; prelude: boolean; /** Said before everything else, when given. */ framing?: string; teller: Storyteller; voiceOn: boolean; sound: ReplaySound; /** False: wait for the user to press play (a browser will not speak before a click). */ autoplay?: boolean; /** Open paused on this shot, this far through it (for a link straight to a moment). */ start?: { index: number; u: number } }): ReplayClock {
+export function useReplayClock({ replay, prelude, framing, teller, voiceOn, sound, start, autoplay = true }: { replay: Replay; prelude: boolean; /** Said before everything else, when given. */ framing?: string; teller: Storyteller; voiceOn: boolean; sound: ReplaySound; /** False: wait for the user to press play (a browser will not speak before a click). */ autoplay?: boolean; /** Open paused on this shot, this far through it (for a link straight to a moment). */ start?: { index: number; u: number } }): ReplayPlayhead {
   const shots = useMemo(() => flattenReplay(replay), [replay]);
   const secondsOf = useCallback((i: number) => (shots[i] ? shotSeconds(shots[i].shot) : 1), [shots]);
   const [state, setState] = useState<State>(() =>
@@ -73,7 +73,8 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
       stop();
       return;
     }
-    const text = stage === 'FRAME' ? framing : stage === 'PRELUDE' ? replay.otherwise.text : shots[index]?.shot.text;
+    const fs = shots[index];
+    const text = stage === 'FRAME' ? framing : stage === 'PRELUDE' ? replay.otherwise.text : fs ? shotSpoken(fs.shot) : undefined;
     if (!text) {
       said.current = true;
       return;
@@ -86,7 +87,7 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
         const now = ref.current;
         if (`${now.stage}:${now.index}:${now.jump}` === mine) said.current = true;
       },
-      stage === 'PRELUDE' ? (i) => setState((s) => (s.stage === 'PRELUDE' ? { ...s, sentence: i } : s)) : undefined,
+      stage === 'PRELUDE' || stage === 'SHOW' ? (i) => setState((s) => (`${s.stage}:${s.index}:${s.jump}` === mine ? { ...s, sentence: i } : s)) : undefined,
     );
   }, [stage, index, jump, playing, voiceOn, replay, framing, shots, say, stop]);
 
@@ -111,7 +112,7 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
         said.current = false;
         if (s.stage === 'FRAME' && prelude) setState({ ...s, stage: 'PRELUDE', t: 0, sentence: -1, jump: s.jump + 1 });
         else if (s.stage === 'FRAME' || s.stage === 'PRELUDE') setState({ ...s, stage: 'SHOW', index: 0, t: 0, sentence: -1, jump: s.jump + 1 });
-        else if (s.index + 1 < shots.length) setState({ ...s, index: s.index + 1, t: 0 });
+        else if (s.index + 1 < shots.length) setState({ ...s, index: s.index + 1, t: 0, sentence: -1 });
         else {
           setState({ ...s, stage: 'END', t, playing: false });
           return;
@@ -126,7 +127,7 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
   const play = useCallback(() => {
     sound.wake();
     // A shot is taken again from its beginning, so its words and its movement start together.
-    setState((s) => (s.stage === 'END' ? { stage: 'SHOW', index: 0, t: 0, playing: true, jump: s.jump + 1, sentence: -1 } : { ...s, t: 0, playing: true, jump: s.jump + 1 }));
+    setState((s) => (s.stage === 'END' ? { stage: 'SHOW', index: 0, t: 0, playing: true, jump: s.jump + 1, sentence: -1 } : { ...s, t: 0, playing: true, jump: s.jump + 1, sentence: -1 }));
   }, [sound]);
   const pause = useCallback(() => setState((s) => ({ ...s, playing: false })), []);
   const go = useCallback(

@@ -1,0 +1,35 @@
+hiroshima_1945__american beside 45 other briefings
+
+measure                              this  median       range
+advisors                                4       3         1-4
+nodes                                   6       5         3-8
+transcript words                     1135     857    276-1134
+words per node (median)               188     164      83-211
+anchors per node                      2.0     2.7     1.0-3.3  LOW
+map features                            8       9        4-39
+feature kinds                           3       3         1-6
+sources cited                         140      30      13-100
+beats                                  54      51       20-61
+beats with a gesture %                 31      38       10-73
+beats with an exhibit %               100      98      50-100
+gesture kinds used                      2       4         2-6  LOW
+gestures marked earlier                 7       7        0-24
+archival photographs/documents         27       2        0-16
+archival maps                           2       0         0-4
+georeferenced maps                      2       0         0-3
+reconstructions                        13      10        3-19
+weather pictures                        0       0         0-4
+ground truth items                      5       6         4-7
+plot corrections                        3       3         0-9
+unplotted reveals                       2       3         0-8
+outcome words (median)                124     107      49-159
+editorial note words                  411     442     169-758
+advisor portraits                       3       3         0-4
+
+MISSING
+  - no portrait for WEATHER The Secretary of War's papers (archive rendition, else list under NEEDS GENERATED PORTRAIT)
+
+LOOK AT
+  - node n_test uses a weather word ('cloud') but no beat lays a weather picture (right only where it is a bare criterion)
+  - transcripts tell of messages but no beat uses SIGNAL (needs a sourced receiving place)
+  - LOW against the corpus: anchors per node, gesture kinds used

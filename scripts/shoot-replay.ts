@@ -4,6 +4,10 @@
  *
  *   npm run shoot:replay -- <briefingId> [--shot 0,3,7] [--u 0.5,1] [--live 1.4] [--other] [--size 1400x860] [--out dir]
  *
+ * A telling that cuts between charts is shot on whichever chart each act names
+ * (`scene.theaterId`), and an act on no chart (`scene.offChart`) as the desk the
+ * skin lays out in place of a map; index.md says which, with the shot's clock.
+ *
  * Opens each shot paused at each `--u` (how far through it, 0 to 1; default
  * 0.5 and 1) by the replay's own link (?replay=1&shot=N&u=U&voice=0). Paused,
  * the chart shows what the data says and nothing in flight: works in their
@@ -57,7 +61,9 @@ const manifest = JSON.parse(readFileSync(resolve(ROOT, 'public/corpus/manifest.j
 const factionId = manifest.find((m) => m.battleId === briefing.battleId)?.availableFactions.find((f) => f.briefingFile === `${id}.json`)?.factionId;
 if (!factionId) throw new Error(`${id}.json is not in manifest.json`);
 
-const shots = briefing.replay.scenes.flatMap((scene) => scene.shots.map((shot) => ({ scene, shot })));
+const replay = briefing.replay;
+const shots = replay.scenes.flatMap((scene) => scene.shots.map((shot) => ({ scene, shot })));
+const chartOf = (scene: (typeof shots)[number]['scene']) => (scene.offChart ? 'off the chart' : (scene.theaterId ?? replay.theaterId ?? briefing.theaterId));
 const pick = values.shot ? values.shot.split(',').map(Number) : shots.map((_, i) => i);
 const us = values.u!.split(',').map(Number);
 const live = values.live ? Number(values.live) : 0;
@@ -84,10 +90,14 @@ for (const i of pick) {
     console.warn(`! no shot ${i} (the replay has ${shots.length})`);
     continue;
   }
-  lines.push(`## ${nn(i)} · ${s.scene.title} (${s.scene.when}${s.scene.light && s.scene.light !== 'DAY' ? `, ${s.scene.light.toLowerCase()}` : ''}${s.scene.conditions ? `, ${s.scene.conditions.join(' ').toLowerCase()}` : ''})`, '', s.shot.text, '', `Events: ${s.shot.events.map((e) => [e.kind, e.force ?? e.forces?.join('+') ?? e.work ?? '', e.weapon ?? e.weight ?? e.state ?? '', e.into ? `into ${e.into}` : ''].filter(Boolean).join(' ')).join('; ') || 'none'}`, '');
+  const prev = shots[i - 1];
+  const cut = !prev || chartOf(prev.scene) !== chartOf(s.scene);
+  lines.push(`## ${nn(i)} · ${s.scene.title} (${s.scene.when}${s.scene.light && s.scene.light !== 'DAY' ? `, ${s.scene.light.toLowerCase()}` : ''}${s.scene.conditions ? `, ${s.scene.conditions.join(' ').toLowerCase()}` : ''})`, '', `Chart: ${chartOf(s.scene)}${cut && prev ? ` (a cut from ${chartOf(prev.scene)})` : ''}${s.scene.place ? ` · place: ${s.scene.place}` : ''}${s.shot.clock ? ` · clock: ${s.shot.clock.local} ${s.shot.clock.zone}` : ''}${s.shot.exhibit ? ` · exhibit: ${s.shot.exhibit}` : ''}`, '', s.shot.text, ...(s.shot.words ? ['', `> ${s.shot.words.text} (${s.shot.words.by})`] : []), '', `Events: ${s.shot.events.map((e) => [e.kind, e.force ?? e.forces?.join('+') ?? e.work ?? '', e.weapon ?? e.weight ?? e.state ?? '', e.into ? `into ${e.into}` : ''].filter(Boolean).join(' ')).join('; ') || 'none'}`, '');
   const open = async (u: number) => {
     await page.goto(`${base}?battle=${briefing.battleId}&faction=${factionId}&replay=${values.other ? 'other' : '1'}&shot=${i}&u=${u}&voice=0`);
-    await page.waitForSelector('[aria-label="What happened"] canvas', { timeout: 60000, state: 'attached' });
+    // A chart has its canvas; an act on no chart is a desk with none.
+    await page.waitForSelector('[aria-label="What happened"] [data-stage]', { timeout: 60000, state: 'attached' });
+    if ((await page.getAttribute('[aria-label="What happened"] [data-stage]', 'data-stage')) !== 'OFF') await page.waitForSelector('[aria-label="What happened"] [data-stage] canvas', { timeout: 60000, state: 'attached' });
     // The paused replay lays a play button over the middle of the chart: out of the picture.
     await page.addStyleTag({ content: '[aria-label="What happened"] button[aria-label="Play"].absolute { opacity: 0 !important; }' });
     // The terrain and the backdrop round it load as the chart looks at them.

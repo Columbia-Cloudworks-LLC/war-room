@@ -1,0 +1,2462 @@
+{
+ "briefingId": "nagasaki_1945__american",
+ "places": {
+  "kokura": {
+   "lat": 33.8845,
+   "lon": 130.8743,
+   "label": "Kokura",
+   "from": "c785: OSM way 153209407, Kokura Castle"
+  },
+  "artiste_k": {
+   "lat": 33.905,
+   "lon": 130.905,
+   "label": "The Great Artiste",
+   "from": "beside Bockscar off Kokura; the project's placing"
+  },
+  "approach": {
+   "lat": 32.95,
+   "lon": 130.02,
+   "label": "Approach",
+   "from": "a point on the line Kokura to Nagasaki; the track is not recorded"
+  },
+  "approach2": {
+   "lat": 32.965,
+   "lon": 130.04,
+   "label": "Approach",
+   "from": "beside the first; the project's placing"
+  },
+  "runin": {
+   "lat": 32.8,
+   "lon": 129.9,
+   "label": "Run-in",
+   "from": "north-east of the city on the line from Kokura; the run-in track is not recorded"
+  },
+  "runin2": {
+   "lat": 32.81,
+   "lon": 129.915,
+   "label": "Run-in",
+   "from": "beside the first; the project's placing"
+  },
+  "hypo": {
+   "lat": 32.7733,
+   "lon": 129.8632,
+   "label": "Hypocentre",
+   "from": "c787: OSM way 497057024, Atomic Bomb Hypocenter Park"
+  },
+  "over": {
+   "lat": 32.776,
+   "lon": 129.866,
+   "label": "Release",
+   "from": "over the valley; where the bomb was let go is not recorded"
+  },
+  "over2": {
+   "lat": 32.785,
+   "lon": 129.875,
+   "label": "Release",
+   "from": "beside the first; the project's placing"
+  },
+  "cathedral": {
+   "lat": 32.7762,
+   "lon": 129.8684,
+   "label": "Urakami Cathedral",
+   "from": "c788: OSM way 280652259 (rebuilt on its site)"
+  },
+  "medcol": {
+   "lat": 32.7733,
+   "lon": 129.8686,
+   "label": "Medical College",
+   "from": "c791: OSM way 90567268, its successor"
+  },
+  "prison": {
+   "lat": 32.776,
+   "lon": 129.8632,
+   "label": "Urakami prison",
+   "from": "c3014: 300 m north of the hypocentre (c787)"
+  },
+  "shiroyama": {
+   "lat": 32.7733,
+   "lon": 129.8579,
+   "label": "Shiroyama",
+   "from": "c912: the school about 500 m west of the hypocentre (c787)"
+  },
+  "oldcity": {
+   "lat": 32.7499,
+   "lon": 129.8674,
+   "label": "Main residential section",
+   "from": "c790: OSM way 561130215, Nagasaki Prefectural Office (modern site), standing for the section south of the ridge (c761); the project's placing"
+  },
+  "omura": {
+   "lat": 32.9107,
+   "lon": 129.9624,
+   "label": "Omura station",
+   "from": "c795: OSM node 8644434174"
+  },
+  "c1": {
+   "lat": 32.79,
+   "lon": 129.92,
+   "label": "Circle",
+   "from": "one quick circle of the city (c3015); its course is not recorded"
+  },
+  "c2": {
+   "lat": 32.745,
+   "lon": 129.905,
+   "label": "Circle",
+   "from": "as above"
+  },
+  "c3": {
+   "lat": 32.735,
+   "lon": 129.835,
+   "label": "Circle",
+   "from": "as above"
+  },
+  "c4": {
+   "lat": 32.79,
+   "lon": 129.83,
+   "label": "Circle",
+   "from": "as above"
+  },
+  "away": {
+   "lat": 32.55,
+   "lon": 129.62,
+   "label": "Towards Okinawa",
+   "from": "the sheet's south-west edge on the course for Okinawa"
+  },
+  "away2": {
+   "lat": 32.56,
+   "lon": 129.64,
+   "label": "Towards Okinawa",
+   "from": "beside the first"
+  },
+  "okinawa": {
+   "lat": 26.5,
+   "lon": 127.95,
+   "label": "Okinawa",
+   "from": "westernPacific.ts: the Natural Earth island, by eye (Yontan is not placed by any source read)"
+  },
+  "okinawa2": {
+   "lat": 26.52,
+   "lon": 127.99,
+   "label": "Okinawa",
+   "from": "beside the first"
+  },
+  "tinian": {
+   "lat": 15.0699,
+   "lon": 145.6389,
+   "label": "Tinian (North Field)",
+   "from": "c799: OSM way 165351798"
+  },
+  "tokyo": {
+   "lat": 35.6838,
+   "lon": 139.7507,
+   "label": "Tokyo",
+   "from": "c800: OSM way 534754971, the Imperial Palace (the basemap's Tokyo)"
+  }
+ },
+ "replay": {
+  "title": "Nagasaki",
+  "otherwise": {
+   "text": "The order given over Kokura was to turn for Nagasaki, the secondary target, and make one run there. Bockscar left Kokura at about 10:32 and dropped its bomb on Nagasaki. Kokura's aiming point had not been seen in three runs, the order was for a visual drop, and the fuel allowed one more pass at most.",
+   "claims": [
+    "c736",
+    "c3005",
+    "c547",
+    "c3003"
+   ]
+  },
+  "theaterId": "NORTHERN_KYUSHU",
+  "zero": {
+   "local": "1945-08-09T11:02",
+   "offsetMin": 540,
+   "zone": "Japanese time",
+   "label": "the burst"
+  },
+  "forces": [
+   {
+    "forceId": "bockscar",
+    "label": "Bockscar",
+    "allegiance": "FRIENDLY",
+    "kind": "AIRCRAFT",
+    "strength": 1,
+    "counted": "aircraft",
+    "position": "@kokura",
+    "claims": [
+     "c523"
+    ]
+   },
+   {
+    "forceId": "artiste",
+    "label": "The Great Artiste",
+    "allegiance": "FRIENDLY",
+    "kind": "AIRCRAFT",
+    "strength": 1,
+    "counted": "aircraft",
+    "position": "@artiste_k",
+    "claims": [
+     "c522",
+     "c636"
+    ]
+   }
+  ],
+  "works": [
+   {
+    "workId": "burnt",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "label": "Damage by fire (Survey map, 1946)",
+    "path": [
+     {
+      "lat": 32.784472,
+      "lon": 129.865439
+     },
+     {
+      "lat": 32.782609,
+      "lon": 129.864796
+     },
+     {
+      "lat": 32.781981,
+      "lon": 129.864332
+     },
+     {
+      "lat": 32.781504,
+      "lon": 129.865156
+     },
+     {
+      "lat": 32.781548,
+      "lon": 129.866263
+     },
+     {
+      "lat": 32.782241,
+      "lon": 129.8667
+     },
+     {
+      "lat": 32.781179,
+      "lon": 129.867061
+     },
+     {
+      "lat": 32.780204,
+      "lon": 129.868399
+     },
+     {
+      "lat": 32.779446,
+      "lon": 129.869042
+     },
+     {
+      "lat": 32.776543,
+      "lon": 129.869712
+     },
+     {
+      "lat": 32.775547,
+      "lon": 129.869634
+     },
+     {
+      "lat": 32.775677,
+      "lon": 129.868682
+     },
+     {
+      "lat": 32.775438,
+      "lon": 129.867653
+     },
+     {
+      "lat": 32.774615,
+      "lon": 129.868167
+     },
+     {
+      "lat": 32.773943,
+      "lon": 129.868528
+     },
+     {
+      "lat": 32.775005,
+      "lon": 129.869274
+     },
+     {
+      "lat": 32.77468,
+      "lon": 129.870973
+     },
+     {
+      "lat": 32.774615,
+      "lon": 129.871925
+     },
+     {
+      "lat": 32.774008,
+      "lon": 129.873032
+     },
+     {
+      "lat": 32.772708,
+      "lon": 129.873032
+     },
+     {
+      "lat": 32.773012,
+      "lon": 129.871925
+     },
+     {
+      "lat": 32.772405,
+      "lon": 129.870458
+     },
+     {
+      "lat": 32.773077,
+      "lon": 129.869712
+     },
+     {
+      "lat": 32.77221,
+      "lon": 129.867936
+     },
+     {
+      "lat": 32.771582,
+      "lon": 129.867807
+     },
+     {
+      "lat": 32.771105,
+      "lon": 129.869789
+     },
+     {
+      "lat": 32.771105,
+      "lon": 129.869042
+     },
+     {
+      "lat": 32.770347,
+      "lon": 129.867807
+     },
+     {
+      "lat": 32.769979,
+      "lon": 129.867215
+     },
+     {
+      "lat": 32.769177,
+      "lon": 129.867138
+     },
+     {
+      "lat": 32.769047,
+      "lon": 129.86809
+     },
+     {
+      "lat": 32.767747,
+      "lon": 129.86845
+     },
+     {
+      "lat": 32.767076,
+      "lon": 129.868167
+     },
+     {
+      "lat": 32.767574,
+      "lon": 129.868759
+     },
+     {
+      "lat": 32.767444,
+      "lon": 129.869866
+     },
+     {
+      "lat": 32.766079,
+      "lon": 129.869712
+     },
+     {
+      "lat": 32.766447,
+      "lon": 129.868682
+     },
+     {
+      "lat": 32.765147,
+      "lon": 129.86845
+     },
+     {
+      "lat": 32.764649,
+      "lon": 129.869351
+     },
+     {
+      "lat": 32.763783,
+      "lon": 129.868167
+     },
+     {
+      "lat": 32.763176,
+      "lon": 129.869042
+     },
+     {
+      "lat": 32.762916,
+      "lon": 129.869866
+     },
+     {
+      "lat": 32.761941,
+      "lon": 129.869557
+     },
+     {
+      "lat": 32.761248,
+      "lon": 129.868605
+     },
+     {
+      "lat": 32.76114,
+      "lon": 129.869995
+     },
+     {
+      "lat": 32.760316,
+      "lon": 129.86948
+     },
+     {
+      "lat": 32.760208,
+      "lon": 129.870149
+     },
+     {
+      "lat": 32.75945,
+      "lon": 129.870072
+     },
+     {
+      "lat": 32.758778,
+      "lon": 129.869789
+     },
+     {
+      "lat": 32.757976,
+      "lon": 129.870741
+     },
+     {
+      "lat": 32.758041,
+      "lon": 129.872208
+     },
+     {
+      "lat": 32.756308,
+      "lon": 129.8728
+     },
+     {
+      "lat": 32.755507,
+      "lon": 129.872877
+     },
+     {
+      "lat": 32.755073,
+      "lon": 129.87244
+     },
+     {
+      "lat": 32.75425,
+      "lon": 129.871256
+     },
+     {
+      "lat": 32.753709,
+      "lon": 129.870226
+     },
+     {
+      "lat": 32.75464,
+      "lon": 129.869866
+     },
+     {
+      "lat": 32.75581,
+      "lon": 129.869351
+     },
+     {
+      "lat": 32.756113,
+      "lon": 129.870304
+     },
+     {
+      "lat": 32.757348,
+      "lon": 129.869197
+     },
+     {
+      "lat": 32.757175,
+      "lon": 129.867807
+     },
+     {
+      "lat": 32.756612,
+      "lon": 129.866469
+     },
+     {
+      "lat": 32.756113,
+      "lon": 129.865439
+     },
+     {
+      "lat": 32.757673,
+      "lon": 129.864487
+     },
+     {
+      "lat": 32.75841,
+      "lon": 129.863612
+     },
+     {
+      "lat": 32.759211,
+      "lon": 129.86441
+     },
+     {
+      "lat": 32.75958,
+      "lon": 129.865156
+     },
+     {
+      "lat": 32.759406,
+      "lon": 129.866263
+     },
+     {
+      "lat": 32.759645,
+      "lon": 129.867369
+     },
+     {
+      "lat": 32.761248,
+      "lon": 129.866906
+     },
+     {
+      "lat": 32.762808,
+      "lon": 129.866469
+     },
+     {
+      "lat": 32.764779,
+      "lon": 129.866469
+     },
+     {
+      "lat": 32.765147,
+      "lon": 129.865233
+     },
+     {
+      "lat": 32.765342,
+      "lon": 129.864049
+     },
+     {
+      "lat": 32.768679,
+      "lon": 129.86338
+     },
+     {
+      "lat": 32.770044,
+      "lon": 129.862788
+     },
+     {
+      "lat": 32.770715,
+      "lon": 129.86266
+     },
+     {
+      "lat": 32.772513,
+      "lon": 129.862222
+     },
+     {
+      "lat": 32.77351,
+      "lon": 129.861913
+     },
+     {
+      "lat": 32.773445,
+      "lon": 129.860446
+     },
+     {
+      "lat": 32.772513,
+      "lon": 129.859648
+     },
+     {
+      "lat": 32.77078,
+      "lon": 129.860884
+     },
+     {
+      "lat": 32.77078,
+      "lon": 129.86163
+     },
+     {
+      "lat": 32.769415,
+      "lon": 129.861476
+     },
+     {
+      "lat": 32.764909,
+      "lon": 129.860086
+     },
+     {
+      "lat": 32.761573,
+      "lon": 129.858747
+     },
+     {
+      "lat": 32.760381,
+      "lon": 129.858619
+     },
+     {
+      "lat": 32.759775,
+      "lon": 129.857718
+     },
+     {
+      "lat": 32.75958,
+      "lon": 129.856405
+     },
+     {
+      "lat": 32.757846,
+      "lon": 129.856251
+     },
+     {
+      "lat": 32.757782,
+      "lon": 129.855144
+     },
+     {
+      "lat": 32.758345,
+      "lon": 129.855376
+     },
+     {
+      "lat": 32.759406,
+      "lon": 129.855221
+     },
+     {
+      "lat": 32.760316,
+      "lon": 129.856405
+     },
+     {
+      "lat": 32.761443,
+      "lon": 129.857795
+     },
+     {
+      "lat": 32.762309,
+      "lon": 129.856483
+     },
+     {
+      "lat": 32.763414,
+      "lon": 129.856997
+     },
+     {
+      "lat": 32.763349,
+      "lon": 129.857718
+     },
+     {
+      "lat": 32.764173,
+      "lon": 129.857435
+     },
+     {
+      "lat": 32.764606,
+      "lon": 129.857872
+     },
+     {
+      "lat": 32.765212,
+      "lon": 129.859571
+     },
+     {
+      "lat": 32.765949,
+      "lon": 129.859133
+     },
+     {
+      "lat": 32.765646,
+      "lon": 129.85795
+     },
+     {
+      "lat": 32.766707,
+      "lon": 129.857435
+     },
+     {
+      "lat": 32.768311,
+      "lon": 129.857126
+     },
+     {
+      "lat": 32.768939,
+      "lon": 129.857718
+     },
+     {
+      "lat": 32.76974,
+      "lon": 129.857075
+     },
+     {
+      "lat": 32.770044,
+      "lon": 129.855582
+     },
+     {
+      "lat": 32.770542,
+      "lon": 129.853986
+     },
+     {
+      "lat": 32.772145,
+      "lon": 129.854269
+     },
+     {
+      "lat": 32.773878,
+      "lon": 129.853471
+     },
+     {
+      "lat": 32.774572,
+      "lon": 129.852056
+     },
+     {
+      "lat": 32.775438,
+      "lon": 129.85221
+     },
+     {
+      "lat": 32.775438,
+      "lon": 129.853523
+     },
+     {
+      "lat": 32.776305,
+      "lon": 129.852879
+     },
+     {
+      "lat": 32.77728,
+      "lon": 129.852442
+     },
+     {
+      "lat": 32.777171,
+      "lon": 129.854115
+     },
+     {
+      "lat": 32.777106,
+      "lon": 129.856843
+     },
+     {
+      "lat": 32.777973,
+      "lon": 129.859056
+     },
+     {
+      "lat": 32.778211,
+      "lon": 129.860292
+     },
+     {
+      "lat": 32.77884,
+      "lon": 129.861759
+     },
+     {
+      "lat": 32.782674,
+      "lon": 129.863818
+     },
+     {
+      "lat": 32.782977,
+      "lon": 129.862865
+     },
+     {
+      "lat": 32.784147,
+      "lon": 129.86302
+     },
+     {
+      "lat": 32.783541,
+      "lon": 129.864487
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "burnt_1",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "path": [
+     {
+      "lat": 32.750307,
+      "lon": 129.872517
+     },
+     {
+      "lat": 32.750242,
+      "lon": 129.874936
+     },
+     {
+      "lat": 32.749982,
+      "lon": 129.875297
+     },
+     {
+      "lat": 32.749917,
+      "lon": 129.876841
+     },
+     {
+      "lat": 32.749614,
+      "lon": 129.876995
+     },
+     {
+      "lat": 32.749051,
+      "lon": 129.876558
+     },
+     {
+      "lat": 32.748812,
+      "lon": 129.875811
+     },
+     {
+      "lat": 32.748314,
+      "lon": 129.875297
+     },
+     {
+      "lat": 32.748076,
+      "lon": 129.875374
+     },
+     {
+      "lat": 32.747816,
+      "lon": 129.875889
+     },
+     {
+      "lat": 32.748011,
+      "lon": 129.876249
+     },
+     {
+      "lat": 32.748444,
+      "lon": 129.87648
+     },
+     {
+      "lat": 32.748509,
+      "lon": 129.87715
+     },
+     {
+      "lat": 32.748942,
+      "lon": 129.877433
+     },
+     {
+      "lat": 32.749116,
+      "lon": 129.878025
+     },
+     {
+      "lat": 32.749051,
+      "lon": 129.8789
+     },
+     {
+      "lat": 32.748141,
+      "lon": 129.880084
+     },
+     {
+      "lat": 32.746516,
+      "lon": 129.878462
+     },
+     {
+      "lat": 32.746278,
+      "lon": 129.877433
+     },
+     {
+      "lat": 32.745714,
+      "lon": 129.876995
+     },
+     {
+      "lat": 32.745476,
+      "lon": 129.87648
+     },
+     {
+      "lat": 32.744913,
+      "lon": 129.876172
+     },
+     {
+      "lat": 32.744414,
+      "lon": 129.875013
+     },
+     {
+      "lat": 32.744783,
+      "lon": 129.874421
+     },
+     {
+      "lat": 32.745411,
+      "lon": 129.875013
+     },
+     {
+      "lat": 32.745779,
+      "lon": 129.874344
+     },
+     {
+      "lat": 32.746018,
+      "lon": 129.874267
+     },
+     {
+      "lat": 32.747577,
+      "lon": 129.875374
+     },
+     {
+      "lat": 32.747946,
+      "lon": 129.874705
+     },
+     {
+      "lat": 32.748682,
+      "lon": 129.874267
+     },
+     {
+      "lat": 32.748444,
+      "lon": 129.873546
+     },
+     {
+      "lat": 32.748509,
+      "lon": 129.872723
+     },
+     {
+      "lat": 32.750047,
+      "lon": 129.872285
+     },
+     {
+      "lat": 32.750242,
+      "lon": 129.872517
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "burnt_2",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "path": [
+     {
+      "lat": 32.75425,
+      "lon": 129.874113
+     },
+     {
+      "lat": 32.753514,
+      "lon": 129.875142
+     },
+     {
+      "lat": 32.752907,
+      "lon": 129.874627
+     },
+     {
+      "lat": 32.752712,
+      "lon": 129.874705
+     },
+     {
+      "lat": 32.752084,
+      "lon": 129.875811
+     },
+     {
+      "lat": 32.751347,
+      "lon": 129.875297
+     },
+     {
+      "lat": 32.751282,
+      "lon": 129.873392
+     },
+     {
+      "lat": 32.75191,
+      "lon": 129.872208
+     },
+     {
+      "lat": 32.752474,
+      "lon": 129.871771
+     },
+     {
+      "lat": 32.752149,
+      "lon": 129.871256
+     },
+     {
+      "lat": 32.752214,
+      "lon": 129.870973
+     },
+     {
+      "lat": 32.75295,
+      "lon": 129.870509
+     },
+     {
+      "lat": 32.753275,
+      "lon": 129.870587
+     },
+     {
+      "lat": 32.753384,
+      "lon": 129.871179
+     },
+     {
+      "lat": 32.752907,
+      "lon": 129.872568
+     },
+     {
+      "lat": 32.752517,
+      "lon": 129.8728
+     },
+     {
+      "lat": 32.752344,
+      "lon": 129.873598
+     },
+     {
+      "lat": 32.752582,
+      "lon": 129.873907
+     },
+     {
+      "lat": 32.752907,
+      "lon": 129.873752
+     },
+     {
+      "lat": 32.753709,
+      "lon": 129.872517
+     },
+     {
+      "lat": 32.754012,
+      "lon": 129.873032
+     },
+     {
+      "lat": 32.754207,
+      "lon": 129.874113
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "burnt_3",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "path": [
+     {
+      "lat": 32.78991,
+      "lon": 129.865439
+     },
+     {
+      "lat": 32.78978,
+      "lon": 129.86634
+     },
+     {
+      "lat": 32.789412,
+      "lon": 129.8667
+     },
+     {
+      "lat": 32.788914,
+      "lon": 129.866623
+     },
+     {
+      "lat": 32.789174,
+      "lon": 129.864796
+     },
+     {
+      "lat": 32.78887,
+      "lon": 129.863895
+     },
+     {
+      "lat": 32.787744,
+      "lon": 129.863612
+     },
+     {
+      "lat": 32.785079,
+      "lon": 129.861836
+     },
+     {
+      "lat": 32.785144,
+      "lon": 129.86163
+     },
+     {
+      "lat": 32.785577,
+      "lon": 129.861553
+     },
+     {
+      "lat": 32.786877,
+      "lon": 129.862068
+     },
+     {
+      "lat": 32.78874,
+      "lon": 129.861398
+     },
+     {
+      "lat": 32.789304,
+      "lon": 129.861398
+     },
+     {
+      "lat": 32.789607,
+      "lon": 129.861836
+     },
+     {
+      "lat": 32.789239,
+      "lon": 129.862505
+     },
+     {
+      "lat": 32.789109,
+      "lon": 129.863689
+     },
+     {
+      "lat": 32.789845,
+      "lon": 129.865439
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "burnt_4",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "path": [
+     {
+      "lat": 32.787007,
+      "lon": 129.875142
+     },
+     {
+      "lat": 32.786704,
+      "lon": 129.875451
+     },
+     {
+      "lat": 32.785079,
+      "lon": 129.874859
+     },
+     {
+      "lat": 32.784537,
+      "lon": 129.875297
+     },
+     {
+      "lat": 32.784581,
+      "lon": 129.876172
+     },
+     {
+      "lat": 32.783779,
+      "lon": 129.876172
+     },
+     {
+      "lat": 32.783909,
+      "lon": 129.874627
+     },
+     {
+      "lat": 32.783346,
+      "lon": 129.873752
+     },
+     {
+      "lat": 32.783606,
+      "lon": 129.873083
+     },
+     {
+      "lat": 32.783411,
+      "lon": 129.872646
+     },
+     {
+      "lat": 32.783714,
+      "lon": 129.872208
+     },
+     {
+      "lat": 32.784342,
+      "lon": 129.872517
+     },
+     {
+      "lat": 32.784407,
+      "lon": 129.873315
+     },
+     {
+      "lat": 32.784906,
+      "lon": 129.873907
+     },
+     {
+      "lat": 32.786747,
+      "lon": 129.873907
+     },
+     {
+      "lat": 32.786942,
+      "lon": 129.874267
+     },
+     {
+      "lat": 32.786704,
+      "lon": 129.874782
+     },
+     {
+      "lat": 32.786942,
+      "lon": 129.875142
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "burnt_5",
+    "kind": "DEVASTATION",
+    "basis": "SURVEYED",
+    "tracedFrom": "U.S. Strategic Bombing Survey, 'Atomic Bomb Damage, Nagasaki', 30 June 1946",
+    "allegiance": "NEUTRAL",
+    "path": [
+     {
+      "lat": 32.756482,
+      "lon": 129.863689
+     },
+     {
+      "lat": 32.756113,
+      "lon": 129.864127
+     },
+     {
+      "lat": 32.755745,
+      "lon": 129.863895
+     },
+     {
+      "lat": 32.755442,
+      "lon": 129.864049
+     },
+     {
+      "lat": 32.755182,
+      "lon": 129.864487
+     },
+     {
+      "lat": 32.75464,
+      "lon": 129.864127
+     },
+     {
+      "lat": 32.753882,
+      "lon": 129.864332
+     },
+     {
+      "lat": 32.753644,
+      "lon": 129.863895
+     },
+     {
+      "lat": 32.753947,
+      "lon": 129.863303
+     },
+     {
+      "lat": 32.753644,
+      "lon": 129.862865
+     },
+     {
+      "lat": 32.753709,
+      "lon": 129.862068
+     },
+     {
+      "lat": 32.753882,
+      "lon": 129.861836
+     },
+     {
+      "lat": 32.755507,
+      "lon": 129.861913
+     },
+     {
+      "lat": 32.755507,
+      "lon": 129.862428
+     },
+     {
+      "lat": 32.75594,
+      "lon": 129.86338
+     },
+     {
+      "lat": 32.756417,
+      "lon": 129.863689
+     }
+    ],
+    "unbuilt": true,
+    "claims": [
+     "x_m06",
+     "x_m07"
+    ]
+   },
+   {
+    "workId": "severe",
+    "kind": "DEVASTATION",
+    "basis": "RECONSTRUCTED",
+    "allegiance": "NEUTRAL",
+    "label": "Most severely damaged: average radius about 1 mile",
+    "position": "@hypo",
+    "radiusKm": 1.609,
+    "unbuilt": true,
+    "claims": [
+     "c879"
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "title": "Turning for Nagasaki",
+    "place": "Over Kokura",
+    "when": "9 August 1945, about 10:30",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 33.33,
+      "lon": 130.42
+     },
+     "spanKm": 170
+    },
+    "shots": [
+     {
+      "text": "At 10:32 Bockscar gave up on Kokura and turned for Nagasaki, about ninety-five miles to the south-west.",
+      "claims": [
+       "c3011",
+       "c715",
+       "c717",
+       "c736"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@approach"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@approach2"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T10:32",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "The Atomic Heritage Foundation timeline gives 11:32 on the Tinian clock, which it says ran an hour ahead of Nagasaki. The distance is 95 miles in the timeline and 97 in Correll. The coast, rivers and relief on the chart are today's: land has been reclaimed round the harbour since 1945. The tracks of the aircraft between sourced places are not recorded and are drawn approximately."
+     }
+    ]
+   },
+   {
+    "title": "The city that morning",
+    "place": "Nagasaki",
+    "when": "9 August 1945, morning",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.766,
+      "lon": 129.866
+     },
+     "spanKm": 9
+    },
+    "shots": [
+     {
+      "text": "In Nagasaki the sirens had sounded at 07:50 that morning. At 08:30 the all-clear was given.",
+      "claims": [
+       "c683",
+       "c738"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@hypo",
+        "text": "Matsuyama-machi",
+        "end": 1
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T08:30",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "exhibit": "map_ams_nagasaki_1945",
+      "caveat": "Times as the Manhattan Engineer District report gives them; the prefecture's report, as the Strategic Bombing Survey quotes it, has a general alert at 07:48 and a raid alert at 07:50, cancelled at 08:30. The plan beside the telling is from the Army Map Service's city plans of 1945 and 1946; it shows the city before the bomb."
+     },
+     {
+      "text": "North of the harbour ran the Urakami valley: Mitsubishi works and schools east of the river, the crowded houses of Shiroyama to the west. Some fifteen thousand Catholics lived there.",
+      "claims": [
+       "c3012",
+       "c687"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@shiroyama",
+        "text": "Shiroyama"
+       },
+       {
+        "kind": "NOTE",
+        "at": "@cathedral",
+        "text": "Urakami Cathedral"
+       }
+      ],
+      "caveat": "Nagasaki City's peace site. The places are modern map features standing for the 1945 names."
+     }
+    ]
+   },
+   {
+    "title": "The run",
+    "place": "Over Nagasaki",
+    "when": "9 August 1945, about 10:50",
+    "light": "DAY",
+    "conditions": [
+     "OVERCAST"
+    ],
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.79,
+      "lon": 129.89
+     },
+     "spanKm": 22
+    },
+    "shots": [
+     {
+      "text": "At 10:50 the two bombers began their approach. Eight-tenths of the sky below was cloud, and the run-in was made almost entirely by radar.",
+      "claims": [
+       "c659",
+       "c715",
+       "c716"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@runin"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@runin2"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T10:50",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "intel_nagasaki",
+       "said": "Increasing cloudiness was forecast there, and for that reason the primary was chosen first.",
+       "verdict": "BORNE_OUT"
+      },
+      "caveat": "Correll gives 11:50 on the Tinian clock and 10:50 in the city. Eight-tenths and ninety per cent by radar are the Army Air Forces' official history (Craven and Cate); Wellerstein says the approach was entirely by radar until the cloud parted."
+     },
+     {
+      "text": "Then the cloud parted. Beahan caught a glimpse of the city's stadium, took the aircraft, and let the bomb go over the industrial valley.",
+      "claims": [
+       "c3009",
+       "c569",
+       "c661",
+       "c662",
+       "c738"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@over"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@over2"
+       }
+      ],
+      "words": {
+       "text": "I see it! I see it! I got it!",
+       "by": "Kermit Beahan, bombardier",
+       "where": "aboard Bockscar",
+       "given": "as Bradbury and Blakeslee give his words, 2015"
+      },
+      "caveat": "10:58 Nagasaki time is the official history's release; the strike message gave bombs away as probably 01:58 Greenwich time, the same minute. The Manhattan Engineer District report puts the release itself at 11:02, so the sources disagree by four minutes on the release; no clock is shown for this shot. Correll's telling of the last seconds differs from Bradbury and Blakeslee's; Nagasaki City says the gap showed the industrial zone from the Mitsubishi sports field to the Steel Works."
+     }
+    ]
+   },
+   {
+    "title": "The Urakami valley",
+    "place": "Nagasaki",
+    "when": "9 August 1945, 11:02",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.766,
+      "lon": 129.866
+     },
+     "spanKm": 9
+    },
+    "shots": [
+     {
+      "text": "At 11:02 the bomb burst about five hundred metres above Matsuyama-machi, almost midway between the two Mitsubishi works. It was some five or six hundred metres north of the point the gap in the cloud had given.",
+      "claims": [
+       "c3009",
+       "c610",
+       "c667",
+       "c754",
+       "c865",
+       "c869",
+       "c871",
+       "c879",
+       "c909"
+      ],
+      "events": [
+       {
+        "kind": "DETONATE",
+        "at": "@hypo",
+        "heightM": 500,
+        "rings": [
+         {
+          "radiusKm": 0.805,
+          "label": "nearly everything destroyed, heavy structures too: 1/2 mile"
+         },
+         {
+          "radiusKm": 1.981,
+          "label": "roof tiles bubbled by the flash: 6,500 ft"
+         },
+         {
+          "radiusKm": 2.414,
+          "label": "all Japanese homes destroyed: 1 1/2 miles"
+         },
+         {
+          "radiusKm": 3.048,
+          "label": "dry material set alight by the flash: 10,000 ft"
+         }
+        ],
+        "start": 0.05
+       },
+       {
+        "kind": "WRECK",
+        "work": "severe",
+        "state": "BATTERED",
+        "start": 0.15,
+        "end": 0.7
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T11:02",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "The time and the height are Nagasaki City's; the Department of Energy also gives 11:02, with a height of 1,650 feet, and Correll a height of 1,890 feet. The yield was later estimated at 21 thousand tons of TNT. The rings are distances the Manhattan Engineer District report (1946) gives for Nagasaki, in its words, measured from the point under the burst. The dashed circle is the same report's \"area most severely damaged\", with an average radius of about one mile; it is drawn as a circle only because the report gives no outline. The cloud drawn over the city is a reconstruction."
+     },
+     {
+      "text": "Within a kilometre of that point people and animals died almost at once, of the blast and the heat. Every Japanese house within a mile and a half was destroyed.",
+      "claims": [
+       "c3019",
+       "c693",
+       "c865"
+      ],
+      "events": [],
+      "words": {
+       "text": "At exactly the same time, a burst of light so bright that it seemed to pierce our eyes flashed at the tunnel entrance, 100 meters away. Then a tremendous blast wind came blowing in like a great typhoon.",
+       "by": "Yasumi Yoshitomi, 16",
+       "where": "in a tunnel, 100 metres from its entrance",
+       "given": "the transcript of a lecture to elementary students, published by the Ministry of Foreign Affairs of Japan"
+      },
+      "caveat": "The first sentence is the Nagasaki prefecture's report as the Strategic Bombing Survey quotes it, the second the Manhattan Engineer District report."
+     },
+     {
+      "text": "Urakami Cathedral, five hundred metres away, collapsed and burned. At the Medical College, six hundred of its eight hundred and fifty students were killed.",
+      "claims": [
+       "c3012",
+       "c3017",
+       "c690"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@cathedral",
+        "start": 0.1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@medcol",
+        "text": "Medical College"
+       }
+      ],
+      "words": {
+       "text": "Oddly, I didn't hear the explosion or see the atomic cloud, even though we were fairly close to the hypocenter. In retrospect, I think that I must have instinctively dropped to the ground at the moment of the incredible blast.",
+       "by": "Ayako Okumura, 8",
+       "where": "at Shiroyama-machi, 800 metres from the hypocentre",
+       "given": "testimony published by the Ministry of Foreign Affairs of Japan"
+      },
+      "exhibit": "photo_nagasaki_victim_ca1945",
+      "caveat": "Nagasaki City for the cathedral; the Strategic Bombing Survey for the students. The photograph is catalogued only as \"ca. 1945\"; where in the city it was taken is not recorded."
+     },
+     {
+      "text": "The Urakami prison, three hundred metres north, was destroyed: one hundred and thirty-nine inmates, guards and their families were killed. In a prisoner-of-war camp nearly two kilometres away, seven Allied prisoners were killed.",
+      "claims": [
+       "c3014",
+       "c3018",
+       "c691",
+       "c692"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@prison",
+        "text": "Urakami prison"
+       }
+      ],
+      "words": {
+       "text": "All I saw was a flash and I felt my body get warm and then I saw everything flying around.",
+       "by": "A Nagasaki survivor, unnamed",
+       "where": "distance not recorded",
+       "given": "as printed by the Strategic Bombing Survey"
+      },
+      "caveat": "Kosuge (2007) for the prison, which held eighty-one inmates. The camp was Fukuoka 14-B, about 1.7 km from the hypocentre by Kosuge and 1,850 m by the Mansell roster; the POW Research Network counts seven of its prisoners killed by the bomb; Kosuge says prisoners from the camp were among those who fled to the hills. Where the camp stood is not placed on the chart."
+     },
+     {
+      "text": "When two B-29s had been seen at 10:53 no new alarm was given. The raid signal came at 11:09, after the bomb, and only about four hundred people were in the tunnel shelters.",
+      "claims": [
+       "c683",
+       "c684",
+       "c693",
+       "c916",
+       "c917"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.757,
+         "lon": 129.8655
+        },
+        "start": 0.05
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.757,
+         "lon": 129.8725
+        },
+        "start": 0.11
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7605,
+         "lon": 129.8585
+        },
+        "start": 0.17
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7605,
+         "lon": 129.869
+        },
+        "start": 0.23
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.764,
+         "lon": 129.8585
+        },
+        "start": 0.29
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.8585
+        },
+        "start": 0.35
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.8655
+        },
+        "start": 0.41
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.869
+        },
+        "start": 0.47
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.771,
+         "lon": 129.855
+        },
+        "start": 0.53
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.771,
+         "lon": 129.8585
+        },
+        "start": 0.59
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7745,
+         "lon": 129.855
+        },
+        "start": 0.65
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7745,
+         "lon": 129.8585
+        },
+        "start": 0.71
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.778,
+         "lon": 129.862
+        },
+        "start": 0.77
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.778,
+         "lon": 129.8655
+        },
+        "start": 0.83
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T11:09",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "words": {
+       "text": "They had been burned so badly that it was impossible to distinguish one person from another, and their shredded clothing left them almost naked.",
+       "by": "Sakue Shimohira, 10",
+       "where": "in an air-raid shelter at Aburagi, 800 metres from the hypocentre",
+       "given": "testimony published by the Ministry of Foreign Affairs of Japan"
+      },
+      "caveat": "The prefecture's report, as the Strategic Bombing Survey quotes it: the tunnel shelters had room for about thirty per cent of the population. The prefecture's report says fires broke out everywhere between one and two kilometres out; the fires are drawn inside the area the Survey's map gives as damaged by fire, but where each burned is not recorded."
+     },
+     {
+      "text": "South of the valley a spur of hills stood between the bomb and the main residential districts. Because hills shielded parts of Nagasaki, more than half its houses escaped serious damage.",
+      "claims": [
+       "c695",
+       "c761"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@oldcity",
+        "text": "main residential section"
+       }
+      ],
+      "frame": {
+       "center": {
+        "lat": 32.762,
+        "lon": 129.868
+       },
+       "spanKm": 10.5
+      },
+      "caveat": "The Strategic Bombing Survey; Correll describes the ridge screening the main residential section from the Urakami valley, a mile and a half to the north."
+     }
+    ]
+   },
+   {
+    "title": "Away from the cloud",
+    "place": "Over Nagasaki",
+    "when": "9 August 1945, after 11:02",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.72,
+      "lon": 129.8
+     },
+     "spanKm": 34
+    },
+    "shots": [
+     {
+      "text": "As they turned away the men inside Bockscar were thrown down by shock waves; the official history counts five.",
+      "claims": [
+       "c3020"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@c1"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@c2"
+       }
+      ],
+      "exhibit": "photo_nagasaki_cloud_levy_9aug",
+      "caveat": "Bradbury and Blakeslee say several shock waves; Craven and Cate say five separate shocks. The turn away is not drawn."
+     },
+     {
+      "text": "Short of fuel, Sweeney made one quick circle of the city and headed straight for Okinawa.",
+      "claims": [
+       "c3015"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@away",
+        "via": [
+         "@c2",
+         "@c3",
+         "@c4"
+        ]
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@away2",
+        "via": [
+         "@c3",
+         "@c4"
+        ]
+       }
+      ],
+      "exhibit": "photo_nagasaki_cloud_tl_58_561",
+      "caveat": "Ashworth's narrative of 1946, in the Manhattan Engineer District report. The circle's course is not recorded."
+     },
+     {
+      "text": "The strike message reported Nagasaki bombed by eye through seven-tenths cloud, with no fighters and no flak.",
+      "claims": [
+       "c3013",
+       "c569",
+       "c621",
+       "c659"
+      ],
+      "events": [],
+      "words": {
+       "text": "Visible effects about equal to Hiroshima. Trouble in airplane following delivery requires us to proceed to Okinawa. Fuel only to get to Okinawa.",
+       "by": "Bockscar's strike message to Tinian",
+       "given": "sent after the drop, as Lane Earns prints it"
+      },
+      "exhibit": "photo_hiroshima_cloud_6aug",
+      "caveat": "The wording of the message differs between the White Sands museum page and Lane Earns; the official history says it was apparently not received. \"By eye\" is the message's; the official history says the run-in was ninety per cent by radar. The photograph is of Hiroshima, three days before, the comparison the message makes."
+     }
+    ]
+   },
+   {
+    "title": "The council",
+    "place": "Tokyo",
+    "when": "9 August 1945, morning",
+    "light": "DAY",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": "@tokyo",
+     "spanKm": 160
+    },
+    "shots": [
+     {
+      "text": "In Tokyo the six members of the Supreme War Council had sat since ten that morning. Early that morning news had come that the Soviet Union had declared war.",
+      "claims": [
+       "c488",
+       "c491"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "Supreme War Council"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T10:00",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "The Strategic Bombing Survey: the meeting was called for 10:00, and the news of the Soviet declaration arrived very early that morning."
+     },
+     {
+      "text": "The news of Nagasaki reached them in the middle of a heated debate. It made no difference: they stayed split, three to three.",
+      "claims": [
+       "c491",
+       "c492",
+       "c494"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "three to three"
+       }
+      ],
+      "words": {
+       "text": "There is no record in other materials that treated the effect [of the Nagasaki bomb] seriously.",
+       "by": "The official history of Imperial General Headquarters",
+       "given": "as Hasegawa quotes it; the words in brackets are his"
+      },
+      "caveat": "Hasegawa. The Strategic Bombing Survey names the split: Suzuki, Yonai and Togo for accepting the Potsdam Declaration with the Emperor's position understood to be unchanged; Anami, Umezu and Toyoda for three further conditions."
+     }
+    ]
+   },
+   {
+    "title": "Seven gallons",
+    "place": "Okinawa",
+    "when": "9 August 1945, early afternoon",
+    "light": "DAY",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": {
+      "lat": 29.6,
+      "lon": 128.9
+     },
+     "spanKm": 760
+    },
+    "shots": [
+     {
+      "text": "Bockscar flew some three hundred and fifty miles to Yontan Field on Okinawa. Fifteen minutes out it called a Mayday, got no answer, and fired every flare it had.",
+      "claims": [
+       "c3015",
+       "c678"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@okinawa"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@okinawa2"
+       }
+      ],
+      "caveat": "Correll gives 350 miles beyond Nagasaki, Bradbury and Blakeslee 457 miles. The Mayday and the flares are Correll's; Bradbury and Blakeslee have all the tanks reading empty five minutes out."
+     },
+     {
+      "text": "It landed early that afternoon. The engineer later measured the fuel left: seven gallons. On the ground the crew heard that Russia had entered the war.",
+      "claims": [
+       "c570",
+       "c616",
+       "c679",
+       "c715"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@okinawa",
+        "text": "Yontan Field"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T12:51",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "exhibit": "photo_nagasaki_mission_crew_11aug",
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "log_fuel",
+       "said": "He says we can make only one more pass, because we are playing too close with our gas.",
+       "verdict": "BORNE_OUT"
+      },
+      "caveat": "The clock is the project's conversion of Ashworth's log, 13:51, taken as Tinian time like its other entries; the official history gives 1400 without naming its clock. Seven gallons is Correll's figure, from the flight engineer; the Los Alamos study says \"an excess of seven gallons\". The photograph was taken two days later."
+     }
+    ]
+   },
+   {
+    "title": "The afternoon",
+    "place": "Nagasaki",
+    "when": "9 August 1945, afternoon",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.766,
+      "lon": 129.866
+     },
+     "spanKm": 9
+    },
+    "shots": [
+     {
+      "text": "At 13:50 the first relief train reached a point less than one and a half kilometres from the burst. Four runs before midnight carried about three thousand five hundred wounded.",
+      "claims": [
+       "c703",
+       "c705"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.757,
+         "lon": 129.8655
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7605,
+         "lon": 129.8585
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.764,
+         "lon": 129.8585
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.8655
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.771,
+         "lon": 129.855
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7745,
+         "lon": 129.855
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.778,
+         "lon": 129.862
+        }
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T13:50",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "exhibit": "photo_nagasaki_survivors_road_aug1945",
+      "caveat": "Kosuge (2007), who gives 1.4 km; Nagasaki City says the trains went into the still-burning neighbourhoods near the hypocentre. Where on the line the train stopped is not placed. The photograph is catalogued as August 1945, without a day or a place."
+     },
+     {
+      "text": "At the Medical College hospital Dr Takashi Nagai had been treating the wounded within fifteen minutes. From about 14:00, as the fires grew, he ended the rescue work there.",
+      "claims": [
+       "c696",
+       "c706",
+       "x_m06"
+      ],
+      "events": [
+       {
+        "kind": "BURN",
+        "at": "@medcol"
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.757,
+         "lon": 129.8725
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7605,
+         "lon": 129.869
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.8585
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7675,
+         "lon": 129.869
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.771,
+         "lon": 129.8585
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.7745,
+         "lon": 129.8585
+        }
+       },
+       {
+        "kind": "BURN",
+        "at": {
+         "lat": 32.778,
+         "lon": 129.8655
+        }
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt_1",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt_2",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt_3",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt_4",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       },
+       {
+        "kind": "WRECK",
+        "work": "burnt_5",
+        "state": "LEVELLED",
+        "start": 0.05,
+        "end": 0.95
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T14:00",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "exhibit": "map_ussbs_nagasaki_atomic_bomb_damage_1946",
+      "caveat": "Kosuge (2007). The burnt ground is traced from the Strategic Bombing Survey's map of 30 June 1946, the areas the tracer read off its legend as structural damage by fire, alone or with blast (a reading of the printed sheet not yet checked by verifiers); the sheet was fitted by its zero point and printed rings, to about sixty metres, and some of its lightly hatched fringe was missed. Damage by blast alone, beyond the burnt area, is not outlined. It is drawn coming on through the afternoon, which no source times. The Survey says no fire storm occurred and a shift in the wind helped control the fires; the Department of Energy says firebreaks cut in the months before kept them from spreading south."
+     }
+    ]
+   },
+   {
+    "title": "Omura",
+    "place": "Omura",
+    "when": "9 August 1945, evening",
+    "light": "NIGHT",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.845,
+      "lon": 129.915
+     },
+     "spanKm": 30
+    },
+    "shots": [
+     {
+      "text": "At about 20:00, at Omura station, the first wounded from the first relief train were moved onto military trucks. That evening a naval hospital team entered the city.",
+      "claims": [
+       "c704",
+       "c705"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@omura",
+        "text": "first relief train"
+       },
+       {
+        "kind": "BURN",
+        "at": "@cathedral"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T20:00",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "Kosuge (2007) for Omura; Nagasaki City for the naval hospital team, and for the volunteer guard and fire brigades from the neighbouring towns who came in during the night."
+     }
+    ]
+   },
+   {
+    "title": "Tinian",
+    "place": "Tinian",
+    "when": "9 August 1945",
+    "light": "NIGHT",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": {
+      "lat": 21.0,
+      "lon": 136.6
+     },
+     "spanKm": 2500
+    },
+    "shots": [
+     {
+      "text": "On Tinian that morning a garbled call from the missing photographic plane had been heard as \"Sweeney aborted\". The air-sea rescue was called off, and General Farrell went outside and was sick.",
+      "claims": [
+       "c3010",
+       "c546"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tinian",
+        "text": "North Field"
+       }
+      ],
+      "exhibit": "photo_tinian_airfields_1945",
+      "caveat": "Later accounts: Sweeney, quoted by Correll, says the call was received on Tinian as \"Sweeney aborted\"; Bradbury and Blakeslee give it as \"Is Bockscar down?\", with the first word dropped on Tinian. Bockscar's crew did not know it had been sent."
+     },
+     {
+      "text": "Bockscar landed back on Tinian late that night. LeMay decided that an inquiry into the mission would serve no good purpose.",
+      "claims": [
+       "c3016"
+      ],
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "bockscar",
+        "to": "@tinian"
+       },
+       {
+        "kind": "MOVE",
+        "force": "artiste",
+        "to": "@tinian"
+       }
+      ],
+      "when": "9 August, late at night",
+      "exhibit": "photo_bockscar_crew_9aug",
+      "caveat": "Correll gives 23:30 and Bradbury and Blakeslee 22:45, after leaving Okinawa at about 17:00 or 17:30; neither names the clock. Correll says Sweeney got a cool reception from Tibbets and a cooler one from LeMay; the Bulletin says only that Bockscar was not greeted with fanfare and praise."
+     }
+    ]
+   },
+   {
+    "title": "The Emperor decides",
+    "place": "Tokyo",
+    "when": "9 to 10 August 1945, night",
+    "light": "NIGHT",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": "@tokyo",
+     "spanKm": 160
+    },
+    "shots": [
+     {
+      "text": "At 23:30 the Emperor heard his ministers in conference. The cabinet had sat until 20:00 without agreeing.",
+      "claims": [
+       "c493",
+       "c496"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "Imperial conference"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-09T23:30",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "The Strategic Bombing Survey. In the cabinet nine ministers had voted for unconditional acceptance, three for conditional acceptance and three for positions between."
+     },
+     {
+      "text": "At about 03:00 Prime Minister Suzuki asked the Emperor to decide. He agreed with the foreign minister: accept, provided the Emperor's position was unchanged.",
+      "claims": [
+       "c492",
+       "c497"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "accept"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-10T03:00",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "words": {
+       "text": "to continue the war means nothing but the destruction of the whole nation.",
+       "by": "The Emperor, as Sakomizu paraphrased him",
+       "given": "postwar testimony, printed by the Strategic Bombing Survey"
+      },
+      "caveat": "The Survey marks the Emperor's words as Sakomizu's paraphrase, not a transcript."
+     },
+     {
+      "text": "At about 07:00 the acceptance went to the United States through the Swiss, provided the Potsdam terms did not alter the Emperor's prerogatives.",
+      "claims": [
+       "c499"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "offer sent"
+       }
+      ],
+      "clock": {
+       "local": "1945-08-10T07:00",
+       "offsetMin": 540,
+       "zone": "Japanese time"
+      },
+      "caveat": "The Strategic Bombing Survey."
+     }
+    ]
+   },
+   {
+    "title": "The President's authority",
+    "place": "Washington",
+    "when": "10 August 1945",
+    "offChart": true,
+    "shots": [
+     {
+      "text": "In Washington General Groves reported the next bomb ready after the seventeenth or eighteenth of August. General Marshall wrote on his memorandum that it needed the President's authority.",
+      "claims": [
+       "c477",
+       "c478",
+       "c712",
+       "x_doc_groves_another_bomb_10aug"
+      ],
+      "events": [],
+      "words": {
+       "text": "It is not to be released over Japan without express authority from the President.",
+       "by": "General George C. Marshall",
+       "where": "in his hand on Groves's memorandum",
+       "given": "dated 10 August 1945, as the Marshall Foundation transcribes it"
+      },
+      "exhibit": "doc_groves_another_bomb_10aug",
+      "caveat": "The National Security Archive says Truman did not assert presidential power over the use of nuclear weapons until 10 August, after Nagasaki."
+     },
+     {
+      "text": "That day Truman told his cabinet that he had given orders to stop atomic bombing.",
+      "claims": [
+       "c480",
+       "c481"
+      ],
+      "events": [],
+      "words": {
+       "text": "the thought of wiping out another 100,000 people was too horrible. He didn’t like the idea of killing, as he said, ‘all those kids.’",
+       "by": "Henry Wallace, of what Truman told the cabinet",
+       "given": "his diary for 10 August 1945, as Wellerstein quotes it"
+      },
+      "caveat": "Wallace's diary, quoted by Alex Wellerstein; the National Security Archive's note on it says Truman ordered a halt to atomic bombings."
+     }
+    ]
+   },
+   {
+    "title": "Surrender",
+    "place": "Tokyo",
+    "when": "14 and 15 August 1945",
+    "light": "DAY",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": "@tokyo",
+     "spanKm": 160
+    },
+    "shots": [
+     {
+      "text": "On the fourteenth the Emperor accepted the Allied reply. On the fifteenth his rescript of surrender was broadcast.",
+      "claims": [
+       "c503",
+       "c505",
+       "c507",
+       "c509",
+       "c510",
+       "c513",
+       "x_photo_guam_pows_hear_emperor_15aug"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@tokyo",
+        "text": "surrender"
+       }
+      ],
+      "words": {
+       "text": "Moreover, the enemy has begun to employ a new and most cruel bomb, the power of which to damage is indeed incalculable, taking the toll of many innocent lives.",
+       "by": "Emperor Hirohito's rescript of surrender",
+       "given": "dated 14 August 1945, broadcast on 15 August; the official English translation"
+      },
+      "exhibit": "photo_guam_pows_hear_emperor_15aug",
+      "caveat": "What ended the war is disputed. The Strategic Bombing Survey (1946) concluded that the bombs changed no votes of the Supreme War Direction Council but did foreshorten the war, and thought Japan would have surrendered before 1 November 1945 without them; Admiral Toyoda said after the war that Soviet entry did more than the bombs to hasten surrender; Hasegawa argues the Soviet invasion weighed more, while Asada and Frank argue the bombing did. The photograph is of Japanese prisoners of war on Guam that day."
+     }
+    ]
+   },
+   {
+    "title": "Tokyo Bay",
+    "place": "Tokyo Bay",
+    "when": "2 September 1945",
+    "light": "DAY",
+    "theaterId": "WESTERN_PACIFIC",
+    "frame": {
+     "center": "@tokyo",
+     "spanKm": 160
+    },
+    "shots": [
+     {
+      "text": "On the second of September the battleship Missouri came into Tokyo Bay for the surrender ceremony.",
+      "claims": [
+       "x_photo_missouri_tokyo_bay_2sep"
+      ],
+      "events": [],
+      "exhibit": "photo_missouri_tokyo_bay_2sep"
+     },
+     {
+      "text": "Aboard her the Instrument of Surrender was signed.",
+      "claims": [
+       "x_doc_instrument_of_surrender_2sep",
+       "x_photo_macarthur_signs_2sep"
+      ],
+      "events": [],
+      "exhibit": "doc_instrument_of_surrender_2sep"
+     },
+     {
+      "text": "General MacArthur signed as Supreme Allied Commander.",
+      "claims": [
+       "x_photo_macarthur_signs_2sep"
+      ],
+      "events": [],
+      "exhibit": "photo_macarthur_signs_2sep"
+     }
+    ]
+   },
+   {
+    "title": "The dead",
+    "place": "Nagasaki",
+    "when": "August to December 1945",
+    "light": "DAY",
+    "theaterId": "NORTHERN_KYUSHU",
+    "frame": {
+     "center": {
+      "lat": 32.766,
+      "lon": 129.866
+     },
+     "spanKm": 9
+    },
+    "shots": [
+     {
+      "text": "In the weeks after, those near the burst who had escaped burns fell ill within two or three days. Most of the radiation cases farther out showed severe symptoms only one to four weeks after.",
+      "claims": [
+       "c416",
+       "c417"
+      ],
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@hypo",
+        "text": "hypocentre"
+       }
+      ],
+      "exhibit": "photo_nagasaki_religious_figures_24sep",
+      "caveat": "The Strategic Bombing Survey, from Japanese reports, writing of both cities; it says radiation effects became unmistakable about a week after the bombing, and that the Allies had no observers in the cities for several weeks."
+     },
+     {
+      "text": "Nobody knows how many died at Nagasaki. Counts and estimates of the dead run from twenty-three thousand to more than seventy thousand.",
+      "claims": [
+       "c698",
+       "c699",
+       "c700",
+       "c701"
+      ],
+      "events": [],
+      "exhibit": "photo_nagasaki_medical_college_nov1945",
+      "tally": [
+       {
+        "label": "Killed: official Japanese figures",
+        "value": "23,753",
+        "allegiance": "NEUTRAL"
+       },
+       {
+        "label": "Dead: Strategic Bombing Survey, 1946",
+        "value": "over 35,000",
+        "allegiance": "NEUTRAL"
+       },
+       {
+        "label": "Dead by January 1946: Department of Energy",
+        "value": "probably approaching 70,000",
+        "allegiance": "NEUTRAL"
+       },
+       {
+        "label": "Killed to end of 1945: Nagasaki City, 1950",
+        "value": "73,884",
+        "allegiance": "NEUTRAL"
+       }
+      ],
+      "caveat": "The official Japanese figures (in the Army Air Forces' history) counted only verified cases: 23,753 killed, 1,927 missing. The Strategic Bombing Survey thought over 35,000 dead the most plausible estimate and said the exact count would never be known. The Department of Energy gives 40,000 dead at first and deaths probably approaching 70,000 by January 1946. Nagasaki City's committee counted 73,884 killed and 74,909 injured up to the end of December 1945, with about 240,000 people in the city that day."
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Nagasaki was bombed at 11:02 on 9 August 1945; by the end of the year tens of thousands were dead, and on 15 August Japan's surrender was broadcast.",
+   "claims": [
+    "c909",
+    "c700",
+    "c698",
+    "c505"
+   ]
+  }
+ }
+}

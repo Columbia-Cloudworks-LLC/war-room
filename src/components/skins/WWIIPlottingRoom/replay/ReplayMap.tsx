@@ -1,5 +1,5 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, WorkKind } from '../../../../types/briefing';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, TheaterId } from '../../../../types/briefing';
 import { flattenReplay, momentAt, openingMoment, shotExtent, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
 import { BASEMAPS } from '../basemaps';
 import { free, inside, textBox, type Box } from '../labels';
@@ -7,8 +7,9 @@ import { createProjection, graticuleFor, type Camera, type View } from '../proje
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
 import { Ground } from '../staging/Ground';
 import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
-import { ShoreMark, WORK_WORD, WorkGlyph, WorkMark } from '../staging/Works';
+import { ShoreMark, WorkGlyph, workKeys, WorkMark } from '../staging/Works';
 import { lineLength, type XY } from '../works';
+import { chartOf, exhibitWidth } from './cuts';
 import { EXPEDITION } from './expedition';
 import { Field, type Drawn } from './field';
 import { FATE_WORD, Instruments, INSTRUMENTS_W, instrumentsHeight } from './Instruments';
@@ -33,6 +34,10 @@ interface Props {
   /** Changes whenever the replay jumps, so nothing is eased across the jump. */
   jump: number;
   sound: ReplaySound | null;
+  /** The chart this map shows: the telling may cut between several. */
+  theaterId: TheaterId;
+  /** The outgoing chart of a cut, fading over the next: no sound, no legend, no instruments. */
+  ghost?: boolean;
 }
 
 const FLIGHT_S = 1.7;
@@ -44,7 +49,17 @@ const STATUS_WORD: Partial<Record<ForceMoment['status'], string>> = { ROUTED: 'b
 /** What befalls a man that leaves him with his party: shown on the roster and as a word by the party, never as a mark on the ground. */
 const AILMENTS = new Set<ReplayFate>(['INJURED', 'FROSTBITTEN', 'SICK', 'SNOW_BLIND']);
 
-const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on the ground', SNOWFALL: 'Snow falling', RAIN: 'Rain', FOG: 'Fog', MUD: 'Mud', ROUGH_SEA: 'A sea running', OVERCAST: 'Overcast', BLIZZARD: 'Blizzard', DRIFT: 'Drift' };
+const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on the ground', SNOWFALL: 'Snow falling', RAIN: 'Rain', FOG: 'Fog', MUD: 'Mud', ROUGH_SEA: 'A sea running', OVERCAST: 'Overcast', BLIZZARD: 'Blizzard', DRIFT: 'Drift', BLACK_RAIN: 'Black rain' };
+
+/** A burst: the chart whitens at once and comes back over this long (seconds); the rings then grow out over RING_S. */
+const FLASH_S = 1.7;
+const RING_DELAY_S = 0.9;
+const RING_S = 3.4;
+/** The rumble comes this long after the flash: nothing is heard at the instant. */
+const RUMBLE_S = 3.2;
+/** How far the cloud spreads in plan, in km: a reconstruction, not a measurement, and the legend says so. */
+const CLOUD_KM = 2.2;
+const easeOut = (t: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
 
 const count = (n: number) => Math.round(n).toLocaleString('en-GB');
 
@@ -75,9 +90,8 @@ function alongPx(pts: [number, number][], u: number): [number, number] {
   return pts[0]!;
 }
 
-export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound }: Props) {
-  // Played on the briefing's own chart, unless the replay names another.
-  const theaterId = replay.theaterId ?? briefing.theaterId;
+export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false }: Props) {
+  const sound = ghost ? null : given;
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
   const wrap = useRef<HTMLDivElement>(null);
@@ -99,12 +113,20 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   // Where the camera rests for each shot.
   const shots = useMemo(() => flattenReplay(replay), [replay]);
+  const reserveFor = useCallback((exhibitId: string | undefined) => (exhibitId && briefing.exhibits?.some((x) => x.exhibitId === exhibitId) ? exhibitWidth(w) + 24 : 0), [briefing, w]);
   const frames = useMemo(() => {
     const norm = Math.sqrt((w * h) / (1000 * 640));
     /** The zoom at which `km` of ground spans `px` of chart. */
     const zoomFor = (km: number, px: number) => px / ((km / 111.2) * proj.scale * norm);
-    const framed = (f: ReplayFrame): Camera => ({ ...f.center, zoom: zoomFor(f.spanKm, Math.min(w, h) * 0.94) });
-    const fitted = (points: GeoPoint[]): Camera => {
+    const framed = (f: ReplayFrame, ww: number): Camera => ({ ...f.center, zoom: zoomFor(f.spanKm, Math.min(ww, h) * 0.94) });
+    // A shot is framed by what it names on this chart: a force far off on another sheet is not in its picture.
+    const { west, east, south, north } = base.bounds;
+    const [padX, padY] = [(east - west) * 0.5, (north - south) * 0.5];
+    const onSheet = (p: GeoPoint) => p.lat >= south - padY && p.lat <= north + padY && ((p.lon >= west - padX && p.lon <= east + padX) || (p.lon + 360 >= west - padX && p.lon + 360 <= east + padX));
+    // Only a telling that cuts between charts leaves out what lies on another sheet; a replay on one chart frames all it names, as before.
+    const cutting = replay.scenes.some((sc) => sc.theaterId !== undefined || sc.offChart);
+    const fitted = (all: GeoPoint[], w: number): Camera => {
+      const points = cutting ? all.filter(onSheet) : all;
       if (points.length === 0) return proj.frame(w, h);
       const probe = proj.view({ ...points[0]!, zoom: 1 }, w, h);
       const xy = points.map((p) => proj.screen(p, probe));
@@ -117,17 +139,25 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       return { ...centre, zoom };
     };
     const each = shots.map((fs) => {
+      if (chartOf(briefing, fs.scene) !== theaterId) return proj.frame(w, h);
       const frame = fs.shot.frame ?? fs.scene.frame;
+      // A paper laid beside the telling takes the left of the chart: the shot is framed in what is left.
+      const reserve = reserveFor(fs.shot.exhibit);
+      const ww = Math.max(220, w - reserve);
+      let cam = frame ? framed(frame, ww) : fitted(shotExtent(replay, fs.index), ww);
+      if (reserve > 0) cam = { ...proj.unproject(w / 2 - reserve / 2, h / 2, proj.view(cam, w, h)), zoom: cam.zoom };
       // On a polar sheet every longitude is written the way nearest the theater's middle, so the camera never swings round the Pole.
-      return proj.near(frame ? framed(frame) : fitted(shotExtent(replay, fs.index)), base.origin);
+      return proj.near(cam, base.origin);
     });
     // Before the first shot: the opening ground from a little further back.
     const first = each[0] ?? proj.frame(w, h);
     return { each, opening: { ...first, zoom: first.zoom * 0.62 } };
-  }, [shots, replay, proj, base, w, h]);
+  }, [shots, replay, proj, base, w, h, briefing, theaterId, reserveFor]);
 
   const target = shot < 0 ? frames.opening : (frames.each[shot] ?? frames.opening);
-  const from = shot <= 0 ? frames.opening : (frames.each[shot - 1] ?? frames.opening);
+  // Within one chart the camera flies from the last frame; a cut from another chart (or from none) lands at once.
+  const sameChart = shot > 0 && chartOf(briefing, shots[shot - 1]?.scene) === theaterId;
+  const from = shot <= 0 ? frames.opening : sameChart ? (frames.each[shot - 1] ?? frames.opening) : target;
   const k = shot < 0 || calm ? 1 : ease(Math.min(1, t / FLIGHT_S));
   const camera: Camera = { lat: from.lat + (target.lat - from.lat) * k, lon: from.lon + (target.lon - from.lon) * k, zoom: Math.exp(Math.log(from.zoom) + (Math.log(target.zoom) - Math.log(from.zoom)) * k) };
   const view: View = proj.view(camera, w, h);
@@ -183,6 +213,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       north: proj.northAt(camera),
       northAt: (p) => proj.northAt(p),
       calm,
+      high: bombed,
     });
     // The lettering reads each force's extent from the frame before; a still frame is lettered again once it is known.
     const changed = out.drawn.size !== extents.current.size || [...out.drawn].some(([id, d]) => Math.abs((extents.current.get(id)?.rx ?? -99) - d.rx) > 3 || Math.abs((extents.current.get(id)?.ry ?? -99) - d.ry) > 3);
@@ -205,6 +236,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const onField = moment.roster.filter((r) => (moment.byId.get(r.forceId)?.status ?? 'OFF') !== 'OFF');
   const instrumentsH = instrumentsHeight(moment.elements, moment.gauges, onField, new Set(onField.map((r) => r.forceId)).size);
   if (instrumentsH > 0) taken.push({ x0: w - INSTRUMENTS_W - 20, x1: w, y0: 0, y1: instrumentsH + 20 });
+  // The act's heading and clock over the top left, and a paper laid beside the telling: nothing is lettered under them.
+  taken.push({ x0: 0, x1: Math.min(w * 0.7, 380), y0: 0, y1: 118 });
+  const reserved = shot >= 0 ? reserveFor(shots[shot]?.shot.exhibit) : 0;
+  if (reserved > 0) taken.push({ x0: 0, x1: reserved, y0: 0, y1: h });
   const labels: { f: ForceMoment; x: number; y: number; anchor: 'start' | 'middle' | 'end'; name: string; sub: string; alpha: number }[] = [];
   const centres = new Map<string, [number, number]>();
   for (const f of moment.forces) {
@@ -254,6 +289,70 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const gone = f.status === 'DISPERSED' ? 1 - f.change * 0.6 : 1;
     labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone });
   }
+  // ---- A burst: the flash, then the rings, lettered next so a town or a note never takes their words ----
+  const here = shots[shot];
+  const blasts = moment.blasts.map((b) => {
+    const [x, y] = at(b.at);
+    const [from, k] = b.key.split('.').map(Number) as [number, number];
+    // Seconds since the flash, for a burst in this shot; earlier bursts are long since over.
+    const e = from === shot ? here?.shot.events[k] : undefined;
+    const since = e ? t - (e.start ?? 0) * seconds : Infinity;
+    const grow = since === Infinity ? 1 : easeOut((since - RING_DELAY_S) / RING_S);
+    // The cloud stands for the rest of the act it rose in.
+    const cloud = shots[from]?.sceneIndex === here?.sceneIndex ? (since === Infinity ? 1 : easeOut((since - 0.3) / 7)) : 0;
+    const rings = b.rings.map((r) => ({ ...r, px: kmToPx(r.radiusKm) }));
+    return { b, x, y, since, grow, cloud, rings, wide: Math.max(0, ...rings.map((r) => r.px)) };
+  });
+  const flash = Math.max(0, ...blasts.map(({ since, x, y, wide }) => (since < 0 || since > FLASH_S ? 0 : (since < 0.1 ? since / 0.1 : Math.pow(1 - (since - 0.1) / (FLASH_S - 0.1), 2)) * (x > -w * 0.25 && x < w * 1.25 && y > -h * 0.25 && y < h * 1.25 && wide >= 30 ? 1 : 0))));
+  /** On a wide sheet, or with the burst off the frame, the flash is a point of light where it happened. */
+  const sparks = blasts.filter(({ since, wide }) => since >= 0 && since < FLASH_S * 1.4 && wide < 30).map(({ b, x, y, since }) => ({ key: b.key, x, y, k: since < 0.1 ? since / 0.1 : Math.pow(1 - (since - 0.1) / (FLASH_S * 1.4 - 0.1), 2) }));
+  const ringLabels: { key: string; x: number; y: number; text: string; anchor: 'start' | 'middle' | 'end' }[] = [];
+  for (const { b, x, y, grow, rings: full } of blasts) {
+    // Lettered where each ring now stands, as it finishes growing.
+    const rings = full.map((r) => ({ ...r, px: r.px * grow }));
+    if (grow < 0.92) continue;
+    // The point under the burst, and its height when a source gives it.
+    if (b.heightM !== undefined && Math.max(0, ...rings.map((r) => r.px)) >= 120) {
+      const text = `burst ${b.heightM.toLocaleString('en-GB')} m above this point`;
+      const spot = [{ x: x + 9, y: y - 7 }, { x: x + 9, y: y + 15 }, { x: x - 9 - text.length * 6, y: y - 7 }, { x: x - 9 - text.length * 6, y: y + 15 }].find((sp) => free(textBox(sp.x, sp.y, text, 11), taken) && inside(textBox(sp.x, sp.y, text, 11), w, h));
+      if (spot) {
+        taken.push(textBox(spot.x, spot.y, text, 11));
+        ringLabels.push({ key: `${b.key}:h`, ...spot, text, anchor: 'start' });
+      }
+    }
+    // Each ring lettered on its edge, at the first bearing where the words are clear of the rest.
+    for (const [i, r] of rings.entries()) {
+      // Seen from far off the rings are a small mark: their words would only pile up on one another.
+      if (r.px < 18 || Math.max(0, ...rings.map((q) => q.px)) < 120) continue;
+      const angles = [-90, -60, -120, -30, -150, 0, 180, 30, 150, 60, 120, 90];
+      for (const deg of angles) {
+        const a = (deg * Math.PI) / 180;
+        const [px, py] = [x + Math.cos(a) * r.px, y + Math.sin(a) * r.px];
+        const anchor: 'start' | 'middle' | 'end' = Math.abs(Math.cos(a)) < 0.35 ? 'middle' : Math.cos(a) > 0 ? 'start' : 'end';
+        const [lx, ly] = [px + (anchor === 'start' ? 4 : anchor === 'end' ? -4 : 0), py + (Math.sin(a) < -0.35 ? -5 : Math.sin(a) > 0.35 ? 13 : 4)];
+        const box = textBox(lx, ly, r.label, 11, anchor);
+        if (!free(box, taken) || !inside(box, w, h)) continue;
+        taken.push(box);
+        ringLabels.push({ key: `${b.key}:${i}`, x: lx, y: ly, text: r.label, anchor });
+        break;
+      }
+    }
+  }
+  const bombed = useMemo(() => replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => e.kind === 'DETONATE'))), [replay]);
+  /** Whether anybody falls in this replay at all: a bombed city's dead are told, never marked. */
+  const casualties = useMemo(() => replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => e.kind === 'LOSS' || e.kind === 'FALL' || e.kind === 'DESTROY' || e.kind === 'ROUT'))), [replay]);
+  // The rumble, a while after the flash; once for each burst each time it is played.
+  const rumbled = useRef(new Set<string>());
+  const due = blasts.filter(({ since }) => since >= RUMBLE_S && since < RUMBLE_S + 1.2).map(({ b }) => `${jump}:${b.key}`);
+  useEffect(() => {
+    if (!playing || !sound) return;
+    for (const key of due)
+      if (!rumbled.current.has(key)) {
+        rumbled.current.add(key);
+        sound.rumble();
+      }
+  });
+
   // Site names are placed before notes, so a note never takes a site's name off the chart.
   // A deportation: holding places as rings (area = the number a source counts there), destinations as squares
   // with the number sources count as sent to them. Nobody is drawn.
@@ -351,7 +450,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     markLabels.push({ key: i, ...spot, text: m.label });
   });
   // The works: every one that is built, with a name where the chart is close enough to tell them apart.
-  const works: { key: string; pts: XY[]; nets?: XY[][]; r: number; m: (typeof moment.works)[number] }[] = [];
+  const works: { key: string; pts: XY[]; nets?: XY[][]; r: number; m: (typeof moment.works)[number]; spread?: { x: number; y: number; r: number } }[] = [];
   const workLabels: { key: string; x: number; y: number; text: string; color: string }[] = [];
   for (const m of moment.works) {
     if (!m.built) continue;
@@ -364,18 +463,30 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (bx1 < -r - 30 || bx0 > w + r + 30 || by1 < -r - 30 || by0 > h + r + 30) continue;
     // A net of hedges is drawn only where the chart is close enough to tell one field from the next.
     if (nets && kmToPx(0.1) < 7) continue;
-    works.push({ key: m.work.workId, pts, nets, r, m });
+    // Ground laid waste comes on outward from the nearest burst, as the ruin spread from it; with no burst it fades in.
+    let spread: { x: number; y: number; r: number } | undefined;
+    if (m.work.kind === 'DEVASTATION' && m.was === 'ABSENT' && m.change < 1 && moment.blasts.length > 0) {
+      const mid: XY = [pts.reduce((a, p) => a + p[0], 0) / pts.length, pts.reduce((a, p) => a + p[1], 0) / pts.length];
+      const near = moment.blasts.map((b) => at(b.at)).sort((a, b) => Math.hypot(a[0] - mid[0], a[1] - mid[1]) - Math.hypot(b[0] - mid[0], b[1] - mid[1]))[0]!;
+      const reach = Math.max(...pts.map((p) => Math.hypot(p[0] - near[0], p[1] - near[1]) + r)) + 2;
+      spread = { x: near[0], y: near[1], r: reach * easeOut(m.change) };
+    }
+    works.push({ key: m.work.workId, pts, nets, r, m, spread });
     if (!m.work.label) continue;
-    const line = pts.length > 1 && !nets && m.work.kind !== 'INUNDATION';
+    const area = m.work.kind === 'INUNDATION' || m.work.kind === 'DEVASTATION';
+    const line = pts.length > 1 && !nets && !area;
     if (line ? lineLength(pts) < 70 : kmToPx(1) < 22) continue;
-    const mid = pts[Math.floor(pts.length / 2)]!;
+    // Laid waste: its name stands inside it, once enough of it has come on to be read.
+    if (m.work.kind === 'DEVASTATION' && m.change < 0.6) continue;
+    const mid: XY = area && pts.length > 2 ? [pts.reduce((a, p) => a + p[0], 0) / pts.length, pts.reduce((a, p) => a + p[1], 0) / pts.length] : pts[Math.floor(pts.length / 2)]!;
     const off = line ? 0 : Math.max(11, r);
     const spot = [{ x: mid[0], y: mid[1] - off - 6 }, { x: mid[0], y: mid[1] + off + 14 }, { x: mid[0], y: mid[1] - off - 18 }, { x: mid[0], y: mid[1] + off + 26 }].find((sp) => free(textBox(sp.x, sp.y, m.work.label!, 10.5, 'middle'), taken) && inside(textBox(sp.x, sp.y, m.work.label!, 10.5, 'middle'), w, h));
     if (!spot) continue;
     taken.push(textBox(spot.x, spot.y, m.work.label, 10.5, 'middle'));
     workLabels.push({ key: m.work.workId, ...spot, text: m.work.label, color: COLOR[m.work.allegiance] });
   }
-  const workKinds = [...new Set(works.map((x) => x.m.work.kind))] as WorkKind[];
+  const workKinds = workKeys(works.map((x) => ({ kind: x.m.work.kind, state: x.m.state })));
+  const wasted = works.filter((x) => x.m.work.kind === 'DEVASTATION');
 
   const printable = useMemo(() => [...[...base.places].sort((a, b) => a.minZoom - b.minZoom), ...(morePlaces?.places ?? [])], [base, morePlaces]);
   const towns: { id: string; name: string; x: number; y: number; sea: boolean; kind: Parameters<typeof PlaceMark>[0]['kind'] }[] = [];
@@ -442,10 +553,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           </g>
           <g>
             {/* Flooded ground lies under everything built on or beside it */}
-            {[...works].sort((a, b) => Number(b.m.work.kind === 'INUNDATION') - Number(a.m.work.kind === 'INUNDATION')).map(({ key, pts, nets, r, m }) => (
+            {[...works].sort((a, b) => Number(b.m.work.kind === 'INUNDATION' || b.m.work.kind === 'DEVASTATION') - Number(a.m.work.kind === 'INUNDATION' || a.m.work.kind === 'DEVASTATION')).map(({ key, pts, nets, r, m, spread }) => (
               <g key={key} data-work={key}>
                 {m.change < 1 && m.was !== 'ABSENT' && <WorkMark work={{ ...m.work, state: m.was }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={1 - m.change} scale={kmToPx(0.01) / 3.2} north={m.work.position ? proj.northAt(m.work.position) : 0} />}
-                <WorkMark work={{ ...m.work, state: m.state }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={m.change} scale={kmToPx(0.01) / 3.2} north={m.work.position ? proj.northAt(m.work.position) : 0} />
+                <WorkMark work={{ ...m.work, state: m.state }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={spread ? 1 : m.change} spread={spread} scale={kmToPx(0.01) / 3.2} north={m.work.position ? proj.northAt(m.work.position) : 0} />
               </g>
             ))}
             {workLabels.map((l) => (
@@ -470,6 +581,46 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
         {/* Over the fighting: who is who, and what the story writes on the chart */}
         <svg width={w} height={h} role="img" aria-label={shot < 0 ? 'The field before the action.' : `The field: ${shots[shot]?.scene.title ?? ''}.`} className="absolute inset-0 block font-type">
+          {/* A burst: the cloud over the city in plan, the rings of the distances the sources give, the point under it */}
+          {blasts.map(({ b, x, y, cloud, grow, rings, wide }) => {
+            const cloudR = Math.max(8, kmToPx(CLOUD_KM)) * (0.35 + 0.65 * cloud);
+            const lobes = Array.from({ length: 7 }, (_, i) => {
+              const a = i * 0.9 + (b.key.length % 5) * 0.37;
+              const d = i === 0 ? 0 : cloudR * (0.42 + ((i * 37) % 11) / 40);
+              return { cx: x + Math.cos(a) * d, cy: y + Math.sin(a) * d * 0.85, r: cloudR * (i === 0 ? 0.9 : 0.55 + ((i * 53) % 7) / 25) };
+            });
+            return (
+              <g key={b.key} pointerEvents="none">
+                {cloud > 0 && wide >= 30 && (
+                  <g opacity={(0.9 * Math.min(1, cloud * 1.6)).toFixed(3)}>
+                    {lobes.map((l, i) => (
+                      <circle key={i} cx={l.cx.toFixed(1)} cy={l.cy.toFixed(1)} r={l.r.toFixed(1)} fill="url(#blast-cloud)" />
+                    ))}
+                  </g>
+                )}
+                {grow > 0 &&
+                  rings.map((r, i) =>
+                    r.px * grow < 1.5 ? null : <circle key={i} cx={x.toFixed(1)} cy={y.toFixed(1)} r={(r.px * grow).toFixed(1)} fill="none" stroke="var(--color-paper)" strokeOpacity={(0.85 - i * 0.12).toFixed(2)} strokeWidth={i === 0 ? 1.4 : 1.1} />,
+                  )}
+                <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} stroke="var(--color-paper)" strokeWidth="1.2" fill="none">
+                  <path d="M-6 0H-2.5M2.5 0H6M0 -6V-2.5M0 2.5V6" stroke="var(--color-sea)" strokeWidth="3.4" />
+                  <path d="M-6 0H-2.5M2.5 0H6M0 -6V-2.5M0 2.5V6" />
+                  <circle r="1.3" fill="var(--color-paper)" stroke="none" />
+                </g>
+              </g>
+            );
+          })}
+          {ringLabels.map((l) => (
+            <text key={l.key} x={l.x} y={l.y} textAnchor={l.anchor} fontSize="11" fill="var(--color-paper)" fillOpacity="0.92" style={HALO} data-ink="plot">
+              {l.text}
+            </text>
+          ))}
+          {sparks.map((sp) => (
+            <g key={sp.key} pointerEvents="none" opacity={sp.k.toFixed(3)}>
+              <circle cx={sp.x.toFixed(1)} cy={sp.y.toFixed(1)} r={(10 + 30 * sp.k).toFixed(1)} fill="url(#blast-spark)" />
+              <circle cx={sp.x.toFixed(1)} cy={sp.y.toFixed(1)} r="2.4" fill="#fff" />
+            </g>
+          ))}
           {moment.active.map((a) => {
             const e = a.event;
             if (e.kind === 'HOLD' && e.force) {
@@ -569,16 +720,29 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           ))}
           <rect width={w} height={h} fill="url(#replay-lamp)" pointerEvents="none" />
           <defs>
+            <radialGradient id="blast-cloud">
+              <stop offset="0%" stopColor="#dcd7cc" stopOpacity="0.15" />
+              <stop offset="60%" stopColor="#d4cec2" stopOpacity="0.08" />
+              <stop offset="100%" stopColor="#d4cec2" stopOpacity="0" />
+            </radialGradient>
+            <radialGradient id="blast-spark">
+              <stop offset="0%" stopColor="#ffffff" stopOpacity="1" />
+              <stop offset="35%" stopColor="#fff8e6" stopOpacity="0.55" />
+              <stop offset="100%" stopColor="#fff8e6" stopOpacity="0" />
+            </radialGradient>
             <radialGradient id="replay-lamp" cx="50%" cy="46%" r="75%">
               <stop offset="55%" stopColor="#000" stopOpacity="0" />
               <stop offset="100%" stopColor="#000" stopOpacity="0.5" />
             </radialGradient>
           </defs>
         </svg>
+        {/* The flash: the whole chart goes to white and comes back. Nothing more. */}
+        {flash > 0.002 && <div className="pointer-events-none absolute inset-0 bg-white" style={{ opacity: flash }} />}
       </div>
 
-      <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />
+      {!ghost && <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />}
 
+      {!ghost && (
       <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
         {replay.forces.length > 0 && (
           <li className="flex items-center gap-2">
@@ -592,7 +756,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             {briefing.otherSide ?? 'The enemy'}
           </li>
         )}
-        {replay.forces.length > 0 && (
+        {replay.forces.length > 0 && (casualties || !bombed) && (
           <li className="flex items-center gap-2">
             <svg width="22" height="10" aria-hidden="true">
               <path d="M3 2l5 5M8 2l-5 5M13 2l5 5M18 2l-5 5" stroke="var(--color-paper-dim)" strokeWidth="1" />
@@ -602,13 +766,38 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
         )}
         {workKinds.length > 0 && (
           <li className="grid grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
-            {workKinds.map((kind) => (
-              <span key={kind} className="flex items-center gap-1.5 whitespace-nowrap">
-                <WorkGlyph kind={kind} color="var(--color-paper-dim)" />
-                {WORK_WORD[kind]}
+            {workKinds.map(({ key, kind, state, word }) => (
+              <span key={key} className={`flex items-center gap-1.5 whitespace-nowrap ${word.length > 12 ? 'col-span-2' : ''}`}>
+                <WorkGlyph kind={kind} state={state} color="var(--color-paper-dim)" />
+                {word}
               </span>
             ))}
           </li>
+        )}
+        {wasted.length > 0 && (
+          <li className="text-[0.68rem] leading-tight">
+            {wasted.some((x) => x.m.work.basis === 'SURVEYED') && wasted.some((x) => x.m.work.basis !== 'SURVEYED') ? 'Laid waste: outline firm where a survey drew it, dashed where it is reconstructed.' : wasted.some((x) => x.m.work.basis === 'SURVEYED') ? 'Laid waste: outlines as a survey drew them.' : 'Laid waste: outlines reconstructed from the sources (dashed).'}
+          </li>
+        )}
+        {moment.blasts.length > 0 && (
+          <>
+            <li className="flex items-center gap-2">
+              <svg className="shrink-0" width="26" height="14" aria-hidden="true" fill="none" stroke="var(--color-paper)" strokeOpacity="0.8" strokeWidth="1">
+                <circle cx="13" cy="7" r="6" />
+                <circle cx="13" cy="7" r="3" />
+                <circle cx="13" cy="7" r="0.9" fill="var(--color-paper)" />
+              </svg>
+              Distances from the point under the burst, as the sources give them
+            </li>
+            {blasts.some((x) => x.cloud > 0) && (
+              <li className="flex items-center gap-2">
+                <svg className="shrink-0" width="26" height="14" aria-hidden="true">
+                  <ellipse cx="13" cy="7" rx="11" ry="6" fill="#d9d4ca" fillOpacity="0.35" />
+                </svg>
+                The cloud, in plan: a reconstruction
+              </li>
+            )}
+          </>
         )}
         {moment.sites.some((x) => x.open) && (
           <>
@@ -707,7 +896,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
         {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}{(moment.conditions.includes('BLIZZARD') || moment.conditions.includes('DRIFT')) && moment.elements?.wind?.fromDeg === undefined ? ' (where the wind came from is not recorded)' : ''}.</li>}
         {night && <li>{guns ? 'Night: lit by fire and gun flashes.' : 'Night: lit by fire.'}</li>}
         <li className="pt-1 text-[0.62rem] leading-tight opacity-80">
-          {replay.forces.length === 0 && replay.sites ? (
+          {bombed ? (
+            <>
+              Nobody is drawn. The rings are distances given by the sources named in References. The flash, the cloud, the spread of the devastation between survey lines{replay.forces.some((f) => f.kind === 'AIRCRAFT') ? ' and the tracks of aircraft between sourced places' : ''} are a reconstruction.
+            </>
+          ) : replay.forces.length === 0 && replay.sites ? (
             <>Places are where the sources put them, and every number is a source&rsquo;s. The rings, the marks on the lines and the halo are symbols, and the line between two places is not a surveyed route.</>
           ) : travelling ? (
             <>Parties stand at the camps and places the sources name. The track between them, the figures, the look of the snow, the drift and the blizzard are a reconstruction; temperature, wind, surface, distances and stores are as recorded.</>
@@ -720,6 +913,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           {(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
         </li>
       </ul>
+      )}
     </div>
   );
 }

@@ -1,0 +1,141 @@
+{
+  "comment": "Hiroshima Bay: the delta city, Ujina, Ninoshima, Kure and the hills round the bay, for the bombing of 6 August 1945. ANACHRONISM: coast (OpenStreetMap), relief (AWS Terrain Tiles) and river channels are TODAY'S. The delta has changed more than most ground: land has been reclaimed all along the shore since 1945 (the airport ground at Kanon, the docks west of Ujina, Itsukaichi, Kaita); in 1945 the Ota ran to the sea in SEVEN channels, and after the war the two westernmost (the Yamate and the Fukushima) were replaced by one floodway, the Ota River Floodway (太田川放水路), which is modern and is LEFT OUT here, so the western edge of the delta shows no river where two then ran. The five channels drawn are today's alignments of the Tenma, the Honkawa (the old main Ota), the Motoyasu, the Kyobashi and the Enko. A briefing on this sheet must say all of this, and lay a 1945 plan under the plots where one is found. No roads, railways, woods or town footprints are drawn.",
+  "theaterId": "HIROSHIMA_BAY",
+  "bounds": {
+    "west": 132.17,
+    "east": 132.735,
+    "south": 34.18,
+    "north": 34.48
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.6,
+    "contours": {
+      "tileZoom": 9,
+      "interval": 200,
+      "indexEvery": 200,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 130,
+      "minLength": 5000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 3,
+    "minLengthKm": 10,
+    "latin": true,
+    "exclude": [
+      "太田川放水路",
+      "Ota River Floodway",
+      "Ōta River Floodway"
+    ]
+  },
+  "lineTolerance": 15,
+  "contours": {
+    "tileZoom": 12,
+    "interval": 100,
+    "indexEvery": 200,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 40,
+    "minLength": 2500
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "The delta of the Ota: the city of Hiroshima, Ujina and Mount Hiji",
+      "bounds": {
+        "west": 132.38,
+        "east": 132.53,
+        "south": 34.33,
+        "north": 34.44
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 10,
+        "indexEvery": 200,
+        "minZoom": 4,
+        "indexMinZoom": 3,
+        "smooth": 1.4,
+        "tolerance": 12,
+        "minLength": 700
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Ota River",
+      "minZoom": 1,
+      "rank": 1,
+      "select": [
+        {
+          "name": "太田川"
+        }
+      ],
+      "note": "OSM waterway=river 太田川 above the delta (modern channel)."
+    },
+    {
+      "name": "Honkawa",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "name": "旧太田川"
+        },
+        {
+          "name": "本川"
+        }
+      ],
+      "note": "The old main channel of the Ota through the city (OSM 旧太田川 / 本川), called the Honkawa; modern banks."
+    },
+    {
+      "name": "Tenma River",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "天満川"
+        }
+      ],
+      "note": "OSM 天満川, modern channel."
+    },
+    {
+      "name": "Motoyasu River",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "元安川"
+        }
+      ],
+      "note": "OSM 元安川, modern channel."
+    },
+    {
+      "name": "Kyobashi River",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "京橋川"
+        }
+      ],
+      "note": "OSM 京橋川, modern channel."
+    },
+    {
+      "name": "Enko River",
+      "minZoom": 4,
+      "rank": 2,
+      "select": [
+        {
+          "name": "猿猴川"
+        }
+      ],
+      "note": "OSM 猿猴川, modern channel."
+    }
+  ],
+  "minLevel": 10
+}

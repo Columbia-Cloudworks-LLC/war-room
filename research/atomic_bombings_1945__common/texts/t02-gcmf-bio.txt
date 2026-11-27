@@ -1,0 +1,1139 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en-US" >
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta charset="utf-8">
+
+    
+    
+        <title>Search</title>
+
+    <link href="/favicon.ico" rel="shortcut icon" type="image/x-icon">
+    <meta name="viewport" content="width=device-width">
+    <meta name="copyright" content="Copyright 2007-2026 Soutron Global, Inc.. For further information please go to www.soutron.com">
+
+    
+
+<script>
+
+
+    window.soutronContext = {
+        ApplicationBaseUrl: 'https://library.marshallfoundation.org/Portal',
+        ApplicationLmsUrl: 'https://library.marshallfoundation.org:443/library',
+        ApplicationPortalUrl: 'https://library.marshallfoundation.org:443/portal',
+
+        UserId: '',
+        UserEmail: '',
+        UserName: '',
+        UserLogin: '',
+
+        OpacId: 1,
+        OpacName: 'Default',
+
+        OfficeId: 1,
+        OfficeName: 'George C. Marshall Foundation',
+
+        CountryId: 234,
+        OfficeGroupId: 1,
+
+        Lcid: 1033,
+        CultureCode: 'en-US',
+        CultureDateFormat: 'DD/MM/YYYY',
+        IsoDateFormat: 'YYYY-MM-DD HH:mm:ss',
+
+        TreeLoadPortionLimit: 80,
+        ExpandVolumeCopiesByDefault: 'False',
+        StandardRssId: '1',
+        BookToViewMaxReservedDays: 7,
+
+        GetListReportsURL: 'https://library.marshallfoundation.org:443/SoutronAPI/reports',
+        ProcessReportURL: 'https://library.marshallfoundation.org:443/library/WebServices/SoutronExportJsonApi.svc/ProcessReport',
+        ProcessReportSession: 'https://library.marshallfoundation.org:443/library/WebServices/SoutronExportJsonApi.svc/ProcessReportSession',
+        CreateRequestLabelExportSession: 'https://library.marshallfoundation.org:443/library/WebServices/SoutronExportJsonApi.svc/CreateRequestLabelExportSession',
+        CreateRequestExportSession: 'https://library.marshallfoundation.org:443/library/WebServices/SoutronExportJsonApi.svc/CreateRequestExportSession',
+        CreateExportSession: 'https://library.marshallfoundation.org:443/library/WebServices/SoutronExportJsonApi.svc/CreateExportSession',
+        FeedServiceCataloguesUrl: 'https://library.marshallfoundation.org:443/library/WebServices/FeedService.svc/Catalogues',
+
+        Api: {
+            // New Api links
+            CataloguesSuggestionLink: 'https://library.marshallfoundation.org:443/SoutronAPI/suggestions',
+            SubmissionsCataloguesSuggestionLink: 'https://library.marshallfoundation.org:443/SoutronAPI/suggestions/submissions',
+            TokenRefreshUrl: 'https://library.marshallfoundation.org:443/SoutronAPI/system/tokenRefresh',
+
+            UsersSuggestionLink: 'https://library.marshallfoundation.org:443/SoutronAPI/suggestions/users/',
+            UsersSearchLink: 'https://library.marshallfoundation.org:443/SoutronAPI/users/',
+            SubmissionsUsersSearchLink: 'https://library.marshallfoundation.org:443/SoutronAPI/suggestions/submissions/users',
+
+            CatalogueBookCoverLink: 'https://library.marshallfoundation.org:443/SoutronAPI/catalogues/bookCovers',
+            catalogueBookCoverForSearchResultLink:'https://library.marshallfoundation.org:443/SoutronAPI/catalogues/bookCoversForSearchResult',
+            RssFeedsLink: 'https://library.marshallfoundation.org:443/SoutronAPI/rss/feeds/data/',
+            RssFeedsCollectionLink: 'https://library.marshallfoundation.org:443/SoutronAPI/rss/feeds/collections/',
+            RssFeedsSavedSearchLink: 'https://library.marshallfoundation.org:443/SoutronAPI/rss/feeds/savedSearch/',
+            FacetedSearchesValuesLink: 'https://library.marshallfoundation.org:443/SoutronAPI/catalogues/search/{SearchID}/facet',
+
+            ProtectToken: '6Txvaz4MUhu5yK0UcYTGzbIRfRvJ3PbUa1cyqWGSI/mUESPWXVhyaZwN2uw0u1GIRJ7W7aqjQFEk3/uS2ArdtHeZqnENS/USR0vYjBliX/c='
+        },
+
+        Suggest: {
+            SuggestionRecords: '100',
+            IncludeIssueRecords: 'False',
+            SuggestAcqSearchField: 'Title',
+            SuggestAcqSearchGroupField: 'Suggest Search Fields',
+            CatRecSuggestCaptionField : '9'
+        },
+
+        RequestParams: {
+            FileOwnerType: 'ownerType',
+            FileOwnerId: 'ownerId'
+        },
+
+        DisableCookiePolicy: 'True',
+        GoogleAnalyticTrackId: '',
+        CookiePolicyUrl: 'https://www.soutron.com/app-cookie-policy',
+        SessionExpirationDate: '',
+
+        TermsOfServiceUrl: 'https://www.soutron.com/app-terms',
+        PrivacyPolicyUrl: 'https://www.soutron.com/app-privacy-policy',
+        GetFileUrl: 'https://library.marshallfoundation.org/Portal/Default/en-US/DownloadImageFile.ashx?objectId=%7B0%7D',
+        GetFileObjectUrl: 'https://library.marshallfoundation.org/Portal/Default/en-US/DownloadImageFile.ashx?objectId=%7B0%7D',
+        FilesHandlerUrl: 'https://library.marshallfoundation.org/Portal/Default/en-US/DownloadImageFile.ashx?objectId=[objectId]\u0026ownerType=[ownerType]\u0026ownerId=[ownerId]',
+        ImagesHandlerUrl: 'https://library.marshallfoundation.org/Portal/Default/en-US/DownloadImageFile.ashx?objectId=[objectId]\u0026ownerType=[ownerType]\u0026ownerId=[ownerId]\u0026thumbnail=[thumbnail]\u0026thumbnailSize=[thumbnailSize]',
+
+        MultiSelectMaxItemsForEnableFiltering: 9,
+
+        FileUploadTimeLimitSec: 3600,
+
+        EnableMailboxMonitoring: 'False'
+    };
+
+    window.clientContext = {
+         Browser: 'Unknown'
+    }
+</script>
+
+<script>
+
+
+
+
+
+
+    window.commonLocalizations = {"Of":"Of","SaveFailed":"Save failed","PleaseWait":"Please wait...","UseAdvancedControls":"Use advanced controls","UseSimpleControls":"Use simple controls","ClientSideError":"There is a client side error. Please contact your administrator","ErrorWhileProcessing":"An error occurred while processing your request","DataLoadingError":"Data loading error","InternalServerError":"Internal server error. Please contact your administrator","Office":"Office: ","Library":"Library","Language":"Language: ","ContentTypes":"Content types","ShowAll":"Show all","HideAll":"Hide all","Next":"Next","Previous":"Previous","Last":"Last","First":"First","Remove":"Remove","Delete":"Delete","Apply":"Apply","Add":"Add","RecordAddedToBasket":"Record added to basket","SavedSuccessfully":"Saved successfully","EnterCorrectDate":"Please enter correct date","EnterCorrectNumber":"Please enter correct number","EnterCorrectCredentials":"Please enter username and password","Close":"Close","Save":"Save","AdvancedSearch":"Use advanced search","SaveSearch":"Save search","PopUpTitleSavedSearch":"User Search Properties & Sharing","ThesaurusUseForLabel":"Use for:","SettingsCaption":"Settings","Yes":"Yes","No":"No","Active":"Active","Inactive":"Inactive","NeedCleanBasketCaption":"Basket is not empty, empty the Basket?","EmailSend":"Send","EnquiryGeneralCaption":"Enquire about this record","EnquiryRecordCaption":"General Enquiry","SuccessCaption":"Success","ErrorCaption":"Error","Cancel":"Cancel","Complete":"Complete","Select":"Select","Ok":"Ok","Create":"Create","Search":"Search","Clear":"Clear","Continue":"Continue","ContinueWithSave":"Continue  Save","All":"All","Confirm":"Confirm","Other":"Other","View":"View","Unknown":"unknown","Update":"Update","Download":"Download","ClearSelection":"Clear selection","RequesterListDialogCaption":"Requester List","ExportReportListDownloadFail":"An error occured while getting the list of available reports. Please contact your administrator.","GetRssApiFailMessage":"An error occurred while getting RSS feed, please reload the page or contact your system administrator.","GetRssApiEmptyResponse":"Feed content is currently unavailable, this could be due to security restrictions.","CopyrightDeclarationFormCaption":"Copyright declaration form","Skip":"Skip","NoUserslabel":"No Users","DelegatedToLabel":"Delegated to","DelegateToLabel":"Delegate To","DelegatedByLabel":"Delegated by","EnterSearchPhraseMesage":"Enter a search phrase","AddingRecordsToCollectionDialogCaption":"Add to collections","RemoveRecordsFromCollectionDialogCaption":"Remove from collections","CollectionPropertiesSharingCaption":"Collection Properties  Sharing","Show":"Show","ShowFile":"Show File","NotSelected":"Not selected","Open":"Open","Restore":"Restore","Deactivate":"Deactivate","EnterUsernameToConfirmDeletionEntries":"Enter your username to confirm the deletion of these entries","UserNotes":"User Notes","Description":"Description","Merge":"Merge","SelectAllContentTypes":"Select All Content Types","NoneSelectedContentTypes":"None Selected Content Types","DocumentExceedsMaximumAllowedSize":"File is too big ({{filesize}}Mb). The uploaded document exceeds the maximum allowed size ({{maxFilesize}}Mb)","DoYouWntSaveChangesBeforeMessage":"Do you want to save your changes before leaving this page?","DoYouWntSaveChangesBeforeEditorMessage":"Do you want to save your changes before leaving this editor?","PleaseEnterCorrectUrlMessage":"Please enter correct url","DeleteThisEntry":"Do you wish to delete this entry?","AmendConditionsPopUpTitle":"Amend Search","CommentIsEmpty":"Please enter the comment text","Error":"Error!","Warning":"Warning!","Attention":"Attention!","Success":"Success!","MsgLoadingContent":"Loading {0}...","Oops":"Oops, something went wrong","AttentionNeed":"Attention needed!","LabelVirtualLibraries":"Virtual Libraries","LabelPhysicalLibraries":"Physical Libraries","LabelSelectAll":"Select All","LabelNoneSelected":"None selected","LabelToday":"Today","RangeTodayLabel":"Today","RangeYesterdayLabel":"Yesterday","RangeLast7DaysLabel":"Last 7 Days","RangeLast30DaysLabel":"Last 30 Days","RangeThisMonthLabel":"This Month","RangeLastMonthLabel":"Last Month","RangeThisYearLabel":"This Year","RangeLastYearLabel":"Last Year","CustomRangeLabel":"Custom Range","LabelYesterday":"Yesterday","LabelLast7Days":"Last 7 Days","LabelLast30Days":"Last 30 Days","LabelThisMonth":"This Month","LabelLastMonth":"Last Month","LabelThisYear":"This Year","LabelLastYear":"Last Year","SelectSelected":"Select selected","SelectAll":"Select all","RemoveSelected":"Remove Selected","RemoveAll":"Remove all","Empty":"Empty","None":"None","SelectedMacro":"Selected {0}","Filtered":"Filtered","From":"from","FileUploadError":"File upload error","CannotFind":"Cannot find","PleaseTryAgain":"please try again","Before":"Before","After":"After","Always":"Always","For":"for","To":"to","As":"as","by":"by","autoFrom":"auto from","Preview":"Preview","Include":"Include","Exclude":"Exclude","ResetRange":"Reset range","Year":"year","Years":"years","Records":"record(s)","Field":"Field","Group":"Group","SpecialField":"System Field","ResetSelectedValues":"Reset selected values","EnterPhraseToFilter":"Enter a phrase to filter values","RecordType":"Record Type","RTshort":"RT","ContentType":"Content Type","CTshort":"CT","LabelEnableDragDrop":"Enable drag  drop","LabelDisableDragDrop":"Disable drag  drop","FacetedIncludeWithoutCopies":"Exclude records with no copies","FacetedAdditionalFilters":"Additional Filters","jqGrid_recordtext":"View {0} - {1} of {2}","jqGrid_emptyrecords":"No records to view","jqGrid_loadtext":"Loading...","jqGrid_pgtext":"Page {0} of {1}","jqGrid_ResetFiltersLabel":"Reset filters","jqGrid_ResetFiltersTip":"Reset saved grid's settings","jqGrid_UpdateGridLabel":"Update","Select2_FieldsCaption":"Fields","Select2_GroupsCaption":"Field Groups","Select2_OthersCaption":"Others","GeneralSystemError":"Request processing failed. Contact system administrator.","RecordUnpublishedTitle":"Record is unpublished","ThesaurusSuggestionEmptyTemplate":"The entry \"{{query}}\" does not already exist and will be added as a new entry.","InvalidEmail":"invalid email","UserAlreadyAdded":"User already added","EmaiAlreadyAdded":"Email already added","EnterText":"Enter your text","SubmissionRevisionsTreeTitle":"Related Submissions","ThisCondition":"this condition","FieldContainsData":"contains data","FieldIsEmpty":"is empty","ContainsAny":"Contains","UnlockRecordButtonToolTip":"This record is currently being edited by {user} since {date}","SelectRecordAndContentTypesDialogTitle":"Select record  content types","RootCopiesGridColumn_Count_IfRoled":"Number of copies","AllOffices":"All offices","AllPortals":"All Portals","UserSearchFieldsPlaceHolder":"You can search users by  fields.","CopyrightAcceptText":"I confirm that above copyright read by me and accepted.","SessionExpireNotice":"Session timeout","StayLoggedIn":"Stay Logged In","Logout":"Logout","OpenPreview":"Open Preview","ChangeTranslation":"Change translation","Today":"Today","ClickToSelectDateTip":"Click to select a date","ChangeFilterTip":"Change the filter","FilterByThisValueTip":"Filter by this value","ChangeTranslationsTip":"Change translations for the key","NotAvailableCheckboxTip":"Not available","AriaLabelJqGridHeaderLabel":"Click here to Apply/Change sorting on this column","ClickToViewBasketCaption":"Click to view basket in the Portal","BasketEmptyCaption":"Basket is empty","ManageCopiesPreviewDialogHeaderText":"Copy Preview"};;
+    window.СookieLocalizations = {"CookiePolicyHeader":"Cookies used on the website!","CookiePolicyMessage":"This website uses cookies to ensure you get the best experience on our website.","CookiePolicyDismiss":"Dismiss","CookiePolicyAllow":"Allow cookies","CookiePolicyDeny":"Decline","CookiePolicyLearnMore":"Learn more","CookiePolicyDismissLabel":"dismiss cookie message","CookiePolicyAllowLabel":"allow cookies","CookiePolicyDenyLabel":"deny cookies","CookiePolicyLearnMoreLabel":"learn more about cookies","CookiePolicyCloseLabel":"dismiss cookie message"};;
+    window.LocalizationsGlobal = {"TranslationsDialogCaption":"Translations list"};;
+</script>
+<script>
+
+
+    window.advancedSearchLocalizations = {"SelectDateMsg":"Please select a date","SelectMonthMsg":"Please select a month","BooleanOperatorSelection":"Boolean operator selection","Not":"NOT","And":"AND","Or":"OR","AndBoolean":"AND Boolean","OrBoolean":"OR Boolean","NotBoolean":"NOT Boolean","Month":"Month","Year":"Year","CreateNewCollectionText":"Create New Collection"};;
+</script>
+<script>
+
+
+    window.ActionPanelLocalization = {"RemoveFromSelectionCaption":"Successfully Removed"};;
+</script>
+
+
+<script src="/Portal/bundles/jquery?v=BXIMOt-ANeS1zM4_PG23Q8fYBZLC2WJZx3mRbK0RRXg1"></script>
+
+<script src="/Portal/bundles/ace?v=ZiWaXXYR4nJaPU1jj9jyUfKRBMn1DpFeRyVheB-I_ew1"></script>
+
+<script src="/Portal/bundles/bootstrap?v=Jwd7qWRlGZQNqTdwvs3QyRtJbJfekEubQ4sEpOwE2aI1"></script>
+
+<script src="/Portal/bundles/pdf?v=goKCZ291hay83bcEAKJka5CLaU6In1cOevYHemh2yTY1"></script>
+
+<script src="/Portal/bundles/ckeditor?v=ySnxug4SYCOhqQ9PDyk7nWm82nkwbDIcpx_V_B8UvcY1"></script>
+
+
+<script src="/Portal/bundles/soutron/core?v=05vrp-uUByQ1iA93CI-9RmV1nDDX32YjZzoP-HR7hMA1"></script>
+
+<script src="/Portal/bundles/soutron/ActionsPanel?v=MkCE49aYDVMqNEXdT2OcxjlqlY4R6Dv0ByKOSHKYEnc1"></script>
+
+<script src="/Portal/bundles/soutron/PersonalAccount?v=od4T0-wNAVN_MnDBDQbXF1LocBp6oxnpBJBut-YFehQ1"></script>
+
+<script src="/Portal/bundles/soutron/AdvancedSearch?v=1PFl8Jr5BT5KAKm4GHr5VOZ0eLOiAT6o7YXL3UOMT8w1"></script>
+
+
+<link rel="stylesheet" href="/Portal/Content/fontawesome/all.min.css">
+<link rel="stylesheet" href="/Portal/Content/fontawesome/sharp-solid.min.css">
+<link rel="stylesheet" href="/Portal/Content/fontawesome/v4-shims.min.css">
+
+
+<link href="/Portal/Content/jqGrid/css?v=zNtWTq9hAXoVHXvEvE7ovbeUPfvISrhWQmRaY1Svj-w1" type="text/css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="/Portal/Content/bootstrap.min.css">
+<link href="/Portal/Content/Bootstrap/css?v=Mcd8AiHGS1VKdb2JzeL9z5xQvsI9F53_K3g9uSZbl1k1" type="text/css" rel="stylesheet">
+
+
+<link href="/Portal/Content/Ace/css?v=RPdls4ZyxD93Lo4K652a938HuNXR8LhZ7kUHw2rp6Tw1" type="text/css" rel="stylesheet">
+
+
+<link href="/Portal/Content/css?v=PGRr7FVMF9JmCAEbUc5cS5to74eHAFWC5gdNK1q9oMg1" type="text/css" rel="stylesheet">
+
+
+
+<link href="/Portal/Content/themes/SOUTRON/Soutron/css?v=rQk89Fg9zZ4cPiGjZ1JN-vHBlYOHilatiX9Bg0u9mKw1" type="text/css" rel="stylesheet">
+
+
+
+    
+    
+
+    
+
+
+
+<script src='https://www.google.com/recaptcha/api.js'></script>
+</head>
+<body id="body-portal" class="">
+    <div aria-live="polite" aria-atomic="true" class="position-fixed" style="z-index: 9999">
+    <!-- Position it: -->
+    <!-- - `.toast-container` for spacing between toasts -->
+    <!-- - `.position-absolute`, `top-0` & `end-0` to position the toasts in the upper right corner -->
+    <!-- - `.p-3` to prevent the toasts from sticking to the edge of the container  -->
+    <div id="toast-container" class="toast-container position-fixed end-0 p-3 top-0" style="z-index: 1000;">
+        <!-- Then put toasts within -->
+    </div>
+</div>
+
+    <div class="soutron-layout w-100">
+        <header class="w-100">
+            <div id="loading-overflow" style="display: none">
+                
+<div class="loader-body">
+    <div class="loader-admin">
+        <div class="square"></div>
+        <div class="square"></div>
+        <div class="square last"></div>
+        <div class="square clear"></div>
+        <div class="square"></div>
+        <div class="square last"></div>
+        <div class="square clear"></div>
+        <div class="square "></div>
+        <div class="square last"></div>
+    </div>
+</div>
+            </div>
+
+            <div class="w-100">
+                <style type="text/css">.top-bar {
+    background-color: #040f21;
+    height: 130px;
+    display: flex;
+}
+.top-bar-left {
+    padding: 25px;
+}
+.top-bar-right {
+    flex: 1;
+    border-left: 1px solid hsla(0,0%,100%,.1);
+    display: flex;
+    flex-direction: column;
+}
+.utility-nav-container {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    padding: 10px;
+    border-bottom: 1px solid hsla(0,0%,100%,.1);
+}
+.menu {
+    display: flex;
+}
+.menu .menu-item>a {
+    color: #FFF;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+    padding: 0.46875rem 0.65625rem;
+    margin-left: 0.46875rem;
+    text-transform: uppercase;
+    font-size: .75rem;
+    border: 1px solid transparent;
+	text-decoration: none;
+}
+#main_nav .menu-item>a {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+    font-size: 1rem;
+    letter-spacing: .06813rem;
+    text-transform: none;
+	height: 27px;
+	color: #ffffff;
+}
+#main_nav .menu-item {
+    padding: 2rem 1.5625rem 1.375rem;
+}
+.main-nav-container {
+    padding-top: 0px;
+    flex: 1;
+    width: 100%;
+}
+#main_nav .menu-item>a:hover:after, #main_nav li.nav-item:hover>a:after {
+    display: block;
+    content: "";
+    height: 0.1875rem;
+    background-color: #9b6b0b;
+    margin-top: 0.3625rem;
+    transition: all .2s ease-in-out;
+}
+#main_nav .dropdown-menu {
+	background-color: #0f1726;
+	margin-top: -1px !important;
+}
+.navbar {
+    background: transparent;
+}
+.dropdown-toggle::after {
+    border-top: 0;
+}
+.dropdown-menu > li:hover > a {
+	background: transparent;
+	text-decoration: none;
+}
+.dropdownitem {
+	padding: .5rem 1.5625rem;
+}
+.main-nav {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+}
+#main_nav li.nav-item {
+    height: 100%;
+    align-items: center;
+    display: flex;
+}
+/* ============ desktop view ============ */
+@media all and (min-width: 992px) {
+	.navbar .nav-item .dropdown-menu{ display: none; }
+	.navbar .nav-item:hover .nav-link{   }
+	.navbar .nav-item:hover .dropdown-menu{ display: block; }
+	.navbar .nav-item .dropdown-menu{ margin-top:0; }
+}	
+/* ============ desktop view .end// ============ */
+.dropdown-menu>li, .dropdown-ul > li  {
+    padding: .5rem 1rem;
+	display: flex;
+}
+.dropdown-menu > li > a, .dropdown-ul > li > a {
+	padding: 0px;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+    font-size: 1rem;
+    letter-spacing: .06813rem;
+    line-height: 1 !important;
+    color: #FFF;
+	height: 40px;
+	text-decoration: none;
+}
+.dropdown-menu > li > a:hover:after, .dropdown-ul > li > a:hover:after {
+	display: block;
+    content: "";
+    height: 0.1875rem;
+    background-color: #9b6b0b;
+    margin-top: 0.3625rem;
+    transition: all .2s ease-in-out;
+}
+h1, h2, body {
+	font-family: "Gotham A","Gotham B",Arial,sans-serif !important;
+}
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: #040f21;
+    opacity: 1;
+    left: 0;
+    top: 0;
+	z-index: 5;
+    display: none;
+}
+#overlay .utility-nav-container {
+    border-top: 1px solid hsla(0,0%,100%,.1);
+}
+#overlay #utility-nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+#overlay #utility-nav>li.menu-item {
+    padding: 5px;
+}
+ul#offcanvas-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+}
+.submenu1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    display: none;
+}
+.submenu1>li {
+    padding: 8px;
+}
+.submenu2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    flex: 1;
+    display: none;
+}
+.submenu2>li {
+    padding: 8px;
+}
+  
+@media only screen and (max-width: 991px)
+{
+	.overlay-hidden { display: none !important; }
+	.r-simple-search-grouped-tip { width: auto !important; }
+	ul#footer-links { flex-wrap: wrap !important; }
+	.card-columns { margin-left: 0px !important; }
+	#cardColumns { flex-direction: column; }	
+}
+</style><link href="https://cloud.typography.com/6745238/6613432/css/fonts.css" rel="stylesheet" type="text/css">
+<div class="top-bar" id="top-bar-menu">
+    <div class="top-bar-left">
+        <ul class="menu">
+            <li class="logo_wrapper">
+                <div class="logo_curtain">
+                    <a href="https://www.marshallfoundation.org"><img class="logo" src="/portal/content/themes/soutron/soutron/custom/george-c-marshall-foundation-logo.svg" alt="The George C. Marshall Foundation" title="The George C. Marshall Foundation"></a>
+                </div>
+            </li>
+        </ul>
+    </div>
+    <div class="top-bar-right">
+        <nav class="navbar navbar-expand-lg navbar-dark main-nav">
+            <p>
+                <button class="navbar-toggler" aria-expanded="false" aria-label="Toggle navigation" data-bs-target="#overlay" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon">&nbsp;</span></button>
+            </p>
+            <div class="overlay" id="overlay">
+                <div class="offcanvas-full-screen-inner">
+                    <div class="close-wrapper">
+                        <button class="offcanvas-full-screen-close" aria-label="Close menu" data-close="" type="button"><span aria-hidden="true">×</span></button>
+                    </div>
+                    <div class="main-nav-offcanvas-container nav-container" style="display:flex;justify-content:center;min-height:260px;">
+                        <ul class="vertical menu drilldown-menu drilldown" id="offcanvas-nav">
+                            <li class="nav-item menu-item submenu1Button">
+                                <a tabindex="0">Life &amp; Legacy</a>
+                            </li>
+                            <li class="nav-item menu-item submenu2Button">
+                                <a tabindex="0">Research Library</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/articles-and-features/">Articles &amp; Features</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/events/">Events</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/support-us/">Support Us</a>
+                            </li>
+                            <li class="nav-item menu-item js-drilldown-back1">
+                                <a tabindex="0">Back</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/">About George C. Marshall</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/the-marshall-plan/">The Marshall Plan</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/the-marshall-plan/history/">History</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/the-marshall-plan/speech/">Speech</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/the-marshall-plan/f-a-act-1948/">Foreign Assistance Act</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/timeline/">Timeline</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/essays-speeches/">Essays &amp; Speeches</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/pogue-interviews/">Pogue Interviews</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/film-videos/">Film &amp; Videos</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/bibliography/">Bibliography</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/life-legacy/quotes/">Quotes</a>
+                            </li>
+                            <li class="nav-item menu-item js-drilldown-back2">
+                                <a tabindex="0">Back</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://library.marshallfoundation.org/portal/Default/en-US/Search/AdvancedSearch">Search Collections</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://library.marshallfoundation.org/Portal/Default/en-US/Collections">Featured Collections</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/research-library/library-faqs/">Library Frequently Asked Questions</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/research-library/shop/">Library Services</a>
+                            </li>
+                            <li class="nav-item menu-item" role="treeitem">
+                                <a href="https://www.marshallfoundation.org/research-library/marshall-scholars-program/">Marshall Scholars Program</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="utility-nav-container nav-container">
+                        <ul class="menu align-right" id="utility-nav">
+                            <li class="menu-item" id="myaccount">
+                                <a style="padding-right:15px;" href="/Portal/Default/en-US/PersonalAccount" target="_self">My Account</a>
+                            </li>
+                            <li class="menu-item">
+                                <a href="#" data-bs-target="#myModal" data-bs-toggle="modal">Login/Logout</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/the-marshall-plan/">The Marshall Plan</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/faqs/">FAQs</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="https://www.marshallfoundation.org/contact-us/">Contact Us</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a href="/support-us/donate-today/">Donate Now</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="utility-nav-container nav-container overlay-hidden">
+                <ul class="menu align-right" id="utility-nav">
+                    <li class="menu-item" id="myaccount">
+                        <a style="padding-right:15px;" href="/Portal/Default/en-US/PersonalAccount" target="_self">My Account</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="#" data-bs-target="#myModal" data-bs-toggle="modal">Login/Logout</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="https://www.marshallfoundation.org/the-marshall-plan/">The Marshall Plan</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="https://www.marshallfoundation.org/faqs/">FAQs</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="https://www.marshallfoundation.org/contact-us/">Contact Us</a>
+                    </li>
+                    <li class="utility_button menu-item">
+                        <a style="border:1px solid #fefefe;" href="https://www.marshallfoundation.org/support-us/donate-today/">Donate Now</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="main-nav-container nav-container navbar overlay-hidden">
+                <div class="container-fluid" style="height:100%;">
+                    <div class="collapse navbar-collapse" style="height:100%;" id="main_nav">
+                        <ul class="navbar-nav" style="height:100%;">
+                            <li class="nav-item menu-item dropdown position-static">
+                                <a class="nav-link" href="https://www.marshallfoundation.org/life-legacy/">Life &amp; Legacy</a>
+                                <div class="dropdown-menu mt-0 w-100" style="padding:0px;top: 80px;left: 0px;">
+                                    <div style="display:flex;">
+                                        <div style="background-color:#161f2f;display:flex;padding:8px 15px;">
+                                            <ul class="dropdown-ul" style="align-items:center;display:flex;/* flex-direction: column; */">
+                                                <li style="align-items:center;background-image:url(/portal/content/themes/soutron/soutron/custom/marshall-plan-bg.jpg);background-size:contain;height:176px;justify-content:center;width:230px;">
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/the-marshall-plan/">The Marshall Plan</a>
+                                                </li>                                       
+                                            </ul>
+											<ul class="dropdown-ul" style="align-items:center;display:flex;flex-direction: column;">
+                                                <li style="">
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/the-marshall-plan/history/">History</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/the-marshall-plan/speech/">Speech</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/the-marshall-plan/f-a-act-1948/">Foreign Assistance Act</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://library.marshallfoundation.org/Portal/Default/en-US/Search/AdvancedSearch?userSearchId=3">Resources</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div style="padding:8px 0px;">
+                                            <ul class="dropdown-ul" style="columns:3;">
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/timeline/">Timeline</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/essays-speeches/">Essays &amp; Speeches</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/pogue-interviews/">Pogue Interviews</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/film-videos/">Film &amp; Videos</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/bibliography/">Bibliography</a>
+                                                </li>
+                                                <li>
+                                                    <a class="dropdownitem" href="https://www.marshallfoundation.org/life-legacy/quotes/">Quotes</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav-item menu-item dropdown">
+                                <a class="nav-link" href="https://library.marshallfoundation.org/">Research Library</a>
+                                <ul class="dropdown-menu" style="top: 80px;width: 225px;">
+                                    <li>
+                                        <a class="dropdownitem" href="https://library.marshallfoundation.org/portal/Default/en-US/Search/AdvancedSearch">Search</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdownitem" href="https://www.marshallfoundation.org/research-library/library-collections/">Collections</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdownitem" href="https://www.marshallfoundation.org/research-library/library-faqs/">Library Frequently Asked Questions</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdownitem" href="https://www.marshallfoundation.org/research-library/shop/">Library Services</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdownitem" href="https://www.marshallfoundation.org/research-library/marshall-scholars-program/">Marshall Foundation Scholars</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a class="nav-link" href="https://www.marshallfoundation.org/articles-and-features/">Articles &amp; Features</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a class="nav-link" href="https://www.marshallfoundation.org/events/">Events</a>
+                            </li>
+                            <li class="nav-item menu-item">
+                                <a class="nav-link" href="https://www.marshallfoundation.org/support-us/">Support Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </div>
+</div>
+<!-- Login Modal -->
+<div class="modal fade" style="height:fit-content;left:40%;top:25%;width:fit-content;" id="myModal" role="dialog">
+    <div class="modal-dialog modal-lg">
+        <!-- Modal content-->
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                
+<script src="https://www.google.com/recaptcha/api.js"></script>
+
+    <div class="authorization-macro user-select-none">
+        
+<script>
+    $(function() {
+
+
+        window.AuthorizationLocalizations = {"RetrievePasswordDialogTitle":"Retrieve Password","NewUserRegistrationDialogTitle":"New User Registration","ChangePasswordDialogTitle":"Change Password","RegisterButton":"Register","PasswordMinLengthLabel":"At Least {num} character","PasswordRequireDigitLengthLabel":"At Least {num} digit","PasswordRequireUpperCharLengthLabel":"At Least {num} upper character","PasswordRequireLowerCharLengthLabel":"At Least {num} lower character","PasswordRequireSpecialCharLengthLabel":"At Least {num} special symbols $#@ and others"};;
+    });
+</script>
+
+
+        <div class="input-group">
+            <div class="col p-0">
+                <div class="form-floating">
+                    <input type="email" id="login-email-input" class="form-control"
+                           placeholder="Email" autocomplete="username"
+                           data-bind="valueWithInit: UserName, valueUpdate: 'afterkeydown'">
+
+                    <label for="login-email-input">
+                        Username
+                    </label>
+                </div>
+            </div>
+            <div class="col p-0 mx-1">
+                <div class="form-floating">
+                    <input type="password" id="login-password-input" class="form-control"
+                           placeholder="Password" autocomplete="current-password"
+                           data-bind="valueWithInit: Password, valueUpdate: 'afterkeydown', event: {keypress: OnPswdKeyPress}">
+
+                    <label for="login-password-input">
+                        Password
+                    </label>
+                </div>
+            </div>
+            <div class="col p-0">
+                <button id="authorization-macro-button" class="btn btn-sm btn-primary w-100" 
+                        title="Click to login"
+                        data-bind="click: Login">
+                    Login
+                    <i class="fad fa-sign-in" aria-hidden="true"></i>
+                </button>
+            </div>
+                <div class="w-100"></div>
+                <div class="col p-0">
+                        <button class="btn-transparent register-user-macros-link float-start"
+                                data-bind="click: OpenRegisterUserDialog">
+                            Register
+                            <i class="fas fa-user-plus blue" aria-hidden="true"></i>
+                        </button>
+                </div>
+                <div class="col p-0 mx-1">
+                        <button class="btn-transparent forgot-password-macros-link float-start"
+                           data-bind="click: OpenRequestChangePasswordDialog">
+                            Forgot
+                            
+                            <i class="fas fa-key-skeleton blue" aria-hidden="true"></i>
+                        </button>
+                </div>
+                <div class="col p-0"></div>
+        </div>
+    </div>
+    <script>
+        $(function() {
+            var macro = new AuthorizatioMacro($(".authorization-macro"));
+        });
+    </script>
+
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-default" data-dismiss="modal" type="button">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+$(document).ready(function() {  
+  if(window.soutronContext['UserId'] == '') { $('li#myaccount').css('display','none'); }
+  $('a[href="https://www.soutron.com"]').text("Soutron Global");
+  $('a[href="https://www.soutron.com"]').attr("href","https://www.soutronglobal.com"); 
+  
+  /*overlay*/
+  $(".navbar-toggler").on("click", function() {
+    $(".overlay").fadeIn("slow")
+  });  
+  $(".offcanvas-full-screen-close").on("click", function() {
+    $('.overlay').fadeOut();
+  });
+  
+  /*submenu1*/
+  $(".submenu1Button").on("click", function() {
+    $("#offcanvas-nav").fadeOut();
+	$(".submenu1").css("display", "flex").hide().fadeIn();	
+  });  
+  $(".js-drilldown-back1").on("click", function() {
+    $('.submenu1').fadeOut();
+	$("#offcanvas-nav").css("display", "flex").hide().fadeIn();
+  });
+  
+  /*submenu2*/
+  $(".submenu2Button").on("click", function() {
+    $("#offcanvas-nav").fadeOut();
+	$(".submenu2").css("display", "flex").hide().fadeIn();	
+  });  
+  $(".js-drilldown-back2").on("click", function() {
+    $('.submenu2').fadeOut();
+	$("#offcanvas-nav").css("display", "flex").hide().fadeIn();
+  });
+});
+</script>
+            </div>
+        </header>
+        <div id="body" role="main" class="flex-fill w-100">
+            <style type="text/css">.searchflex {
+    color: #333;
+    position: relative;
+    min-height: 600px;
+    background: url(https://library.marshallfoundation.org/portal/content/themes/soutron/soutron/custom/IMG_2929-web.jpg) no-repeat scroll 0 100%/cover transparent;
+    background-position: top;
+    height: 100% !important;
+}
+.img-logo {
+    max-height: 225px;
+}
+.rounded-panel {
+    border: 0px solid #040f21;
+    border-radius: 5px;
+}
+#quick-search-macro-input {
+    height: 4rem;
+}
+.r-simple-search-grouped-tip {
+    display: inline-flex;
+    padding-top: 1rem;
+    width: 450px;
+}
+.quick-search-macro {
+    border: 4px solid #040f21 !important;
+    border-radius: 100px;
+	background-color: #FFF;
+	width: 100%;
+}
+.r-simple-search-right-tip {
+    display:none;
+}
+.quick-search-macro input {
+    border: 0!important;
+    border-radius: 100px !important;
+}
+.searchflexmain {
+    min-height: 150px;
+	padding-right: 20px;
+}
+.btn-default:focus, .btn-default:hover, .btn-primary:focus, .btn-primary:hover {
+    background-color: #cbc7b7!important;
+    border-color: #cbc7b7!important;
+}
+.btn-default:focus, .btn-default:hover, .btn-primary:focus, .btn-primary:hover {
+    background-color: #cbc7b7!important;
+    border-color: #cbc7b7!important;
+}
+.btn-primary, .btn-primary:focus, .btn-primary:active, .btn-primary:active:focus, .btn-primary:focus:hover {
+   background-color: transparent !important; 
+   border-color: transparent;
+}
+.list-group-item.active {
+    background-color: #040f21;
+    border-color: #040f21;
+}
+.list-group-item.active {
+    background-color: #040f21 !important;
+    border-color: #040f21 !important;
+	background-image: linear-gradient(to bottom,#040f21 0,#040f21 100%);
+}
+.list-group-item.active:hover {
+    background-image: linear-gradient(to bottom,#48392e 0,#48392e 100%);
+}
+.blue {
+    color: #48392e!important;
+}
+body {
+    width: 100%;
+}
+.btn {
+    text-shadow: none!important;
+    color: #FFF !important;
+}
+#quick-search-macro-input::placeholder {
+    font-size: 16px;
+}
+.bg-search {
+    background-color: rgba(155, 107, 11,0.8);
+    border-radius: 100px;
+}
+.searchflex h2 {
+    color: #333;
+    font-weight: bold;
+}
+.action-buttons a {
+	font-size: 30px;
+}
+.card-deck {
+	display: flex;
+	flex-flow: row wrap;
+	margin-right: -15px;
+	margin-left: -15px;
+}
+.card-deck .card {
+	-ms-flex: 1 0 0%;
+	flex: 1 0 0%;
+	margin-right: 10px;
+	margin-bottom: 0;
+	margin-left: 10px;
+}
+.card {
+  position: relative;
+  display: -ms-flexbox;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  word-wrap: break-word;
+  background-color: #fff;
+  background-clip: border-box;
+  border: 1px solid rgba(0,0,0,.125);
+  border-radius: .25rem;
+}
+.border-card-color {
+  border-color: #d4c5a4 !important;
+}
+img.card-img-top {
+    max-height: 275px;
+}
+.card-main-header {
+    color: #08273a;
+    background-color: #e3dccc !important;
+    margin: 0px;
+    padding-left: 15px;
+}
+.card-sub-title {
+    padding: 5px 15px;
+    font-size: 22px;
+    border-bottom: 1px solid #d4c5a4;
+    background-color: #e3dccc;
+    color: #08273a;
+	margin: 0px;
+}
+.card-text {
+    margin: 0px;
+	font-size: 16px;
+}
+.card-title {
+	font-size: 22px;
+}
+div#body {
+    display: flex;
+}
+</style>
+<div class="d-flex justify-content-center mx-md-3 px-md-3 my-md-3" style="flex:1 1 auto;">
+<div class="col-md-4" style="display:flex;justify-content:center;">
+<div class="card-deck" style="width:100%;">
+<div class="card border-card-color ">
+<p class="card-main-header bold">&nbsp;</p>
+
+<p style="margin:0px;"><img alt="George C. Marshall" class="card-img-top img-fluid" src="https://library.marshallfoundation.org/portal/content/themes/soutron/soutron/custom/!GCMF_485_correctedFNL_04242024-web.jpg" style="border-radius:0px;max-height:600px;" /></p>
+
+<div class="card-body text-dark" style="background-color:#ebe9e5;">
+<h5 class="card-title bold"><strong>George C. Marshall Papers</strong></h5>
+
+<p class="card-text"><span style="font-size:16px;">Explore 27,000+ <strong>newly digitized</strong> Marshall Papers. </span><a href="https://library.marshallfoundation.org/Portal/Default/en-US/Search/AdvancedSearch?userSearchId=3" style="color:#0064a2;"><span style="font-size:16px;"><strong>Start your research in our digital archive.</strong></span></a></p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="col-md-8">
+<div class="searchflex" style="display:flex;flex-direction:column;justify-content:flex-end;margin-left:10px;margin-right:10px;">
+<div class="d-flex bg-lightgrey mb-3 searchflexmain" style="justify-content:flex-end;">
+<div class="p-2">&nbsp;</div>
+
+<div class="p-2 mt-3 px-4 bg-search" style="text-align:center;">
+<h2 style="font-size:2rem;margin-bottom:0px;margin-top:3px;"><span style="color:hsl(0,0%,100%);">Search the Catalog</span></h2>
+
+<div class="r-simple-search-grouped-tip">
+<p>
+<script src="/Portal/bundles/soutron/QuickSearchMacro?v=KZjNZ80R_56-J-J1nGtbpsA0wJ1yyShmsNfYT7jaTdQ1"></script>
+
+
+
+
+<div class="quick-search-macro user-select-none rounded-panel">
+    <div class="input-group">
+       
+        <div class="form-floating">
+            <input type="text" id="IDd593016aa9af4cd592808e109b7e7587" class="form-control quick-search-control" data-soutron="input-quick-search"
+                   placeholder="Search ..."
+                   data-bind="value: Query, valueUpdate: 'input', onEnter: Search, init: InitSearchInput">
+            <label for="IDd593016aa9af4cd592808e109b7e7587">Keyword Search</label>
+        </div>
+        <div class="align-self-center mx-1">
+            <button class="btn-transparent" title="Start search"
+                    data-bind="click: Search">
+                <i class="fas fa-search blue" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(function () {
+        var macro = new QuickSearchMacro($('.quick-search-macro'));
+    });
+</script></p>
+
+<div class="r-simple-search-right-tip" data-bs-target="#searchtips" data-bs-toggle="modal">&nbsp;</div>
+</div>
+
+<div><a class="mt-2 btn btn-primary rounded" href="\portal/Default/en-US/Search/AdvancedSearch" type="button">Advanced Search</a></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script type="text/javascript">
+$(document).ready(function() {  
+  $('a[href="https://www.soutron.com"]').text("Soutron Global");
+  $('a[href="https://www.soutron.com"]').attr("href","https://www.soutronglobal.com"); 
+});
+</script>
+        </div>
+        <footer class="w-100">
+            <style type="text/css">.inner-footer {
+    background-color: #04141e;
+    color: #FFF;
+}
+ul#footer-links {
+    border-bottom: 1px solid #FFF;
+}
+ul#footer-links li {
+    margin-right: 2.75rem;
+	padding: 2rem 0 1.375rem;
+    height: 100px;
+}
+.footer-nav-container {
+    padding: 30px 25px;
+}
+.signup-container {
+    padding-left: 30px;
+}
+ul.social {
+    display: flex;
+}
+ul.social li {
+    margin-left: 2rem;
+}
+.social a {
+    color: #fefefe;
+    font-size: 1.25rem;
+}
+#footer-links a {
+    font-size: .875rem;
+    letter-spacing: .06813rem;
+    padding: 2rem 0 1.375rem;
+    color: #fefefe;
+    margin-right: 0px;
+    text-transform: none;
+    margin-left: 0px;
+}
+#footer-links a:hover:after {
+    display: block;
+    content: "";
+    height: 0.1875rem;
+    background-color: #9b6b0b;
+    margin-top: 0.3625rem;
+    transition: all .2s ease-in-out;
+}
+.inner-footer p, .inner-footer p>a {
+    color: #fefefe;
+    margin: 0;
+    font-size: .875rem;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+}
+.inner-footer p>a {
+    text-decoration: underline;
+}
+input#gform_submit_button_1 {
+    border-color: #0064a2;
+    text-transform: capitalize;
+    background-color: #0064a2;
+    color: #fefefe !important;
+    font-size: 1.125rem;
+    font-weight: 700;
+    height: 2.90437rem;
+    padding: 0.765rem 2.375rem;
+    margin: 0;
+    letter-spacing: .07687rem;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+}
+input#gform_submit_button_1:hover {
+    background-color: #04141e;
+}
+input#input_1_1 {
+    height: 2.85rem;
+}
+.signup-container h3 {
+    color: #fefefe;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 2.5rem;
+    letter-spacing: .1875rem;
+    font-family: "Gotham A","Gotham B",Arial,sans-serif;
+    text-transform: uppercase;
+    margin: 0px;
+}
+</style>
+<div class="inner-footer grid-x grid-margin-x grid-padding-x">
+<div class="row" style="margin: 0px;">
+<div class="col-md-12">
+<nav role="navigation">
+<div class="footer-nav-container">
+<ul class="menu" id="footer-links">
+	<li class="menu-item" style="padding-left: 0px;"><a href="https://www.marshallfoundation.org/about-us/">About Us</a></li>
+	<li class="menu-item"><a href="https://www.marshallfoundation.org/staff/">Staff</a></li>
+	<li class="menu-item"><a href="https://www.marshallfoundation.org/staff/board-of-trustees/">Board of Trustees</a></li>
+	<li class="menu-item"><a href="https://www.marshallfoundation.org/faqs/">FAQs</a></li>
+	<li class="menu-item"><a href="https://www.marshallfoundation.org/contact-us/">Contact Us</a></li>
+</ul>
+</div>
+</nav>
+</div>
+</div>
+
+<div class="row" style="padding-bottom: 25px;margin: 0px;">
+<div class="col-md-6">&nbsp;</div>
+
+<div class="col-md-6" style="display: flex;justify-content: flex-end;padding-right: 45px;">
+<div class="cell small-12 medium-auto social-container" style="display: flex;align-items: center;">
+<ul class="social">
+	<li><a href="https://www.facebook.com/pages/George-C-Marshall-Foundation/102058116510190?ref=ts" target="_blank"><i class="fab fa-facebook-f">&nbsp;</i></a></li>
+	<li><a href="https://twitter.com/georgecmarshall" target="_blank"><i class="fab fa-twitter"><span style="display: none;">Twitter</span></i></a></li>
+	<!--	<li><a href="https://www.instagram.com/georgecmarshallmuseum/?hl=en" target="_blank"><i class="fab fa-instagram"><span style="display: none;">Instagram</span></i></a></li>-->
+	<li><a href="https://www.youtube.com/channel/UC7pRzBWT9yznrKlGc-GWKqg" target="_blank"><i class="fab fa-youtube"><span style="display: none;">YouTube</span></i></a></li>
+	<!--	<li><a href="https://www.linkedin.com/company/george-c-marshall-foundation" target="_blank"><i class="fab fa-linkedin-in"><span style="display: none;">LinkedIn</span></i></a></li>-->
+</ul>
+</div>
+</div>
+</div>
+
+<div class="row" style="margin: 0px;">
+<div class="col-md-12" style="display: flex;justify-content: center;padding-top: 40px;padding-bottom: 15px;border-top: 1px solid #FFF;">
+<p class="source-org copyright">&copy; 2022 The George C. Marshall Foundation. All rights reserved. | <a href="https://www.marshallfoundation.org/privacy-policy/">Privacy Policy, Disclaimers &amp; Disclosures</a></p>
+</div>
+</div>
+</div>
+
+        </footer>
+    </div>
+
+    <div class="d-flex justify-content-end pt-1 m-1" role="contentinfo"><span class="text-muted">© 1989-2026, Powered by </span><a class="text-decoration-none ps-1 blue text-muted" target="_blank" title="Soutron Library and Archive Solutions" href="https://www.soutron.com/powered-by-soutron">Soutron</a><span class="px-1">|</span><a class="text-decoration-none text-muted" target="_blank" title="Privacy Policy" href="https://www.soutron.com/app-privacy-policy">Privacy Policy</a><span class="px-1">|</span><a class="text-decoration-none text-muted" target="_blank" title="Cookies" href="https://www.soutron.com/app-cookie-policy">Cookies</a><span class="px-1">|</span><a class="text-decoration-none text-muted" target="_blank" title="Terms of Use" href="https://www.soutron.com/app-terms">Terms of Use</a></div>
+
+    
+<div class="modal bootstrap-dialog soutron-popup type-primary fade" id="session-expire-warning-modal" 
+     aria-hidden="true" data-keyboard="false" data-backdrop="static" 
+     tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header bootstrap-dialog-draggable">
+                <div class="bootstrap-dialog-header">
+                    <h2 class="bootstrap-dialog-title">
+                        Session timeout
+                    </h2>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="bootstrap-dialog-message">
+                    <div id="reset-session-dialog-content">
+                        Your session will expire in <span id="seconds-timer" class="fw-bold"></span> seconds.<br>
+                        Click Stay logged in or click Logout to log off. If you are logged off any changes will be lost.
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btnOk" type="button" class="btn btn-sm btn-success">
+                    <i class="fas fa-check-double"></i>
+                    Stay Logged In
+                </button>
+                <button id="btnLogoutNow" type="button" class="btn btn-sm">
+                    <i class="fas fa-ban"></i>
+                    Logout
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

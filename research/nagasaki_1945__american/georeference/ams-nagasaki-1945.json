@@ -1,0 +1,91 @@
+{
+ "image": "exhibits/nagasaki_1945/ams-nagasaki-1945.jpg",
+ "width": 2944,
+ "height": 3750,
+ "points": [
+  {
+   "name": "Neatline SW corner",
+   "x": 144.0,
+   "y": 3567.8,
+   "lon": 129.831086,
+   "lat": 32.703372,
+   "source": "printed graticule 32\u00b042' 129\u00b050' (Tokyo Datum), moved to WGS84 with the GSI three-parameter formula"
+  },
+  {
+   "name": "Neatline SE corner",
+   "x": 2745.8,
+   "y": 3567.8,
+   "lon": 129.914413,
+   "lat": 32.703373,
+   "source": "printed graticule 32\u00b042' 129\u00b055' (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "Neatline NW corner",
+   "x": 171.8,
+   "y": 190.5,
+   "lon": 129.831082,
+   "lat": 32.795029,
+   "source": "printed 129\u00b050'; latitude 32\u00b047.5' from the 47' tick (y 661) and the 819 px/min spacing (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "Neatline NE corner",
+   "x": 2771.2,
+   "y": 191.2,
+   "lon": 129.914408,
+   "lat": 32.79503,
+   "source": "printed 129\u00b055' on the right edge; latitude as the NW corner (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "West edge tick 32\u00b047'",
+   "x": 169.5,
+   "y": 495.8,
+   "lon": 129.831082,
+   "lat": 32.786696,
+   "source": "printed tick (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "West edge tick 32\u00b045'",
+   "x": 161.2,
+   "y": 1725.0,
+   "lon": 129.831084,
+   "lat": 32.753366,
+   "source": "printed tick (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "West edge tick 32\u00b043'",
+   "x": 148.5,
+   "y": 2952.8,
+   "lon": 129.831085,
+   "lat": 32.720037,
+   "source": "printed tick (Tokyo Datum -> WGS84)"
+  },
+  {
+   "name": "Inasa-bashi (hold-out)",
+   "x": 1215.8,
+   "y": 1605.8,
+   "lon": 129.864705,
+   "lat": 32.756673,
+   "source": "OSM way/930871039 (\u7a32\u4f50\u6a4b); sheet 'Inasa-bashi'",
+   "holdout": true
+  },
+  {
+   "name": "Kogane-bashi (hold-out)",
+   "x": 1159.5,
+   "y": 1870.5,
+   "lon": 129.86286,
+   "lat": 32.74933,
+   "source": "OSM way/116481399 (\u9ec4\u91d1\u6a4b); sheet 'Kogane-bashi'",
+   "holdout": true
+  },
+  {
+   "name": "Suwa shrine (hold-out)",
+   "x": 1753.5,
+   "y": 1698.8,
+   "lon": 129.881923,
+   "lat": 32.754197,
+   "source": "OSM way/544258615 (\u8acf\u8a2a\u795e\u793e); sheet 'Suwa-jinsha'",
+   "holdout": true
+  }
+ ],
+ "note": "Fit from the sheet's printed graticule (corner marks and the 47', 45' and 43' ticks on the west edge, read on the 3925x5000 scan and scaled by 0.75), Tokyo Datum moved to WGS84 with the GSI three-parameter formula (checked against the Hiroshima sheet: OSM fit and graticule agree to 25 m there). The three feature points are independent hold-outs."
+}

@@ -372,6 +372,76 @@ FROSTBITTEN / SICK / SNOW_BLIND, and on a shot `when`, `conditions`, `elements`,
   figures, the snow, the drift and the blizzard are the skin's picture and its legend says so;
   what the replay asserts is where and when, the elements as recorded, the stores and the fates.
 
+## A city bombed, told by the clock (atomic-bombing engine, November 2026)
+
+Built for Hiroshima and Nagasaki; usable by any replay told as ONE telling that cuts between
+places with a running clock. The contract is in `src/types/briefing.ts` (`ReplayScene.place`,
+`.theaterId`, `.offChart`; `ReplayClock`, `ReplayShot.clock`, `Replay.zero`; `ReplayShot.exhibit`
+and `.words`; DETONATE with `heightM` and `rings`; the work DEVASTATION; the condition BLACK_RAIN).
+The owner's rulings: nobody is drawn on the chart; survivors' and officials' recorded words are
+quoted; archive photographs, including photographs of the injured and the dead, may be shown; and
+the project's own voice does not soften (CLAUDE.md, "No softening").
+
+- **One scene is one place.** A scene's `place` heads it ("Tokyo", "Over Kokura", "Tinian"); the
+  skin sets it large at the top of the story panel and over the chart, and a change of place is
+  announced as a cut. Do not mix two places in one scene: cut instead, even for a single shot.
+- **Which chart.** `theaterId` on a scene plays it on that chart (the telling cuts to it: the chart
+  cross-fades, there is no camera flight between sheets); without it the scene plays on the
+  replay's `theaterId`, else the briefing's. Forces keep their geographic positions across charts,
+  so a bomber flying up the WESTERN_PACIFIC sheet arrives over the HIROSHIMA_BAY sheet where it
+  should. Give every scene on a cutting replay a `frame` (or each shot one): a shot's own extent is
+  framed only from what lies on its own sheet.
+- **A place on no chart** (`offChart: true`, with `place`; no `theaterId`, no `frame`, no events):
+  a ship at sea, a capital, a radio room. The skin shows a plain desk with the place, the clock
+  and the shot's exhibit or words, and says nothing of the place is drawn. Use it for what was
+  said or sent there, not for anything that moves.
+- **The clock.** Every shot whose time a claim gives carries `clock`: `local` the time as the
+  place kept it (`"1945-08-06T08:15"`, seconds only when the source gives them), `offsetMin` that
+  clock's minutes ahead of GMT (Japan 540, Tinian 600, Washington on Eastern War Time -240; each
+  zone's offset needs a claim the first time it is used), `zone` as a reader says it ("Japanese
+  time"). `Replay.zero` is the instant the telling counts from, with `label` in plain words ("the
+  bomb's release"); the skin prints under each clock how long before or after it that is ("45
+  seconds after the bomb's release", "16 hours after"). A shot whose time no source gives has no
+  `clock`; the scene's `when` stands for it. Never round a time a source gives to the second, and
+  never invent seconds.
+- **Papers and photographs.** `exhibit` names an exhibit of the briefing (ARCHIVAL or
+  RECONSTRUCTION) laid beside the telling while that shot plays, with its caption, date, credit
+  and licence as the briefing's exhibit viewer shows them; mark `afterTheFact` on anything made
+  after the moment told. An exhibit shown only by the replay is listed in `exhibits.json` like any
+  other and counts as shown. On a chart the camera frames the shot in the part of the chart the
+  paper does not cover, so it may be large.
+- **Recorded words.** `words` is somebody's own recorded words, verbatim from a claim's quote (in a
+  named translation where the source is not English): `text` the words, `by` who (with age and
+  calling where the source gives them: "Akiko Takakura, 20, bank clerk"), `where` where they were
+  ("300 m from the hypocentre"), `given` when the account was given ("testimony recorded in
+  1985"). The storyteller reads the shot's `text` and then the words, introduced by `by`; the panel
+  sets them apart as a quotation. Never trim words so they say more than they did; an ellipsis
+  must be the source's or marked as yours.
+- **The burst.** DETONATE with `at` (the point under the burst, from a claim), `heightM` only from
+  a claim, and `rings` only from claims: each a distance a source gives for an effect, `label` in
+  the source's own words ("almost everything destroyed", "windows broken"). The skin draws a
+  flash, then the rings growing to their radii; they stay to the end. The cloud over the city is
+  the skin's reconstruction and its legend says so. Nothing else comes from the event: no figures,
+  no bodies, no fallen marks.
+- **Devastation.** DEVASTATION works (`path` of three or more points, or `position` and
+  `radiusKm`) start `unbuilt: true`; a WRECK with `state` BATTERED (damaged) or LEVELLED (destroyed
+  or burnt out) brings one on, spreading outward from the nearest burst; a second WRECK may take
+  BATTERED to LEVELLED (a firestorm in the afternoon). `basis: SURVEYED` with `tracedFrom` only for
+  an outline traced from a georeferenced survey map (the US Strategic Bombing Survey's or the
+  Japanese surveys' sheets); otherwise RECONSTRUCTED with the claims that give its extent, and the
+  outline is drawn dashed. `label` in the survey's words.
+- **Fires** are BURN events at sourced places, as many as the sources place (twenty across a city
+  draws well). A firestorm is told by the shots, not invented by the skin.
+- **BLACK_RAIN** in a shot's `conditions` only where and when a source places it.
+- **Aircraft.** An AIRCRAFT force of one to three aircraft is drawn aircraft by aircraft (in a
+  replay with a DETONATE as four-engined bombers flying high); `strength` from a claim. A turn
+  away after the release is a MOVE with `via` points round the turn, only as the sources give it;
+  the track between sourced places is a reconstruction and the legend says so.
+- **No PEOPLE forces in a bombed city and no FALL events there.** The dead and the injured are
+  told by the shots, their numbers in `tally` from claims, and their faces, where the owner allows,
+  in archive photographs with their captions. Say what happened in plain words: killed, burned,
+  died of radiation sickness.
+
 ## Sourcing
 
 - Use the dossier's existing usable claims wherever they carry the fact.

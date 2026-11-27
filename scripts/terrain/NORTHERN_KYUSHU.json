@@ -1,0 +1,148 @@
+{
+  "comment": "Northern Kyushu and the Kanmon strait: Kokura, Yawata, Fukuoka, Omura, Isahaya and Nagasaki, for the second atomic mission of 9 August 1945. ANACHRONISM: coast (OpenStreetMap), relief (AWS Terrain Tiles) and rivers are TODAY'S: reclaimed land and harbour works are later (the airports in the sea at Nagasaki (Omura Bay) and Kitakyushu, the docks of Kokura, Dokai Bay's shores, the Isahaya Bay reclamation and its sea dyke of 1997, which closes the head of that bay), and Kokura, Yawata, Moji, Tobata and Wakamatsu, separate cities in 1945, are now Kitakyushu. A briefing on this sheet must say so. No roads, railways, woods or town footprints are drawn. At Nagasaki the Urakami and Nakashima rivers are today's channels.",
+  "theaterId": "NORTHERN_KYUSHU",
+  "bounds": {
+    "west": 129.0,
+    "east": 132.0,
+    "south": 32.5,
+    "north": 34.1
+  },
+  "margin": 0.6,
+  "surround": {
+    "pad": 1.6,
+    "contours": {
+      "tileZoom": 8,
+      "interval": 400,
+      "indexEvery": 400,
+      "minZoom": 0,
+      "smooth": 1.0,
+      "tolerance": 250,
+      "minLength": 9000
+    }
+  },
+  "autoStreams": {
+    "minZoom": 4,
+    "minLengthKm": 40,
+    "latin": true
+  },
+  "lineTolerance": 15,
+  "contours": {
+    "tileZoom": 10,
+    "interval": 200,
+    "indexEvery": 400,
+    "minZoom": 2,
+    "indexMinZoom": 1,
+    "smooth": 1.2,
+    "tolerance": 120,
+    "minLength": 7000
+  },
+  "modernRelief": [],
+  "details": [
+    {
+      "name": "Nagasaki: the harbour, the Urakami valley and the hills between it and the old town",
+      "bounds": {
+        "west": 129.78,
+        "east": 129.95,
+        "south": 32.69,
+        "north": 32.83
+      },
+      "lineTolerance": 5,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 20,
+        "indexEvery": 400,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.4,
+        "tolerance": 12,
+        "minLength": 700
+      }
+    },
+    {
+      "name": "Kokura, Yawata and the Kanmon strait",
+      "bounds": {
+        "west": 130.72,
+        "east": 131.02,
+        "south": 33.8,
+        "north": 33.98
+      },
+      "lineTolerance": 8,
+      "contours": {
+        "tileZoom": 13,
+        "interval": 40,
+        "indexEvery": 400,
+        "minZoom": 5,
+        "indexMinZoom": 4,
+        "smooth": 1.4,
+        "tolerance": 12,
+        "minLength": 600
+      }
+    }
+  ],
+  "roads": [],
+  "rails": [],
+  "streams": [
+    {
+      "name": "Urakami River",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "name": "浦上川"
+        }
+      ],
+      "note": "OSM 浦上川, modern channel."
+    },
+    {
+      "name": "Nakashima River",
+      "minZoom": 6,
+      "rank": 2,
+      "select": [
+        {
+          "name": "中島川",
+          "within": [
+            129.85,
+            32.72,
+            129.92,
+            32.78
+          ]
+        }
+      ],
+      "note": "OSM 中島川 at Nagasaki, modern channel."
+    },
+    {
+      "name": "Murasaki River",
+      "minZoom": 5,
+      "rank": 2,
+      "select": [
+        {
+          "name": "紫川"
+        }
+      ],
+      "note": "OSM 紫川 at Kokura, modern channel."
+    },
+    {
+      "name": "Onga River",
+      "minZoom": 3,
+      "rank": 1,
+      "select": [
+        {
+          "name": "遠賀川"
+        }
+      ],
+      "note": "OSM 遠賀川, modern channel."
+    },
+    {
+      "name": "Chikugo River",
+      "minZoom": 2,
+      "rank": 1,
+      "select": [
+        {
+          "name": "筑後川"
+        }
+      ],
+      "note": "OSM 筑後川, modern channel."
+    }
+  ],
+  "minLevel": 20
+}

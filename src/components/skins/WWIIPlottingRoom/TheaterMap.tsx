@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { Allegiance, Exhibit, FactionBriefing, GeoPoint, MapFeature, MapState, PlotConfidence, TheaterId, WeatherKind, WeatherPicture, WorkKind } from '../../../types/briefing';
+import type { Allegiance, Exhibit, FactionBriefing, GeoPoint, MapFeature, MapState, PlotConfidence, TheaterId, WeatherKind, WeatherPicture } from '../../../types/briefing';
 import { gestureChain, gestureRefs, namedPlaces, resolveRef, type Stage } from '../../../lib/staging';
 import type { DockInset } from '../../dock';
 import { BASEMAPS } from './basemaps';
@@ -13,7 +13,7 @@ import { free, inside, labelSpots, offLimits, pencilSpots, symbolBox, textBox, t
 import { landCoverage, useBackdrop } from './staging/Backdrop';
 import { Ground } from './staging/Ground';
 import { lineNames, PlaceMark, usePlaces, useTerrain, type LineName } from './staging/TerrainLayer';
-import { ShoreMark, WORK_WORD, WorkGlyph, WorkMark } from './staging/Works';
+import { ShoreMark, WorkGlyph, workKeys, WorkMark } from './staging/Works';
 import type { PlaceKind } from './basemaps/types';
 import { useCamera } from './useCamera';
 import { WEATHER_WORD, WeatherLayer, WeatherRamp } from './Weather';
@@ -955,7 +955,7 @@ function WeatherCaption({ picture, frame, raised }: { picture: WeatherPicture; f
 }
 
 function Legend({ attribution, herd = false, weather, works = [], other, plotted, document = false }: { /** The briefing is a document read aloud: the chart is not a battle's, so it lists only what it plots. */ document?: boolean; attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
-  const workKinds = [...new Set(works.map((w) => w.kind))] as WorkKind[];
+  const workKinds = workKeys(works);
   const sheets = [...new Set(works.flatMap((w) => (w.basis === 'SURVEYED' && w.tracedFrom ? [w.tracedFrom] : [])))];
   const drawn = works.some((w) => w.basis === 'RECONSTRUCTED');
   const row = (color: string, text: string, dash?: string) => (
@@ -985,10 +985,10 @@ function Legend({ attribution, herd = false, weather, works = [], other, plotted
       )}
       {workKinds.length > 0 && (
         <li className="grid max-w-[17rem] grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
-          {workKinds.map((kind) => (
-            <span key={kind} className="flex items-center gap-1.5 whitespace-nowrap">
-              <WorkGlyph kind={kind} color="var(--color-paper-dim)" />
-              {WORK_WORD[kind]}
+          {workKinds.map(({ key, kind, state, word }) => (
+            <span key={key} className={`flex items-center gap-1.5 whitespace-nowrap ${word.length > 12 ? 'col-span-2' : ''}`}>
+              <WorkGlyph kind={kind} state={state} color="var(--color-paper-dim)" />
+              {word}
             </span>
           ))}
         </li>

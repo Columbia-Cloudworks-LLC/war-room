@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html data-template="pages:app-root" lang="en" data-app=""><head><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="history.state.gov 3.0 shell"><link href="/resources/images/favicon.ico" rel="shortcut icon"><script src="">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WBD65RCC');</script><link href="/resources/css/all.css" rel="stylesheet" type="text/css"><title>Historical Documents - Office of the Historian</title></head><body id="body">
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBD65RCC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+        <header class="hsg-header">
+            <section class="hsg-grid hsg-header-inner">
+                <div class="container hsg-header-content">
+                    <div class="row">
+                        <div class="col-sm-7">
+                            <a href="/">
+                                <img src="/resources/images/a-sks-oh-flag-logo-horizontal-navy-medium.png" alt="Office of the Historian" class="img-responsive">
+                            </a>
+                        </div>
+                        <div class="col-sm-5">
+                            
+                                <div class="banner__search">
+                                    <div class="searchbox">
+                                        <form action="/search" method="get" class="main-form" id="navigationSearchForm">
+                                            <p class="form-group">
+                                                <!-- Search: -->
+                                                <input type="text" size="15" name="q" placeholder="Search..." class="form-control" id="search-box">
+                                                <button type="submit" class="hsg-link-button search-button btn">
+                                                    <i class="hsg-search-button-icon"></i>
+                                                </button>
+                                            </p>
+                                        </form>
+                                    </div>
+                                </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </header>
+
+        <nav role="navigation" class="hsg-nav navbar navbar-default">
+            <div class="container hsg-nav-content">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Menu</span>
+                        <i class="fa fa-bars"></i>
+                        <span class="toggle-text">Menu</span>
+                    </button>
+                    <!--<a data-template="config:app-title" class="navbar-brand" href="./index.html">App Title</a>-->
+                </div>
+                <div class="navbar-collapse collapse" id="navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li class="dropdown">
+                            <a href="/" shape="rect">
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/historicaldocuments" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Historical Documents</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/historicaldocuments">
+                                        <em>Foreign Relations of the United States</em>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/about-frus">About the
+                                            <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/status-of-the-series">Status
+                                        of the <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/frus-history">History of the
+                                            <em>Foreign Relations</em> Series</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/ebooks">Ebooks Initiative</a>
+                                </li>
+                                <li>
+                                    <a href="/historicaldocuments/quarterly-releases">Quarterly
+                                        Releases</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="index_nav" class="dropdown">
+                            <a href="/departmenthistory" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Department History</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/departmenthistory">Overview</a>
+                                </li>
+                                <!--
+                                <li>
+                                    <a href="$app/departmenthistory/timeline">Administrative
+                                        Timeline</a>
+                                </li>
+                                -->
+                                <li>
+                                    <a href="/departmenthistory/people/secretaries">Biographies
+                                        of the Secretaries of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/people/principals-chiefs">Principal Officers and Chiefs of Mission</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/travels/secretary">Travels of
+                                        the Secretary of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/travels/president">Travels of
+                                        the President</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/visits">Visits by Foreign Heads
+                                        of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/wwi">World War I and the
+                                        Department</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/buildings">Buildings of the
+                                        Department of State</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/diplomatic-couriers">U.S.
+                                        Diplomatic Couriers</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/marine-corps">U.S.
+                                        Marine Corps</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="countries_nav" class="dropdown">
+                            <a href="/countries" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>Guide to Countries</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/countries">Guide to Country Recognition and
+                                        Relations</a>
+                                </li>
+                                <li>
+                                    <a href="/countries/archives">World Wide Diplomatic Archives
+                                        Index</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li id="resources_nav" class="dropdown">
+                            <a href="" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span>More Resources</span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/tags">Browse Resources by Subject Tag</a>
+                                </li>
+                                <li>
+                                    <a href="/conferences">Conferences</a>
+                                </li>
+                                <li>
+                                    <a href="/about/contact-us">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="/developer">Developer Resources &amp; APIs</a>
+                                </li>
+                                <li>
+                                    <a href="/education">Educational Resources</a>
+                                </li>
+                                <li>
+                                    <a href="/about/faq">Frequently Asked Questions</a>
+                                </li>
+                                <li>
+                                    <a href="/milestones">Key Milestones</a>
+                                </li>
+                                <li>
+                                    <a href="/open">Open Government Initiative</a>
+                                </li>
+                                <li>
+                                    <a href="/departmenthistory/short-history">A Short History
+                                        of the Department</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="/about" shape="rect">
+                                <span>About Us</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="hsg-main">
+            <section class="hsg-grid hsg-main-inner">
+                <div class="container hsg-main-content">
+                    <main id="content">
+        <div>
+            <div class="row">
+                <nav class="hsg-breadcrumb hsg-breadcrumb--wrap" aria-label="breadcrumbs"><ol vocab="http://schema.org/" typeof="BreadcrumbList" class="hsg-breadcrumb__list"><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">Home</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/historicaldocuments" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">Historical Documents</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/historicaldocuments/frus1945Berlinv01" class="hsg-breadcrumb__link" property="item" typeof="WebPage"><span property="name">Foreign Relations of the United States, Diplomatic Papers, The Conference of Berlin (The Potsdam Conference), 1945, Volume I</span></a></li><li class="hsg-breadcrumb__list-item" property="itemListElement" typeof="ListItem"><a href="/historicaldocuments/frus1945Berlinv01/d592" class="hsg-breadcrumb__link" property="item" typeof="WebPage" aria-current="page"><span property="name">Document 592</span></a></li></ol></nav>
+            </div>
+            <div class="row">
+                <div class="hsg-navigation-wrapper">
+                    <h2 class="hsg-navigation-title" id="navigation-title">Foreign Relations of the United States, Diplomatic Papers,
+                    The Conference of Berlin (The Potsdam Conference), 1945, Volume I</h2>
+                </div>
+            </div>
+            <div class="row">
+                <a data-doc="frus1945Berlinv01.xml" data-root="1.7.4.22.20.12.12.14" data-current="1.7.4.22.20.12.12.16" class="page-nav nav-prev" data-template="pages:navigation-link" data-template-direction="previous" href="/historicaldocuments/frus1945Berlinv01/d591">
+                    <i class="glyphicon glyphicon-chevron-left"></i>
+                </a>
+                <a data-doc="frus1945Berlinv01.xml" data-root="1.7.4.22.20.12.12.20" data-current="1.7.4.22.20.12.12.16" class="page-nav nav-next" data-template="pages:navigation-link" data-template-direction="next" href="/historicaldocuments/frus1945Berlinv01/d593">
+                    <i class="glyphicon glyphicon-chevron-right"></i>
+                </a>
+                <div class="hsg-width-main">
+                    <div id="content-inner">
+                        <div id="content-container">
+                            <div class="content"><style type="text/css">.document_right {
+   display: inline; float: right;
+}
+
+ .document_left {
+   display: inline; float: left;
+}
+
+ .document_center {
+   display: block; text-align: center;
+}
+
+</style><div class="tei-div3" id="d592">
+                                <p class="tei-note2 inline">Department of the Army
+                                    Files</p>
+                                <h5 class="tei-head7">No. 592<br class="tei-lb"><span class="tei-hi2 font-italic italic">The Secretary of War</span>
+                                        (<span class="tei-persName"><span class="tei-hi2 font-italic italic">Stimson</span></span>) <span class="tei-hi2 font-italic italic">to the
+                                            <span class="tei-gloss">President</span>
+                                    </span><span id="fnref:1.7.4.22.20.12.12.16.10.8"><a href="#fn:1.7.4.22.20.12.12.16.10.8" class="note" rel="footnote">1</a></span>
+                                </h5>
+                                <div class="tei-opener">
+                                    <span class="tei-seg document_left">
+                                        <span class="tei-hi3 font-smallcaps smallcaps">top secret</span>
+                                    </span>
+                                    <div class="tei-dateline">[<span class="tei-placeName"><span class="tei-hi3 font-smallcaps smallcaps">Washington</span></span>,] <span class="tei-date">July 2,
+                                            1945</span>.</div>
+                                </div>
+                                <p class="tei-p3">
+                                    <span class="tei-hi3 font-smallcaps smallcaps">Dear Mr. President</span>: I am enclosing
+                                    herewith a memorandum to you on the matter of the proposed
+                                    warning to <span class="tei-persName">Japan</span>, a subject
+                                    which I have heretofore discussed with you. I have tried to
+                                    state as succinctly as possible how the matter lies in my mind,
+                                    and in the course of preparing the memorandum, I have consulted
+                                    with the Secretary of the Navy and the Acting Secretary of
+                                    State, each of whom has approved the tenor of the memorandum and
+                                    has subscribed to the recommendations contained in it.</p>
+                                <p class="tei-p3">I have also had prepared a proposed form of proclamation which
+                                    has been discussed with representatives of the State Department
+                                    and the Navy Department, as well as with officers of the General
+                                    Staff but which has not been placed in final form or in any
+                                    sense approved as a <a href="pg_889" id="pg_889" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 889]
+        </a>
+                                    final document by the Secretary of State or the Secretary of
+                                    Navy or the Joint Chiefs of Staff. It has been drafted merely to
+                                    put on paper something which would give us some idea of how a
+                                    warning of the character we have in mind might appear. You will
+                                    note that it is written without specific relation to the
+                                    employment of any new weapon. Of course it would have to be
+                                    revamped to conform to the efficacy of such a weapon if the
+                                    warning were to be delivered, as would almost certainly be the
+                                    case, in conjunction with its use.<span id="fnref:1.7.4.22.20.12.12.16.16.4"><a href="#fn:1.7.4.22.20.12.12.16.16.4" class="note" rel="footnote">2</a></span>
+                                </p>
+                                <p class="tei-p3">As these papers were primarily prepared as a possible background
+                                    for some of your discussions at the forthcoming conference, this
+                                    added element was not included, but a suitable provision could
+                                    be readily added at the appropriate time.</p>
+                                <p class="tei-p3">I shall continue to discuss this matter with the Secretary of
+                                    State, and the Secretary of Navy, as well as with the
+                                    representatives of the Joint Chiefs of Staff, and will of course
+                                    keep you currently informed of any further suggestions we may
+                                    have.</p>
+                                <p class="tei-p3">Faithfully yours,</p>
+                                <div class="tei-closer">
+                                    <div class="tei-signed1">
+                                        <span class="tei-persName">
+                                            <span class="tei-hi3 font-smallcaps smallcaps">Henry L Stimson</span>
+                                        </span>
+                                    </div>
+                                </div>
+                                <section class="tei-frus_attachment attachment">
+                                    <div class="tei-opener">
+                                        <span class="tei-seg document_center">[Enclosure 1]</span>
+                                    </div>
+                                    <h5 class="tei-head6">
+                                        <span class="tei-hi2 font-italic italic">The Secretary of War</span> (<span class="tei-persName"><span class="tei-hi2 font-italic italic">Stimson</span></span>) <span class="tei-hi2 font-italic italic">to the
+                                                <span class="tei-gloss">President</span>
+                                        </span>
+                                    </h5>
+                                    <div class="tei-opener">
+                                        <span class="tei-seg document_left">
+                                            <span class="tei-hi3 font-smallcaps smallcaps">top secret</span>
+                                        </span>
+                                        <div class="tei-dateline">[<span class="tei-placeName"><span class="tei-hi3 font-smallcaps smallcaps">Washington</span></span>,]
+                                                <span class="tei-date">July 2,
+                                                1945</span>.</div>
+                                    </div>
+                                    <p class="tei-p1 center">
+                                        <span class="tei-hi3 font-smallcaps smallcaps">Memorandum for the President</span>
+                                    </p>
+                                    <p class="tei-p1 center">
+                                        <span class="tei-hi3 font-smallcaps smallcaps">Proposed Program for <span class="tei-persName">Japan</span>
+                                        </span>
+                                    </p>
+                                    <dl class="tei-list6 labeled-list"><dt><span class="tei-label2">1.</span></dt><dd>The plans of operation up to and including the first
+                                            landing have been authorized and the preparations for
+                                            the operation are now actually <a href="pg_890" id="pg_890" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 890]
+        </a> going on. This situation was
+                                            accepted by all members of your conference on Monday,
+                                            June 18th.<span id="fnref:1.7.4.22.20.12.12.16.26.12.4.4"><a href="#fn:1.7.4.22.20.12.12.16.26.12.4.4" class="note" rel="footnote">3</a></span>
+                                        </dd><dt><span class="tei-label2">2.</span></dt><dd>There is reason to believe that the operation for the
+                                            occupation of <span class="tei-persName">Japan</span>
+                                            following the landing may be a very long, costly and
+                                            arduous struggle on our part. The terrain, much of which
+                                            I have visited several times, has left the impression on
+                                            my memory of being one which would be susceptible to a
+                                            last ditch defense such as has been made on Iwo Jima and
+                                            Okinawa and which of course is very much larger than
+                                            either of those two areas. According to my recollection
+                                            it will be much more unfavorable with regard to tank
+                                            maneuvering than either the Philippines or
+                                            Germany.</dd><dt><span class="tei-label2">3.</span></dt><dd>If we once land on one of the main islands and begin a
+                                            forceful occupation of <span class="tei-persName">Japan</span>, we shall probably have cast the
+                                            die of last ditch resistance. The Japanese are highly
+                                            patriotic and certainly susceptible to calls for
+                                            fanatical resistance to repel an invasion. Once started
+                                            in actual invasion, we shall in my opinion have to go
+                                            through with an even more bitter finish fight than in
+                                            Germany. We shall incur the losses incident to such a
+                                            war and we shall have to leave the Japanese islands even
+                                            more thoroughly destroyed than was the case with
+                                            Germany. This would be due both to the difference in the
+                                            Japanese and German personal character and the
+                                            differences in the size and character of the terrain
+                                            through which the operations will take place.</dd><dt><span class="tei-label2">4.</span></dt><dd>A question then comes: Is there any alternative to
+                                            such a forceful occupation of <span class="tei-persName">Japan</span> which will secure for us the
+                                            equivalent of an unconditional surrender of her forces
+                                            and a permanent destruction of her power again to strike
+                                            an aggressive blow at the “peace of the Pacific”? I am
+                                            inclined to think that there is enough such chance to
+                                            make it well worthwhile our giving them a warning of
+                                            what is to come and a definite opportunity to
+                                            capitulate. As above suggested, it should be tried
+                                            before the actual forceful occupation of the homeland
+                                            islands is begun and furthermore the warning should be
+                                            given in ample time to permit a national reaction to set
+                                            in.</dd></dl>
+                                    <p class="tei-p3">We have the following enormously favorable factors on our
+                                        side—factors much weightier than those we had against
+                                        Germany: <ul class="tei-list9 hsg-list"><li class="tei-item">
+                                                <span class="tei-persName">Japan</span> has no
+                                                allies.</li><li class="tei-item">Her navy is nearly destroyed and she is vulnerable
+                                                to a surface and underwater blockade which can
+                                                deprive her of sufficient food and supplies for her
+                                                population.</li><li class="tei-item">She is terribly vulnerable to our concentrated air
+                                                attack upon her crowded cities, industrial and food
+                                                resources.</li><li class="tei-item">She has against her not only the Anglo-American
+                                                forces but the rising forces of China and the
+                                                ominous threat of <span class="tei-persName">Russia</span>.</li><li class="tei-item">We have inexhaustible and untouched industrial
+                                                resources to bring to bear against her diminishing
+                                                potential.</li></ul>
+                                    </p>
+                                    <a href="pg_891" id="pg_891" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 891]
+        </a>
+                                    <p class="tei-p3">We have great moral superiority through being the victim of
+                                        her first sneak attack.</p>
+                                    <p class="tei-p3">The problem is to translate these advantages into prompt and
+                                        economical achievement of our objectives. I believe
+                                            <span class="tei-persName">Japan</span>
+                                        <span class="tei-hi2 font-italic italic">is</span> susceptible to reason in such a
+                                        crisis to a much greater extent than is indicated by our
+                                        current press and other current comment. <span class="tei-persName">Japan</span> is not a nation
+                                        composed wholly of mad fanatics of an entirely different
+                                        mentality from ours. On the contrary, she has within the
+                                        past century shown herself to possess extremely intelligent
+                                        people, capable in an unprecedentedly short time of adopting
+                                        not only the complicated technique of Occidental
+                                        civilization but to a substantial extent their culture and
+                                        their political and social ideas. Her advance in all these
+                                        respects during the short period of sixty or seventy years
+                                        has been one of the most astounding feats of national
+                                        progress in history—a leap from the isolated feudalism of
+                                        centuries into the position of one of the six or seven great
+                                        powers of the world. She has not only built up powerful
+                                        armies and navies. She has maintained an honest and
+                                        effective national finance and respected position in many of
+                                        the sciences in which we pride ourselves. Prior to the
+                                        forcible seizure of power over her government by the
+                                        fanatical military group in 1931, she had for ten years
+                                        lived a reasonably responsible and respectable international
+                                        life.</p>
+                                    <p class="tei-p3">My own opinion is in her favor on the two points involved in
+                                        this question.</p>
+                                    <dl class="tei-list6 labeled-list"><dt><span class="tei-label2">
+                                            <span class="tei-hi2 font-italic italic">a</span>.</span></dt><dd>I think the Japanese nation has the mental
+                                            intelligence and versatile capacity in such a crisis to
+                                            recognize the folly of a fight to the finish and to
+                                            accept the proffer of what will amount to an
+                                            unconditional surrender; and</dd><dt><span class="tei-label2">
+                                            <span class="tei-hi2 font-italic italic">b</span>.</span></dt><dd>I think she has within her population enough liberal
+                                            leaders (although now submerged by the terrorists) to be
+                                            depended upon for her reconstruction as a responsible
+                                            member of the family of nations. I think she is better
+                                            in this last respect than Germany was. Her liberals
+                                            yielded only at the point of the pistol and, so far as I
+                                            am aware, their liberal attitude has not been personally
+                                            subverted in the way which was so general in
+                                            Germany.</dd></dl>
+                                    <p class="tei-p3">On the other hand, I think that the attempt to exterminate
+                                        her armies and her population by gunfire or other means will
+                                        tend to produce a fusion of race solidity and antipathy
+                                        which had no analogy in the case of Germany. We have a
+                                        national interest in creating, if possible, a condition
+                                        wherein the Japanese nation may live as a peaceful and
+                                        useful member of the future Pacific community.</p>
+                                    <p class="tei-p3">5. It is therefore my conclusion that a carefully timed
+                                        warning be given to <span class="tei-persName">Japan</span> by the chief representatives of the
+                                        United States, Great Britain, China and, if then a
+                                        belligerent, <span class="tei-persName">Russia</span>,
+                                        calling upon <a href="pg_892" id="pg_892" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 892]
+        </a>
+                                        <span class="tei-persName">Japan</span> to surrender and
+                                        permit the occupation of her country in order to insure its
+                                        complete demilitarization for the sake of the future
+                                        peace.</p>
+                                    <p class="tei-p3">This warning should contain the following elements: <ul class="tei-list9 hsg-list"><li class="tei-item">The varied and overwhelming character of the force
+                                                we are about to bring to bear on the islands.</li><li class="tei-item">The inevitability and completeness of the
+                                                destruction which the full application of this force
+                                                will entail.</li><li class="tei-item">The determination of the allies to destroy
+                                                permanently all authority and influence of those who
+                                                have deceived and misled the country into embarking
+                                                on world conquest.</li><li class="tei-item">The determination of the allies to limit Japanese
+                                                sovereignty to her main islands and to render them
+                                                powerless to mount and support another war.</li><li class="tei-item">The disavowal of any attempt to extirpate the
+                                                Japanese as a race or to destroy them as a
+                                                nation.</li></ul>
+                                    </p>
+                                    <p class="tei-p3">A statement of our readiness, once her economy is purged of
+                                        its militaristic influences, to permit the Japanese to
+                                        maintain such industries, particularly of a light consumer
+                                        character, as offer no threat of aggression against their
+                                        neighbors, but which can produce a sustaining economy, and
+                                        provide a reasonable standard of living. The statement
+                                        should indicate our willingness, for this purpose, to give
+                                            <span class="tei-persName">Japan</span> trade access
+                                        to external raw materials, but no longer any control over,
+                                        the sources of supply outside her main islands. It should
+                                        also indicate our willingness, in accordance with our now
+                                        established foreign trade policy, in due course to enter
+                                        into mutually advantageous trade relations with her.</p>
+                                    <p class="tei-p3">The withdrawal from their country as soon as the above
+                                        objectives of the allies are accomplished, and as soon as
+                                        there has been established a peacefully inclined government,
+                                        of a character representative of the masses of the Japanese
+                                        people. I personally think that if in saying this we should
+                                        add that we do not exclude a constitutional monarchy under
+                                        her present dynasty, it would substantially add to the
+                                        chances of acceptance.</p>
+                                    <p class="tei-p3">6. Success of course will depend on the potency of the
+                                        warning which we give her. She has an extremely sensitive
+                                        national pride and, as we are now seeing every day, when
+                                        actually locked with the enemy will fight to the very death.
+                                        For that reason the warning must be tendered before the
+                                        actual invasion has occurred and while the impending
+                                        destruction, though clear beyond peradventure, has not yet
+                                        reduced her to fanatical despair. If <span class="tei-persName">Russia</span> is a part of the
+                                        threat, the Russian attack, if actual, must not have
+                                        progressed too far. Our own bombing should be confined to
+                                        military objectives as far as possible.</p>
+                                </section>
+                                <a href="pg_893" id="pg_893" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 893]
+        </a>
+                                <section class="tei-frus_attachment attachment">
+                                    <div class="tei-opener">
+                                        <span class="tei-seg document_center">[Enclosure 2]<span id="fnref:1.7.4.22.20.12.12.16.30.2.2.3"><a href="#fn:1.7.4.22.20.12.12.16.30.2.2.3" class="note" rel="footnote">4</a></span></span>
+                                    </div>
+                                    <div class="tei-opener">
+                                        <span class="tei-seg document_left">
+                                            <span class="tei-hi3 font-smallcaps smallcaps">top secret</span>
+                                        </span>
+                                    </div>
+                                    <p class="tei-p1 center">
+                                        <span class="tei-hi3 font-smallcaps smallcaps">Proclamation by the Heads of State</span>
+                                        U. S.—U. K—[U. S. S. R.]<span id="fnref:1.7.4.22.20.12.12.16.30.6.5"><a href="#fn:1.7.4.22.20.12.12.16.30.6.5" class="note" rel="footnote">5</a></span>—<span class="tei-hi3 font-smallcaps smallcaps">China</span>
+                                    </p>
+                                    <p class="tei-p1 center">[Delete matters inside brackets if U. S. S. R.
+                                        not in war]</p>
+                                    <dl class="tei-list6 labeled-list"><dt><span class="tei-label2">(1)</span></dt><dd>We,—the President of the United States, the Prime
+                                            Minister of Great Britain, [the Generalissimo of the
+                                            Soviet Union] and the President of the Republic of
+                                            China, representing the hundreds of millions of our
+                                            countrymen, have conferred and agree that <span class="tei-persName">Japan</span> shall be given an
+                                            opportunity to surrender on the terms we state
+                                            herein.</dd><dt><span class="tei-label2">(2)</span></dt><dd>The prodigious land, sea and air forces of the United
+                                            States, the British Empire and of China, many times
+                                            reinforced by their armies and air fleets from the west
+                                            [have now been joined by the vast military might of the
+                                            Soviet Union and] are poised to strike the final blows
+                                            upon <span class="tei-persName">Japan</span>. This
+                                            military power is sustained and inspired by the
+                                            determination of all the Allied nations to prosecute the
+                                            war against <span class="tei-persName">Japan</span>
+                                            until her unconditional capitulation.</dd><dt><span class="tei-label2">(3)</span></dt><dd>The result of the futile and senseless German
+                                            resistance to the might of the aroused free peoples of
+                                            the world stands forth in awful clarity as an example
+                                            before <span class="tei-persName">Japan</span>. The
+                                            might that now converges on <span class="tei-persName">Japan</span> is immeasurably greater than that
+                                            which, when applied to the resisting Nazis, necessarily
+                                            laid waste to the lands, the industry and the method of
+                                            life of the whole German people. The full application of
+                                            our military power backed by our resolve means the
+                                            inevitable and complete destruction of the Japanese
+                                            armed forces and just as inevitably the utter
+                                            devastation of the Japanese homeland.</dd><dt><span class="tei-label2">(4)</span></dt><dd>Is <span class="tei-persName">Japan</span> so
+                                            lacking in reason that it will continue blindly to
+                                            follow the leadership of those ridiculous militaristic
+                                            advisers whose unintelligent calculations have brought
+                                            the Empire of <span class="tei-persName">Japan</span>
+                                            to the threshold of annihilation? The time has come to
+                                            decide whether to continue on to destruction or to
+                                            follow the path of reason.</dd><dt><span class="tei-label2">(5)</span></dt><dd>Following are our terms. We will not deviate from
+                                            them. They may be accepted or not. There are no
+                                            alternatives. We shall not tarry on our way.</dd><dt><span class="tei-label2">(6)</span></dt><dd>There must be eliminated for all time the authority
+                                            and influence of those who have deceived and misled the
+                                            country into embarking <a href="pg_894" id="pg_894" class="tei-pb1 hsg-facsilime-link" target="_self" rel="nofollow">
+            [Page 894]
+        </a> on world conquest, for we insist
+                                            that a new order of peace, security and justice will be
+                                            impossible until irresponsible militarism is driven from
+                                            the world.</dd><dt><span class="tei-label2">(7)</span></dt><dd>Until such a new order is established Japanese lands
+                                            must be occupied and the exercise of our authority shall
+                                            continue until there is convincing proof that <span class="tei-persName">Japan</span>’s war-making power
+                                            is destroyed.</dd><dt><span class="tei-label2">(8)</span></dt><dd>The terms of the Cairo Declaration<span id="fnref:1.7.4.22.20.12.12.16.30.10.32.2"><a href="#fn:1.7.4.22.20.12.12.16.30.10.32.2" class="note" rel="footnote">6</a></span>
+                                            shall be carried out and Japanese sovereignty shall be
+                                            limited to the islands of Honshu, Hokkaido, Kyushu,
+                                            Shikoku and such adjacent minor islands as we
+                                            determine.</dd><dt><span class="tei-label2">(9)</span></dt><dd>The Japanese military forces shall be completely
+                                            disarmed and returned to their homes and peaceful and
+                                            productive lives.</dd><dt><span class="tei-label2">(10)</span></dt><dd>The Japanese shall not be enslaved as a race or
+                                            destroyed as a nation, but stern justice will be meted
+                                            out to all war criminals including those who have
+                                            visited cruelties upon our prisoners. Democratic
+                                            tendencies found among the Japanese peoples [<span class="tei-hi2 font-italic italic">sic</span>] shall be supported and
+                                            strengthened. Freedom of speech, of religion and of
+                                            thought, as well as respect for the fundamental human
+                                            rights shall be established.</dd><dt><span class="tei-label2">(11)</span></dt><dd>
+                                            <span class="tei-persName">Japan</span> shall be
+                                            permitted to maintain only such industries as will not
+                                            enable her to rearm herself for war but which can
+                                            produce a sustaining economy. To this end, access to, as
+                                            distinguished from control of, raw materials shall be
+                                            permitted. Eventual Japanese participation in world
+                                            trade relations shall be permitted.</dd><dt><span class="tei-label2">(12)</span></dt><dd>The occupying forces of the Allies shall be withdrawn
+                                            from <span class="tei-persName">Japan</span> as soon
+                                            as our objectives are accomplished and there has been
+                                            established beyond doubt a peacefully inclined,
+                                            responsible government of a character representative of
+                                            the Japanese people. This may include a constitutional
+                                            monarchy under the present dynasty if it be shown to the
+                                            complete satisfaction of the world that such a
+                                            government will never again aspire to aggression.</dd><dt><span class="tei-label2">(13)</span></dt><dd>We call upon those in authority in <span class="tei-persName">Japan</span> to proclaim now the
+                                            unconditional surrender of all the Japanese armed forces
+                                            under the authority of the Japanese Government and High
+                                            Command, and to provide proper and adequate assurances
+                                            of their good faith in such action.</dd></dl>
+                                </section>
+                            </div><div class="footnotes"><ol><li class="footnote" id="fn:1.7.4.22.20.12.12.16.10.8" value="1"><span class="fn-content">This paper bears the following
+                                        manuscript notation: “Handed to the President by <span class="tei-gloss">Sec</span>. War July 2/45”.</span><a href="#fnref:1.7.4.22.20.12.12.16.10.8" class="fn-back">↩</a></li><li class="footnote" id="fn:1.7.4.22.20.12.12.16.16.4" value="2"><span class="fn-content">According to <span class="tei-persName">John J.
+                                            McCloy</span>, at a meeting with <span class="tei-persName">Truman</span> at the White House
+                                        in June 1945 (which <span class="tei-persName">McCloy</span> attended as Assistant Secretary of
+                                        War) the suggestion had been made that the Japanese should
+                                        be warned, before an atomic bomb was dropped on <span class="tei-persName">Japan</span>, that the United States
+                                        had such a weapon. Summarizing the discussion some years
+                                        later, <span class="tei-persName">McCloy</span> stated
+                                        that neither Secretary of War <span class="tei-persName">Stimson</span> nor the Joint Chiefs of Staff had
+                                        thought well of such a specific warning, one reason against
+                                        it being the possibility that the work on the bomb might be
+                                        unsuccessful. See <span class="tei-persName">John J.
+                                            McCloy</span>, <span class="tei-hi2 font-italic italic">The Challenge to
+                                            American Foreign Policy</span> (Cambridge, 1953), pp.
+                                        42–43. <span class="tei-persName">Louis Morton</span>, in “The Decision
+                                        To Use the Atomic Bomb”, <span class="tei-hi2 font-italic italic">Foreign
+                                            Affairs</span>, vol. 35, pp. 341, 348. definitely
+                                        identifies the meeting referred to as the one which took
+                                        place on June 18. While the discussion of this subject was
+                                        not recorded in the minutes of that meeting prepared by the
+                                        Secretary of the Joint Chiefs of Staff (see <a href="/historicaldocuments/frus1945Berlinv01/d598">document No. 598</a>), it may have
+                                        constituted the “certain other matters” referred to in those
+                                        minutes (see <span class="tei-hi2 font-italic italic">ibid.</span>, footnote 8). Cf.
+                                            <span class="tei-persName">Millis</span>, ed., <span class="tei-hi2 font-italic italic">The <span class="tei-persName">Forrestal
+                                                Diaries</span></span>, pp. 70–71. Concerning
+                                        earlier recommendations on the use of the atomic bomb
+                                        against <span class="tei-persName">Japan</span> without
+                                        prior warning of the nature of the weapon, see <span class="tei-persName">Henry L. Stimson</span>, “The
+                                        Decision To Use the Atomic Bomb”, <span class="tei-hi2 font-italic italic">
+                                            <span class="tei-persName">Harper</span>’s
+                                            Magazine</span>, vol. 194, pp. 100–101; <span class="tei-persName">Truman</span>, <span class="tei-hi2 font-italic italic">Year of Decisions</span>, p. 419; <span class="tei-persName">Byrnes</span>, <span class="tei-hi2 font-italic italic">Speaking Frankly</span>, pp. 261–262; <span class="tei-persName">Byrnes</span>, <span class="tei-hi2 font-italic italic">All in One Lifetime</span>, p. 285; “A Report to the
+                                        Secretary of War, June 1945”, <span class="tei-hi2 font-italic italic">Bulletin of
+                                            the Atomic Scientists</span>, May 1, 1946, p. 2.</span><a href="#fnref:1.7.4.22.20.12.12.16.16.4" class="fn-back">↩</a></li><li class="footnote" id="fn:1.7.4.22.20.12.12.16.26.12.4.4" value="3"><span class="fn-content">See <a href="/historicaldocuments/frus1945Berlinv01/d598">document No. 598</a>.</span><a href="#fnref:1.7.4.22.20.12.12.16.26.12.4.4" class="fn-back">↩</a></li><li class="footnote" id="fn:1.7.4.22.20.12.12.16.30.2.2.3" value="4"><span class="fn-content">The text of this enclosure was sent
+                                                to the Department of State by the War Department on
+                                                July 2. On July 3 the Department of State
+                                                transmitted to the Office of the Assistant Secretary
+                                                of War by telephone the following suggestion for
+                                                revising the second sentence of paragraph 12 (file
+                                                No. 740.00119 PW/7–245): “This may include a
+                                                constitutional monarchy under the present dynasty if
+                                                completely satisfactory evidence convinces the
+                                                peace-loving nations of the genuine determination of
+                                                such a government to follow policies which will
+                                                render impossible for all future time the
+                                                development of aggressive militarism in <span class="tei-persName">Japan</span>.” Cf. <span class="tei-hi2 font-italic italic">post</span>, <a href="/historicaldocuments/frus1945Berlinv01/pg_899">p.
+                                                  899</a>.</span><a href="#fnref:1.7.4.22.20.12.12.16.30.2.2.3" class="fn-back">↩</a></li><li class="footnote" id="fn:1.7.4.22.20.12.12.16.30.6.5" value="5"><span class="fn-content">Brackets throughout this document appear in the
+                                            original.</span><a href="#fnref:1.7.4.22.20.12.12.16.30.6.5" class="fn-back">↩</a></li><li class="footnote" id="fn:1.7.4.22.20.12.12.16.30.10.32.2" value="6"><span class="fn-content">Released December 1, 1943. Text in
+                                                Department of State <span class="tei-hi2 font-italic italic">Bulletin</span>,
+                                                vol. <span class="tei-hi3 font-smallcaps smallcaps">ix</span>, p. 393.</span><a href="#fnref:1.7.4.22.20.12.12.16.30.10.32.2" class="fn-back">↩</a></li></ol></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hsg-width-sidebar"><aside class="hsg-aside--static">
+                    
+                    <div id="media-download"></div>
+
+                    <div class="hsg-panel hsg-toc">
+   <div class="hsg-panel-heading hsg-toc__header">
+      <h4 class="hsg-sidebar-title">Contents</h4>
+   </div>
+   <nav aria-label="Side navigation">
+      <ul class="hsg-toc__chapters">
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/preface">Preface</a>
+         </li>
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/introduction">Introduction</a>
+         </li>
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/terms">List of abbreviations, symbols, and code names</a>
+         </li>
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/persons">List of persons mentioned</a>
+         </li>
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/toc-papers">List of papers</a>
+         </li>
+         <li class="hsg-toc__chapters__item js-accordion">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/comp1">I. Genesis of the conference</a>
+            <ul class="hsg-toc__chapters__nested">
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch1">Initial correspondence concerning a tripartite conference<span> (Documents 1–19)</span>
+                  </a>
+               </li>
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch2">The Hopkins mission to
+                        Moscow<span> (Documents 20–30)</span>
+                  </a>
+               </li>
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch3">The Davies mission to London<span> (Documents 31–34)</span>
+                  </a>
+               </li>
+            </ul>
+         </li>
+         <li class="hsg-toc__chapters__item js-accordion">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/comp2">II. Final arrangements for the conference</a>
+            <ul class="hsg-toc__chapters__nested">
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch4">Physical arrangements and appointment of delegations<span> (Documents 35–140)</span>
+                  </a>
+               </li>
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch5">Preparation of the agenda<span> (Documents 141–220)</span>
+                  </a>
+               </li>
+            </ul>
+         </li>
+         <li class="hsg-toc__chapters__item js-accordion">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/comp3">III. General background reports</a>
+            <ul class="hsg-toc__chapters__nested">
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch6">General foreign policy<span> (Document 221)</span>
+                  </a>
+               </li>
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch7">European questions<span> (Documents 222–225)</span>
+                  </a>
+               </li>
+               <li class="hsg-toc__chapters__item">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch8">International communism<span> (Document 226)</span>
+                  </a>
+               </li>
+            </ul>
+         </li>
+         <li class="hsg-toc__chapters__item js-accordion">
+            <a data-template="toc:highlight-current" class="hsg-current" href="/historicaldocuments/frus1945Berlinv01/comp4">IV. Recommendations and late developments on conference subjects</a>
+            <ul class="hsg-toc__chapters__nested">
+               <li class="hsg-toc__chapters__item js-accordion">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9">General questions</a>
+                  <ul class="hsg-toc__chapters__nested">
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9subch1">Establishment of a Council of Foreign Ministers and dissolution of the
+                            European Advisory Commission<span> (Documents 227–234)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9subch2">United Nations:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9subsubch1">Admission of Italy and
+                                Spain<span> (Documents 235–245)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9subsubch2">Possible trusteeship for Italian colonial territories and
+                                Korea<span> (Documents 246–254)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch9subsubch3">Officers of the Preparatory Commission of the United
+                                Nations<span> (Document 255)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+               </li>
+               <li class="hsg-toc__chapters__item js-accordion">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10">European questions</a>
+                  <ul class="hsg-toc__chapters__nested">
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch1">General European questions:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch1">Implementation of the Yalta Declaration on Liberated Europe;
+                                freedom of the press in eastern Europe<span> (Documents 256–258)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch2">Inland waterways<span> (Documents 259–267)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch2">Austria:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch3">Extension of the authority of the Renner government<span> (Documents 268–272)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch4">Reparations<span> (Documents 273–277)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch5">Agreements on zones of occupation and control machinery;
+                                occupation of the western zones and of Vienna<span> (Documents 278–284)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch3">
+                            Bulgaria, Finland, Hungary, and
+                                Rumania:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch6">Governments, control commissions, elections, conclusion of peace
+                                treaties, and diplomatic relations<span> (Documents 285–321)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch7"> Use of Allied property for reparations or war booty<span> (Documents 322–324)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch8">Control of external assets<span> (Documents 325–326)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch4">Germany:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch9">Principles to govern the treatment of Germany in the initial
+                                control period<span> (Documents 327–351)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch10">Reparations, restitution, and war booty<span> (Documents 352–380)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch11">External assets<span> (Documents 381–385)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch12">Disposition of the German Navy and Merchant Marine<span> (Documents 386–392)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch13">War criminals<span> (Documents 393–396)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch14">Soviet annexation of Konigsberg and northern East Prussia<span> (Document 397)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch15">The Rhineland and the Ruhr<span> (Documents 398–404)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch16">The French zone of occupation and the French sector in
+                                Berlin<span> (Documents 405–413)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch17">The “additional requirements” agreement<span> (Documents 414–416)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch18">Coal and food<span> (Documents 417–434)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch19">Transfers of population<span> (Documents 435–441)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch5">
+                            Greece:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch20">Government and elections<span> (Documents 442–453)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch21">Relations with Albania, Bulgaria, and Yugoslavia
+                            <span> (Documents 454–463)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch6">
+                            Italy:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch22">General policy, revision of surrender terms, and conclusion of a
+                                peace treaty<span> (Documents 464–472)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch23">Retention of Allied forces and of a combined command in Italy
+                            <span> (Documents 473–481)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch24">Proposed appointment of James H.
+                                    Douglas, Jr., as Chief Commissioner of the Allied
+                                Commission<span> (Document 482)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch7">Poland:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch25">Government and elections; liquidation of the affairs of the
+                                Government-in-Exile<span> (Documents 483–508)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch26">Frontiers and areas of administration<span> (Documents 509–520)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch27">Economic assistance from the United States<span> (Documents 521–523)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch8">Soviet Union:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch28">Participation in European economic organizations<span> (Documents 524–525)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch29">Repatriation of alleged Soviet nationals<span> (Documents 526–530)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch30">Air traffic between the United States and the Soviet Union<span> (Documents 531–535)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch9">United Kingdom:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch31">Lend-lease; need for Anglo-American financial discussions<span> (Documents 536–546)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch32">Civil aviation policy<span> (Documents 547–548)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch33">Allocation of shipping<span> (Document 549)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch34">Combined Chiefs of Staff machinery<span> (Document 550)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subch10">
+                            Yugoslavia:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch35">Implementation of the Yalta Declaration on Yugoslavia
+                            <span> (Documents 551–557)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch10subsubch36">Attitude on civil administration in Venezia Giulia<span> (Documents 558–573)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+               </li>
+               <li class="hsg-toc__chapters__item js-accordion">
+                  <a data-template="toc:highlight-current" class="hsg-current" href="/historicaldocuments/frus1945Berlinv01/ch11">Far Eastern Questions</a>
+                  <ul class="hsg-toc__chapters__nested">
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subch1">China: Negotiations with the Soviet Union<span> (Documents 574–579)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item js-accordion">
+                        <a data-template="toc:highlight-current" class="hsg-current" href="/historicaldocuments/frus1945Berlinv01/ch11subch2">
+                            Japan:</a>
+                        <ul class="hsg-toc__chapters__nested">
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch1">Peace feelers through the Soviet Union<span> (Documents 580–588)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="hsg-current" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch2">Issuance of a proclamation calling for the surrender of Japan
+                            <span> (Documents 589–597)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch3">Basic military objectives, strategy, and policies in the war
+                                against Japan
+                            <span> (Documents 598–601)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch4">Planning date for the end of organized resistance by Japan
+                            <span> (Document 602)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch5">Control and command in the war against Japan
+                            <span> (Documents 603–604)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch6">Relationship of the Soviet Union to the war against Japan
+                            <span> (Documents 605–614)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch7">British Commonwealth participation in the war against Japan
+                            <span> (Document 615)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch8">French and Netherland participation in the war against Japan
+                            <span> (Documents 616–618)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch9">Use of atomic weapons in the war against Japan
+                            <span> (Document 619)</span>
+                              </a>
+                           </li>
+                           <li class="hsg-toc__chapters__item">
+                              <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch11subsubch10">Release of tankers for the war against Japan through altered distribution of European oil
+                                supplies<span> (Documents 620–627)</span>
+                              </a>
+                           </li>
+                        </ul>
+                     </li>
+                  </ul>
+               </li>
+               <li class="hsg-toc__chapters__item js-accordion">
+                  <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12">Near Eastern and African questions</a>
+                  <ul class="hsg-toc__chapters__nested">
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12subch1">
+                            Iran: Withdrawal of Allied
+                            forces<span> (Documents 628–635)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12subch2">Lebanon and Syria: The crisis in Franco-Levantine relations<span> (Documents 636–645)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12subch3">Palestine: Jewish immigration<span> (Documents 646–650)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12subch4">Tangier: Future of the international zone; Soviet participation in the
+                            Paris conversations on Tangier<span> (Documents 651–678)</span>
+                        </a>
+                     </li>
+                     <li class="hsg-toc__chapters__item">
+                        <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/ch12subch5">
+                            Turkey: The Straits question;
+                            relations with the Soviet Union<span> (Documents 679–709)</span>
+                        </a>
+                     </li>
+                  </ul>
+               </li>
+            </ul>
+         </li>
+         <li class="hsg-toc__chapters__item">
+            <a data-template="toc:highlight-current" class="" href="/historicaldocuments/frus1945Berlinv01/index">Index</a>
+         </li>
+      </ul>
+   </nav>
+</div>
+
+                    <div>
+                        <div class="hsg-panel" id="person-panel">
+                            <div class="hsg-panel-heading">
+                                <h4 class="hsg-sidebar-title">Persons</h4>
+                            </div>
+                            <div class="hsg-list-group"><a href="persons#p_J1" tabindex="0" class="list-group-item" data-toggle="tooltip" title=". See Hirohito.">
+                            Japan, The Emperor of</a><a href="persons#p_R4" tabindex="0" class="list-group-item" data-toggle="tooltip" title=". See Alexander II; Nicholas I and II; Peter I.">
+                            Russia, The Tsar of</a><a href="persons#p_BJF1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="Director, Office of War Mobilization and Reconversion (to April 2); Secretary of State (from July 3).">Byrnes, James
+                            F.</a><a href="persons#p_FJ1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="Secretary of the Navy.">Forrestal,
+                            James</a><a href="persons#p_MJJ2" tabindex="0" class="list-group-item" data-toggle="tooltip" title="Assistant Secretary of War.">McCloy, John
+                            J.</a><a href="persons#p_MSW1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="Head, British Delegation, Allied Commission on Reparations.">Monckton, Sir
+                            Walter</a><a href="persons#p_SHL1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="Secretary of War; Chairman, Combined Policy Committee (on atomic energy).">Stimson, Henry
+                            L.</a><a href="persons#p_THS1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="President of the United States; Commander in Chief of the Army and Navy.">Truman, Harry
+                            S.</a><a href="persons#p_WLCHL1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="U. S. A., Administrative Officer, Advisory Council to the Commanding General, Headquarters, Army Air Forces.">Woodward,
+                            Lieutenant Colonel Harper L.</a></div>
+                        </div>
+                        <div class="hsg-panel" id="gloss-panel">
+                            <div class="hsg-panel-heading">
+                                <h4 class="hsg-sidebar-title">Abbreviations &amp; Terms</h4>
+                            </div>
+                            <div class="hsg-list-group"><a href="terms#t_sec1" tabindex="0" class="list-group-item" data-toggle="tooltip" title="secret; section">sec</a></div>
+                        </div>
+                    </div>
+                </aside><aside id="sections" class="hsg-aside--section"><div class="hsg-panel"><div class="hsg-panel-heading"><h2 class="hsg-sidebar-title">Historical Documents</h2></div><ul class="hsg-list-group"><li class="hsg-list-group-item"><a href="/historicaldocuments/about-frus"><span property="name">About the <em>Foreign Relations</em> Series</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/status-of-the-series"><span property="name">Status of the <em>Foreign Relations</em> Series</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/frus-history"><span property="name">History of the <em>Foreign Relations</em> Series</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/ebooks"><span property="name"><em>Foreign Relations</em> Ebooks</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/other-electronic-resources"><span property="name">Other Electronic Resources</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/guide-to-sources-on-vietnam-1969-1975"><span property="name">Guide to Sources on Vietnam, 1969-1975</span></a></li><li class="hsg-list-group-item"><a href="/historicaldocuments/citing-frus"><span property="name">Citing the <em>Foreign Relations</em> series</span></a></li></ul></div></aside></div>
+            </div>
+        </div>
+    </main>
+                    <!--
+                    <section class="" data-template="pages:unless-asides">
+                        <button title="Cite this resource" class="hsg-cite__button">Cite this resource</button>
+                    </section>
+                    -->
+                </div>
+            </section>
+        </div>
+
+        <footer class="hsg-footer">
+            <section class="hsg-grid hsg-footer-top">
+                <div class="container">
+                    <nav class="row">
+                        <ul class="hsg-footer-list">
+                            <h4>Learn more</h4>
+                            <li>
+                                <a href="/">Home</a>
+                            </li>
+                            <li>
+                                <a href="/search">Search</a>
+                            </li>
+                            <li>
+                                <a href="/about/faq">FAQ</a>
+                            </li>
+                        </ul>
+
+                        <ul class="hsg-footer-list">
+                            <h4>Topics</h4>
+                            <li>
+                                <a href="/historicaldocuments/">Historical Documents</a>
+                            </li>
+                            <li>
+                                <a href="/departmenthistory/">Department History</a>
+                            </li>
+                            <li>
+                                <a href="/countries/">Countries</a>
+                            </li>
+                        </ul>
+                        <ul class="hsg-footer-list">
+                            <h4>Contact</h4>
+                            <li>
+                                <a href="/about/">About Us</a>
+                            </li>
+                            <li>
+                                <a href="/about/contact-us">Contact Us</a>
+                            </li>
+                        </ul>
+
+                        <ul class="hsg-footer-list">
+                            <h4>Policies</h4>
+                            <li>
+                                <a href="https://www.state.gov/section-508-accessibility-statement/">Accessibility Statement</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/privacy-policy/">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/external-link-policy-and-disclaimers/">External Link Policy</a>
+                            </li>
+                            <li>
+                                <a href="https://www.state.gov/copyright-information/">Copyright
+                                    Information</a>
+                            </li>
+                            <li>
+                                <a href="/about/content-warning">Content Warning</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+
+            <section class="hsg-grid hsg-footer-bottom">
+                <div class="container">
+                    <div class="row">
+                        <address class="col-xs-12 col-sm-12 col-md-12">
+                            <h4>Office of the Historian, Shared Knowledge Services, Bureau of Administration <br>
+                                <a href="https://www.state.gov">United States Department of
+                                State</a></h4>
+                            <p>
+                                <a href="mailto:history@state.gov">history@state.gov</a>
+                            </p>
+                        </address>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="hsg-grid hsg-footer-nether">
+                <div class="container">
+                    <div class="row">
+                        <p><a href="mailto:history@state.gov?subject=Error%20on%20page%20%60%2Fexist%2Fapps%2Fhsg-shell%2Fhistoricaldocuments%2Ffrus1945Berlinv01%2Fd592%60&amp;body=%0D%0A_________________________________________________________%0D%0APlease%20provide%20any%20additional%20information%20above%20this%20line%0D%0A%0D%0ARequested%20URL%3A%0D%0A%09https%3A%2F%2Fhistory.state.gov%2Fexist%2Fapps%2Fhsg-shell%2Fhistoricaldocuments%2Ffrus1945Berlinv01%2Fd592%0D%0A%0D%0AParameters%3A%0D%0A%09publication-id%3A%20%20frus%0D%0A%09section-id%3A%20%20d592%0D%0A%09requested-url%3A%20%20https%3A%2F%2Ftest.history.state.gov%2Fhistoricaldocuments%2Ffrus1945Berlinv01%2Fd592%0D%0A%09x-method%3A%20%20get%0D%0A%09document-id%3A%20%20frus1945Berlinv01">Report an issue on this page</a></p>
+                    </div>
+                </div>
+            </section>
+        </footer>
+
+        <script src="/resources/scripts/app.all.js" type="text/javascript" async id="cite-script"></script>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-GWKX1LXFD1"></script>
+        <script>
+            window.dataLayer = window.dataLayer ||[];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+
+            gtag('config', 'G-GWKX1LXFD1');
+        </script>
+        <!-- We participate in the US government's analytics program. See the data at analytics.usa.gov. -->
+        <script type="text/javascript" async src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOS" id="_fed_an_ua_tag"></script>
+        <!--
+        <script type="application/json" id="original_citation" data-template="config:csl-json"/>
+        -->
+    </body></html>

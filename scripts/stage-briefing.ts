@@ -194,6 +194,10 @@ for (const [nodeId, beats] of Object.entries(staging.beats)) {
   });
 }
 for (const node of Object.values(briefing.nodes)) if (!(node.nodeId in staging.beats)) delete node.beats;
+// An exhibit shown only by a replay shot is shown too (the validator counts it), so it is kept.
+if (existsSync(paths.replay))
+  for (const sc of readJson<{ replay?: { scenes?: { shots?: { exhibit?: string }[] }[] } }>(paths.replay).replay?.scenes ?? [])
+    for (const sh of sc.shots ?? []) if (sh.exhibit) used.add(sh.exhibit);
 
 // An archive agent's working `note` on an exhibit (which of several briefings may show it) stays in research/.
 const exhibits = [...byId.values()].filter((x) => used.has(x.exhibitId)).map((x) => { const { note: _note, ...rest } = x as Exhibit & { note?: string }; return rest as Exhibit; });

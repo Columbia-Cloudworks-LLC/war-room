@@ -4,6 +4,7 @@ import { BASEMAPS } from './basemaps';
 import { loadBackdropCell, loadBackdropLand } from './basemaps/backdrop';
 import { loadPlaces } from './basemaps/places';
 import { loadTerrain } from './basemaps/terrain';
+import { chartsOf } from './replay/cuts';
 import { assetUrl } from './staging/ExhibitTray';
 
 /**
@@ -62,8 +63,8 @@ function tasksFor(briefing: FactionBriefing): Promise<unknown>[] {
     shaded(briefing.theaterId),
     loadPlaces(briefing.theaterId),
     backdrop(briefing.theaterId),
-    // A replay played on another chart needs that chart's ground too.
-    ...(briefing.replay?.theaterId && briefing.replay.theaterId !== briefing.theaterId ? [shaded(briefing.replay.theaterId), loadPlaces(briefing.replay.theaterId), backdrop(briefing.replay.theaterId)] : []),
+    // A replay played on another chart, or cutting between charts, needs each chart's ground too.
+    ...chartsOf(briefing).filter((id) => id !== briefing.theaterId).flatMap((id) => [shaded(id), loadPlaces(id), backdrop(id)]),
     typeof document !== 'undefined' && document.fonts ? document.fonts.ready : Promise.resolve(),
     ...[...files].map((file) => image(file, keep)),
   ];
