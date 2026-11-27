@@ -11,6 +11,7 @@ import { ExhibitCard } from '../staging/ExhibitTray';
 import { chartOf, clockLine, CUT_S, EXHIBIT_MAX_PX, EXHIBIT_SHARE, placeOf, sinceLine, type Chart } from './cuts';
 import { ReplayMap } from './ReplayMap';
 import { ReplaySound } from './sound';
+import { ReplayTimeline } from './Timeline';
 import { useReplayClock } from './useReplayClock';
 
 /**
@@ -423,7 +424,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
         </div>
       </aside>
 
-      <div className="relative min-h-0 min-w-0 basis-[46dvh] md:flex-1 md:basis-0" data-stage={chart}>
+      <div className="flex min-h-0 min-w-0 basis-[46dvh] flex-col md:flex-1 md:basis-0">
+      <div className="relative min-h-0 min-w-0 flex-1" data-stage={chart}>
         {/* The chart (or the desk, where no chart reaches); on a cut the outgoing one fades over the incoming */}
         {[{ which: chart, out: false }, ...(cutFrom ? [{ which: cutFrom, out: true }] : [])].map(({ which, out }) => (
           <div key={`stage-${which}`} className="absolute inset-0" style={out ? { opacity: fade, pointerEvents: 'none' } : undefined}>
@@ -494,6 +496,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             </span>
           </button>
         )}
+      </div>
+      <ReplayTimeline replay={replay} scene={before ? -1 : sceneIndex} shot={before ? -1 : index} names={scenes.map((sc, i) => `${ROMAN[i] ?? i + 1}. ${sc.title}: ${sc.when}`)} onAct={(i) => clock.go(firstShotOf(i))} />
       </div>
     </div>
   );

@@ -48,6 +48,12 @@ export interface TerrainLine {
   path: [number, number][];
 }
 
+/**
+ * One image of shaded relief. On a polar sheet it lies on a rectangle in kilometres from the Pole
+ * (`left` … `top`); on a flat one on a box of longitude and latitude (`west` … `north`; `make:shade`).
+ */
+export type ShadeImage = { src: string } & ({ left: number; right: number; bottom: number; top: number } | GeoBox);
+
 export interface GeoBox { west: number; east: number; south: number; north: number }
 
 export interface Terrain {
@@ -56,7 +62,7 @@ export interface Terrain {
    * Shaded relief for a polar sheet: images (served from public/) of light and shadow only, each laid on the
    * rectangle given in kilometres on the sheet from the Pole (x to the right, y up), finer ones after coarser.
    */
-  shade?: { src: string; left: number; right: number; bottom: number; top: number }[];
+  shade?: ShadeImage[];
   /** Bare rock standing out of the ice, as [lon, lat] rings (a polar sheet). */
   rock?: [number, number][][];
   /** Data credits, shown on the map. */

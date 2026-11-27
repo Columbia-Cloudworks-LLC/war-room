@@ -27,9 +27,11 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { splitSentences } from '../src/lib/sentences';
 import { gestureChain } from '../src/lib/staging';
+import { spanSeconds } from '../src/lib/timeline';
 import { validateFactionBriefing } from '../src/lib/validateBriefing';
 import type { AdvisorRole, CommanderProfile, Exhibit, FactionBriefing, FactionFlag, GeoPoint, Gesture, MapRef, Portrait, Replay, SentenceBeat, Source, WeatherPicture } from '../src/types/briefing';
 import { usableClaims, validateDossier } from './lib/dossier';
+import { parseWhen } from './lib/when';
 
 /** A named place: written once, referred to from beats as "@key". */
 type Place = GeoPoint & { label: string };
@@ -297,6 +299,32 @@ if (existsSync(paths.replay)) {
   };
   briefing.replay = build(file.replay, 'replay') as Replay;
   const r = briefing.replay;
+  // Each act and shot on the calendar, read from its heading wherever the author has not set it (scripts/lib/when.ts).
+  if (r) {
+    const battles = readJson<{ battleId: string; date: string }[]>(resolve(ROOT, 'public/corpus/manifest.json'));
+    const year = Number(/^-?\d+/.exec(battles.find((x) => x.battleId === briefing.battleId)?.date ?? '')?.[0] ?? NaN);
+    let lastYear = year;
+    let notBefore: number | undefined;
+    for (const sc of r.scenes ?? []) {
+      if (!sc.span && Number.isFinite(lastYear)) {
+        const span = parseWhen(sc.when, { year: lastYear, notBefore });
+        if (span) sc.span = span;
+      }
+      if (sc.span) {
+        notBefore = spanSeconds(sc.span.from);
+        lastYear = Number(/^-?\d+/.exec(sc.span.to)![0]);
+      }
+      for (const sh of sc.shots ?? []) {
+        if (sh.span) continue;
+        // A clock is a moment; failing that the shot's own day, in the year its act begins in.
+        if (sh.clock) sh.span = { from: sh.clock.local.slice(0, 16), to: sh.clock.local.slice(0, 16) };
+        else if (sh.when && sc.span) {
+          const span = parseWhen(sh.when, { year: Number(/^-?\d+/.exec(sc.span.from)![0]), notBefore: spanSeconds(sc.span.from) });
+          if (span) sh.span = span;
+        }
+      }
+    }
+  }
   for (const [what, x] of [['replay.otherwise', r?.otherwise], ['replay.result', r?.result], ['replay.ground', r?.ground]] as const) if (x) cites.push({ what, sourceIds: x.sourceIds ?? [] });
   (r?.forces ?? []).forEach((f) => cites.push({ what: `replay force "${f.forceId}"`, sourceIds: f.sourceIds ?? [] }));
   (r?.works ?? []).forEach((w) => cites.push({ what: `replay work "${w.workId}"`, sourceIds: w.sourceIds ?? [] }));
@@ -335,6 +363,11 @@ if (dropped.length) {
   briefing.sources = briefing.sources.filter((s) => cited.has(s.sourceId));
   console.warn(`! sources no longer cited, removed from the briefing: ${dropped.join(', ')}`);
 }
+
+// Day, half-light or night where the commander sat: the project's reading of the sourced hour, kept in one table with its reason.
+const lights = readJson<Record<string, { light?: FactionBriefing['setting']['light']; why: string } | undefined>>(resolve(ROOT, 'research/setting-light.json'));
+delete briefing.setting.light;
+if (lights[id]?.light) briefing.setting.light = lights[id].light;
 
 // Rebuild with `exhibits` right after `mapFeatures`, keeping every other key where it was.
 const out: Record<string, unknown> = {};

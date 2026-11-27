@@ -41,7 +41,8 @@
   "setting": {
     "location": "Division command post, near Henderson Field, Guadalcanal",
     "localTime": "Evening",
-    "dateLabel": "20 August 1942"
+    "dateLabel": "20 August 1942",
+    "light": "DUSK"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "GUADALCANAL",
@@ -1810,7 +1811,12 @@
               "ibiblio_guadalcanal_first_offensive"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-20T20:00",
+          "to": "1942-08-21T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The sandspit",
@@ -2105,7 +2111,11 @@
               "ibiblio_battle_tenaru_hough"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T03:10",
+          "to": "1942-08-21T03:10"
+        }
       },
       {
         "title": "The envelopment",
@@ -2456,7 +2466,12 @@
               "ibiblio_guadalcanal_campaign_zimmerman"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T06:00",
+          "to": "1942-08-21T14:00",
+          "approximate": true
+        }
       },
       {
         "title": "The tanks",
@@ -2693,7 +2708,11 @@
               "ibiblio_guadalcanal_first_offensive"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T15:00",
+          "to": "1942-08-21T17:00"
+        }
       }
     ],
     "result": {

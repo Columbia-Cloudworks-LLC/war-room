@@ -48,7 +48,8 @@
   "setting": {
     "location": "Combined Fleet headquarters",
     "localTime": "Evening",
-    "dateLabel": "13 November 1942"
+    "dateLabel": "13 November 1942",
+    "light": "DUSK"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "SOLOMON_ISLANDS",
@@ -1511,7 +1512,12 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-13T20:00",
+          "to": "1942-11-14T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The convoy in the Slot",
@@ -1735,7 +1741,12 @@
               "ibiblio_battle_guadalcanal_11_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-14T06:00",
+          "to": "1942-11-14T18:00",
+          "approximate": true
+        }
       },
       {
         "title": "Kondo comes down",
@@ -2022,7 +2033,12 @@
               "ibiblio_pearl_harbor_guadalcanal"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-14T20:00",
+          "to": "1942-11-15T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "South of Savo",
@@ -2641,7 +2657,12 @@
               "combinedfleet_ijn_ayanami_tabular"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-15T00:20",
+          "to": "1942-11-15T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "Tassafaronga",
@@ -2798,7 +2819,12 @@
               "ibiblio_guadalcanal_first_offensive_3"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-15T06:00",
+          "to": "1942-11-15T12:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

@@ -76,8 +76,8 @@ function decodePng(buf: Buffer): { width: number; height: number; channels: numb
 
 const TILE = 256;
 /** Web Mercator global pixel coordinates at zoom z. */
-const lonToPx = (lon: number, z: number) => ((lon + 180) / 360) * TILE * 2 ** z;
-const latToPx = (lat: number, z: number) => ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * TILE * 2 ** z;
+export const lonToPx = (lon: number, z: number) => ((lon + 180) / 360) * TILE * 2 ** z;
+export const latToPx = (lat: number, z: number) => ((1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2) * TILE * 2 ** z;
 const pxToLon = (x: number, z: number) => (x / (TILE * 2 ** z)) * 360 - 180;
 const pxToLat = (y: number, z: number) => (Math.atan(Math.sinh(Math.PI * (1 - (2 * y) / (TILE * 2 ** z)))) * 180) / Math.PI;
 

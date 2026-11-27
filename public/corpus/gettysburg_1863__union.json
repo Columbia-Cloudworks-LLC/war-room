@@ -47,7 +47,8 @@
   "setting": {
     "location": "The Leister house, Gettysburg",
     "localTime": "Late evening",
-    "dateLabel": "2 July 1863"
+    "dateLabel": "2 July 1863",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "SOUTHERN_PENNSYLVANIA",
@@ -2574,7 +2575,12 @@
               "archive_military_memoirs_confederate"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1863-07-02T00:00",
+          "to": "1863-07-03T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "Culp's Hill",
@@ -2709,7 +2715,12 @@
               "nps_official_report_general"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1863-07-03T06:00",
+          "to": "1863-07-03T11:00",
+          "approximate": true
+        }
       },
       {
         "title": "The cannonade",
@@ -2900,7 +2911,12 @@
               "nps_official_report_general"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1863-07-03T13:00",
+          "to": "1863-07-03T15:00",
+          "approximate": true
+        }
       },
       {
         "title": "Pickett's Charge",
@@ -3889,7 +3905,12 @@
               "nps_official_report_general"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1863-07-03T15:00",
+          "to": "1863-07-03T15:00",
+          "approximate": true
+        }
       },
       {
         "title": "The retreat",
@@ -4064,7 +4085,12 @@
               "battlefields_gettysburg_battle_summary"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1863-07-04T12:00",
+          "to": "1863-07-05T05:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

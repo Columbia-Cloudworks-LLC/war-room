@@ -48,7 +48,8 @@
   "setting": {
     "location": "Reich Chancellery, Berlin",
     "localTime": "Early afternoon, before the 15:00 deadline",
-    "dateLabel": "31 August 1939"
+    "dateLabel": "31 August 1939",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "CENTRAL_EUROPE",
@@ -2278,7 +2279,12 @@
               "ibiblio_german_campaign_poland"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-01T03:00",
+          "to": "1939-09-01T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "Across the frontier",
@@ -2474,7 +2480,11 @@
               "ibiblio_kennedy_german_campaign"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-01T00:00",
+          "to": "1939-09-04T00:00"
+        }
       },
       {
         "title": "A European war",
@@ -2611,7 +2621,11 @@
               "ibiblio_kennedy_german_campaign"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-03T00:00",
+          "to": "1939-09-22T00:00"
+        }
       },
       {
         "title": "Warsaw and the Bzura",
@@ -3011,7 +3025,11 @@
               "ibiblio_german_campaign_poland"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-05T00:00",
+          "to": "1939-09-18T00:00"
+        }
       },
       {
         "title": "From the east",
@@ -3170,7 +3188,11 @@
               "ibiblio_kennedy_german_campaign_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-17T00:00",
+          "to": "1939-09-23T00:00"
+        }
       },
       {
         "title": "The end",
@@ -3494,7 +3516,11 @@
               "history_diplomatic_countdown_war"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1939-09-18T00:00",
+          "to": "1939-10-07T00:00"
+        }
       }
     ],
     "result": {

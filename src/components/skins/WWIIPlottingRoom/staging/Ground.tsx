@@ -118,6 +118,9 @@ interface Props {
   linesAlpha: number;
 }
 
+/** Shading on dark land is laid on more lightly than on ice. */
+const FLAT_SHADE = 0.6;
+
 export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, coverage, graticule, looking, linesAlpha }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const world = useMemo(() => (lon: number, lat: number) => proj.world({ lat, lon }), [proj]);
@@ -140,8 +143,10 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
       img.decoding = 'async';
       img.src = assetUrl(sh.src);
       const k = proj.perKm;
+      // On a flat sheet the image is a box of longitude and latitude, which the chart draws as a rectangle.
+      const [nw, se] = 'west' in sh ? [proj.world({ lat: sh.north, lon: sh.west }), proj.world({ lat: sh.south, lon: sh.east })] : [[sh.left * k, -sh.top * k], [sh.right * k, -sh.bottom * k]];
       void img.decode().then(
-        () => live && setShade((all) => [...all, { i, img, x: sh.left * k, y: -sh.top * k, w: (sh.right - sh.left) * k, h: (sh.top - sh.bottom) * k }].sort((a, b) => a.i - b.i)),
+        () => live && setShade((all) => [...all, { i, img, x: nw[0]!, y: nw[1]!, w: se[0]! - nw[0]!, h: se[1]! - nw[1]! }].sort((a, b) => a.i - b.i)),
         () => undefined,
       );
     }
@@ -268,7 +273,7 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
     for (const sh of shade) {
       if (sh.x > box.x1 || sh.x + sh.w < box.x0 || sh.y > box.y1 || sh.y + sh.h < box.y0) continue;
       // Close in, the shading is coarser than the chart and gives way to the contours.
-      ctx.globalAlpha = Math.max(0.3, Math.min(0.85, 0.85 - Math.log2(Math.max(1, zoom / 6)) * 0.17));
+      ctx.globalAlpha = Math.max(0.3, Math.min(0.85, 0.85 - Math.log2(Math.max(1, zoom / 6)) * 0.17)) * (proj.curved ? 1 : FLAT_SHADE);
       ctx.drawImage(sh.img, sh.x, sh.y, sh.w, sh.h);
     }
     ctx.globalAlpha = 1;

@@ -49,7 +49,8 @@
   "setting": {
     "location": "Outside the walls of Rome",
     "localTime": "Evening",
-    "dateLabel": "17 January 49 BC (Roman calendar)"
+    "dateLabel": "17 January 49 BC (Roman calendar)",
+    "light": "DUSK"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "ITALIA",
@@ -2370,7 +2371,11 @@
               "archive_t_rice_holmes"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-01-17T00:00",
+          "to": "-0048-01-19T00:00"
+        }
       },
       {
         "title": "Campania",
@@ -2470,7 +2475,12 @@
               "archive_history_rome_vol"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-01-23T00:00",
+          "to": "-0048-02-21T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "Picenum",
@@ -2648,7 +2658,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-01-21T00:00",
+          "to": "-0048-03-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "Corfinium",
@@ -2861,7 +2876,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-02-01T00:00",
+          "to": "-0048-03-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "To the sea",
@@ -3068,7 +3088,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-02-21T00:00",
+          "to": "-0048-03-11T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The harbour",
@@ -3199,7 +3224,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-03-01T00:00",
+          "to": "-0048-04-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The crossing",
@@ -3331,7 +3361,12 @@
               "penelope_plutarch_life_caesar"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-03-11T00:00",
+          "to": "-0048-03-21T00:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

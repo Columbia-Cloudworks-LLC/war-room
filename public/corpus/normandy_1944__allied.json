@@ -47,7 +47,8 @@
   "setting": {
     "location": "Southwick House, near Portsmouth",
     "localTime": "04:00",
-    "dateLabel": "Monday 5 June 1944"
+    "dateLabel": "Monday 5 June 1944",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "ENGLISH_CHANNEL",
@@ -3010,7 +3011,12 @@
               "extra_d-dayinfo_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-05T03:00",
+          "to": "1944-06-06T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The airborne night",
@@ -3245,7 +3251,12 @@
               "metoffice_archive_dday"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-06T00:20",
+          "to": "1944-06-06T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "Dawn",
@@ -3370,7 +3381,12 @@
               "omaha_beachhead_ch3"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-06T05:35",
+          "to": "1944-06-06T05:35",
+          "approximate": true
+        }
       },
       {
         "title": "The beaches",
@@ -3682,7 +3698,12 @@
               "omaha_beachhead_ch2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-06T06:30",
+          "to": "1944-06-07T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "Inland",
@@ -4088,7 +4109,12 @@
               "extra_nationalww2museum"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-06T08:00",
+          "to": "1944-06-06T20:00",
+          "approximate": true
+        }
       },
       {
         "title": "Nightfall",
@@ -4220,7 +4246,12 @@
               "metoffice_archive_dday"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1944-06-06T18:00",
+          "to": "1944-06-06T22:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

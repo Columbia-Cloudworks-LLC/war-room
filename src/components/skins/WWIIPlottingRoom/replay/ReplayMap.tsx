@@ -1,10 +1,11 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, TheaterId } from '../../../../types/briefing';
+import type { Allegiance, DiagramMark, FactionBriefing, ForceKind, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, TheaterId } from '../../../../types/briefing';
 import { flattenReplay, momentAt, openingMoment, shotExtent, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
 import { BASEMAPS } from '../basemaps';
 import { free, inside, textBox, type Box } from '../labels';
 import { createProjection, graticuleFor, type Camera, type View } from '../projection';
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
+import { ChartFurniture, FURNITURE, locatorUseful } from '../staging/Furniture';
 import { Ground } from '../staging/Ground';
 import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
 import { ShoreMark, WorkGlyph, workKeys, WorkMark } from '../staging/Works';
@@ -62,6 +63,9 @@ const CLOUD_KM = 2.2;
 const easeOut = (t: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, t)), 3);
 
 const count = (n: number) => Math.round(n).toLocaleString('en-GB');
+
+/** What each kind of force is called in the key, in the order the key lists them. */
+const KIND_WORD: Partial<Record<ForceKind, string>> = { INFANTRY: 'Foot', CAVALRY: 'Horse', ARTILLERY: 'Guns', ARMOUR: 'Armour', WARSHIP: 'Warships', TRANSPORT: 'Transports', LANDING_CRAFT: 'Landing craft', AIRCRAFT: 'Aircraft', GLIDERS: 'Gliders', PEOPLE: 'People', ANIMALS: 'Animals' };
 
 /** A find is neither side's: the colour of bone. */
 const FIND_COLOR = '#e9dfc4';
@@ -174,6 +178,20 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const coverage = useMemo(() => landCoverage(base), [base]);
   const graticule = useMemo(() => graticuleFor(looking, proj.curved), [looking, proj]);
 
+  // The most squares each force ever stands in, so the field draws it with men enough for them throughout.
+  const [squaresMost, lanesMost] = useMemo(() => {
+    const [most, lanes] = [new Map<string, number>(), new Map<string, number>()];
+    if (!replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => e.kind === 'FORM')))) return [most, lanes];
+    for (const fs of shots) {
+      for (const f of momentAt(replay, fs.index, 1).forces) if (f.squares?.count) most.set(f.force.forceId, Math.max(most.get(f.force.forceId) ?? 0, f.squares.count));
+      // Horse is among squares only while a clash runs: looked for at the middle of each.
+      for (const e of fs.shot.events) {
+        if (e.kind !== 'CLASH') continue;
+        for (const f of momentAt(replay, fs.index, ((e.start ?? 0) + (e.end ?? 1)) / 2).forces) if (f.amid) lanes.set(f.force.forceId, Math.max(lanes.get(f.force.forceId) ?? 0, f.amid.reduce((a, host) => a + (host.count ?? 3), 0)));
+      }
+    }
+    return [most, lanes];
+  }, [replay, shots]);
   // The fighting: drawn after every render, in step with the ground under it.
   const canvas = useRef<HTMLCanvasElement>(null);
   const field = useRef<Field | null>(null);
@@ -214,6 +232,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       northAt: (p) => proj.northAt(p),
       calm,
       high: bombed,
+      squaresMost,
+      lanesMost,
     });
     // The lettering reads each force's extent from the frame before; a still frame is lettered again once it is known.
     const changed = out.drawn.size !== extents.current.size || [...out.drawn].some(([id, d]) => Math.abs((extents.current.get(id)?.rx ?? -99) - d.rx) > 3 || Math.abs((extents.current.get(id)?.ry ?? -99) - d.ry) > 3);
@@ -240,6 +260,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   taken.push({ x0: 0, x1: Math.min(w * 0.7, 380), y0: 0, y1: 118 });
   const reserved = shot >= 0 ? reserveFor(shots[shot]?.shot.exhibit) : 0;
   if (reserved > 0) taken.push({ x0: 0, x1: reserved, y0: 0, y1: h });
+  // The scale, north and the locator stand in the bottom left corner of what is clear.
+  const locator = !ghost && locatorUseful(proj, view, w - reserved);
+  if (!ghost) taken.push({ x0: reserved, x1: reserved + FURNITURE.inset + FURNITURE.w + 6, y0: h - FURNITURE.inset - FURNITURE.scaleH - (locator ? FURNITURE.locatorH : 0) - 6, y1: h });
+  // Everything the shot now being told is about, for the whole of the shot: these are lettered plainly and the rest stand back.
+  const told = new Set((shot >= 0 ? (shots[shot]?.shot.events ?? []) : []).flatMap((e) => [e.force, e.target, ...(e.forces ?? [])]).filter((id): id is string => !!id));
   const labels: { f: ForceMoment; x: number; y: number; anchor: 'start' | 'middle' | 'end'; name: string; sub: string; alpha: number }[] = [];
   const centres = new Map<string, [number, number]>();
   for (const f of moment.forces) {
@@ -287,7 +312,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (!spot) continue;
     taken.push(boxOf(spot));
     const gone = f.status === 'DISPERSED' ? 1 - f.change * 0.6 : 1;
-    labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone });
+    labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone * (told.size > 0 && !told.has(f.force.forceId) ? 0.6 : 1) });
   }
   // ---- A burst: the flash, then the rings, lettered next so a town or a note never takes their words ----
   const here = shots[shot];
@@ -503,6 +528,14 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     towns.push({ id: `${p.name}|${p.lat},${p.lon}`, name: p.name, x, y, sea, kind: 'kind' in p ? p.kind : undefined });
   }
 
+  // The lamp is turned on what the shot is about: its pool of light follows those forces, most of the way, and never jumps.
+  const lit = [...told].map((id) => centres.get(id)).filter((c): c is [number, number] => !!c && c[0] > 0 && c[0] < w && c[1] > 0 && c[1] < h);
+  const aim: [number, number] = lit.length > 0 ? [50 + ((lit.reduce((a, c) => a + c[0], 0) / lit.length / w) * 100 - 50) * 0.7, 46 + ((lit.reduce((a, c) => a + c[1], 0) / lit.length / h) * 100 - 46) * 0.7] : [50, 46];
+  const lamp = useRef<{ at: [number, number]; jump: number }>({ at: aim, jump });
+  const follow = playing && lamp.current.jump === jump ? 0.045 : 1;
+  lamp.current = { at: [lamp.current.at[0] + (aim[0] - lamp.current.at[0]) * follow, lamp.current.at[1] + (aim[1] - lamp.current.at[1]) * follow], jump };
+  const kinds = (Object.keys(KIND_WORD) as ForceKind[]).filter((k) => replay.forces.some((f) => f.kind === k));
+
   const path = (points: [number, number][]) => points.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
   const night = moment.light === 'NIGHT';
   /** An expedition: parties, ponies, dogs or motors leave their tracks on the snow. */
@@ -572,7 +605,23 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               const pts = travelled(tr.points.map(at), tr.p);
               if (pts.length < 2) return null;
               // Only the part travelled is drawn, and dotted: the track between sourced places is not itself sourced.
-              return <path key={i} d={path(pts)} stroke={COLOR[tr.allegiance]} strokeOpacity={tr.pace === 'ROUT' ? 0.25 : 0.4} strokeWidth={tr.pace === 'CHARGE' ? 2.4 : 1.8} strokeDasharray="1 6" />;
+              return <path key={i} d={path(pts)} stroke={COLOR[tr.allegiance]} strokeOpacity={tr.pace === 'ROUT' ? 0.3 : 0.55} strokeWidth={tr.pace === 'CHARGE' ? 2.4 : 1.8} strokeDasharray="1 5" />;
+            })}
+            {/* Where a force on the move is making for: the rest of its track, lightly, with a head where it will stand. A rout has no such aim. */}
+            {moment.trails.map((tr, i) => {
+              if (tr.p >= 1 || tr.pace === 'ROUT' || EXPEDITION.has(moment.byId.get(tr.forceId)?.force.kind ?? 'INFANTRY')) return null;
+              const pts = ahead(tr.points.map(at), tr.p);
+              const [a, b] = [pts.at(-2), pts.at(-1)];
+              if (!a || !b || lineLength(pts as XY[]) < 26) return null;
+              const deg = (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
+              // It fades as the force closes on the place, so the head never sits on the men.
+              const fade = Math.min(1, (1 - tr.p) * 3.5);
+              return (
+                <g key={`a${i}`} opacity={(0.62 * fade).toFixed(3)} stroke={COLOR[tr.allegiance]} data-ahead={tr.forceId}>
+                  <path d={path(pts)} strokeWidth="1.3" strokeDasharray="6 5" />
+                  <path d="M-9 -4.5L0 0L-9 4.5" strokeWidth="1.8" transform={`translate(${b[0].toFixed(1)} ${b[1].toFixed(1)}) rotate(${deg.toFixed(1)})`} />
+                </g>
+              );
             })}
           </g>
         </svg>
@@ -707,8 +756,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             </text>
           ))}
           {labels.map(({ f, x, y, anchor, name, sub, alpha }) => (
-            <g key={f.force.forceId} opacity={alpha} data-feature={f.force.forceId}>
-              <text x={x} y={y} textAnchor={anchor} fontSize="12" fill={COLOR[f.force.allegiance]} style={HALO} data-ink="plot">
+            <g key={f.force.forceId} style={{ opacity: alpha, transition: playing ? 'opacity 0.5s' : undefined }} data-feature={f.force.forceId}>
+              <text x={x} y={y} textAnchor={anchor} fontSize="12" fontWeight={told.has(f.force.forceId) ? 600 : undefined} fill={COLOR[f.force.allegiance]} style={HALO} data-ink="plot">
                 {name}
               </text>
               {sub && (
@@ -730,7 +779,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               <stop offset="35%" stopColor="#fff8e6" stopOpacity="0.55" />
               <stop offset="100%" stopColor="#fff8e6" stopOpacity="0" />
             </radialGradient>
-            <radialGradient id="replay-lamp" cx="50%" cy="46%" r="75%">
+            <radialGradient id="replay-lamp" cx={`${lamp.current.at[0].toFixed(1)}%`} cy={`${lamp.current.at[1].toFixed(1)}%`} r="75%">
               <stop offset="55%" stopColor="#000" stopOpacity="0" />
               <stop offset="100%" stopColor="#000" stopOpacity="0.5" />
             </radialGradient>
@@ -739,6 +788,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
         {/* The flash: the whole chart goes to white and comes back. Nothing more. */}
         {flash > 0.002 && <div className="pointer-events-none absolute inset-0 bg-white" style={{ opacity: flash }} />}
       </div>
+
+      {!ghost && <ChartFurniture base={base} proj={proj} view={view} clearW={w - reserved} clearLeft={reserved} terrain={terrain} locator={locator} className="absolute bottom-3" style={{ left: 12 + reserved }} />}
 
       {!ghost && <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />}
 
@@ -754,6 +805,25 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           <li className="flex items-center gap-2">
             <Dots color="var(--color-enemy)" />
             {briefing.otherSide ?? 'The enemy'}
+          </li>
+        )}
+        {kinds.length > 1 && (
+          <li className="grid grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
+            {kinds.map((k) => (
+              <span key={k} className="flex items-center gap-1.5 whitespace-nowrap">
+                <KindGlyph kind={k} />
+                {KIND_WORD[k]}
+              </span>
+            ))}
+          </li>
+        )}
+        {moment.forces.some((f) => f.squares) && (
+          <li className="flex items-center gap-2">
+            <svg width="22" height="10" aria-hidden="true" fill="none" stroke="var(--color-paper-dim)" strokeWidth="1.3" strokeDasharray="1.4 1.2">
+              <rect x="1.5" y="1.5" width="8" height="5" />
+              <rect x="12.5" y="3.5" width="8" height="5" />
+            </svg>
+            Foot in square (where each stands is a reconstruction)
           </li>
         )}
         {replay.forces.length > 0 && (casualties || !bombed) && (
@@ -918,6 +988,20 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   );
 }
 
+/** What is left of a line after its first `p` (0 to 1), by length. */
+function ahead(pts: [number, number][], p: number): [number, number][] {
+  const legs = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i]![0], q[1] - pts[i]![1]));
+  let left = legs.reduce((a, b) => a + b, 0) * p;
+  for (let i = 0; i < legs.length; i++) {
+    if (left < legs[i]!) {
+      const k = legs[i]! > 0 ? left / legs[i]! : 0;
+      return [[pts[i]![0] + (pts[i + 1]![0] - pts[i]![0]) * k, pts[i]![1] + (pts[i + 1]![1] - pts[i]![1]) * k], ...pts.slice(i + 1)];
+    }
+    left -= legs[i]!;
+  }
+  return [];
+}
+
 /** The first `p` (0 to 1) of a line, by length; nothing when that is too short to see. */
 function travelled(pts: [number, number][], p: number): [number, number][] {
   const legs = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i]![0], q[1] - pts[i]![1]));
@@ -936,6 +1020,40 @@ function travelled(pts: [number, number][], p: number): [number, number][] {
     break;
   }
   return out;
+}
+
+/** How the field draws each kind of force, small, for the key. */
+function KindGlyph({ kind }: { kind: ForceKind }) {
+  const c = 'var(--color-paper-dim)';
+  const mark = (() => {
+    switch (kind) {
+      case 'CAVALRY':
+        return [4, 11, 18].map((x) => <ellipse key={x} cx={x} cy="5" rx="2.6" ry="1.5" fill={c} />);
+      case 'ARTILLERY':
+        return [5, 16].map((x) => (
+          <g key={x} stroke={c} strokeWidth="1.2" fill="none">
+            <path d={`M${x - 3} 7L${x + 4} 2`} />
+            <circle cx={x - 1.5} cy="6.5" r="1.9" />
+          </g>
+        ));
+      case 'ARMOUR':
+        return [2, 13].map((x) => <rect key={x} x={x} y="2.5" width="7.5" height="5" rx="1" fill={c} />);
+      case 'WARSHIP':
+      case 'TRANSPORT':
+      case 'LANDING_CRAFT':
+        return <path d={kind === 'LANDING_CRAFT' ? 'M5 2.5H17V7.5H5Z' : 'M2 5Q11 0.5 20 5Q11 9.5 2 5Z'} fill={kind === 'WARSHIP' ? c : 'none'} stroke={c} strokeWidth="1.1" />;
+      case 'AIRCRAFT':
+      case 'GLIDERS':
+        return <path d="M4 5H18M12 1V9M5.5 3V7" stroke={c} strokeWidth={kind === 'GLIDERS' ? 1 : 1.5} fill="none" strokeLinecap="round" />;
+      default:
+        return [3, 8, 13, 18].map((x, i) => <circle key={x} cx={x} cy={i % 2 ? 6.5 : 3.5} r={kind === 'ANIMALS' ? 1.2 : 1.6} fill={c} />);
+    }
+  })();
+  return (
+    <svg width="22" height="10" aria-hidden="true" className="shrink-0">
+      {mark}
+    </svg>
+  );
 }
 
 function Dots({ color }: { color: string }) {

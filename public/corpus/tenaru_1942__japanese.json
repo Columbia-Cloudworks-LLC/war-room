@@ -48,7 +48,8 @@
   "setting": {
     "location": "East bank of the river, east of the Lunga airfield, Guadalcanal",
     "localTime": "Night",
-    "dateLabel": "20 August 1942"
+    "dateLabel": "20 August 1942",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "GUADALCANAL",
@@ -1292,7 +1293,12 @@
               "ibiblio_japanese_monograph_no"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-20T20:00",
+          "to": "1942-08-21T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The sandspit",
@@ -1563,7 +1569,11 @@
               "ibiblio_pearl_harbor_guadalcanal"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T03:10",
+          "to": "1942-08-21T03:10"
+        }
       },
       {
         "title": "Shut in",
@@ -1870,7 +1880,12 @@
               "ibiblio_zimmerman_guadalcanal_campaign"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T06:00",
+          "to": "1942-08-21T14:00",
+          "approximate": true
+        }
       },
       {
         "title": "The end on the point",
@@ -2120,7 +2135,11 @@
               "ibiblio_pearl_harbor_guadalcanal"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T15:00",
+          "to": "1942-08-21T17:00"
+        }
       }
     ],
     "result": {

@@ -48,7 +48,8 @@
   "setting": {
     "location": "Flagship USS Argonne, Noumea harbor, New Caledonia",
     "localTime": "Afternoon",
-    "dateLabel": "13 November 1942"
+    "dateLabel": "13 November 1942",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "SOLOMON_ISLANDS",
@@ -1545,7 +1546,12 @@
               "ibiblio_combat_narratives_battle"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-13T12:00",
+          "to": "1942-11-13T18:00",
+          "approximate": true
+        }
       },
       {
         "title": "Henderson Field shelled",
@@ -1596,7 +1602,12 @@
               "ibiblio_combat_narratives_battle"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-13T20:00",
+          "to": "1942-11-14T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The convoy in the Slot",
@@ -1872,7 +1883,12 @@
               "extra_ibiblio"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-14T06:00",
+          "to": "1942-11-14T18:00",
+          "approximate": true
+        }
       },
       {
         "title": "Round Savo",
@@ -2217,7 +2233,12 @@
               "extra_ibiblio_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-14T21:00",
+          "to": "1942-11-15T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "South of Savo",
@@ -2829,7 +2850,11 @@
               "penelope_admiral_halseys_story"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-15T00:20",
+          "to": "1942-11-15T02:20"
+        }
       },
       {
         "title": "Tassafaronga",
@@ -2988,7 +3013,12 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-15T03:00",
+          "to": "1942-11-15T12:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

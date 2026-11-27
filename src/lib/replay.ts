@@ -62,6 +62,16 @@ export interface FallenBand {
   b: Pose;
   /** Lost on the water: foundered or sunk, with nothing left to lie where it fell. */
   afloat?: boolean;
+  /** Fell while standing in square, or while riding among squares: they lie where that put them. */
+  squares?: ForceMoment['squares'];
+  amid?: SquareHost[];
+}
+
+/** A force standing in squares, as horse riding among them needs to know it: where it stood and how many squares. */
+export interface SquareHost {
+  forceId: string;
+  pose: Pose;
+  count?: number;
 }
 
 export interface ForceMoment {
@@ -83,6 +93,13 @@ export interface ForceMoment {
   endedAt?: number;
   /** The work it is in: its men line the trench or lie in the holes. */
   cover?: string;
+  /**
+   * In squares against cavalry: `among` the forces that formed together, sharing `count` squares between
+   * them when a source counts them; `p` is how far the forming has run, 1 once they stand.
+   */
+  squares?: { count?: number; among: string[]; p: number };
+  /** Cavalry only, and only while it is at it: the forces in square it is riding round and between, as they then stand. */
+  amid?: SquareHost[];
   /** Set while it is leaving a work at the charge: over the top, in waves. `sortieP` is how far the move has run. */
   sortie?: string;
   sortieP?: number;
@@ -375,7 +392,7 @@ function opening(replay: Replay): State {
 
 function copy(s: State): State {
   const forces = new Map<string, ForceMoment>();
-  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
+  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, amid: undefined, squares: f.squares && { ...f.squares, p: 1 }, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
   const works = new Map<string, WorkMoment>();
   for (const [id, w] of s.works) works.set(id, { ...w, was: w.state, change: 1 });
   return {
@@ -422,6 +439,25 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
     const f = e.force ? s.forces.get(e.force) : undefined;
     const running = u <= end;
 
+    /** A count of squares shared among the forces that formed them, by the length of each one's front (a reconstruction: the sources count the whole). */
+    const share = (all: string[], squares: number | undefined, id: string, given: Record<string, number> = {}): number | undefined => {
+      if (squares === undefined) return undefined;
+      // What a source gives one force is that force's; the others share the rest.
+      if (given[id] !== undefined) return given[id];
+      const ids = all.filter((x) => given[x] === undefined);
+      const count = Math.max(ids.length, squares - Object.values(given).reduce((a, b) => a + b, 0));
+      const width = (x: string) => {
+        const front = s.forces.get(x)?.pose.front;
+        return front ? Math.max(0.05, kmBetween(front[0], front[1])) : 0.2;
+      };
+      const total = ids.reduce((a, x) => a + width(x), 0);
+      // Largest remainders, so the shares add up to the count.
+      const exact = ids.map((x) => (count * width(x)) / total);
+      const whole = exact.map((v) => Math.max(1, Math.floor(v)));
+      const order = exact.map((v, i) => ({ i, r: v - Math.floor(v) })).sort((a, b) => b.r - a.r);
+      for (let k = 0; whole.reduce((a, b) => a + b, 0) < count && k < order.length; k++) whole[order[k]!.i]!++;
+      return whole[ids.indexOf(id)];
+    };
     /** Sends the force along `points`; `frontTo` is its line on arrival. */
     const travel = (m: ForceMoment, points: GeoPoint[], pace: ReplayPace | 'ROUT', frontTo?: [GeoPoint, GeoPoint]) => {
       const eased = pace === 'CHARGE' ? easeIn(p) : pace === 'ROUT' ? easeOut(p) : easeInOut(p);
@@ -478,11 +514,37 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         // It gathers as it goes, unless it is said to arrive still scattered.
         if (f.scatterKm !== undefined || e.scatterKm !== undefined) f.scatterKm = lerp(f.scatterKm ?? 0, e.scatterKm ?? 0, p) || undefined;
         travel(f, [f.pose.position, ...(e.via ?? []), e.to], e.pace ?? 'MARCH', e.front);
+        // A body that marches is no longer in square.
+        f.squares = undefined;
+        break;
+      }
+      case 'FORM': {
+        const ids = e.forces ?? (e.force ? [e.force] : []);
+        for (const id of ids) {
+          const g = s.forces.get(id);
+          if (!g) continue;
+          g.squares = e.formation === 'SQUARE' ? { count: share(ids, e.count, id, e.shares), among: ids, p } : undefined;
+        }
+        break;
+      }
+      case 'CLASH': {
+        // Horse against squares does not close with them: it rides round and between, for as long as the fight lasts.
+        if (!running) break;
+        const all = (e.forces ?? []).map((id) => s.forces.get(id)).filter((x): x is ForceMoment => !!x);
+        const squared = all.filter((x) => x.squares && x.status === 'FORMED');
+        if (squared.length === 0) break;
+        // Every force that formed with them is part of the same chequer.
+        const hosts = [...new Set(squared.flatMap((x) => x.squares!.among))].flatMap((id): SquareHost[] => {
+          const g = s.forces.get(id);
+          return g?.squares ? [{ forceId: id, pose: g.pose, count: g.squares.count }] : [];
+        });
+        for (const x of all) if (x.force.kind === 'CAVALRY' && !x.squares) x.amid = hosts;
         break;
       }
       case 'ROUT': {
         if (!f) break;
         f.cover = undefined;
+        f.squares = undefined;
         f.status = 'ROUTED';
         f.change = p;
         if (e.to) travel(f, [f.pose.position, e.to], 'ROUT');
@@ -524,7 +586,11 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
             playShot(look, shot, key, at, false);
             return look.forces.get(f.force.forceId)!.pose;
           }) as [Pose, Pose];
-          f.bands.push({ hi, lo, a, b, afloat: shot.events.some((x) => x.kind === 'MOVE' && x.force === e.force && x.pace === 'SWIM') || AFLOAT.has(f.force.kind) || undefined });
+          // In square, or among squares, as the blow fell: looked for at its middle.
+          const mid = copy(before);
+          playShot(mid, shot, key, (start + end) / 2, false);
+          const then = mid.forces.get(f.force.forceId);
+          f.bands.push({ hi, lo, a, b, squares: then?.squares && { ...then.squares, p: 1 }, amid: then?.amid, afloat: shot.events.some((x) => x.kind === 'MOVE' && x.force === e.force && x.pace === 'SWIM') || AFLOAT.has(f.force.kind) || undefined });
         }
         break;
       }

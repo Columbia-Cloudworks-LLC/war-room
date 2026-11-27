@@ -48,7 +48,8 @@
   "setting": {
     "location": "Führer Headquarters Wolfsschanze, near Rastenburg, East Prussia",
     "localTime": "The first hours of the morning, after midnight",
-    "dateLabel": "24 November 1942"
+    "dateLabel": "24 November 1942",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "DON_VOLGA",
@@ -2415,7 +2416,11 @@
               "ibiblio_moscow_stalingrad_decision"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-24T00:00",
+          "to": "1942-11-26T00:00"
+        }
       },
       {
         "title": "Fog, ice and ninety tons",
@@ -2694,7 +2699,11 @@
               "militera_manstein_utereyannye_pobedy"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-26T00:00",
+          "to": "1942-12-24T00:00"
+        }
       },
       {
         "title": "Tatsinskaya",
@@ -2898,7 +2907,11 @@
               "airuniversity_aerial_logistics_at"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-12-24T00:00",
+          "to": "1943-01-01T00:00"
+        }
       },
       {
         "title": "The fields in the pocket",
@@ -3384,7 +3397,11 @@
               "ibiblio_moscow_stalingrad_decision_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1943-01-01T00:00",
+          "to": "1943-01-23T00:00"
+        }
       },
       {
         "title": "The last drops",
@@ -3600,7 +3617,11 @@
               "allworldwars_joel_hayward_stalingrad"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1943-01-23T00:00",
+          "to": "1943-02-04T00:00"
+        }
       }
     ],
     "result": {

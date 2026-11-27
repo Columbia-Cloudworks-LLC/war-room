@@ -900,7 +900,7 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              words ("almost everything destroyed"). The rings stay to the end of the replay. What stood
  *              inside them is told by the shots and shown by DEVASTATION works, never drawn as people
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE', 'DETONATE'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP', 'DEPORT', 'OPEN', 'CLOSE', 'DETONATE', 'FORM'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
@@ -1013,13 +1013,27 @@ export interface ReplaySite extends Cited {
   unopened?: boolean;
 }
 
+/**
+ * How infantry stands when it is not simply in line. SQUARE: hollow squares against cavalry, set
+ * chequerwise in two lines. LINE: back into line. A FORM event sets it for `force` or for each of
+ * `forces`; it lasts until the force next moves, breaks or is formed otherwise. That squares were
+ * formed, and how many when `count` is given, needs a claim; where each square stands is the
+ * skin's reconstruction. Cavalry in a CLASH with a force in squares rides round and between them.
+ */
+export const REPLAY_FORMATIONS = ['SQUARE', 'LINE'] as const;
+export type ReplayFormation = (typeof REPLAY_FORMATIONS)[number];
+
 /** One thing that happens during a shot. Which fields it takes depends on `kind` (see `REPLAY_EVENT_KINDS`). */
 export interface ReplayEvent {
   kind: ReplayEventKind;
   /** The force that acts or suffers. Every kind but CLASH and NOTE (optional for FALL and BURN). */
   force?: string;
-  /** CLASH: two or more forces. */
+  /** CLASH: two or more forces. FORM: the forces that form, in place of `force`. */
   forces?: string[];
+  /** FORM. */
+  formation?: ReplayFormation;
+  /** FORM into SQUARE with a `count`: how many of those squares a source gives to one of the forces, by force id. The rest are shared among the others. */
+  shares?: Record<string, number>;
   /** FIRE, ILLUMINATE: the force fired on or lit up. */
   target?: string;
   /** ENTER, MOVE: where it ends up. ROUT, LEAVE: where it makes for. BOMBARD: where the fire creeps to. */
@@ -1063,6 +1077,7 @@ export interface ReplayEvent {
   site?: string;
   /** DEPORT: the site they are sent to. */
   toSite?: string;
+  /** FORM into SQUARE: how many squares stood among the forces named, when a source counts them (how they are shared out between those forces is the skin's). */
   /** DEPORT: how many people, when a source counts them. It is added to what the destination has received, which skins print as a floor ("at least"); it is never subtracted from the site left, whose ring changes only with `remaining`. */
   count?: number;
   /** DESTROY. */
@@ -1145,6 +1160,8 @@ export interface ReplayShot extends Cited {
   words?: { text: string; by: string; where?: string; given?: string };
   /** The day or days this shot tells, when the scene's `when` covers many: "11 February". */
   when?: string;
+  /** `when` or `clock` as dates a skin can lay on a calendar (see `ReplaySpan`). */
+  span?: ReplaySpan;
   /** This shot's weather and ground, in place of the scene's `conditions` (an empty list: none). */
   conditions?: ReplayCondition[];
   /** Temperature, wind and surface as recorded for this stretch. They stand until a later shot of the scene gives others. */
@@ -1165,6 +1182,19 @@ export interface ReplayFrame {
   spanKm: number;
 }
 
+/**
+ * When an act or a shot happened, for laying it on a calendar: the earliest and the latest moment its
+ * `when` (or `clock`) allows, each "YYYY-MM-DDTHH:MM" on the place's own calendar (a year before 1 is
+ * astronomical: 216 BC is "-0215"). `approximate` when either end is looser than a day or an hour the
+ * heading states: a part of a month, a part of the day, "about", "and after". `npm run stage` reads it
+ * from `when` where an author has not set it; a heading that names no date gets none.
+ */
+export interface ReplaySpan {
+  from: string;
+  to: string;
+  approximate?: boolean;
+}
+
 export const REPLAY_LIGHTS = ['DAY', 'DUSK', 'NIGHT'] as const;
 export type ReplayLight = (typeof REPLAY_LIGHTS)[number];
 
@@ -1174,6 +1204,8 @@ export interface ReplayScene {
   title: string;
   /** When, for the clock: "3 July, about one o'clock". */
   when: string;
+  /** The same as dates a skin can lay on a calendar (see `ReplaySpan`). */
+  span?: ReplaySpan;
   /** Absent = DAY. */
   light?: ReplayLight;
   /** Snow lying or falling, rain, fog, mud, a rough sea, overcast: whatever a source says of this place and time. */
@@ -1242,7 +1274,12 @@ export interface FactionBriefing {
   /** Written by `npm run stage` from research/<id>/portraits.json. */
   flag?: FactionFlag;
   /** Where and when the user is standing, for the header strip. */
-  setting: { location: string; localTime: string; dateLabel: string };
+  /**
+   * `light`: whether it was day, half-light or night where the commander sat, when `localTime` settles it
+   * (a skin may dim its chart). The project's reading of that sourced time, kept in research/setting-light.json
+   * with its reason and applied by `npm run stage`; absent where the time does not say.
+   */
+  setting: { location: string; localTime: string; dateLabel: string; light?: ReplayLight };
   /**
    * What a chart's legend calls the party plotted as ENEMY, when "enemy" is the wrong word for it: a rival
    * expedition ("The Norwegian party"). Absent: the enemy.

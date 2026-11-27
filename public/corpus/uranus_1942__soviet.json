@@ -49,7 +49,8 @@
   "setting": {
     "location": "Moscow",
     "localTime": "Morning",
-    "dateLabel": "13 November 1942"
+    "dateLabel": "13 November 1942",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "DON_VOLGA",
@@ -2661,7 +2662,11 @@
               "militera_chuikov_v_i_3"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-13T00:00",
+          "to": "1942-11-19T00:00"
+        }
       },
       {
         "title": "The Don bridgeheads",
@@ -2997,7 +3002,11 @@
               "archive_moscow_stalingrad_decision"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-19T00:00",
+          "to": "1942-11-20T00:00"
+        }
       },
       {
         "title": "The lakes",
@@ -3134,7 +3143,11 @@
               "militera_m_vasilevsky_delo_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-20T00:00",
+          "to": "1942-11-22T00:00"
+        }
       },
       {
         "title": "The bridge at Kalach",
@@ -3178,7 +3191,12 @@
               "archive_stalingrad_berlin_german"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-22T03:00",
+          "to": "1942-11-22T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "Sovetsky",
@@ -3267,7 +3285,11 @@
               "militera_m_vasilevsky_delo_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-22T00:00",
+          "to": "1942-11-24T00:00"
+        }
       },
       {
         "title": "The ring",
@@ -3383,7 +3405,11 @@
               "ibiblio_ziemke_stalingrad_berlin_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-11-23T00:00",
+          "to": "1943-02-03T00:00"
+        }
       }
     ],
     "result": {

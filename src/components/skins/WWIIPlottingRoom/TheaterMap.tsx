@@ -7,6 +7,7 @@ import { distanceKm, edgePointer, lerp, lerpGeo, TRUTH_LABEL, type TruthEntry } 
 import { createProjection, graticuleFor, formatCoord, type View } from './projection';
 import { OVERLAY_LABEL } from './roles';
 import { assetUrl, ExhibitTray } from './staging/ExhibitTray';
+import { ChartFurniture, FURNITURE, locatorUseful } from './staging/Furniture';
 import { GestureMark } from './staging/Gestures';
 import { HerdCloud, useScatter } from './Herd';
 import { free, inside, labelSpots, offLimits, pencilSpots, symbolBox, textBox, textWidth, turnedBox, type Box, type LabelAt } from './labels';
@@ -129,6 +130,9 @@ const COLOR: Record<Allegiance, string> = {
 };
 const DASH: Record<PlotConfidence, string | undefined> = { CONFIRMED: undefined, PROBABLE: '7 4', SUSPECTED: '2 4' };
 const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3, strokeLinejoin: 'round' } as const;
+/** Over a period map the sheet's own ink runs under every label: a plot's name is cut out of it with a heavier, darker edge. */
+const ON_SHEET = { paintOrder: 'stroke', stroke: 'var(--color-ink)', strokeWidth: 5.5, strokeLinejoin: 'round' } as const;
+const CONFIDENCE_WORD: Record<PlotConfidence, string> = { CONFIRMED: 'located', PROBABLE: 'probable', SUSPECTED: 'unconfirmed' };
 
 export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar, truth, scrollZoom = 'always', staging, opening, otherSide }: Props) {
   const base = BASEMAPS[theaterId];
@@ -328,6 +332,16 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // The commander's card and the bar along the top cover the chart: nothing is lettered under them.
   if (corner) taken.push({ x0: 0, x1: PLATE.w, y0: 0, y1: PLATE.h });
   if (bar) taken.push({ x0: 0, x1: size.w, y0: 0, y1: 34 });
+  // The scale and the locator stand in the bottom left corner. The locator stands down when the sentence names something under it.
+  const said = [...gestureRefs(beat?.gesture), ...(beat?.focus ?? []).map((featureId) => ({ featureId }))].flatMap((r) => resolveRef(r, features)?.points ?? []).map(at);
+  const locatorBox = { x0: 0, x1: FURNITURE.inset + FURNITURE.w + 6, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - FURNITURE.locatorH - 6, y1: size.h };
+  const locator = !opening && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
+  if (!opening) taken.push(locator ? locatorBox : { ...locatorBox, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - 6 });
+  // By night or in half-light the room is darker round the lamp: the ground stands back, cooler, and the pool of light draws in.
+  const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
+  const dark = useEased(light === 'NIGHT' ? 1 : light === 'DUSK' ? 0.5 : 0, 1200);
+  // The lamp is turned on what is being shown: its pool of light follows the pointer, most of the way.
+  const [lampX, lampY] = opening ? [50, 46] : ((([x, y]) => [Math.min(86, Math.max(14, 50 + ((x / size.w) * 100 - 50) * 0.7)), Math.min(84, Math.max(16, 46 + ((y / size.h) * 100 - 46) * 0.7))])(at(frame.cross)) as [number, number]);
   if (!truth) {
     // A place the pencil names in its own words: the plot standing on it keeps its symbol and gives up its label.
     const named = namedPlaces(beat?.gesture).map(at);
@@ -395,6 +409,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     if (x < -80 || x > size.w + 80 || y < -20 || y > size.h + 20 || pencilled.has(p.name)) continue;
     const sea = 'sea' in p && !!p.sea;
     const kind = 'kind' in p ? p.kind : undefined;
+    // A period map prints its own names: the chart's are not set over them a second time.
+    if (!sea && underlays.some(({ bounds: b }) => p.lon > b.west && p.lon < b.east && p.lat > b.south && p.lat < b.north)) continue;
     // A plot standing on the place says where it is; the name beside it would only crowd the plot's own.
     if (!sea && plotted.some((f) => f.position && Math.hypot(at(f.position)[0] - x, at(f.position)[1] - y) < 14)) continue;
     const fontSize = kind === undefined || kind === 'CITY' || kind === 'TOWN' ? 11 : 10;
@@ -418,7 +434,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       taken.push(turnedBox(spot.x, spot.y - 7, textWidth(spot.name, 10.5) + 6, 15, spot.angle));
     }
   }
-  const featureProps = (f: MapFeature) => ({ f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
+  const featureProps = (f: MapFeature) => ({ onSheet: !!underlay, f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
 
   return (
     <div
@@ -435,9 +451,9 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
             <line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" strokeWidth="1" opacity="0.35" />
           </pattern>
-          <radialGradient id="lamp" cx="50%" cy="46%" r="75%">
-            <stop offset="55%" stopColor="#000" stopOpacity="0" />
-            <stop offset="100%" stopColor="#000" stopOpacity="0.55" />
+          <radialGradient id="lamp" cx={`${lampX.toFixed(1)}%`} cy={`${lampY.toFixed(1)}%`} r={`${(75 - dark * 9).toFixed(1)}%`}>
+            <stop offset={`${(55 - dark * 12).toFixed(1)}%`} stopColor="#000" stopOpacity="0" />
+            <stop offset="100%" stopColor="#000" stopOpacity={opening ? 0.55 : 0.62 + dark * 0.2} />
           </radialGradient>
           {/* Wax pencil on paper: a slight wobble on anything drawn by hand. */}
           <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
@@ -446,6 +462,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           </filter>
         </defs>
 
+        {dark > 0.01 && <rect width={size.w} height={size.h} fill="#030d18" opacity={(dark * 0.36).toFixed(3)} pointerEvents="none" />}
         {/* Sea, graticule, land and terrain are on the canvas beneath (`Ground`); a period map lies over them, under the plots. */}
         <g transform={worldTransform}>
           {periodMaps
@@ -567,6 +584,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
             if (!truth)
               return (
                 <g key={f.featureId} data-feature={f.featureId} opacity={(focus ? focus.has(f.featureId) : !past || pointedAt.has(f.featureId)) ? 1 : 0.42} style={{ transition: 'opacity 0.5s' }}>
+                  <title>{`${f.label}${f.allegiance === 'ENEMY' || f.confidence !== 'CONFIRMED' ? ` (${f.allegiance === 'ENEMY' ? `${(otherSide ?? staging?.briefing.otherSide ?? 'enemy').toLowerCase()}, ` : ''}${f.allegiance === 'NOTIONAL' ? 'notional' : CONFIDENCE_WORD[f.confidence]})` : ''}`}</title>
                   {focus?.has(f.featureId) && <FocusMark f={f} at={at} radiusPx={f.radiusKm ? kmToPx(f.radiusKm) : 0} />}
                   <Feature {...featureProps(f)} />
                 </g>
@@ -702,14 +720,19 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         );
       })()}
 
-      {weather && <WeatherCaption picture={weather} frame={Math.min(weatherFrame, weather.frames.length - 1)} raised={shown} />}
-
-      {shown && (
-        <div className="hud-panel pointer-events-none absolute bottom-3 left-3 max-w-[70%] px-2.5! py-1.5! font-type text-paper">
-          <div className="text-sm leading-tight">{mapState.crosshairTarget.label}</div>
-          <div className="text-xs text-lamp tabular-nums">{formatCoord(mapState.crosshairTarget)}</div>
+      {/* Bottom left: the scale, north and the locator; beside them what the weather is and where the pointer rests */}
+      <div className={`pointer-events-none absolute bottom-3 left-3 flex max-w-[78%] items-end gap-2 transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''}`}>
+        <ChartFurniture base={base} proj={proj} view={view} clearW={size.w - pad} terrain={terrain} subject={pointing ? frame.cross : undefined} locator={locator} />
+        <div className="flex min-w-0 flex-col items-start gap-1.5">
+          {weather && <WeatherCaption picture={weather} frame={Math.min(weatherFrame, weather.frames.length - 1)} />}
+          {shown && (
+            <div className="hud-panel px-2.5! py-1.5! font-type text-paper">
+              <div className="text-sm leading-tight">{mapState.crosshairTarget.label}</div>
+              <div className="text-xs text-lamp tabular-nums">{formatCoord(mapState.crosshairTarget)}</div>
+            </div>
+          )}
         </div>
-      )}
+      </div>
 
       <div className={`hud-panel absolute right-3 flex flex-col font-type text-paper transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''} ${corner && bar ? 'top-11' : 'top-3'}`} onPointerDown={(e) => e.stopPropagation()}>
         <button type="button" className="map-btn" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
@@ -743,7 +766,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
       {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}
 
-      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
+      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend light={light} document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
     </div>
   );
 }
@@ -780,7 +803,7 @@ function TruthLegend({ dispersed, story }: { dispersed: boolean; story: boolean 
   );
 }
 
-function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, scatter = 0, north = 0 }: { f: MapFeature; quiet?: boolean; labelAt?: LabelAt; at: (p: GeoPoint) => [number, number]; cross: [number, number]; zoom: number; radiusPx: number; rangePx?: number; scatter?: number; north?: number }) {
+function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, scatter = 0, north = 0, onSheet = false }: { onSheet?: boolean; f: MapFeature; quiet?: boolean; labelAt?: LabelAt; at: (p: GeoPoint) => [number, number]; cross: [number, number]; zoom: number; radiusPx: number; rangePx?: number; scatter?: number; north?: number }) {
   const color = COLOR[f.allegiance];
   const dash = f.allegiance === 'NOTIONAL' ? '5 3' : DASH[f.confidence];
   const query = f.confidence === 'SUSPECTED' ? ' ?' : '';
@@ -789,14 +812,14 @@ function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, sc
     // Placed by the chart, clear of the other lettering (see labels.ts).
     if (labelAt)
       return (
-        <text x={labelAt.x} y={labelAt.y} textAnchor={labelAt.anchor} fontSize={size} fill={color} style={HALO} data-ink="plot">
+        <text x={labelAt.x} y={labelAt.y} textAnchor={labelAt.anchor} fontSize={size} fill={color} style={onSheet ? ON_SHEET : HALO} data-ink="plot">
           {f.label + query}
         </text>
       );
     // Keep the label clear of the reticle when this feature is the target.
     const under = Math.abs(x - cross[0]) < 60 && Math.abs(y - cross[1]) < 30;
     return (
-      <text x={under ? cross[0] + 24 : x} y={under ? cross[1] + 30 : y} textAnchor={under ? 'start' : anchor} fontSize={size} fill={color} style={HALO} data-ink="plot">
+      <text x={under ? cross[0] + 24 : x} y={under ? cross[1] + 30 : y} textAnchor={under ? 'start' : anchor} fontSize={size} fill={color} style={onSheet ? ON_SHEET : HALO} data-ink="plot">
         {f.label + query}
       </text>
     );
@@ -841,6 +864,11 @@ function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, sc
     return (
       <g>
         <path d={d} fill="none" stroke={color} strokeWidth={f.allegiance === 'NEUTRAL' ? 1.5 : 2} strokeDasharray={f.allegiance === 'NEUTRAL' ? undefined : dash ?? '10 5'} strokeLinejoin="round" strokeOpacity="0.9" />
+        {/* The way it runs, said all along the line and not only at its end */}
+        {f.allegiance !== 'NEUTRAL' &&
+          frontTeeth(pts, 58)
+            .filter(([x, y]) => Math.hypot(x - end[0], y - end[1]) > 22)
+            .map(([x, y, a], i) => <path key={i} d="M-4 -4.5L1 0L-4 4.5" fill="none" stroke={color} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${a.toFixed(1)})`} />)}
         {f.allegiance !== 'NEUTRAL' && <path d="M0 0L-11 -5L-11 5Z" fill={color} transform={`translate(${end[0]} ${end[1]}) rotate(${heading})`} />}
         {zoom >= 1.4 && label(mid[0] + 8, mid[1] - 8, 'start', 11)}
       </g>
@@ -888,9 +916,8 @@ function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, sc
 }
 
 /** Cold-front teeth: evenly spaced along the line, pointing the way it travels (east). */
-function frontTeeth(pts: [number, number][]): [number, number, number][] {
+function frontTeeth(pts: [number, number][], spacing = 34): [number, number, number][] {
   const out: [number, number, number][] = [];
-  const spacing = 34;
   let carry = spacing / 2;
   for (let i = 1; i < pts.length; i++) {
     const [x1, y1] = pts[i - 1]!;
@@ -930,9 +957,9 @@ function HerdGlyph({ spread = false }: { spread?: boolean }) {
 const BASIS_WORD = { OBSERVED: 'As reported', FORECAST: 'Forecast', SEASONAL: 'Usual for the season' } as const;
 
 /** What weather is on the chart, and when it is for: a loop shows which of its frames is up. */
-function WeatherCaption({ picture, frame, raised }: { picture: WeatherPicture; frame: number; raised: boolean }) {
+function WeatherCaption({ picture, frame }: { picture: WeatherPicture; frame: number }) {
   return (
-    <div className={`hud-panel pointer-events-none absolute left-3 max-w-[70%] px-2.5! py-1.5! font-type text-paper ${raised ? 'bottom-[4.4rem]' : 'bottom-3'}`}>
+    <div className="hud-panel px-2.5! py-1.5! font-type text-paper">
       <div className="flex items-baseline gap-2 text-xs">
         <span className="font-slab tracking-[0.12em] uppercase" style={{ color: 'var(--color-role-weather)' }}>
           Weather
@@ -954,7 +981,7 @@ function WeatherCaption({ picture, frame, raised }: { picture: WeatherPicture; f
   );
 }
 
-function Legend({ attribution, herd = false, weather, works = [], other, plotted, document = false }: { /** The briefing is a document read aloud: the chart is not a battle's, so it lists only what it plots. */ document?: boolean; attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
+function Legend({ light, attribution, herd = false, weather, works = [], other, plotted, document = false }: { /** Day, half-light or night at the hour of the briefing, when its time says: the chart is dimmed for the last two. */ light?: 'DAY' | 'DUSK' | 'NIGHT'; /** The briefing is a document read aloud: the chart is not a battle's, so it lists only what it plots. */ document?: boolean; attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
   const workKinds = workKeys(works);
   const sheets = [...new Set(works.flatMap((w) => (w.basis === 'SURVEYED' && w.tracedFrom ? [w.tracedFrom] : [])))];
   const drawn = works.some((w) => w.basis === 'RECONSTRUCTED');
@@ -1005,6 +1032,7 @@ function Legend({ attribution, herd = false, weather, works = [], other, plotted
         </li>
       ))}
       {weather && <li className="max-w-[17rem] text-[0.62rem] leading-tight opacity-80">Weather is drawn from what was reported. Its outline is a reconstruction.</li>}
+      {light && light !== 'DAY' && <li className="max-w-[17rem] text-[0.62rem] leading-tight opacity-80">{light === 'NIGHT' ? 'Night at this hour: the chart is dimmed.' : 'Half-light at this hour: the chart is dimmed a little.'}</li>}
       {attribution && <li className="max-w-[17rem] pt-1 text-[0.62rem] leading-tight opacity-80">{attribution}</li>}
     </ul>
   );

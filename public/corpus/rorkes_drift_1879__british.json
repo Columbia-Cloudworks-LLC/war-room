@@ -50,7 +50,8 @@
   "setting": {
     "location": "Rorke's Drift mission station, Natal bank of the Buffalo",
     "localTime": "Between 15:15 and 15:30",
-    "dateLabel": "22 January 1879"
+    "dateLabel": "22 January 1879",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "ZULULAND_BORDER",
@@ -2771,7 +2772,11 @@
               "samilitaryhistory_chard_official_report"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-22T15:30",
+          "to": "1879-01-22T16:30"
+        }
       },
       {
         "title": "The first rush",
@@ -3084,7 +3089,12 @@
               "archive_colenso_durnford_history"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-22T16:30",
+          "to": "1879-01-22T16:30",
+          "approximate": true
+        }
       },
       {
         "title": "The north wall",
@@ -3277,7 +3287,11 @@
               "archive_further_correspondence_respectin"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-22T16:30",
+          "to": "1879-01-22T18:00"
+        }
       },
       {
         "title": "The hospital",
@@ -3522,7 +3536,12 @@
               "archive_further_correspondence_respectin"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-22T18:00",
+          "to": "1879-01-22T20:00",
+          "approximate": true
+        }
       },
       {
         "title": "The night",
@@ -3754,7 +3773,12 @@
               "archive_further_correspondence_respectin"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-22T20:00",
+          "to": "1879-01-23T04:00",
+          "approximate": true
+        }
       },
       {
         "title": "The morning",
@@ -3990,7 +4014,12 @@
               "sahistory_john_laband_historical"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1879-01-23T06:00",
+          "to": "1879-01-23T08:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

@@ -49,7 +49,8 @@
   "setting": {
     "location": "Avize, headquarters of the Centre Group of Armies",
     "localTime": "Before dawn, 05:45",
-    "dateLabel": "25 February 1916"
+    "dateLabel": "25 February 1916",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "VERDUN",
@@ -6735,7 +6736,11 @@
               "argonnaute_historique_du_164e"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-21T00:00",
+          "to": "1916-02-25T00:00"
+        }
       },
       {
         "title": "The order",
@@ -6819,7 +6824,11 @@
               "digi_der_weltkrieg_1914"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-25T05:45",
+          "to": "1916-02-25T05:45"
+        }
       },
       {
         "title": "The fifth day",
@@ -7119,7 +7128,12 @@
               "digi_der_weltkrieg_1914_bis_1918_b_5"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-25T06:00",
+          "to": "1916-02-25T17:00",
+          "approximate": true
+        }
       },
       {
         "title": "Pétain takes command",
@@ -7249,7 +7263,11 @@
               "archive_my_war_experiences"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-25T23:00",
+          "to": "1916-02-25T23:00"
+        }
       },
       {
         "title": "The line holds",
@@ -7491,7 +7509,11 @@
               "archive_general_headquarters_1914"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-26T00:00",
+          "to": "1916-02-28T00:00"
+        }
       },
       {
         "title": "The road",
@@ -7640,7 +7662,11 @@
               "argonnaute_le_quinze_six"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-27T00:00",
+          "to": "1916-03-07T00:00"
+        }
       },
       {
         "title": "Standstill",
@@ -7798,7 +7824,11 @@
               "archive_military_operations_france"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1916-02-28T00:00",
+          "to": "1916-03-01T00:00"
+        }
       }
     ],
     "result": {

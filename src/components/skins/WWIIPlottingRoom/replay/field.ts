@@ -1,5 +1,5 @@
 import type { Allegiance, BombardWeight, ForceKind, GeoPoint, ReplayEvent, ReplayFate, ReplayWeapon, ReplayWork } from '../../../../types/briefing';
-import type { ForceMoment, GasCloud, Pose, ReplayMoment, Scar, WorkMoment } from '../../../../lib/replay';
+import type { ForceMoment, GasCloud, Pose, ReplayMoment, Scar, SquareHost, WorkMoment } from '../../../../lib/replay';
 import { rng } from '../seeded';
 import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
 import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
@@ -46,6 +46,10 @@ export interface FieldInput {
   calm: boolean;
   /** Aircraft are heavy bombers flying high (a city bombed): long four-engined wings, and no shadow close under them. */
   high?: boolean;
+  /** The most squares each force forms at any time in the replay: it is drawn with men enough for them from the start. */
+  squaresMost?: Map<string, number>;
+  /** For horse that at some time rides among squares: how many squares at most, so there are riders enough to fill the lanes. */
+  lanesMost?: Map<string, number>;
 }
 
 /** Where a force was drawn, for the lettering laid over the canvas. */
@@ -90,6 +94,10 @@ interface Body {
 }
 
 const MAX_PARTICLES = 2400;
+/** Men a square is drawn with: enough to read as a hollow oblong. */
+const PER_SQUARE = 14;
+/** Riders to a square, for horse among squares. */
+const PER_LANE = 6;
 const TAU = Math.PI * 2;
 
 /** How many marks a force is drawn with: every man of a picket, a hundred or so for a corps. */
@@ -190,9 +198,11 @@ export class Field {
     for (const b of this.bodies.values()) b.placed = false;
   }
 
-  private body(f: ForceMoment): Body {
+  private body(f: ForceMoment, squaresMost = 0, lanesMost = 0): Body {
     let b = this.bodies.get(f.force.forceId);
-    const n = EXPEDITION.has(f.force.kind) ? expeditionCount(f.force.kind, f.force.strength, f.force.counted, f.force.members?.length ?? 0) : markCount(f.force.kind, f.force.strength, f.force.counted);
+    const marks = EXPEDITION.has(f.force.kind) ? expeditionCount(f.force.kind, f.force.strength, f.force.counted, f.force.members?.length ?? 0) : markCount(f.force.kind, f.force.strength, f.force.counted);
+    // A force that will stand in squares has men enough to draw every one of them hollow.
+    const n = Math.max(marks, squaresMost * PER_SQUARE, Math.min(160, lanesMost * PER_LANE));
     if (!b || b.n !== n) {
       const rand = rng(`men:${f.force.forceId}`);
       const order = Array.from({ length: n }, (_, i) => i);
@@ -213,10 +223,15 @@ export class Field {
   }
 
   /** Where each man of a force stands, for a pose: in line along its front, in column on the march, or in a mass. */
-  private layout(f: ForceMoment, pose: Pose, body: Body, input: FieldInput, towards: [number, number] | undefined, loose: number, column: boolean, cover?: WorkMoment): Layout {
+  private layout(f: ForceMoment, pose: Pose, body: Body, input: FieldInput, towards: [number, number] | undefined, loose: number, column: boolean, cover?: WorkMoment, fallen?: { squares?: ForceMoment['squares']; amid?: SquareHost[] }): Layout {
     const { at, kmToPx } = input;
     const kind = f.force.kind;
     const n = body.n;
+    // The fallen lie as they stood when they fell; the living as they stand now.
+    const squares = fallen ? fallen.squares : f.squares;
+    const amid = fallen ? fallen.amid : f.amid;
+    if (squares && kind === 'INFANTRY' && loose === 0) return this.inSquares(f.force.forceId, pose, squares.count, body, input, towards);
+    if (amid?.length && kind === 'CAVALRY' && loose === 0) return this.amongSquares(pose, amid, body, input, !!fallen);
     const spread = f.scatterKm && kind !== 'GLIDERS' && !AFLOAT.has(kind) && kind !== 'AIRCRAFT' ? kmToPx(f.scatterKm) : 0;
     if (spread > 4 && loose === 0) {
       // Not gathered: each where he came down, or came ashore.
@@ -391,6 +406,101 @@ export class Field {
       [rx, ry] = [rx * (1 + loose) + 20 * loose, ry * (1 + loose) + 20 * loose];
     }
     return { cx, cy, fx, fy, slots, rx, ry, dash: loose > 0 ? undefined : dash };
+  }
+
+  /**
+   * The squares of a force: oblongs set chequerwise in two lines along its front, the second line behind the
+   * gaps of the first. Where each stands is a reconstruction; that they stood so, and how many, is the data's.
+   */
+  private squareRects(forceId: string, pose: Pose, count: number | undefined, input: FieldInput, towards?: [number, number]): { rects: { x: number; y: number }[]; ux: number; uy: number; nx: number; ny: number; w: number; d: number; pitch: number; back: number; cx: number; cy: number; half: number } {
+    const { at, kmToPx } = input;
+    const k = Math.max(1, count ?? Math.min(6, Math.round((this.bodies.get(forceId)?.n ?? 28) / PER_SQUARE)));
+    const [k1, k2] = [Math.ceil(k / 2), Math.floor(k / 2)];
+    let [cx, cy] = at(pose.position);
+    const h = ((pose.headingDeg + input.northAt(pose.position)) * Math.PI) / 180;
+    // Along the front, and square to it towards the enemy.
+    let [ux, uy] = [Math.cos(h), Math.sin(h)];
+    let len = kmToPx(0.09) * k1;
+    if (pose.front) {
+      const [ax, ay] = at(pose.front[0]);
+      const [bx, by] = at(pose.front[1]);
+      [cx, cy] = [(ax + bx) / 2, (ay + by) / 2];
+      const l = Math.hypot(bx - ax, by - ay);
+      if (l > 0.5) [ux, uy, len] = [(bx - ax) / l, (by - ay) / l, Math.max(l, kmToPx(0.05) * k1)];
+    }
+    let [nx, ny] = [-uy, ux];
+    const [tx, ty] = towards ? [towards[0] - cx, towards[1] - cy] : [Math.sin(h), -Math.cos(h)];
+    if (nx * tx + ny * ty < 0) [nx, ny] = [-nx, -ny];
+    const pitch = len / k1;
+    // An oblong: its front twice its flank, and lanes between it and its neighbours wider than itself.
+    const w = pitch * 0.46;
+    const d = w * 0.62;
+    const back = pitch * 0.62;
+    const rects: { x: number; y: number }[] = [];
+    for (let j = 0; j < k1; j++) rects.push({ x: cx + ux * ((j + 0.5) / k1 - 0.5) * len, y: cy + uy * ((j + 0.5) / k1 - 0.5) * len });
+    for (let j = 0; j < k2; j++) {
+      // Behind the gaps of the first line; one square fewer than the first line sits behind its middle gaps.
+      const along = ((j + 1 + (k1 - 1 - k2) / 2) / k1 - 0.5) * len;
+      rects.push({ x: cx + ux * along - nx * back, y: cy + uy * along - ny * back });
+    }
+    return { rects, ux, uy, nx, ny, w, d, pitch, back, cx: cx - (k2 > 0 ? nx * back * 0.5 : 0), cy: cy - (k2 > 0 ? ny * back * 0.5 : 0), half: len / 2 };
+  }
+
+  /** Infantry in square: every man on the edge of his battalion's oblong, facing out. */
+  private inSquares(forceId: string, pose: Pose, count: number | undefined, body: Body, input: FieldInput, towards: [number, number] | undefined): Layout {
+    const g = this.squareRects(forceId, pose, count, input, towards);
+    const n = body.n;
+    const k = g.rects.length;
+    const slots = new Float32Array(n * 2);
+    const edge = 2 * (g.w + g.d);
+    for (let i = 0; i < n; i++) {
+      const r = g.rects[i % k]!;
+      const q = Math.floor(i / k);
+      const inSquare = Math.floor(n / k) + (i % k < n % k ? 1 : 0);
+      // Round the oblong's edge, starting from a corner.
+      let t = ((q + 0.5) / inSquare) * edge;
+      let [a, b] = [0, 0];
+      if (t < g.w) [a, b] = [t - g.w / 2, g.d / 2];
+      else if ((t -= g.w) < g.d) [a, b] = [g.w / 2, g.d / 2 - t];
+      else if ((t -= g.d) < g.w) [a, b] = [g.w / 2 - t, -g.d / 2];
+      else [a, b] = [-g.w / 2, -g.d / 2 + (t - g.w)];
+      slots[i * 2] = r.x + g.ux * a + g.nx * b - g.cx;
+      slots[i * 2 + 1] = r.y + g.uy * a + g.ny * b - g.cy;
+    }
+    const [rx, ry] = [Math.abs(g.ux) * g.half + Math.abs(g.nx) * g.back + 8, Math.abs(g.uy) * g.half + Math.abs(g.ny) * g.back + 8];
+    return { cx: g.cx, cy: g.cy, fx: g.nx, fy: g.ny, slots, rx, ry };
+  }
+
+  /**
+   * Horse among squares: it does not close with them but rides round each and through the lanes between,
+   * every rider on a circuit of one square. `still` (the fallen): where on his circuit each man was, unmoving.
+   */
+  private amongSquares(pose: Pose, hosts: SquareHost[], body: Body, input: FieldInput, still: boolean): Layout {
+    const [cx, cy] = input.at(pose.position);
+    const all = hosts.flatMap((host) => {
+      const g = this.squareRects(host.forceId, host.pose, host.count, input, [cx, cy]);
+      return g.rects.map((r) => ({ r, g }));
+    });
+    const n = body.n;
+    const slots = new Float32Array(n * 2);
+    let [x0, x1, y0, y1] = [Infinity, -Infinity, Infinity, -Infinity];
+    for (let i = 0; i < n; i++) {
+      // Shared out evenly: every square has its riders.
+      const { r, g } = all[i % all.length]!;
+      // In the lane: between half and nearly the whole way out to the next square.
+      const lane = Math.min(g.pitch - g.w, g.back - g.d) * (0.32 + 0.5 * ((body.seed[i]! * 7.31) % 1));
+      const turn = (i % 2 === 0 ? 1 : -1) * (0.55 + ((body.seed[i]! * 3.7) % 1) * 0.5);
+      const a = ((body.seed[i]! * 13.37) % 1) * TAU + (still ? 0 : this.clock * turn);
+      const [ea, eb] = [Math.cos(a) * (g.w / 2 + lane), Math.sin(a) * (g.d / 2 + lane)];
+      const [x, y] = [r.x + g.ux * ea + g.nx * eb, r.y + g.uy * ea + g.ny * eb];
+      slots[i * 2] = x - cx;
+      slots[i * 2 + 1] = y - cy;
+      [x0, x1, y0, y1] = [Math.min(x0, x), Math.max(x1, x), Math.min(y0, y), Math.max(y1, y)];
+    }
+    // It faces into the squares.
+    const [mx, my] = [(x0 + x1) / 2 - cx, (y0 + y1) / 2 - cy];
+    const l = Math.hypot(mx, my) || 1;
+    return { cx, cy, fx: mx / l, fy: my / l, slots, rx: (x1 - x0) / 2 + 6, ry: (y1 - y0) / 2 + 6 };
   }
 
   /** Men in a work: along the trace of a trench, shoulder to shoulder at the parapet, or scattered through the shell holes. */
@@ -1104,7 +1214,7 @@ export class Field {
     const layouts = new Map<string, Layout>();
     for (const f of moment.forces) {
       if (f.status === 'OFF' && f.presence <= 0) continue;
-      const body = this.body(f);
+      const body = this.body(f, input.squaresMost?.get(f.force.forceId), input.lanesMost?.get(f.force.forceId));
       const loose = f.status === 'ROUTED' ? 0.35 + 0.65 * f.change : f.status === 'DISPERSED' ? 2.2 * f.change : 0;
       const column = f.pace === 'MARCH' || f.pace === 'WITHDRAW' || f.pace === 'CLIMB';
       const lay = this.layout(f, f.pose, body, input, aims.get(f.force.forceId) ?? enemyOf(f.force.allegiance), loose, column && !f.pose.front, shelter(f));
@@ -1436,8 +1546,8 @@ export class Field {
         const lie = (x: number, y: number) => lying.push([x, y, lfx, lfy]);
         for (const band of f.bands) {
           if (band.hi <= band.lo) continue;
-          const a = this.layout(f, band.a, body, input, undefined, 0, false);
-          const b = this.layout(f, band.b, body, input, undefined, 0, false);
+          const a = this.layout(f, band.a, body, input, undefined, 0, false, undefined, band);
+          const b = this.layout(f, band.b, body, input, undefined, 0, false, undefined, band);
           for (let i = 0; i < body.n; i++) {
             const r = body.rank[i]!;
             if (r < band.lo || r >= band.hi || r < f.fraction) continue;
@@ -1460,8 +1570,8 @@ export class Field {
       for (const band of f.bands) {
         if (band.hi <= band.lo) continue;
         // Laid out once for where the blow began and once for where it ended; each man lies between.
-        const a = this.layout(f, band.a, body, input, enemyOf(f.force.allegiance), 0, false);
-        const b = this.layout(f, band.b, body, input, enemyOf(f.force.allegiance), 0, false);
+        const a = this.layout(f, band.a, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
+        const b = this.layout(f, band.b, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
         for (let i = 0; i < body.n; i++) {
           const r = body.rank[i]!;
           if (r < band.lo || r >= band.hi || r < f.fraction) continue;

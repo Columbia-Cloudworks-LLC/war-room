@@ -48,7 +48,8 @@
   "setting": {
     "location": "The \"Little White House\", No. 2 Kaiser Strasse, Babelsberg",
     "localTime": "evening",
-    "dateLabel": "25 July 1945"
+    "dateLabel": "25 July 1945",
+    "light": "DUSK"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "WESTERN_PACIFIC",
@@ -3504,7 +3505,11 @@
               "ibiblio_army_air_forces"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-07-26T00:00",
+          "to": "1945-08-01T00:00"
+        }
       },
       {
         "title": "Take-off",
@@ -3554,7 +3559,11 @@
               "ahf_hiroshima_nagasaki_missions",
               "ibiblio_army_air_forces",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T01:37",
+              "to": "1945-08-06T01:37"
+            }
           },
           {
             "text": "At 02:45 the Enola Gay began her take-off roll, with the bomb aboard and Colonel Paul Tibbets at the controls. Two observation planes followed her up.",
@@ -3613,9 +3622,18 @@
               "ahf_hiroshima_nagasaki_bombing",
               "nps_atomic_bombings_hiroshima",
               "ahf_hiroshima_nagasaki_missions"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T02:45",
+              "to": "1945-08-06T02:45"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T03:00",
+          "to": "1945-08-06T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "The weather report",
@@ -3709,9 +3727,18 @@
               "ibiblio_army_air_forces",
               "ahf_hiroshima_nagasaki_bombing",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:24",
+              "to": "1945-08-06T08:24"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The all-clear",
@@ -3762,9 +3789,18 @@
               "ibiblio_army_air_forces",
               "ibiblio_effects_atomic_bombs",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T07:31",
+              "to": "1945-08-06T07:31"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The run",
@@ -3828,9 +3864,18 @@
               "ahf_hiroshima_nagasaki_bombing",
               "ahf_tibbets_hiroshima_excerpt",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T09:12",
+              "to": "1945-08-06T09:12"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The warning",
@@ -3875,9 +3920,18 @@
               "hpmm_survivor_testimonies_oka",
               "atomicarchive_bomb_city_tells",
               "mofa_sentiments_for_my_mother_by_h"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:13",
+              "to": "1945-08-06T08:13"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The release",
@@ -3971,9 +4025,18 @@
               "nps_atomic_bombings_hiroshima",
               "ahf_hiroshima_nagasaki_bombing",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:15",
+              "to": "1945-08-06T08:15"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The burst",
@@ -4046,7 +4109,11 @@
               "ibiblio_army_air_forces",
               "ahf_tibbets_hiroshima_excerpt",
               "utexas_ams_japan_city_plans"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:16",
+              "to": "1945-08-06T08:16"
+            }
           },
           {
             "text": "Within about a mile almost everything was destroyed, and within two kilometres most wooden houses were destroyed. People were burned by the flash and crushed beneath their houses.",
@@ -4094,7 +4161,11 @@
               "atomicarchive_bomb_city_tells_8"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T08:16",
+          "to": "1945-08-06T08:16"
+        }
       },
       {
         "title": "My God",
@@ -4154,7 +4225,12 @@
               "raw_tz_database_file_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T06:00",
+          "to": "1945-08-06T12:00",
+          "approximate": true
+        }
       },
       {
         "title": "The line goes dead",
@@ -4216,7 +4292,11 @@
               "raw_tz_database_file_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T00:00",
+          "to": "1945-08-07T00:00"
+        }
       },
       {
         "title": "The fires and the black rain",
@@ -4577,7 +4657,11 @@
             "sourceIds": [
               "atomicarchive_bomb_city_tells_9",
               "icrc_hiroshima_disaster_marcel"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:30",
+              "to": "1945-08-06T08:30"
+            }
           },
           {
             "text": "At Ujina, on the harbour, the Army Shipping Command began sending rescue teams into the city thirty-five minutes after the burst. The roads were blocked by fire, so they went up the rivers by boat.",
@@ -4759,7 +4843,11 @@
               "atomicarchive_bomb_city_tells_2",
               "pref_fukuhei_ando_on_the_army_admi",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T08:50",
+              "to": "1945-08-06T08:50"
+            }
           },
           {
             "text": "Between eleven and half past, on the Miyuki Bridge, police were pouring cooking oil over children. By the next morning, a priest wrote, the banks of the river were covered with dead and wounded.",
@@ -4941,7 +5029,11 @@
               "ahf_yoshito_matsushiges_account",
               "atomicarchive_eyewitness_account_hiroshi",
               "mofa_narrowly_escaping_death_by_ji"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T11:00",
+              "to": "1945-08-06T11:00"
+            }
           },
           {
             "text": "The fire-wind rose to thirty or forty miles an hour, and the fires were at their height about two in the afternoon. In all, 4.4 square miles were almost completely burned out.",
@@ -5110,7 +5202,11 @@
               "ibiblio_effects_atomic_bombs",
               "atomicarchive_bomb_city_tells_9",
               "avalon_atomic_bombings_hiroshima_3"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T14:00",
+              "to": "1945-08-06T14:00"
+            }
           },
           {
             "text": "In the evening the fire died down and burned itself out, for lack of fuel.",
@@ -5130,7 +5226,11 @@
               "icrc_hiroshima_disaster_marcel"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T00:00",
+          "to": "1945-08-07T00:00"
+        }
       },
       {
         "title": "The landing",
@@ -5185,9 +5285,18 @@
               "ibiblio_army_air_forces",
               "ahf_hiroshima_nagasaki_bombing",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-06T14:58",
+              "to": "1945-08-06T14:58"
+            }
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T12:00",
+          "to": "1945-08-06T18:00",
+          "approximate": true
+        }
       },
       {
         "title": "At sea",
@@ -5213,7 +5322,11 @@
               "nsarchive_atomic_bombings_japan"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T00:00",
+          "to": "1945-08-07T00:00"
+        }
       },
       {
         "title": "The statement",
@@ -5239,7 +5352,11 @@
               "hpmmuseum_damage_surveys_immediately"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-06T00:00",
+          "to": "1945-08-07T00:00"
+        }
       },
       {
         "title": "The council",
@@ -5301,7 +5418,11 @@
               "history_frus_conference_berlin_22",
               "ibiblio_united_states_strategic",
               "raw_tz_database_file_2"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-09T10:00",
+              "to": "1945-08-09T10:00"
+            }
           },
           {
             "text": "At 23:30 the council met before the Emperor. At about three in the morning he gave his view: to accept, with the Emperor's prerogatives understood as unchanged. The offer went out through the Swiss.",
@@ -5330,7 +5451,11 @@
             "sourceIds": [
               "ibiblio_united_states_strategic",
               "history_frus_1945_vol_4"
-            ]
+            ],
+            "span": {
+              "from": "1945-08-09T23:30",
+              "to": "1945-08-09T23:30"
+            }
           },
           {
             "text": "On the fourteenth Japan accepted the terms, and on the fifteenth the Emperor's rescript was broadcast.",
@@ -5356,7 +5481,11 @@
               "ahf_hirohitos_jewel_voice"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-07T00:00",
+          "to": "1945-08-16T00:00"
+        }
       },
       {
         "title": "No more without the President",
@@ -5383,7 +5512,11 @@
               "nsarchive_atomic_bombings_japan"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-10T00:00",
+          "to": "1945-08-11T00:00"
+        }
       },
       {
         "title": "Tokyo Bay",
@@ -5441,7 +5574,11 @@
               "avalon_instrument_of_surrender"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-09-02T00:00",
+          "to": "1945-09-03T00:00"
+        }
       },
       {
         "title": "The weeks after",
@@ -5542,7 +5679,12 @@
               "city_q_how_many"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1945-08-01T00:00",
+          "to": "1946-01-01T00:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

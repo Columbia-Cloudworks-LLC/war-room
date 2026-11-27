@@ -49,7 +49,8 @@
   "setting": {
     "location": "Sixth Army command post near Gumrak, inside the Stalingrad pocket",
     "localTime": "Evening, after Army Group Don's order of 18:00",
-    "dateLabel": "19 December 1942"
+    "dateLabel": "19 December 1942",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "DON_VOLGA",
@@ -2221,7 +2222,12 @@
               "militera_doerr_pokhod_na_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-12-19T18:00",
+          "to": "1942-12-19T22:00",
+          "approximate": true
+        }
       },
       {
         "title": "On the Myshkova",
@@ -2414,7 +2420,11 @@
               "ibiblio_ziemke_stalingrad_berlin"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-12-19T00:00",
+          "to": "1942-12-24T00:00"
+        }
       },
       {
         "title": "The middle Don",
@@ -2634,7 +2644,11 @@
               "znaci_kriegstagebuch_des_oberkommandos"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-12-16T00:00",
+          "to": "1942-12-25T00:00"
+        }
       },
       {
         "title": "Driven back",
@@ -2845,7 +2859,11 @@
               "dhm_stalingrad_194243_lemo"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-12-24T00:00",
+          "to": "1942-12-30T00:00"
+        }
       }
     ],
     "result": {

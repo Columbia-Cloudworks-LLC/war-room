@@ -50,7 +50,8 @@
   "setting": {
     "location": "The provincial bank of the Rubicon, on the road from Ravenna to Ariminum",
     "localTime": "Night, after sunset",
-    "dateLabel": "About 10 January 49 BC, by the Roman calendar"
+    "dateLabel": "About 10 January 49 BC, by the Roman calendar",
+    "light": "NIGHT"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "ITALIA",
@@ -2378,7 +2379,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-01-10T20:00",
+          "to": "-0048-01-11T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The towns open",
@@ -2777,7 +2783,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-01-01T00:00",
+          "to": "-0048-03-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "Corfinium",
@@ -2999,7 +3010,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-02-01T00:00",
+          "to": "-0048-03-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The road to Brundisium",
@@ -3206,7 +3222,12 @@
               "penelope_plutarch_life_pompey"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-02-21T00:00",
+          "to": "-0048-03-11T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The harbour",
@@ -3337,7 +3358,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-03-01T00:00",
+          "to": "-0048-04-01T00:00",
+          "approximate": true
+        }
       },
       {
         "title": "The sailing",
@@ -3468,7 +3494,12 @@
               "penelope_caesar_civil_wars"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "-0048-03-11T00:00",
+          "to": "-0048-03-21T00:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

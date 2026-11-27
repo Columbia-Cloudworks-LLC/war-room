@@ -41,7 +41,8 @@
   "setting": {
     "location": "Division command post, at the north end of the ridge south of Henderson Field",
     "localTime": "Afternoon",
-    "dateLabel": "13 September 1942"
+    "dateLabel": "13 September 1942",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "GUADALCANAL",
@@ -1853,7 +1854,12 @@
               "ibiblio_guadalcanal_first_offensive"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-13T12:00",
+          "to": "1942-09-13T20:00",
+          "approximate": true
+        }
       },
       {
         "title": "Out of the jungle",
@@ -2076,7 +2082,12 @@
               "ibiblio_guadalcanal_campaign_ch"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-13T21:00",
+          "to": "1942-09-13T21:00",
+          "approximate": true
+        }
       },
       {
         "title": "The guns",
@@ -2258,7 +2269,11 @@
               "ibiblio_guadalcanal_campaign_ch"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-13T21:00",
+          "to": "1942-09-13T22:30"
+        }
       },
       {
         "title": "The last knoll",
@@ -2643,7 +2658,11 @@
               "npshistory_from_makin_bougainville"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-13T22:30",
+          "to": "1942-09-14T04:00"
+        }
       },
       {
         "title": "Beside and behind the ridge",
@@ -2866,7 +2885,12 @@
               "npshistory_from_makin_bougainville"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-14T00:00",
+          "to": "1942-09-14T06:00",
+          "approximate": true
+        }
       },
       {
         "title": "Daylight",
@@ -3115,7 +3139,11 @@
               "npshistory_from_makin_bougainville"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-09-14T00:00",
+          "to": "1942-09-15T00:00"
+        }
       }
     ],
     "result": {

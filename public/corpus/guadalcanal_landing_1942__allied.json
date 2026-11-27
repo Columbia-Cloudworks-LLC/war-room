@@ -41,7 +41,8 @@
   "setting": {
     "location": "Division command post, Lunga, Guadalcanal",
     "localTime": "Afternoon, as the transports sail",
-    "dateLabel": "9 August 1942"
+    "dateLabel": "9 August 1942",
+    "light": "DAY"
   },
   "eraSkinId": "wwii-plotting-room",
   "theaterId": "GUADALCANAL",
@@ -1589,7 +1590,12 @@
               "ibiblio_guadalcanal_campaign_ch_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-09T15:00",
+          "to": "1942-08-09T18:00",
+          "approximate": true
+        }
       },
       {
         "title": "The strip and the stores",
@@ -1789,7 +1795,11 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-10T00:00",
+          "to": "1942-08-19T00:00"
+        }
       },
       {
         "title": "By night",
@@ -1930,7 +1940,12 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-12T20:00",
+          "to": "1942-08-16T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "West and east",
@@ -2227,7 +2242,11 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-18T00:00",
+          "to": "1942-08-21T00:00"
+        }
       },
       {
         "title": "The Ilu",
@@ -2323,7 +2342,12 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-20T20:00",
+          "to": "1942-08-21T05:00",
+          "approximate": true
+        }
       },
       {
         "title": "The envelopment",
@@ -2504,7 +2528,12 @@
               "ibiblio_guadalcanal_first_offensive_2"
             ]
           }
-        ]
+        ],
+        "span": {
+          "from": "1942-08-21T06:00",
+          "to": "1942-08-21T14:00",
+          "approximate": true
+        }
       }
     ],
     "result": {

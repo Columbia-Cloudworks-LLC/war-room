@@ -23,6 +23,7 @@ import {
   REPLAY_ENDS,
   REPLAY_EVENT_KINDS,
   REPLAY_FATES,
+  REPLAY_FORMATIONS,
   REPLAY_LIGHTS,
   REPLAY_PACES,
   REPLAY_SEVERITIES,
@@ -36,6 +37,7 @@ import {
   type FactionBriefing,
   SITE_KINDS,
 } from '../types/briefing';
+import { spanSeconds } from './timeline';
 import { splitSentences } from './sentences';
 import { isNum, isObj, isStr, oneOf, type Obj } from './guards';
 
@@ -239,7 +241,10 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
   }
   if (!oneOf(b.theaterId, THEATER_IDS)) err(`briefing.theaterId: expected one of ${THEATER_IDS.join(', ')}`);
   if (!Array.isArray(b.accentPool) || !b.accentPool.every(isStr)) err('briefing.accentPool: expected string[]');
-  if (isObj(b.setting)) for (const k of ['location', 'localTime', 'dateLabel']) str(b.setting, k, 'briefing.setting');
+  if (isObj(b.setting)) {
+    for (const k of ['location', 'localTime', 'dateLabel']) str(b.setting, k, 'briefing.setting');
+    if (b.setting.light !== undefined && !oneOf(b.setting.light, REPLAY_LIGHTS)) err(`briefing.setting.light: expected one of ${REPLAY_LIGHTS.join(', ')}`);
+  }
   else err('briefing.setting: expected an object');
 
   // Advisors
@@ -888,6 +893,12 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
         }
       }
 
+      const span = (x: unknown, at: string) => {
+        const moment = /^-?\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/;
+        if (!isObj(x) || !isStr(x.from) || !isStr(x.to) || !moment.test(x.from) || !moment.test(x.to)) return err(`${at}: expected { from, to } as YYYY-MM-DDTHH:MM`);
+        if (spanSeconds(x.to) < spanSeconds(x.from)) err(`${at}: ends before it begins`);
+        if (x.approximate !== undefined && typeof x.approximate !== 'boolean') err(`${at}.approximate: expected true or false`);
+      };
       const clock = (c: unknown, at: string) => {
         if (!isObj(c)) return err(`${at}: expected { local, offsetMin, zone }`);
         if (!isStr(c.local) || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(c.local)) err(`${at}.local: expected the place's own time as YYYY-MM-DDTHH:MM or with seconds`);
@@ -905,6 +916,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
           if (!isObj(sc)) return err(`${sat}: expected an object`);
           str(sc, 'title', sat);
           str(sc, 'when', sat);
+          if (sc.span !== undefined) span(sc.span, `${sat}.span`);
           if (sc.light !== undefined && !oneOf(sc.light, REPLAY_LIGHTS)) err(`${sat}.light: expected one of ${REPLAY_LIGHTS.join(', ')}`);
           if (sc.conditions !== undefined && (!Array.isArray(sc.conditions) || sc.conditions.length === 0 || !sc.conditions.every((c) => oneOf(c, REPLAY_CONDITIONS)))) err(`${sat}.conditions: expected some of ${REPLAY_CONDITIONS.join(', ')}`);
           if (sc.tide !== undefined) {
@@ -963,6 +975,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
               }
             }
             if (sh.when !== undefined) str(sh, 'when', at);
+            if (sh.span !== undefined) span(sh.span, `${at}.span`);
             if (sh.clock !== undefined) clock(sh.clock, `${at}.clock`);
             if (sh.exhibit !== undefined && (!isStr(sh.exhibit) || !exhibits.has(sh.exhibit))) err(`${at}.exhibit: unknown exhibit "${String(sh.exhibit)}"`);
             if (sh.words !== undefined) {
@@ -1093,6 +1106,20 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                     if (state.get(id) !== 'ON') err(`${eat}.forces[${j}]: "${id}" is not on the field and formed`);
                   });
               } else if (kind === 'HOLD') need('force', 'ON');
+              else if (kind === 'FORM') {
+                if (!oneOf(e.formation, REPLAY_FORMATIONS)) err(`${eat}.formation: expected one of ${REPLAY_FORMATIONS.join(', ')}`);
+                if ((e.force === undefined) === (e.forces === undefined)) err(`${eat}: give either force or forces`);
+                else if (e.force !== undefined) need('force', 'ON');
+                else if (!Array.isArray(e.forces) || e.forces.length === 0) err(`${eat}.forces: expected one or more forces`);
+                else
+                  e.forces.forEach((id, j) => {
+                    if (!isStr(id) || !state.has(id)) return err(`${eat}.forces[${j}]: unknown force "${String(id)}"`);
+                    acted.add(id);
+                    if (state.get(id) !== 'ON') err(`${eat}.forces[${j}]: "${id}" is not on the field and formed`);
+                  });
+                if (e.shares !== undefined && (!isObj(e.shares) || e.count === undefined || !Array.isArray(e.forces) || !Object.entries(e.shares).every(([id, n]) => (e.forces as unknown[]).includes(id) && isNum(n) && Number.isInteger(n) && n >= 1) || Object.values(e.shares).reduce((a: number, n) => a + (isNum(n) ? n : 0), 0) > (isNum(e.count) ? e.count : 0))) err(`${eat}.shares: expected whole numbers of squares for some of its forces, adding up to no more than count`);
+                if (e.count !== undefined && (e.formation !== 'SQUARE' || !isNum(e.count) || !Number.isInteger(e.count) || e.count < 1)) err(`${eat}.count: expected a whole number of squares`);
+              }
               else if (kind === 'LOSS') {
                 const id = need('force', 'ON', 'ROUTED');
                 if (e.remaining !== undefined && id && !counted.has(id)) err(`${eat}.remaining: "${id}" has no starting strength to count down from (give the force a strength, or use severity)`);
@@ -1191,7 +1218,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                 if (kind === 'WRECK' ? !oneOf(e.state, allowed) : e.state !== undefined && !oneOf(e.state, allowed)) err(`${eat}.state: a ${kind} takes ${allowed.join(' or ')}`);
                 if (e.force !== undefined) need('force', 'ON');
               }
-              if (kind !== 'DEPORT' && kind !== 'OPEN' && kind !== 'CLOSE') for (const key of ['site', 'toSite', 'count']) if (e[key] !== undefined) err(`${eat}.${key}: only a DEPORT (or, for site, an OPEN or CLOSE) takes one`);
+              if (kind !== 'DEPORT' && kind !== 'OPEN' && kind !== 'CLOSE') for (const key of ['site', 'toSite', 'count']) if (e[key] !== undefined && !(key === 'count' && kind === 'FORM')) err(`${eat}.${key}: only a DEPORT (or, for site, an OPEN or CLOSE) takes one`);
               if (e.into !== undefined && kind !== 'ENTER' && kind !== 'MOVE') err(`${eat}.into: only ENTER and MOVE put a force into a work`);
               if (kind !== 'ENTER') for (const key of ['outOf', 'by']) if (e[key] !== undefined) err(`${eat}.${key}: only an ENTER takes one`);
             }
