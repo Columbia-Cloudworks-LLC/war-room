@@ -307,6 +307,71 @@ Built for the D-Day briefings; usable by any replay. The contract is in `src/typ
   fire from them at what the source says they hit; craft do not sit in parade order off a beach
   under fire. A force with nowhere sourced to be is not on the chart.
 
+## An expedition (polar engine, November 2026)
+
+Built for Scott's journey of 1911 to 1912; usable by any replay of a journey where nature is the
+adversary and nobody fires. The contract is in `src/types/briefing.ts` (`SLEDGE_PARTY`, `PONIES`,
+`DOG_TEAM`, `MOTOR_SLEDGE`, `members`, DEPOT / CAIRN / TENT / HUT, CAMP, the paces HAUL / SKI /
+SAIL, BLIZZARD and DRIFT, the ends ABANDONED and PERISHED, the fates DIED / INJURED /
+FROSTBITTEN / SICK / SNOW_BLIND, and on a shot `when`, `conditions`, `elements`, `gauges`).
+
+- **One shot is a day, or a run of days** the sources tell as one stretch ("the Barrier, 12 to 14
+  February"). Give it `when` ("11 February", "12 to 14 February"): the skin runs it on the clock
+  over the act's own `when`. A day the diaries dwell on gets a shot of its own.
+- **The forces are the means of travel.** A `SLEDGE_PARTY` is men in harness with their sledge
+  (`strength` the men, `members` their names in the order a source lists them); `PONIES`
+  (`counted: "ponies"`), `DOG_TEAM` (`counted: "dogs"`, or `"teams"` when only teams are counted)
+  and `MOTOR_SLEDGE` (`counted: "motors"`) likewise. A party that splits is two forces (the
+  returning party LEAVEs or MOVEs off on its own). Every number needs a claim, as ever.
+- **Camp at each sourced camp.** MOVE the party to where it camped (`pace` HAUL, SKI or SAIL only
+  when a source says they hauled, went on ski or set the sail), then CAMP (with `at` when the
+  camp is not where the MOVE ended). It is a tent until its next MOVE; the site stays marked for
+  the rest of the replay and its track runs on the snow behind it. The track between two sourced
+  camps is a reconstruction and the legend says so; do not add `via` points no source gives.
+  A day lying up in a blizzard is a shot with CAMP and no MOVE.
+- **Elements and gauges only from claims, in the source's own units.** `elements.temperature`
+  is the reading as written (`unit: "F"` for Scott's diaries; `low` a second, lower reading the
+  source gives for the same stretch, such as the night's minimum), `wind.fromDeg` only where a
+  source names the quarter (SSW is 202.5), `wind.force` only where it gives a Beaufort figure or
+  names a force the scale names, `surface` from the source's own word ("sastrugi", "soft snow",
+  "like sand" is CRYSTALS, "blue ice", "crevasses"). Leave out what is not recorded: the skin draws
+  a wind with no needle when only its force is known, and a blizzard streaming from a fixed
+  quarter its legend does not claim when no bearing is given. `gauges` are stores and distances
+  the source counts ("food for 7 days", "1 gallon of oil", "11 miles to the depot"): `max` the
+  full load or the stage's length, `low` where the source treats it as short. A later entry with
+  the same `label` replaces the earlier; each figure needs its claim on that shot.
+- **Weather as conditions.** BLIZZARD on a shot (`conditions` replaces the scene's for that
+  shot) is a day the sources say they could not march or could not see; DRIFT is snow driving
+  along the surface under a clearer sky. Each needs a claim for that day.
+- **Fates by name.** A FALL with `force` (the party) and `name` (one of its `members`): DIED is
+  marked on the chart where it happened, like a death in battle; INJURED, FROSTBITTEN, SICK and
+  SNOW_BLIND show on the roster beside the chart and as a word by the party, never as a mark on
+  the ground. One man may take several in turn; each needs a claim for when. A man who dies is
+  struck through on the roster and no longer counted with the party.
+- **Animals and machines.** Ponies shot or dogs killed are a LOSS (`remaining` when counted) or,
+  for the last of them, DESTROY with `how: "PERISHED"`: they lie where they fell for the rest of
+  the replay. A motor that breaks down for good is DESTROY `how: "ABANDONED"` where a source says
+  it was left: it stays there as a derelict. A sledge left behind is the same.
+- **Depots and cairns are works.** `DEPOT`, `CAIRN`, `TENT` (one left standing) and `HUT` are point
+  works with `position`, `basis` and claims like any work. A depot laid during the replay starts
+  `unbuilt: true` and is built by a DIG on the shot that lays it (with `start` where in the day);
+  one found drifted over or broken into can take a WRECK to BATTERED.
+- **Gauges** merge by `label` within a scene and start empty in each new scene, so restate what still holds
+  on a scene's first shot. A count that no longer applies is taken down with
+  `{ "label": "Food (meals)", "clear": true }`. One label, one unit: never switch units under a label.
+- **A polar sheet** (ROSS_BARRIER_TO_POLE) is a polar stereographic chart: north is not up
+  everywhere, and the skin turns bearings for it. Positions between two places are interpolated
+  in latitude and longitude, so a leg from 179 E (179) to 179 W (-179) runs the long way round the
+  Pole. A longitude west of 180 is therefore written past it (164 W as 196; the validator takes
+  -180 up to 360), every place on one sheet the same way, and no leg ever crosses the meridian.
+  At the Pole
+  itself every longitude is the same place: take the Pole's
+  longitude from the leg that reaches it (the same longitude as the camp before), so the last
+  stretch runs straight in.
+- What is not drawn: anyone's gait, the colour of a pony, how a man leans in the harness. The
+  figures, the snow, the drift and the blizzard are the skin's picture and its legend says so;
+  what the replay asserts is where and when, the elements as recorded, the stores and the fates.
+
 ## Sourcing
 
 - Use the dossier's existing usable claims wherever they carry the fact.

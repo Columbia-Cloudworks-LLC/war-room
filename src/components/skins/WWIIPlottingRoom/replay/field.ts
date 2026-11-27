@@ -1,7 +1,8 @@
-import type { Allegiance, BombardWeight, ForceKind, GeoPoint, ReplayEvent, ReplayWeapon, ReplayWork } from '../../../../types/briefing';
+import type { Allegiance, BombardWeight, ForceKind, GeoPoint, ReplayEvent, ReplayFate, ReplayWeapon, ReplayWork } from '../../../../types/briefing';
 import type { ForceMoment, GasCloud, Pose, ReplayMoment, Scar, WorkMoment } from '../../../../lib/replay';
 import { rng } from '../seeded';
 import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
+import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
 import type { ReplaySound } from './sound';
 
 /**
@@ -15,6 +16,9 @@ import type { ReplaySound } from './sound';
  * low-water and high-water lines and covers what lies below it; landing craft run in abreast and
  * ground; amphibious tanks swim, and founder without trace; men come down under canopies and lie
  * scattered until they gather; gliders stay where they stopped; smoke lies where it was laid.
+ * An expedition is drawn as such (`expedition.ts`): parties in harness, ponies, dogs and motors
+ * with their sledges; tents pitched and drifted up; tracks and old camps on the snow; the surface
+ * round a party; blizzard and drift streaming with the wind; frost on the glass when it is very cold.
  * Where a force stands and what state it is in comes from `momentAt`, so any shot can be jumped
  * to; only the ephemera (smoke, sparks, the men easing into their places) live here between frames.
  * Fact-free: it draws what the replay's events say and nothing else.
@@ -34,6 +38,10 @@ export interface FieldInput {
   /** The replay's tidal shores on the chart: low-water and high-water lines, running the same way. */
   shores?: { low: XY[]; high: XY[] }[];
   sound: ReplaySound | null;
+  /** Where north points at the middle of the chart, in degrees clockwise from its top: 0 on a flat sheet. */
+  north: number;
+  /** The same anywhere on the chart (a polar sheet turns as it goes round the Pole). */
+  northAt: (p: GeoPoint) => number;
   /** Fewer effects and no shake. */
   calm: boolean;
 }
@@ -105,7 +113,11 @@ function markCount(kind: ForceKind, strength: number | undefined, counted: strin
   }
 }
 
-const SPACING: Record<ForceKind, number> = { INFANTRY: 3.6, CAVALRY: 5.2, ARTILLERY: 13, ARMOUR: 10, WARSHIP: 30, TRANSPORT: 30, AIRCRAFT: 20, PEOPLE: 4.6, ANIMALS: 5, LANDING_CRAFT: 15, GLIDERS: 24 };
+const SPACING: Record<ForceKind, number> = { INFANTRY: 3.6, CAVALRY: 5.2, ARTILLERY: 13, ARMOUR: 10, WARSHIP: 30, TRANSPORT: 30, AIRCRAFT: 20, PEOPLE: 4.6, ANIMALS: 5, LANDING_CRAFT: 15, GLIDERS: 24, SLEDGE_PARTY: 3, PONIES: 9, DOG_TEAM: 2, MOTOR_SLEDGE: 16 };
+/** Fates that a party's member is not marked on the ground for: he goes on with the party. */
+const AILMENTS = new Set<ReplayFate>(['INJURED', 'FROSTBITTEN', 'SICK', 'SNOW_BLIND']);
+/** The way the snow streams when no source says where the wind blew from: a fixed quarter, claimed by nobody. */
+const NO_BEARING: [number, number] = [0.94, 0.34];
 /** Kinds that float. */
 const AFLOAT = new Set<ForceKind>(['WARSHIP', 'TRANSPORT', 'LANDING_CRAFT']);
 /** Works nobody is put into unless the data says so. */
@@ -176,7 +188,7 @@ export class Field {
 
   private body(f: ForceMoment): Body {
     let b = this.bodies.get(f.force.forceId);
-    const n = markCount(f.force.kind, f.force.strength, f.force.counted);
+    const n = EXPEDITION.has(f.force.kind) ? expeditionCount(f.force.kind, f.force.strength, f.force.counted, f.force.members?.length ?? 0) : markCount(f.force.kind, f.force.strength, f.force.counted);
     if (!b || b.n !== n) {
       const rand = rng(`men:${f.force.forceId}`);
       const order = Array.from({ length: n }, (_, i) => i);
@@ -221,8 +233,13 @@ export class Field {
     const gap = SPACING[kind] * (AFLOAT.has(kind) || kind === 'GLIDERS' ? 1 : mag);
     const slots = new Float32Array(n * 2);
     let [cx, cy] = at(pose.position);
-    const h = (pose.headingDeg * Math.PI) / 180;
+    // A compass bearing, turned by where north points on the sheet here.
+    const h = ((pose.headingDeg + input.northAt(pose.position)) * Math.PI) / 180;
     let [fx, fy] = [Math.sin(h), -Math.cos(h)];
+    if (EXPEDITION.has(kind)) {
+      const lay = expeditionSlots(kind, n, this.visible(f, n, input), figureUnit(kmToPx), fx, fy, f.pace, !!f.camped && f.status === 'FORMED');
+      return { cx, cy, fx, fy, slots: lay.slots, rx: lay.rx, ry: lay.ry };
+    }
     let [rx, ry] = [8, 8];
     let dash: Layout['dash'];
     const ship = kind === 'WARSHIP' || kind === 'TRANSPORT';
@@ -442,6 +459,56 @@ export class Field {
     const [tx, ty] = towards ? [towards[0] - cx, towards[1] - cy] : [0, -1];
     const tl = Math.hypot(tx, ty) || 1;
     return { cx, cy, fx: tx / tl, fy: ty / tl, slots, rx: r + 6, ry: r + 6, covered: true };
+  }
+
+  /** How many of a party are still with it: fewer as some fall, and never one the roster says is gone. */
+  private visible(f: ForceMoment, n: number, input: FieldInput): number {
+    const standing = f.status === 'DESTROYED' || f.status === 'SUNK' || f.status === 'PERISHED' ? f.fraction * (1 - f.change) : f.fraction;
+    const gone = input.moment.roster.filter((r) => r.forceId === f.force.forceId && r.gone).length;
+    return Math.max(0, Math.min(Math.round(n * standing), n - gone));
+  }
+
+  /** The way the wind blows across the chart (downwind, unit vector), and whether a source gave its bearing. */
+  private wind(input: FieldInput): { v: [number, number]; known: boolean; force: number } {
+    const wnd = input.moment.elements?.wind;
+    const force = wnd?.force ?? (input.moment.conditions.includes('BLIZZARD') ? 9 : input.moment.conditions.includes('DRIFT') ? 5 : 0);
+    if (wnd?.fromDeg === undefined) return { v: NO_BEARING, known: false, force };
+    const a = ((wnd.fromDeg + 180 + input.north) * Math.PI) / 180;
+    return { v: [Math.sin(a), -Math.cos(a)], known: true, force };
+  }
+
+  /** The surface round each party on the march or in camp, close in: on ground that stays put as the camera moves. */
+  private surface(ctx: CanvasRenderingContext2D, input: FieldInput, drawn: Map<string, Drawn>, u: number): void {
+    const surface = input.moment.elements?.surface;
+    if (!surface || surface === 'FIRM' || !detailed(u)) return;
+    const R = 190;
+    // Cells of a power-of-two size in metres, about 22 px across.
+    const level = Math.round(Math.log2(Math.max(1, (22 / this.unit) * 1000)));
+    const cellKm = 2 ** level / 1000;
+    const s = cellKm * this.unit;
+    const cells: { x: number; y: number; k: number; s: number; i: number; j: number }[] = [];
+    const glare: { x: number; y: number; r: number }[] = [];
+    const seen = new Set<string>();
+    for (const f of input.moment.forces) {
+      if (!EXPEDITION.has(f.force.kind) || f.status === 'OFF') continue;
+      const d = drawn.get(f.force.forceId);
+      if (!d || d.x < -R || d.x > input.w + R || d.y < -R || d.y > input.h + R) continue;
+      glare.push({ x: d.x, y: d.y, r: R });
+      const [kx, ky] = [this.wx(d.x), this.wy(d.y)];
+      const reach = R / this.unit;
+      for (let i = Math.floor((kx - reach) / cellKm); i <= Math.ceil((kx + reach) / cellKm) && cells.length < 900; i++)
+        for (let j = Math.floor((ky - reach) / cellKm); j <= Math.ceil((ky + reach) / cellKm) && cells.length < 900; j++) {
+          const key = `${i},${j}`;
+          if (seen.has(key)) continue;
+          const [x, y] = [this.sx((i + 0.5) * cellKm), this.sy((j + 0.5) * cellKm)];
+          const dist = Math.hypot(x - d.x, y - d.y);
+          if (dist > R) continue;
+          seen.add(key);
+          cells.push({ x, y, k: (1 - dist / R) ** 1.2, s, i: i + level * 7919, j: j - level * 104729 });
+        }
+    }
+    const wnd = this.wind(input);
+    drawSurface(ctx, surface, cells, u, wnd.known ? wnd.v : [0.86, -0.5], glare);
   }
 
   private add(p: Particle): void {
@@ -923,6 +990,8 @@ export class Field {
     const anchor = moment.forces[0]?.force.position ?? moment.forces.find((f) => f.status !== 'OFF')?.pose.position ?? { lat: 0, lon: 0 };
     [this.ox, this.oy] = at(anchor);
     this.unit = Math.max(1e-6, kmToPx(1));
+    /** Pixels to a figure unit, for the men, animals and sledges of an expedition. */
+    const u = figureUnit(kmToPx);
     const dark = moment.light === 'NIGHT' ? 0.52 : moment.light === 'DUSK' ? 0.34 : 0;
 
     // Where each side's weight lies, so a line can face its enemy.
@@ -1042,7 +1111,15 @@ export class Field {
     this.drawn = drawn;
 
     // What is happening this instant throws up its smoke and sparks.
-    const beds = { march: 0, charge: 0, hooves: 0, fire: 0, sea: 0, engines: 0, melee: 0, drumfire: 0, rain: 0, wind: 0 };
+    const beds = { march: 0, charge: 0, hooves: 0, fire: 0, sea: 0, engines: 0, melee: 0, drumfire: 0, rain: 0, wind: 0, howl: 0, drift: 0, runners: 0, flap: 0 };
+    {
+      // The elements: wind rising with its force, howling in a blizzard, the hiss of drift.
+      const wnd = this.wind(input);
+      const blizzard = moment.conditions.includes('BLIZZARD');
+      if (moment.elements?.wind?.force !== undefined || blizzard || moment.conditions.includes('DRIFT')) beds.wind = 0.02 + wnd.force * 0.014;
+      if (blizzard || wnd.force >= 8) beds.howl = 0.05 + Math.max(0, wnd.force - 7) * 0.025;
+      if (blizzard || moment.conditions.includes('DRIFT')) beds.drift = blizzard ? 0.12 : 0.07;
+    }
     if (moment.conditions.includes('RAIN')) beds.rain = 0.06;
     if (moment.conditions.includes('SNOWFALL') || moment.conditions.includes('FOG')) beds.wind = 0.035;
     if (rough) [beds.wind, beds.sea] = [Math.max(beds.wind, 0.05), 0.08];
@@ -1153,7 +1230,15 @@ export class Field {
           if (d && Math.random() < dt * 6) this.smoke(d.x + (Math.random() - 0.5) * d.rx, d.y + (Math.random() - 0.5) * d.ry, 3.5, 1.4, 165, 0, -3);
         } else if (e.kind === 'FALL' && !this.once.has(a.key)) {
           this.once.add(a.key);
-          sound?.shot('bell');
+          // A death tolls; a man frostbitten or snow-blind goes on, and nothing tolls for him.
+          if (!e.fate || !AILMENTS.has(e.fate)) sound?.shot('bell');
+        } else if (e.kind === 'DESTROY' && f && e.how === 'ABANDONED' && f.force.kind === 'MOTOR_SLEDGE') {
+          // The motor coughs, spits black smoke, and stops.
+          const d = drawn.get(f.force.forceId);
+          if (d && a.p < 0.85 && this.fires(`${a.key}.cough`, 3.5 * (1 - a.p), dt) > 0) {
+            this.smoke(d.x + (Math.random() - 0.5) * 6, d.y + (Math.random() - 0.5) * 6, 3 + Math.random() * 2, 1.6, 40, 4, -8);
+            sound?.shot('cough', 0.6 + Math.random() * 0.4);
+          }
         }
       }
       for (const b of moment.burns) {
@@ -1169,8 +1254,24 @@ export class Field {
         if (this.fires(`smoke:${b.key}`, 5, dt) > 0) this.smoke(x, y - 8, 6, 3.5, 70, 9, -16);
       }
       for (const f of moment.forces) {
-        if (!f.pace || f.status === 'OFF') continue;
         const k = f.force.kind;
+        if (EXPEDITION.has(k) && f.status === 'FORMED' && f.presence > 0) {
+          // Runners and footfalls on the march; canvas flapping in camp; now and then a dog or a pony.
+          if (f.pace && k !== 'MOTOR_SLEDGE') {
+            beds.runners = Math.max(beds.runners, 0.07);
+            if (this.fires(`steps:${f.force.forceId}`, f.pace === 'SKI' ? 1.6 : 2.1, dt) > 0) sound?.shot('crunch', moment.elements?.surface === 'SOFT' ? 0.8 : 0.5);
+          }
+          if (f.camped) beds.flap = Math.max(beds.flap, 0.03 + this.wind(input).force * 0.012);
+          if (k === 'DOG_TEAM' && this.fires(`bark:${f.force.forceId}`, f.pace ? 0.5 : 0.25, dt) > 0) sound?.shot('bark', 0.5 + Math.random() * 0.4);
+          if (k === 'PONIES' && this.fires(`whinny:${f.force.forceId}`, 0.07, dt) > 0) sound?.shot('whinny', 0.5);
+          if (k === 'MOTOR_SLEDGE' && f.pace) {
+            beds.engines = Math.max(beds.engines, 0.12);
+            const own = layouts.get(f.force.forceId);
+            if (own && this.fires(`exhaust:${f.force.forceId}`, 3, dt) > 0) this.smoke(own.cx - own.fx * 4 * u, own.cy - own.fy * 4 * u, 1.8, 1.4, 120, -own.fx * 6, -own.fy * 6 - 4);
+          }
+        }
+        if (!f.pace || f.status === 'OFF') continue;
+        if (EXPEDITION.has(k)) continue;
         if (k === 'WARSHIP' || k === 'TRANSPORT') beds.sea = 0.12;
         else if (k === 'LANDING_CRAFT') [beds.sea, beds.engines] = [Math.max(beds.sea, 0.1), Math.max(beds.engines, 0.1)];
         else if (k === 'GLIDERS') beds.wind = Math.max(beds.wind, 0.06);
@@ -1250,6 +1351,19 @@ export class Field {
     // Torn ground, under everything that stands or moves on it.
     for (const sc of moment.scars) this.scar(ctx, sc, input);
 
+    // The snow round a party, the tracks on it and the camps left behind: under everything that stands on them.
+    this.surface(ctx, input, drawn, u);
+    const soft = moment.elements?.surface === 'SOFT';
+    for (const tr of moment.tracks) {
+      const kind = moment.byId.get(tr.forceId)?.force.kind ?? 'SLEDGE_PARTY';
+      drawTrack(ctx, kind, tr.points.map(at), u, w, h, soft);
+    }
+    for (const c of moment.camps) {
+      if (!c.struck) continue;
+      const [x, y] = at(c.at);
+      if (x > -20 && x < w + 20 && y > -20 && y < h + 20) drawStruckCamp(ctx, x, y, u);
+    }
+
     // The fallen lie where they fell.
     for (const f of moment.forces) {
       const body = this.bodies.get(f.force.forceId);
@@ -1273,6 +1387,35 @@ export class Field {
         ctx.moveTo(x + s, y);
         ctx.ellipse(x, y, s, s * 0.6, 0, 0, TAU);
       };
+      // Ponies and dogs lie where they fell, drawn as such; men are crossed off.
+      const animal = f.force.kind === 'PONIES' || f.force.kind === 'DOG_TEAM';
+      const lying: [number, number, number, number][] = [];
+      if (animal) {
+        const own = layouts.get(f.force.forceId);
+        const [lfx, lfy] = own ? [own.fx, own.fy] : [1, 0];
+        const lie = (x: number, y: number) => lying.push([x, y, lfx, lfy]);
+        for (const band of f.bands) {
+          if (band.hi <= band.lo) continue;
+          const a = this.layout(f, band.a, body, input, undefined, 0, false);
+          const b = this.layout(f, band.b, body, input, undefined, 0, false);
+          for (let i = 0; i < body.n; i++) {
+            const r = body.rank[i]!;
+            if (r < band.lo || r >= band.hi || r < f.fraction) continue;
+            const k = (band.hi - r) / (band.hi - band.lo);
+            lie(a.cx + a.slots[i * 2]! + (b.cx + b.slots[i * 2]! - a.cx - a.slots[i * 2]!) * k, a.cy + a.slots[i * 2 + 1]! + (b.cy + b.slots[i * 2 + 1]! - a.cy - a.slots[i * 2 + 1]!) * k);
+          }
+        }
+        const d = drawn.get(f.force.forceId);
+        if (d && (f.status === 'DESTROYED' || f.status === 'PERISHED'))
+          for (let i = 0; i < body.n; i++) {
+            const r = body.rank[i]!;
+            if (r < f.fraction && r >= f.fraction * (1 - f.change)) lie(d.x + body.x[i]!, d.y + body.y[i]!);
+          }
+        ctx.globalAlpha = 0.85;
+        for (const [x, y, lx, ly] of lying) if (x > -20 && x < w + 20 && y > -20 && y < h + 20) fallenAnimal(ctx, f.force.kind, x, y, lx, ly, u);
+        ctx.globalAlpha = 1;
+        continue;
+      }
       ctx.beginPath();
       for (const band of f.bands) {
         if (band.hi <= band.lo) continue;
@@ -1288,7 +1431,7 @@ export class Field {
       }
       // Destroyed where it stands: the rest go down as the blow runs its course.
       const d = drawn.get(f.force.forceId);
-      if (d && (f.status === 'DESTROYED' || f.status === 'SUNK'))
+      if (d && (f.status === 'DESTROYED' || f.status === 'SUNK' || f.status === 'PERISHED'))
         for (let i = 0; i < body.n; i++) {
           const r = body.rank[i]!;
           if (r < f.fraction && r >= f.fraction * (1 - f.change)) down(d.x + body.x[i]!, d.y + body.y[i]!);
@@ -1353,9 +1496,13 @@ export class Field {
       if (alpha <= 0.01) continue;
       const yielded = f.status === 'SURRENDERED' || f.status === 'CAPTURED';
       const color = yielded ? colors.paper : colors[f.force.allegiance];
-      const standing = f.status === 'DESTROYED' || f.status === 'SUNK' ? f.fraction * (1 - f.change) : f.fraction;
+      const standing = f.status === 'DESTROYED' || f.status === 'SUNK' || f.status === 'PERISHED' ? f.fraction * (1 - f.change) : f.fraction;
       const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
       ctx.globalAlpha = alpha;
+      if (EXPEDITION.has(f.force.kind)) {
+        this.party(ctx, f, body, lay, input, u, color, standing);
+        continue;
+      }
       ctx.fillStyle = color;
       ctx.strokeStyle = 'rgba(8,14,18,0.85)';
       ctx.lineWidth = 0.8;
@@ -1555,8 +1702,68 @@ export class Field {
     }
     ctx.globalAlpha = 1;
     this.sky(ctx, input);
+    // Drift and blizzard stream with the wind; frost grows on the glass on a very cold day.
+    const wnd = this.wind(input);
+    if (moment.conditions.includes('DRIFT')) drawDrift(ctx, w, h, this.clock, wnd.v, calm);
+    if (moment.conditions.includes('BLIZZARD')) {
+      const party = moment.forces.find((f) => EXPEDITION.has(f.force.kind) && f.status === 'FORMED' && f.presence > 0 && (() => {
+        const d = drawn.get(f.force.forceId);
+        return !!d && d.x > 0 && d.x < w && d.y > 0 && d.y < h;
+      })());
+      const d = party ? drawn.get(party.force.forceId) : undefined;
+      drawBlizzard(ctx, w, h, this.clock, wnd.v, wnd.force, d ? [d.x, d.y] : [w / 2, h / 2], calm);
+    }
+    const cold = fahrenheit(moment);
+    if (cold !== undefined && cold <= -15) drawFrost(ctx, w, h, Math.min(1, (-15 - cold) / 35));
     return { drawn, shake: this.shake };
   }
+
+  /** An expedition force: its men in their traces, its ponies, dogs or motors with their sledges, or its tent; and the breath of men in the cold. */
+  private party(ctx: CanvasRenderingContext2D, f: ForceMoment, body: Body, lay: Layout, input: FieldInput, u: number, color: string, standing: number): void {
+    const kind = f.force.kind;
+    const n = body.n;
+    const visible = kind === 'SLEDGE_PARTY' ? this.visible(f, n, input) : n;
+    const marks: XY[] = [];
+    const up: boolean[] = [];
+    for (let i = 0; i < n; i++) {
+      marks.push([lay.cx + body.x[i]!, lay.cy + body.y[i]!]);
+      up.push(kind === 'SLEDGE_PARTY' ? i < visible : body.rank[i]! < standing);
+    }
+    const wnd = this.wind(input);
+    const campP = f.campP ?? 1;
+    const heads: XY[] = [];
+    drawExpedition(ctx, {
+      kind,
+      marks,
+      standing: up,
+      cx: lay.cx,
+      cy: lay.cy,
+      fx: lay.fx,
+      fy: lay.fy,
+      u,
+      color,
+      pace: f.pace,
+      camped: !!f.camped && f.status === 'FORMED',
+      // The tent goes up in the first part of the camp; in a blizzard the snow piles against it from then on.
+      campP: Math.min(1, campP * 3),
+      drift: input.moment.conditions.includes('BLIZZARD') ? Math.max(0, Math.min(1, (campP - 0.15) / 0.85)) : 0,
+      lee: wnd.v,
+      derelict: f.status === 'ABANDONED',
+      clock: this.clock,
+      heads,
+    });
+    const cold = fahrenheit(input.moment);
+    if (input.dt > 0 && !input.calm && cold !== undefined && cold < 20)
+      heads.forEach(([x, y], i) => {
+        if (this.fires(`breath:${f.force.forceId}:${i}`, 0.9, input.dt) > 0) this.smoke(x, y, 0.9 * u, 1.1, 238, wnd.v[0] * 10, wnd.v[1] * 10 - 2);
+      });
+  }
+}
+
+/** The temperature in degrees Fahrenheit, whatever unit the source gave it in. */
+function fahrenheit(m: ReplayMoment): number | undefined {
+  const t = m.elements?.temperature;
+  return t === undefined ? undefined : t.unit === 'F' ? t.value : (t.value * 9) / 5 + 32;
 }
 
 /** A number from 0 to 1 that is always the same for the same `i`: where a snowflake or a raindrop starts. */

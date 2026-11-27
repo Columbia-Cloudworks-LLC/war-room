@@ -53,6 +53,7 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
           nodeId="ground-truth"
           mapState={truth.mapState}
           features={briefing.mapFeatures}
+          otherSide={briefing.otherSide}
           truth={{ entries, t, revealedLabel: briefing.legend ? 'As the story has it' : undefined }}
           scrollZoom="modifier"
         />

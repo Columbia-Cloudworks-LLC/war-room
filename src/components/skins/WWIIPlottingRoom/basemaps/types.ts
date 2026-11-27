@@ -8,6 +8,17 @@ export interface Basemap {
   bounds: { west: number; east: number; south: number; north: number };
   land: [number, number][][];
   places: { name: string; lat: number; lon: number; minZoom: number; sea?: boolean }[];
+  /**
+   * A sheet on a polar stereographic projection about the South Pole, for a theater that holds it:
+   * `up` is the meridian that runs straight up the sheet from the Pole, `frame` the rectangle the
+   * theater fills, in kilometres on the sheet from the Pole (x to the right, y up). `bounds` is then
+   * only the geographic box that holds the frame (what the scenario chart closes in on).
+   */
+  polar?: { up: number; frame: { left: number; right: number; bottom: number; top: number } };
+  /** Floating ice: shelves as [lon, lat] rings, drawn between land and sea, with the ice front as their edge. */
+  shelf?: [number, number][][];
+  /** The shelves' true edges as lines (a shelf ring is also closed along the 180th meridian, which is not an edge). */
+  front?: [number, number][][];
   /** How close the chart may come, when closer than the skin's usual limit: a wide frame that is also fought over at beach scale. */
   maxZoom?: number;
 }
@@ -19,7 +30,8 @@ export interface Basemap {
  * far larger than the coastline.
  */
 export interface TerrainLine {
-  kind: 'ROAD' | 'RAIL' | 'STREAM' | 'CONTOUR';
+  /** CREVASSE: a mapped crevasse on a glacier or shelf, drawn as a short blue stroke. */
+  kind: 'ROAD' | 'RAIL' | 'STREAM' | 'CONTOUR' | 'CREVASSE';
   /** Printed along the line where there is room, e.g. "Baltimore Pike", "Rock Creek". */
   name?: string;
   /** Drawn only at or above this camera zoom. */
@@ -40,6 +52,13 @@ export interface GeoBox { west: number; east: number; south: number; north: numb
 
 export interface Terrain {
   lines: TerrainLine[];
+  /**
+   * Shaded relief for a polar sheet: images (served from public/) of light and shadow only, each laid on the
+   * rectangle given in kilometres on the sheet from the Pole (x to the right, y up), finer ones after coarser.
+   */
+  shade?: { src: string; left: number; right: number; bottom: number; top: number }[];
+  /** Bare rock standing out of the ice, as [lon, lat] rings (a polar sheet). */
+  rock?: [number, number][][];
   /** Data credits, shown on the map. */
   attribution: string;
   /**

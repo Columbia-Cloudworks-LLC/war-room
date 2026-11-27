@@ -10,6 +10,7 @@ import { GUADALCANAL } from './guadalcanal';
 import { ITALIA } from './italia';
 import { NORMANDY_COAST } from './normandyCoast';
 import { NORTH_CHINA_FRONTIER } from './northChinaFrontier';
+import { ROSS_BARRIER_TO_POLE } from './rossBarrierToPole';
 import { SOLOMON_ISLANDS } from './solomonIslands';
 import { SOUTHERN_PENNSYLVANIA } from './southernPennsylvania';
 import { SOUTHERN_RUSSIA } from './southernRussia';
@@ -45,5 +46,6 @@ export const BASEMAPS: Record<TheaterId, Basemap> = {
   TROAD,
   NORMANDY_COAST,
   NORTH_CHINA_FRONTIER,
+  ROSS_BARRIER_TO_POLE,
 };
 export type { Basemap };

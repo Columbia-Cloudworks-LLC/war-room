@@ -1,0 +1,4133 @@
+{
+  "briefingId": "terra_nova_barrier_1912__british",
+  "battleId": "terra_nova_barrier_1912",
+  "factionName": "The polar party, British Antarctic Expedition",
+  "commanderTitle": "Captain, Royal Navy; leader of the British Antarctic Expedition",
+  "commander": {
+    "rank": "Captain",
+    "name": "Robert Falcon Scott",
+    "sourceIds": [
+      "p_src_scott"
+    ],
+    "portrait": {
+      "image": {
+        "file": "exhibits/terra_nova_1912/portraits/scott.jpg",
+        "width": 960,
+        "height": 1338,
+        "credit": "Herbert Ponting. Alexander Turnbull Library, via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:R._F._Scott_1911_in_polar_gear.jpg"
+      },
+      "dated": "13 April 1911",
+      "crop": {
+        "x": 0.458,
+        "y": 0.112,
+        "w": 0.375,
+        "h": 0.336
+      },
+      "sourceIds": [
+        "p_src_scott"
+      ]
+    }
+  },
+  "flag": {
+    "name": "Union Flag of the United Kingdom of Great Britain and Ireland (the 1801 design, in use in 1912)",
+    "image": {
+      "file": "exhibits/rorkes_drift_1879/portraits/flag-uk-1801.png",
+      "width": 250,
+      "height": 125,
+      "credit": "Vector drawing by Zscout370, Wikimedia Commons",
+      "license": "Public domain",
+      "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg"
+    },
+    "sourceIds": [
+      "p_src_flag_uk",
+      "p_src_flaginst_union"
+    ]
+  },
+  "otherSide": "The Norwegian party",
+  "setting": {
+    "location": "The blizzard camp on the Barrier, a little north of the Mount Hooper depot",
+    "localTime": "Morning, after breakfast",
+    "dateLabel": "11 March 1912"
+  },
+  "eraSkinId": "wwii-plotting-room",
+  "theaterId": "ROSS_BARRIER_TO_POLE",
+  "accentPool": [
+    "en-GB"
+  ],
+  "advisors": [
+    {
+      "role": "INTEL",
+      "rank": "Dr",
+      "name": "Edward Wilson",
+      "post": "Chief of the scientific staff; doctor to the polar party",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-GB",
+        "age": 39
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world",
+        "nzaht_scotts_crew_cape",
+        "spri_scott_polar_research_2"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/terra_nova_1912/portraits/wilson.jpg",
+          "width": 960,
+          "height": 1334,
+          "credit": "Herbert G. Ponting. Christie's, via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Edward_Adrian_Wilson_by_Ponting_c1911.jpg"
+        },
+        "dated": "c. 1911",
+        "crop": {
+          "x": 0.354,
+          "y": 0.075,
+          "w": 0.4167,
+          "h": 0.375
+        },
+        "sourceIds": [
+          "p_src_wilson"
+        ]
+      }
+    },
+    {
+      "role": "OPS",
+      "rank": "Captain",
+      "name": "Lawrence Oates",
+      "post": "6th (Inniskilling) Dragoons; in the polar party, on foot since the ponies",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-GB",
+        "age": 31
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "inniskillingsmuseum_captain_lawrence_oat",
+        "nzaht_scotts_crew_cape"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/terra_nova_1912/portraits/oates.jpg",
+          "width": 445,
+          "height": 640,
+          "credit": "Herbert G. Ponting. Library of Congress, Prints and Photographs Division",
+          "license": "No known restrictions on publication",
+          "pageUrl": "https://www.loc.gov/item/2009633370/"
+        },
+        "dated": "1910 or 1911",
+        "crop": {
+          "x": 0.146,
+          "y": 0.109,
+          "w": 0.674,
+          "h": 0.586
+        },
+        "sourceIds": [
+          "p_src_oates"
+        ]
+      }
+    },
+    {
+      "role": "LOGISTICS",
+      "rank": "Lieutenant",
+      "name": "Henry Bowers",
+      "post": "Royal Indian Marine; stores, navigation and the meteorological log",
+      "speaker": {
+        "gender": "MALE",
+        "accent": "en-GB",
+        "age": 28
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world",
+        "inverclydesheritage_henry_robertson_bowe",
+        "nzaht_scotts_crew_cape"
+      ],
+      "portrait": {
+        "image": {
+          "file": "exhibits/terra_nova_1912/portraits/bowers.jpg",
+          "width": 500,
+          "height": 759,
+          "credit": "Herbert Ponting, from Scott's Last Expedition (1913), via Wikimedia Commons",
+          "license": "Public domain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:'Birdie'_(Lieut._H.R._Bowers).jpg"
+        },
+        "dated": "1911",
+        "crop": {
+          "x": 0.244,
+          "y": 0.092,
+          "w": 0.44,
+          "h": 0.362
+        },
+        "sourceIds": [
+          "p_src_bowers"
+        ]
+      }
+    }
+  ],
+  "rootNodeId": "wilson_oates",
+  "nodes": {
+    "wilson_oates": {
+      "nodeId": "wilson_oates",
+      "parentId": null,
+      "advisorRole": "INTEL",
+      "title": "Captain Oates's feet",
+      "summaryText": "At the Middle Barrier Depot Oates disclosed his feet, the toes very bad; one foot swelled in the night before the 5th; on the 6th he could not pull. On the 10th his foot was worse, and he asked Wilson if he had a chance. Wilson did not know.",
+      "transcript": "Sir, Captain Oates first. On the twenty-ninth of February he and Lieutenant Bowers were in their last new finnesko. When we reached the Middle Barrier Depot he disclosed his feet, and the toes were showing very bad indeed, evidently bitten by the late temperatures. In the night before the fifth one foot swelled up tremendously, and that morning he was very lame. On the sixth he was unable to pull, and he sat on the sledge while we searched for the track. He makes no complaint, but his spirits only come up in spurts now, and he grows more silent in the tent. On the seventh one of his feet was very bad, and yesterday it was worse. Yesterday morning he asked me if he had a chance, and I had to say I didn't know. I have been doctoring his feet, sir.",
+      "mapState": {
+        "center": {
+          "lat": -80.565,
+          "lon": 169.71
+        },
+        "zoom": 60,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -80.555,
+          "lon": 169.7,
+          "label": "The blizzard camp"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_wilson_oates_0",
+          "triggerTerm": "asked me if he had a chance",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "oates_ask"
+        },
+        {
+          "anchorId": "a_wilson_oates_1",
+          "triggerTerm": "their last new finnesko",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "wilson_party"
+        },
+        {
+          "anchorId": "a_wilson_oates_2",
+          "triggerTerm": "searched for the track",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_road"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "table_oates"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              2
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Oates's feet",
+            "earlier": "1 or 2 March",
+            "refs": [
+              {
+                "featureId": "depot_middle"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              7,
+              8
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              9
+            ]
+          }
+        },
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "medicine_chest_sledge_case"
+          }
+        }
+      ]
+    },
+    "oates_ask": {
+      "nodeId": "oates_ask",
+      "parentId": "wilson_oates",
+      "advisorRole": "OPS",
+      "title": "Captain Oates",
+      "summaryText": "Oates's feet as the journal records them: the toes very bad at the Middle Barrier Depot, one foot swollen and lame on the 5th, worse yesterday. Yesterday morning he asked Wilson if he had a chance; Wilson did not know.",
+      "transcript": "Sir, my feet. At the Middle Barrier Depot I disclosed them, and the toes were showing very bad indeed. In the night before the fifth one swelled up tremendously, and that morning I was very lame. Yesterday morning I asked Dr Wilson if I had a chance. He said he didn't know.",
+      "mapState": {
+        "center": {
+          "lat": -80.565,
+          "lon": 169.71
+        },
+        "zoom": 80,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -80.555,
+          "lon": 169.7,
+          "label": "The blizzard camp"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_oates_ask_0",
+          "triggerTerm": "the Middle Barrier Depot",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_stores"
+        },
+        {
+          "anchorId": "a_oates_ask_1",
+          "triggerTerm": "asked Dr Wilson",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "wilson_party"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "table_oates"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the toes very bad",
+            "earlier": "1 or 2 March",
+            "refs": [
+              {
+                "featureId": "depot_middle"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              9
+            ]
+          }
+        },
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "table_oates",
+            "highlight": [
+              9
+            ]
+          }
+        }
+      ]
+    },
+    "wilson_party": {
+      "nodeId": "wilson_party",
+      "parentId": "wilson_oates",
+      "advisorRole": "INTEL",
+      "title": "The rest of us, and Evans",
+      "summaryText": "Edgar Evans died in the tent abreast the Monument Rock on the night of 17 February; Wilson thinks it certain he must have injured his brain by a fall. Wilson has had snow-blindness and feels the cold most of the rest; his feet trouble him. Feet cold starting the march, gear icy, none improving.",
+      "transcript": "As to the rest of us, sir. Petty Officer Evans died in the tent abreast the Monument Rock on the night of the seventeenth of February, about ten o'clock, without recovering consciousness. I think it certain he must have injured his brain by a fall. On the twenty-fourth of February I had a fearful attack of snow-blindness. The nights are very cold now, and our feet are cold starting the march, as the day foot gear does not dry at all. On the second of March it took an hour and a half to get our foot gear on. Of the rest of us, I have been feeling the low temperatures most. My own feet are giving trouble now. Our gear gets steadily more icy and difficult to manage. None of us is improving, though we are wonderfully fit considering the work, and we are only kept going by good food.",
+      "mapState": {
+        "center": {
+          "lat": -82.1,
+          "lon": 170.6
+        },
+        "zoom": 2.2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -83.65,
+          "lon": 171.2,
+          "label": "Where Evans died"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_wilson_party_0",
+          "triggerTerm": "the low temperatures",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_log"
+        },
+        {
+          "anchorId": "a_wilson_party_1",
+          "triggerTerm": "kept going by good food",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_stores"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_south_with_scott",
+        "aleph_worst_journey_world"
+      ],
+      "beats": [
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "scott_party_at_pole_1912"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "CIRCLE",
+            "note": "Evans died, about 10 P.M.",
+            "earlier": "17 February",
+            "radiusKm": 10,
+            "refs": [
+              {
+                "featureId": "zone_evans"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "Wilson snow-blind",
+            "earlier": "24 February",
+            "refs": [
+              {
+                "featureId": "depot_southern"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "barrier_camp_wright_1911"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              4
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_cold",
+            "frame": 4
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              5
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              6
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              7
+            ]
+          }
+        },
+        {
+          "focus": [
+            "camp_blizzard"
+          ],
+          "exhibit": {
+            "exhibitId": "table_party",
+            "highlight": [
+              8
+            ]
+          }
+        }
+      ]
+    },
+    "bowers_stores": {
+      "nodeId": "bowers_stores",
+      "parentId": "wilson_oates",
+      "advisorRole": "LOGISTICS",
+      "title": "Food and oil: short at every depot",
+      "summaryText": "Oil short at the Southern Barrier Depot (24 February) and the Middle Barrier Depot (1 March); short all round at Mount Hooper (9 March). By the 5th a full ration, and fuel dreadfully low, a spirit lamp in the making. The next depot is One Ton Camp.",
+      "transcript": "Sir, the food and the oil. At the Southern Barrier Depot on the twenty-fourth of February the store was in order, except for a shortage of oil. We left it with ten full days' provision and less than seventy miles to go. Two days later the fuel was woefully short. At the Middle Barrier Depot on the first of March we found a shortage of oil again: with the most rigid economy it could scarce carry us to the next depot, seventy-one miles away. On the fourth we had a week's food, but only about three to four days' fuel. By the fifth we had decided to take the risk of running a full ration. That day our fuel was dreadfully low. We are making a spirit lamp to try and replace the primus, but we have not got much spirit. At Mount Hooper the day before yesterday we found a shortage on our allowance all round. The next depot is One Ton Camp.",
+      "mapState": {
+        "center": {
+          "lat": -81,
+          "lon": 170.3
+        },
+        "zoom": 2,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -80.5833,
+          "lon": 169.725,
+          "label": "Mount Hooper Depot"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_bowers_stores_0",
+          "triggerTerm": "the Middle Barrier Depot",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_road"
+        },
+        {
+          "anchorId": "a_bowers_stores_1",
+          "triggerTerm": "the fuel was woefully short",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_log"
+        },
+        {
+          "anchorId": "a_bowers_stores_2",
+          "triggerTerm": "a full ration",
+          "targetAdvisorRole": "INTEL",
+          "targetNodeId": "wilson_party"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "table_depots"
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "short at each depot",
+            "earlier": "24 February to 9 March",
+            "refs": [
+              {
+                "featureId": "depot_southern"
+              },
+              {
+                "featureId": "depot_middle"
+              },
+              {
+                "featureId": "depot_hooper"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_depots",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "shortage oil",
+            "earlier": "24 February",
+            "refs": [
+              {
+                "featureId": "depot_southern"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "less than 70 miles to go",
+            "earlier": "24 February",
+            "refs": [
+              {
+                "featureId": "depot_southern"
+              },
+              {
+                "featureId": "depot_middle"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand",
+            "highlight": [
+              4
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "shortage of oil",
+            "earlier": "1 March",
+            "refs": [
+              {
+                "featureId": "depot_middle"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "next depot, 71 miles away",
+              "refs": [
+                {
+                  "featureId": "depot_hooper"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand_mar",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand_mar",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand_mar",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_in_hand_mar",
+            "highlight": [
+              4
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_depots",
+            "highlight": [
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "short all round",
+            "earlier": "9 March",
+            "refs": [
+              {
+                "featureId": "depot_hooper"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_depots",
+            "highlight": [
+              3
+            ]
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the road on",
+            "refs": [
+              {
+                "featureId": "route_ahead"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "79° 29' S",
+              "refs": [
+                {
+                  "featureId": "depot_one_ton"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "bowers_log": {
+      "nodeId": "bowers_log",
+      "parentId": "bowers_stores",
+      "advisorRole": "LOGISTICS",
+      "title": "Minus forty, and a surface like sand",
+      "summaryText": "Minus seventeen and a surface like desert sand on 19 February; minus thirty-three to below minus forty from the 27th, minus forty-one and a half on 1 March, light airs from the north; on the 3rd woolly crystals on the snow; three and a half miles in four and a half hours on the 4th; yesterday a blizzard from west-north-west.",
+      "transcript": "Sir, the log since we came down on to the Barrier. On the nineteenth of February it was minus seventeen at the night camp, and we struggled out four point six miles over a surface like desert sand. On the twenty-seventh it was minus thirty-three when we got up, with a minimum of minus thirty-seven. The next night the thermometer went below minus forty. On the first of March the minimum was minus forty-one and a half. The light airs came from the north, and kept us horribly cold. On the third the surface was coated with woolly crystals, too firmly fixed for the wind to remove, and the friction on the runners was impossible. On the fourth it was covered with sandy frostrime, and we covered three and a half miles in four and a half hours. That day the temperature was on the minus twenty, for the moment. Yesterday it was calm at breakfast, but the wind came from west-north-west as we broke camp, and rapidly grew in strength. After half an hour none of us could go on facing it, and we camped here.",
+      "mapState": {
+        "center": {
+          "lat": -81.6,
+          "lon": 170.5
+        },
+        "zoom": 1.8,
+        "overlayType": "WEATHER",
+        "crosshairTarget": {
+          "lat": -80.555,
+          "lon": 169.7,
+          "label": "The blizzard camp"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_bowers_log_0",
+          "triggerTerm": "woolly crystals",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_road"
+        },
+        {
+          "anchorId": "a_bowers_log_1",
+          "triggerTerm": "none of us could go on",
+          "targetAdvisorRole": "OPS",
+          "targetNodeId": "oates_ask"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "table_days_feb"
+          },
+          "underlay": [
+            "map_shackleton_general_1909"
+          ],
+          "gesture": {
+            "kind": "MOVE",
+            "note": "down the Barrier",
+            "earlier": "since 18 February",
+            "refs": [
+              {
+                "featureId": "depot_lower"
+              },
+              {
+                "featureId": "camp_shambles"
+              },
+              {
+                "featureId": "depot_southern"
+              },
+              {
+                "featureId": "depot_middle"
+              },
+              {
+                "featureId": "depot_hooper"
+              },
+              {
+                "featureId": "camp_blizzard"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_feb",
+            "highlight": [
+              1
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_late",
+            "highlight": [
+              3
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_cold",
+            "frame": 0
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_late",
+            "highlight": [
+              4
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_cold",
+            "frame": 1
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_late",
+            "highlight": [
+              6
+            ]
+          },
+          "focus": [
+            "depot_middle"
+          ],
+          "weather": {
+            "weatherId": "wx_cold",
+            "frame": 3
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_late",
+            "highlight": [
+              6
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_cold",
+            "frame": 3
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_mar",
+            "highlight": [
+              0
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "man_hauling_1911"
+          },
+          "weather": {
+            "weatherId": "wx_4mar"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_mar",
+            "highlight": [
+              1
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_4mar"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_mar",
+            "highlight": [
+              6
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_10mar"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "table_days_mar",
+            "highlight": [
+              6
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_10mar",
+            "frame": 2
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "half an hour; camped",
+            "earlier": "yesterday",
+            "refs": [
+              {
+                "featureId": "depot_hooper"
+              },
+              {
+                "featureId": "camp_blizzard"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "bowers_road": {
+      "nodeId": "bowers_road",
+      "parentId": "bowers_stores",
+      "advisorRole": "LOGISTICS",
+      "title": "The road home, and no dogs",
+      "summaryText": "Shambles Camp and its horsemeat on 18 February; the old pony-tracks on the 21st; the track lost on the 22nd and found again by angles and a lunch cairn on the 23rd; on the line of cairns that day. The dogs, hoped for at Mount Hooper, have not come. One Ton's cairn is at 79 degrees 29 minutes; Hut Point lies beyond.",
+      "transcript": "Sir, the road. We came down to Shambles Camp on the eighteenth of February, and there was plenty of horsemeat there. On the twenty-first we passed the last pony walls, and ended the march on our old pony-tracks. On the twenty-second we lost the faint track at once, in a very fresh wind from the south-east with strong surface drift. Next day I took a round of angles, and with the chart we made out that we were inside our tracks. Then I saw an old double lunch cairn, and the theodolite telescope confirmed it. That day we came on to the regular line of cairns. We have talked often of meeting the dogs, where and when. We hoped against hope that the dogs had been to Mount Hooper. The dogs have evidently failed. One Ton Camp lies in seventy-nine degrees twenty-nine south; when it was built, the cairn stood more than six feet high, with a flagstaff and a black flag. Beyond it is Hut Point, where we started on the third of November.",
+      "mapState": {
+        "center": {
+          "lat": -80.6,
+          "lon": 169.9
+        },
+        "zoom": 1.5,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -79.4833,
+          "lon": 169.67,
+          "label": "One Ton Camp"
+        }
+      },
+      "keywordAnchors": [
+        {
+          "anchorId": "a_bowers_road_0",
+          "triggerTerm": "the regular line of cairns",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_log"
+        },
+        {
+          "anchorId": "a_bowers_road_1",
+          "triggerTerm": "meeting the dogs",
+          "targetAdvisorRole": "LOGISTICS",
+          "targetNodeId": "bowers_stores"
+        }
+      ],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ],
+      "beats": [
+        {
+          "exhibit": {
+            "exhibitId": "note_road"
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "the road home",
+            "refs": [
+              {
+                "featureId": "route_back"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_road",
+            "highlight": [
+              0
+            ]
+          },
+          "gesture": {
+            "kind": "MOVE",
+            "note": "horsemeat",
+            "earlier": "18 February",
+            "refs": [
+              {
+                "featureId": "depot_lower"
+              },
+              {
+                "featureId": "camp_shambles"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "ponies_snow_wall_1911"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_road",
+            "highlight": [
+              3
+            ]
+          },
+          "weather": {
+            "weatherId": "wx_22feb"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_road",
+            "highlight": [
+              4
+            ]
+          },
+          "underlay": [
+            "map_shackleton_general_1909"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_road",
+            "highlight": [
+              5
+            ]
+          },
+          "underlay": [
+            "map_shackleton_general_1909"
+          ]
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_road",
+            "highlight": [
+              6
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "on the regular line of cairns",
+            "earlier": "23 February",
+            "refs": [
+              {
+                "featureId": "depot_southern"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "dog_team_erebus_1911"
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_dogs",
+            "highlight": [
+              1
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "the dogs?",
+            "earlier": "7 March",
+            "refs": [
+              {
+                "featureId": "depot_hooper"
+              }
+            ]
+          }
+        },
+        {
+          "focus": [
+            "depot_hooper"
+          ],
+          "exhibit": {
+            "exhibitId": "note_dogs",
+            "highlight": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_one_ton",
+            "highlight": [
+              0,
+              1,
+              2
+            ]
+          },
+          "gesture": {
+            "kind": "POINT",
+            "note": "79° 29' S",
+            "refs": [
+              {
+                "featureId": "depot_one_ton"
+              }
+            ]
+          }
+        },
+        {
+          "exhibit": {
+            "exhibitId": "note_one_ton",
+            "highlight": [
+              4
+            ]
+          },
+          "gesture": {
+            "kind": "TRACE",
+            "note": "to Hut Point",
+            "refs": [
+              {
+                "featureId": "route_ahead"
+              }
+            ],
+            "then": {
+              "kind": "POINT",
+              "note": "started",
+              "earlier": "3 November",
+              "refs": [
+                {
+                  "featureId": "site_hut_point"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "mapFeatures": [
+    {
+      "featureId": "camp_blizzard",
+      "kind": "WORKS",
+      "label": "Blizzard camp, 10 March",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "TENT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -80.555,
+        "lon": 169.7
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "depot_hooper",
+      "kind": "WORKS",
+      "label": "Mount Hooper Depot: short all round",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "DEPOT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -80.5833,
+        "lon": 169.725
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "depot_middle",
+      "kind": "WORKS",
+      "label": "Middle Barrier Depot: oil short",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "DEPOT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -81.5833,
+        "lon": 170.82
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "featureId": "depot_southern",
+      "kind": "WORKS",
+      "label": "Southern Barrier Depot: oil short",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "DEPOT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -82.7833,
+        "lon": 170.9
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "camp_shambles",
+      "kind": "SITE",
+      "label": "Shambles Camp: horsemeat",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -83.505,
+        "lon": 170.98
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "site_gateway",
+      "kind": "SITE",
+      "label": "The Gateway",
+      "allegiance": "NEUTRAL",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -83.52635,
+        "lon": 170.98215
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "depot_lower",
+      "kind": "WORKS",
+      "label": "Lower Glacier Depot",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "DEPOT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -83.58,
+        "lon": 171
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "featureId": "zone_evans",
+      "kind": "ZONE",
+      "label": "Where Evans died, 17 February",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "position": {
+        "lat": -83.65,
+        "lon": 171.2
+      },
+      "radiusKm": 10,
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_south_with_scott",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "featureId": "depot_one_ton",
+      "kind": "WORKS",
+      "label": "One Ton Camp",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "work": {
+        "kind": "DEPOT",
+        "basis": "RECONSTRUCTED"
+      },
+      "position": {
+        "lat": -79.4833,
+        "lon": 169.67
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "featureId": "site_hut_point",
+      "kind": "SITE",
+      "label": "Hut Point",
+      "allegiance": "FRIENDLY",
+      "confidence": "CONFIRMED",
+      "position": {
+        "lat": -77.8463,
+        "lon": 166.6387
+      },
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "route_back",
+      "kind": "ROUTE",
+      "label": "Down the Barrier on the cairns",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": -83.58,
+          "lon": 171
+        },
+        {
+          "lat": -83.52635,
+          "lon": 170.98215
+        },
+        {
+          "lat": -83.505,
+          "lon": 170.98
+        },
+        {
+          "lat": -83.33,
+          "lon": 171.36
+        },
+        {
+          "lat": -83.14,
+          "lon": 171.06
+        },
+        {
+          "lat": -82.95,
+          "lon": 170.99
+        },
+        {
+          "lat": -82.7833,
+          "lon": 170.9
+        },
+        {
+          "lat": -82.3,
+          "lon": 170.96
+        },
+        {
+          "lat": -82.08,
+          "lon": 171.27
+        },
+        {
+          "lat": -81.85,
+          "lon": 171.24
+        },
+        {
+          "lat": -81.65,
+          "lon": 171.05
+        },
+        {
+          "lat": -81.5833,
+          "lon": 170.82
+        },
+        {
+          "lat": -81.18,
+          "lon": 170.36
+        },
+        {
+          "lat": -80.96,
+          "lon": 170.09
+        },
+        {
+          "lat": -80.76,
+          "lon": 169.95
+        },
+        {
+          "lat": -80.5833,
+          "lon": 169.725
+        },
+        {
+          "lat": -80.555,
+          "lon": 169.7
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "featureId": "route_ahead",
+      "kind": "ROUTE",
+      "label": "On to One Ton and Hut Point",
+      "allegiance": "FRIENDLY",
+      "confidence": "PROBABLE",
+      "path": [
+        {
+          "lat": -80.555,
+          "lon": 169.7
+        },
+        {
+          "lat": -80.08,
+          "lon": 169.66
+        },
+        {
+          "lat": -79.72,
+          "lon": 169.68
+        },
+        {
+          "lat": -79.4833,
+          "lon": 169.67
+        },
+        {
+          "lat": -78.94,
+          "lon": 169.47
+        },
+        {
+          "lat": -78.52,
+          "lon": 169.29
+        },
+        {
+          "lat": -78.0333,
+          "lon": 169
+        },
+        {
+          "lat": -77.8463,
+          "lon": 166.6387
+        }
+      ],
+      "overlays": [],
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    }
+  ],
+  "exhibits": [
+    {
+      "exhibitId": "barrier_camp_wright_1911",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "A Terra Nova Expedition camp on the Ross Ice Shelf",
+      "caption": "C. S. Wright's photograph of a Terra Nova Expedition camp on the Ross Ice Shelf (the Barrier), 1911, on the way south with the ponies; printed in Cherry-Garrard's 'The Worst Journey in the World' (1922). Not a photograph of the return.",
+      "dated": "1911",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/barrier-camp-wright-1911.jpg",
+        "width": 500,
+        "height": 238,
+        "credit": "Charles Seymour Wright, as published in The Worst Journey in the World (1922); via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Worst_Journey_in_the_World-2-066.tif"
+      },
+      "sourceIds": [
+        "x_barrier_camp_wright_1911"
+      ]
+    },
+    {
+      "exhibitId": "ponies_snow_wall_1911",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "The ponies behind their snow wall, at the camp on the Great Barrier",
+      "caption": "The ponies behind their snow wall, at the camp on the Great Barrier, December 1911: a pony wall of the outward march, of the kind the party passed coming home. Not a photograph of the return.",
+      "dated": "December 1911",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/ponies-snow-wall-1911.jpg",
+        "width": 1280,
+        "height": 838,
+        "credit": "Robert Falcon Scott (as credited on Wikimedia Commons); reproduced in Le Tour du monde, new series, vol. 20 (1914); via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde,_nouvelle_s%C3%A9rie-20-p057.jpg"
+      },
+      "sourceIds": [
+        "commons_le_tour_du_2"
+      ]
+    },
+    {
+      "exhibitId": "man_hauling_1911",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "A man-hauling party on the south polar trip",
+      "caption": "A man-hauling party on the south polar trip, December 1911, from the Scott Polar Research Institute's picture library (P2005/5/1287) as held by the Alexander Turnbull Library. Not the polar party on the Barrier in 1912.",
+      "dated": "December 1911",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/man-hauling-1911.jpg",
+        "width": 500,
+        "height": 381,
+        "credit": "Robert Falcon Scott (as credited on Wikimedia Commons); Scott Polar Research Institute picture library; via Alexander Turnbull Library, National Library of New Zealand",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Man-hauling.jpg"
+      },
+      "sourceIds": [
+        "x_man_hauling_1911"
+      ]
+    },
+    {
+      "exhibitId": "dog_team_erebus_1911",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "A dog-sledge team with Erebus in the background",
+      "caption": "A dog-sledge team at rest on the sea ice with Mount Erebus behind, photographed by Herbert Ponting on 15 January 1911 (Royal Museums Greenwich, E0870): the expedition's dogs, on Ross Island, a year before the return.",
+      "dated": "15 January 1911",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/dog-team-erebus-1911.jpg",
+        "width": 1280,
+        "height": 891,
+        "credit": "Herbert Ponting; Royal Museums Greenwich, via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:A_dog-sledge_team_with_Erebus_in_the_background_RMG_E0870.tiff"
+      },
+      "sourceIds": [
+        "x_dog_team_erebus_1911"
+      ]
+    },
+    {
+      "exhibitId": "medicine_chest_sledge_case",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "A sledge-case chest of the expedition",
+      "caption": "A sledge-case medicine chest used on the 1910 British Antarctic Expedition, as held by the Wellcome Collection: a museum photograph of the object, not of the journey, and not shown to be the case the polar party carried.",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/medicine-chest-sledge-case.jpg",
+        "width": 1280,
+        "height": 960,
+        "credit": "Wellcome Collection (Wellcome Images)",
+        "license": "CC BY 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Medicine_chest_used_on_British_Antarctic_Expedition_1910-1913_Wellcome_L0059112.jpg"
+      },
+      "sourceIds": [
+        "x_medicine_chest_sledge_case"
+      ],
+      "dated": "Undated photograph of an object of the 1910 expedition"
+    },
+    {
+      "exhibitId": "scott_party_at_pole_1912",
+      "kind": "PHOTOGRAPH",
+      "provenance": "ARCHIVAL",
+      "title": "Scott's party at the South Pole",
+      "caption": "Scott's polar party at the Pole, 18 January 1912, from left to right Oates (standing), Bowers (sitting), Scott (standing in front of the Union Jack), Wilson (sitting), Evans (standing). Bowers took it, using a piece of string to work the shutter.",
+      "dated": "18 January 1912",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/scott-party-at-pole-1912.jpg",
+        "width": 1280,
+        "height": 905,
+        "credit": "Henry Bowers, as published in Scott's Last Expedition (1913); via Wikimedia Commons",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Scott's_party_at_the_South_Pole.jpg"
+      },
+      "sourceIds": [
+        "commons_scotts_party_at"
+      ]
+    },
+    {
+      "exhibitId": "map_shackleton_general_1909",
+      "kind": "MAP",
+      "provenance": "ARCHIVAL",
+      "title": "General Map showing the Explorations and Surveys of the Expedition, 1907-09",
+      "caption": "Shackleton's map of 1909, the best the party had of this ground: 'General Map showing the Explorations and Surveys of the Expedition, 1907-09', Geographical Journal (Royal Geographical Society, 1909). Nothing on it is from 1911 or 1912.",
+      "dated": "1909",
+      "afterTheFact": false,
+      "image": {
+        "file": "exhibits/terra_nova_1912/shackleton-general-map-1909.jpg",
+        "width": 4000,
+        "height": 3920,
+        "credit": "Ernest Henry Shackleton, Geographical Journal, 1909; Library of Congress, Geography and Map Division",
+        "license": "Free to use and reuse (Library of Congress Geography and Map Division; no Rights Advisory statement on the record)",
+        "pageUrl": "https://www.loc.gov/item/2002624045/"
+      },
+      "georeference": {
+        "lon": [
+          0.02508777474,
+          -0.0008430077081,
+          130.3649443
+        ],
+        "lat": [
+          -0.0002407688975,
+          -0.006084619905,
+          -66.83570662
+        ],
+        "controlPoints": 8,
+        "rmsMetres": 2620,
+        "polar": {
+          "up": 170,
+          "x": [
+            0.6510738559,
+            -0.1183067788,
+            -874.4746357
+          ],
+          "y": [
+            -0.1167871446,
+            -0.6594459834,
+            2678.945706
+          ]
+        },
+        "neatline": [
+          262,
+          266,
+          1910,
+          3470
+        ]
+      },
+      "sourceIds": [
+        "loc"
+      ]
+    },
+    {
+      "exhibitId": "table_days_feb",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The log, 18 to 23 February",
+      "caption": "From Scott's journal, Scott's Last Expedition (1913), entries of 18 to 23 February 1912, in his words and units (degrees Fahrenheit; miles as he printed them, without units).",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Temp. °F",
+          "Miles",
+          "Surface, wind"
+        ],
+        "rows": [
+          [
+            "18 Feb",
+            "-5.5° (R. 32)",
+            "",
+            "\"At Shambles Camp\""
+          ],
+          [
+            "19 Feb",
+            "-16° lunch; -17° night",
+            "4.6",
+            "\"soft loose sandy snow\"; \"like pulling over desert sand\""
+          ],
+          [
+            "20 Feb",
+            "",
+            "7",
+            "Desolation Camp; \"ski tracks pretty plain\""
+          ],
+          [
+            "21 Feb",
+            "-9 1/2° lunch; -11° supper",
+            "8 1/2",
+            "\"we can't go on like this\""
+          ],
+          [
+            "22 Feb",
+            "",
+            "",
+            "\"very fresh from the S.E.\"; \"strong surface drift\""
+          ],
+          [
+            "23 Feb",
+            "",
+            "8.2 in 7 hours",
+            "\"we can do 10 to 12 on this surface\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_days_late",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The log, 24 February to 2 March",
+      "caption": "From Scott's journal, Scott's Last Expedition (1913), entries of 24 February to 2 March 1912, in his words and units (degrees Fahrenheit; miles as he printed them, without units).",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Temp. °F",
+          "Miles",
+          "Surface, wind"
+        ],
+        "rows": [
+          [
+            "24 Feb",
+            "-17° (R. 38)",
+            "4 1/2 + 4",
+            "\"loose ice crystals spoiling surface\""
+          ],
+          [
+            "25 Feb",
+            "-20° (R. 39)",
+            "11.4",
+            "\"the first double figure of steady dragging\""
+          ],
+          [
+            "26 Feb",
+            "-21°",
+            "11 1/2 in 9 hours",
+            "\"Very cold nights now\""
+          ],
+          [
+            "27 Feb",
+            "-33° on getting up; -37° min.; -32° camp",
+            "12.2",
+            "\"Desperately cold\"; \"absolutely calm to-night\""
+          ],
+          [
+            "28 Feb",
+            "below -40° night; -32° start",
+            "11 1/2",
+            "\"slight north-westerly breeze--blighting\""
+          ],
+          [
+            "29 Feb",
+            "-37.5° min.; -30° on getting up",
+            "11 1/2",
+            "\"north-west wind, force 4\""
+          ],
+          [
+            "1 Mar",
+            "-41.5° min.",
+            "6 by lunch",
+            "\"Cloudless\"; \"light airs come from the north\""
+          ],
+          [
+            "2 Mar",
+            "below -40° night",
+            "close on 10",
+            "\"dark overcast weather\"; \"strong wind and full sail\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_days_mar",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The log, 3 to 10 March",
+      "caption": "From Scott's journal, Scott's Last Expedition (1913), entries of 3 to 10 March 1912, in his words and units (degrees Fahrenheit; miles as he printed them, without units). A blank cell is a figure the entries used here do not give.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Temp. °F",
+          "Miles",
+          "Surface, wind"
+        ],
+        "rows": [
+          [
+            "3 Mar",
+            "",
+            "4 1/2 in 4 1/4 hours (R. 46)",
+            "\"woolly crystals\"; \"impossible friction\""
+          ],
+          [
+            "4 Mar",
+            "\"on the -20°\"",
+            "3 1/2 in 4 1/2 hours",
+            "\"sandy frostrime\"; \"Sun shining brightly\""
+          ],
+          [
+            "5 Mar",
+            "",
+            "9 1/2",
+            "\"with help of wind\""
+          ],
+          [
+            "6 Mar",
+            "",
+            "6 1/2 (R. 49)",
+            ""
+          ],
+          [
+            "7 Mar",
+            "",
+            "just over 4 in 4 1/2 hours",
+            ""
+          ],
+          [
+            "8 Mar",
+            "",
+            "4 1/2 by lunch",
+            ""
+          ],
+          [
+            "10 Mar",
+            "",
+            "half an hour",
+            "calm, then wind from W.N.W.; \"blizzard camp\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_depots",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The depots down the Barrier",
+      "caption": "Each depot as Scott's journal records it laid on the way south and found on the way home, in his words: Scott's Last Expedition (1913), entries of 17 February 1911 to 10 March 1912.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Depot",
+          "Lat.",
+          "Laid",
+          "Found"
+        ],
+        "rows": [
+          [
+            "Southern Barrier",
+            "82° 47'",
+            "1 Dec 1911",
+            "24 Feb: \"store in order except shortage oil\""
+          ],
+          [
+            "Middle Barrier",
+            "81° 35'",
+            "26 Nov 1911",
+            "1 Mar: \"a shortage of oil\""
+          ],
+          [
+            "Mt. Hooper",
+            "80° 32' (the cairn); Camp 17, 80° 35'",
+            "21 Nov 1911",
+            "9 Mar: \"Shortage on our allowance all round\""
+          ],
+          [
+            "One Ton",
+            "79° 29'",
+            "17 Feb 1911",
+            "the next depot"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_in_hand",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Food and fuel in hand, to 2 March",
+      "caption": "What Scott's journal says of food, fuel and the distance to the next depot, 24 February to 2 March 1912, in his words: Scott's Last Expedition (1913). Distances as he printed them, without units.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "In hand, to go"
+        ],
+        "rows": [
+          [
+            "24 Feb",
+            "\"ten full days' provision\"; \"less than 70 miles to go\""
+          ],
+          [
+            "26 Feb",
+            "\"Fuel is woefully short\"; \"Only 43 miles from the next depôt\""
+          ],
+          [
+            "27 Feb",
+            "\"31 miles to depot, 3 days' fuel at a pinch, and 6 days' food\""
+          ],
+          [
+            "29 Feb",
+            "\"exactly 13 miles\"; \"The oil will just about spin out\""
+          ],
+          [
+            "2 Mar",
+            "oil \"can scarce carry us to the next depot\" (71 miles away)"
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_in_hand_mar",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Food and fuel in hand, from 4 March",
+      "caption": "What Scott's journal says of food, fuel and the distance to the depot, 4 to 10 March 1912, in his words: Scott's Last Expedition (1913). Distances as he printed them, without units.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "In hand, to go"
+        ],
+        "rows": [
+          [
+            "4 Mar",
+            "\"a week's food, but only about 3 to 4 days' fuel\""
+          ],
+          [
+            "5 Mar",
+            "\"decided to take the risk of running a full ration\""
+          ],
+          [
+            "5 Mar",
+            "\"Our fuel dreadfully low\""
+          ],
+          [
+            "5 Mar",
+            "\"cocoa and pemmican solid with the chill off\""
+          ],
+          [
+            "6 Mar",
+            "spirit lamp \"a very poor substitute and we've not got much spirit\""
+          ],
+          [
+            "5 Mar",
+            "\"27 miles from depot\" (that night)"
+          ],
+          [
+            "7 Mar",
+            "\"16 from our depot\"; \"we may get to the next depot ... but not to One Ton Camp\""
+          ],
+          [
+            "8 Mar",
+            "\"8 1/2 miles from the depot\"; \"another short allowance of fuel, God help us indeed\""
+          ],
+          [
+            "10 Mar",
+            "Mt. Hooper: \"Shortage on our allowance all round\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "table_oates",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Captain Oates, as the journals record him",
+      "caption": "Oates's state in the words of Scott's journal (S), Scott's Last Expedition (1913), and once of Wilson's diary (W) as Cherry-Garrard printed it in 1922; Wilson's printed diary ends in February. Entries of 20 January to 10 March 1912 only.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Date",
+          "Noted"
+        ],
+        "rows": [
+          [
+            "20 Jan (S)",
+            "\"feeling the cold and fatigue more than most of us\""
+          ],
+          [
+            "4 Feb (W)",
+            "\"Titus' toes are blackening\""
+          ],
+          [
+            "29 Feb (S)",
+            "\"Bowers and Oates in their last new finnesko\""
+          ],
+          [
+            "2 Mar (S)",
+            "toes \"showing very bad indeed, evidently bitten by the late temperatures\""
+          ],
+          [
+            "5 Mar (S)",
+            "\"One swelled up tremendously last night and he is very lame this morning\""
+          ],
+          [
+            "6 Mar (S)",
+            "\"unable to pull, sits on the sledge when we are track-searching\""
+          ],
+          [
+            "6 Mar (S)",
+            "\"He makes no complaint, but his spirits only come up in spurts now\""
+          ],
+          [
+            "7 Mar (S)",
+            "\"One of Oates' feet ... bad this morning\""
+          ],
+          [
+            "10 Mar (S)",
+            "\"Oates' foot worse\""
+          ],
+          [
+            "10 Mar (S)",
+            "\"asked Wilson if he had a chance\"; \"Bill had to say he didn't know\""
+          ],
+          [
+            "10 Mar (S)",
+            "\"He keeps us waiting in the morning\"; \"again at lunch\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "exhibitId": "table_party",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The rest of the party",
+      "caption": "Evans's death and the state of the others in the words of Scott's journal (S), Scott's Last Expedition (1913), or Wilson's diary (W) as Cherry-Garrard printed it in 1922. Entries of 17 February to 10 March 1912 only.",
+      "sketch": {
+        "form": "TABLE",
+        "columns": [
+          "Who",
+          "Date",
+          "Noted"
+        ],
+        "rows": [
+          [
+            "Evans",
+            "17 Feb (W)",
+            "\"died without recovering consciousness that night about 10 P.M.\""
+          ],
+          [
+            "Evans",
+            "17 Feb (S)",
+            "\"Wilson thinks it certain he must have injured his brain by a fall\""
+          ],
+          [
+            "Wilson",
+            "24 Feb (S)",
+            "\"a fearful attack snow-blindness\""
+          ],
+          [
+            "All",
+            "26 Feb (S)",
+            "\"cold feet starting march, as day footgear doesn't dry at all\""
+          ],
+          [
+            "All",
+            "2 Mar (S)",
+            "\"it took 1 1/2 hours to get our foot gear on\""
+          ],
+          [
+            "Wilson",
+            "5 Mar (S)",
+            "\"of the rest of us Wilson is feeling them most\""
+          ],
+          [
+            "Wilson",
+            "8 Mar (S)",
+            "\"Wilson's feet giving trouble now\""
+          ],
+          [
+            "All",
+            "10 Mar (S)",
+            "\"our gear gets steadily more icy and difficult to manage\""
+          ],
+          [
+            "All",
+            "7 Mar (S)",
+            "\"none of us are improving\"; \"only kept going by good food\""
+          ]
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "aleph_worst_journey_world"
+      ]
+    },
+    {
+      "exhibitId": "note_road",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "Finding the road",
+      "caption": "The way home from the glacier to the cairns, from Scott's journal for 18 to 23 February 1912, Scott's Last Expedition (1913), in his words.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The road, 18 to 23 February",
+        "lines": [
+          "18 Feb, Shambles Camp: \"plenty of horsemeat\"",
+          "21 Feb: \"we passed the last pony walls\"",
+          "\"ending the march actually on our old pony-tracks\"",
+          "22 Feb: \"We lost the faint track immediately\"",
+          "23 Feb: \"Bowers took a round of angles and with help of the chart\"",
+          "\"an old double lunch cairn, the theodolite telescope confirmed it\"",
+          "\"on the regular line of cairns, with no gaps right home, I hope\""
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "note_dogs",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "The dogs",
+      "caption": "What Scott's journal says of the dogs on the way down the Barrier, 27 February to 10 March 1912, in his words: Scott's Last Expedition (1913).",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "The dogs",
+        "lines": [
+          "27 Feb: \"always discussing possibility of meeting dogs, where and when\"",
+          "7 Mar: \"We hope against hope that the dogs have been to Mt. Hooper\"",
+          "10 Mar: \"The dogs which would have been our salvation have evidently failed\"",
+          "10 Mar: \"Meares had a bad trip home I suppose\""
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    {
+      "exhibitId": "note_one_ton",
+      "kind": "DOCUMENT",
+      "provenance": "RECONSTRUCTION",
+      "title": "One Ton Camp and Hut Point",
+      "caption": "One Ton Camp as Scott's journal records it built on 17 February 1911, and the start from Hut Point on 3 November 1911: Scott's Last Expedition (1913), in his words.",
+      "sketch": {
+        "form": "NOTE",
+        "heading": "One Ton Camp, 17 February 1911",
+        "lines": [
+          "\"Stores left in depôt: Lat. 79° 29'\"",
+          "\"The depot cairn is more than 6 ft. above the surface, very solid and large\"",
+          "\"Besides the flagstaff and black flag\"",
+          "\"biscuit boxes, filled and empty, to act as reflectors\"",
+          "3 Nov 1911, Camp 1: \"A keen wind with some drift at Hut Point, but we sailed away in detachments\""
+        ]
+      },
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    }
+  ],
+  "weather": [
+    {
+      "weatherId": "wx_22feb",
+      "title": "22 February: wind from the south-east, and drift",
+      "basis": "OBSERVED",
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ],
+      "frames": [
+        {
+          "label": "22 February",
+          "systems": [
+            {
+              "systemId": "wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": -83.45,
+                  "lon": 171
+                },
+                {
+                  "lat": -82.85,
+                  "lon": 170.95
+                }
+              ],
+              "widthKm": 40,
+              "headingDeg": 315,
+              "label": "Very fresh from the S.E."
+            },
+            {
+              "systemId": "drift",
+              "kind": "SNOW",
+              "intensity": "MODERATE",
+              "path": [
+                {
+                  "lat": -83.45,
+                  "lon": 171
+                },
+                {
+                  "lat": -82.85,
+                  "lon": 170.95
+                }
+              ],
+              "widthKm": 28,
+              "label": "Strong surface drift"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weatherId": "wx_cold",
+      "title": "27 February to 2 March: the cold days before the Middle Barrier Depot",
+      "basis": "OBSERVED",
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ],
+      "frames": [
+        {
+          "label": "27 February: fine, clear, calm at night",
+          "systems": [
+            {
+              "systemId": "clear",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -82.1,
+                "lon": 171.1
+              },
+              "radiusKm": 25,
+              "label": "Still fine clear weather; absolutely calm"
+            }
+          ]
+        },
+        {
+          "label": "28 February: a slight north-westerly breeze",
+          "systems": [
+            {
+              "systemId": "air",
+              "kind": "WIND",
+              "intensity": "LIGHT",
+              "position": {
+                "lat": -81.95,
+                "lon": 171.2
+              },
+              "radiusKm": 22,
+              "headingDeg": 135,
+              "label": "Slight north-westerly breeze"
+            }
+          ]
+        },
+        {
+          "label": "29 February: north-west wind, force 4",
+          "systems": [
+            {
+              "systemId": "air",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -81.8,
+                "lon": 171.2
+              },
+              "radiusKm": 22,
+              "headingDeg": 135,
+              "label": "North-west wind, force 4"
+            }
+          ]
+        },
+        {
+          "label": "1 March, by the Middle Barrier Depot",
+          "systems": [
+            {
+              "systemId": "clear",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -81.63,
+                "lon": 170.9
+              },
+              "radiusKm": 25,
+              "label": "Cloudless"
+            },
+            {
+              "systemId": "air",
+              "kind": "WIND",
+              "intensity": "LIGHT",
+              "position": {
+                "lat": -81.63,
+                "lon": 170.85
+              },
+              "radiusKm": 20,
+              "headingDeg": 180,
+              "label": "Light airs from the north"
+            }
+          ]
+        },
+        {
+          "label": "Night of 1 March, and 2 March",
+          "systems": [
+            {
+              "systemId": "overcast",
+              "kind": "CLOUD",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": -81.5,
+                "lon": 170.7
+              },
+              "radiusKm": 28,
+              "label": "Dark overcast weather"
+            },
+            {
+              "systemId": "air",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -81.45,
+                "lon": 170.65
+              },
+              "radiusKm": 22,
+              "label": "Strong wind; full sail"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weatherId": "wx_4mar",
+      "title": "4 March: sun, and sandy frostrime",
+      "basis": "OBSERVED",
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ],
+      "frames": [
+        {
+          "label": "4 March, between the Middle Barrier and Mount Hooper depots",
+          "systems": [
+            {
+              "systemId": "sun",
+              "kind": "FAIR",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -81.2,
+                "lon": 170.35
+              },
+              "radiusKm": 25,
+              "label": "Sun shining brightly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "weatherId": "wx_10mar",
+      "title": "10 March: the wind from W.N.W., and the blizzard camp",
+      "basis": "OBSERVED",
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ],
+      "frames": [
+        {
+          "label": "Breakfast, 10 March: calm",
+          "systems": []
+        },
+        {
+          "label": "Breaking camp: wind from W.N.W.",
+          "systems": [
+            {
+              "systemId": "wind",
+              "kind": "WIND",
+              "intensity": "MODERATE",
+              "position": {
+                "lat": -80.57,
+                "lon": 169.71
+              },
+              "radiusKm": 14,
+              "headingDeg": 112.5,
+              "label": "Wind from W.N.W."
+            }
+          ]
+        },
+        {
+          "label": "The rest of the day: blizzard camp (R. 52)",
+          "systems": [
+            {
+              "systemId": "wind",
+              "kind": "WIND",
+              "intensity": "HEAVY",
+              "position": {
+                "lat": -80.565,
+                "lon": 169.7
+              },
+              "radiusKm": 18,
+              "headingDeg": 112.5,
+              "label": "Blizzard camp, wind quite foul"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "decisionGate": {
+    "prompt": "Sir, Captain Oates has as good as asked for advice. What are your orders?",
+    "choices": [
+      {
+        "choiceId": "march_together",
+        "label": "Urge Oates to march as long as he can, go on together, and have Wilson hand each man the means of ending his troubles",
+        "rationale": "Oates cannot pull and his foot is worse. The allowance was short all round at Mount Hooper, the fuel is low, and the next food is at One Ton Camp. Wilson has been doctoring his feet.",
+        "isHistorical": true,
+        "outcome": "This is what Scott did. 'Nothing could be said but to urge him to march as long as he could,' he wrote. He 'practically ordered' Wilson to hand over the means of ending their troubles, so that any of them might know how: each had thirty opium tabloids, and Wilson was left with a tube of morphine. After the forenoon's march that day Scott reckoned seven days' food and about 55 miles to One Ton that night: '6 × 7 = 42', thirteen miles short even if things got no worse. They made 6.9 miles that day; next day Scott wrote that Oates's hands as well as his feet were pretty well useless. At lunch on the 14th or 15th Oates said he could not go on and proposed to be left in his sleeping-bag; 'that we could not do', and he came on. In the entry he headed 16 or 17 March Scott wrote that the morning before, in a blizzard, Oates had said 'I am just going outside and may be some time', and that they had not seen him since.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition"
+        ]
+      },
+      {
+        "choiceId": "leave_oates",
+        "label": "Leave Oates in this camp, and march for One Ton with three",
+        "rationale": "Oates cannot pull, and he keeps the party waiting each morning until the warmth of breakfast is partly lost, and again at lunch. The allowance was short all round at Mount Hooper, and the next food is at One Ton Camp.",
+        "isHistorical": false,
+        "outcome": "The record does not show this course weighed on 11 March: it is posed by this project. Oates himself proposed it at lunch on the 14th or 15th, Scott recorded, and 'that we could not do'. Of Edgar Evans, Scott wrote later that 'the safety of the remainder seemed to demand his abandonment', but that he died first, and they did not leave him till two hours after his death. In a letter that Cherry-Garrard prints he wrote 'We could have come through had we neglected the sick': that is Scott's own judgement. After Oates's death the three got within 11 miles of the depot and were held in the tent by a blizzard. No named author assesses what three men leaving Oates on 11 March would have met: the outcome is unknowable.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world"
+        ]
+      },
+      {
+        "choiceId": "wait_dogs",
+        "label": "Lie up in this camp and wait for the dogs to come south",
+        "rationale": "The party has talked of meeting the dogs, and hoped against hope that they had been to Mount Hooper. Oates cannot pull, and the allowance was short all round at Mount Hooper.",
+        "isHistorical": false,
+        "outcome": "The record does not show this course weighed: it is posed by this project. No dogs were coming. Cherry-Garrard and Dimitri had reached One Ton with the dogs on 4 March (by Atkinson's report; the night of the 3rd by Cherry-Garrard's), and on 10 March, after six days there of which Cherry-Garrard says the weather made travelling south on four either impossible or hopeless for seeing another party, depoted two weeks' provisions and started back. They reached Hut Point on 16 March and reported no sign of the polar party. Atkinson and Keohane started south on 26 March and turned back near Corner Camp on the 30th. On 19 March Scott recorded two days' food but barely a day's fuel. No named author assesses what lying up on 11 March would have brought: the outcome is unknowable.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world",
+          "archive_scotts_last_expedition"
+        ]
+      }
+    ],
+    "historicalOutcome": "Scott urged Oates to march as long as he could, and had Wilson hand over the means of ending their troubles: thirty opium tabloids each, and a tube of morphine. At lunch on the 14th or 15th Oates proposed to be left in his sleeping-bag, and the others would not. The next morning, in a blizzard, he said 'I am just going outside and may be some time', and went out; Scott's entry telling it is headed 16 or 17 March. He was not seen again. At No. 14 pony camp, two pony marches from One Ton, they left the theodolite, a camera and Oates's sleeping-bags, and kept the diaries and the geological specimens 'carried at Wilson's special request'. They got within 11 miles of the depot and were held in the tent by a blizzard; Scott's last entry is dated 29 March. He wrote to Barrie that they had intended to finish themselves when things proved like this, but had decided to die naturally in the track. The search party found the tent eleven miles due south of One Ton on 12 November 1912, with the bodies of Scott, Wilson and Bowers in it. Two days later it found Oates's sleeping-bag on the old pony walls, 26 miles from One Ton; a further search found no body.",
+    "sourceIds": [
+      "aleph_scotts_last_expedition",
+      "aleph_worst_journey_world",
+      "archive_scotts_last_expedition"
+    ],
+    "groundTruth": [
+      {
+        "believed": "The dogs, hoped for at Mount Hooper, had evidently failed.",
+        "actual": "Cherry-Garrard and Dimitri had waited at One Ton with the dogs since 4 March (the night of the 3rd by Cherry-Garrard), through weather that on four days of six, he says, made travelling south impossible or hopeless for seeing another party, and on 10 March depoted two weeks' provisions and turned for home. Atkinson wrote that the dogs were meant merely to hasten the party's return, by no means as a relief, and Cherry-Garrard's orders said Scott wanted the dogs not risked; Turney (2017) quotes orders in Wilson's sketchbook to try to meet the party about 1 March in 82 degrees or 82 degrees 30 minutes south.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world",
+          "archive_scotts_last_expedition",
+          "cambridge_c_s_m"
+        ]
+      },
+      {
+        "believed": "Oil was short at the Southern Barrier, Middle Barrier and Mount Hooper depots, and nobody could say why.",
+        "actual": "In his Message to the Public Scott wrote of 'a shortage of fuel in our depots for which I cannot account'. The 1913 editor, citing Atkinson, put it down to volatile oil escaping through the stoppers, whose leather washers had perished in the great cold, and Cherry-Garrard to the perishing of the washers. The editor's note adds from Atkinson that of eight tins put out in September 1911 for a Cape Crozier depot, three were found empty in December 1912.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world"
+        ]
+      },
+      {
+        "believed": "At Mount Hooper the allowance was short all round, and the next depot was One Ton Camp.",
+        "actual": "After the forenoon's march that day Scott reckoned seven days' food and about 55 miles to One Ton that night: six miles a day for seven days made 42, thirteen miles short even if things got no worse. They made 6.9 miles that day. They got within 11 miles of the depot and were held in the tent by a blizzard; by the Message to the Public they had fuel for one last meal and food for two days. Scott's last entry, of 29 March, still gives the depot as 11 miles away.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world"
+        ]
+      },
+      {
+        "believed": "None of them had expected such low temperatures.",
+        "actual": "Simpson (1919) judged the temperatures the polar party met abnormally low. Fogt and others (2017) found late February and March 1912 unusual but not record cold. Cherry-Garrard (1922) came to think such conditions normal.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world",
+          "archive_g_c_simpson",
+          "eprints_exceptional_summer_during"
+        ]
+      },
+      {
+        "believed": "Oates had asked Wilson if he had a chance, and Wilson had to say he did not know.",
+        "actual": "At lunch on the 14th or 15th Oates proposed to be left in his sleeping-bag. The next morning he walked out into a blizzard. The search party's note put his death about 18 miles south of the last tent; his sleeping-bag was found on the old pony walls 26 miles from One Ton, the theodolite inside it.",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "aleph_worst_journey_world"
+        ]
+      }
+    ],
+    "groundTruthMap": {
+      "mapState": {
+        "center": {
+          "lat": -79.2,
+          "lon": 169.4
+        },
+        "zoom": 2.4,
+        "overlayType": "NONE",
+        "crosshairTarget": {
+          "lat": -79.67,
+          "lon": 169.52,
+          "label": "The last tent"
+        }
+      },
+      "corrections": [
+        {
+          "featureId": "depot_one_ton",
+          "verdict": "AS_PLOTTED",
+          "note": "Cherry-Garrard and Dimitri waited here with the dogs from 4 to 10 March and left two weeks' provisions; Atkinson wrote that One Ton then held man provisions for five men for over a month.",
+          "sourceIds": [
+            "archive_scotts_last_expedition"
+          ]
+        },
+        {
+          "featureId": "camp_blizzard",
+          "verdict": "AS_PLOTTED",
+          "note": "After the discussion on 11 March the party marched on, and made 6.9 miles that day.",
+          "sourceIds": [
+            "aleph_scotts_last_expedition"
+          ]
+        },
+        {
+          "featureId": "depot_hooper",
+          "verdict": "AS_PLOTTED",
+          "note": "The 1913 editor, citing Atkinson, put the shortages down to oil escaping through stoppers whose leather washers had perished; Scott wrote he could not account for them.",
+          "sourceIds": [
+            "aleph_scotts_last_expedition"
+          ]
+        }
+      ],
+      "unplotted": [
+        {
+          "featureId": "gt_last_tent",
+          "kind": "WORKS",
+          "label": "The last tent, found 12 November 1912",
+          "allegiance": "FRIENDLY",
+          "confidence": "CONFIRMED",
+          "work": {
+            "kind": "TENT",
+            "basis": "RECONSTRUCTED"
+          },
+          "position": {
+            "lat": -79.67,
+            "lon": 169.52
+          },
+          "overlays": [],
+          "note": "Found eleven miles due south of One Ton Depot, with the bodies of Scott, Wilson and Bowers.",
+          "sourceIds": [
+            "archive_scotts_last_expedition"
+          ]
+        },
+        {
+          "featureId": "gt_oates_bag",
+          "kind": "SITE",
+          "label": "Oates's sleeping-bag",
+          "allegiance": "FRIENDLY",
+          "confidence": "PROBABLE",
+          "position": {
+            "lat": -79.917,
+            "lon": 169.67
+          },
+          "overlays": [],
+          "note": "Found on 14 November 1912 on the old pony walls 26 miles from One Ton, with the theodolite inside.",
+          "sourceIds": [
+            "aleph_worst_journey_world"
+          ]
+        },
+        {
+          "featureId": "gt_atkinson_turn",
+          "kind": "SITE",
+          "label": "Atkinson turns back, 30 March",
+          "allegiance": "FRIENDLY",
+          "confidence": "PROBABLE",
+          "position": {
+            "lat": -78.0333,
+            "lon": 169
+          },
+          "overlays": [],
+          "note": "Atkinson and Keohane, out from Hut Point on 26 March, turned back near Corner Camp and left most of a week's provisions there.",
+          "sourceIds": [
+            "archive_scotts_last_expedition"
+          ]
+        }
+      ]
+    }
+  },
+  "replay": {
+    "title": "Eleven miles from One Ton",
+    "otherwise": {
+      "text": "The order Scott gave on the morning of 11 March was to urge Oates to march as long as he could, and to go on together. He also had Wilson hand each man the means of ending his troubles. This telling follows that order because the record is of it; what the others would have brought is not known.",
+      "sourceIds": [
+        "aleph_scotts_last_expedition"
+      ]
+    },
+    "forces": [
+      {
+        "forceId": "party",
+        "label": "Scott's party",
+        "allegiance": "FRIENDLY",
+        "kind": "SLEDGE_PARTY",
+        "strength": 4,
+        "counted": "men",
+        "members": [
+          "Scott",
+          "Wilson",
+          "Bowers",
+          "Oates"
+        ],
+        "position": {
+          "lat": -80.4827,
+          "lon": 169.6567
+        },
+        "featureId": "camp_blizzard",
+        "sourceIds": [
+          "aleph_worst_journey_world",
+          "aleph_scotts_last_expedition",
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "forceId": "dogs",
+        "label": "Cherry-Garrard and Dimitri",
+        "allegiance": "FRIENDLY",
+        "kind": "DOG_TEAM",
+        "counted": "teams",
+        "position": {
+          "lat": -79.4793,
+          "lon": 169.6958
+        },
+        "sourceIds": [
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "forceId": "atk",
+        "label": "Atkinson and Keohane",
+        "allegiance": "FRIENDLY",
+        "kind": "SLEDGE_PARTY",
+        "strength": 2,
+        "counted": "men",
+        "members": [
+          "Atkinson",
+          "Keohane"
+        ],
+        "sourceIds": [
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "forceId": "mules",
+        "label": "Wright's mule party",
+        "allegiance": "FRIENDLY",
+        "kind": "PONIES",
+        "strength": 7,
+        "counted": "mules",
+        "sourceIds": [
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "forceId": "search_dogs",
+        "label": "Atkinson's dog teams",
+        "allegiance": "FRIENDLY",
+        "kind": "DOG_TEAM",
+        "strength": 2,
+        "counted": "teams",
+        "sourceIds": [
+          "archive_scotts_last_expedition"
+        ]
+      }
+    ],
+    "works": [
+      {
+        "workId": "hooper_depot",
+        "kind": "DEPOT",
+        "label": "Mount Hooper Depot",
+        "allegiance": "FRIENDLY",
+        "basis": "RECONSTRUCTED",
+        "position": {
+          "lat": -80.4992,
+          "lon": 169.6714
+        },
+        "featureId": "depot_hooper",
+        "sourceIds": [
+          "aleph_scotts_last_expedition"
+        ]
+      },
+      {
+        "workId": "one_ton",
+        "kind": "DEPOT",
+        "label": "One Ton Depot",
+        "allegiance": "FRIENDLY",
+        "basis": "RECONSTRUCTED",
+        "position": {
+          "lat": -79.4833,
+          "lon": 169.6658
+        },
+        "featureId": "depot_one_ton",
+        "sourceIds": [
+          "aleph_scotts_last_expedition",
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "workId": "corner_depot",
+        "kind": "DEPOT",
+        "label": "Atkinson's depot near Corner Camp, 30 March",
+        "allegiance": "FRIENDLY",
+        "basis": "RECONSTRUCTED",
+        "position": {
+          "lat": -78.0208,
+          "lon": 169.0759
+        },
+        "unbuilt": true,
+        "sourceIds": [
+          "archive_scotts_last_expedition"
+        ]
+      },
+      {
+        "workId": "cairn",
+        "kind": "CAIRN",
+        "label": "Cairn over the tent, 12 November 1912",
+        "allegiance": "FRIENDLY",
+        "basis": "RECONSTRUCTED",
+        "position": {
+          "lat": -79.6609,
+          "lon": 169.5162
+        },
+        "unbuilt": true,
+        "sourceIds": [
+          "aleph_worst_journey_world"
+        ]
+      }
+    ],
+    "ground": {
+      "note": "The return line is the 1913 Track Chart of Main Southern Journey's own, traced and georeferenced to about 5 km; camps and depots are placed as each shot's references say.",
+      "marks": [
+        {
+          "shape": "LINE",
+          "points": [
+            {
+              "lat": -80.4827,
+              "lon": 169.6567
+            },
+            {
+              "lat": -80.3854,
+              "lon": 169.5701
+            },
+            {
+              "lat": -80.2716,
+              "lon": 169.5538
+            },
+            {
+              "lat": -80.1578,
+              "lon": 169.5379
+            },
+            {
+              "lat": -80.044,
+              "lon": 169.5224
+            },
+            {
+              "lat": -79.9303,
+              "lon": 169.5072
+            },
+            {
+              "lat": -79.8165,
+              "lon": 169.4924
+            },
+            {
+              "lat": -79.7212,
+              "lon": 169.5071
+            },
+            {
+              "lat": -79.6609,
+              "lon": 169.5162
+            }
+          ],
+          "label": "Return track, 1913 Track Chart",
+          "allegiance": "NEUTRAL"
+        }
+      ],
+      "sourceIds": [
+        "commons_track_chart_main"
+      ]
+    },
+    "scenes": [
+      {
+        "title": "The day before",
+        "when": "10 March 1912",
+        "frame": {
+          "center": {
+            "lat": -79.9891,
+            "lon": 169.5151
+          },
+          "spanKm": 160
+        },
+        "shots": [
+          {
+            "when": "10 March",
+            "text": "The day before the order, the dogs were at One Ton Depot. That morning Cherry-Garrard and Dimitri left two weeks' provisions there for the polar party, and started back for Hut Point.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              },
+              {
+                "kind": "CAMP",
+                "force": "dogs",
+                "start": 0,
+                "end": 0.3
+              },
+              {
+                "kind": "LEAVE",
+                "force": "dogs",
+                "to": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "start": 0.35
+              }
+            ],
+            "caveat": "Atkinson's report has the dogs reach One Ton on the morning of 4 March; Cherry-Garrard, on the night of the 3rd. Cherry-Garrard says that on four of his six days there the weather made travelling south impossible, or the chance of seeing another party nil, and that he decided to remain at the depot. Atkinson writes that Scott had given strict injunctions that the dogs should not be risked in any way, and that the dogs were meant merely to hasten the party's return, by no means as a relief; Turney (2017) quotes orders in Wilson's sketchbook to try to meet the party about 1 March in 82° or 82° 30'. That day the polar party, beyond Mount Hooper, broke camp into a W.N.W. wind and had to camp again in it: that is where the order was given.",
+            "conditions": [],
+            "sourceIds": [
+              "archive_scotts_last_expedition",
+              "aleph_worst_journey_world",
+              "cambridge_c_s_m",
+              "aleph_scotts_last_expedition"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Seven days' food",
+        "when": "11 to 14 March 1912",
+        "frame": {
+          "center": {
+            "lat": -80.3935,
+            "lon": 169.5713
+          },
+          "spanKm": 50
+        },
+        "shots": [
+          {
+            "when": "11 March",
+            "text": "After breakfast they discussed Oates's case; he practically asked for advice, and nothing could be said but to urge him to march as long as he could. Scott practically ordered Wilson to hand over the means of ending their troubles: thirty opium tabloids apiece, and a tube of morphine left to Wilson.",
+            "events": [
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Oates",
+                "fate": "FROSTBITTEN",
+                "start": 0.04
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.1
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -80.4827,
+                  "lon": 169.6567
+                },
+                "text": "30 opium tabloids apiece",
+                "start": 0.5
+              }
+            ],
+            "caveat": "Scott: \"Wilson had no choice between doing so and our ransacking the medicine case.\" The roster shows what the diaries had recorded before the order: Oates's toes very bad on 2 March, \"evidently bitten by the late temperatures\", as Scott judged; on 6 March he was unable to pull. Edgar Evans had died on the night of 17 February, so the party is four. Camps are placed by Scott's running distances to One Ton (79° 29' S), measured back along the 1913 Track Chart's line (traced and fitted to about 5 km); the track between them is a reconstruction.",
+            "conditions": [
+              "OVERCAST"
+            ],
+            "frame": {
+              "center": {
+                "lat": -80.4827,
+                "lon": 169.6567
+              },
+              "spanKm": 25
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition",
+              "aleph_worst_journey_world"
+            ]
+          },
+          {
+            "when": "11 March",
+            "text": "Under a sky so overcast that they lost the tracks, they dragged 3.1 miles by lunch. Scott did the sum: seven days' food, and about fifty-five miles from One Ton that night; six times seven is forty-two, thirteen miles short, even if things got no worse.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -80.4316,
+                  "lon": 169.6112
+                },
+                "pace": "HAUL",
+                "end": 0.4
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.4,
+                "end": 0.5
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -80.3935,
+                  "lon": 169.5713
+                },
+                "pace": "HAUL",
+                "start": 0.5,
+                "end": 0.9
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.9
+              }
+            ],
+            "caveat": "Scott: \"terribly heavy dragging\", and \"6 miles is about the limit of our endurance now, if we get no help from wind or surfaces\". The next day's entry gives 6.9 miles for the day. The lunch halt is placed 3.1 miles on from R. 52, and R. 53 fifty-five miles from One Ton.",
+            "conditions": [
+              "OVERCAST"
+            ],
+            "gauges": [
+              {
+                "label": "Food (days)",
+                "value": 7,
+                "max": 7,
+                "unit": "days' food",
+                "low": 3
+              },
+              {
+                "label": "To the next depot",
+                "value": 55,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "12 March",
+            "text": "They had made 6.9 miles, under the average they needed, and Oates was not pulling much: now his hands as well as his feet were pretty well useless. That night, Scott reckoned, they would be forty-seven miles from the depot: \"I doubt if we can possibly do it.\"",
+            "events": [
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Oates",
+                "fate": "INJURED",
+                "start": 0.15
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -80.2603,
+                  "lon": 169.5522
+                },
+                "pace": "HAUL",
+                "end": 0.88,
+                "via": [
+                  {
+                    "lat": -80.3854,
+                    "lon": 169.5701
+                  },
+                  {
+                    "lat": -80.2716,
+                    "lon": 169.5538
+                  }
+                ]
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.88
+              }
+            ],
+            "caveat": "Scott does not say what had disabled Oates's hands. He gives no reading for the 12th but \"the cold intense\"; R. 54 is placed forty-seven miles from One Ton.",
+            "conditions": [],
+            "gauges": [
+              {
+                "label": "Food (days)",
+                "clear": true
+              },
+              {
+                "label": "To the next depot",
+                "value": 47,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -80.2603,
+                "lon": 169.5522
+              },
+              "spanKm": 40
+            },
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "wilson_oates",
+              "said": "On the seventh one of his feet was very bad, and yesterday it was worse.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "13 March",
+            "text": "They woke to a strong northerly wind at thirty-seven below, and stayed in camp until two. Then they did five and a quarter miles.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0,
+                "end": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -80.1729,
+                  "lon": 169.54
+                },
+                "pace": "HAUL",
+                "start": 0.55,
+                "end": 0.92
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.92
+              }
+            ],
+            "caveat": "Scott's entry of the 14th tells the 13th: \"temp. -37°\", R. 54 until 2, then 5 1/4 miles.",
+            "elements": {
+              "temperature": {
+                "value": -37,
+                "unit": "F"
+              },
+              "wind": {
+                "fromDeg": 0
+              }
+            },
+            "conditions": [],
+            "gauges": [
+              {
+                "label": "To the next depot",
+                "clear": true
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -80.1729,
+                "lon": 169.54
+              },
+              "spanKm": 40
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "14 March",
+            "text": "In the morning they set the sail to a southerly breeze, until the wind went round to the west and blew through their wind clothes and into their mitts. By midday it was forty-three below: \"Must fight it out to the last biscuit, but can't reduce rations.\"",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -80.0418,
+                  "lon": 169.5221
+                },
+                "pace": "SAIL",
+                "end": 0.9,
+                "via": [
+                  {
+                    "lat": -80.1578,
+                    "lon": 169.5379
+                  }
+                ]
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.9
+              }
+            ],
+            "caveat": "Scott gives the shift as \"W. by S. or W.S.W.\", and at midday \"the wind strong\". He gives no mileage for the day: the camp is placed halfway between the camp of the 13th and No. 14 pony camp.",
+            "elements": {
+              "temperature": {
+                "value": -43,
+                "unit": "F"
+              },
+              "wind": {
+                "fromDeg": 247.5
+              }
+            },
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -80.0418,
+                "lon": 169.5221
+              },
+              "spanKm": 40
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Oates",
+        "when": "14 to 17 March 1912",
+        "frame": {
+          "center": {
+            "lat": -79.9106,
+            "lon": 169.5046
+          },
+          "spanKm": 30
+        },
+        "shots": [
+          {
+            "when": "14 or 15 March",
+            "text": "At lunch Oates said he could not go on, and proposed that they leave him in his sleeping-bag. That they could not do, and they induced him to come on for the afternoon march.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -79.9106,
+                  "lon": 169.5046
+                },
+                "pace": "HAUL",
+                "start": 0.4,
+                "end": 0.9,
+                "via": [
+                  {
+                    "lat": -79.9303,
+                    "lon": 169.5072
+                  }
+                ]
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.9
+              }
+            ],
+            "caveat": "Scott's entry headed \"March 16 or 17\" dates the lunch \"the day before yesterday\". The camp of that night is drawn at No. 14 pony camp, where his next entry was written; whether they moved in between is not recorded.",
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "15 or 16 March",
+            "text": "Oates slept through the night hoping not to wake; but he woke in the morning, and it was blowing a blizzard. He said, \"I am just going outside and may be some time.\" He went out into the blizzard, and they did not see him again.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              },
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Oates",
+                "fate": "DIED",
+                "start": 0.75
+              }
+            ],
+            "caveat": "Scott headed the entry that tells it \"March 16 or 17\" and wrote that he had lost track of dates; it puts Oates's going out on the morning of \"yesterday\", the day after the lunch at which he asked to be left, so the 15th or 16th by that heading. That day, it says, they had to lay up for the blizzard. Where Oates died is not known: the search party's note put it about 18 miles south of the last tent, and his sleeping-bag was found on the old pony walls 26 miles from One Ton. The cross is drawn at the camp.",
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "frame": {
+              "center": {
+                "lat": -79.9106,
+                "lon": 169.5046
+              },
+              "spanKm": 20
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition",
+              "aleph_worst_journey_world"
+            ]
+          },
+          {
+            "when": "16 or 17 March",
+            "text": "\"We knew that poor Oates was walking to his death,\" Scott wrote, \"but though we tried to dissuade him, we knew it was the act of a brave man and an English gentleman.\"",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -79.9106,
+                "lon": 169.5046
+              },
+              "spanKm": 15
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "16 or 17 March",
+            "text": "At that camp they left the theodolite, a camera and Oates's sleeping-bags. The diaries, and the geological specimens carried at Wilson's special request, stayed with them on the sledge.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -79.9106,
+                  "lon": 169.5046
+                },
+                "text": "Theodolite, camera, Oates's bags left"
+              }
+            ],
+            "caveat": "Scott gives -40° at midday on the day he wrote this entry.",
+            "elements": {
+              "temperature": {
+                "value": -40,
+                "unit": "F"
+              }
+            },
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -79.9106,
+                "lon": 169.5046
+              },
+              "spanKm": 15
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "16 March",
+            "text": "Far to the north, on the sixteenth, Cherry-Garrard and Dimitri came in to Hut Point with the dogs. They had seen no sign of the polar party.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "text": "Dogs back, 16 March: no sign of the polar party",
+                "start": 0.2
+              }
+            ],
+            "caveat": "Atkinson judged Cherry-Garrard \"quite right in everything that he did\". The dogs left One Ton on 10 March; their journey north is not drawn. The weather shown is not the polar party's: Scott records no conditions for this day by its date.",
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -78.6648,
+                "lon": 168.1522
+              },
+              "spanKm": 260
+            },
+            "sourceIds": [
+              "archive_scotts_last_expedition"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The last marches",
+        "when": "17 to 19 March 1912",
+        "frame": {
+          "center": {
+            "lat": -79.8274,
+            "lon": 169.4938
+          },
+          "spanKm": 45
+        },
+        "shots": [
+          {
+            "when": "17 and 18 March",
+            "text": "The day before, wind and drift from ahead, north-west, force four, at thirty-five below, had stopped them marching. At lunch on the eighteenth they were twenty-one miles from the depot, and Scott's right foot had gone, nearly all the toes.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0,
+                "end": 0.4
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -79.8274,
+                  "lon": 169.4938
+                },
+                "pace": "HAUL",
+                "start": 0.4,
+                "end": 0.85
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.85
+              },
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Scott",
+                "fate": "FROSTBITTEN",
+                "start": 0.9
+              }
+            ],
+            "caveat": "Scott: \"two days ago I was proud possessor of best feet.\" The lunch halt is placed twenty-one miles from One Ton; where they stopped the day before is not recorded.",
+            "elements": {
+              "temperature": {
+                "value": -35,
+                "unit": "F"
+              },
+              "wind": {
+                "fromDeg": 315,
+                "force": 4
+              }
+            },
+            "conditions": [
+              "DRIFT"
+            ],
+            "gauges": [
+              {
+                "label": "To the next depot",
+                "value": 21,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "advice": {
+              "advisorRole": "INTEL",
+              "nodeId": "wilson_party",
+              "said": "None of us is improving",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "19 March",
+            "text": "On the nineteenth they were fifteen and a half miles from the depot, with two days' food but barely a day's fuel, at forty below. That night they camped within eleven miles of it.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -79.7358,
+                  "lon": 169.5048
+                },
+                "pace": "HAUL",
+                "end": 0.45,
+                "via": [
+                  {
+                    "lat": -79.8165,
+                    "lon": 169.4924
+                  }
+                ]
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.45,
+                "end": 0.55
+              },
+              {
+                "kind": "MOVE",
+                "force": "party",
+                "to": {
+                  "lat": -79.6609,
+                  "lon": 169.5162
+                },
+                "pace": "HAUL",
+                "start": 0.55,
+                "end": 0.92,
+                "via": [
+                  {
+                    "lat": -79.7212,
+                    "lon": 169.5071
+                  }
+                ]
+              },
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0.92
+              }
+            ],
+            "caveat": "Scott: the wind \"from N. to N.W.\" The entry the book heads \"March 11\" is the 21st, as Cherry-Garrard prints it, and dates the camp \"Monday night\". The Last Camp (R. 60) is placed eleven miles from One Ton along the line; the 1913 chart draws its tent only six minutes of latitude south of One Ton.",
+            "elements": {
+              "temperature": {
+                "value": -40,
+                "unit": "F"
+              },
+              "wind": {
+                "fromDeg": 337.5
+              }
+            },
+            "conditions": [],
+            "gauges": [
+              {
+                "label": "Food (days)",
+                "value": 2,
+                "max": 7,
+                "unit": "days' food",
+                "low": 3
+              },
+              {
+                "label": "Oil",
+                "value": 1,
+                "max": 4,
+                "unit": "days' fuel",
+                "low": 2
+              },
+              {
+                "label": "To the next depot",
+                "value": 11,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -79.7358,
+                "lon": 169.5048
+              },
+              "spanKm": 40
+            },
+            "advice": {
+              "advisorRole": "LOGISTICS",
+              "nodeId": "bowers_stores",
+              "said": "That day our fuel was dreadfully low.",
+              "verdict": "BORNE_OUT"
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition",
+              "aleph_worst_journey_world"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The last camp",
+        "when": "20 to 23 March 1912",
+        "frame": {
+          "center": {
+            "lat": -79.6609,
+            "lon": 169.5162
+          },
+          "spanKm": 12
+        },
+        "shots": [
+          {
+            "when": "20 to 21 March",
+            "text": "On the twentieth they had fuel for two cups of tea apiece and bare food for two days. A severe blizzard held them in the tent, and Wilson and Bowers were to go to the depot for fuel: a forlorn hope.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "caveat": "From the 21st, Scott wrote on the 29th, a continuous gale blew from W.S.W. and S.W.",
+            "elements": {
+              "wind": {
+                "fromDeg": 236.25
+              }
+            },
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "gauges": [
+              {
+                "label": "Food (days)",
+                "value": 2,
+                "max": 7,
+                "unit": "days' food",
+                "low": 3
+              },
+              {
+                "label": "To the next depot",
+                "value": 11,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "sourceIds": [
+              "aleph_scotts_last_expedition",
+              "aleph_worst_journey_world"
+            ]
+          },
+          {
+            "when": "22 and 23 March",
+            "text": "The blizzard was as bad as ever, and Wilson and Bowers could not start. There was no fuel, and Scott wrote of \"only one or two of food left\".",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "elements": {
+              "wind": {
+                "fromDeg": 236.25
+              }
+            },
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "gauges": [
+              {
+                "label": "Oil",
+                "value": 0,
+                "max": 4,
+                "unit": "days' fuel",
+                "low": 2
+              },
+              {
+                "label": "Food (days)",
+                "clear": true
+              },
+              {
+                "label": "To the next depot",
+                "value": 11,
+                "max": 55,
+                "unit": "miles"
+              }
+            ],
+            "caveat": "Scott does not say one or two of what: days or meals.",
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "22 and 23 March",
+            "text": "They had decided it should be natural: they would march for the depot, with or without their effects, and die in their tracks. To Barrie, Scott wrote that they had meant to finish themselves when things proved like this, but had decided to die naturally in the track.",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "caveat": "The letter to Barrie is undated; its postscript speaks of four days of storm in the tent. On 11 March Scott had had Wilson hand over the means of ending their troubles: thirty opium tabloids apiece, and a tube of morphine left to Wilson.",
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "22 and 23 March",
+            "text": "In his Message to the Public Scott wrote that they had come within eleven miles of One Ton with fuel for one last meal and food for two days, and for four days had been unable to leave the tent. In a letter he wrote: \"We could have come through had we neglected the sick.\"",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "caveat": "The Message and the letter are undated; the Message speaks of four days in the tent, \"the gale howling about us\".",
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "sourceIds": [
+              "aleph_scotts_last_expedition",
+              "aleph_worst_journey_world"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Atkinson and Keohane",
+        "when": "26 to 30 March 1912",
+        "frame": {
+          "center": {
+            "lat": -78.7536,
+            "lon": 168.0774
+          },
+          "spanKm": 230
+        },
+        "shots": [
+          {
+            "when": "26 to 29 March",
+            "text": "At Hut Point Cherry-Garrard had collapsed, so Atkinson went south alone with Keohane. They started on the twenty-sixth, with eighteen days' food for themselves and most of a week's ration for the polar party.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "atk",
+                "from": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "to": {
+                  "lat": -78.0208,
+                  "lon": 169.0759
+                },
+                "end": 0.95
+              }
+            ],
+            "caveat": "Atkinson: Cherry-Garrard collapsed on the third day after his return, with an over-strained heart. Their track and pace are a reconstruction; Atkinson gives the start, and Corner Camp as the place he turned back. The weather shown is not the polar party's, which lay in the gale throughout.",
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -78.6648,
+                "lon": 168.1522
+              },
+              "spanKm": 150
+            },
+            "sourceIds": [
+              "archive_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "29 March",
+            "text": "At the last camp the gale blew on, and outside the door of the tent it remained a scene of whirling drift. Scott's last entry is dated the twenty-ninth of March: \"It seems a pity, but I do not think I can write more.\"",
+            "events": [
+              {
+                "kind": "CAMP",
+                "force": "party",
+                "start": 0
+              }
+            ],
+            "caveat": "Every day since the 21st, he wrote, they had been ready to start for the depot, 11 miles away. Below the entry he wrote: \"For God's sake look after our people.\"",
+            "elements": {
+              "wind": {
+                "fromDeg": 236.25
+              }
+            },
+            "conditions": [
+              "BLIZZARD"
+            ],
+            "frame": {
+              "center": {
+                "lat": -79.6609,
+                "lon": 169.5162
+              },
+              "spanKm": 10
+            },
+            "sourceIds": [
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "30 March",
+            "text": "At Corner Camp, on the thirtieth, Atkinson decided to turn back. They depoted most of a week's provisions there in case the party reached it; by then he was morally certain it had perished.",
+            "events": [
+              {
+                "kind": "DIG",
+                "work": "corner_depot",
+                "start": 0.15,
+                "end": 0.4
+              },
+              {
+                "kind": "LEAVE",
+                "force": "atk",
+                "to": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "start": 0.5
+              }
+            ],
+            "caveat": "Atkinson: the depot was \"to enable them to communicate with Hut Point in case they should reach this point\".",
+            "conditions": [],
+            "frame": {
+              "center": {
+                "lat": -78.0208,
+                "lon": 169.0759
+              },
+              "spanKm": 60
+            },
+            "sourceIds": [
+              "archive_scotts_last_expedition"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "November",
+        "when": "30 October to 15 November 1912",
+        "frame": {
+          "center": {
+            "lat": -79.6609,
+            "lon": 169.5162
+          },
+          "spanKm": 12
+        },
+        "shots": [
+          {
+            "when": "30 October to 11 November",
+            "text": "In the spring a search party came south: seven mules and eight men, and two dog teams. Eleven miles due south of One Ton they found the tent, partly snowed up and looking like a cairn.",
+            "events": [
+              {
+                "kind": "ENTER",
+                "force": "mules",
+                "from": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "via": [
+                  {
+                    "lat": -79.4833,
+                    "lon": 169.6658
+                  }
+                ],
+                "to": {
+                  "lat": -79.6489,
+                  "lon": 169.4362
+                }
+              },
+              {
+                "kind": "ENTER",
+                "force": "search_dogs",
+                "from": {
+                  "lat": -77.8463,
+                  "lon": 166.6387
+                },
+                "via": [
+                  {
+                    "lat": -79.4833,
+                    "lon": 169.6658
+                  }
+                ],
+                "to": {
+                  "lat": -79.6469,
+                  "lon": 169.5962
+                },
+                "start": 0.1
+              }
+            ],
+            "caveat": "Atkinson: the mules left Hut Point on the evening of 30 October, the dogs on 1 November; the tent was found on the night of 11 to 12 November.",
+            "frame": {
+              "center": {
+                "lat": -79.4833,
+                "lon": 169.6658
+              },
+              "spanKm": 260
+            },
+            "sourceIds": [
+              "archive_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "12 November",
+            "text": "Inside were the bodies of Scott, Wilson and Bowers. The search party left them where they lay, covered by the tent, and built a cairn over them.",
+            "events": [
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Scott",
+                "fate": "DIED",
+                "start": 0.1
+              },
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Wilson",
+                "fate": "DIED",
+                "start": 0.15
+              },
+              {
+                "kind": "FALL",
+                "force": "party",
+                "name": "Bowers",
+                "fate": "DIED",
+                "start": 0.2
+              },
+              {
+                "kind": "DIG",
+                "work": "cairn",
+                "start": 0.5
+              }
+            ],
+            "caveat": "Nobody knows the day they died: Scott's last entry is dated 29 March.",
+            "frame": {
+              "center": {
+                "lat": -79.6609,
+                "lon": 169.5162
+              },
+              "spanKm": 7
+            },
+            "sourceIds": [
+              "archive_scotts_last_expedition",
+              "aleph_worst_journey_world",
+              "aleph_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "12 November",
+            "text": "They took the records and the diaries, and a meteorological log kept up to the thirteenth of March. The note left at the cairn remembered Oates, who walked to his death in a blizzard to save his comrades, about eighteen miles south.",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -79.6609,
+                  "lon": 169.5162
+                },
+                "text": "Note: Oates, about 18 miles south"
+              }
+            ],
+            "frame": {
+              "center": {
+                "lat": -79.6609,
+                "lon": 169.5162
+              },
+              "spanKm": 7
+            },
+            "sourceIds": [
+              "aleph_worst_journey_world"
+            ]
+          },
+          {
+            "when": "14 November",
+            "text": "Two days later, on the old pony walls twenty-six miles from One Ton, they found Oates's sleeping-bag, with the theodolite inside. They searched thirteen miles further south, and did not find his body.",
+            "events": [
+              {
+                "kind": "MOVE",
+                "force": "mules",
+                "to": {
+                  "lat": -79.9006,
+                  "lon": 169.4246
+                },
+                "end": 0.6,
+                "via": [
+                  {
+                    "lat": -79.7212,
+                    "lon": 169.5071
+                  },
+                  {
+                    "lat": -79.8165,
+                    "lon": 169.4924
+                  }
+                ]
+              },
+              {
+                "kind": "MOVE",
+                "force": "search_dogs",
+                "to": {
+                  "lat": -79.8986,
+                  "lon": 169.5846
+                },
+                "start": 0.05,
+                "end": 0.6,
+                "via": [
+                  {
+                    "lat": -79.7212,
+                    "lon": 169.5071
+                  },
+                  {
+                    "lat": -79.8165,
+                    "lon": 169.4924
+                  }
+                ]
+              },
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -79.9106,
+                  "lon": 169.5046
+                },
+                "text": "Oates's sleeping-bag, the theodolite inside",
+                "start": 0.65
+              }
+            ],
+            "caveat": "The pony walls and the bag are Cherry-Garrard's diary of 14 November. Atkinson writes that he marched the whole expedition twenty miles south to look for the body, and the next day thirteen more; \"the kindly snow had covered his body\".",
+            "frame": {
+              "center": {
+                "lat": -79.9106,
+                "lon": 169.5046
+              },
+              "spanKm": 40
+            },
+            "sourceIds": [
+              "aleph_worst_journey_world",
+              "archive_scotts_last_expedition"
+            ]
+          },
+          {
+            "when": "15 November",
+            "text": "On the fifteenth they built a cairn for him, and left a record: \"Hereabouts died a very gallant gentleman, Captain L. E. G. Oates of the Inniskilling Dragoons.\"",
+            "events": [
+              {
+                "kind": "NOTE",
+                "at": {
+                  "lat": -79.9106,
+                  "lon": 169.5046
+                },
+                "text": "Cairn and record for Oates"
+              }
+            ],
+            "caveat": "Cherry-Garrard's diary of 15 November gives the record; it goes on that he \"walked willingly to his death in a blizzard to try and save his comrades\". The diary does not fix where the cairn stood: the note is lettered at the pony walls.",
+            "frame": {
+              "center": {
+                "lat": -79.9106,
+                "lon": 169.5046
+              },
+              "spanKm": 30
+            },
+            "sourceIds": [
+              "aleph_worst_journey_world"
+            ]
+          }
+        ]
+      }
+    ],
+    "result": {
+      "text": "Oates walked out into a blizzard in the middle of March; Scott, Wilson and Bowers died in their tent eleven miles short of One Ton Depot.",
+      "sourceIds": [
+        "aleph_scotts_last_expedition",
+        "archive_scotts_last_expedition"
+      ]
+    }
+  },
+  "editorialNote": "The reports are reconstructions in English from the party's own record, for these weeks almost wholly Scott's journal (Scott's Last Expedition, 1913), put in the three men's mouths. Wilson's diary as Cherry-Garrard prints it stops on 19 February, Bowers's in January, and Oates left no free diary of these days. Evans's death is told from Wilson's diary (about ten at night; Scott has half past midnight). Oates says only what the journal records of his feet and of his question to Wilson; his hands are first recorded on 12 March. The moment is the discussion after breakfast on 11 March, in the camp pitched after half an hour's march on the 10th, a little beyond the Mount Hooper depot. Scott's reckoning of seven days' food and about 55 miles to One Ton was written after that day's forenoon march, so it appears only after the order. Neither leaving Oates nor lying up for the dogs is recorded as weighed on 11 March: both are posed by this project, and their outcomes are unknowable. Oates asked to be left only on the 14th or 15th; the entry telling his going out is headed 16 or 17 March and puts it the morning before. Whether the tabloids or the morphine were used was not found in any free source. Scott prints his Barrier distances without units: they are given as printed. From 20 February his weekday names run a day behind his dates; dates are used as printed. The dog orders, the leather washers and whether the cold was abnormal appear only after the order, attributed. Ages are from reference works; all voices are en-GB. The papers on the table are reconstructions from the journals, in their words and units (degrees Fahrenheit). The photographs are public domain, all of 1911 but the one of the five at the Pole (18 January 1912); none shows the return. The medicine chest is a Wellcome Collection photograph of a museum object (CC BY 4.0), not the polar party's case, its contents not stated. Wind and drift outlines are reconstructions; their kind, time, place and direction are Scott's. Under the plots lies Shackleton's General Map of 1909 (Library of Congress), fitted to 2.6 km (hold-out points 1.0 to 5.2 km); whether Scott carried it is not recorded. The chart's ice, rock and crevasses are today's open data, its relief REMA's model of today's surface, drawn to the Pole; the Barrier's edge is not where it stood in 1912. Depots fixed only by a latitude, the camps, the place Evans died and both routes are put on the outward line of march, longitudes from the 1913 track chart, and are approximate. The skin is a placeholder drawn for war.",
+  "sources": [
+    {
+      "sourceId": "aleph_scotts_last_expedition",
+      "title": "Scott's Last Expedition, vol. 1: Scott's journals (1913)",
+      "url": "https://aleph.pglaf.org/1/1/5/7/11579/11579-0.txt",
+      "publisher": "Project Gutenberg (text of Scott's Last Expedition, 1913)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "aleph_worst_journey_world",
+      "title": "The Worst Journey in the World (Apsley Cherry-Garrard, 1922), with Bowers's, Wilson's and Lashly's diaries as he prints them",
+      "url": "https://aleph.pglaf.org/1/4/3/6/14363/14363-0.txt",
+      "publisher": "Project Gutenberg",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "aleph_south_with_scott",
+      "title": "South with Scott (E. R. G. R. Evans, 1921)",
+      "url": "https://aleph.pglaf.org/6/7/2/6721/6721-8.txt",
+      "publisher": "Project Gutenberg",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_scotts_last_expedition",
+      "title": "Scott's Last Expedition, vol. 2 (reports of the journeys and scientific work, Atkinson, Debenham, Taylor), 1913/1914 printing",
+      "url": "https://archive.org/download/scottslastexpedi02scotuoft/scottslastexpedi02scotuoft_djvu.txt",
+      "publisher": "Internet Archive (University of Toronto scan)",
+      "kind": "PRIMARY"
+    },
+    {
+      "sourceId": "archive_g_c_simpson",
+      "title": "G. C. Simpson, British Antarctic (Terra Nova) Expedition 1910-1913: Meteorology, vol. 1 Discussion (1919) (OCR full text)",
+      "url": "https://archive.org/download/meteorology01simp/meteorology01simp_djvu.txt",
+      "publisher": "Internet Archive",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "spri_scott_polar_research_2",
+      "title": "Scott Polar Research Institute: Edward Adrian Wilson (biography)",
+      "url": "https://www.spri.cam.ac.uk/museum/shackleton/biographies/Wilson,_Edward_Adrian/",
+      "publisher": "Scott Polar Research Institute, Cambridge",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "nzaht_scotts_crew_cape",
+      "title": "Scott's Crew (Cape Evans hut)",
+      "url": "https://nzaht.org/conserve/explorer-bases/scotts-hut-cape-evans/crew/",
+      "publisher": "Antarctic Heritage Trust (New Zealand)",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "inniskillingsmuseum_captain_lawrence_oat",
+      "title": "Captain Lawrence Oates",
+      "url": "https://inniskillingsmuseum.com/captain-lawrence-oates/",
+      "publisher": "Inniskillings Museum",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "inverclydesheritage_henry_robertson_bowe",
+      "title": "Henry Robertson Bowers (1883 - 1912) Adventurer/Explorer",
+      "url": "http://www.inverclydesheritage.co.uk/henry-robertson-bowers-1883-1912-adventurerexplorer/",
+      "publisher": "Inverclyde's Heritage",
+      "kind": "SECONDARY"
+    },
+    {
+      "sourceId": "eprints_exceptional_summer_during",
+      "title": "An Exceptional Summer during the South Pole Race of 1911-1912 (Fogt, Jones, Solomon et al., 2017), accepted version",
+      "url": "https://eprints.whiterose.ac.uk/116051/6/fogt_etal_revised1_final_clean.pdf",
+      "publisher": "White Rose Research Online / Bulletin of the American Meteorological Society",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "cambridge_c_s_m",
+      "title": "C. S. M. Turney, Why didn't they ask Evans? Polar Record 53(5):498-511 (2017), open access",
+      "url": "https://www.cambridge.org/core/journals/polar-record/article/why-didnt-they-ask-evans/224A49CABBF71E72B99C8C9C3B7236A4",
+      "publisher": "Cambridge University Press (Polar Record)",
+      "kind": "ACADEMIC"
+    },
+    {
+      "sourceId": "x_barrier_camp_wright_1911",
+      "title": "Worst Journey in the World-2-066.tif: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Worst_Journey_in_the_World-2-066.tif",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_le_tour_du_2",
+      "title": "Le Tour du monde, nouvelle s%C3%A9rie-20-p057.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde,_nouvelle_s%C3%A9rie-20-p057.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "x_man_hauling_1911",
+      "title": "Man-hauling.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Man-hauling.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "x_dog_team_erebus_1911",
+      "title": "A dog-sledge team with Erebus in the background RMG E0870.tiff: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:A_dog-sledge_team_with_Erebus_in_the_background_RMG_E0870.tiff",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "x_medicine_chest_sledge_case",
+      "title": "Medicine chest used on British Antarctic Expedition 1910-1913 Wellcome L0059112.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Medicine_chest_used_on_British_Antarctic_Expedition_1910-1913_Wellcome_L0059112.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_scotts_party_at",
+      "title": "Scott's party at the South Pole.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_party_at_the_South_Pole.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "loc",
+      "title": "Library of Congress catalogue record 2002624045",
+      "url": "https://www.loc.gov/item/2002624045/?fo=json",
+      "publisher": "Library of Congress, Geography and Map Division",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_scott",
+      "title": "R. F. Scott 1911 in polar gear.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:R._F._Scott_1911_in_polar_gear.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_flag_uk",
+      "title": "Flag of the United Kingdom (1-2).svg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_Kingdom_(1-2).svg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_flaginst_union",
+      "title": "History of the Union Flag",
+      "url": "https://flaginstitute.org/uk-flags/union-flag-history/",
+      "publisher": "The Flag Institute",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_wilson",
+      "title": "Edward Adrian Wilson by Ponting c1911.jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:Edward_Adrian_Wilson_by_Ponting_c1911.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_oates",
+      "title": "[Captain Lawrence E.G. Oates, half-length portrait, seated, facing front, during the British Antarctic Expedition]: catalogue record",
+      "url": "https://www.loc.gov/item/2009633370/?fo=json",
+      "publisher": "Library of Congress",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "p_src_bowers",
+      "title": "'Birdie' (Lieut. H.R. Bowers).jpg: Wikimedia Commons file page",
+      "url": "https://commons.wikimedia.org/wiki/File:'Birdie'_(Lieut._H.R._Bowers).jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    },
+    {
+      "sourceId": "commons_track_chart_main",
+      "title": "Track Chart of Main Southern Journey.jpg (Commons file page)",
+      "url": "https://commons.wikimedia.org/wiki/File:Track_Chart_of_Main_Southern_Journey.jpg",
+      "publisher": "Wikimedia Commons",
+      "kind": "INSTITUTIONAL"
+    }
+  ]
+}

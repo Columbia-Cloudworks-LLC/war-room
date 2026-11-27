@@ -1,0 +1,99 @@
+{
+  "comment": "The Ross Sea side of Antarctica from Ross Island to the South Pole, for Scott's and Amundsen's journeys of 1911 to 1912. Polar stereographic, the 170 E meridian straight up the sheet. Build: npm run make:polar -- --id ROSS_BARRIER_TO_POLE tmp/antarctica-261126.osm.pbf (needs tmp/rema/rema_mosaic_500m_v2.0_filled_cop30_dem.tif: see scripts/polar/README.md)",
+  "id": "ROSS_BARRIER_TO_POLE",
+  "export": "rossBarrierToPole",
+  "up": 170,
+  "frame": {
+    "left": -560,
+    "right": 840,
+    "bottom": -160,
+    "top": 1520
+  },
+  "origin": {
+    "lat": -83.5,
+    "lon": 170
+  },
+  "bounds": {
+    "west": 155,
+    "east": 180,
+    "south": -90,
+    "north": -76.5
+  },
+  "maxZoom": 400,
+  "coast": {
+    "nearMetres": 250,
+    "farMetres": 4000
+  },
+  "rock": {
+    "minKm2": 0.25,
+    "toleranceMetres": 120
+  },
+  "crevasses": {
+    "minZoom": 8,
+    "toleranceMetres": 60,
+    "minLengthMetres": 250
+  },
+  "relief": {
+    "box": {
+      "west": 140,
+      "east": 206,
+      "south": -85.02,
+      "north": -75.5
+    },
+    "tileZoom": 6,
+    "smooth": 2,
+    "interval": 200,
+    "indexEvery": 1000,
+    "minLevel": 200,
+    "minZoom": 3,
+    "indexMinZoom": 2,
+    "toleranceMetres": 250,
+    "minLengthMetres": 12000
+  },
+  "rema": {
+    "file": "tmp/rema/rema_mosaic_500m_v2.0_filled_cop30_dem.tif",
+    "window": {
+      "left": -900,
+      "right": 1200,
+      "bottom": -450,
+      "top": 1900
+    },
+    "smooth": 1.2,
+    "indexEvery": 1000,
+    "interval": 200,
+    "minLevel": 200,
+    "minZoom": 3,
+    "indexMinZoom": 2,
+    "toleranceMetres": 250,
+    "minLengthMetres": 12000,
+    "fine": {
+      "interval": 50,
+      "minLevel": 150,
+      "minZoom": 14,
+      "toleranceMetres": 110,
+      "minLengthMetres": 5000,
+      "corridorKm": 70,
+      "route": "research/terra_nova_1912__common/route/track-chart-trace.json"
+    },
+    "shade": [
+      {
+        "name": "shade",
+        "left": -900,
+        "right": 1200,
+        "bottom": -450,
+        "top": 1900,
+        "metresPerPixel": 1000,
+        "exaggeration": 6
+      },
+      {
+        "name": "shade-beardmore",
+        "left": -260,
+        "right": 200,
+        "bottom": 380,
+        "top": 820,
+        "metresPerPixel": 400,
+        "exaggeration": 4
+      }
+    ]
+  }
+}

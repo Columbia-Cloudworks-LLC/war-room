@@ -1,4 +1,4 @@
-import type { Allegiance, BombardWeight, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
+import type { Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
 import { splitSentences } from './sentences';
 
 /**
@@ -81,6 +81,33 @@ export interface ForceMoment {
   scatterKm?: number;
   /** Set while it is coming down by parachute: how far the descent has run, 0 to 1. */
   drop?: number;
+  /** In camp: a tent with the party inside. `campP` is how far the pitching has run, 1 once it stands. */
+  camped?: boolean;
+  campP?: number;
+}
+
+/** A camp site: where a party pitched its tent. `struck` once the party has moved on. */
+export interface Camp {
+  key: string;
+  forceId: string;
+  at: GeoPoint;
+  struck: boolean;
+}
+
+/** The track a sledge party, pony string, dog team or motor has left on the snow so far. */
+export interface Track {
+  forceId: string;
+  allegiance: Allegiance;
+  points: GeoPoint[];
+}
+
+/** One named member of a party, and everything a FALL has said of them so far, in order. */
+export interface RosterEntry {
+  forceId: string;
+  name: string;
+  fates: ReplayFate[];
+  /** No longer with the party: dead, mortally hurt or taken. */
+  gone: boolean;
 }
 
 /** A work as it stands at an instant. */
@@ -151,7 +178,7 @@ export interface ReplayMoment {
   notes: { at: GeoPoint; text: string; key: string }[];
   /** What was dug up, where it was excavated: each stays to the end of the replay. `p` is how long it has been up in the current shot (1 = since an earlier one). */
   finds: { at: GeoPoint; text: string; radiusKm?: number; p: number; key: string }[];
-  falls: { name: string; fate: ReplayFate; at: GeoPoint; allegiance?: Allegiance; key: string }[];
+  falls: { name: string; fate: ReplayFate; at: GeoPoint; allegiance?: Allegiance; key: string; force?: string }[];
   /** The running count, up to and including this shot. */
   tally: { label: string; value: string; allegiance: Allegiance }[];
   light: ReplayLight;
@@ -161,27 +188,65 @@ export interface ReplayMoment {
   scars: Scar[];
   gas: GasCloud[];
   conditions: ReplayCondition[];
+  /** Camp sites so far, and the tracks left on the snow: both last to the end of the replay. */
+  camps: Camp[];
+  tracks: Track[];
+  /** The named members of every force that has them, with what has befallen each. */
+  roster: RosterEntry[];
+  /** Temperature, wind and surface as last recorded in this scene. */
+  elements?: Elements;
+  gauges: Gauge[];
   /** Where the tide stands on the replay's shores, 0 (low water) to 1 (high water); undefined when the replay says nothing of it. */
   tide?: number;
 }
 
 const clamp01 = (t: number) => Math.min(1, Math.max(0, t));
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
-const lerpGeo = (a: GeoPoint, b: GeoPoint, t: number): GeoPoint => ({ lat: lerp(a.lat, b.lat, t), lon: lerp(a.lon, b.lon, t) });
+/** Past this latitude, north or south, a degree of longitude is so short that places are joined across the Pole's own plane. */
+const POLAR_LAT = 87;
+/** Kilometres from the nearer Pole on a flat plane touching it: good to a part in a thousand within three degrees of it. */
+const polarXY = (p: GeoPoint): [number, number] => {
+  const r = (90 - Math.abs(p.lat)) * 111.2;
+  return [r * Math.sin((p.lon * Math.PI) / 180), r * Math.cos((p.lon * Math.PI) / 180)];
+};
+const nearPole = (a: GeoPoint, b: GeoPoint) => Math.abs(a.lat) > POLAR_LAT && Math.abs(b.lat) > POLAR_LAT && a.lat * b.lat > 0;
+/**
+ * The point `t` of the way from one place to another. Close to a Pole the straight line between two places is
+ * nothing like a line in latitude and longitude (a walk of two kilometres may cross ninety degrees of longitude),
+ * so there it is taken across the Pole's plane.
+ */
+function lerpGeo(a: GeoPoint, b: GeoPoint, t: number): GeoPoint {
+  if (!nearPole(a, b)) return { lat: lerp(a.lat, b.lat, t), lon: lerp(a.lon, b.lon, t) };
+  const [ax, ay] = polarXY(a);
+  const [bx, by] = polarXY(b);
+  const [x, y] = [lerp(ax, bx, t), lerp(ay, by, t)];
+  const r = Math.hypot(x, y);
+  const lon = r < 1e-6 ? a.lon : (Math.atan2(x, y) * 180) / Math.PI;
+  // Written the way nearest the starting longitude, so nothing downstream sees a jump of 360.
+  return { lat: Math.sign(a.lat) * (90 - r / 111.2), lon: lon - Math.round((lon - a.lon) / 360) * 360 };
+}
 const easeInOut = (t: number) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
 const easeIn = (t: number) => t * t;
 const easeOut = (t: number) => 1 - (1 - t) * (1 - t);
 
 /** Flat-earth distance in km: fine over a battlefield, good enough over a sea. */
 function kmBetween(a: GeoPoint, b: GeoPoint): number {
+  if (nearPole(a, b)) {
+    const [ax, ay] = polarXY(a);
+    const [bx, by] = polarXY(b);
+    return Math.hypot(bx - ax, by - ay);
+  }
   const x = (b.lon - a.lon) * Math.cos((((a.lat + b.lat) / 2) * Math.PI) / 180);
   const y = b.lat - a.lat;
   return Math.hypot(x, y) * 111.2;
 }
 
 function bearing(a: GeoPoint, b: GeoPoint): number {
-  const x = (b.lon - a.lon) * Math.cos((((a.lat + b.lat) / 2) * Math.PI) / 180);
-  const y = b.lat - a.lat;
+  // The compass course on leaving `a` for `b` on the sphere: the same as on a flat chart over a battlefield, and right near a Pole too.
+  const R = Math.PI / 180;
+  const dl = (b.lon - a.lon) * R;
+  const x = Math.sin(dl) * Math.cos(b.lat * R);
+  const y = Math.cos(a.lat * R) * Math.sin(b.lat * R) - Math.sin(a.lat * R) * Math.cos(b.lat * R) * Math.cos(dl);
   return ((Math.atan2(x, y) * 180) / Math.PI + 360) % 360;
 }
 
@@ -222,7 +287,16 @@ interface State {
   works: Map<string, WorkMoment>;
   scars: Scar[];
   gas: GasCloud[];
+  camps: Camp[];
+  tracks: Map<string, Track>;
+  roster: RosterEntry[];
+  gauges: Gauge[];
 }
+
+/** Kinds that leave a track behind them. */
+const TRACKED = new Set(['SLEDGE_PARTY', 'PONIES', 'DOG_TEAM', 'MOTOR_SLEDGE']);
+/** Fates that take a person from the party; the others leave them with it, the worse for it. */
+const GONE: ReplayFate[] = ['KILLED', 'MORTALLY_WOUNDED', 'CAPTURED', 'DIED'];
 
 const CRATERING: ReplayWeapon[] = ['ARTILLERY', 'HEAVY_ARTILLERY', 'MORTARS', 'NAVAL_GUNS', 'BOMBS', 'ROCKETS'];
 const AFLOAT = new Set(['WARSHIP', 'TRANSPORT', 'LANDING_CRAFT']);
@@ -238,12 +312,13 @@ function opening(replay: Replay): State {
   }
   const works = new Map<string, WorkMoment>();
   for (const w of replay.works ?? []) works.set(w.workId, { work: w, built: !w.unbuilt, state: w.state ?? 'INTACT', was: w.state ?? 'INTACT', change: 1 });
-  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [] };
+  const roster = replay.forces.flatMap((f) => (f.members ?? []).map((name): RosterEntry => ({ forceId: f.forceId, name, fates: [], gone: false })));
+  return { forces, trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], active: [], works, scars: [], gas: [], camps: [], tracks: new Map(), roster, gauges: [] };
 }
 
 function copy(s: State): State {
   const forces = new Map<string, ForceMoment>();
-  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, sortie: undefined, sortieP: undefined, drop: undefined });
+  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
   const works = new Map<string, WorkMoment>();
   for (const [id, w] of s.works) works.set(id, { ...w, was: w.state, change: 1 });
   return {
@@ -258,6 +333,10 @@ function copy(s: State): State {
     falls: [...s.falls],
     tally: [...s.tally],
     active: [],
+    camps: [...s.camps],
+    tracks: new Map(s.tracks),
+    roster: s.roster.map((r) => ({ ...r, fates: [...r.fates] })),
+    gauges: [...s.gauges],
   };
 }
 
@@ -297,6 +376,22 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
       m.pose = { position: here.at, front, headingDeg: here.headingDeg ?? from.headingDeg };
       if (p < 1) m.pace = pace;
       if (kmBetween(points[0]!, points.at(-1)!) > 0 || points.length > 2) s.trails.push({ forceId: m.force.forceId, allegiance: m.force.allegiance, points, pace, p: eased });
+      // Striking camp: the tent comes down and the site is left behind.
+      if (m.camped) {
+        m.camped = undefined;
+        m.campP = undefined;
+        s.camps = s.camps.map((c) => (c.forceId === m.force.forceId && !c.struck ? { ...c, struck: true } : c));
+      }
+      // What it has covered so far stays on the snow.
+      if (TRACKED.has(m.force.kind)) {
+        const done = s.tracks.get(m.force.forceId)?.points ?? [];
+        const steps = Math.max(1, (points.length - 1) * 6);
+        const upTo = Math.floor(eased * steps);
+        const fresh: GeoPoint[] = [];
+        for (let i = 0; i <= upTo; i++) fresh.push(along(points, i / steps).at);
+        if (upTo < steps && eased > 0) fresh.push(here.at);
+        s.tracks.set(m.force.forceId, { forceId: m.force.forceId, allegiance: m.force.allegiance, points: [...done, ...fresh] });
+      }
     };
 
     switch (e.kind) {
@@ -376,7 +471,21 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
       }
       case 'FALL': {
         const at = e.at ?? f?.pose.position;
-        if (at && e.name && e.fate) s.falls.push({ name: e.name, fate: e.fate, at, allegiance: f?.force.allegiance, key: ekey });
+        if (at && e.name && e.fate) s.falls.push({ name: e.name, fate: e.fate, at, allegiance: f?.force.allegiance, key: ekey, force: e.force });
+        // On the roster the blow lands once the event has run its course.
+        const entry = p >= 1 && e.force ? s.roster.find((r) => r.forceId === e.force && r.name === e.name) : undefined;
+        if (entry && e.fate) {
+          entry.fates.push(e.fate);
+          if (GONE.includes(e.fate)) entry.gone = true;
+        }
+        break;
+      }
+      case 'CAMP': {
+        if (!f) break;
+        if (e.at) f.pose = { ...f.pose, position: e.at, front: undefined };
+        f.camped = true;
+        f.campP = p;
+        if (!s.camps.some((c) => c.key === ekey)) s.camps.push({ key: ekey, forceId: f.force.forceId, at: f.pose.position, struck: false });
         break;
       }
       case 'BURN':
@@ -433,6 +542,13 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
     if (running && (e.kind === 'BOMBARD' || e.kind === 'WRECK' || e.kind === 'DIG' || e.kind === 'FIRE' || e.kind === 'CLASH' || e.kind === 'HOLD' || e.kind === 'ILLUMINATE' || e.kind === 'LOSS' || e.kind === 'DESTROY' || e.kind === 'ROUT' || e.kind === 'FALL' || e.kind === 'BURN' || e.kind === 'SMOKE'))
       s.active.push({ event: e, p, key: ekey });
   }
+  for (const g of shot.gauges ?? []) {
+    const i = s.gauges.findIndex((x) => x.label === g.label);
+    if (g.clear) {
+      if (i >= 0) s.gauges.splice(i, 1);
+    } else if (i >= 0) s.gauges[i] = g;
+    else s.gauges.push(g);
+  }
   for (const t of shot.tally ?? []) {
     const i = s.tally.findIndex((x) => x.label === t.label);
     if (i >= 0) s.tally[i] = t;
@@ -471,6 +587,7 @@ function startOf(prev: State, fs: FlatShot, shots: FlatShot[]): State {
     s.notes = [];
     s.falls = [];
     s.gas = [];
+    s.gauges = [];
   }
   return s;
 }
@@ -487,6 +604,12 @@ function tideAt(shots: FlatShot[], fs: FlatShot, u: number): number | undefined 
   const after = fs.shot.tide ?? before;
   if (after === undefined) return undefined;
   return lerp(before ?? after, after, clamp01(u));
+}
+
+/** The elements as last recorded in this scene, up to and including this shot. */
+function elementsAt(shots: FlatShot[], fs: FlatShot): Elements | undefined {
+  for (let i = fs.index; i >= 0 && shots[i]!.sceneIndex === fs.sceneIndex; i--) if (shots[i]!.shot.elements) return shots[i]!.shot.elements;
+  return undefined;
 }
 
 /** Everything on the field at `u` (0 to 1) of the way through shot `index`. */
@@ -510,7 +633,12 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
     works: [...s.works.values()],
     scars: s.scars,
     gas: s.gas,
-    conditions: fs.scene.conditions ?? [],
+    conditions: fs.shot.conditions ?? fs.scene.conditions ?? [],
+    camps: s.camps,
+    tracks: [...s.tracks.values()],
+    roster: s.roster,
+    elements: elementsAt(shots, fs),
+    gauges: s.gauges,
     tide: tideAt(shots, fs, u),
   };
 }
@@ -518,7 +646,7 @@ export function momentAt(replay: Replay, index: number, u: number): ReplayMoment
 /** The field as the replay opens, before any shot. */
 export function openingMoment(replay: Replay): ReplayMoment {
   const s = opening(replay);
-  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.conditions ?? [], tide: replay.scenes[0]?.tide };
+  return { forces: replay.forces.map((f) => s.forces.get(f.forceId)!), byId: s.forces, active: [], trails: [], burns: [], notes: [], finds: [], falls: [], tally: [], light: replay.scenes[0]?.light ?? 'DAY', works: [...s.works.values()], scars: [], gas: [], conditions: replay.scenes[0]?.shots[0]?.conditions ?? replay.scenes[0]?.conditions ?? [], camps: [], tracks: [], roster: s.roster, gauges: [], tide: replay.scenes[0]?.tide };
 }
 
 /**

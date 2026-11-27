@@ -1,5 +1,13 @@
 @import 'tailwindcss';
 
+/* Read by the ground canvas, not by any class, so kept out of @theme (which drops what no class uses). */
+:root {
+  /* An ice sheet, the floating shelf at its edge, and rock standing out of it (a polar sheet). */
+  --color-ice: #4b5b61;
+  --color-shelf: #3c4f58;
+  --color-rock: #1d1a16;
+}
+
 @theme {
   --color-ink: #0c151a;
   --color-panel: #121d23;

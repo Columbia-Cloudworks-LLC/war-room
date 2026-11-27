@@ -10,6 +10,11 @@
 // Primitives
 // ---------------------------------------------------------------------------
 
+/**
+ * Degrees. A longitude west of 180 may be written past it (164 W as 196, up to but not including 360), so that a
+ * path on a polar sheet never has to cross the 180th meridian: everything that interpolates between two
+ * points does so in these numbers.
+ */
 export interface GeoPoint {
   lat: number;
   lon: number;
@@ -52,7 +57,9 @@ export const OVERLAY_TYPES = [
 export type OverlayType = (typeof OVERLAY_TYPES)[number];
 
 /** Basemaps a skin knows how to draw. Add an id here when you add geometry. */
-export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST', 'NORTH_CHINA_FRONTIER'] as const;
+export const THEATER_IDS = ['ENGLISH_CHANNEL', 'BELGIAN_BRABANT', 'SOUTHERN_PENNSYLVANIA', 'APULIA', 'WA_WHEATBELT', 'GUADALCANAL', 'SOLOMON_ISLANDS', 'CENTRAL_EUROPE', 'EASTERN_FRONT', 'SOUTHERN_RUSSIA', 'DON_VOLGA', 'STALINGRAD', 'ZULULAND_BORDER', 'VERDUN', 'CARMEL_RIDGE', 'SUMER', 'TOLLENSE_VALLEY', 'ITALIA', 'TROAD', 'NORMANDY_COAST', 'NORTH_CHINA_FRONTIER',
+  'ROSS_BARRIER_TO_POLE',
+] as const;
 export type TheaterId = (typeof THEATER_IDS)[number];
 
 // ---------------------------------------------------------------------------
@@ -506,6 +513,13 @@ export interface Georeference {
    * in the margin does not lie across the chart. Absent, the whole image is the map.
    */
   neatline?: [number, number, number, number];
+  /**
+   * For a sheet of the polar regions, where no affine fit in longitude and latitude holds: the fit on
+   * a polar stereographic plane about the South Pole instead. For pixel (x, y), `x` and `y` give
+   * kilometres on that plane from the Pole, to the right and up, with the meridian `up` running
+   * straight up. `lon` and `lat` then hold only a rough fit near the sheet's middle.
+   */
+  polar?: { up: number; x: [number, number, number]; y: [number, number, number] };
 }
 
 /**
@@ -583,7 +597,7 @@ export type FeatureKind = (typeof FEATURE_KINDS)[number];
  *   INUNDATION     flooded ground (its outline as a path of three or more points, or a point and a radius)
  * A STRONGPOINT may take a radius too: the perimeter of a defended locality (a resistance nest).
  */
-export const WORK_KINDS = ['TRENCH', 'COMMUNICATION', 'WIRE', 'DUGOUTS', 'STRONGPOINT', 'BATTERY', 'FORT', 'POST', 'CRATERS', 'RUINS', 'CASEMATE', 'OBSTACLES', 'MINEFIELD', 'WALL', 'DITCH', 'BANK', 'HEDGEROW', 'INUNDATION'] as const;
+export const WORK_KINDS = ['TRENCH', 'COMMUNICATION', 'WIRE', 'DUGOUTS', 'STRONGPOINT', 'BATTERY', 'FORT', 'POST', 'CRATERS', 'RUINS', 'CASEMATE', 'OBSTACLES', 'MINEFIELD', 'WALL', 'DITCH', 'BANK', 'HEDGEROW', 'INUNDATION', 'DEPOT', 'CAIRN', 'TENT', 'HUT'] as const;
 export type WorkKind = (typeof WORK_KINDS)[number];
 
 /**
@@ -752,8 +766,14 @@ export interface DecisionGate extends Cited {
  *   ANIMALS   a herd
  *   LANDING_CRAFT  small craft that run in to a beach abreast, in a wave, and ground there
  *   GLIDERS        gliders: they come down once, scattered over their landing zone, and stay where they stopped
+ * An expedition is followed the same way, its bodies being its means of travel:
+ *   SLEDGE_PARTY   men in harness hauling their sledge (`strength` the men; `members` their names)
+ *   PONIES         ponies led in a string, each with its sledge (`counted: "ponies"`)
+ *   DOG_TEAM       dog teams with their drivers and sledges (`counted: "dogs"` or "teams")
+ *   MOTOR_SLEDGE   motor sledges (`counted: "motors"`)
+ * These leave their track behind them on the snow for the rest of the replay.
  */
-export const FORCE_KINDS = ['INFANTRY', 'CAVALRY', 'ARTILLERY', 'ARMOUR', 'WARSHIP', 'TRANSPORT', 'AIRCRAFT', 'PEOPLE', 'ANIMALS', 'LANDING_CRAFT', 'GLIDERS'] as const;
+export const FORCE_KINDS = ['INFANTRY', 'CAVALRY', 'ARTILLERY', 'ARMOUR', 'WARSHIP', 'TRANSPORT', 'AIRCRAFT', 'PEOPLE', 'ANIMALS', 'LANDING_CRAFT', 'GLIDERS', 'SLEDGE_PARTY', 'PONIES', 'DOG_TEAM', 'MOTOR_SLEDGE'] as const;
 export type ForceKind = (typeof FORCE_KINDS)[number];
 
 /**
@@ -781,6 +801,12 @@ export interface ReplayForce extends Cited {
   into?: string;
   /** As the replay opens it is not drawn up but spread over ground this far round its position (a garrison in its billets, pickets along a shore). */
   scatterKm?: number;
+  /**
+   * The people of a small party, by name, when the story follows each of them (five men and a
+   * sledge). Skins keep a roster: what a FALL event says has become of each. A FALL with this force
+   * must name one of them.
+   */
+  members?: string[];
 }
 
 /**
@@ -834,19 +860,23 @@ export interface ReplayWork extends Cited, Fieldwork {
  *              `force` when a force on the field does the digging
  *   SMOKE      smoke lies round `at` out to `radiusKm`, or along the line `front`, until the scene ends:
  *              a screen laid by `force`, or the smoke of burning grass and buildings
+ *   CAMP       it halts and pitches camp where it stands (or at `at`): until its next MOVE it is a tent with
+ *              the party inside, and the site stays marked as a camp for the rest of the replay
  *   FIND       something dug up long afterwards is shown where it was excavated, at `at` (with `radiusKm`
  *              when it is a layer or a scatter, not one object): `text`, a few words. It stays to the end
  *              of the replay. For a battle known from its finds: the find is the record, and whatever is
  *              then played over it is a reading
  */
-export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND'] as const;
+export const REPLAY_EVENT_KINDS = ['ENTER', 'MOVE', 'FIRE', 'CLASH', 'HOLD', 'LOSS', 'ROUT', 'RALLY', 'DESTROY', 'LEAVE', 'FALL', 'BURN', 'ILLUMINATE', 'NOTE', 'BOMBARD', 'WRECK', 'DIG', 'SMOKE', 'FIND', 'CAMP'] as const;
 export type ReplayEventKind = (typeof REPLAY_EVENT_KINDS)[number];
 
 /**
  * SWIM: afloat under its own power (an amphibious tank, a swimming man); a LOSS while swimming is a
  * foundering. WADE: through the shallows, slowly. CLIMB: up a cliff or a wall, in files.
+ * HAUL: men in harness dragging a sledge, leaning into the traces. SKI: on ski. SAIL: a sledge with
+ * its sail set before a following wind, the men steadying it.
  */
-export const REPLAY_PACES = ['MARCH', 'CHARGE', 'WITHDRAW', 'SWIM', 'WADE', 'CLIMB'] as const;
+export const REPLAY_PACES = ['MARCH', 'CHARGE', 'WITHDRAW', 'SWIM', 'WADE', 'CLIMB', 'HAUL', 'SKI', 'SAIL'] as const;
 export type ReplayPace = (typeof REPLAY_PACES)[number];
 
 /**
@@ -862,19 +892,70 @@ export type ReplayWeapon = (typeof REPLAY_WEAPONS)[number];
 export const BOMBARD_WEIGHTS = ['HARASSING', 'HEAVY', 'DRUMFIRE'] as const;
 export type BombardWeight = (typeof BOMBARD_WEIGHTS)[number];
 
-/** What lies on the ground or falls from the sky through a scene. Each needs a claim, cited by a shot of the scene. */
-export const REPLAY_CONDITIONS = ['SNOW_LYING', 'SNOWFALL', 'RAIN', 'FOG', 'MUD', 'ROUGH_SEA', 'OVERCAST'] as const;
+/**
+ * What lies on the ground or falls from the sky through a scene. Each needs a claim, cited by a shot of the scene.
+ * BLIZZARD: wind-driven snow so thick that nothing can be seen or done in it. DRIFT: snow blowing low
+ * along the surface under a clearer sky.
+ */
+export const REPLAY_CONDITIONS = ['SNOW_LYING', 'SNOWFALL', 'RAIN', 'FOG', 'MUD', 'ROUGH_SEA', 'OVERCAST', 'BLIZZARD', 'DRIFT'] as const;
 export type ReplayCondition = (typeof REPLAY_CONDITIONS)[number];
 
-/** How a force ended. DISPERSED: it melted away without being beaten in the field. */
-export const REPLAY_ENDS = ['DESTROYED', 'SURRENDERED', 'CAPTURED', 'SUNK', 'DISPERSED'] as const;
+/**
+ * How a force ended. DISPERSED: it melted away without being beaten in the field. ABANDONED: left where
+ * it stood (a broken-down motor, a sledge). PERISHED: it died of cold, hunger or exhaustion, or was put
+ * down, with no enemy's hand in it.
+ */
+export const REPLAY_ENDS = ['DESTROYED', 'SURRENDERED', 'CAPTURED', 'SUNK', 'DISPERSED', 'ABANDONED', 'PERISHED'] as const;
 export type ReplayEnd = (typeof REPLAY_ENDS)[number];
 
-export const REPLAY_FATES = ['KILLED', 'MORTALLY_WOUNDED', 'WOUNDED', 'CAPTURED'] as const;
+/**
+ * What befell a named person. The first four are a battle's. An expedition's: DIED (of cold, hunger,
+ * exhaustion or illness), and four that leave the person with the party but the worse for it, which a
+ * skin shows on the party's roster and not as a mark on the ground: INJURED, FROSTBITTEN, SICK,
+ * SNOW_BLIND. One person may suffer several in turn.
+ */
+export const REPLAY_FATES = ['KILLED', 'MORTALLY_WOUNDED', 'WOUNDED', 'CAPTURED', 'DIED', 'INJURED', 'FROSTBITTEN', 'SICK', 'SNOW_BLIND'] as const;
 export type ReplayFate = (typeof REPLAY_FATES)[number];
 
 export const REPLAY_SEVERITIES = ['LIGHT', 'HEAVY', 'RUINOUS'] as const;
 export type ReplaySeverity = (typeof REPLAY_SEVERITIES)[number];
+
+/**
+ * The going underfoot, as a traveller would call it. FIRM: a good hard surface. SOFT: deep or soft
+ * snow that the feet and runners sink in. SASTRUGI: wind-cut ridges. CRYSTALS: cold loose crystals
+ * that grip the runners "like sand". ICE: bare blue ice. CREVASSED: broken by crevasses or pressure.
+ */
+export const SURFACES = ['FIRM', 'SOFT', 'SASTRUGI', 'CRYSTALS', 'ICE', 'CREVASSED'] as const;
+export type Surface = (typeof SURFACES)[number];
+
+/**
+ * What the elements were for the stretch of time a shot tells, each from a source and in the
+ * source's own unit: the temperature (`value` as recorded, `low` a second and lower reading such as
+ * a night minimum), the wind (where it blew from as a compass bearing, and its force on the
+ * Beaufort scale, each only when recorded) and the surface. Skins show them as instruments beside
+ * the chart and in how the scene is drawn. At least one of the three.
+ */
+export interface Elements {
+  temperature?: { value: number; low?: number; unit: 'F' | 'C' };
+  wind?: { fromDeg?: number; force?: number };
+  surface?: Surface;
+}
+
+/**
+ * A store running down, for a bar beside the chart: `value` of `max`, in `unit` ("days' food",
+ * "gallons of oil", "miles to the depot"). `low`: at or below this it is drawn as short. A later
+ * entry with the same `label` replaces the earlier, and one with `clear` takes it down; a new scene
+ * starts with none. Every number needs a claim.
+ */
+export interface Gauge {
+  label: string;
+  value: number;
+  max: number;
+  unit: string;
+  low?: number;
+  /** True: this label's bar is taken down (the count no longer applies). `value` and `max` are then ignored. */
+  clear?: boolean;
+}
 
 /** One thing that happens during a shot. Which fields it takes depends on `kind` (see `REPLAY_EVENT_KINDS`). */
 export interface ReplayEvent {
@@ -917,6 +998,7 @@ export interface ReplayEvent {
   pace?: ReplayPace;
   /** FIRE, and BOMBARD (ARTILLERY, HEAVY_ARTILLERY, MORTARS, GAS_SHELLS, NAVAL_GUNS, BOMBS or ROCKETS; absent = ARTILLERY). */
   weapon?: ReplayWeapon;
+  /** CAMP: where, when not where the force stands. */
   /** LOSS: how many are left, when a source counts them. */
   remaining?: number;
   /** LOSS, when no source counts them. */
@@ -972,6 +1054,14 @@ export interface ReplayShot extends Cited {
   advice?: { advisorRole: AdvisorRole; nodeId: string; said: string; verdict: AdviceVerdict };
   /** Figures for the running count beside the map. A later entry with the same `label` replaces the earlier. */
   tally?: { label: string; value: string; allegiance: Allegiance }[];
+  /** The day or days this shot tells, when the scene's `when` covers many: "11 February". */
+  when?: string;
+  /** This shot's weather and ground, in place of the scene's `conditions` (an empty list: none). */
+  conditions?: ReplayCondition[];
+  /** Temperature, wind and surface as recorded for this stretch. They stand until a later shot of the scene gives others. */
+  elements?: Elements;
+  /** Stores in hand, for the bars beside the chart. */
+  gauges?: Gauge[];
   /**
    * Where the tide stands as the shot ends, on the replay's `shores`: 0 at the low-water line, 1 at
    * the high-water line. Through the shot the water comes from where it stood before. Needs a claim
@@ -1054,6 +1144,11 @@ export interface FactionBriefing {
   flag?: FactionFlag;
   /** Where and when the user is standing, for the header strip. */
   setting: { location: string; localTime: string; dateLabel: string };
+  /**
+   * What a chart's legend calls the party plotted as ENEMY, when "enemy" is the wrong word for it: a rival
+   * expedition ("The Norwegian party"). Absent: the enemy.
+   */
+  otherSide?: string;
   /** Key into the skin registry (src/components/skins/index.ts). */
   eraSkinId: string;
   theaterId: TheaterId;

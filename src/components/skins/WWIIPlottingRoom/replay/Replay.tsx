@@ -373,7 +373,15 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           <div className="hud-panel px-2.5! py-1.5!">
             <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
             <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
-            <div className="font-type text-xs text-lamp tabular-nums">{before ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
+            {/* On a journey the day of the shot runs on the clock, the act's span under it */}
+            {!before && current?.shot.when ? (
+              <>
+                <div className="font-slab text-base leading-tight text-lamp tabular-nums">{current.shot.when}</div>
+                <div className="font-type text-[0.68rem] text-paper-dim tabular-nums">{scene.when}</div>
+              </>
+            ) : (
+              <div className="font-type text-xs text-lamp tabular-nums">{before ? `${briefing.setting.dateLabel}, ${briefing.setting.localTime}` : scene.when}</div>
+            )}
           </div>
         </div>
 

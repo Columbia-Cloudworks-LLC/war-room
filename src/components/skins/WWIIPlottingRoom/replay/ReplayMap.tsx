@@ -1,15 +1,17 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFrame, WorkKind } from '../../../../types/briefing';
+import type { Allegiance, DiagramMark, FactionBriefing, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, WorkKind } from '../../../../types/briefing';
 import { flattenReplay, momentAt, openingMoment, shotExtent, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
 import { BASEMAPS } from '../basemaps';
 import { free, inside, textBox, type Box } from '../labels';
-import { createProjection, type Camera, type View } from '../projection';
+import { createProjection, graticuleFor, type Camera, type View } from '../projection';
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
 import { Ground } from '../staging/Ground';
 import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
 import { ShoreMark, WORK_WORD, WorkGlyph, WorkMark } from '../staging/Works';
 import { lineLength, type XY } from '../works';
+import { EXPEDITION } from './expedition';
 import { Field, type Drawn } from './field';
+import { FATE_WORD, Instruments, INSTRUMENTS_W, instrumentsHeight } from './Instruments';
 import type { ReplaySound } from './sound';
 
 /**
@@ -38,15 +40,19 @@ const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 
 const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3, strokeLinejoin: 'round' } as const;
 const COLOR: Record<Allegiance, string> = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' };
 
-const STATUS_WORD: Partial<Record<ForceMoment['status'], string>> = { ROUTED: 'broken', DESTROYED: 'destroyed', SURRENDERED: 'surrendered', CAPTURED: 'taken', SUNK: 'sunk', DISPERSED: 'dispersed' };
-const FATE_WORD = { KILLED: 'killed', MORTALLY_WOUNDED: 'mortally wounded', WOUNDED: 'wounded', CAPTURED: 'taken prisoner' } as const;
+const STATUS_WORD: Partial<Record<ForceMoment['status'], string>> = { ROUTED: 'broken', DESTROYED: 'destroyed', SURRENDERED: 'surrendered', CAPTURED: 'taken', SUNK: 'sunk', DISPERSED: 'dispersed', ABANDONED: 'abandoned', PERISHED: 'perished' };
+/** What befalls a man that leaves him with his party: shown on the roster and as a word by the party, never as a mark on the ground. */
+const AILMENTS = new Set<ReplayFate>(['INJURED', 'FROSTBITTEN', 'SICK', 'SNOW_BLIND']);
 
-const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on the ground', SNOWFALL: 'Snow falling', RAIN: 'Rain', FOG: 'Fog', MUD: 'Mud', ROUGH_SEA: 'A sea running', OVERCAST: 'Overcast' };
+const CONDITION_WORD: Record<ReplayCondition, string> = { SNOW_LYING: 'Snow on the ground', SNOWFALL: 'Snow falling', RAIN: 'Rain', FOG: 'Fog', MUD: 'Mud', ROUGH_SEA: 'A sea running', OVERCAST: 'Overcast', BLIZZARD: 'Blizzard', DRIFT: 'Drift' };
 
 const count = (n: number) => Math.round(n).toLocaleString('en-GB');
 
 /** A find is neither side's: the colour of bone. */
 const FIND_COLOR = '#e9dfc4';
+
+/** Kinds that do not fight: where a replay has no others, nobody "fell" in it. */
+const PEACEFUL = new Set<string>(['SLEDGE_PARTY', 'PONIES', 'DOG_TEAM', 'MOTOR_SLEDGE', 'PEOPLE', 'ANIMALS']);
 
 export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound }: Props) {
   // Played on the briefing's own chart, unless the replay names another.
@@ -91,12 +97,13 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     };
     const each = shots.map((fs) => {
       const frame = fs.shot.frame ?? fs.scene.frame;
-      return frame ? framed(frame) : fitted(shotExtent(replay, fs.index));
+      // On a polar sheet every longitude is written the way nearest the theater's middle, so the camera never swings round the Pole.
+      return proj.near(frame ? framed(frame) : fitted(shotExtent(replay, fs.index)), base.origin);
     });
     // Before the first shot: the opening ground from a little further back.
     const first = each[0] ?? proj.frame(w, h);
     return { each, opening: { ...first, zoom: first.zoom * 0.62 } };
-  }, [shots, replay, proj, w, h]);
+  }, [shots, replay, proj, base, w, h]);
 
   const target = shot < 0 ? frames.opening : (frames.each[shot] ?? frames.opening);
   const from = shot <= 0 ? frames.opening : (frames.each[shot - 1] ?? frames.opening);
@@ -110,20 +117,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const moment: ReplayMoment = shot < 0 ? openingMoment(replay) : momentAt(replay, shot, u);
 
   // The ground, as the briefing's chart draws it.
-  const [nw, se] = [proj.unproject(0, 0, view), proj.unproject(w, h, view)];
-  const [lookW, lookE, lookS, lookN] = [Math.floor(nw.lon) - 1, Math.ceil(se.lon) + 1, Math.max(-89, Math.floor(se.lat) - 1), Math.min(89, Math.ceil(nw.lat) + 1)];
+  const { west: lookW, east: lookE, south: lookS, north: lookN } = proj.looking(view, 0);
   const looking = useMemo(() => ({ west: lookW, east: lookE, south: lookS, north: lookN }), [lookW, lookE, lookS, lookN]);
   const backdrop = useBackdrop(terrain, proj.scale, looking);
   const coverage = useMemo(() => landCoverage(base), [base]);
-  const graticule = useMemo(() => {
-    const span = Math.max(looking.east - looking.west, looking.north - looking.south);
-    const step = span > 60 ? 10 : span > 24 ? 5 : 1;
-    const lons: number[] = [];
-    const lats: number[] = [];
-    for (let lon = Math.ceil(looking.west / step) * step; lon <= looking.east; lon += step) lons.push(lon);
-    for (let lat = Math.ceil(looking.south / step) * step; lat <= looking.north; lat += step) lats.push(lat);
-    return { lons, lats };
-  }, [looking]);
+  const graticule = useMemo(() => graticuleFor(looking, proj.curved), [looking, proj]);
 
   // The fighting: drawn after every render, in step with the ground under it.
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -161,6 +159,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       colors: { FRIENDLY: ink('friendly'), ENEMY: ink('enemy'), NOTIONAL: ink('notional'), NEUTRAL: ink('neutral'), paper: ink('paper'), lamp: ink('lamp'), sea: ink('sea') },
       shores: (replay.shores ?? []).map((sh) => ({ low: sh.lowWater.map(at), high: sh.highWater.map(at) })),
       sound: playing ? sound : null,
+      north: proj.northAt(camera),
+      northAt: (p) => proj.northAt(p),
       calm,
     });
     // The lettering reads each force's extent from the frame before; a still frame is lettered again once it is known.
@@ -178,6 +178,12 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   // ---- Lettering: forces first, then what the replay writes on the chart, then printed places ----
   const taken: Box[] = [];
+  // The instruments of an expedition stand over the chart's top right corner: nothing is lettered under them.
+  const parties = replay.forces.filter((f) => f.members?.length);
+  // The roster lists a party only while it is on the field: not before it comes on, nor after it has gone home.
+  const onField = moment.roster.filter((r) => (moment.byId.get(r.forceId)?.status ?? 'OFF') !== 'OFF');
+  const instrumentsH = instrumentsHeight(moment.elements, moment.gauges, onField, new Set(onField.map((r) => r.forceId)).size);
+  if (instrumentsH > 0) taken.push({ x0: w - INSTRUMENTS_W - 20, x1: w, y0: 0, y1: instrumentsH + 20 });
   const labels: { f: ForceMoment; x: number; y: number; anchor: 'start' | 'middle' | 'end'; name: string; sub: string; alpha: number }[] = [];
   const centres = new Map<string, [number, number]>();
   for (const f of moment.forces) {
@@ -201,7 +207,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const word = STATUS_WORD[f.status];
     // What became of a force is lettered through the act it happened in, and not carried into the next.
     if (f.endedAt !== undefined && shot >= 0 && shots[f.endedAt]?.sceneIndex !== shots[shot]?.sceneIndex) continue;
-    const men = f.force.strength !== undefined && f.exact && !word ? `${count(f.force.strength * f.fraction)} ${f.force.counted ?? 'men'}` : '';
+    // Those the roster says are gone are no longer counted with the party.
+    const left = moment.roster.filter((r) => r.forceId === f.force.forceId && r.gone).length;
+    const still = f.force.strength !== undefined ? Math.max(0, f.force.strength * f.fraction - left) : 0;
+    // A party with nobody left is not counted as "0 men".
+    const men = f.force.strength !== undefined && f.exact && !word && Math.round(still) > 0 ? `${count(still)} ${f.force.counted ?? 'men'}` : '';
     const sub = word ?? men;
     const name = f.force.label;
     const wide = sub.length > name.length ? sub : name;
@@ -238,12 +248,33 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     taken.push(textBox(spot.x, spot.y, n.text, 12));
     written.push({ key: n.key, ...spot, text: n.text, color: FIND_COLOR });
   }
-  for (const f of moment.falls) {
+  // A death is marked where it happened; a man hurt, frostbitten, sick or snow-blind is not a mark on the ground.
+  const falls = moment.falls.filter((f) => !AILMENTS.has(f.fate));
+  // Several may have died in one place (a tent): each name takes a line of its own, one above the last.
+  const placed: [number, number][] = [];
+  for (const f of falls) {
     const [x, y] = at(f.at);
     const text = `${f.name}, ${FATE_WORD[f.fate]}`;
-    const spot = [{ x: x + 10, y: y - 8 }, { x: x + 10, y: y + 16 }, { x: x + 10, y: y - 22 }, { x: x + 10, y: y + 30 }].find((s) => free(textBox(s.x, s.y, text, 11.5), taken)) ?? { x: x + 10, y: y - 8 };
+    const above = placed.filter(([px, py]) => Math.hypot(px - x, py - y) < 16).length;
+    placed.push([x, y]);
+    const lift = above * 14;
+    const spot = above > 0 ? { x: x + 10, y: y - 8 - lift } : ([{ x: x + 10, y: y - 8 }, { x: x + 10, y: y + 16 }, { x: x + 10, y: y - 22 }, { x: x + 10, y: y + 30 }].find((s) => free(textBox(s.x, s.y, text, 11.5), taken)) ?? { x: x + 10, y: y - 8 });
     taken.push(textBox(spot.x, spot.y, text, 11.5));
     written.push({ key: f.key, ...spot, text, color: f.allegiance ? COLOR[f.allegiance] : 'var(--color-paper)' });
+  }
+  // ...but while it happens, a word by the party.
+  for (const a of moment.active) {
+    const e = a.event;
+    if (e.kind !== 'FALL' || !e.fate || !AILMENTS.has(e.fate) || !e.force || !e.name) continue;
+    const c = centres.get(e.force);
+    if (!c) continue;
+    const ext = extents.current.get(e.force);
+    const text = `${e.name}: ${FATE_WORD[e.fate]}`;
+    const r = Math.min(60, ext?.rx ?? 14);
+    const spot = [{ x: c[0] + r + 8, y: c[1] - 10 }, { x: c[0] + r + 8, y: c[1] + 16 }, { x: c[0] - r - 8 - text.length * 6.4, y: c[1] - 10 }, { x: c[0] + r + 8, y: c[1] - 26 }].find((s) => free(textBox(s.x, s.y, text, 11.5), taken) && inside(textBox(s.x, s.y, text, 11.5), w, h));
+    if (!spot) continue;
+    taken.push(textBox(spot.x, spot.y, text, 11.5));
+    written.push({ key: a.key, ...spot, text, color: 'var(--color-lamp)' });
   }
   const marks = replay.ground?.marks ?? [];
   const markLabels: { key: number; x: number; y: number; text: string }[] = [];
@@ -307,6 +338,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   const path = (points: [number, number][]) => points.map(([x, y], i) => `${i ? 'L' : 'M'}${x.toFixed(1)} ${y.toFixed(1)}`).join('');
   const night = moment.light === 'NIGHT';
+  /** An expedition: parties, ponies, dogs or motors leave their tracks on the snow. */
+  const travelling = useMemo(() => replay.forces.some((f) => EXPEDITION.has(f.kind)), [replay]);
   /** Whether anything in this replay is fired with powder: a night before gunpowder is lit by fire alone. */
   const guns = useMemo(() => replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => (e.kind === 'FIRE' || e.kind === 'BOMBARD') && e.weapon !== 'ARROWS' && e.weapon !== 'SPEARS'))), [replay]);
 
@@ -355,8 +388,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             {/* Flooded ground lies under everything built on or beside it */}
             {[...works].sort((a, b) => Number(b.m.work.kind === 'INUNDATION') - Number(a.m.work.kind === 'INUNDATION')).map(({ key, pts, nets, r, m }) => (
               <g key={key} data-work={key}>
-                {m.change < 1 && m.was !== 'ABSENT' && <WorkMark work={{ ...m.work, state: m.was }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={1 - m.change} scale={kmToPx(0.01) / 3.2} />}
-                <WorkMark work={{ ...m.work, state: m.state }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={m.change} scale={kmToPx(0.01) / 3.2} />
+                {m.change < 1 && m.was !== 'ABSENT' && <WorkMark work={{ ...m.work, state: m.was }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={1 - m.change} scale={kmToPx(0.01) / 3.2} north={m.work.position ? proj.northAt(m.work.position) : 0} />}
+                <WorkMark work={{ ...m.work, state: m.state }} points={pts} nets={nets} radiusPx={r} rangePx={m.work.rangeKm ? kmToPx(m.work.rangeKm) : 0} color={COLOR[m.work.allegiance]} seed={key} opacity={m.change} scale={kmToPx(0.01) / 3.2} north={m.work.position ? proj.northAt(m.work.position) : 0} />
               </g>
             ))}
             {workLabels.map((l) => (
@@ -367,6 +400,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           </g>
           <g fill="none" strokeLinecap="round" strokeLinejoin="round">
             {moment.trails.map((tr, i) => {
+              // A party, a pony string, a dog team or a motor leaves its own track on the snow (drawn with the field) in place of this.
+              if (EXPEDITION.has(moment.byId.get(tr.forceId)?.force.kind ?? 'INFANTRY')) return null;
               const pts = travelled(tr.points.map(at), tr.p);
               if (pts.length < 2) return null;
               // Only the part travelled is drawn, and dotted: the track between sourced places is not itself sourced.
@@ -411,7 +446,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
               </g>
             );
           })}
-          {moment.falls.map((f) => {
+          {falls.map((f) => {
             const [x, y] = at(f.at);
             return (
               <g key={f.key} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} className="replay-pop" stroke={f.allegiance ? COLOR[f.allegiance] : 'var(--color-paper)'} strokeWidth="2">
@@ -447,20 +482,24 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
         </svg>
       </div>
 
+      <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />
+
       <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
         <li className="flex items-center gap-2">
           <Dots color="var(--color-friendly)" />
           {briefing.factionName}
         </li>
-        <li className="flex items-center gap-2">
-          <Dots color="var(--color-enemy)" />
-          The enemy
-        </li>
+        {replay.forces.some((f) => f.allegiance === 'ENEMY') && (
+          <li className="flex items-center gap-2">
+            <Dots color="var(--color-enemy)" />
+            {briefing.otherSide ?? 'The enemy'}
+          </li>
+        )}
         <li className="flex items-center gap-2">
           <svg width="22" height="10" aria-hidden="true">
             <path d="M3 2l5 5M8 2l-5 5M13 2l5 5M18 2l-5 5" stroke="var(--color-paper-dim)" strokeWidth="1" />
           </svg>
-          Fallen, lost or sunk
+          {replay.forces.every((f) => PEACEFUL.has(f.kind)) ? 'Died' : 'Fallen, lost or sunk'}
         </li>
         {workKinds.length > 0 && (
           <li className="grid grid-cols-2 gap-x-2 gap-y-0.5 py-0.5">
@@ -516,10 +555,38 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             Tide: {moment.tide < 0.08 ? 'low water' : moment.tide > 0.92 ? 'high water' : `${Math.round(moment.tide * 10) * 10}% up the beach`}
           </li>
         )}
-        {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}.</li>}
+        {travelling && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true" stroke="#dee8f0" strokeOpacity="0.6" fill="#dee8f0" fillOpacity="0.6">
+              <path d="M1 3.2H25M1 6.8H25" strokeWidth="0.7" />
+              {[4, 9, 14, 19, 24].map((x, i) => (
+                <ellipse key={x} cx={x} cy={i % 2 ? 4.3 : 5.7} rx="0.9" ry="0.6" stroke="none" />
+              ))}
+            </svg>
+            Track on the snow
+          </li>
+        )}
+        {moment.camps.some((c) => c.struck) && (
+          <li className="flex items-center gap-2">
+            <svg width="26" height="10" aria-hidden="true">
+              <ellipse cx="13" cy="6" rx="8" ry="3.5" fill="#dee8f0" fillOpacity="0.15" />
+              <path d="M11 8.4Q13.5 1.5 16 8.4Z" fill="#e9eef1" stroke="#0b0e12" strokeWidth="0.6" />
+            </svg>
+            Camp, struck
+          </li>
+        )}
+        {moment.conditions.length > 0 && <li>{moment.conditions.map((c) => CONDITION_WORD[c]).join(', ')}{(moment.conditions.includes('BLIZZARD') || moment.conditions.includes('DRIFT')) && moment.elements?.wind?.fromDeg === undefined ? ' (where the wind came from is not recorded)' : ''}.</li>}
         {night && <li>{guns ? 'Night: lit by fire and gun flashes.' : 'Night: lit by fire.'}</li>}
         <li className="pt-1 text-[0.62rem] leading-tight opacity-80">
-          Forces stand at the places the sources name. Tracks, formations and the look of the fighting are a reconstruction{replay.works ? ', as is where each shell fell' : ''}{replay.shores ? ', and the tide is drawn between the low-water and high-water lines by the heights the sources give' : ''}.{(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
+          {travelling ? (
+            <>Parties stand at the camps and places the sources name. The track between them, the figures, the look of the snow, the drift and the blizzard are a reconstruction; temperature, wind, surface, distances and stores are as recorded.</>
+          ) : (
+            <>
+              Forces stand at the places the sources name. Tracks, formations and the look of the fighting are a reconstruction{replay.works ? ', as is where each shell fell' : ''}
+              {replay.shores ? ', and the tide is drawn between the low-water and high-water lines by the heights the sources give' : ''}.
+            </>
+          )}
+          {(replay.ground || replay.works) && ' The references say what the works are drawn from.'}
         </li>
       </ul>
     </div>

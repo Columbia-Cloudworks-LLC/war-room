@@ -12,6 +12,7 @@ import {
   WORK_BASES,
   BOMBARD_WEIGHTS,
   REPLAY_CONDITIONS,
+  SURFACES,
   FORCE_KINDS,
   GESTURE_KINDS,
   INFERENCE_SOURCES,
@@ -58,7 +59,8 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
 
   const geo = (v: unknown, at: string) => {
     if (!isObj(v) || !isNum(v.lat) || !isNum(v.lon)) return err(`${at}: expected { lat, lon } numbers`);
-    if (v.lat < -90 || v.lat > 90 || v.lon < -180 || v.lon > 180) err(`${at}: lat/lon out of range`);
+    // A longitude may be written past 180 (164 W as 196), so that nothing on a polar sheet has to cross the 180th meridian.
+    if (v.lat < -90 || v.lat > 90 || v.lon < -180 || v.lon >= 360) err(`${at}: lat/lon out of range`);
   };
   const str = (o: Obj, key: string, at: string) => {
     if (!isStr(o[key])) err(`${at}.${key}: expected non-empty string`);
@@ -229,6 +231,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
     });
 
   if (b.legend !== undefined && !isStr(b.legend)) err('briefing.legend: say in a sentence whose telling this is and that it is not a record');
+  if (b.otherSide !== undefined && !isStr(b.otherSide)) err('briefing.otherSide: expected a name for the party plotted as ENEMY, e.g. "The Norwegian party"');
   for (const k of ['briefingId', 'battleId', 'factionName', 'commanderTitle', 'eraSkinId', 'rootNodeId', 'editorialNote']) {
     str(b, k, 'briefing');
   }
@@ -402,6 +405,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
             else {
               if (!isNum(g.controlPoints) || g.controlPoints < 3) err(`${at}.georeference.controlPoints: an affine fit needs at least 3`);
               if (!isNum(g.rmsMetres) || g.rmsMetres < 0) err(`${at}.georeference.rmsMetres: expected a non-negative number`);
+              if (g.polar !== undefined && (!isObj(g.polar) || !isNum(g.polar.up) || !triple(g.polar.x) || !triple(g.polar.y))) err(`${at}.georeference.polar: expected { up, x, y } with x and y as three numbers each`);
               if (g.neatline !== undefined) {
                 const n = g.neatline;
                 const img = isObj(x.image) ? x.image : {};
@@ -787,6 +791,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       const state = new Map<string, 'ON' | 'ROUTED' | 'OFF' | 'ENDED'>();
       const acted = new Set<string>();
       const counted = new Set<string>();
+      const membersOf = new Map<string, string[]>();
       if (!Array.isArray(r.forces) || r.forces.length === 0) err('replay.forces: expected at least one force');
       else
         r.forces.forEach((f, i) => {
@@ -798,6 +803,10 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
           if (!oneOf(f.allegiance, ALLEGIANCES)) err(`${at}.allegiance: invalid allegiance`);
           if (f.strength !== undefined && (!isNum(f.strength) || f.strength <= 0)) err(`${at}.strength: expected a positive number`);
           if (f.counted !== undefined) str(f, 'counted', at);
+          if (f.members !== undefined) {
+            if (!Array.isArray(f.members) || f.members.length === 0 || !f.members.every(isStr) || new Set(f.members).size !== f.members.length) err(`${at}.members: expected distinct names (omit it rather than leave it empty)`);
+            else if (isStr(f.forceId)) membersOf.set(f.forceId, f.members as string[]);
+          }
           if (f.position !== undefined) geo(f.position, `${at}.position`);
           if (f.front !== undefined) {
             line(f.front, `${at}.front`);
@@ -894,6 +903,42 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                   if (!isStr(a.said) || !isStr(node.transcript) || !node.transcript.includes(a.said)) err(`${at}.advice.said: must appear word for word in the transcript of "${String(a.nodeId)}"`);
                 }
               }
+            }
+            if (sh.when !== undefined) str(sh, 'when', at);
+            if (sh.conditions !== undefined && (!Array.isArray(sh.conditions) || !sh.conditions.every((c) => oneOf(c, REPLAY_CONDITIONS)))) err(`${at}.conditions: expected a list of ${REPLAY_CONDITIONS.join(', ')} (it may be empty)`);
+            if (sh.elements !== undefined) {
+              const el = sh.elements;
+              if (!isObj(el) || (el.temperature === undefined && el.wind === undefined && el.surface === undefined)) err(`${at}.elements: expected at least one of temperature, wind, surface`);
+              else {
+                if (el.temperature !== undefined) {
+                  const t = el.temperature;
+                  if (!isObj(t) || !isNum(t.value) || (t.unit !== 'F' && t.unit !== 'C')) err(`${at}.elements.temperature: expected { value, unit: F or C }`);
+                  else if (t.low !== undefined && (!isNum(t.low) || t.low > t.value)) err(`${at}.elements.temperature.low: expected a reading no higher than value`);
+                }
+                if (el.wind !== undefined) {
+                  const w = el.wind;
+                  if (!isObj(w)) err(`${at}.elements.wind: expected an object`);
+                  else {
+                    if (w.fromDeg !== undefined && (!isNum(w.fromDeg) || w.fromDeg < 0 || w.fromDeg >= 360)) err(`${at}.elements.wind.fromDeg: expected a compass bearing from 0 to under 360`);
+                    if (w.force !== undefined && (!isNum(w.force) || w.force < 0 || w.force > 12)) err(`${at}.elements.wind.force: expected a Beaufort force from 0 to 12`);
+                  }
+                }
+                if (el.surface !== undefined && !oneOf(el.surface, SURFACES)) err(`${at}.elements.surface: expected one of ${SURFACES.join(', ')}`);
+              }
+            }
+            if (sh.gauges !== undefined) {
+              if (!Array.isArray(sh.gauges) || sh.gauges.length === 0) err(`${at}.gauges: expected entries (omit it rather than leave it empty)`);
+              else
+                sh.gauges.forEach((g, k) => {
+                  const gat = `${at}.gauges[${k}]`;
+                  if (!isObj(g)) return err(`${gat}: expected an object`);
+                  str(g, 'label', gat);
+                  if (g.clear === true) return;
+                  str(g, 'unit', gat);
+                  if (!isNum(g.max) || g.max <= 0) err(`${gat}.max: expected a positive number`);
+                  if (!isNum(g.value) || g.value < 0 || (isNum(g.max) && g.value > g.max)) err(`${gat}.value: expected a number from 0 to max`);
+                  if (g.low !== undefined && !isNum(g.low)) err(`${gat}.low: expected a number`);
+                });
             }
             if (sh.tally !== undefined) {
               if (!Array.isArray(sh.tally) || sh.tally.length === 0) err(`${at}.tally: expected entries (omit it rather than leave it empty)`);
@@ -1003,8 +1048,14 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                 str(e, 'name', eat);
                 if (!oneOf(e.fate, REPLAY_FATES)) err(`${eat}.fate: expected one of ${REPLAY_FATES.join(', ')}`);
                 if ((e.force === undefined) === (e.at === undefined)) err(`${eat}: give either force (whom they were with) or at (a place)`);
-                else if (e.force !== undefined) need('force', 'ON', 'ROUTED');
-                else geo(e.at, `${eat}.at`);
+                else if (e.force !== undefined) {
+                  const id = need('force', 'ON', 'ROUTED');
+                  const members = id ? membersOf.get(id) : undefined;
+                  if (members && isStr(e.name) && !members.includes(e.name)) err(`${eat}.name: "${e.name}" is not one of the members of "${id}" (${members.join(', ')})`);
+                } else geo(e.at, `${eat}.at`);
+              } else if (kind === 'CAMP') {
+                need('force', 'ON');
+                if (e.at !== undefined) geo(e.at, `${eat}.at`);
               } else if (kind === 'BURN') {
                 if ((e.force === undefined) === (e.at === undefined)) err(`${eat}: give either force (a ship afire) or at (a place)`);
                 else if (e.force !== undefined) need('force', 'ON', 'ROUTED');

@@ -4,11 +4,11 @@
  * brigade's worth of muskets is a crackle and not a wall. Fact-free: the field decides what sounds.
  */
 
-export type Shot = 'musket' | 'cannon' | 'naval' | 'mg' | 'burst' | 'splash' | 'whoosh' | 'steel' | 'bell' | 'torpedo' | 'thud' | 'crackle' | 'heavy' | 'mortar' | 'hiss' | 'whistle' | 'gaspop' | 'spade';
-export type Bed = 'march' | 'charge' | 'hooves' | 'fire' | 'sea' | 'engines' | 'melee' | 'drumfire' | 'rain' | 'wind';
+export type Shot = 'musket' | 'cannon' | 'naval' | 'mg' | 'burst' | 'splash' | 'whoosh' | 'steel' | 'bell' | 'torpedo' | 'thud' | 'crackle' | 'heavy' | 'mortar' | 'hiss' | 'whistle' | 'gaspop' | 'spade' | 'crunch' | 'bark' | 'whinny' | 'cough';
+export type Bed = 'march' | 'charge' | 'hooves' | 'fire' | 'sea' | 'engines' | 'melee' | 'drumfire' | 'rain' | 'wind' | 'howl' | 'drift' | 'runners' | 'flap';
 
 /** The least time between two of the same shot, in seconds. */
-const GAP: Record<Shot, number> = { musket: 0.045, cannon: 0.22, naval: 0.3, mg: 0.05, burst: 0.16, splash: 0.2, whoosh: 0.25, steel: 0.07, bell: 1.5, torpedo: 0.8, thud: 0.12, crackle: 0.03, heavy: 0.3, mortar: 0.25, hiss: 0.5, whistle: 2.5, gaspop: 0.2, spade: 0.12 };
+const GAP: Record<Shot, number> = { musket: 0.045, cannon: 0.22, naval: 0.3, mg: 0.05, burst: 0.16, splash: 0.2, whoosh: 0.25, steel: 0.07, bell: 1.5, torpedo: 0.8, thud: 0.12, crackle: 0.03, heavy: 0.3, mortar: 0.25, hiss: 0.5, whistle: 2.5, gaspop: 0.2, spade: 0.12, crunch: 0.22, bark: 0.35, whinny: 4, cough: 0.18 };
 
 export class ReplaySound {
   private ctx: AudioContext | null = null;
@@ -99,6 +99,35 @@ export class ReplaySound {
     o.stop(t + seconds + 0.05);
   }
 
+  /** A voice that slides from one pitch to another, shaking as it goes. */
+  private vibrato(from: number, to: number, seconds: number, peak: number): void {
+    const { ctx, master } = this;
+    if (!ctx || !master) return;
+    const t = ctx.currentTime;
+    const o = ctx.createOscillator();
+    o.type = 'sawtooth';
+    o.frequency.setValueAtTime(from, t);
+    o.frequency.exponentialRampToValueAtTime(to, t + seconds);
+    const shake = ctx.createOscillator();
+    shake.frequency.value = 11;
+    const depth = ctx.createGain();
+    depth.gain.value = 40;
+    shake.connect(depth).connect(o.frequency);
+    const f = ctx.createBiquadFilter();
+    f.type = 'bandpass';
+    f.frequency.value = 1300;
+    f.Q.value = 1.2;
+    const g = ctx.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(peak, t + 0.06);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + seconds);
+    o.connect(f).connect(g).connect(master);
+    o.start(t);
+    shake.start(t);
+    o.stop(t + seconds + 0.05);
+    shake.stop(t + seconds + 0.05);
+  }
+
   /** One report. `loud` 0 to 1 scales it (a distant battery, a near one). */
   shot(kind: Shot, loud = 1): void {
     const { ctx } = this;
@@ -176,6 +205,30 @@ export class ReplaySound {
       case 'spade':
         this.burstOf(0.07, 'bandpass', 900 + Math.random() * 700, 1.6, 0.05 * v, 0.004);
         break;
+      case 'crunch':
+        // A foot breaking the crust, or a ski pole going in.
+        this.burstOf(0.09 + Math.random() * 0.05, 'bandpass', 2400 + Math.random() * 1400, 1.1, 0.06 * v, 0.006);
+        this.burstOf(0.06, 'lowpass', 420, 0.6, 0.05 * v, 0.004);
+        break;
+      case 'bark': {
+        // A husky: a short rough yelp, sometimes two.
+        const twice = Math.random() < 0.4;
+        for (const at of twice ? [0, 0.17] : [0]) {
+          const hz = 480 + Math.random() * 260;
+          this.tone('sawtooth', hz, hz * 0.62, 0.13, 0.05 * v, at);
+          this.burstOf(0.1, 'bandpass', hz * 2.2, 2, 0.05 * v, 0.005, at);
+        }
+        break;
+      }
+      case 'whinny':
+        // A pony: a falling whinny that shakes as it goes.
+        this.vibrato(880, 520, 0.9, 0.035 * v);
+        break;
+      case 'cough':
+        // A motor missing: a dull pop, and a rattle.
+        this.tone('square', 70 + Math.random() * 30, 40, 0.12, 0.08 * v);
+        this.burstOf(0.14, 'lowpass', 500, 0.8, 0.14 * v, 0.003);
+        break;
       case 'bell':
         this.tone('sine', 196, 194, 2.6, 0.22 * v);
         this.tone('sine', 392.4, 390, 1.9, 0.07 * v);
@@ -250,6 +303,36 @@ export class ReplaySound {
         f.frequency.value = 380;
         f.Q.value = 1.4;
         chain = f.connect(swell(0.13, 0.55)).connect(swell(0.31, 0.3));
+      } else if (kind === 'howl') {
+        // A gale in the guys and over the snow: a moaning tone that slides up and down.
+        f.type = 'bandpass';
+        f.frequency.value = 520;
+        f.Q.value = 9;
+        const lfo = ctx.createOscillator();
+        lfo.frequency.value = 0.17;
+        const sweep = ctx.createGain();
+        sweep.gain.value = 190;
+        lfo.connect(sweep).connect(f.frequency);
+        lfo.start();
+        stops.push(() => lfo.stop());
+        chain = f.connect(swell(0.43, 0.45));
+      } else if (kind === 'drift') {
+        // Snow grains hissing along the surface.
+        f.type = 'highpass';
+        f.frequency.value = 3600;
+        chain = f.connect(swell(0.29, 0.5)).connect(swell(1.3, 0.2));
+      } else if (kind === 'runners') {
+        // Runners hissing over the snow, surging with each heave on the traces.
+        f.type = 'bandpass';
+        f.frequency.value = 1900;
+        f.Q.value = 0.8;
+        chain = f.connect(swell(0.95, 0.6));
+      } else if (kind === 'flap') {
+        // Canvas cracking in the wind.
+        f.type = 'bandpass';
+        f.frequency.value = 260;
+        f.Q.value = 1.6;
+        chain = f.connect(swell(7.3, 0.8, 'square')).connect(swell(0.37, 0.5));
       } else if (kind === 'sea') {
         f.type = 'lowpass';
         f.frequency.value = 520;

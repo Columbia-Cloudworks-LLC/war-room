@@ -9,7 +9,8 @@
  * and src/components/atlas/region.json (50m, loaded on demand when the map
  * closes in on a battle's region). Each is a list of [lon, lat] rings; lakes
  * and other holes are left filled, as they are too small to read at these
- * scales, and Antarctica is left off. Modern coastlines.
+ * scales. Antarctica is in both, below what the whole-world view shows, without
+ * its ice shelves. Modern coastlines.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -31,9 +32,11 @@ async function layer(scale: '110m' | '50m', tolerance: number, decimals: number,
       // Natural Earth closes rings; drop the duplicate closing point.
       const simple = simplifyRing(outer.slice(0, -1), tolerance);
       if (simple.length < 3 || area(simple) <= tolerance * tolerance * 4) continue;
-      // Antarctica is cut along the bottom of the chart, which draws as a coast that is not there.
-      if (simple.every(([, y]) => y < -60)) continue;
-      rings.push(simple.map(([x, y]) => [Number(x.toFixed(decimals)), Number(y.toFixed(decimals))]));
+      // Antarctica is cut along the bottom of the chart and at the 180th meridian, which would draw as coasts that are
+      // not there: those points are pushed just off the chart, so the fill is whole and the false edges are never seen.
+      // (The whole-world view stops at 58 S and shows none of it; it is there for a battle's region and theater.)
+      const off = ([x, y]: Pt): Pt => [Math.abs(x) > 179.99 ? Math.sign(x) * 181 : x, y < -89.9 ? -91 : y];
+      rings.push((simple.every(([, y]) => y < -60) ? simple.map(off) : simple).map(([x, y]) => [Number(x.toFixed(decimals)), Number(y.toFixed(decimals))]));
     }
   }
   const out = resolve(ROOT, 'src/components/atlas', file);

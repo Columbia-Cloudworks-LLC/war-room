@@ -55,12 +55,14 @@ function tasksFor(briefing: FactionBriefing): Promise<unknown>[] {
   if (briefing.flag) files.add(briefing.flag.image.file);
   // Chrome fetches its list of voices only when first asked; ask now so the first report is cast without a wait.
   if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.getVoices();
+  // A polar sheet's shaded relief is images named by its terrain file.
+  const shaded = (id: FactionBriefing['theaterId']) => loadTerrain(id).then((t) => Promise.all((t?.shade ?? []).map((s) => image(s.src, keep))));
   return [
-    loadTerrain(briefing.theaterId),
+    shaded(briefing.theaterId),
     loadPlaces(briefing.theaterId),
     backdrop(briefing.theaterId),
     // A replay played on another chart needs that chart's ground too.
-    ...(briefing.replay?.theaterId && briefing.replay.theaterId !== briefing.theaterId ? [loadTerrain(briefing.replay.theaterId), loadPlaces(briefing.replay.theaterId), backdrop(briefing.replay.theaterId)] : []),
+    ...(briefing.replay?.theaterId && briefing.replay.theaterId !== briefing.theaterId ? [shaded(briefing.replay.theaterId), loadPlaces(briefing.replay.theaterId), backdrop(briefing.replay.theaterId)] : []),
     typeof document !== 'undefined' && document.fonts ? document.fonts.ready : Promise.resolve(),
     ...[...files].map((file) => image(file, keep)),
   ];

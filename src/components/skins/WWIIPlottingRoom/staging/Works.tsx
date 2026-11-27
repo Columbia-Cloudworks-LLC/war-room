@@ -29,6 +29,8 @@ interface Props {
   dash?: string;
   /** How much larger than its plain size a line work is drawn (1 to 2): close in, a trench's bays open out with the men in them. */
   scale?: number;
+  /** Where north points on the chart at the work, in degrees clockwise from its top (`Projection.northAt`): turns a bearing. 0 on a flat sheet. */
+  north?: number;
 }
 
 const LINE_KINDS = new Set<WorkKind>(['TRENCH', 'COMMUNICATION', 'WIRE', 'WALL', 'DITCH', 'BANK', 'HEDGEROW']);
@@ -37,7 +39,7 @@ const EITHER_KINDS = new Set<WorkKind>(['DUGOUTS', 'OBSTACLES', 'MINEFIELD']);
 const WATER = '#6f9fb8';
 const HEDGE = '#7f9a5c';
 
-export function WorkMark({ work, points, nets, rangePx = 0, radiusPx = 0, color, seed, opacity = 1, dash, scale = 1 }: Props) {
+export function WorkMark({ work, points, nets, rangePx = 0, radiusPx = 0, color, seed, opacity = 1, dash, scale = 1, north = 0 }: Props) {
   const state: WorkState = work.state ?? 'INTACT';
   const k = Math.max(1, Math.min(2, scale));
   if (nets)
@@ -57,10 +59,12 @@ export function WorkMark({ work, points, nets, rangePx = 0, radiusPx = 0, color,
     );
   }
   const [x, y] = points[0]!;
+  // A compass bearing on the sheet: turned by where north points there.
+  const bearing = work.bearingDeg === undefined ? undefined : work.bearingDeg + north;
   return (
     <g transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`} opacity={opacity} stroke={color} fill="none" strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash}>
-      {work.bearingDeg !== undefined && work.arcDeg !== undefined && rangePx > 12 && state !== 'LEVELLED' && <Fan bearingDeg={work.bearingDeg} arcDeg={work.arcDeg} r={rangePx} color={color} quiet={state === 'BATTERED'} />}
-      <PointWork kind={work.kind} state={state} color={color} seed={seed} radiusPx={radiusPx} bearingDeg={work.bearingDeg} obstacle={work.obstacle} />
+      {bearing !== undefined && work.arcDeg !== undefined && rangePx > 12 && state !== 'LEVELLED' && <Fan bearingDeg={bearing} arcDeg={work.arcDeg} r={rangePx} color={color} quiet={state === 'BATTERED'} />}
+      <PointWork kind={work.kind} state={state} color={color} seed={seed} radiusPx={radiusPx} bearingDeg={bearing} obstacle={work.obstacle} />
     </g>
   );
 }
@@ -370,10 +374,58 @@ function PointWork({ kind, state, color, seed, radiusPx, bearingDeg, obstacle = 
         </g>
       );
     }
+    case 'DEPOT':
+      // A snow cairn with a flag on a bamboo, as a sledging party built one to be found again.
+      return (
+        <g strokeDasharray={state === 'LEVELLED' ? '1.5 3' : undefined} opacity={state === 'LEVELLED' ? 0.45 : 1}>
+          <ellipse cy="3.6" rx="6.4" ry="1.6" fill="#0d0f0c" fillOpacity="0.25" stroke="none" />
+          <path d="M-5.6 3.6C-5.2 -1 -2.4 -3.2 0 -3.2C2.4 -3.2 5.2 -1 5.6 3.6Z" fill={SNOW} fillOpacity={state === 'BATTERED' ? 0.55 : 0.92} strokeWidth="1.1" strokeDasharray={broken} />
+          {state !== 'LEVELLED' && (
+            <>
+              <path d="M0.6 -3V-14.5" stroke="#c8b27a" strokeWidth="1" />
+              <path d={state === 'BATTERED' ? 'M0.6 -14.5L5.4 -12.4L1.8 -11.6' : 'M0.6 -14.5H7.2V-10.4H0.6'} fill={color} stroke="none" />
+            </>
+          )}
+        </g>
+      );
+    case 'CAIRN':
+      // A low cairn of snow blocks.
+      return (
+        <g opacity={state === 'LEVELLED' ? 0.45 : 1}>
+          <ellipse cy="2.6" rx="5" ry="1.3" fill="#0d0f0c" fillOpacity="0.22" stroke="none" />
+          <path d="M-4.4 2.6C-4 -1 -2 -2.8 0 -2.8C2 -2.8 4 -1 4.4 2.6Z" fill={SNOW} fillOpacity={state === 'BATTERED' ? 0.5 : 0.88} strokeWidth="1" strokeDasharray={broken} />
+          {state !== 'LEVELLED' && <path d="M-3.4 0.4H3.4M-1.2 0.4V2.6M1.6 -1.6V0.4" strokeWidth="0.6" strokeOpacity="0.7" />}
+        </g>
+      );
+    case 'TENT':
+      // A pyramid tent, seen as a sledger sees one across the snow.
+      return (
+        <g opacity={state === 'LEVELLED' ? 0.45 : 1} strokeDasharray={broken}>
+          <ellipse cy="4.2" rx="7.6" ry="1.8" fill="#0d0f0c" fillOpacity="0.25" stroke="none" />
+          <path d={state === 'LEVELLED' ? 'M-6 4.2L6 4.2' : 'M-6 4.2L0 -7L6 4.2Z'} fill={CANVAS} fillOpacity="0.95" strokeWidth="1.1" />
+          {state !== 'LEVELLED' && <path d="M0 -7L1.6 4.2L6 4.2Z" fill="#0d0f0c" fillOpacity="0.22" stroke="none" />}
+          {state === 'INTACT' && <path d="M-1.2 -8.6L1.2 -5.4M1.2 -8.6L-1.2 -5.4" strokeWidth="0.8" />}
+        </g>
+      );
+    case 'HUT':
+      // A hut in elevation: walls, a pitched roof, a door.
+      return (
+        <g strokeDasharray={broken} opacity={state === 'LEVELLED' ? 0.45 : 1}>
+          <ellipse cy="4.4" rx="10" ry="1.8" fill="#0d0f0c" fillOpacity="0.25" stroke="none" />
+          <path d={state === 'LEVELLED' ? 'M-8 4.4H8' : 'M-8 4.4V-2.2L0 -7.6L8 -2.2V4.4Z'} fill="var(--color-sea)" fillOpacity="0.85" strokeWidth="1.4" />
+          {state !== 'LEVELLED' && <path d="M-1.6 4.4V0.4H1.6V4.4" strokeWidth="0.9" />}
+          {state === 'BATTERED' && <path d="M2 -6.2L5.2 -1.4" stroke="#0d0f0c" strokeWidth="1.6" />}
+        </g>
+      );
     default:
       return <circle r="3" strokeWidth="1.4" />;
   }
 }
+
+/** Point works drawn standing up from their foot, which sit lower in a legend's box. */
+const TALL = new Set<WorkKind>(['DEPOT', 'TENT', 'HUT']);
+const SNOW = '#e9eef1';
+const CANVAS = '#ddd3b8';
 
 /** Shell holes in a disc: dark, with a lit lip. */
 function Holes({ seed, radius, n }: { seed: string; radius: number; n: number }) {
@@ -446,6 +498,10 @@ export const WORK_WORD: Record<WorkKind, string> = {
   BANK: 'Bank',
   HEDGEROW: 'Hedgerow',
   INUNDATION: 'Flooded',
+  DEPOT: 'Depot',
+  CAIRN: 'Cairn',
+  TENT: 'Tent',
+  HUT: 'Hut',
 };
 
 /** A work's symbol at legend size. */
@@ -456,7 +512,7 @@ export function WorkGlyph({ kind, state, color }: { kind: WorkKind; state?: Work
       {line ? (
         <WorkMark work={{ kind, state }} points={[[1, 7], [25, 7]]} color={color} seed={`legend:${kind}`} />
       ) : (
-        <g transform="translate(13 7) scale(0.7)">
+        <g transform={TALL.has(kind) ? 'translate(13 9.5) scale(0.6)' : 'translate(13 7) scale(0.7)'}>
           <WorkMark work={{ kind, state }} points={[[0, 0]]} radiusPx={8} color={color} seed={`legend:${kind}`} />
         </g>
       )}

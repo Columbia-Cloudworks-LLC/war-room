@@ -287,9 +287,11 @@ interface Props {
   avoid?: readonly Box[];
   /** Right edge of the chart that is clear to write on (the exhibit tray covers the rest). */
   maxX?: number;
+  /** Where north points on the chart, in degrees clockwise from its top (`Projection.northAt`): 0 on a flat sheet. */
+  north?: number;
 }
 
-export function WeatherLayer({ picture, hold, at, kmToPx, w, h, onFrame, avoid = [], maxX = Infinity }: Props) {
+export function WeatherLayer({ picture, hold, at, kmToPx, w, h, onFrame, avoid = [], maxX = Infinity, north = 0 }: Props) {
   const named: Box[] = [];
   const clock = useWeatherClock(picture, hold);
   const moment = useMemo(() => weatherAt(picture, clock.at), [picture, clock.at]);
@@ -309,8 +311,9 @@ export function WeatherLayer({ picture, hold, at, kmToPx, w, h, onFrame, avoid =
     const windy = s.kind === 'WIND' || s.kind === 'DUST';
     const still = STILL.has(s.kind);
     const bearing = s.headingDeg === undefined ? undefined : (s.headingDeg * Math.PI) / 180;
-    // Screen direction of travel: north is up.
-    const dir: XY = bearing === undefined ? [1, 0] : [Math.sin(bearing), -Math.cos(bearing)];
+    // Screen direction of travel: the bearing turned by where north points on the sheet.
+    const turned = bearing === undefined ? undefined : bearing + (north * Math.PI) / 180;
+    const dir: XY = turned === undefined ? [1, 0] : [Math.sin(turned), -Math.cos(turned)];
     const spanKm = extentKm * (round ? 0.5 : 0.6) * (windy ? 1.7 : 1);
     const pace = (windy ? 3.6 : 9.5) / (0.7 + 0.3 * s.strength);
     const density = (0.42 + 0.2 * s.strength) * s.presence;

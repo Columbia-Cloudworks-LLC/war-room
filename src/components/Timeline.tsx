@@ -24,8 +24,11 @@ import { BASEMAPS } from './skins/WWIIPlottingRoom/basemaps';
 const HANDOFF_MS = 450;
 
 /** A theater's frame and its finer land, as the chart wants them. */
-function theaterFrame(theaterId: TheaterId): { frame: GeoRect; scaleLat: number; detail: AtlasDetail } {
-  const { bounds, land, origin } = BASEMAPS[theaterId];
+function theaterFrame(theaterId: TheaterId): { frame: GeoRect; scaleLat: number; detail?: AtlasDetail } {
+  const { bounds, land, origin, polar } = BASEMAPS[theaterId];
+  // A polar sheet cannot be laid on this flat chart: it closes in on the box that holds the sheet, with its own land, and
+  // the briefing's chart fades in over it (scaled at the sheet's latitude the two are near enough alike for the fade).
+  if (polar) return { frame: bounds, scaleLat: origin.lat };
   // The theater's land is cut off somewhere past its frame; outside what it reaches, the coarser land stays.
   const coverage = { west: Infinity, east: -Infinity, south: Infinity, north: -Infinity };
   for (const ring of land) {

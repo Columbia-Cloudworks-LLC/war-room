@@ -134,3 +134,13 @@ OSM and the elevation tiles describe the present day. The terrain file must not 
 - **Streams follow modern channels**, including straightened or dammed reaches.
 
 Terrain is a drawing aid, not evidence: a briefing must still source any statement about ground, roads or distances from its dossier.
+
+## 7. A theater that holds a Pole
+
+The usual projection (equirectangular at the theater's mid-latitude) cannot draw a Pole: there a degree of longitude is nothing, and the frame would be a smear. Such a theater is a **polar sheet**: its basemap carries `polar` (`up`, the meridian that runs straight up the sheet, and `frame`, the theater's rectangle in kilometres on the sheet from the Pole) and the skin draws it polar stereographic about the South Pole. Do not use `make:basemap` or `make:terrain` for it: write `scripts/polar/<THEATER_ID>.json` (copy `ROSS_BARRIER_TO_POLE.json`, the worked example for Scott's journey) and run
+
+```bash
+npm run make:polar -- --id <THEATER_ID> tmp/antarctica-<date>.osm.pbf
+```
+
+It writes the basemap module (grounded ice, ice shelves and their ice front from Natural Earth; keep `places` by hand), the terrain file (rock outcrops and crevasses from OpenStreetMap, contours from the REMA elevation model) and the shaded-relief images in `public/basemaps/<THEATER_ID>/`. The two large inputs are not in the repository: `scripts/polar/README.md` says where they come from; ask the owner for the downloads up front. Then register the id as in step 5. Things that differ on such a sheet, and that a briefing on it must respect: longitudes west of 180 are written past it (164 W as 196) so nothing interpolated crosses the 180th meridian; a period map is georeferenced with `"polar": { "up": <meridian> }` in its control file; `bounds` is only the geographic box that holds the sheet (what the scenario screen closes in on); and everything drawn is today's surface: an ice front moves, and the editorial note must say so. Only the South Pole is supported.

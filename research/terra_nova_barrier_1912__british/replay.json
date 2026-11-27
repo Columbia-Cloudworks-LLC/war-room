@@ -1,0 +1,1334 @@
+{
+ "briefingId": "terra_nova_barrier_1912__british",
+ "places": {
+  "hooper_depot": {
+   "lat": -80.4992,
+   "lon": 169.6714,
+   "label": "Mount Hooper Depot",
+   "from": "1913 Track Chart depot ring (as in the Buckley replay)"
+  },
+  "one_ton": {
+   "lat": -79.4833,
+   "lon": 169.6658,
+   "label": "One Ton Depot",
+   "from": "JOURNAL_FIX: \"Lat. 79° 29'. Depot.\" (c480), on the line"
+  },
+  "r52": {
+   "lat": -80.4827,
+   "lon": 169.6567,
+   "label": "Camp R. 52 (blizzard camp)",
+   "from": "placed: half an hour's march beyond the depot (c457)"
+  },
+  "lunch11": {
+   "lat": -80.4316,
+   "lon": 169.6112,
+   "label": "Lunch, 11 March",
+   "from": "placed: \"3.1 miles for the forenoon\" (c458) along the line from R. 52"
+  },
+  "r53": {
+   "lat": -80.3935,
+   "lon": 169.5713,
+   "label": "Camp R. 53",
+   "from": "placed: \"about 55 miles from One Ton Camp\" (c219)"
+  },
+  "r54": {
+   "lat": -80.2603,
+   "lon": 169.5522,
+   "label": "Camp R. 54",
+   "from": "placed: \"47 miles from the depot\" (c221)"
+  },
+  "r55": {
+   "lat": -80.1729,
+   "lon": 169.54,
+   "label": "Camp of 13 March",
+   "from": "placed: 5 1/4 miles beyond R. 54 (c460)"
+  },
+  "pony14": {
+   "lat": -79.9106,
+   "lon": 169.5046,
+   "label": "No. 14 pony camp",
+   "from": "placed: the old pony walls 26 miles from One Ton where Oates's bag was found (c267); \"two pony marches from One Ton\" (c229)"
+  },
+  "r56": {
+   "lat": -80.0418,
+   "lon": 169.5221,
+   "label": "Camp of 14 March",
+   "from": "PLACED: no mileage in the journal; halfway between the camp of 13 March and No. 14 pony camp"
+  },
+  "r59": {
+   "lat": -79.8274,
+   "lon": 169.4938,
+   "label": "Lunch, 18 March",
+   "from": "placed: \"21 miles from the depot\" (c231)"
+  },
+  "lunch19": {
+   "lat": -79.7358,
+   "lon": 169.5048,
+   "label": "Lunch, 19 March",
+   "from": "placed: \"15 1/2 miles from the depot\" (c233)"
+  },
+  "last_camp": {
+   "lat": -79.6609,
+   "lon": 169.5162,
+   "label": "The Last Camp (R. 60)",
+   "from": "placed: \"within 11 miles of depot\" (c234); the tent \"eleven miles due south of One Ton\" (c164)"
+  },
+  "one_ton_dogs": {
+   "lat": -79.4793,
+   "lon": 169.6958,
+   "label": "Dog camp at One Ton",
+   "from": "beside the depot (c575)"
+  },
+  "mid_10mar": {
+   "lat": -79.9891,
+   "lon": 169.5151,
+   "label": "Between Mount Hooper and One Ton",
+   "from": "framing point only, halfway along the line"
+  },
+  "hut_point": {
+   "lat": -77.8463,
+   "lon": 166.6387,
+   "label": "Hut Point",
+   "from": "SCAR NZL 113599 (common gazetteer.md)"
+  },
+  "corner_camp": {
+   "lat": -78.0208,
+   "lon": 169.0759,
+   "label": "Corner Camp",
+   "from": "1913 Track Chart depot ring (SCAR NZL 113051 gives -78.0333, 169.0 to one degree)"
+  },
+  "mid_north": {
+   "lat": -78.6648,
+   "lon": 168.1522,
+   "label": "Between Hut Point and One Ton",
+   "from": "framing point only"
+  },
+  "mid_atk": {
+   "lat": -78.7536,
+   "lon": 168.0774,
+   "label": "Between Hut Point and the last camp",
+   "from": "framing point only"
+  },
+  "search_mules": {
+   "lat": -79.6489,
+   "lon": 169.4362,
+   "label": "Search party at the tent",
+   "from": "beside the tent (c164)"
+  },
+  "search_dogs": {
+   "lat": -79.6469,
+   "lon": 169.5962,
+   "label": "Dog teams at the tent",
+   "from": "beside the tent (c164)"
+  },
+  "pony_walls_mules": {
+   "lat": -79.9006,
+   "lon": 169.4246,
+   "label": "Search party at the old pony walls",
+   "from": "beside the pony walls (c267)"
+  },
+  "pony_walls_dogs": {
+   "lat": -79.8986,
+   "lon": 169.5846,
+   "label": "Dog teams at the old pony walls",
+   "from": "beside the pony walls (c267)"
+  }
+ },
+ "replay": {
+  "title": "Eleven miles from One Ton",
+  "otherwise": {
+   "text": "The order Scott gave on the morning of 11 March was to urge Oates to march as long as he could, and to go on together. He also had Wilson hand each man the means of ending his troubles. This telling follows that order because the record is of it; what the others would have brought is not known.",
+   "claims": [
+    "c217",
+    "c218"
+   ]
+  },
+  "forces": [
+   {
+    "forceId": "party",
+    "label": "Scott's party",
+    "allegiance": "FRIENDLY",
+    "kind": "SLEDGE_PARTY",
+    "strength": 4,
+    "counted": "men",
+    "members": [
+     "Scott",
+     "Wilson",
+     "Bowers",
+     "Oates"
+    ],
+    "position": "@r52",
+    "featureId": "camp_blizzard",
+    "claims": [
+     "c153",
+     "c217",
+     "c554"
+    ]
+   },
+   {
+    "forceId": "dogs",
+    "label": "Cherry-Garrard and Dimitri",
+    "allegiance": "FRIENDLY",
+    "kind": "DOG_TEAM",
+    "counted": "teams",
+    "position": "@one_ton_dogs",
+    "claims": [
+     "c575",
+     "c255"
+    ]
+   },
+   {
+    "forceId": "atk",
+    "label": "Atkinson and Keohane",
+    "allegiance": "FRIENDLY",
+    "kind": "SLEDGE_PARTY",
+    "strength": 2,
+    "counted": "men",
+    "members": [
+     "Atkinson",
+     "Keohane"
+    ],
+    "claims": [
+     "c585"
+    ]
+   },
+   {
+    "forceId": "mules",
+    "label": "Wright's mule party",
+    "allegiance": "FRIENDLY",
+    "kind": "PONIES",
+    "strength": 7,
+    "counted": "mules",
+    "claims": [
+     "c931"
+    ]
+   },
+   {
+    "forceId": "search_dogs",
+    "label": "Atkinson's dog teams",
+    "allegiance": "FRIENDLY",
+    "kind": "DOG_TEAM",
+    "strength": 2,
+    "counted": "teams",
+    "claims": [
+     "c931"
+    ]
+   }
+  ],
+  "works": [
+   {
+    "workId": "hooper_depot",
+    "kind": "DEPOT",
+    "label": "Mount Hooper Depot",
+    "allegiance": "FRIENDLY",
+    "basis": "RECONSTRUCTED",
+    "position": "@hooper_depot",
+    "claims": [
+     "c456"
+    ],
+    "featureId": "depot_hooper"
+   },
+   {
+    "workId": "one_ton",
+    "kind": "DEPOT",
+    "label": "One Ton Depot",
+    "allegiance": "FRIENDLY",
+    "basis": "RECONSTRUCTED",
+    "position": "@one_ton",
+    "claims": [
+     "c480",
+     "c255"
+    ],
+    "featureId": "depot_one_ton"
+   },
+   {
+    "workId": "corner_depot",
+    "kind": "DEPOT",
+    "label": "Atkinson's depot near Corner Camp, 30 March",
+    "allegiance": "FRIENDLY",
+    "basis": "RECONSTRUCTED",
+    "position": "@corner_camp",
+    "claims": [
+     "c586"
+    ],
+    "unbuilt": true
+   },
+   {
+    "workId": "cairn",
+    "kind": "CAIRN",
+    "label": "Cairn over the tent, 12 November 1912",
+    "allegiance": "FRIENDLY",
+    "basis": "RECONSTRUCTED",
+    "position": "@last_camp",
+    "claims": [
+     "c529"
+    ],
+    "unbuilt": true
+   }
+  ],
+  "ground": {
+   "note": "The return line is the 1913 Track Chart of Main Southern Journey's own, traced and georeferenced to about 5 km; camps and depots are placed as each shot's references say.",
+   "claims": [
+    "c549"
+   ],
+   "marks": [
+    {
+     "shape": "LINE",
+     "points": [
+      "@r52",
+      {
+       "lat": -80.3854,
+       "lon": 169.5701
+      },
+      {
+       "lat": -80.2716,
+       "lon": 169.5538
+      },
+      {
+       "lat": -80.1578,
+       "lon": 169.5379
+      },
+      {
+       "lat": -80.044,
+       "lon": 169.5224
+      },
+      {
+       "lat": -79.9303,
+       "lon": 169.5072
+      },
+      {
+       "lat": -79.8165,
+       "lon": 169.4924
+      },
+      {
+       "lat": -79.7212,
+       "lon": 169.5071
+      },
+      "@last_camp"
+     ],
+     "label": "Return track, 1913 Track Chart",
+     "allegiance": "NEUTRAL"
+    }
+   ]
+  },
+  "scenes": [
+   {
+    "title": "The day before",
+    "when": "10 March 1912",
+    "frame": {
+     "center": "@mid_10mar",
+     "spanKm": 160
+    },
+    "shots": [
+     {
+      "when": "10 March",
+      "text": "The day before the order, the dogs were at One Ton Depot. That morning Cherry-Garrard and Dimitri left two weeks' provisions there for the polar party, and started back for Hut Point.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       },
+       {
+        "kind": "CAMP",
+        "force": "dogs",
+        "start": 0.0,
+        "end": 0.3
+       },
+       {
+        "kind": "LEAVE",
+        "force": "dogs",
+        "to": "@hut_point",
+        "start": 0.35
+       }
+      ],
+      "claims": [
+       "c255",
+       "c251",
+       "c575",
+       "c618",
+       "c571",
+       "c457"
+      ],
+      "caveat": "Atkinson's report has the dogs reach One Ton on the morning of 4 March; Cherry-Garrard, on the night of the 3rd. Cherry-Garrard says that on four of his six days there the weather made travelling south impossible, or the chance of seeing another party nil, and that he decided to remain at the depot. Atkinson writes that Scott had given strict injunctions that the dogs should not be risked in any way, and that the dogs were meant merely to hasten the party's return, by no means as a relief; Turney (2017) quotes orders in Wilson's sketchbook to try to meet the party about 1 March in 82° or 82° 30'. That day the polar party, beyond Mount Hooper, broke camp into a W.N.W. wind and had to camp again in it: that is where the order was given.",
+      "conditions": []
+     }
+    ]
+   },
+   {
+    "title": "Seven days' food",
+    "when": "11 to 14 March 1912",
+    "frame": {
+     "center": "@r53",
+     "spanKm": 50
+    },
+    "shots": [
+     {
+      "when": "11 March",
+      "text": "After breakfast they discussed Oates's case; he practically asked for advice, and nothing could be said but to urge him to march as long as he could. Scott practically ordered Wilson to hand over the means of ending their troubles: thirty opium tabloids apiece, and a tube of morphine left to Wilson.",
+      "events": [
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Oates",
+        "fate": "FROSTBITTEN",
+        "start": 0.04
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.1
+       },
+       {
+        "kind": "NOTE",
+        "at": "@r52",
+        "text": "30 opium tabloids apiece",
+        "start": 0.5
+       }
+      ],
+      "claims": [
+       "c217",
+       "c218",
+       "c914",
+       "c203",
+       "c209",
+       "c153"
+      ],
+      "caveat": "Scott: \"Wilson had no choice between doing so and our ransacking the medicine case.\" The roster shows what the diaries had recorded before the order: Oates's toes very bad on 2 March, \"evidently bitten by the late temperatures\", as Scott judged; on 6 March he was unable to pull. Edgar Evans had died on the night of 17 February, so the party is four. Camps are placed by Scott's running distances to One Ton (79° 29' S), measured back along the 1913 Track Chart's line (traced and fitted to about 5 km); the track between them is a reconstruction.",
+      "conditions": [
+       "OVERCAST"
+      ],
+      "frame": {
+       "center": "@r52",
+       "spanKm": 25
+      }
+     },
+     {
+      "when": "11 March",
+      "text": "Under a sky so overcast that they lost the tracks, they dragged 3.1 miles by lunch. Scott did the sum: seven days' food, and about fifty-five miles from One Ton that night; six times seven is forty-two, thirteen miles short, even if things got no worse.",
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@lunch11",
+        "pace": "HAUL",
+        "end": 0.4
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.4,
+        "end": 0.5
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@r53",
+        "pace": "HAUL",
+        "start": 0.5,
+        "end": 0.9
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.9
+       }
+      ],
+      "claims": [
+       "c458",
+       "c219",
+       "c221"
+      ],
+      "caveat": "Scott: \"terribly heavy dragging\", and \"6 miles is about the limit of our endurance now, if we get no help from wind or surfaces\". The next day's entry gives 6.9 miles for the day. The lunch halt is placed 3.1 miles on from R. 52, and R. 53 fifty-five miles from One Ton.",
+      "conditions": [
+       "OVERCAST"
+      ],
+      "gauges": [
+       {
+        "label": "Food (days)",
+        "value": 7,
+        "max": 7,
+        "unit": "days' food",
+        "low": 3
+       },
+       {
+        "label": "To the next depot",
+        "value": 55,
+        "max": 55,
+        "unit": "miles"
+       }
+      ]
+     },
+     {
+      "when": "12 March",
+      "text": "They had made 6.9 miles, under the average they needed, and Oates was not pulling much: now his hands as well as his feet were pretty well useless. That night, Scott reckoned, they would be forty-seven miles from the depot: \"I doubt if we can possibly do it.\"",
+      "events": [
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Oates",
+        "fate": "INJURED",
+        "start": 0.15
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@r54",
+        "pace": "HAUL",
+        "end": 0.88,
+        "via": [
+         {
+          "lat": -80.3854,
+          "lon": 169.5701
+         },
+         {
+          "lat": -80.2716,
+          "lon": 169.5538
+         }
+        ]
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.88
+       }
+      ],
+      "claims": [
+       "c221"
+      ],
+      "caveat": "Scott does not say what had disabled Oates's hands. He gives no reading for the 12th but \"the cold intense\"; R. 54 is placed forty-seven miles from One Ton.",
+      "conditions": [],
+      "gauges": [
+       {
+        "label": "Food (days)",
+        "clear": true
+       },
+       {
+        "label": "To the next depot",
+        "value": 47,
+        "max": 55,
+        "unit": "miles"
+       }
+      ],
+      "frame": {
+       "center": "@r54",
+       "spanKm": 40
+      },
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "wilson_oates",
+       "said": "On the seventh one of his feet was very bad, and yesterday it was worse.",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "when": "13 March",
+      "text": "They woke to a strong northerly wind at thirty-seven below, and stayed in camp until two. Then they did five and a quarter miles.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0,
+        "end": 0.55
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@r55",
+        "pace": "HAUL",
+        "start": 0.55,
+        "end": 0.92
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.92
+       }
+      ],
+      "claims": [
+       "c460"
+      ],
+      "caveat": "Scott's entry of the 14th tells the 13th: \"temp. -37°\", R. 54 until 2, then 5 1/4 miles.",
+      "elements": {
+       "temperature": {
+        "value": -37,
+        "unit": "F"
+       },
+       "wind": {
+        "fromDeg": 0
+       }
+      },
+      "conditions": [],
+      "gauges": [
+       {
+        "label": "To the next depot",
+        "clear": true
+       }
+      ],
+      "frame": {
+       "center": "@r55",
+       "spanKm": 40
+      }
+     },
+     {
+      "when": "14 March",
+      "text": "In the morning they set the sail to a southerly breeze, until the wind went round to the west and blew through their wind clothes and into their mitts. By midday it was forty-three below: \"Must fight it out to the last biscuit, but can't reduce rations.\"",
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@r56",
+        "pace": "SAIL",
+        "end": 0.9,
+        "via": [
+         {
+          "lat": -80.1578,
+          "lon": 169.5379
+         }
+        ]
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.9
+       }
+      ],
+      "claims": [
+       "c670",
+       "c223"
+      ],
+      "caveat": "Scott gives the shift as \"W. by S. or W.S.W.\", and at midday \"the wind strong\". He gives no mileage for the day: the camp is placed halfway between the camp of the 13th and No. 14 pony camp.",
+      "elements": {
+       "temperature": {
+        "value": -43,
+        "unit": "F"
+       },
+       "wind": {
+        "fromDeg": 247.5
+       }
+      },
+      "conditions": [],
+      "frame": {
+       "center": "@r56",
+       "spanKm": 40
+      }
+     }
+    ]
+   },
+   {
+    "title": "Oates",
+    "when": "14 to 17 March 1912",
+    "frame": {
+     "center": "@pony14",
+     "spanKm": 30
+    },
+    "shots": [
+     {
+      "when": "14 or 15 March",
+      "text": "At lunch Oates said he could not go on, and proposed that they leave him in his sleeping-bag. That they could not do, and they induced him to come on for the afternoon march.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0,
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@pony14",
+        "pace": "HAUL",
+        "start": 0.4,
+        "end": 0.9,
+        "via": [
+         {
+          "lat": -79.9303,
+          "lon": 169.5072
+         }
+        ]
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.9
+       }
+      ],
+      "claims": [
+       "c224"
+      ],
+      "caveat": "Scott's entry headed \"March 16 or 17\" dates the lunch \"the day before yesterday\". The camp of that night is drawn at No. 14 pony camp, where his next entry was written; whether they moved in between is not recorded."
+     },
+     {
+      "when": "15 or 16 March",
+      "text": "Oates slept through the night hoping not to wake; but he woke in the morning, and it was blowing a blizzard. He said, \"I am just going outside and may be some time.\" He went out into the blizzard, and they did not see him again.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       },
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Oates",
+        "fate": "DIED",
+        "start": 0.75
+       }
+      ],
+      "claims": [
+       "c225",
+       "c461",
+       "c664",
+       "c267"
+      ],
+      "caveat": "Scott headed the entry that tells it \"March 16 or 17\" and wrote that he had lost track of dates; it puts Oates's going out on the morning of \"yesterday\", the day after the lunch at which he asked to be left, so the 15th or 16th by that heading. That day, it says, they had to lay up for the blizzard. Where Oates died is not known: the search party's note put it about 18 miles south of the last tent, and his sleeping-bag was found on the old pony walls 26 miles from One Ton. The cross is drawn at the camp.",
+      "conditions": [
+       "BLIZZARD"
+      ],
+      "frame": {
+       "center": "@pony14",
+       "spanKm": 20
+      }
+     },
+     {
+      "when": "16 or 17 March",
+      "text": "\"We knew that poor Oates was walking to his death,\" Scott wrote, \"but though we tried to dissuade him, we knew it was the act of a brave man and an English gentleman.\"",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c932"
+      ],
+      "conditions": [],
+      "frame": {
+       "center": "@pony14",
+       "spanKm": 15
+      }
+     },
+     {
+      "when": "16 or 17 March",
+      "text": "At that camp they left the theodolite, a camera and Oates's sleeping-bags. The diaries, and the geological specimens carried at Wilson's special request, stayed with them on the sledge.",
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@pony14",
+        "text": "Theodolite, camera, Oates's bags left"
+       }
+      ],
+      "claims": [
+       "c229",
+       "c461"
+      ],
+      "caveat": "Scott gives -40° at midday on the day he wrote this entry.",
+      "elements": {
+       "temperature": {
+        "value": -40,
+        "unit": "F"
+       }
+      },
+      "conditions": [],
+      "frame": {
+       "center": "@pony14",
+       "spanKm": 15
+      }
+     },
+     {
+      "when": "16 March",
+      "text": "Far to the north, on the sixteenth, Cherry-Garrard and Dimitri came in to Hut Point with the dogs. They had seen no sign of the polar party.",
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@hut_point",
+        "text": "Dogs back, 16 March: no sign of the polar party",
+        "start": 0.2
+       }
+      ],
+      "claims": [
+       "c257"
+      ],
+      "caveat": "Atkinson judged Cherry-Garrard \"quite right in everything that he did\". The dogs left One Ton on 10 March; their journey north is not drawn. The weather shown is not the polar party's: Scott records no conditions for this day by its date.",
+      "conditions": [],
+      "frame": {
+       "center": "@mid_north",
+       "spanKm": 260
+      }
+     }
+    ]
+   },
+   {
+    "title": "The last marches",
+    "when": "17 to 19 March 1912",
+    "frame": {
+     "center": "@r59",
+     "spanKm": 45
+    },
+    "shots": [
+     {
+      "when": "17 and 18 March",
+      "text": "The day before, wind and drift from ahead, north-west, force four, at thirty-five below, had stopped them marching. At lunch on the eighteenth they were twenty-one miles from the depot, and Scott's right foot had gone, nearly all the toes.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0,
+        "end": 0.4
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@r59",
+        "pace": "HAUL",
+        "start": 0.4,
+        "end": 0.85
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.85
+       },
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Scott",
+        "fate": "FROSTBITTEN",
+        "start": 0.9
+       }
+      ],
+      "claims": [
+       "c231"
+      ],
+      "caveat": "Scott: \"two days ago I was proud possessor of best feet.\" The lunch halt is placed twenty-one miles from One Ton; where they stopped the day before is not recorded.",
+      "elements": {
+       "temperature": {
+        "value": -35,
+        "unit": "F"
+       },
+       "wind": {
+        "fromDeg": 315,
+        "force": 4
+       }
+      },
+      "conditions": [
+       "DRIFT"
+      ],
+      "gauges": [
+       {
+        "label": "To the next depot",
+        "value": 21,
+        "max": 55,
+        "unit": "miles"
+       }
+      ],
+      "advice": {
+       "advisorRole": "INTEL",
+       "nodeId": "wilson_party",
+       "said": "None of us is improving",
+       "verdict": "BORNE_OUT"
+      }
+     },
+     {
+      "when": "19 March",
+      "text": "On the nineteenth they were fifteen and a half miles from the depot, with two days' food but barely a day's fuel, at forty below. That night they camped within eleven miles of it.",
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@lunch19",
+        "pace": "HAUL",
+        "end": 0.45,
+        "via": [
+         {
+          "lat": -79.8165,
+          "lon": 169.4924
+         }
+        ]
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.45,
+        "end": 0.55
+       },
+       {
+        "kind": "MOVE",
+        "force": "party",
+        "to": "@last_camp",
+        "pace": "HAUL",
+        "start": 0.55,
+        "end": 0.92,
+        "via": [
+         {
+          "lat": -79.7212,
+          "lon": 169.5071
+         }
+        ]
+       },
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.92
+       }
+      ],
+      "claims": [
+       "c233",
+       "c234"
+      ],
+      "caveat": "Scott: the wind \"from N. to N.W.\" The entry the book heads \"March 11\" is the 21st, as Cherry-Garrard prints it, and dates the camp \"Monday night\". The Last Camp (R. 60) is placed eleven miles from One Ton along the line; the 1913 chart draws its tent only six minutes of latitude south of One Ton.",
+      "elements": {
+       "temperature": {
+        "value": -40,
+        "unit": "F"
+       },
+       "wind": {
+        "fromDeg": 337.5
+       }
+      },
+      "conditions": [],
+      "gauges": [
+       {
+        "label": "Food (days)",
+        "value": 2,
+        "max": 7,
+        "unit": "days' food",
+        "low": 3
+       },
+       {
+        "label": "Oil",
+        "value": 1,
+        "max": 4,
+        "unit": "days' fuel",
+        "low": 2
+       },
+       {
+        "label": "To the next depot",
+        "value": 11,
+        "max": 55,
+        "unit": "miles"
+       }
+      ],
+      "frame": {
+       "center": "@lunch19",
+       "spanKm": 40
+      },
+      "advice": {
+       "advisorRole": "LOGISTICS",
+       "nodeId": "bowers_stores",
+       "said": "That day our fuel was dreadfully low.",
+       "verdict": "BORNE_OUT"
+      }
+     }
+    ]
+   },
+   {
+    "title": "The last camp",
+    "when": "20 to 23 March 1912",
+    "frame": {
+     "center": "@last_camp",
+     "spanKm": 12
+    },
+    "shots": [
+     {
+      "when": "20 to 21 March",
+      "text": "On the twentieth they had fuel for two cups of tea apiece and bare food for two days. A severe blizzard held them in the tent, and Wilson and Bowers were to go to the depot for fuel: a forlorn hope.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c237",
+       "c234"
+      ],
+      "caveat": "From the 21st, Scott wrote on the 29th, a continuous gale blew from W.S.W. and S.W.",
+      "elements": {
+       "wind": {
+        "fromDeg": 236.25
+       }
+      },
+      "conditions": [
+       "BLIZZARD"
+      ],
+      "gauges": [
+       {
+        "label": "Food (days)",
+        "value": 2,
+        "max": 7,
+        "unit": "days' food",
+        "low": 3
+       },
+       {
+        "label": "To the next depot",
+        "value": 11,
+        "max": 55,
+        "unit": "miles"
+       }
+      ]
+     },
+     {
+      "when": "22 and 23 March",
+      "text": "The blizzard was as bad as ever, and Wilson and Bowers could not start. There was no fuel, and Scott wrote of \"only one or two of food left\".",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c235"
+      ],
+      "elements": {
+       "wind": {
+        "fromDeg": 236.25
+       }
+      },
+      "conditions": [
+       "BLIZZARD"
+      ],
+      "gauges": [
+       {
+        "label": "Oil",
+        "value": 0,
+        "max": 4,
+        "unit": "days' fuel",
+        "low": 2
+       },
+       {
+        "label": "Food (days)",
+        "clear": true
+       },
+       {
+        "label": "To the next depot",
+        "value": 11,
+        "max": 55,
+        "unit": "miles"
+       }
+      ],
+      "caveat": "Scott does not say one or two of what: days or meals."
+     },
+     {
+      "when": "22 and 23 March",
+      "text": "They had decided it should be natural: they would march for the depot, with or without their effects, and die in their tracks. To Barrie, Scott wrote that they had meant to finish themselves when things proved like this, but had decided to die naturally in the track.",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c235",
+       "c236",
+       "c218"
+      ],
+      "caveat": "The letter to Barrie is undated; its postscript speaks of four days of storm in the tent. On 11 March Scott had had Wilson hand over the means of ending their troubles: thirty opium tabloids apiece, and a tube of morphine left to Wilson.",
+      "conditions": [
+       "BLIZZARD"
+      ]
+     },
+     {
+      "when": "22 and 23 March",
+      "text": "In his Message to the Public Scott wrote that they had come within eleven miles of One Ton with fuel for one last meal and food for two days, and for four days had been unable to leave the tent. In a letter he wrote: \"We could have come through had we neglected the sick.\"",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c646",
+       "c228"
+      ],
+      "caveat": "The Message and the letter are undated; the Message speaks of four days in the tent, \"the gale howling about us\".",
+      "conditions": [
+       "BLIZZARD"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Atkinson and Keohane",
+    "when": "26 to 30 March 1912",
+    "frame": {
+     "center": "@mid_atk",
+     "spanKm": 230
+    },
+    "shots": [
+     {
+      "when": "26 to 29 March",
+      "text": "At Hut Point Cherry-Garrard had collapsed, so Atkinson went south alone with Keohane. They started on the twenty-sixth, with eighteen days' food for themselves and most of a week's ration for the polar party.",
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "atk",
+        "from": "@hut_point",
+        "to": "@corner_camp",
+        "end": 0.95
+       }
+      ],
+      "claims": [
+       "c584",
+       "c585"
+      ],
+      "caveat": "Atkinson: Cherry-Garrard collapsed on the third day after his return, with an over-strained heart. Their track and pace are a reconstruction; Atkinson gives the start, and Corner Camp as the place he turned back. The weather shown is not the polar party's, which lay in the gale throughout.",
+      "conditions": [],
+      "frame": {
+       "center": "@mid_north",
+       "spanKm": 150
+      }
+     },
+     {
+      "when": "29 March",
+      "text": "At the last camp the gale blew on, and outside the door of the tent it remained a scene of whirling drift. Scott's last entry is dated the twenty-ninth of March: \"It seems a pity, but I do not think I can write more.\"",
+      "events": [
+       {
+        "kind": "CAMP",
+        "force": "party",
+        "start": 0.0
+       }
+      ],
+      "claims": [
+       "c238",
+       "c237"
+      ],
+      "caveat": "Every day since the 21st, he wrote, they had been ready to start for the depot, 11 miles away. Below the entry he wrote: \"For God's sake look after our people.\"",
+      "elements": {
+       "wind": {
+        "fromDeg": 236.25
+       }
+      },
+      "conditions": [
+       "BLIZZARD"
+      ],
+      "frame": {
+       "center": "@last_camp",
+       "spanKm": 10
+      }
+     },
+     {
+      "when": "30 March",
+      "text": "At Corner Camp, on the thirtieth, Atkinson decided to turn back. They depoted most of a week's provisions there in case the party reached it; by then he was morally certain it had perished.",
+      "events": [
+       {
+        "kind": "DIG",
+        "work": "corner_depot",
+        "start": 0.15,
+        "end": 0.4
+       },
+       {
+        "kind": "LEAVE",
+        "force": "atk",
+        "to": "@hut_point",
+        "start": 0.5
+       }
+      ],
+      "claims": [
+       "c586",
+       "c258"
+      ],
+      "caveat": "Atkinson: the depot was \"to enable them to communicate with Hut Point in case they should reach this point\".",
+      "conditions": [],
+      "frame": {
+       "center": "@corner_camp",
+       "spanKm": 60
+      }
+     }
+    ]
+   },
+   {
+    "title": "November",
+    "when": "30 October to 15 November 1912",
+    "frame": {
+     "center": "@last_camp",
+     "spanKm": 12
+    },
+    "shots": [
+     {
+      "when": "30 October to 11 November",
+      "text": "In the spring a search party came south: seven mules and eight men, and two dog teams. Eleven miles due south of One Ton they found the tent, partly snowed up and looking like a cairn.",
+      "events": [
+       {
+        "kind": "ENTER",
+        "force": "mules",
+        "from": "@hut_point",
+        "via": [
+         "@one_ton"
+        ],
+        "to": "@search_mules"
+       },
+       {
+        "kind": "ENTER",
+        "force": "search_dogs",
+        "from": "@hut_point",
+        "via": [
+         "@one_ton"
+        ],
+        "to": "@search_dogs",
+        "start": 0.1
+       }
+      ],
+      "claims": [
+       "c931",
+       "c164",
+       "c554"
+      ],
+      "caveat": "Atkinson: the mules left Hut Point on the evening of 30 October, the dogs on 1 November; the tent was found on the night of 11 to 12 November.",
+      "frame": {
+       "center": "@one_ton",
+       "spanKm": 260
+      }
+     },
+     {
+      "when": "12 November",
+      "text": "Inside were the bodies of Scott, Wilson and Bowers. The search party left them where they lay, covered by the tent, and built a cairn over them.",
+      "events": [
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Scott",
+        "fate": "DIED",
+        "start": 0.1
+       },
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Wilson",
+        "fate": "DIED",
+        "start": 0.15
+       },
+       {
+        "kind": "FALL",
+        "force": "party",
+        "name": "Bowers",
+        "fate": "DIED",
+        "start": 0.2
+       },
+       {
+        "kind": "DIG",
+        "work": "cairn",
+        "start": 0.5
+       }
+      ],
+      "claims": [
+       "c554",
+       "c529",
+       "c237"
+      ],
+      "caveat": "Nobody knows the day they died: Scott's last entry is dated 29 March.",
+      "frame": {
+       "center": "@last_camp",
+       "spanKm": 7
+      }
+     },
+     {
+      "when": "12 November",
+      "text": "They took the records and the diaries, and a meteorological log kept up to the thirteenth of March. The note left at the cairn remembered Oates, who walked to his death in a blizzard to save his comrades, about eighteen miles south.",
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@last_camp",
+        "text": "Note: Oates, about 18 miles south"
+       }
+      ],
+      "claims": [
+       "c558",
+       "c664"
+      ],
+      "frame": {
+       "center": "@last_camp",
+       "spanKm": 7
+      }
+     },
+     {
+      "when": "14 November",
+      "text": "Two days later, on the old pony walls twenty-six miles from One Ton, they found Oates's sleeping-bag, with the theodolite inside. They searched thirteen miles further south, and did not find his body.",
+      "events": [
+       {
+        "kind": "MOVE",
+        "force": "mules",
+        "to": "@pony_walls_mules",
+        "end": 0.6,
+        "via": [
+         {
+          "lat": -79.7212,
+          "lon": 169.5071
+         },
+         {
+          "lat": -79.8165,
+          "lon": 169.4924
+         }
+        ]
+       },
+       {
+        "kind": "MOVE",
+        "force": "search_dogs",
+        "to": "@pony_walls_dogs",
+        "start": 0.05,
+        "end": 0.6,
+        "via": [
+         {
+          "lat": -79.7212,
+          "lon": 169.5071
+         },
+         {
+          "lat": -79.8165,
+          "lon": 169.4924
+         }
+        ]
+       },
+       {
+        "kind": "NOTE",
+        "at": "@pony14",
+        "text": "Oates's sleeping-bag, the theodolite inside",
+        "start": 0.65
+       }
+      ],
+      "claims": [
+       "c267",
+       "c565"
+      ],
+      "caveat": "The pony walls and the bag are Cherry-Garrard's diary of 14 November. Atkinson writes that he marched the whole expedition twenty miles south to look for the body, and the next day thirteen more; \"the kindly snow had covered his body\".",
+      "frame": {
+       "center": "@pony14",
+       "spanKm": 40
+      }
+     },
+     {
+      "when": "15 November",
+      "text": "On the fifteenth they built a cairn for him, and left a record: \"Hereabouts died a very gallant gentleman, Captain L. E. G. Oates of the Inniskilling Dragoons.\"",
+      "events": [
+       {
+        "kind": "NOTE",
+        "at": "@pony14",
+        "text": "Cairn and record for Oates"
+       }
+      ],
+      "claims": [
+       "c268"
+      ],
+      "caveat": "Cherry-Garrard's diary of 15 November gives the record; it goes on that he \"walked willingly to his death in a blizzard to try and save his comrades\". The diary does not fix where the cairn stood: the note is lettered at the pony walls.",
+      "frame": {
+       "center": "@pony14",
+       "spanKm": 30
+      }
+     }
+    ]
+   }
+  ],
+  "result": {
+   "text": "Oates walked out into a blizzard in the middle of March; Scott, Wilson and Bowers died in their tent eleven miles short of One Ton Depot.",
+   "claims": [
+    "c225",
+    "c164",
+    "c554"
+   ]
+  }
+ }
+}

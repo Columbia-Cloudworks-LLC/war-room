@@ -22,6 +22,11 @@
  * reported separately, as an independent check. Points with "dropped": "why"
  * are listed but used for nothing.
  *
+ * A sheet of the polar regions: add `"polar": { "up": 170 }` to the control file. No affine fit in
+ * longitude and latitude holds near a Pole, so the fit is made on a polar stereographic plane about
+ * the South Pole instead (kilometres from the Pole, the meridian `up` straight up the sheet), the
+ * misfit is measured there, and the Georeference carries it as `polar`. `--locate` is not offered.
+ *
  * An affine fit absorbs shift, scale, rotation and shear. It cannot absorb
  * paper shrinkage that varies across a sheet, a seam between mounted sheets,
  * or the surveyor's own errors: those show up in the residuals.
@@ -46,6 +51,7 @@ interface ControlFile {
   width?: number;
   height?: number;
   points: ControlPoint[];
+  polar?: { up: number };
 }
 type Triple = [number, number, number];
 
@@ -101,9 +107,25 @@ function fitPlane(pts: ControlPoint[], value: (p: ControlPoint) => number): Trip
 const lon = fitPlane(fitPoints, (p) => p.lon);
 const lat = fitPlane(fitPoints, (p) => p.lat);
 
+/** Kilometres from the South Pole on a polar stereographic plane: x to the right, y up, the meridian `up` straight up. */
+function onPlane(p: { lon: number; lat: number }, up: number): [number, number] {
+  const r = 2 * 6371 * Math.tan((((90 + p.lat) / 2) * Math.PI) / 180);
+  const a = ((p.lon - up) * Math.PI) / 180;
+  return [r * Math.sin(a), r * Math.cos(a)];
+}
+const polar = input.polar
+  ? { up: input.polar.up, x: fitPlane(fitPoints, (p) => onPlane(p, input.polar!.up)[0]), y: fitPlane(fitPoints, (p) => onPlane(p, input.polar!.up)[1]) }
+  : undefined;
+
 const M_PER_DEG = 111_320;
-/** Misfit of one point: predicted minus true position, in metres east and north. */
+/** Misfit of one point: predicted minus true position, in metres east and north (on a polar sheet: right and up the sheet). */
 function misfit(p: ControlPoint) {
+  if (polar) {
+    const [tx, ty] = onPlane(p, polar.up);
+    const east = (polar.x[0] * p.x + polar.x[1] * p.y + polar.x[2] - tx) * 1000;
+    const north = (polar.y[0] * p.x + polar.y[1] * p.y + polar.y[2] - ty) * 1000;
+    return { east, north, total: Math.hypot(east, north) };
+  }
   const east = (lon[0] * p.x + lon[1] * p.y + lon[2] - p.lon) * M_PER_DEG * Math.cos((p.lat * Math.PI) / 180);
   const north = (lat[0] * p.x + lat[1] * p.y + lat[2] - p.lat) * M_PER_DEG;
   return { east, north, total: Math.hypot(east, north) };
@@ -116,6 +138,7 @@ const georeference: Georeference = {
   lat: lat.map((v) => round(v, 10)) as Triple,
   controlPoints: fitPoints.length,
   rmsMetres: Math.round(rms(fitPoints)),
+  ...(polar && { polar: { up: polar.up, x: polar.x.map((v) => round(v, 10)) as Triple, y: polar.y.map((v) => round(v, 10)) as Triple } }),
 };
 
 if (jsonOnly) {
@@ -144,6 +167,11 @@ if (dropped.length) {
 }
 
 // Ground size of a pixel and the map's rotation, as a sanity check on the fit.
+if (polar) {
+  console.log(`\nPolar sheet, ${polar.up}° up: ${(Math.hypot(polar.x[0], polar.y[0]) * 1000).toFixed(1)} m/px across, ${(Math.hypot(polar.x[1], polar.y[1]) * 1000).toFixed(1)} m/px down.`);
+  console.log(`\nGeoreference:\n${JSON.stringify(georeference, null, 2)}`);
+  process.exit(0);
+}
 const midLat = fitPoints.reduce((s, p) => s + p.lat, 0) / fitPoints.length;
 const kx = M_PER_DEG * Math.cos((midLat * Math.PI) / 180);
 const perPxX = Math.hypot(lon[0] * kx, lat[0] * M_PER_DEG);

@@ -81,7 +81,8 @@ const latToPx = (lat: number, z: number) => ((1 - Math.asinh(Math.tan((lat * Mat
 const pxToLon = (x: number, z: number) => (x / (TILE * 2 ** z)) * 360 - 180;
 const pxToLat = (y: number, z: number) => (Math.atan(Math.sinh(Math.PI * (1 - (2 * y) / (TILE * 2 ** z)))) * 180) / Math.PI;
 
-export interface Dem { z: number; x0: number; y0: number; w: number; h: number; v: Float32Array }
+/** `at`: where sample position (i, j) lies, as [lon, lat], for a grid that is not Web Mercator tiles (then z, x0 and y0 are unused). */
+export interface Dem { z: number; x0: number; y0: number; w: number; h: number; v: Float32Array; at?: (i: number, j: number) => Pt }
 
 /** Elevation grid covering `box` plus a margin; sample (i, j) sits at global pixel (x0 + i + 0.5, y0 + j + 0.5). */
 export async function loadDem(box: Box, z: number, sigma: number, opts: DemOptions = {}): Promise<Dem> {
@@ -286,14 +287,15 @@ export function traceLevel(dem: Dem, level: number): { path: Pt[]; depression: b
       }
     }
   }
-  const sample = (n: number): Pt => [pxToLon(x0 + (n % w) + 0.5, z), pxToLat(y0 + Math.floor(n / w) + 0.5, z)];
+  const where = dem.at ?? ((i: number, j: number): Pt => [pxToLon(x0 + i + 0.5, z), pxToLat(y0 + j + 0.5, z)]);
+  const sample = (n: number): Pt => where(n % w, Math.floor(n / w));
   const point = (edge: number): Pt => {
     const n = edge >> 1;
     const m = edge & 1 ? n + w : n + 1;
     const t = (level - v[n]!) / (v[m]! - v[n]!);
     const i = (n % w) + (edge & 1 ? 0 : t);
     const j = Math.floor(n / w) + (edge & 1 ? t : 0);
-    return [pxToLon(x0 + i + 0.5, z), pxToLat(y0 + j + 0.5, z)];
+    return where(i, j);
   };
   /** A closed loop is a depression when the sample just inside it is the low end of the edge it crosses. */
   const isDepression = (path: Pt[], edge: number) => {

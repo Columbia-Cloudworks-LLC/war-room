@@ -4,7 +4,7 @@ import { gestureChain, gestureRefs, namedPlaces, resolveRef, type Stage } from '
 import type { DockInset } from '../../dock';
 import { BASEMAPS } from './basemaps';
 import { distanceKm, edgePointer, lerp, lerpGeo, TRUTH_LABEL, type TruthEntry } from './groundTruth';
-import { createProjection, formatCoord, type View } from './projection';
+import { createProjection, graticuleFor, formatCoord, type View } from './projection';
 import { OVERLAY_LABEL } from './roles';
 import { assetUrl, ExhibitTray } from './staging/ExhibitTray';
 import { GestureMark } from './staging/Gestures';
@@ -42,6 +42,8 @@ interface Props {
    * the camera flies on to `mapState`.
    */
   opening?: DockInset;
+  /** What the party plotted as ENEMY is called, when the chart is shown without its staging (the debrief). */
+  otherSide?: string;
 }
 
 const NODE_FLIGHT_MS = 1700;
@@ -128,7 +130,7 @@ const COLOR: Record<Allegiance, string> = {
 const DASH: Record<PlotConfidence, string | undefined> = { CONFIRMED: undefined, PROBABLE: '7 4', SUSPECTED: '2 4' };
 const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3, strokeLinejoin: 'round' } as const;
 
-export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar, truth, scrollZoom = 'always', staging, opening }: Props) {
+export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar, truth, scrollZoom = 'always', staging, opening, otherSide }: Props) {
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
   const wrap = useRef<HTMLDivElement>(null);
@@ -161,7 +163,11 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
   // A new node flies the camera across the theater; a new sentence only shifts it.
   const hasPlate = !!corner;
-  const target = useMemo(() => fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h, hasPlate), [mapState, staging?.stage.beat, features, proj, size.w, size.h, padTarget, hasPlate]);
+  const target = useMemo(() => {
+    const fit = fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h, hasPlate);
+    // On a polar sheet every longitude is written the way nearest the theater's middle, so a flight never swings round the Pole.
+    return proj.curved ? { ...fit, center: proj.near(fit.center, base.origin), crosshairTarget: proj.near(fit.crosshairTarget, base.origin) } : fit;
+  }, [mapState, staging?.stage.beat, features, proj, base, size.w, size.h, padTarget, hasPlate]);
   // The opening frame follows its inset with an ease, so the chart re-settles as the room is laid out round it.
   const openLeft = useEased(opening?.left ?? 0, 500);
   const openBottom = useEased(opening?.bottom ?? 0, 500);
@@ -217,21 +223,12 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   const [weatherFrame, setWeatherFrame] = useState(0);
 
   // What the chart is looking at, a little generously, in whole degrees so it changes only now and then.
-  const [nw, se] = [proj.unproject(0, 0, view), proj.unproject(view.w + pad, view.h, view)];
-  const [lookW, lookE, lookS, lookN] = [Math.floor(nw.lon) - 1, Math.ceil(se.lon) + 1, Math.max(-89, Math.floor(se.lat) - 1), Math.min(89, Math.ceil(nw.lat) + 1)];
+  const { west: lookW, east: lookE, south: lookS, north: lookN } = proj.looking(view, pad);
   const looking = useMemo(() => ({ west: lookW, east: lookE, south: lookS, north: lookN }), [lookW, lookE, lookS, lookN]);
   const backdrop = useBackdrop(terrain, proj.scale, looking);
   const coverage = useMemo(() => landCoverage(base), [base]);
   // A line a degree, or every five or ten when the chart holds a great deal.
-  const graticule = useMemo(() => {
-    const span = Math.max(looking.east - looking.west, looking.north - looking.south);
-    const step = span > 60 ? 10 : span > 24 ? 5 : 1;
-    const lons: number[] = [];
-    const lats: number[] = [];
-    for (let lon = Math.ceil(looking.west / step) * step; lon <= looking.east; lon += step) lons.push(lon);
-    for (let lat = Math.ceil(looking.south / step) * step; lat <= looking.north; lat += step) lats.push(lat);
-    return { lons, lats };
-  }, [looking]);
+  const graticule = useMemo(() => graticuleFor(looking, proj.curved), [looking, proj]);
 
   const [cx, cy] = proj.world(view);
   const worldTransform = `translate(${view.w / 2 - cx * view.s} ${view.h / 2 - cy * view.s}) scale(${view.s})`;
@@ -421,7 +418,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       taken.push(turnedBox(spot.x, spot.y - 7, textWidth(spot.name, 10.5) + 6, 15, spot.angle));
     }
   }
-  const featureProps = (f: MapFeature) => ({ f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0 });
+  const featureProps = (f: MapFeature) => ({ f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
 
   return (
     <div
@@ -484,16 +481,56 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
         {/* Graticule figures along the top and left edges */}
         <g fill="var(--color-paper)" fillOpacity="0.4" fontSize="10">
-          {graticule.lons.map((lon) => {
-            const [x] = at({ lat: view.lat, lon });
-            return x > 30 && x < size.w - 20 ? (
-              <text key={lon} x={x + 4} y={14}>{`${Math.abs(lon)}°${lon < 0 ? 'W' : lon > 0 ? 'E' : ''}`}</text>
-            ) : null;
-          })}
-          {graticule.lats.map((lat) => {
-            const [, y] = at({ lat, lon: view.lon });
-            return y > 30 && y < size.h - 20 ? <text key={lat} x={6} y={y - 4}>{`${Math.abs(lat)}°${lat < 0 ? 'S' : lat > 0 ? 'N' : ''}`}</text> : null;
-          })}
+          {proj.curved
+            ? // Meridians fan out of the Pole and parallels ring it: each is lettered where it crosses the middle of the chart.
+              [
+                ...((taken: { x: number; y: number }[]) => graticule.lons.map((lon) => {
+                  // Where the meridian runs off the top of the chart (or, failing that, the bottom), out of the way of the plots.
+                  const [px, py] = at({ lat: -90, lon });
+                  const [qx, qy] = at({ lat: -60, lon });
+                  const [dx, dy] = [qx - px, qy - py];
+                  const edge = (ey: number) => (Math.abs(dy) < 1e-6 || (ey - py) / dy <= 0 ? undefined : px + ((ey - py) / dy) * dx);
+                  const top = edge(0);
+                  const bottom = edge(size.h);
+                  const [x, y] = top !== undefined && top > 30 && top < size.w - 40 ? [top, 14] : bottom !== undefined && bottom > 30 && bottom < size.w - 40 ? [bottom, size.h - 6] : [NaN, NaN];
+                  const l = ((((lon + 180) % 360) + 360) % 360) - 180;
+                  // Towards the Pole the meridians crowd together: a figure too near one already lettered is left off.
+                  if (Number.isNaN(x) || taken.some((t) => t.y === y && Math.abs(t.x - x) < 46)) return null;
+                  taken.push({ x, y });
+                  return <text key={`m${lon}`} x={x + 4} y={y}>{`${Math.abs(l)}°${l < 0 ? 'W' : l > 0 && l < 180 ? 'E' : ''}`}</text>;
+                }))([]),
+                ...graticule.lats.map((lat) => {
+                  // Where the parallel's arc runs off the left of the chart (failing that, the right): clear of the middle, where the plots are.
+                  if (lat <= -90) return null;
+                  let hit: [number, number] | undefined;
+                  for (const edge of [8, size.w - 44]) {
+                    let prev: [number, number] | undefined;
+                    for (let lon = looking.west; lon <= looking.east && !hit; lon += 0.5) {
+                      const p = at({ lat, lon });
+                      if (prev && (prev[0] - edge) * (p[0] - edge) <= 0 && Math.abs(p[0] - prev[0]) < 200) {
+                        const t = (edge - prev[0]) / (p[0] - prev[0] || 1);
+                        const y = prev[1] + (p[1] - prev[1]) * t;
+                        if (y > 30 && y < size.h - 24) hit = [edge, y];
+                      }
+                      prev = p;
+                    }
+                    if (hit) break;
+                  }
+                  return hit ? <text key={`p${lat}`} x={hit[0]} y={hit[1] - 3}>{`${Math.abs(lat)}°S`}</text> : null;
+                }),
+              ]
+            : [
+                ...graticule.lons.map((lon) => {
+                  const [x] = at({ lat: view.lat, lon });
+                  return x > 30 && x < size.w - 20 ? (
+                    <text key={`m${lon}`} x={x + 4} y={14}>{`${Math.abs(lon)}°${lon < 0 ? 'W' : lon > 0 ? 'E' : ''}`}</text>
+                  ) : null;
+                }),
+                ...graticule.lats.map((lat) => {
+                  const [, y] = at({ lat, lon: view.lon });
+                  return y > 30 && y < size.h - 20 ? <text key={`p${lat}`} x={6} y={y - 4}>{`${Math.abs(lat)}°${lat < 0 ? 'S' : lat > 0 ? 'N' : ''}`}</text> : null;
+                }),
+              ]}
         </g>
 
         {/* Printed place names */}
@@ -521,7 +558,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
             .map((sh) => <ShoreMark key={sh.shoreId} low={sh.lowWater.map(at)} high={sh.highWater.map(at)} tide={sh.tide} />)}
 
         {/* Weather: over the ground and its names, under the plots */}
-        {weather && <WeatherLayer key={weather.weatherId} picture={weather} hold={weatherCall?.frame} at={at} kmToPx={kmToPx} w={size.w} h={size.h} onFrame={setWeatherFrame} avoid={plotBoxes} maxX={size.w - pad} />}
+        {weather && <WeatherLayer key={weather.weatherId} picture={weather} hold={weatherCall?.frame} at={at} kmToPx={kmToPx} w={size.w} h={size.h} onFrame={setWeatherFrame} avoid={plotBoxes} maxX={size.w - pad} north={proj.northAt(view)} />}
 
         {/* Plotted features for the active overlay */}
         <g key={mapState.overlayType} className="plot-in">
@@ -649,7 +686,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       {(() => {
         const overlay = (
           <>
-            {truth ? (t > 0.5 ? (truth.revealedLabel ?? 'As it was') : 'As plotted at the time') : OVERLAY_LABEL[mapState.overlayType]}
+            {truth ? (t > 0.5 ? (truth.revealedLabel ?? 'As it was') : 'As plotted at the time') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
             {underlay && <span className="ml-2 font-type text-xs text-lamp">on the period map</span>}
           </>
         );
@@ -706,7 +743,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
       {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}
 
-      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
+      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
     </div>
   );
 }
@@ -743,7 +780,7 @@ function TruthLegend({ dispersed, story }: { dispersed: boolean; story: boolean 
   );
 }
 
-function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, scatter = 0 }: { f: MapFeature; quiet?: boolean; labelAt?: LabelAt; at: (p: GeoPoint) => [number, number]; cross: [number, number]; zoom: number; radiusPx: number; rangePx?: number; scatter?: number }) {
+function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, scatter = 0, north = 0 }: { f: MapFeature; quiet?: boolean; labelAt?: LabelAt; at: (p: GeoPoint) => [number, number]; cross: [number, number]; zoom: number; radiusPx: number; rangePx?: number; scatter?: number; north?: number }) {
   const color = COLOR[f.allegiance];
   const dash = f.allegiance === 'NOTIONAL' ? '5 3' : DASH[f.confidence];
   const query = f.confidence === 'SUSPECTED' ? ' ?' : '';
@@ -777,7 +814,7 @@ function Feature({ f, quiet, labelAt, at, cross, zoom, radiusPx, rangePx = 0, sc
     const named = zoom >= 1.2 || !!labelAt;
     return (
       <g>
-        <WorkMark work={f.work} points={pts} nets={nets} radiusPx={radiusPx} rangePx={rangePx} color={color} seed={f.featureId} opacity={fade} dash={f.confidence === 'SUSPECTED' ? '2 3' : undefined} />
+        <WorkMark work={f.work} points={pts} nets={nets} radiusPx={radiusPx} rangePx={rangePx} color={color} seed={f.featureId} opacity={fade} dash={f.confidence === 'SUSPECTED' ? '2 3' : undefined} north={north} />
         {named && label(mid[0] + 8, mid[1] - 8, 'start', 10.5)}
       </g>
     );
@@ -917,7 +954,7 @@ function WeatherCaption({ picture, frame, raised }: { picture: WeatherPicture; f
   );
 }
 
-function Legend({ attribution, herd = false, weather, works = [] }: { attribution?: string; herd?: boolean; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
+function Legend({ attribution, herd = false, weather, works = [], other, plotted }: { attribution?: string; /** The allegiances on this briefing's chart: with `other` set, rows for those not plotted are left out. */ plotted?: Set<Allegiance>; herd?: boolean; /** What the party plotted as ENEMY is called, when not "enemy". */ other?: string; weather?: WeatherKind[]; works?: NonNullable<MapFeature['work']>[] }) {
   const workKinds = [...new Set(works.map((w) => w.kind))] as WorkKind[];
   const sheets = [...new Set(works.flatMap((w) => (w.basis === 'SURVEYED' && w.tracedFrom ? [w.tracedFrom] : [])))];
   const drawn = works.some((w) => w.basis === 'RECONSTRUCTED');
@@ -932,10 +969,11 @@ function Legend({ attribution, herd = false, weather, works = [] }: { attributio
   return (
     <ul className="hud-panel pointer-events-none absolute right-3 bottom-3 hidden space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim sm:block">
       {row('var(--color-friendly)', 'Own forces')}
-      {row('var(--color-enemy)', 'Enemy, located')}
-      {row('var(--color-enemy)', 'Enemy, probable', '7 4')}
-      {row('var(--color-enemy)', 'Enemy, unconfirmed', '2 4')}
-      {row('var(--color-notional)', 'Notional (cover plan)', '5 3')}
+      {/* A briefing that names its other side is not a battle's: it lists only what its chart plots. */}
+      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, located`)}
+      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, probable`, '7 4')}
+      {(!other || plotted?.has('ENEMY')) && row('var(--color-enemy)', `${other ?? 'Enemy'}, unconfirmed`, '2 4')}
+      {(!other || plotted?.has('NOTIONAL')) && row('var(--color-notional)', 'Notional (cover plan)', '5 3')}
       {herd && (
         <li className="flex items-center gap-2">
           <svg width="22" height="12" aria-hidden="true">

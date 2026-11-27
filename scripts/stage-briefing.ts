@@ -193,7 +193,8 @@ for (const [nodeId, beats] of Object.entries(staging.beats)) {
 }
 for (const node of Object.values(briefing.nodes)) if (!(node.nodeId in staging.beats)) delete node.beats;
 
-const exhibits = [...byId.values()].filter((x) => used.has(x.exhibitId));
+// An archive agent's working `note` on an exhibit (which of several briefings may show it) stays in research/.
+const exhibits = [...byId.values()].filter((x) => used.has(x.exhibitId)).map((x) => { const { note: _note, ...rest } = x as Exhibit & { note?: string }; return rest as Exhibit; });
 const unused = archival.filter((x) => !used.has(x.exhibitId)).map((x) => x.exhibitId);
 if (unused.length) console.warn(`! archival exhibits no beat shows (left out): ${unused.join(', ')}`);
 const weather = (staging.weather ?? []).filter((w) => usedWeather.has(w.weatherId));

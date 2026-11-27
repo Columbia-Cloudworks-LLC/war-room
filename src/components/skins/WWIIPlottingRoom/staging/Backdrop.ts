@@ -49,7 +49,7 @@ export function useBackdrop(terrain: Terrain | null | undefined, scale: number, 
     if (!cell) return '';
     const out: string[] = [];
     for (let x = Math.floor(view.west / cell) * cell; x < view.east && out.length < MAX_CELLS; x += cell) {
-      for (let y = Math.floor(view.south / cell) * cell; y < view.north && out.length < MAX_CELLS; y += cell) out.push(`${x}_${y}`);
+      for (let y = Math.floor(view.south / cell) * cell; y < view.north && out.length < MAX_CELLS; y += cell) out.push(`${((((x + 180) % 360) + 360) % 360) - 180}_${y}`);
     }
     return out.join(' ');
   }, [cell, view.west, view.east, view.south, view.north]);

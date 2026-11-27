@@ -1,4 +1,5 @@
-import { useLayoutEffect, useMemo, useRef } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { assetUrl } from './ExhibitTray';
 import type { BackdropLand, Basemap, GeoBox, Terrain, TerrainLine } from '../basemaps/types';
 import type { Projection, View } from '../projection';
 import { lineShown } from './TerrainLayer';
@@ -33,15 +34,16 @@ interface Box {
   x1: number;
   y1: number;
 }
-type Ink = 'sea' | 'land' | 'coast' | 'paper' | 'neutral';
+type Ink = 'sea' | 'land' | 'coast' | 'paper' | 'neutral' | 'shelf' | 'rock' | 'ice';
 
 const STYLE: Record<TerrainLine['kind'], Record<1 | 2, { ink: Ink; alpha: number; width: number; dash?: [number, number] }>> = {
   CONTOUR: { 1: { ink: 'coast', alpha: 0.42, width: 1 }, 2: { ink: 'coast', alpha: 0.2, width: 0.7 } },
   STREAM: { 1: { ink: 'neutral', alpha: 0.7, width: 1.8 }, 2: { ink: 'neutral', alpha: 0.55, width: 1.1 } },
   ROAD: { 1: { ink: 'paper', alpha: 0.62, width: 1.7 }, 2: { ink: 'paper', alpha: 0.45, width: 1.1 } },
+  CREVASSE: { 1: { ink: 'neutral', alpha: 0.5, width: 1 }, 2: { ink: 'neutral', alpha: 0.38, width: 0.8 } },
   RAIL: { 1: { ink: 'paper', alpha: 0.75, width: 2.2, dash: [7, 4] }, 2: { ink: 'paper', alpha: 0.6, width: 1.6, dash: [7, 4] } },
 };
-const ORDER: TerrainLine['kind'][] = ['CONTOUR', 'STREAM', 'ROAD', 'RAIL'];
+const ORDER: TerrainLine['kind'][] = ['CONTOUR', 'CREVASSE', 'STREAM', 'ROAD', 'RAIL'];
 /** Vertices nearer the last one drawn than this many pixels are passed over. */
 const TOLERANCE_PX = 0.4;
 
@@ -75,9 +77,11 @@ function batchesOf(terrain: Terrain | null | undefined, world: (lon: number, lat
 }
 
 /** Adds the traces that reach into `box` to the current path. */
-function lay(ctx: CanvasRenderingContext2D, traces: readonly Trace[], box: Box, tol: number, close: boolean): void {
+function lay(ctx: CanvasRenderingContext2D, traces: readonly Trace[], box: Box, tol: number, close: boolean, least = 0): void {
   for (const t of traces) {
     if (t.x1 < box.x0 || t.x0 > box.x1 || t.y1 < box.y0 || t.y0 > box.y1) continue;
+    // Too small to see at this scale (an outcrop among thousands).
+    if (least > 0 && t.x1 - t.x0 < least && t.y1 - t.y0 < least) continue;
     const { xy } = t;
     const last = xy.length - 2;
     let lx = xy[0]!;
@@ -118,9 +122,33 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
   const canvas = useRef<HTMLCanvasElement>(null);
   const world = useMemo(() => (lon: number, lat: number) => proj.world({ lat, lon }), [proj]);
   const land = useMemo(() => base.land.map((ring) => traceOf(ring, world)), [base, world]);
-  const beyond = useMemo(() => backdrop.land?.land.map((ring) => traceOf(ring, world)) ?? [], [backdrop.land, world]);
+  const shelf = useMemo(() => (base.shelf ?? []).map((ring) => traceOf(ring, world)), [base, world]);
+  const front = useMemo(() => (base.front ?? base.shelf ?? []).map((line) => traceOf(line, world)), [base, world]);
+  const rock = useMemo(() => (terrain?.rock ?? []).map((ring) => traceOf(ring, world)), [terrain, world]);
+  // A polar sheet carries its whole continent itself: the backdrop's land, cut for flat charts, stays off it.
+  const beyond = useMemo(() => (proj.curved ? [] : (backdrop.land?.land.map((ring) => traceOf(ring, world)) ?? [])), [backdrop.land, world, proj]);
   const own = useMemo(() => batchesOf(terrain, world), [terrain, world]);
   const far = useMemo(() => batchesOf(backdrop.lines, world), [backdrop.lines, world]);
+
+  // Shaded relief: images of light and shadow, drawn over the ice once each has arrived.
+  const [shade, setShade] = useState<{ i: number; img: HTMLImageElement; x: number; y: number; w: number; h: number }[]>([]);
+  useEffect(() => {
+    let live = true;
+    setShade([]);
+    for (const [i, sh] of (terrain?.shade ?? []).entries()) {
+      const img = new Image();
+      img.decoding = 'async';
+      img.src = assetUrl(sh.src);
+      const k = proj.perKm;
+      void img.decode().then(
+        () => live && setShade((all) => [...all, { i, img, x: sh.left * k, y: -sh.top * k, w: (sh.right - sh.left) * k, h: (sh.top - sh.bottom) * k }].sort((a, b) => a.i - b.i)),
+        () => undefined,
+      );
+    }
+    return () => {
+      live = false;
+    };
+  }, [terrain, proj]);
 
   const s = view.s;
   const [cx, cy] = proj.world(view);
@@ -164,13 +192,16 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
     ctx.beginPath();
     for (const lon of graticule.lons) {
       const [x, y1] = world(lon, looking.north);
+      const [x2, y2] = world(lon, looking.south);
       ctx.moveTo(x, y1);
-      ctx.lineTo(x, world(lon, looking.south)[1]);
+      ctx.lineTo(x2, y2);
     }
     for (const lat of graticule.lats) {
       const [x1, y] = world(looking.west, lat);
       ctx.moveTo(x1, y);
-      ctx.lineTo(world(looking.east, lat)[0], y);
+      // On a polar sheet a parallel is an arc: stepped a degree at a time.
+      if (proj.curved) for (let lon = looking.west + 1; lon <= looking.east; lon += 1) ctx.lineTo(...world(lon, lat));
+      else ctx.lineTo(world(looking.east, lat)[0], y);
     }
     ctx.lineCap = 'butt';
     stroke('paper', 0.09, 1);
@@ -196,22 +227,57 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
       ctx.restore();
     }
 
+    // Floating ice lies between sea and land: the shelf first, its seaward edge the ice front.
+    if (shelf.length > 0) {
+      ctx.beginPath();
+      lay(ctx, shelf, box, tol, true);
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = ink('shelf');
+      ctx.fill();
+      ctx.beginPath();
+      lay(ctx, front, box, tol, false);
+      stroke('coast', 0.12, 9);
+      stroke('coast', 0.8, 1.2, [5, 3]);
+    }
+
     ctx.beginPath();
     lay(ctx, land, box, tol, true);
     ctx.globalAlpha = 1;
-    ctx.fillStyle = ink('land');
+    // Where the basemap has shelves the land is an ice sheet, and is inked as one.
+    ctx.fillStyle = ink(base.shelf ? 'ice' : 'land');
     ctx.fill();
-    // The theater's land is cut square at its edge: the coast is stroked a hair inside it, the backdrop's outside.
-    const hair = 6 * px;
-    if (covX1 - covX0 > hair * 2 && covY1 - covY0 > hair * 2) {
-      ctx.save();
-      const path = new Path2D();
-      path.rect(covX0 + hair, covY0 + hair, covX1 - covX0 - hair * 2, covY1 - covY0 - hair * 2);
-      ctx.clip(path);
-      // A soft offset copy reads as shoaling water along the coast.
+    if (proj.curved) {
       stroke('coast', 0.12, 9);
       stroke('coast', 1, 1.2);
-      ctx.restore();
+    } else {
+      // The theater's land is cut square at its edge: the coast is stroked a hair inside it, the backdrop's outside.
+      const hair = 6 * px;
+      if (covX1 - covX0 > hair * 2 && covY1 - covY0 > hair * 2) {
+        ctx.save();
+        const path = new Path2D();
+        path.rect(covX0 + hair, covY0 + hair, covX1 - covX0 - hair * 2, covY1 - covY0 - hair * 2);
+        ctx.clip(path);
+        // A soft offset copy reads as shoaling water along the coast.
+        stroke('coast', 0.12, 9);
+        stroke('coast', 1, 1.2);
+        ctx.restore();
+      }
+    }
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    for (const sh of shade) {
+      if (sh.x > box.x1 || sh.x + sh.w < box.x0 || sh.y > box.y1 || sh.y + sh.h < box.y0) continue;
+      // Close in, the shading is coarser than the chart and gives way to the contours.
+      ctx.globalAlpha = Math.max(0.3, Math.min(0.85, 0.85 - Math.log2(Math.max(1, zoom / 6)) * 0.17));
+      ctx.drawImage(sh.img, sh.x, sh.y, sh.w, sh.h);
+    }
+    ctx.globalAlpha = 1;
+    if (rock.length > 0) {
+      ctx.beginPath();
+      lay(ctx, rock, box, tol, true, 1.5 * px);
+      ctx.globalAlpha = 0.55;
+      ctx.fillStyle = ink('rock');
+      ctx.fill();
     }
 
     if (linesAlpha > 0.004) {
@@ -220,12 +286,15 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
         const look = STYLE[batch.kind][batch.rank];
         ctx.beginPath();
         lay(ctx, batch.traces, box, tol, false);
-        stroke(look.ink, look.alpha * linesAlpha, look.width, look.dash);
+        // Over shaded relief a contour is a quieter line: the shading already says where the ground rises, and a lone bright
+        // contour across a plateau reads as a coast.
+        const quiet = batch.kind === 'CONTOUR' && shade.length > 0 ? 0.55 : 1;
+        stroke(look.ink, look.alpha * linesAlpha * quiet, look.width, look.dash);
       }
     }
     ctx.globalAlpha = 1;
     ctx.setLineDash([]);
-  }, [s, tx, ty, w, h, dpr, zoom, linesAlpha, land, beyond, own, far, coverage, graticule, looking, world]);
+  }, [s, tx, ty, w, h, dpr, zoom, linesAlpha, land, shelf, front, rock, shade, beyond, own, far, coverage, graticule, looking, world, proj]);
 
   return <canvas ref={canvas} aria-hidden="true" className="absolute inset-0 block" style={{ width: w, height: h }} />;
 }
