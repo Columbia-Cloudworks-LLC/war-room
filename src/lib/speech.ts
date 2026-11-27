@@ -11,6 +11,9 @@
  *    hyphenated "St-Laurent" and the dotless "Lt Cdr"), and reads a
  *    24-hour time written HH:MM the military way: "04:45" → "zero four,
  *    forty-five", "16:00" → "sixteen hundred".
+ *    It also says a decimal figure in words ("1.1 million" → "1 point 1 million") and speaks an initial
+ *    inside a name as the bare letter ("George G. Meade" → "George G Meade"), since engines take
+ *    either full stop for the end of a sentence. `splitSentences` keeps both inside one sentence.
  *  - `speechHazards` finds wording that has no reliable spoken form and must be
  *    rewritten in the transcript itself. A single-letter unit designation is
  *    the main case: "Company A" comes out as "company uh". Write what the
@@ -73,9 +76,20 @@ const ABBREVIATION = new RegExp(String.raw`\b(${Object.keys(BEFORE_NAME).join('|
 /** An abbreviation `toSpoken` left as it was: joined to a word it did not recognise as a name. */
 const LEFTOVER_ABBREVIATION = new RegExp(String.raw`\b(${Object.keys(BEFORE_NAME).join('|')})\b(?:\.-|[.-])\S*`, 'g');
 
+/** A decimal figure: "1.1" → "1 point 1", "2.25" → "2 point 2 5". Not a dotted date or reference ("8.505.2"). */
+const DECIMAL = /(?<![\d.])(\d+)\.(\d+)(?![\d]*\.\d)/g;
+/**
+ * An initial inside a name, written with its full stop and a space ("George G. Meade", "L. E. G. Oates"):
+ * engines stop at the full stop as if the sentence had ended, so it is spoken as the bare letter. A dotted
+ * abbreviation without spaces ("U.S.") is left for the engine, which reads it well.
+ */
+const INITIAL = /(?<![\p{L}.])([A-Z])\.(?=\s+\p{Lu})/gu;
+
 export function toSpoken(text: string): string {
   return (
     text
+      .replace(DECIMAL, (_m, whole: string, part: string) => `${whole} point ${part.split('').join(' ')}`)
+      .replace(INITIAL, '$1')
       .replace(MILITARY_TIME, (_m, hh: string, mm: string) => militaryTimeSpoken(Number(hh), Number(mm)))
       // "No. 3" → "Number 3"; "No." before anything else is left alone.
       .replace(/\bNos?\.\s?(?=\d)/g, (m) => (m.startsWith('Nos') ? 'Numbers ' : 'Number '))
