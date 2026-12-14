@@ -151,3 +151,26 @@ Normandy map scans. The research folders list where each one comes from.
 Code and the project's own text: MIT (see `LICENSE`). Archive images, map data
 and quoted sources keep their own licences, some of them non-commercial: see
 `NOTICE.md`. The project is non-commercial and educational.
+## Replay editor
+
+Run `npm run dev` and open **Replay editor** from the scenario list. A direct link such as `?editor=waterloo_1815__french` selects a briefing. The first visit opens the first shot with squares when available.
+
+### Marching and crowds
+
+Choose infantry, cavalry, people or animals in the force list. Set **Block**, **Line**, **Staggered** or **Crowd** as the opening layout. Use **Move to…** for a new destination. For an existing move, **Destination…** changes the endpoint and **Add bend…** inserts a waypoint before it. Trace the road in order from A to B. Roads are drawn on the map and the route is hand-plotted.
+
+Pick the number abreast and press **Field → road → field**. This replaces the selected group's formation keys in this shot, using the opening layout at both ends. The preset times the changes against its first MOVE. With no MOVE, it rehearses in place. Use **↺** to watch the whole shot. Select any percentage to edit that layout and its timing, or scrub and press **+ Here** to copy the preceding layout at a new time. Repeating a layout at two times holds it between them. To end the shot in column, delete the final field key.
+
+**Files** sets how many stand side by side. **Marks** controls the number of representative figures before losses, separately from the group's historical strength. For six full ranks of eight choose 48 marks and eight files. **Break every** and **Extra gap** separate groups of ranks. Set **Disorder** to zero for straight ranks or raise it for a crowd. Disable **Follow route** to set a compass bearing. The final layout carries into later shots until replaced. Existing FORM events supersede the layout, and cover, dispersal and special animations can take precedence.
+
+The data is in `shot.formations`, one track per force, each storing a mark count and increasing fractional key times beginning at 0. Run `npx tsx scripts/check-formations.ts` to check geometry, seeking and validation.
+
+### Reveals and drafts
+
+For a Waterloo rehearsal, choose **Reveal squares at 40%**, then **↺** to play the shot from the start. Drag the gold cue slider to move the reveal. Scrub across the cue to check the silhouettes and lettering. **Watch from here** opens the actual player paused at the start of this shot. Check the narration too, since the words may give away a surprise before the chart does.
+
+Each cue is a shot-local direction. For example, `"reveals": [{"forces":["maitland","alten"],"atFraction":0.4}]` keeps two markers and their associated actions out of view until 40% of the shot. The underlying formation continues to change. Earlier shots, captions, annotations and ground remain visible. This is manual staging and makes no claim about terrain sightlines.
+
+Add shots or scenes within an existing replay. Set the narration and select sources before leaving. Only valid drafts autosave, one per briefing per browser origin. Export to keep alternate cuts. Import with the same briefing open. **Original** restores the published cut and can be undone during the session.
+
+For a small authoring handoff, expand **Scene and shot data** and copy just the shot, along with its briefing ID, scene and shot number. Paste a replacement there to validate and try it. For publication, transfer the reviewed edits into the research generator or `research/<briefingId>/replay.json`, preserving its place references and dossier claims. Exported drafts contain resolved coordinates and sources and cannot replace the research file. Check new claims, run `npm run stage -- <briefingId> --check`, then stage and validate the corpus. Run `npx tsx scripts/check-reveal.ts` for the Waterloo cue regression check.

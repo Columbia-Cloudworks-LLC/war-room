@@ -4,6 +4,7 @@ import { rng } from '../seeded';
 import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
 import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
 import type { ReplaySound } from './sound';
+import { formationLayout } from './formation';
 
 /**
  * The fighting, drawn on a canvas over the chart: every force as its men (or hulls, guns, aircraft),
@@ -152,6 +153,7 @@ function traceOf(work: ReplayWork, at: (p: GeoPoint) => [number, number], here: 
 }
 
 interface Layout {
+  angles?: Float32Array;
   cx: number;
   cy: number;
   /** Unit vector the force faces along, on the chart. */
@@ -202,7 +204,8 @@ export class Field {
     let b = this.bodies.get(f.force.forceId);
     const marks = EXPEDITION.has(f.force.kind) ? expeditionCount(f.force.kind, f.force.strength, f.force.counted, f.force.members?.length ?? 0) : markCount(f.force.kind, f.force.strength, f.force.counted);
     // A force that will stand in squares has men enough to draw every one of them hollow.
-    const n = Math.max(marks, squaresMost * PER_SQUARE, Math.min(160, lanesMost * PER_LANE));
+    const n = f.pose.arrangement && !f.squares && !f.amid?.length ? f.pose.arrangement.track.marks
+      : Math.max(marks, squaresMost * PER_SQUARE, Math.min(160, lanesMost * PER_LANE));
     if (!b || b.n !== n) {
       const rand = rng(`men:${f.force.forceId}`);
       const order = Array.from({ length: n }, (_, i) => i);
@@ -250,6 +253,7 @@ export class Field {
     // Close in, a man is drawn larger and the ranks open out with him.
     const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
     const gap = SPACING[kind] * (AFLOAT.has(kind) || kind === 'GLIDERS' ? 1 : mag);
+    if (pose.arrangement && loose === 0) return formationLayout(pose, pose.arrangement, body.seed, gap, input);
     const slots = new Float32Array(n * 2);
     let [cx, cy] = at(pose.position);
     // A compass bearing, turned by where north points on the sheet here.
@@ -1222,7 +1226,7 @@ export class Field {
       const housed = f.cover && f.force.kind === 'ARTILLERY' ? workById.get(f.cover)?.work.position : undefined;
       const pit = housed ? at(housed) : pits(f);
       if (pit && !f.pose.front) [lay.cx, lay.cy] = pit;
-      if (dug && !lay.covered && !f.pace && loose === 0 && f.force.kind === 'INFANTRY' && f.status === 'FORMED') {
+      if (dug && !lay.angles && !lay.covered && !f.pace && loose === 0 && f.force.kind === 'INFANTRY' && f.status === 'FORMED') {
         // Halted in the open on such ground, men go to earth where they are: no ranks, no dressing.
         const g = SPACING.INFANTRY * Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
         for (let i = 0; i < body.n; i++) {
@@ -1241,8 +1245,8 @@ export class Field {
         sound?.shot('whistle');
       } else if (!f.sortie) this.once.delete(`whistle:${f.force.forceId}:${f.cover ?? ''}`);
       const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
-      const ease = input.snap || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
-      const moving = f.pace !== undefined;
+      const ease = input.snap || lay.angles || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
+      const moving = f.pace !== undefined && !lay.angles;
       for (let i = 0; i < body.n; i++) {
         // On the move the ranks are never quite dressed.
         const sway = moving && !calm ? Math.sin(this.clock * (f.pace === 'CHARGE' || f.pace === 'ROUT' ? 13 : 7) + body.seed[i]! * 40) * (f.pace === 'CHARGE' || f.pace === 'ROUT' ? 1.5 : 0.7) : 0;
@@ -1250,8 +1254,9 @@ export class Field {
         const lag = f.sortie ? -Math.floor(body.seed[i]! * 3) * 11 * mag + (((body.seed[i]! * 97) % 1) - 0.5) * 3 : f.pace === 'CHARGE' || f.pace === 'ROUT' ? (body.seed[i]! - 0.5) * 9 : 0;
         // A sea running: whatever floats is never still.
         const heave = rough && (AFLOAT.has(f.force.kind) || f.pace === 'SWIM') && !calm ? Math.sin(this.clock * 2.3 + body.seed[i]! * 40) * 1.7 : 0;
-        const tx = lay.slots[i * 2]! + lay.fx * (sway + lag + heave);
-        const ty = lay.slots[i * 2 + 1]! + lay.fy * (sway + lag + heave) + heave * 0.5;
+        const stride = lay.angles ? 0 : sway + lag + heave;
+        const tx = lay.slots[i * 2]! + lay.fx * stride;
+        const ty = lay.slots[i * 2 + 1]! + lay.fy * stride + heave * 0.5;
         body.x[i] = body.x[i]! + (tx - body.x[i]!) * ease;
         body.y[i] = body.y[i]! + (ty - body.y[i]!) * ease;
       }
@@ -1722,7 +1727,7 @@ export class Field {
             continue;
           }
           ctx.beginPath();
-          if (kind === 'CAVALRY') ctx.ellipse(x, y, r * 1.5, r * 0.85, Math.atan2(lay.fy, lay.fx), 0, TAU);
+          if (kind === 'CAVALRY') ctx.ellipse(x, y, r * 1.5, r * 0.85, lay.angles?.[i] ?? Math.atan2(lay.fy, lay.fx), 0, TAU);
           else ctx.arc(x, y, r, 0, TAU);
           if (yielded) ctx.stroke();
           else {

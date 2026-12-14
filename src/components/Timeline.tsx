@@ -197,6 +197,7 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
         className={`no-scrollbar absolute overflow-y-auto border-rule transition-[top,left,width,transform,background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${shown ? 'opacity-100' : 'pointer-events-none opacity-0'} ${wide ? 'border-x' : 'border-t'} ${docked ? 'bg-ink/95' : 'bg-ink/75'}`}
       >
         <header className={`border-b border-rule px-5 py-6 ${docked ? '' : 'sm:px-10'}`}>
+          {!docked && <a className="room-btn float-right" href="?editor">Replay editor</a>}
           <h1 className="font-slab text-3xl leading-tight">War Room</h1>
           <p className="mt-1 font-type text-sm text-paper-dim">Choose a moment. Hear what the staff knew. Give the order.</p>
         </header>

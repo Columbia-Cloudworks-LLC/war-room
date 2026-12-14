@@ -1179,7 +1179,31 @@ export type AdviceVerdict = (typeof ADVICE_VERDICTS)[number];
  * says so, and how far they are to be trusted, goes in `caveat`, which skins
  * keep with the references. `sourceIds` cover both.
  */
+/** Visual arrangement of representative marks. Spacing is in multiples of the normal interval. */
+export interface FormationKey {
+  time: number;
+  files: number;
+  interval: number;
+  distance: number;
+  /** Extra space after every N ranks. Zero disables the break. */
+  group: number;
+  gap: number;
+  disorder: number;
+  stagger: boolean;
+  /** Fixed compass bearing. Omit to follow the plotted route. */
+  facing?: number;
+}
+
+export interface FormationTrack {
+  force: string;
+  marks: number;
+  keys: FormationKey[];
+}
+
 export interface ReplayShot extends Cited {
+  formations?: FormationTrack[];
+  /** Map direction only. Keep these forces off the chart until this fraction of this shot. */
+  reveals?: { forces: string[]; atFraction: number }[];
   /** One to three sentences, spoken aloud. Obeys the same speech rules as a transcript. */
   text: string;
   /** The people this shot speaks of (`ReplayPerson.personId`), what the shot says became of each, in order, and a few sourced words for under the portrait ("executed, July 1948"). */

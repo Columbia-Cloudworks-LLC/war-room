@@ -17,6 +17,7 @@ import { FATE_WORD, Instruments, INSTRUMENTS_W, instrumentsHeight } from './Inst
 import { AbroadSheet, PeopleStrip, peopleBox } from './People';
 import { RECKONING_W, ReckoningPanel, reckoningHeight } from './Reckoning';
 import type { ReplaySound } from './sound';
+import { audienceView } from './audienceView';
 
 /**
  * The chart the replay is played on: the briefing's own ground (the same canvas, terrain and
@@ -26,6 +27,8 @@ import type { ReplaySound } from './sound';
  */
 
 interface Props {
+  editRoute?: number;
+  onPick?: (point: GeoPoint, spanKm: number) => void;
   briefing: FactionBriefing;
   replay: Replay;
   /** Index into the replay's shots in order, or -1 before the first. */
@@ -113,7 +116,7 @@ function alongPx(pts: [number, number][], u: number): [number, number] {
   return pts[0]!;
 }
 
-export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false }: Props) {
+export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false, onPick, editRoute }: Props) {
   const sound = ghost ? null : given;
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
@@ -188,7 +191,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const kmToPx = (km: number) => proj.kmToPx(km, view);
 
   const u = shot < 0 ? 0 : Math.min(1, t / Math.max(0.1, seconds));
-  const moment: ReplayMoment = shot < 0 ? openingMoment(replay) : momentAt(replay, shot, u);
+  const moment: ReplayMoment = shot < 0 ? openingMoment(replay) : audienceView(momentAt(replay, shot, u), shots[shot]?.shot.reveals, u);
+  const edit = editRoute === undefined ? undefined : shots[shot]?.shot.events[editRoute];
+  const origin = edit?.force && momentAt(replay,shot,edit.start ?? 0).byId.get(edit.force)?.pose.position;
+  const guide = origin && edit?.to ? [origin,...(edit.via ?? []),edit.to].map(at) : [];
 
   // The ground, as the briefing's chart draws it.
   const { west: lookW, east: lookE, south: lookS, north: lookN } = proj.looking(view, 0);
@@ -590,7 +596,19 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const guns = useMemo(() => replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => (e.kind === 'FIRE' || e.kind === 'BOMBARD') && e.weapon !== 'ARROWS' && e.weapon !== 'SPEARS'))), [replay]);
 
   return (
-    <div ref={wrap} className="relative h-full w-full min-w-0 overflow-hidden select-none">
+    <div ref={wrap} className="relative h-full w-full min-w-0 overflow-hidden select-none"
+      style={onPick ? { cursor: 'crosshair' } : undefined}
+      onClick={onPick && ((event) => {
+        const rect = event.currentTarget.getBoundingClientRect();
+        onPick(proj.unproject(event.clientX - rect.left, event.clientY - rect.top, view), Math.min(w,h) * 0.94 / kmToPx(1));
+      })}>
+      {guide.length > 0 && <svg width={w} height={h} className="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
+        <polyline points={guide.join(' ')} stroke="var(--color-lamp)" strokeWidth="2" strokeDasharray="5 4" fill="none"/>
+        {guide.map(([x,y],i) => <g key={i} transform={`translate(${x},${y})`}>
+          <circle r="10" fill="var(--color-ink)" stroke="var(--color-lamp)"/>
+          <text textAnchor="middle" y="4" fill="var(--color-lamp)" fontSize="11">{i===0 ? 'A' : i===guide.length-1 ? 'B' : i}</text>
+        </g>)}
+      </svg>}
       <div ref={shaker} className="absolute inset-0 will-change-transform">
         <Ground base={base} proj={proj} view={view} w={w} h={h} zoom={camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={1} />
 

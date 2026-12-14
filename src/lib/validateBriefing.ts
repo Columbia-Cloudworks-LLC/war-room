@@ -840,6 +840,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
       const state = new Map<string, 'ON' | 'ROUTED' | 'OFF' | 'ENDED'>();
       const acted = new Set<string>();
       const counted = new Set<string>();
+      const canArrange = new Set<string>();
       const membersOf = new Map<string, string[]>();
       if (!Array.isArray(r.forces) || (r.forces.length === 0 && r.sites === undefined)) err('replay.forces: expected at least one force (a replay of a deportation may have only sites)');
       else
@@ -849,6 +850,7 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
           str(f, 'label', at);
           cite(f, at);
           if (!oneOf(f.kind, FORCE_KINDS)) err(`${at}.kind: expected one of ${FORCE_KINDS.join(', ')}`);
+          if (isStr(f.forceId) && ['INFANTRY','CAVALRY','PEOPLE','ANIMALS'].includes(String(f.kind))) canArrange.add(f.forceId);
           if (!oneOf(f.allegiance, ALLEGIANCES)) err(`${at}.allegiance: invalid allegiance`);
           if (f.strength !== undefined && (!isNum(f.strength) || f.strength <= 0)) err(`${at}.strength: expected a positive number`);
           if (f.counted !== undefined) str(f, 'counted', at);
@@ -1070,6 +1072,45 @@ export function validateFactionBriefing(input: unknown): ValidationResult {
                   str(t, 'value', `${at}.tally[${k}]`);
                   if (!oneOf(t.allegiance, ALLEGIANCES)) err(`${at}.tally[${k}].allegiance: invalid allegiance`);
                 });
+            }
+            if (sh.formations !== undefined) {
+              const assigned = new Set<string>();
+              if (!Array.isArray(sh.formations) || sc.offChart) err(`${at}.formations: expected an array on a chart`);
+              else for (const track of sh.formations) {
+                if (!isObj(track) || !isStr(track.force) || !canArrange.has(track.force) || assigned.has(track.force) ||
+                    !isNum(track.marks) || !Number.isInteger(track.marks) || track.marks < 1 || track.marks > 400 ||
+                    !Array.isArray(track.keys) || !track.keys.length) {
+                  err(`${at}.formations: use one track per foot, horse, crowd or animal group, with 1–400 marks and at least one key`);
+                  continue;
+                }
+                assigned.add(track.force);
+                let previous = -1;
+                for (const k of track.keys) {
+                  const range = (v: unknown, min: number, max: number) => isNum(v) && v >= min && v <= max;
+                  if (!isObj(k) || !isNum(k.time) || k.time <= previous || k.time > 1 || (previous < 0 && k.time !== 0) ||
+                      !Number.isInteger(k.files) || !range(k.files,1,track.marks) || !range(k.interval,0.5,4) || !range(k.distance,0.5,4) ||
+                      !Number.isInteger(k.group) || !range(k.group,0,400) || !range(k.gap,0,10) || !range(k.disorder,0,1) ||
+                      typeof k.stagger !== 'boolean' || (k.facing !== undefined && !range(k.facing,0,360))) {
+                    err(`${at}.formations: invalid layout for ${track.force}. Start at 0 and use increasing times through 1.`);
+                    break;
+                  }
+                  previous = k.time;
+                }
+              }
+            }
+            if (sh.reveals !== undefined) {
+              const seen = new Set<string>();
+              if (!Array.isArray(sh.reveals) || sc.offChart) err(`${at}.reveals: expected an array on a chart`);
+              else for (const cue of sh.reveals) {
+                if (!isObj(cue) || !isNum(cue.atFraction) || cue.atFraction <= 0 || cue.atFraction > 1 || !Array.isArray(cue.forces) || !cue.forces.length) {
+                  err(`${at}.reveals: name forces and a fraction above 0 through 1`);
+                  continue;
+                }
+                for (const id of cue.forces) {
+                  if (!isStr(id) || !state.has(id) || seen.has(id)) err(`${at}.reveals: unknown or repeated force "${String(id)}"`);
+                  else seen.add(id);
+                }
+              }
             }
             if (!Array.isArray(sh.events)) return err(`${at}.events: expected an array (it may be empty)`);
             // Events are checked in the order they happen, so a force may enter and fire in one shot.

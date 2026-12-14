@@ -1,3 +1,4 @@
+import type { FormationTrack } from '../types/briefing';
 import type {
   ReplaySite, KillingMeans, PersonFate, ReplayPerson, Allegiance, BombardWeight, Elements, Gauge, GeoPoint, Replay, ReplayClock, ReplayCondition, ReplayEnd, ReplayEvent, ReplayFate, ReplayForce, ReplayLight, ReplayPace, ReplayScene, ReplayShot, ReplayWeapon, ReplayWork, WorkState } from '../types/briefing';
 import { splitSentences } from './sentences';
@@ -90,6 +91,7 @@ export function otherwiseSentences(replay: Replay): string[] {
 }
 
 export interface Pose {
+  arrangement?: { track: FormationTrack; u: number; route?: GeoPoint[]; leg?: number };
   position: GeoPoint;
   /** The two ends of its line, when drawn up in line. */
   front?: [GeoPoint, GeoPoint];
@@ -407,7 +409,7 @@ function bearing(a: GeoPoint, b: GeoPoint): number {
 }
 
 /** The point `t` of the way along a line of places, by distance, and the bearing there. */
-function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: number } {
+function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: number; leg?: number } {
   if (points.length === 1) return { at: points[0]! };
   const legs = points.slice(1).map((p, i) => kmBetween(points[i]!, p));
   const total = legs.reduce((a, b) => a + b, 0);
@@ -416,7 +418,7 @@ function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: numb
   for (let i = 0; i < legs.length; i++) {
     if (left <= legs[i]! || i === legs.length - 1) {
       const k = legs[i]! > 0 ? Math.min(1, left / legs[i]!) : 1;
-      return { at: lerpGeo(points[i]!, points[i + 1]!, k), headingDeg: legs[i]! > 0 ? bearing(points[i]!, points[i + 1]!) : undefined };
+      return { at: lerpGeo(points[i]!, points[i + 1]!, k), leg: i, headingDeg: legs[i]! > 0 ? bearing(points[i]!, points[i + 1]!) : undefined };
     }
     left -= legs[i]!;
   }
@@ -424,7 +426,7 @@ function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: numb
 }
 
 /** When in its shot an event happens, with the defaults for its kind. */
-function eventSpan(e: ReplayEvent): [number, number] {
+export function eventSpan(e: ReplayEvent): [number, number] {
   const blow = e.kind === 'LOSS' || e.kind === 'ROUT' || e.kind === 'DESTROY' || e.kind === 'FALL' || e.kind === 'RALLY';
   const start = e.start ?? (blow ? 0.5 : 0);
   const end = e.end ?? 1;
@@ -546,6 +548,14 @@ function carried(front: [GeoPoint, GeoPoint] | undefined, from: GeoPoint, to: Ge
  * `bands` is false for the look-ahead that places a LOSS's fallen, which needs only poses.
  */
 function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boolean, before?: State): void {
+  // Orders hold until the next arrangement. Never mutate the cached pose of a preceding shot.
+  for (const track of shot.formations ?? []) {
+    const unit = s.forces.get(track.force);
+    if (unit) {
+      unit.squares = undefined;
+      unit.pose = { ...unit.pose, arrangement: { track, u } };
+    }
+  }
   const events = shot.events.map((event, k) => ({ event, k, span: eventSpan(event) })).sort((a, b) => a.span[0] - b.span[0] || a.k - b.k);
   for (const { event: e, k, span } of events) {
     const [start, end] = span;
@@ -585,6 +595,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
           ([lerpGeo(from.front?.[0] ?? origin, frontTo[0], eased), lerpGeo(from.front?.[1] ?? origin, frontTo[1], eased)] as [GeoPoint, GeoPoint])
         : carried(from.front, from.position, here.at);
       m.pose = { position: here.at, front, headingDeg: here.headingDeg ?? from.headingDeg };
+      if (from.arrangement) m.pose.arrangement = { ...from.arrangement, route: points, leg: here.leg };
       if (p < 1) m.pace = pace;
       if (kmBetween(points[0]!, points.at(-1)!) > 0 || points.length > 2) s.trails.push({ forceId: m.force.forceId, allegiance: m.force.allegiance, points, pace, p: eased });
       // Striking camp: the tent comes down and the site is left behind.
@@ -614,9 +625,9 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         // Out of another force: from wherever that one is at this instant.
         const from = e.from ?? (e.outOf ? s.forces.get(e.outOf)?.pose.position : undefined);
         if (from) {
-          f.pose = { position: from, headingDeg: kmBetween(from, e.to) > 0 ? bearing(from, e.to) : f.pose.headingDeg };
+          f.pose = { position: from, headingDeg: kmBetween(from, e.to) > 0 ? bearing(from, e.to) : f.pose.headingDeg, arrangement: f.pose.arrangement };
           travel(f, [from, ...(e.via ?? []), e.to], 'MARCH', e.front);
-        } else f.pose = { position: e.to, front: e.front, headingDeg: f.pose.headingDeg };
+        } else f.pose = { position: e.to, front: e.front, headingDeg: f.pose.headingDeg, arrangement: f.pose.arrangement };
         f.cover = e.into && (p >= 1 || !from) ? e.into : undefined;
         f.scatterKm = e.scatterKm;
         if (e.by === 'PARACHUTE' && p < 1) f.drop = p;
@@ -639,6 +650,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         for (const id of ids) {
           const g = s.forces.get(id);
           if (!g) continue;
+          if (g.pose.arrangement) g.pose = { ...g.pose, arrangement: undefined };
           g.squares = e.formation === 'SQUARE' ? { count: share(ids, e.count, id, e.shares), among: ids, p } : undefined;
         }
         break;
