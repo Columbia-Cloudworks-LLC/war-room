@@ -185,25 +185,23 @@ body {
   .inquiry {
     @apply flex w-full cursor-pointer items-start gap-2.5 rounded-sm border border-rule px-3 py-2 text-left font-type text-sm transition-colors hover:border-paper-dim;
   }
-  /* Inline keyword anchor: wax-pencil underline in the colour of the officer it leads to. */
-  .anchor {
-    @apply cursor-pointer;
-    color: var(--anchor);
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
-    font: inherit;
+  .desk-details {
+    @apply font-type text-xs text-paper-dim open:w-full;
+  }
+  .desk-details summary {
+    @apply w-fit cursor-pointer rounded-sm border border-rule px-2.5 py-2 hover:border-lamp hover:text-paper;
+  }
+  .inquiry:hover, .inquiry[aria-pressed=true] {
+    @apply border-lamp/60 bg-lamp/5;
   }
   .cite {
     @apply ml-0.5 cursor-pointer text-paper-dim no-underline hover:text-lamp;
   }
-  .anchor:hover {
-    background: color-mix(in srgb, var(--anchor) 18%, transparent);
-  }
+
 }
 
 .sentence-wait {
-  opacity: 0.5;
+  opacity: 0.82;
   transition: opacity 0.3s;
 }
 .sentence-now {
@@ -349,14 +347,6 @@ body {
 .slip-line[data-picked='true'] {
   padding-left: 0.4rem;
 }
-.sentence-pick {
-  cursor: pointer;
-  border-radius: 2px;
-}
-.sentence-pick:hover {
-  background: color-mix(in srgb, var(--color-lamp) 7%, transparent);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .pencil-draw,
   .pencil-land,
@@ -499,4 +489,20 @@ svg .replay-pop {
   .replay-title-in {
     animation-duration: 0.01s;
   }
+}
+
+.feature {
+  cursor: pointer;
+  padding: 1.5rem;
+  border: 1px solid var(--color-paper-dim);
+  background: linear-gradient(100deg, #0c151afc 15%, #0c151a77), url('/exhibits/waterloo_1815/capitaine-sheet-nivelles-field.jpg') center / cover;
+  text-shadow: 0 1px 5px #000;
+}
+.feature .order-btn {
+  text-shadow: none;
+}
+.feature:hover { border-color: var(--color-lamp); }
+@media (max-width: 540px) {
+  .briefing-actions { gap: 4px; padding: 8px 4px; }
+  .briefing-actions button { flex: auto; font-size: 12px; white-space: nowrap; padding: 6px 2px; }
 }

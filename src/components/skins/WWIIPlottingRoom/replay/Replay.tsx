@@ -412,8 +412,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
               Debrief
             </button>
-            <button type="button" className="room-btn" aria-label="Return to the room" onClick={onReturn}>
-              Room
+            <button type="button" className="room-btn" aria-label="Back to briefing" onClick={onReturn}>
+              Briefing
             </button>
             <button type="button" className="room-btn" onClick={onRestart}>
               Start again

@@ -112,6 +112,10 @@ type Theaters = Record<string, TheaterId>;
 
 export function Timeline({ manifest, onChoose, returnFrom, held = false }: TimelineProps) {
   const battles = useMemo(() => [...manifest].sort((a, b) => sortKey(a.date) - sortKey(b.date)), [manifest]);
+  const [query, setQuery] = useState('');
+  const featured = battles.find((b) => b.battleId === 'waterloo_1815');
+  const visible = battles.filter((b) => [b.title, yearLabel(parseDate(b.date).year), ...b.availableFactions.map((f) => f.factionName)]
+    .join(' ').toLowerCase().includes(query.trim().toLowerCase()));
   const [openId, setOpenId] = useState<string | null>(null);
   const [hoverId, setHoverId] = useState<string | null>(null);
   /** Once a battle has been picked the list stays in its side panel. */
@@ -197,18 +201,31 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
         className={`no-scrollbar absolute overflow-y-auto border-rule transition-[top,left,width,transform,background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${shown ? 'opacity-100' : 'pointer-events-none opacity-0'} ${wide ? 'border-x' : 'border-t'} ${docked ? 'bg-ink/95' : 'bg-ink/75'}`}
       >
         <header className={`border-b border-rule px-5 py-6 ${docked ? '' : 'sm:px-10'}`}>
-          {!docked && <a className="room-btn float-right" href="?editor">Replay editor</a>}
-          <h1 className="font-slab text-3xl leading-tight">War Room</h1>
+
+          <h1 className="font-slab text-4xl leading-tight">War Room</h1>
           <p className="mt-1 font-type text-sm text-paper-dim">Choose a moment. Hear what the staff knew. Give the order.</p>
+          {!docked && featured && (
+            <button className="feature mt-6 w-full text-left" onClick={() => { setQuery(""); open(featured); }}>
+              <span className="block font-type text-xs tracking-widest text-lamp uppercase">Featured · June 1815</span>
+              <span className="my-2 block font-slab text-3xl">Waterloo</span>
+              <span className="block max-w-80 font-slab text-lg leading-snug">The ground is wet. The Prussians are on the move. Whose command will you take?</span>
+              <span className="order-btn mt-5 inline-block">Choose your side →</span>
+            </button>
+          )}
+          <label className="mt-6 block font-slab text-lg">Browse scenarios
+            <input type="search" className="mt-2 block w-full rounded-sm border border-paper-dim/50 bg-ink px-3 py-2 font-type text-sm placeholder:text-paper-dim" placeholder="Search by name, year or side" value={query}
+              onChange={(e) => { setQuery(e.target.value); setOpenId(null); }} disabled={!!pick} />
+          </label>
+          {!visible.length && <p className="mt-3 font-type text-sm">No matches. Try another name or year.</p>}
         </header>
 
         <ol ref={listRef} className={`px-5 py-8 ${docked ? '' : 'sm:px-10'}`}>
-          {battles.map((battle, i) => {
+          {visible.map((battle, i) => {
             const isOpen = battle.battleId === openId;
             const sides = battle.availableFactions;
             const year = parseDate(battle.date).year;
             // A year is printed once, at its first battle, so a busy year reads as one group on the rail.
-            const prev = battles[i - 1];
+            const prev = visible[i - 1];
             const sameYear = prev !== undefined && parseDate(prev.date).year === year;
             const flags = (battle.sides ?? []).map((side) => side.flag);
             const tier = TIER[battle.historicalConfidenceTier];
@@ -236,7 +253,7 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
                     onClick={() => open(battle)}
                     onFocus={() => setHoverId(battle.battleId)}
                     onBlur={() => setHoverId((id) => (id === battle.battleId ? null : id))}
-                    className={`group relative flex min-h-24 w-full cursor-pointer flex-col items-start justify-center overflow-hidden rounded-sm border py-3 pr-8 pl-4 text-left transition-colors ${isOpen ? 'border-lamp bg-panel' : 'border-rule bg-ink/60 hover:border-paper-dim'}`}
+                    className={`group relative flex min-h-24 w-full cursor-pointer flex-col items-start justify-center overflow-hidden rounded-sm border py-3 pr-8 pl-4 text-left transition-colors ${tier.chip ? "pb-10" : ""} ${isOpen ? 'border-lamp bg-panel' : 'border-rule bg-ink/60 hover:border-paper-dim'}`}
                   >
                     {flags.length > 0 && (
                       <>
@@ -247,8 +264,9 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
                     )}
                     <span className="on-flag relative block font-slab text-xl leading-snug">{name}</span>
                     {decision && <span className="on-flag relative mt-0.5 block font-slab text-base leading-snug text-lamp">{decision}</span>}
+                    <span className="on-flag absolute top-2 right-3 text-xl" aria-hidden>{isOpen ? '−' : '+'}</span>
                     {tier.chip ? (
-                      <span title={tier.label} className={`absolute right-2.5 bottom-2 rounded-sm border-2 border-ink px-1.5 font-type text-[0.68rem] leading-5 font-bold text-ink ${tier.tone}`}>
+                      <span title={tier.label} className={`absolute left-4 bottom-2 rounded-sm border-2 border-ink px-1.5 font-type text-[0.68rem] leading-5 font-bold text-ink ${tier.tone}`}>
                         {tier.chip}
                         <span className="sr-only">: {tier.label}</span>
                       </span>
@@ -273,12 +291,12 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
                               onClick={() => choose(battle.battleId, side.factionId)}
                             >
                               {flag && <FlagBand flags={[flag]} />}
-                              <span className={flag ? 'on-flag relative' : undefined}>{side.factionName}</span>
+                              <span className={flag ? 'on-flag relative' : undefined}>Play as {side.factionName} →</span>
                             </button>
                           );
                         })}
                       </div>
-                      {sides.length === 1 && <p className="mt-2 font-type text-xs text-paper-dim">Only one side has a briefing for this moment.</p>}
+                      <p className="mt-2 font-type text-xs text-paper-dim">{tier.label}</p>
                     </div>
                   )}
                 </div>
@@ -286,6 +304,7 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
             );
           })}
         </ol>
+        <a className="room-btn mx-5 mb-4 inline-block" href="?editor">Replay editor →</a>
 
         {credits.length > 0 && (
           <details className={`border-t border-rule px-5 py-4 font-type text-xs text-paper-dim ${docked ? '' : 'sm:px-10'}`}>

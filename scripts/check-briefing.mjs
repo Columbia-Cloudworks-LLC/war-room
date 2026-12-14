@@ -1,0 +1,43 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright-core';
+
+// Run against a running Vite server or preview with node scripts/check-briefing.mjs URL.
+const url = process.argv[2] ?? 'http://localhost:5173/';
+const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH });
+try {
+  for (const width of [375, 1366]) {
+    const page = await browser.newPage({ viewport: { width, height: 800 }, reducedMotion: 'reduce' });
+    const errors = [];
+    page.on('pageerror', (error) => errors.push(error.message));
+    const click = (name) => page.getByRole('button', { name }).first().click();
+    await page.goto(url, { waitUntil: 'domcontentloaded' });
+    await page.getByRole('searchbox').fill('Waterloo');
+    assert.equal(await page.locator('ol > li').count(), 1);
+    await click(/Choose your side/);
+    await click(/Play as French/);
+    await page.getByRole('checkbox').uncheck();
+    await click(/Begin the briefing/);
+    await page.getByText(/Ask a follow-up/).first().click();
+    await page.locator('details[open] .inquiry').first().click();
+    await click(/^Reports/);
+    await page.locator('dialog[open] .inquiry').first().click();
+    await click(/Map only/);
+    await click(/Show report/);
+    await click(/Review orders/);
+    const confirm = page.getByRole('button', { name: 'Confirm order' });
+    assert.ok(await confirm.isDisabled());
+    await page.getByRole('radio').first().click();
+    await click(/Back to briefing/);
+    await click(/Review orders/);
+    assert.ok(await confirm.isDisabled());
+    await page.getByRole('radio').first().click();
+    await confirm.click();
+    await click(/^Debrief$/);
+    await page.locator('dialog[open]').waitFor();
+    assert.deepEqual(errors, []);
+    console.log(width, 'passed');
+    await page.close();
+  }
+} finally {
+  await browser.close();
+}

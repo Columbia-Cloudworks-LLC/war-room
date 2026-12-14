@@ -336,7 +336,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // The scale and the locator stand in the bottom left corner. The locator stands down when the sentence names something under it.
   const said = [...gestureRefs(beat?.gesture), ...(beat?.focus ?? []).map((featureId) => ({ featureId }))].flatMap((r) => resolveRef(r, features)?.points ?? []).map(at);
   const locatorBox = { x0: 0, x1: FURNITURE.inset + FURNITURE.w + 6, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - FURNITURE.locatorH - 6, y1: size.h };
-  const locator = !opening && (!truth || size.w >= 540) && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
+  const locator = !opening && size.w >= 540 && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
   if (!opening) taken.push(locator ? locatorBox : { ...locatorBox, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - 6 });
   // By night or in half-light the room is darker round the lamp: the ground stands back, cooler, and the pool of light draws in.
   const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
@@ -741,11 +741,12 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       {(() => {
         const overlay = (
           <>
-            {truth ? (t > 0.5 ? (truth.revealedLabel ?? 'As it was') : 'As plotted at the time') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
+            {truth ? (t > 0.5 ? (truth.revealedLabel ?? 'What happened') : 'What we believed') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
             {underlay && <span className="ml-2 font-type text-xs text-lamp">on the period map</span>}
           </>
         );
-        if (!corner) return <div className="hud-panel pointer-events-none absolute top-3 left-12 z-20 px-2.5! py-1! font-slab text-sm text-paper">{overlay}</div>;
+        if (!corner && (opening || (!truth && !underlay && mapState.overlayType === 'NONE'))) return null;
+        if (!corner) return <div className="hud-panel pointer-events-none absolute top-3 left-3 max-w-[65%] z-20 px-2.5! py-1! font-slab text-sm text-paper">{overlay}</div>;
         return (
           <div className={`pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''}`}>
             <div className="flex shrink-0 flex-col items-start">
@@ -764,40 +765,46 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           {weather && <WeatherCaption picture={weather} frame={Math.min(weatherFrame, weather.frames.length - 1)} />}
           {shown && (
             <div className="hud-panel px-2.5! py-1.5! font-type text-paper">
-              <div className="text-sm leading-tight">{mapState.crosshairTarget.label}</div>
-              <div className="text-xs text-lamp tabular-nums">{formatCoord(mapState.crosshairTarget)}</div>
+              <div className="text-sm leading-tight" title={formatCoord(mapState.crosshairTarget)}>{mapState.crosshairTarget.label}</div>
             </div>
           )}
         </div>
       </div>
 
       <div className={`hud-panel absolute right-3 flex flex-col font-type text-paper transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''} ${corner && bar ? 'top-11' : 'top-3'}`} onPointerDown={(e) => e.stopPropagation()}>
-        <button type="button" className="map-btn" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
-        <button type="button" className="map-btn" aria-label="Zoom out" onClick={() => zoomAbout(1 / 1.5)}>−</button>
-        <button type="button" className="map-btn text-xs" aria-label="Return to the plotted target" title="Return to the plotted target" onClick={recentre}>◎</button>
-        {periodMaps.length > 0 && (
-          <button
-            type="button"
-            className={`map-btn font-slab text-xs ${pinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
-            aria-pressed={pinned}
-            aria-label="Lay the period map under the plots"
-            title={pinned ? 'Back to the plain chart' : 'Lay the period map under the plots'}
-            onClick={() => setPinned((v) => !v)}
-          >
-            M
-          </button>
-        )}
-        {pictures && pictures.length > 0 && !truth && (
-          <button
-            type="button"
-            className={`map-btn font-slab text-xs ${weatherPinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
-            aria-pressed={weatherPinned}
-            aria-label="Keep the weather on the chart"
-            title={weatherPinned ? 'Show the weather only while it is spoken of' : 'Keep the weather on the chart'}
-            onClick={() => setWeatherPinned((v) => !v)}
-          >
-            W
-          </button>
+        <button type="button" className="map-btn w-auto!" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
+        <button type="button" className="map-btn w-auto!" aria-label="Zoom out" onClick={() => zoomAbout(1 / 1.5)}>−</button>
+        <button type="button" className="map-btn w-auto! px-2 text-xs!" aria-label="Return to the plotted target" title="Return to the plotted target" onClick={recentre}>Center</button>
+        {(periodMaps.length > 0 || (pictures && pictures.length > 0 && !truth)) && (
+          <details className="relative">
+            <summary className="cursor-pointer p-2 text-xs hover:text-lamp">Layers</summary>
+            <div className="hud-panel absolute top-0 right-full flex w-28 flex-col">
+              {periodMaps.length > 0 && (
+                <button
+                  type="button"
+                  className={`map-btn w-auto! px-2 font-slab text-xs! ${pinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
+                  aria-pressed={pinned}
+                  aria-label="Lay the period map under the plots"
+                  title={pinned ? 'Back to the plain chart' : 'Lay the period map under the plots'}
+                  onClick={() => setPinned((v) => !v)}
+                >
+                  Period map
+                </button>
+              )}
+              {pictures && pictures.length > 0 && !truth && (
+                <button
+                  type="button"
+                  className={`map-btn w-auto! px-2 font-slab text-xs! ${weatherPinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
+                  aria-pressed={weatherPinned}
+                  aria-label="Keep the weather on the chart"
+                  title={weatherPinned ? 'Show the weather only while it is spoken of' : 'Keep the weather on the chart'}
+                  onClick={() => setWeatherPinned((v) => !v)}
+                >
+                  Weather
+                </button>
+              )}
+            </div>
+          </details>
         )}
       </div>
 
@@ -829,7 +836,7 @@ function KeyFold({ children }: { children: React.ReactNode }) {
     <div className="absolute right-3 bottom-3 hidden flex-col items-end gap-1.5 sm:flex">
       {open && <ul id="chart-key" className="hud-panel pointer-events-none space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">{children}</ul>}
       <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="chart-key" className="hud-panel cursor-pointer px-2.5! py-1! font-slab text-[0.62rem] tracking-[0.14em] text-paper-dim uppercase hover:text-paper">
-        {open ? 'Hide key' : 'Key: marks, and what is reconstructed'}
+        {open ? 'Hide key' : 'Map key'}
       </button>
     </div>
   );
