@@ -4,7 +4,7 @@ import { rng } from '../seeded';
 import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
 import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
 import type { ReplaySound } from './sound';
-import { formationLayout } from './formation';
+import { formationLayout, road } from './formation';
 
 /**
  * The fighting, drawn on a canvas over the chart: every force as its men (or hulls, guns, aircraft),
@@ -152,6 +152,25 @@ function traceOf(work: ReplayWork, at: (p: GeoPoint) => [number, number], here: 
   return best;
 }
 
+function scatter(layout: Layout, seeds: Float32Array, loose: number, mag: number): Layout {
+  if (!loose) return layout;
+  layout.dash = undefined;
+  const { slots } = layout;
+  for (let i = 0; i < seeds.length; i++) {
+    const seed = seeds[i]!;
+    const angle = seed * TAU * 3;
+    // The same people peel away and close up when the replay is scrubbed.
+    const p = Math.min(1, Math.max(0, (loose - seed * .22) / .78));
+    const amount = p*p*(3-2*p) + Math.max(0, loose-1);
+    const radius = (10 + (seed*71 % 1)*34) * amount * mag;
+    slots[2*i] = slots[2*i]! * (1 + amount*.8) + Math.cos(angle)*radius;
+    slots[2*i+1] = slots[2*i+1]! * (1 + amount*.8) + Math.sin(angle)*radius;
+    layout.rx = Math.max(layout.rx, Math.abs(slots[2*i]!) + 6);
+    layout.ry = Math.max(layout.ry, Math.abs(slots[2*i+1]!) + 6);
+  }
+  return layout;
+}
+
 interface Layout {
   angles?: Float32Array;
   cx: number;
@@ -253,7 +272,10 @@ export class Field {
     // Close in, a man is drawn larger and the ranks open out with him.
     const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
     const gap = SPACING[kind] * (AFLOAT.has(kind) || kind === 'GLIDERS' ? 1 : mag);
-    if (pose.arrangement && loose === 0) return formationLayout(pose, pose.arrangement, body.seed, gap, input);
+    if (pose.arrangement) {
+      const layout = formationLayout(pose, pose.arrangement, body.seed, gap, input);
+      return scatter(layout, body.seed, loose, mag);
+    }
     const slots = new Float32Array(n * 2);
     let [cx, cy] = at(pose.position);
     // A compass bearing, turned by where north points on the sheet here.
@@ -266,6 +288,12 @@ export class Field {
     let [rx, ry] = [8, 8];
     let dash: Layout['dash'];
     const ship = kind === 'WARSHIP' || kind === 'TRANSPORT';
+    const path = pose.route && pose.route.length > 2 && !pose.front
+      ? road(pose.route.map(at), pose.leg ?? 0, cx, cy, h) : undefined;
+    if (path && !column && !ship) {
+      const angle = path(0, gap * 3)[2];
+      [fx, fy] = [Math.sin(angle), -Math.cos(angle)];
+    }
 
     if (kind === 'LANDING_CRAFT') {
       // A wave: abreast, bows to the beach; along its front when it has one.
@@ -367,7 +395,7 @@ export class Field {
       for (let i = 0; i < n; i++) {
         const col = i % perRank;
         const row = Math.floor(i / perRank);
-        const across = (col - (perRank - 1) / 2) * gap;
+        const across = (col - (Math.min(perRank, n - row * perRank) - 1) / 2) * gap;
         const back = row * gap;
         slots[i * 2] = -fy * across - fx * back;
         slots[i * 2 + 1] = fx * across - fy * back;
@@ -378,14 +406,14 @@ export class Field {
       // On the march: three abreast, the column trailing back along the road.
       const abreast = n > 40 ? 4 : 3;
       for (let i = 0; i < n; i++) {
-        const col = (i % abreast) - (abreast - 1) / 2;
         const row = Math.floor(i / abreast);
-        const across = col * gap * 0.9;
-        const back = row * gap * 0.9 - (Math.ceil(n / abreast) * gap * 0.9) / 2;
+        const col = (i % abreast) - (Math.min(abreast, n - row * abreast) - 1) / 2;
+        const across = col * gap;
+        const back = (row - (Math.ceil(n / abreast) - 1) / 2) * gap;
         slots[i * 2] = -fy * across - fx * back;
         slots[i * 2 + 1] = fx * across - fy * back;
       }
-      const half = (Math.ceil(n / abreast) * gap * 0.9) / 2 + 8;
+      const half = Math.max(abreast, Math.ceil(n / abreast)) * gap / 2 + 8;
       [rx, ry] = [half, half];
     } else {
       // A mass: packed round its centre.
@@ -399,17 +427,35 @@ export class Field {
       const half = pack * Math.sqrt(n) + 7;
       [rx, ry] = [half, half];
     }
-    if (loose > 0) {
-      // Broken: every man for himself, further out the longer it runs.
+    let angles: Float32Array | undefined;
+    if (path && (ship || (column && kind !== 'AIRCRAFT' && kind !== 'LANDING_CRAFT'))) {
+      angles = new Float32Array(n);
+      rx = ry = 0;
       for (let i = 0; i < n; i++) {
-        const a = body.seed[i]! * TAU * 3;
-        const d = (10 + body.seed[i]! * 34) * loose * mag;
-        slots[i * 2] = slots[i * 2]! * (1 + loose * 0.8) + Math.cos(a) * d;
-        slots[i * 2 + 1] = slots[i * 2 + 1]! * (1 + loose * 0.8) + Math.sin(a) * d;
+        const x = slots[2*i]!, y = slots[2*i+1]!;
+        const across = fx*y - fy*x;
+        const [px, py, angle] = path(fx*x + fy*y, gap * (ship ? 1.5 : 4));
+        angles[i] = angle - Math.PI / 2;
+        slots[2*i] = px + Math.cos(angle)*across;
+        slots[2*i+1] = py + Math.sin(angle)*across;
+        rx = Math.max(rx, Math.abs(slots[2*i]!) + gap);
+        ry = Math.max(ry, Math.abs(slots[2*i+1]!) + gap);
       }
-      [rx, ry] = [rx * (1 + loose) + 20 * loose, ry * (1 + loose) + 20 * loose];
     }
-    return { cx, cy, fx, fy, slots, rx, ry, dash: loose > 0 ? undefined : dash };
+    // Dress the column during acceleration and release it as it stops.
+    // Evaluating both shapes here also works on a paused frame or a seek.
+    if (column && f.motion && !loose && !fallen && ['INFANTRY','CAVALRY','ANIMALS','PEOPLE'].includes(kind)) {
+      const p = f.motion.progress;
+      const t = Math.min(1, p / .15, (1-p) / .18);
+      if (t < 1) {
+        const rest = this.layout(f, pose, body, input, towards, 0, false);
+        const blend = t*t*(3-2*t);
+        for (let i=0; i<slots.length; i++) slots[i] = rest.slots[i]! * (1-blend) + slots[i]! * blend;
+        rx = rest.rx * (1-blend) + rx * blend;
+        ry = rest.ry * (1-blend) + ry * blend;
+      }
+    }
+    return scatter({ cx, cy, fx, fy, slots, rx, ry, angles, dash }, body.seed, loose, mag);
   }
 
   /**
@@ -1219,7 +1265,7 @@ export class Field {
     for (const f of moment.forces) {
       if (f.status === 'OFF' && f.presence <= 0) continue;
       const body = this.body(f, input.squaresMost?.get(f.force.forceId), input.lanesMost?.get(f.force.forceId));
-      const loose = f.status === 'ROUTED' ? 0.35 + 0.65 * f.change : f.status === 'DISPERSED' ? 2.2 * f.change : 0;
+      const loose = f.status === 'ROUTED' ? f.change : f.status === 'DISPERSED' ? 2.2 * f.change : 1 - (f.rally ?? 1);
       const column = f.pace === 'MARCH' || f.pace === 'WITHDRAW' || f.pace === 'CLIMB';
       const lay = this.layout(f, f.pose, body, input, aims.get(f.force.forceId) ?? enemyOf(f.force.allegiance), loose, column && !f.pose.front, shelter(f));
       // Guns the data puts in a casemate or a battery stand there; else in the nearest pits of their own side.
@@ -1245,18 +1291,24 @@ export class Field {
         sound?.shot('whistle');
       } else if (!f.sortie) this.once.delete(`whistle:${f.force.forceId}:${f.cover ?? ''}`);
       const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
-      const ease = input.snap || lay.angles || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
-      const moving = f.pace !== undefined && !lay.angles;
+      const ease = input.snap || f.pose.arrangement || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
+      const running = f.pace === 'CHARGE' || f.pace === 'ROUT';
+      const foot = ['INFANTRY','CAVALRY','PEOPLE','ANIMALS'].includes(f.force.kind);
+      const p = f.motion?.progress ?? 0;
+      const envelope = Math.min(1, p*8, (1-p)*8);
+      const beat = p * (f.motion?.seconds ?? 0) * (running ? 14 : f.pace === 'CLIMB' || f.pace === 'WADE' ? 5 : 9);
       for (let i = 0; i < body.n; i++) {
-        // On the move the ranks are never quite dressed.
-        const sway = moving && !calm ? Math.sin(this.clock * (f.pace === 'CHARGE' || f.pace === 'ROUT' ? 13 : 7) + body.seed[i]! * 40) * (f.pace === 'CHARGE' || f.pace === 'ROUT' ? 1.5 : 0.7) : 0;
+        const seed = body.seed[i]!;
+        const phase = beat + seed * (running || f.force.kind === 'PEOPLE' ? TAU : 1.6);
+        const sway = foot && !calm ? Math.sin(phase) * (running ? .95 : .42) * mag : 0;
         // Out of a trench the attack goes in waves, one behind the next.
         const lag = f.sortie ? -Math.floor(body.seed[i]! * 3) * 11 * mag + (((body.seed[i]! * 97) % 1) - 0.5) * 3 : f.pace === 'CHARGE' || f.pace === 'ROUT' ? (body.seed[i]! - 0.5) * 9 : 0;
         // A sea running: whatever floats is never still.
         const heave = rough && (AFLOAT.has(f.force.kind) || f.pace === 'SWIM') && !calm ? Math.sin(this.clock * 2.3 + body.seed[i]! * 40) * 1.7 : 0;
-        const stride = lay.angles ? 0 : sway + lag + heave;
-        const tx = lay.slots[i * 2]! + lay.fx * stride;
-        const ty = lay.slots[i * 2 + 1]! + lay.fy * stride + heave * 0.5;
+        const stride = envelope * (sway + lag * (f.pose.arrangement ? .18 : 1)) + heave;
+        const angle = lay.angles?.[i];
+        const tx = lay.slots[i * 2]! + (angle === undefined ? lay.fx : Math.cos(angle)) * stride;
+        const ty = lay.slots[i * 2 + 1]! + (angle === undefined ? lay.fy : Math.sin(angle)) * stride + heave * 0.5;
         body.x[i] = body.x[i]! + (tx - body.x[i]!) * ease;
         body.y[i] = body.y[i]! + (ty - body.y[i]!) * ease;
       }
@@ -1667,17 +1719,20 @@ export class Field {
         const x = lay.cx + body.x[i]!;
         const y = lay.cy + body.y[i]!;
         if (x < -30 || x > w + 30 || y < -30 || y > h + 30) continue;
-        if (kind === 'WARSHIP' || kind === 'TRANSPORT') hull(ctx, x, y, lay.fx, lay.fy, hullLength(kmToPx), kind === 'TRANSPORT', color, !!f.pace, this.clock + body.seed[i]! * 9);
-        else if (kind === 'LANDING_CRAFT') craft(ctx, x, y, lay.fx, lay.fy, craftLength(kmToPx), color, !!f.pace, this.clock + body.seed[i]! * 9);
+        const angle = lay.angles?.[i];
+        const fx = angle === undefined ? lay.fx : Math.cos(angle);
+        const fy = angle === undefined ? lay.fy : Math.sin(angle);
+        if (kind === 'WARSHIP' || kind === 'TRANSPORT') hull(ctx, x, y, fx, fy, hullLength(kmToPx), kind === 'TRANSPORT', color, !!f.pace, this.clock + body.seed[i]! * 9);
+        else if (kind === 'LANDING_CRAFT') craft(ctx, x, y, fx, fy, craftLength(kmToPx), color, !!f.pace, this.clock + body.seed[i]! * 9);
         else if (kind === 'GLIDERS') {
           // Down, each lies as it slewed to a stop; in tow they all point one way.
           const a = f.pace ? 0 : (body.seed[i]! - 0.5) * 2.4;
-          glider(ctx, x, y, lay.fx * Math.cos(a) - lay.fy * Math.sin(a), lay.fx * Math.sin(a) + lay.fy * Math.cos(a), color, !f.pace);
-        } else if (kind === 'AIRCRAFT') (input.high ? bomber : plane)(ctx, x, y, lay.fx, lay.fy, color);
-        else if (kind === 'ARTILLERY') gun(ctx, x, y, lay.fx, lay.fy, color, mag);
+          glider(ctx, x, y, fx * Math.cos(a) - fy * Math.sin(a), fx * Math.sin(a) + fy * Math.cos(a), color, !f.pace);
+        } else if (kind === 'AIRCRAFT') (input.high ? bomber : plane)(ctx, x, y, fx, fy, color);
+        else if (kind === 'ARTILLERY') gun(ctx, x, y, fx, fy, color, mag);
         else if (kind === 'ARMOUR') {
-          if (f.pace === 'SWIM') swimmer(ctx, x, y, lay.fx, lay.fy, color, this.clock + body.seed[i]! * 9);
-          else tank(ctx, x, y, lay.fx, lay.fy, color);
+          if (f.pace === 'SWIM') swimmer(ctx, x, y, fx, fy, color, this.clock + body.seed[i]! * 9);
+          else tank(ctx, x, y, fx, fy, color);
         } else if (f.drop !== undefined) {
           // Under a canopy: it drifts, and the man hangs below it until he is down.
           const up = 1 - f.drop;

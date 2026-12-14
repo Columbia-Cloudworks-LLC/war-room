@@ -46,8 +46,26 @@ interface Props {
   ghost?: boolean;
 }
 
-const FLIGHT_S = 1.7;
-const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+/** Travel in projected space, especially over the pole. On a long pan
+ * pull back to show the intervening ground before settling on the target.
+ * Weight the pan toward the wider view so close-ups don't whip sideways. */
+function flight(proj: ReturnType<typeof createProjection>, from: Camera, to: Camera, w: number, h: number, seconds: number) {
+  if (seconds <= 0) return from;
+  const view = proj.view(from,w,h);
+  const [x,y] = proj.screen(to,view);
+  const dx = x-w/2, dy = y-h/2;
+  const ratio = to.zoom/from.zoom;
+  const distance = Math.hypot(dx,dy)*Math.min(1,ratio)/Math.max(1,Math.min(w,h));
+  const duration = Math.min(2.2, .85 + .65*Math.log1p(distance) + .32*Math.abs(Math.log(ratio)));
+  if (seconds >= duration || (!distance && ratio === 1)) return to;
+  const t = seconds/duration;
+  const u = t*t*(3-2*t);
+  // Integrate inverse zoom to keep the speed across the screen even.
+  const pan = Math.abs(ratio-1) < 1e-6 ? u : (1-ratio**(-u))/(1-1/ratio);
+  const lift = 4*u*(1-u)*Math.max(0,distance-.55)*.7;
+  const zoom = from.zoom * ratio**u / (1+lift);
+  return { ...proj.unproject(w/2+dx*pan,h/2+dy*pan,view), zoom };
+}
 const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3, strokeLinejoin: 'round' } as const;
 const COLOR: Record<Allegiance, string> = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' };
 
@@ -184,8 +202,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   // Within one chart the camera flies from the last frame; a cut from another chart (or from none) lands at once.
   const sameChart = shot > 0 && chartOf(briefing, shots[shot - 1]?.scene) === theaterId;
   const from = shot <= 0 ? frames.opening : sameChart ? (frames.each[shot - 1] ?? frames.opening) : target;
-  const k = shot < 0 || calm ? 1 : ease(Math.min(1, t / FLIGHT_S));
-  const camera: Camera = { lat: from.lat + (target.lat - from.lat) * k, lon: from.lon + (target.lon - from.lon) * k, zoom: Math.exp(Math.log(from.zoom) + (Math.log(target.zoom) - Math.log(from.zoom)) * k) };
+  const camera = shot < 0 || calm || from === target ? target : flight(proj, from, target, w, h, t);
   const view: View = proj.view(camera, w, h);
   const at = (p: GeoPoint) => proj.screen(p, view);
   const kmToPx = (km: number) => proj.kmToPx(km, view);

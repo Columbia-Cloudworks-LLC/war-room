@@ -608,7 +608,7 @@ async function shootBriefing(id: string): Promise<void> {
     /** Grow the window until the whole dialog shows, so one screenshot holds it. */
     const fit = async () => {
       for (let i = 0; i < 2; i++) {
-        const full = await page.locator('[role=dialog]').evaluate((el) => el.scrollHeight);
+        const full = await page.locator('dialog[open], [role=dialog]:not(:has(dialog[open]))').evaluate((el) => el.scrollHeight);
         await page.setViewportSize({ width, height: Math.max(height, full) });
         await page.waitForTimeout(250);
       }
@@ -629,10 +629,8 @@ async function shootBriefing(id: string): Promise<void> {
       await page.locator('[role=dialog] [role=radiogroup] [role=radio]').nth(i).click();
       await page.click('text=Give the order');
       await page.waitForTimeout(600);
-      // A briefing with a replay keeps the written debrief (and the corrected plot) folded away: unfold it.
-      const folded = page.locator('[role=dialog] details:not([open]) > summary', { hasText: 'References and caveats' });
-      if (await folded.count()) {
-        await folded.first().click();
+      if (briefing.replay) {
+        await page.getByRole('button', {name: 'Debrief', exact: true}).click();
         await page.waitForTimeout(400);
       }
       await fit();

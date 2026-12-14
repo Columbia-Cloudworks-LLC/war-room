@@ -29,7 +29,7 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
       role="radio"
       aria-checked={revealed === value}
       onClick={() => setRevealed(value)}
-      className={`cursor-pointer px-3 py-1.5 font-type text-sm transition-colors ${revealed === value ? 'bg-lamp text-ink' : 'text-paper-dim hover:text-paper'}`}
+      className={`min-h-11 flex-1 cursor-pointer px-3 py-1.5 font-type text-sm transition-colors sm:flex-auto ${revealed === value ? 'bg-lamp text-ink' : 'text-paper-dim hover:text-paper'}`}
     >
       {text}
     </button>
@@ -38,11 +38,11 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
   return (
     <section aria-labelledby="truth-map-heading">
       <div className="mt-8 flex flex-wrap items-end justify-between gap-3">
-        <h3 id="truth-map-heading" className="font-slab text-xl text-paper">
+        <h3 id="truth-map-heading" tabIndex={-1} className="scroll-mt-28 font-slab text-xl text-paper">
           The plot, corrected
         </h3>
-        <div role="radiogroup" aria-label="Map shows" className="flex overflow-hidden rounded-sm border border-rule">
-          {option(false, briefing.legend ? 'As plotted before the order' : `As plotted at ${briefing.setting.localTime}`)}
+        <div role="radiogroup" aria-label="Map shows" className="flex w-full overflow-hidden rounded-sm border border-rule sm:w-auto">
+          {option(false, 'As plotted')}
           {option(true, briefing.legend ? 'As the story has it' : 'As it was')}
         </div>
       </div>
@@ -58,13 +58,16 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
           scrollZoom="modifier"
         />
       </div>
-      <p className="mt-1.5 font-type text-xs text-paper-dim">Drag to pan. Hold Ctrl or ⌘ and scroll to zoom.</p>
+      <p className="mt-1.5 font-type text-xs text-paper-dim">
+        {revealed ? 'Numbers match the notes below. Arrows point off the chart.' : 'Switch views to see the numbered corrections.'}
+        {' '}Drag to pan. Use + and − to zoom.
+      </p>
 
       {/* The ledger names what was never plotted, so it stays hidden until the reveal. */}
       {revealed && (
-        <ol className="plot-in mt-4 space-y-2">
+        <ol className="plot-in mt-4 grid gap-x-6 sm:grid-cols-2">
           {entries.map((e) => (
-            <li key={e.n} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2 font-type text-sm leading-relaxed">
+            <li key={e.n} className="grid grid-cols-[1.5rem_minmax(0,1fr)] gap-x-2 border-t border-rule py-3 font-type text-sm leading-relaxed">
               <span className="mt-0.5 grid h-5 w-5 place-items-center rounded-full bg-lamp text-xs font-bold text-ink" aria-hidden="true">
                 {e.n}
               </span>

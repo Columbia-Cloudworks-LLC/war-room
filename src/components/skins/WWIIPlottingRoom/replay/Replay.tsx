@@ -4,7 +4,7 @@ import { clockSeconds, otherwiseSentences, shotSeconds } from '../../../../lib/r
 import { splitSentences } from '../../../../lib/sentences';
 import type { AdviceVerdict, Casting, DecisionChoice, Exhibit, FactionBriefing, Replay as ReplayData, ReplayClock, ReplayShot } from '../../../../types/briefing';
 import { Cite, INFERENCE_LABEL, InferenceMark, LegendMark } from '../Citations';
-import { DebriefPapers, verdictLine } from '../DebriefPapers';
+import { DebriefDialog, verdictLine } from '../DebriefPapers';
 import { Likeness } from '../Likeness';
 import { ROLE_META } from '../roles';
 import { ExhibitCard } from '../staging/ExhibitTray';
@@ -18,7 +18,7 @@ import { useReplayClock } from './useReplayClock';
  * The payoff: the order history records, played out. The story is told down the left (the order,
  * the words being spoken, advice that proved right or wrong, the running count) while it happens
  * on the chart to the right. Everything that qualifies the telling (who says so, where the
- * sources disagree, every citation, and the written debrief) waits in one collapsed section.
+ * sources disagree) sits below the narration. The full debrief opens over the chart.
  */
 
 interface Props {
@@ -54,6 +54,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   }, [sound]);
   const [voiceOn, setVoiceOn] = useState(!silent);
   const [soundOn, setSoundOn] = useState(true);
+  const [readingPapers, setReadingPapers] = useState(false);
   useEffect(() => sound.setMuted(!soundOn), [sound, soundOn]);
 
   const historical = briefing.decisionGate.choices.find((c) => c.isHistorical);
@@ -63,6 +64,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   const current = before ? undefined : shots[index];
   const prelude = useMemo(() => otherwiseSentences(replay), [replay]);
   const ended = stage === 'END';
+  const resultRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (ended) sound.sting(null);
   }, [ended, sound]);
@@ -83,7 +85,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   // Keep the words being spoken in view.
   const nowRef = useRef<HTMLLIElement>(null);
   useEffect(() => {
-    nowRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    const node = ended ? resultRef.current : nowRef.current;
+    node?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   }, [index, stage]);
 
   // Space plays and pauses; the arrows step.
@@ -92,7 +95,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement | null;
-      if (el && (el.tagName === 'BUTTON' || el.tagName === 'INPUT' || el.tagName === 'A' || el.tagName === 'SUMMARY')) return;
+      if (el?.closest('dialog, button, input, a, summary')) return;
       const c = keys.current;
       if (e.key === ' ') {
         e.preventDefault();
@@ -169,7 +172,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
 
           {!committed.isHistorical && (
             <div className={`mt-3 rounded-sm border px-3.5 py-3 transition-colors duration-500 ${stage === 'PRELUDE' ? 'border-lamp/70 bg-lamp/8' : 'border-rule bg-panel'}`}>
-              {historical && <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{story ? 'The order the story tells' : 'The order that was given'}</p>}
+              {historical && <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{historical.inference ? 'The order the evidence suggests' : story ? 'The order the story tells' : 'The order that was given'}</p>}
               {historical && <p className="mt-0.5 font-slab text-base leading-snug text-paper">{historical.label}</p>}
               <p className={`mt-2 font-type leading-[1.65] ${stage === 'PRELUDE' ? 'text-[0.95rem]' : 'text-sm'}`}>
                 {prelude.map((line, i) => (
@@ -276,9 +279,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           )}
 
           {ended && (
-            <div className="replay-pop mt-5 rounded-sm border border-lamp/60 bg-lamp/8 px-3.5 py-3">
+            <div ref={resultRef} className="replay-pop mt-5 rounded-sm border border-lamp/60 bg-lamp/8 px-3.5 py-3">
               <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{story ? 'How the story ends' : 'How it ended'}</p>
-              <p className="mt-1 font-slab text-lg leading-snug text-paper">{replay.result.text}</p>
+              <p className="mt-1 font-slab text-lg leading-snug text-paper">{replay.result.text}<Cite briefing={briefing} ids={replay.result.sourceIds} /></p>
             </div>
           )}
 
@@ -298,7 +301,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           <details className="mt-6 rounded-sm border border-rule bg-panel">
             <summary className="cursor-pointer px-3.5 py-2.5 font-slab text-sm text-paper">
               References and caveats
-              <span className="ml-2 font-type text-xs text-paper-dim">who says so, where they differ, and every source</span>
+              <span className="ml-2 font-type text-xs text-paper-dim">Evidence for each act</span>
             </summary>
             <div className="border-t border-rule px-3.5 pt-3 pb-4">
               <p className="font-type text-xs leading-relaxed text-paper-dim">
@@ -313,7 +316,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               )}
               {!committed.isHistorical && (
                 <p className="mt-3 font-type text-sm leading-relaxed text-paper-dim">
-                  <span className="block font-slab text-xs text-paper">The order that was given, and why</span>
+                  <span className="block font-slab text-xs text-paper">{historical?.inference ? 'The reading of the evidence' : story ? 'The order in the story' : 'The order that was given, and why'}</span>
                   {replay.otherwise.text}
                   <Cite briefing={briefing} ids={replay.otherwise.sourceIds} />
                   <InferenceMark inference={replay.otherwise.inference} className="ml-2" />
@@ -360,9 +363,6 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                 {replay.result.text}
                 <Cite briefing={briefing} ids={replay.result.sourceIds} />
               </p>
-              <div className="mt-2 border-t border-rule">
-                <DebriefPapers briefing={briefing} committed={committed} stacked />
-              </div>
             </div>
           </details>
         </div>
@@ -408,24 +408,28 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               Sound
             </label>
           </div>
-          <div className="mt-2.5 flex flex-wrap gap-2">
-            <button type="button" className="room-btn" onClick={onReturn}>
-              Return to the room
+          <div className="mt-2.5 flex flex-wrap items-center gap-1 [&_button]:px-1.5 [&_button]:text-xs">
+            <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
+              Debrief
+            </button>
+            <button type="button" className="room-btn" aria-label="Return to the room" onClick={onReturn}>
+              Room
             </button>
             <button type="button" className="room-btn" onClick={onRestart}>
               Start again
             </button>
             {onExit && (
               <button type="button" className="room-btn" onClick={onExit}>
-                ← Scenarios
+                Scenarios
               </button>
             )}
           </div>
         </div>
       </aside>
+      {readingPapers && <DebriefDialog briefing={briefing} committed={committed} close={() => setReadingPapers(false)} />}
 
       <div className="flex min-h-0 min-w-0 basis-[46dvh] flex-col md:flex-1 md:basis-0">
-      <div className="relative min-h-0 min-w-0 flex-1" data-stage={chart}>
+      <div className="@container/stage relative min-h-0 min-w-0 flex-1" data-stage={chart}>
         {/* The chart (or the desk, where no chart reaches); on a cut the outgoing one fades over the incoming */}
         {[{ which: chart, out: false }, ...(cutFrom ? [{ which: cutFrom, out: true }] : [])].map(({ which, out }) => (
           <div key={`stage-${which}`} className="absolute inset-0" style={out ? { opacity: fade, pointerEvents: 'none' } : undefined}>
@@ -483,8 +487,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           </div>
         )}
         {ended && (
-          <div className="replay-title-in pointer-events-none absolute inset-x-0 bottom-[14%] px-8 text-center">
-            <p className="on-flag mx-auto max-w-[36ch] font-slab text-3xl leading-tight text-paper md:text-4xl">{replay.result.text}</p>
+          <div className="replay-title-in pointer-events-none absolute inset-x-0 bottom-0 bg-linear-to-t from-ink via-ink/90 to-transparent px-4 pt-12 pb-6 text-center @lg/stage:px-8 @lg/stage:pb-12">
+            <p className="on-flag mx-auto max-w-[42ch] text-balance font-slab text-[clamp(1rem,4cqw,2.25rem)] leading-tight text-paper">{replay.result.text}</p>
           </div>
         )}
         {!clock.playing && !ended && (

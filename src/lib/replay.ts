@@ -91,7 +91,9 @@ export function otherwiseSentences(replay: Replay): string[] {
 }
 
 export interface Pose {
-  arrangement?: { track: FormationTrack; u: number; route?: GeoPoint[]; leg?: number };
+  arrangement?: { track: FormationTrack; u: number };
+  route?: GeoPoint[];
+  leg?: number;
   position: GeoPoint;
   /** The two ends of its line, when drawn up in line. */
   front?: [GeoPoint, GeoPoint];
@@ -123,6 +125,9 @@ export interface SquareHost {
 }
 
 export interface ForceMoment {
+  /** Event time for stride and dressing the ranks at a halt. */
+  motion?: { progress: number; seconds: number };
+  rally?: number;
   force: ReplayForce;
   status: ForceStatus;
   /** How far the change into `status` has run in this shot, 0 to 1 (a rout spreading, a ship going down); 1 once settled. */
@@ -384,8 +389,23 @@ function lerpGeo(a: GeoPoint, b: GeoPoint, t: number): GeoPoint {
   return { lat: Math.sign(a.lat) * (90 - r / 111.2), lon: lon - Math.round((lon - a.lon) / 360) * 360 };
 }
 const easeInOut = (t: number) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
-const easeIn = (t: number) => t * t;
-const easeOut = (t: number) => 1 - (1 - t) * (1 - t);
+// Blend up to cruising speed, hold it, then brake. Integrating the velocity
+// keeps the joins continuous and the endpoints exact, even on a short shot.
+export function travelProgress(pace: ReplayPace | 'ROUT', t: number) {
+  if (t <= 0 || t >= 1) return clamp01(t);
+  const [start, stop] = ramps[pace];
+  const speed = 1 / (1 - (start + stop) / 2);
+  const ramp = (x: number) => x*x*x*(1 - x/2);
+  if (t < start) return speed * start * ramp(t/start);
+  if (t > 1-stop) return 1 - speed * stop * ramp((1-t)/stop);
+  return speed * (t - start/2);
+}
+
+const ramps: Record<ReplayPace | 'ROUT', [number, number]> = {
+  MARCH: [.16, .16], WITHDRAW: [.12, .24], CHARGE: [.62, .045], ROUT: [.04, .58],
+  SWIM: [.18, .22], WADE: [.22, .22], CLIMB: [.24, .32], HAUL: [.32, .18],
+  SKI: [.24, .34], SAIL: [.28, .28],
+};
 
 /** Flat-earth distance in km: fine over a battlefield, good enough over a sea. */
 function kmBetween(a: GeoPoint, b: GeoPoint): number {
@@ -416,9 +436,10 @@ function along(points: GeoPoint[], t: number): { at: GeoPoint; headingDeg?: numb
   if (total === 0) return { at: points[0]! };
   let left = total * clamp01(t);
   for (let i = 0; i < legs.length; i++) {
-    if (left <= legs[i]! || i === legs.length - 1) {
-      const k = legs[i]! > 0 ? Math.min(1, left / legs[i]!) : 1;
-      return { at: lerpGeo(points[i]!, points[i + 1]!, k), leg: i, headingDeg: legs[i]! > 0 ? bearing(points[i]!, points[i + 1]!) : undefined };
+    if (!legs[i]) continue;
+    if (left <= legs[i]! || left - legs[i]! < 1e-9) {
+      const k = Math.min(1, left / legs[i]!);
+      return { at: lerpGeo(points[i]!, points[i + 1]!, k), leg: i, headingDeg: bearing(points[i]!, points[i + 1]!) };
     }
     left -= legs[i]!;
   }
@@ -482,7 +503,7 @@ function opening(replay: Replay): State {
 
 function copy(s: State): State {
   const forces = new Map<string, ForceMoment>();
-  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, change: 1, amid: undefined, squares: f.squares && { ...f.squares, p: 1 }, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
+  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, motion: undefined, rally: undefined, change: 1, amid: undefined, squares: f.squares && { ...f.squares, p: 1 }, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
   const works = new Map<string, WorkMoment>();
   for (const [id, w] of s.works) works.set(id, { ...w, was: w.state, change: 1 });
   return {
@@ -586,17 +607,22 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
     };
     /** Sends the force along `points`; `frontTo` is its line on arrival. */
     const travel = (m: ForceMoment, points: GeoPoint[], pace: ReplayPace | 'ROUT', frontTo?: [GeoPoint, GeoPoint]) => {
-      const eased = pace === 'CHARGE' ? easeIn(p) : pace === 'ROUT' ? easeOut(p) : easeInOut(p);
+      const eased = travelProgress(pace, p);
       const from = m.pose;
       const here = along(points, eased);
       const origin = points[0]!;
+      // Carry the unfolding front through intermediate bends as well.
+      const direct = lerpGeo(origin, points.at(-1)!, eased);
       const front = frontTo
         ? // Unfolds into line from wherever it was: from its old line, or out of column.
-          ([lerpGeo(from.front?.[0] ?? origin, frontTo[0], eased), lerpGeo(from.front?.[1] ?? origin, frontTo[1], eased)] as [GeoPoint, GeoPoint])
+          carried([lerpGeo(from.front?.[0] ?? origin, frontTo[0], eased), lerpGeo(from.front?.[1] ?? origin, frontTo[1], eased)], direct, here.at)
         : carried(from.front, from.position, here.at);
-      m.pose = { position: here.at, front, headingDeg: here.headingDeg ?? from.headingDeg };
-      if (from.arrangement) m.pose.arrangement = { ...from.arrangement, route: points, leg: here.leg };
-      if (p < 1) m.pace = pace;
+      m.pose = { position: here.at, front, headingDeg: here.headingDeg ?? from.headingDeg,
+        arrangement: from.arrangement, route: points, leg: here.leg };
+      if (p < 1) {
+        m.pace = pace;
+        m.motion = { progress: p, seconds: (end - start) * shotSeconds(shot) };
+      }
       if (kmBetween(points[0]!, points.at(-1)!) > 0 || points.length > 2) s.trails.push({ forceId: m.force.forceId, allegiance: m.force.allegiance, points, pace, p: eased });
       // Striking camp: the tent comes down and the site is left behind.
       if (m.camped) {
@@ -681,6 +707,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
       }
       case 'RALLY': {
         if (!f) break;
+        if (f.status === 'ROUTED') f.rally = p;
         f.status = 'FORMED';
         f.change = p;
         break;

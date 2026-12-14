@@ -34,7 +34,7 @@ export function ReplayTimeline({ replay, scene, shot, names, onAct }: Props) {
   return (
     <div className="flex shrink-0 items-start gap-3 border-t border-rule bg-panel px-3 pt-1.5 pb-1 font-type text-[0.66rem] leading-none text-paper-dim tabular-nums" data-timeline="" role="group" aria-label="The acts on the calendar">
       <span className="shrink-0 pt-px whitespace-nowrap">{timelineLabel(line.from, hours)}</span>
-      <div className="min-w-0 flex-1">
+      <div className="@container min-w-0 flex-1">
         <div className="relative" style={{ height: line.lanes * LANE_PX }}>
           {/* The ruler's marks run up through the rows */}
           {ticks.map((t) => (
@@ -59,7 +59,7 @@ export function ReplayTimeline({ replay, scene, shot, names, onAct }: Props) {
           {/* Where the shot being told falls, when its own day or clock says */}
           {now && <span className="pointer-events-none absolute -inset-y-0.5 z-20 w-0.5 -translate-x-1/2 bg-paper" style={{ left: `${pct((now.from + now.to) / 2)}%` }} />}
         </div>
-        <div className="relative mt-0.5 h-3">
+        <div className="relative mt-0.5 hidden h-3 @min-[480px]:block">
           {ticks.map((t) =>
             pct(t.at) < 4 || pct(t.at) > 96 ? null : (
               <span key={t.at} className="absolute -translate-x-1/2 whitespace-nowrap" style={{ left: `${pct(t.at)}%` }}>

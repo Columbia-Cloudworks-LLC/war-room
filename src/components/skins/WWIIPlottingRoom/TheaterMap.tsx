@@ -328,6 +328,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   const spotOf = new Map<string, LabelAt>();
   const own = new Map<string, Box>();
   const ringed = new Set<string>();
+  const pins = new Map<number, [number, number]>();
   const onChart = (x: number, y: number) => x >= 0 && x <= view.w && y >= 0 && y <= size.h;
   // The commander's card and the bar along the top cover the chart: nothing is lettered under them.
   if (corner) taken.push({ x0: 0, x1: PLATE.w, y0: 0, y1: PLATE.h });
@@ -335,23 +336,51 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // The scale and the locator stand in the bottom left corner. The locator stands down when the sentence names something under it.
   const said = [...gestureRefs(beat?.gesture), ...(beat?.focus ?? []).map((featureId) => ({ featureId }))].flatMap((r) => resolveRef(r, features)?.points ?? []).map(at);
   const locatorBox = { x0: 0, x1: FURNITURE.inset + FURNITURE.w + 6, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - FURNITURE.locatorH - 6, y1: size.h };
-  const locator = !opening && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
+  const locator = !opening && (!truth || size.w >= 540) && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
   if (!opening) taken.push(locator ? locatorBox : { ...locatorBox, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - 6 });
   // By night or in half-light the room is darker round the lamp: the ground stands back, cooler, and the pool of light draws in.
   const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
   const dark = useEased(light === 'NIGHT' ? 1 : light === 'DUSK' ? 0.5 : 0, 1200);
   // The lamp is turned on what is being shown: its pool of light follows the pointer, most of the way.
   const [lampX, lampY] = opening ? [50, 46] : ((([x, y]) => [Math.min(86, Math.max(14, 50 + ((x / size.w) * 100 - 50) * 0.7)), Math.min(84, Math.max(16, 46 + ((y / size.h) * 100 - 46) * 0.7))])(at(frame.cross)) as [number, number]);
-  if (!truth) {
+  {
+    // Reserve the numbered pins before fitting labels and printed towns.
+    const plots = truth ? plotted.map(f => {
+      const entry = corrected.get(f.featureId);
+      return entry?.kind === 'MISPLACED' && entry.final && f.position
+        ? {...f,position:lerpGeo(f.position,entry.final,t)} : f;
+    }) : visible;
+    if (truth) {
+      taken.push({x0:0,x1:size.w,y0:0,y1:50}, {x0:size.w-60,x1:size.w,y0:0,y1:125});
+      if (t > 0) for (const e of truth.entries) {
+        if (!e.final) continue;
+        const [x,y] = at(e.final);
+        const edge = edgePointer(x,y,size.w,size.h,34);
+        const cx = edge?.x ?? x, cy = edge?.y ?? y;
+        const start = edge ? edge.angle*Math.PI/180 + Math.PI : -2.45;
+        // Nearby sites (and bearings that share an edge) need distinct pins.
+        // Try the nearest ring first, keeping the controls and locator clear.
+        for (let i=0; i<32; i++) {
+          const radius = 27 + Math.floor(i/8)*22;
+          const a = start + (i%8)*Math.PI/4;
+          const px = cx+radius*Math.cos(a), py = cy+radius*Math.sin(a);
+          const box = {x0:px-11,x1:px+11,y0:py-11,y1:py+11};
+          if (!inside(box,size.w,size.h) || !free(box,taken)) continue;
+          pins.set(e.n,[px,py]);
+          taken.push(box);
+          break;
+        }
+      }
+    }
     // A place the pencil names in its own words: the plot standing on it keeps its symbol and gives up its label.
     const named = namedPlaces(beat?.gesture).map(at);
-    for (const f of visible) {
+    for (const f of plots) {
       if (!f.position) continue;
       const [x, y] = at(f.position);
       if (named.some(([nx, ny]) => Math.hypot(nx - x, ny - y) < 14)) quiet.add(f.featureId);
     }
     // No label is laid over a symbol or under the reticle.
-    for (const f of visible) {
+    for (const f of plots) {
       if (!f.position) continue;
       const [x, y] = at(f.position);
       const sym = symbolBox(f, x, y);
@@ -377,7 +406,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const rank = (f: MapFeature) => (focus?.has(f.featureId) || pointedAt.has(f.featureId) ? 0 : 1);
     // Points before lines, and what the sentence is about before the rest.
     // Works are the ground the plots stand on: they are lettered last, and only where there is room.
-    const order = [...visible].sort((a, b) => rank(a) - rank(b) || Number(a.kind === 'WORKS') - Number(b.kind === 'WORKS') || Number(!!a.path) - Number(!!b.path));
+    const order = [...plots].sort((a, b) => rank(a) - rank(b) || Number(a.kind === 'WORKS') - Number(b.kind === 'WORKS') || Number(!!a.path) - Number(!!b.path));
     for (const f of order) {
       if (quiet.has(f.featureId)) continue;
       const text = f.label + (f.confidence === 'SUSPECTED' ? ' ?' : '');
@@ -622,7 +651,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
             return (
               <g key={f.featureId}>
                 <g opacity={lerp(1, 0.3, t)}>
-                  <Feature {...featureProps(f)} />
+                  <Feature {...featureProps(f)} quiet={t > 0 || quiet.has(f.featureId)} />
                 </g>
                 {now && t > 0 && (
                   <>
@@ -653,23 +682,31 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
               if (!e.final) return null;
               const [ex, ey] = at(e.final);
               const edge = edgePointer(ex, ey, size.w, size.h, 34);
-              if (!edge) return <TruthBadge key={e.n} n={e.n} x={ex - 22} y={ey - 18} />;
+              const [px,py] = pins.get(e.n) ?? [edge?.x ?? ex-22,edge?.y ?? ey-18];
+              if (!edge) return (
+                <g key={e.n}>
+                  <line x1={ex} y1={ey} x2={px} y2={py} stroke="var(--color-lamp)" opacity=".65" />
+                  <TruthBadge n={e.n} x={px} y={py} />
+                </g>
+              );
               const moved = e.kind === 'MISPLACED' && e.feature.position ? `, ${Math.round(distanceKm(e.feature.position, e.final) / 10) * 10} km away` : '';
               const leftHalf = edge.x < size.w / 2;
               return (
                 <g key={e.n}>
                   <path d="M0 0L-14 -7L-14 7Z" fill="var(--color-lamp)" transform={`translate(${edge.x} ${edge.y}) rotate(${edge.angle})`} />
-                  <TruthBadge n={e.n} x={edge.x - Math.cos((edge.angle * Math.PI) / 180) * 26} y={edge.y - Math.sin((edge.angle * Math.PI) / 180) * 26} />
-                  <text
-                    x={edge.x - Math.cos((edge.angle * Math.PI) / 180) * 26 + (leftHalf ? 13 : -13)}
-                    y={edge.y - Math.sin((edge.angle * Math.PI) / 180) * 26 + 4}
+                  <line x1={edge.x} y1={edge.y} x2={px} y2={py} stroke="var(--color-lamp)" />
+                  <TruthBadge n={e.n} x={px} y={py} />
+                  <title>{`${e.feature.label}, off chart${moved}`}</title>
+                  {size.w >= 540 && <text
+                    x={px + (leftHalf ? 13 : -13)}
+                    y={py + 4}
                     textAnchor={leftHalf ? 'start' : 'end'}
                     fontSize="12"
                     fill="var(--color-lamp)"
                     style={HALO}
                   >
                     {`${e.feature.label}: off chart${moved}`}
-                  </text>
+                  </text>}
                 </g>
               );
             })}
