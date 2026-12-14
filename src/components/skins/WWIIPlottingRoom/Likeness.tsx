@@ -1,4 +1,3 @@
-import { useLayoutEffect, useRef } from 'react';
 import type { FactionFlag, Portrait } from '../../../types/briefing';
 import { assetUrl as asset } from './staging/ExhibitTray';
 
@@ -57,34 +56,5 @@ export function CommanderLikeness({ portrait, flag, name }: { portrait: Portrait
         </div>
       )}
     </div>
-  );
-}
-
-/**
- * One line of text that never wraps and never widens its box: where it would
- * overflow, its type steps down until it fits (to a floor of 8px).
- */
-export function FitLine({ children, className = '' }: { children: React.ReactNode; className?: string }) {
-  const el = useRef<HTMLParagraphElement>(null);
-  useLayoutEffect(() => {
-    const p = el.current;
-    if (!p) return;
-    const fit = () => {
-      p.style.fontSize = '';
-      let size = parseFloat(getComputedStyle(p).fontSize);
-      while (p.scrollWidth > p.clientWidth + 0.5 && size > 8) {
-        size -= 0.5;
-        p.style.fontSize = `${size}px`;
-      }
-    };
-    fit();
-    const ro = new ResizeObserver(fit);
-    ro.observe(p);
-    return () => ro.disconnect();
-  }, [children]);
-  return (
-    <p ref={el} className={`w-0 min-w-full overflow-hidden whitespace-nowrap ${className}`}>
-      {children}
-    </p>
   );
 }

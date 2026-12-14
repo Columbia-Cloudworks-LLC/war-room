@@ -39,11 +39,11 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
     <section aria-labelledby="truth-map-heading">
       <div className="mt-8 flex flex-wrap items-end justify-between gap-3">
         <h3 id="truth-map-heading" tabIndex={-1} className="scroll-mt-28 font-slab text-xl text-paper">
-          The plot, corrected
+          Compare the maps
         </h3>
         <div role="radiogroup" aria-label="Map shows" className="flex w-full overflow-hidden rounded-sm border border-rule sm:w-auto">
-          {option(false, 'As plotted')}
-          {option(true, briefing.legend ? 'As the story has it' : 'As it was')}
+          {option(false, 'What we believed')}
+          {option(true, briefing.legend ? 'As the story has it' : 'What happened')}
         </div>
       </div>
 
