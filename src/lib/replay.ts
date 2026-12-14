@@ -106,6 +106,7 @@ export type ForceStatus = 'OFF' | 'FORMED' | 'ROUTED' | ReplayEnd;
 
 /** Men lost in one blow: the share of the force between `lo` and `hi` fell between pose `a` and pose `b`. */
 export interface FallenBand {
+  timing: { shot: number; start: number; end: number };
   hi: number;
   lo: number;
   a: Pose;
@@ -745,7 +746,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
           const mid = copy(before);
           playShot(mid, shot, key, (start + end) / 2, false);
           const then = mid.forces.get(f.force.forceId);
-          f.bands.push({ hi, lo, a, b, squares: then?.squares && { ...then.squares, p: 1 }, amid: then?.amid, afloat: shot.events.some((x) => x.kind === 'MOVE' && x.force === e.force && x.pace === 'SWIM') || AFLOAT.has(f.force.kind) || undefined });
+          f.bands.push({ hi, lo, a, b, timing: { shot: Number(key), start, end }, squares: then?.squares && { ...then.squares, p: 1 }, amid: then?.amid, afloat: shot.events.some((x) => x.kind === 'MOVE' && x.force === e.force && x.pace === 'SWIM') || AFLOAT.has(f.force.kind) || undefined });
         }
         break;
       }

@@ -5,6 +5,7 @@ import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
 import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
 import type { ReplaySound } from './sound';
 import { formationLayout, road } from './formation';
+import { riderPath, type cavalryRuns, type Ride, type Square } from './cavalry';
 
 /**
  * The fighting, drawn on a canvas over the chart: every force as its men (or hulls, guns, aircraft),
@@ -26,6 +27,8 @@ import { formationLayout, road } from './formation';
  */
 
 export interface FieldInput {
+  cavalry: ReturnType<typeof cavalryRuns>;
+  elapsed: number;
   moment: ReplayMoment;
   at: (p: GeoPoint) => [number, number];
   kmToPx: (km: number) => number;
@@ -223,7 +226,7 @@ export class Field {
     let b = this.bodies.get(f.force.forceId);
     const marks = EXPEDITION.has(f.force.kind) ? expeditionCount(f.force.kind, f.force.strength, f.force.counted, f.force.members?.length ?? 0) : markCount(f.force.kind, f.force.strength, f.force.counted);
     // A force that will stand in squares has men enough to draw every one of them hollow.
-    const n = f.pose.arrangement && !f.squares && !f.amid?.length ? f.pose.arrangement.track.marks
+    const n = f.pose.arrangement && !f.squares ? f.pose.arrangement.track.marks
       : Math.max(marks, squaresMost * PER_SQUARE, Math.min(160, lanesMost * PER_LANE));
     if (!b || b.n !== n) {
       const rand = rng(`men:${f.force.forceId}`);
@@ -251,9 +254,7 @@ export class Field {
     const n = body.n;
     // The fallen lie as they stood when they fell; the living as they stand now.
     const squares = fallen ? fallen.squares : f.squares;
-    const amid = fallen ? fallen.amid : f.amid;
     if (squares && kind === 'INFANTRY' && loose === 0) return this.inSquares(f.force.forceId, pose, squares.count, body, input, towards);
-    if (amid?.length && kind === 'CAVALRY' && loose === 0) return this.amongSquares(pose, amid, body, input, !!fallen);
     const spread = f.scatterKm && kind !== 'GLIDERS' && !AFLOAT.has(kind) && kind !== 'AIRCRAFT' ? kmToPx(f.scatterKm) : 0;
     if (spread > 4 && loose === 0) {
       // Not gathered: each where he came down, or came ashore.
@@ -521,36 +522,77 @@ export class Field {
     return { cx: g.cx, cy: g.cy, fx: g.nx, fy: g.ny, slots, rx, ry };
   }
 
-  /**
-   * Horse among squares: it does not close with them but rides round each and through the lanes between,
-   * every rider on a circuit of one square. `still` (the fallen): where on his circuit each man was, unmoving.
-   */
-  private amongSquares(pose: Pose, hosts: SquareHost[], body: Body, input: FieldInput, still: boolean): Layout {
-    const [cx, cy] = input.at(pose.position);
-    const all = hosts.flatMap((host) => {
-      const g = this.squareRects(host.forceId, host.pose, host.count, input, [cx, cy]);
-      return g.rects.map((r) => ({ r, g }));
+  /** Keep each horse in its own file, from the mass at the start of the
+   * charge to the same slot after withdrawal. Project afresh during a zoom. */
+  private amongSquares(ride: Ride, body: Body, input: FieldInput, atTime: (i:number) => number): Layout {
+    const origin = input.at(ride.from.position);
+    const destination = input.at(ride.to.position);
+    const squares: Square[] = ride.hosts.flatMap(host => {
+      const g = this.squareRects(host.forceId, host.pose, host.count, input, origin);
+      return g.rects.map((r,i) => ({ ...g, ...r, rear: i >= Math.ceil(g.rects.length/2) }));
     });
     const n = body.n;
-    const slots = new Float32Array(n * 2);
-    let [x0, x1, y0, y1] = [Infinity, -Infinity, Infinity, -Infinity];
-    for (let i = 0; i < n; i++) {
-      // Shared out evenly: every square has its riders.
-      const { r, g } = all[i % all.length]!;
-      // In the lane: between half and nearly the whole way out to the next square.
-      const lane = Math.min(g.pitch - g.w, g.back - g.d) * (0.32 + 0.5 * ((body.seed[i]! * 7.31) % 1));
-      const turn = (i % 2 === 0 ? 1 : -1) * (0.55 + ((body.seed[i]! * 3.7) % 1) * 0.5);
-      const a = ((body.seed[i]! * 13.37) % 1) * TAU + (still ? 0 : this.clock * turn);
-      const [ea, eb] = [Math.cos(a) * (g.w / 2 + lane), Math.sin(a) * (g.d / 2 + lane)];
-      const [x, y] = [r.x + g.ux * ea + g.nx * eb, r.y + g.uy * ea + g.ny * eb];
-      slots[i * 2] = x - cx;
-      slots[i * 2 + 1] = y - cy;
-      [x0, x1, y0, y1] = [Math.min(x0, x), Math.max(x1, x), Math.min(y0, y), Math.max(y1, y)];
+    const mag = Math.max(1, Math.min(1.8, input.kmToPx(.01)/3.2));
+    const gap = SPACING.CAVALRY*mag;
+    const offsets = (pose: Pose) => {
+      if (pose.arrangement) return formationLayout(pose,pose.arrangement,body.seed,gap,input).slots;
+      const slots = new Float32Array(2*n);
+      for (let i=0;i<n;i++) {
+        const r = gap*.56*Math.sqrt(i+.5);
+        slots[2*i] = r*Math.cos(i*2.399963);
+        slots[2*i+1] = r*Math.sin(i*2.399963);
+      }
+      return slots;
+    };
+    const first = offsets(ride.from);
+    const last = ride.to.arrangement || ride.from.arrangement ? offsets(ride.to) : first;
+    // Split left to right, interleaving the two lines of squares. Sort by
+    // the original file, never by the positions from the previous frame.
+    const {ux,uy,nx,ny} = squares[0]!;
+    const order = Array.from({length:n},(_,i)=>i);
+    const lateral = (i:number) => first[2*i]!*ux+first[2*i+1]!*uy;
+    order.sort((i,j) => lateral(i)-lateral(j) || i-j);
+    const slots = new Float32Array(n*2), angles = new Float32Array(n);
+    let cx=0, cy=0;
+    const half = Math.ceil(squares.length/2);
+    const lanes = squares.map((_,i) => i).sort((a,b) => a%half-b%half || a-b);
+    // Inside each stream the nearest riders lead. This keeps the back
+    // of the original group from overtaking the front as it fans out.
+    const depth = (i:number) => first[2*i]!*nx+first[2*i+1]!*ny;
+    const stream = (lane:number) => Math.ceil(lane*n/squares.length);
+    for (let lane=0;lane<lanes.length;lane++) {
+      const start = stream(lane);
+      const group = order.slice(start,stream(lane+1)).sort((i,j) => depth(i)-depth(j) || i-j);
+      order.splice(start,group.length,...group);
     }
-    // It faces into the squares.
-    const [mx, my] = [(x0 + x1) / 2 - cx, (y0 + y1) / 2 - cy];
-    const l = Math.hypot(mx, my) || 1;
-    return { cx, cy, fx: mx / l, fy: my / l, slots, rx: (x1 - x0) / 2 + 6, ry: (y1 - y0) / 2 + 6 };
+    for (let j=0;j<n;j++) {
+      const i = order[j]!;
+      const lane = Math.floor(j*squares.length/n);
+      const index = lanes[lane]!;
+      const g = squares[index]!;
+      const start = stream(lane);
+      const count = stream(lane+1)-start;
+      const file = (j-start+.5)/count;
+      const from: XY = [origin[0]+first[2*i]!,origin[1]+first[2*i+1]!];
+      const to: XY = [destination[0]+last[2*i]!,destination[1]+last[2*i+1]!];
+      const path = riderPath(ride,g,from,to,file,body.seed[i]!);
+      const t = atTime(i);
+      const [x,y] = path(t);
+      const a = path(t-.005), b = path(t+.005);
+      angles[i] = Math.atan2(b[1]-a[1],b[0]-a[0]);
+      slots[2*i]=x;
+      slots[2*i+1]=y;
+      cx+=x/n;
+      cy+=y/n;
+    }
+    let rx=0,ry=0;
+    for (let i=0;i<n;i++) {
+      slots[2*i]=slots[2*i]!-cx;
+      slots[2*i+1]=slots[2*i+1]!-cy;
+      rx=Math.max(rx,Math.abs(slots[2*i]!));
+      ry=Math.max(ry,Math.abs(slots[2*i+1]!));
+    }
+    return {cx,cy,slots,angles,fx:Math.cos(angles[0]!),fy:Math.sin(angles[0]!),rx:rx+6,ry:ry+6};
   }
 
   /** Men in a work: along the trace of a trench, shoulder to shoulder at the parapet, or scattered through the shell holes. */
@@ -1267,7 +1309,12 @@ export class Field {
       const body = this.body(f, input.squaresMost?.get(f.force.forceId), input.lanesMost?.get(f.force.forceId));
       const loose = f.status === 'ROUTED' ? f.change : f.status === 'DISPERSED' ? 2.2 * f.change : 1 - (f.rally ?? 1);
       const column = f.pace === 'MARCH' || f.pace === 'WITHDRAW' || f.pace === 'CLIMB';
-      const lay = this.layout(f, f.pose, body, input, aims.get(f.force.forceId) ?? enemyOf(f.force.allegiance), loose, column && !f.pose.front, shelter(f));
+      const ride = input.cavalry.runs.get(f.force.forceId)?.find(r => input.elapsed >= r.start && input.elapsed <= r.end);
+      // Facing a rider who has passed behind the first rank would flip
+      // the entire second rank through it. Hold the original approach side.
+      const face = f.squares ? enemyOf(f.force.allegiance) : aims.get(f.force.forceId) ?? enemyOf(f.force.allegiance);
+      const lay = ride ? this.amongSquares(ride, body, input, () => input.elapsed)
+        : this.layout(f, f.pose, body, input, face, loose, column && !f.pose.front, shelter(f));
       // Guns the data puts in a casemate or a battery stand there; else in the nearest pits of their own side.
       const housed = f.cover && f.force.kind === 'ARTILLERY' ? workById.get(f.cover)?.work.position : undefined;
       const pit = housed ? at(housed) : pits(f);
@@ -1291,7 +1338,7 @@ export class Field {
         sound?.shot('whistle');
       } else if (!f.sortie) this.once.delete(`whistle:${f.force.forceId}:${f.cover ?? ''}`);
       const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
-      const ease = input.snap || f.pose.arrangement || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
+      const ease = input.snap || ride || f.pose.arrangement || !body.placed ? 1 : 1 - Math.exp(-dt * (f.pace === 'CHARGE' ? 9 : 5));
       const running = f.pace === 'CHARGE' || f.pace === 'ROUT';
       const foot = ['INFANTRY','CAVALRY','PEOPLE','ANIMALS'].includes(f.force.kind);
       const p = f.motion?.progress ?? 0;
@@ -1305,7 +1352,7 @@ export class Field {
         const lag = f.sortie ? -Math.floor(body.seed[i]! * 3) * 11 * mag + (((body.seed[i]! * 97) % 1) - 0.5) * 3 : f.pace === 'CHARGE' || f.pace === 'ROUT' ? (body.seed[i]! - 0.5) * 9 : 0;
         // A sea running: whatever floats is never still.
         const heave = rough && (AFLOAT.has(f.force.kind) || f.pace === 'SWIM') && !calm ? Math.sin(this.clock * 2.3 + body.seed[i]! * 40) * 1.7 : 0;
-        const stride = envelope * (sway + lag * (f.pose.arrangement ? .18 : 1)) + heave;
+        const stride = ride ? 0 : envelope * (sway + lag * (f.pose.arrangement ? .18 : 1)) + heave;
         const angle = lay.angles?.[i];
         const tx = lay.slots[i * 2]! + (angle === undefined ? lay.fx : Math.cos(angle)) * stride;
         const ty = lay.slots[i * 2 + 1]! + (angle === undefined ? lay.fy : Math.sin(angle)) * stride + heave * 0.5;
@@ -1627,8 +1674,13 @@ export class Field {
       for (const band of f.bands) {
         if (band.hi <= band.lo) continue;
         // Laid out once for where the blow began and once for where it ended; each man lies between.
-        const a = this.layout(f, band.a, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
-        const b = this.layout(f, band.b, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
+        const { shot, start, end } = band.timing;
+        const time = input.cavalry.times[shot]!;
+        const ride = input.cavalry.runs.get(f.force.forceId)?.find(r => time(start) >= r.start && time(end) <= r.end);
+        const fallen = ride && this.amongSquares(ride, body, input, i =>
+          time(start + (end-start)*(band.hi-body.rank[i]!)/(band.hi-band.lo)));
+        const a = fallen ?? this.layout(f, band.a, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
+        const b = fallen ?? this.layout(f, band.b, body, input, enemyOf(f.force.allegiance), 0, false, undefined, band);
         for (let i = 0; i < body.n; i++) {
           const r = body.rank[i]!;
           if (r < band.lo || r >= band.hi || r < f.fraction) continue;

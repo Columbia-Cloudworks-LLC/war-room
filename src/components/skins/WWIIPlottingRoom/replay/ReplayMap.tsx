@@ -13,6 +13,7 @@ import { lineLength, type XY } from '../works';
 import { chartOf, exhibitWidth } from './cuts';
 import { EXPEDITION } from './expedition';
 import { Field, type Drawn } from './field';
+import { cavalryRuns } from './cavalry';
 import { FATE_WORD, Instruments, INSTRUMENTS_W, instrumentsHeight } from './Instruments';
 import { AbroadSheet, PeopleStrip, peopleBox } from './People';
 import { RECKONING_W, ReckoningPanel, reckoningHeight } from './Reckoning';
@@ -157,6 +158,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   // Where the camera rests for each shot.
   const shots = useMemo(() => flattenReplay(replay), [replay]);
+  const cavalry = useMemo(() => cavalryRuns(replay, shots), [replay, shots]);
   const reserveFor = useCallback((exhibitId: string | undefined) => (exhibitId && briefing.exhibits?.some((x) => x.exhibitId === exhibitId) ? exhibitWidth(w) + 24 : 0), [briefing, w]);
   const frames = useMemo(() => {
     const norm = Math.sqrt((w * h) / (1000 * 640));
@@ -226,14 +228,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (!replay.scenes.some((sc) => sc.shots.some((sh) => sh.events.some((e) => e.kind === 'FORM')))) return [most, lanes];
     for (const fs of shots) {
       for (const f of momentAt(replay, fs.index, 1).forces) if (f.squares?.count) most.set(f.force.forceId, Math.max(most.get(f.force.forceId) ?? 0, f.squares.count));
-      // Horse is among squares only while a clash runs: looked for at the middle of each.
-      for (const e of fs.shot.events) {
-        if (e.kind !== 'CLASH') continue;
-        for (const f of momentAt(replay, fs.index, ((e.start ?? 0) + (e.end ?? 1)) / 2).forces) if (f.amid) lanes.set(f.force.forceId, Math.max(lanes.get(f.force.forceId) ?? 0, f.amid.reduce((a, host) => a + (host.count ?? 3), 0)));
-      }
     }
+    for (const [id,runs] of cavalry.runs)
+      lanes.set(id,Math.max(...runs.map(r => r.hosts.reduce((n,h) => n+(h.count ?? 3),0))));
     return [most, lanes];
-  }, [replay, shots]);
+  }, [replay, shots, cavalry]);
   // The fighting: drawn after every render, in step with the ground under it.
   const canvas = useRef<HTMLCanvasElement>(null);
   const field = useRef<Field | null>(null);
@@ -278,6 +277,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       high: bombed,
       squaresMost,
       lanesMost,
+      cavalry,
+      elapsed: cavalry.times[shot]?.(u) ?? -1,
     });
     // The lettering reads each force's extent from the frame before; a still frame is lettered again once it is known.
     const changed = out.drawn.size !== extents.current.size || [...out.drawn].some(([id, d]) => Math.abs((extents.current.get(id)?.rx ?? -99) - d.rx) > 3 || Math.abs((extents.current.get(id)?.ry ?? -99) - d.ry) > 3);
@@ -324,8 +325,12 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   for (const f of moment.forces) {
     if (f.status === 'OFF' && f.presence <= 0) continue;
     const c = f.pose.front ? at({ lat: (f.pose.front[0].lat + f.pose.front[1].lat) / 2, lon: (f.pose.front[0].lon + f.pose.front[1].lon) / 2 }) : at(f.pose.position);
-    centres.set(f.force.forceId, c);
     const e = extents.current.get(f.force.forceId);
+    if (e && cavalry.runs.get(f.force.forceId)?.some(r => {
+      const t = cavalry.times[shot]?.(u) ?? -1;
+      return t >= r.start && t <= r.end;
+    })) [c[0],c[1]] = [e.x,e.y];
+    centres.set(f.force.forceId, c);
     const [rx, ry] = [Math.min(e?.rx ?? 14, 60), Math.min(e?.ry ?? 14, 60)];
     taken.push({ x0: c[0] - rx * 0.6, x1: c[0] + rx * 0.6, y0: c[1] - ry * 0.6, y1: c[1] + ry * 0.6 });
   }
