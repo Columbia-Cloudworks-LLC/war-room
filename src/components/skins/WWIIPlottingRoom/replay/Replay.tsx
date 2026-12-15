@@ -438,7 +438,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             ) : out ? (
               <ReplayMap {...mapProps} theaterId={which} shot={index - 1} t={shotSeconds(shots[index - 1]!.shot)} seconds={shotSeconds(shots[index - 1]!.shot)} playing={false} jump={clock.jump} ghost />
             ) : (
-              <ReplayMap {...mapProps} theaterId={which} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} />
+              <ReplayMap {...mapProps} theaterId={which} ended={ended} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} />
             )}
           </div>
         ))}
@@ -468,7 +468,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               )}
             </div>
             {/* A paper or a photograph laid beside the telling while this shot is told */}
-            {exhibit && !before && (
+            {exhibit && !before && !ended && (
               <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto relative z-10 flex min-h-0 flex-1 items-start" onPointerDownCapture={clock.playing ? () => clock.pause() : undefined}>
                 <ExhibitCard briefing={briefing} exhibit={exhibit} />
               </div>

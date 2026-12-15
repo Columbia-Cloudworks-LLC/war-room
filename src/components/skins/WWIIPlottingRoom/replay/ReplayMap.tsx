@@ -6,6 +6,7 @@ import { free, inside, textBox, type Box } from '../labels';
 import { createProjection, graticuleFor, type Camera, type View } from '../projection';
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
 import { ChartFurniture, FURNITURE, locatorUseful } from '../staging/Furniture';
+import { useEased } from '../useCamera';
 import { Ground } from '../staging/Ground';
 import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
 import { ShoreMark, WorkGlyph, workKeys, WorkMark } from '../staging/Works';
@@ -45,6 +46,7 @@ interface Props {
   theaterId: TheaterId;
   /** The outgoing chart of a cut, fading over the next: no sound, no legend, no instruments. */
   ghost?: boolean;
+  ended?: boolean;
 }
 
 /** Travel in projected space, especially over the pole. On a long pan
@@ -135,7 +137,7 @@ function alongPx(pts: [number, number][], u: number): [number, number] {
   return pts[0]!;
 }
 
-export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false, onPick, editRoute }: Props) {
+export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false, ended = false, onPick, editRoute }: Props) {
   const sound = ghost ? null : given;
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
@@ -204,7 +206,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   // Within one chart the camera flies from the last frame; a cut from another chart (or from none) lands at once.
   const sameChart = shot > 0 && chartOf(briefing, shots[shot - 1]?.scene) === theaterId;
   const from = shot <= 0 ? frames.opening : sameChart ? (frames.each[shot - 1] ?? frames.opening) : target;
-  const camera = shot < 0 || calm || from === target ? target : flight(proj, from, target, w, h, t);
+  const directed = shot < 0 || calm || from === target ? target : flight(proj, from, target, w, h, t);
+  // Let the last chart recede with the closing text. Leave the replay clock and seeking untouched.
+  const pullback = useEased(ended && !calm ? 0.24 : 0, 2300);
+  const camera = ended ? { ...directed, zoom: directed.zoom * (1 - pullback) } : directed;
   const view: View = proj.view(camera, w, h);
   const at = (p: GeoPoint) => proj.screen(p, view);
   const kmToPx = (km: number) => proj.kmToPx(km, view);

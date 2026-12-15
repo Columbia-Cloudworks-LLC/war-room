@@ -120,3 +120,23 @@ export function useCamera(target: MapState, key: string, proj: Projection, width
 
   return { frame, nudge, recentre: flyTo };
 }
+
+/** Follows `target` with a short ease, so layout shifts (the exhibit tray) do not jolt the chart. */
+export function useEased(target: number, ms = 350): number {
+  const [value, setValue] = useState(target);
+  const from = useRef(target);
+  from.current = value;
+  useEffect(() => {
+    const start = from.current;
+    if (start === target) return;
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return setValue(target);
+    const t0 = performance.now();
+    let raf = requestAnimationFrame(function step(now) {
+      const t = Math.min(1, (now - t0) / ms);
+      setValue(start + (target - start) * (1 - Math.pow(1 - t, 3)));
+      if (t < 1) raf = requestAnimationFrame(step);
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [target, ms]);
+  return value;
+}

@@ -5,7 +5,7 @@ import type { DockInset } from '../../dock';
 import { BASEMAPS } from './basemaps';
 import { distanceKm, edgePointer, lerp, lerpGeo, TRUTH_LABEL, type TruthEntry } from './groundTruth';
 import { createProjection, graticuleFor, formatCoord, type View } from './projection';
-import { OVERLAY_LABEL } from './roles';
+import { OVERLAY_LABEL, ROLE_META } from './roles';
 import { assetUrl, ExhibitTray } from './staging/ExhibitTray';
 import { ChartFurniture, FURNITURE, locatorUseful } from './staging/Furniture';
 import { GestureMark } from './staging/Gestures';
@@ -16,7 +16,7 @@ import { Ground } from './staging/Ground';
 import { lineNames, PlaceMark, usePlaces, useTerrain, type LineName } from './staging/TerrainLayer';
 import { ShoreMark, WorkGlyph, workKeys, WorkMark } from './staging/Works';
 import type { PlaceKind } from './basemaps/types';
-import { useCamera } from './useCamera';
+import { useCamera, useEased } from './useCamera';
 import { WEATHER_WORD, WeatherLayer, WeatherRamp } from './Weather';
 
 interface Props {
@@ -49,26 +49,6 @@ interface Props {
 
 const NODE_FLIGHT_MS = 1700;
 const BEAT_FLIGHT_MS = 1100;
-
-/** Follows `target` with a short ease, so layout shifts (the exhibit tray) do not jolt the chart. */
-function useEased(target: number, ms = 350): number {
-  const [value, setValue] = useState(target);
-  const from = useRef(target);
-  from.current = value;
-  useEffect(() => {
-    const start = from.current;
-    if (start === target) return;
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return setValue(target);
-    const t0 = performance.now();
-    let raf = requestAnimationFrame(function step(now) {
-      const t = Math.min(1, (now - t0) / ms);
-      setValue(start + (target - start) * (1 - Math.pow(1 - t, 3)));
-      if (t < 1) raf = requestAnimationFrame(step);
-    });
-    return () => cancelAnimationFrame(raf);
-  }, [target, ms]);
-  return value;
-}
 
 /**
  * The beat's frame, widened if need be: whatever the sentence points at or is
@@ -165,6 +145,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   }, []);
 
   const beat = staging?.stage.beat;
+  const role = staging?.briefing.nodes[nodeId]?.advisorRole;
   // A sentence that says a herd broke up plays the break-up once, then holds it.
   const scatterRef = beat?.gesture?.kind === 'SCATTER' ? beat.gesture.refs[0] : undefined;
   const scattering = scatterRef && 'featureId' in scatterRef ? scatterRef.featureId : undefined;
@@ -216,11 +197,13 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     [exhibits],
   );
   const [toolsOpen, setToolsOpen] = useState(false);
-  const [bareAt, setBareAt] = useState<string>();
-  const page = cameraKey + ':' + staging?.stage.sentenceIndex;
-  const bare = !!staging && !opening && bareAt === page;
-  const [marks, setMarks] = useState<{ label: string; camera: typeof frame.camera }[]>([]);
+  const [bare, setBare] = useState(false);
   const [magnify, setMagnify] = useState(false);
+  useEffect(() => {
+    setBare(false);
+    setMagnify(false);
+  }, [nodeId, staging?.stage.sentenceIndex, opening !== undefined]);
+  const [marks, setMarks] = useState<{ label: string; camera: typeof frame.camera }[]>([]);
   const [lens, setLens] = useState({ x: 0.5, y: 0.5 });
   const compact = size.w < 540;
   const [sheetOpacity, setSheetOpacity] = useState(92);
@@ -760,7 +743,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
         {/* The advisor's hand: the mark for this sentence, and a fading trace of the one before */}
         {staging && !truth && (
-          <g key={`${nodeId}:${staging.stage.sentenceIndex}`}>
+          <g key={`${nodeId}:${staging.stage.sentenceIndex}`}
+            style={role ? { '--color-lamp': `color-mix(in srgb, ${ROLE_META[role].color} 60%, #ffc15a)` } as React.CSSProperties : undefined}>
             {/* The mark before lingers only while the story stays in the same time: not from the past into now, nor back. */}
             {staging.stage.previous?.gesture && !staging.stage.previous.gesture.earlier === !beat?.gesture?.earlier && beat?.gesture && (
               <GestureMark gesture={staging.stage.previous.gesture} features={features} at={at} kmToPx={kmToPx} maxX={size.w - pad} ghost />
@@ -782,7 +766,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         </g>
       </svg>
 
-      {magnify && !opening && (
+      {magnify && (
         <div className="pointer-events-none absolute overflow-hidden rounded-full ring-2 ring-lamp shadow-2xl"
           style={{ width: lensSize, height: lensSize, left: lx - lensSize / 2, top: ly - lensSize / 2 }}>
           <Ground base={base} proj={proj}
@@ -792,11 +776,11 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           <span className="absolute inset-x-0 bottom-2 mx-auto w-fit bg-ink/80 px-2 font-type text-xs text-paper">2&times; terrain</span>
         </div>
       )}
-      {magnify && !opening && <button type="button" onPointerDown={e => e.stopPropagation()}
+      {magnify && <button type="button" onPointerDown={e => e.stopPropagation()}
         className="hud-panel absolute top-1/2 left-2 z-30 p-2 font-type text-xs text-lamp"
         onClick={() => setMagnify(false)}>Close lens</button>}
       {bare && <button type="button" className="hud-panel absolute top-3 left-3 z-30 p-2 font-type text-sm text-lamp"
-        onPointerDown={e => e.stopPropagation()} onClick={() => setBareAt(undefined)}>Restore plots</button>}
+        onPointerDown={e => e.stopPropagation()} onClick={() => setBare(false)}>Restore plots</button>}
       {(() => {
         const overlay = (
           <>
@@ -849,7 +833,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
                     setMagnify(!magnify);
                   }}>Terrain lens</button>
                 <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={bare}
-                  onClick={() => setBareAt(bare ? undefined : page)}>{bare ? 'Restore plots' : 'Lift plots'}</button>
+                  onClick={() => setBare(!bare)}>{bare ? 'Restore plots' : 'Lift plots'}</button>
                 <button type="button" className="map-btn w-auto! shrink-0 text-xs! disabled:opacity-50" disabled={marks.length >= 3}
                   onClick={() => setMarks([...marks, { label: formatCoord(frame.camera), camera: frame.camera }])}>Save view ({marks.length}/3)</button>
                 {marks.map((m, i) => <div key={i} className="flex shrink-0 text-xs">
