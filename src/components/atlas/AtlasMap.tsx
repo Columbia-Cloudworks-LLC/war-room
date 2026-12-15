@@ -38,6 +38,7 @@ export type AtlasTarget =
   | { level: 'THEATER'; key: string; focus: GeoRect; frameKey: string; frame: GeoRect; scaleLat?: number; detail?: AtlasDetail };
 
 interface AtlasMarker {
+  title: string;
   id: string;
   lat: number;
   lon: number;
@@ -354,6 +355,24 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
           ctx!.strokeStyle = COLORS.lamp;
           ctx!.lineWidth = 1.5;
           ctx!.stroke();
+          if (lit && m.id === (hover ?? active)) {
+            const area = stage();
+            const label = m.title.split(':')[0]!;
+            ctx!.save();
+            ctx!.font = '14px Georgia, serif';
+            const width = Math.min(ctx!.measureText(label).width + 20, area.w - 16);
+            if (width > 60) {
+              const left = clamp(x - width / 2, area.x + 8, area.x + area.w - width - 8);
+              const top = y > 54 ? y - 48 : y + 18;
+              ctx!.fillStyle = COLORS.ink;
+              ctx!.fillRect(left, top, width, 26);
+              ctx!.fillStyle = COLORS.lamp;
+              ctx!.textAlign = 'center';
+              ctx!.textBaseline = 'middle';
+              ctx!.fillText(label, left + width / 2, top + 13, width - 12);
+            }
+            ctx!.restore();
+          }
         }
       }
 

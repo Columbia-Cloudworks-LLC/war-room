@@ -432,13 +432,13 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
       <div className="@container/stage relative min-h-0 min-w-0 flex-1" data-stage={chart}>
         {/* The chart (or the desk, where no chart reaches); on a cut the outgoing one fades over the incoming */}
         {[{ which: chart, out: false }, ...(cutFrom ? [{ which: cutFrom, out: true }] : [])].map(({ which, out }) => (
-          <div key={`stage-${which}`} className="absolute inset-0" style={out ? { opacity: fade, pointerEvents: 'none' } : undefined}>
+          <div key={`stage-${which}`} className="absolute inset-0" inert={out} style={out ? { opacity: fade, pointerEvents: 'none' } : undefined}>
             {which === 'OFF' ? (
-              <Desk briefing={briefing} place={(out ? shots[index - 1] : current)?.scene.place} act={ROMAN[(out ? shots[index - 1] : current)?.sceneIndex ?? 0] ?? ''} title={(out ? shots[index - 1] : current)?.scene.title ?? ''} time={timeOf((out ? shots[index - 1] : current)?.shot.clock)} when={(out ? shots[index - 1] : current)?.shot.when ?? (out ? shots[index - 1] : current)?.scene.when} shot={(out ? shots[index - 1] : current)?.shot} />
+              <Desk onInspect={clock.pause} briefing={briefing} place={(out ? shots[index - 1] : current)?.scene.place} act={ROMAN[(out ? shots[index - 1] : current)?.sceneIndex ?? 0] ?? ''} title={(out ? shots[index - 1] : current)?.scene.title ?? ''} time={timeOf((out ? shots[index - 1] : current)?.shot.clock)} when={(out ? shots[index - 1] : current)?.shot.when ?? (out ? shots[index - 1] : current)?.scene.when} shot={(out ? shots[index - 1] : current)?.shot} />
             ) : out ? (
               <ReplayMap {...mapProps} theaterId={which} shot={index - 1} t={shotSeconds(shots[index - 1]!.shot)} seconds={shotSeconds(shots[index - 1]!.shot)} playing={false} jump={clock.jump} ghost />
             ) : (
-              <ReplayMap {...mapProps} theaterId={which} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} />
+              <ReplayMap {...mapProps} theaterId={which} ended={ended} shot={before ? -1 : index} t={clock.t} seconds={clock.seconds} playing={clock.playing} jump={clock.jump} />
             )}
           </div>
         ))}
@@ -468,9 +468,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               )}
             </div>
             {/* A paper or a photograph laid beside the telling while this shot is told */}
-            {exhibit && !before && (
-              <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto flex min-h-0 flex-1 items-start">
-                <ExhibitCard briefing={briefing} exhibit={exhibit} />
+            {exhibit && !before && !ended && (
+              <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto relative z-10 flex min-h-0 flex-1 items-start">
+                <ExhibitCard onInspect={clock.pause} briefing={briefing} exhibit={exhibit} />
               </div>
             )}
           </div>
@@ -491,8 +491,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <p className="on-flag mx-auto max-w-[42ch] text-balance font-slab text-[clamp(1rem,4cqw,2.25rem)] leading-tight text-paper">{replay.result.text}</p>
           </div>
         )}
-        {!clock.playing && !ended && (
-          <button type="button" onClick={clock.play} className="absolute inset-0 grid cursor-pointer place-items-center bg-ink/25" aria-label="Play">
+        {!clock.playing && !ended && !(chart === 'OFF' && exhibit) && (
+          <button type="button" onClick={clock.play} className="absolute inset-0 grid cursor-pointer place-items-center bg-ink/15" style={{ paddingLeft: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined }} aria-label="Play">
             <span className="hud-panel grid h-16 w-16 place-items-center text-lamp">
               <svg width="26" height="26" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M4 2v12l10-6z" />
@@ -544,7 +544,7 @@ function sinceOfClock(c: ReplayClock, zero: ReplayClock): number | undefined {
  * Where the telling goes that no chart of the briefing reaches: a plain desk, with the place set large,
  * the clock, and the paper or the words of the shot given the room. Nothing of the place is pictured.
  */
-function Desk({ briefing, place, act, title, time, when, shot }: { briefing: FactionBriefing; place?: string; act: string; title: string; time?: { date: string; time: string; zone: string; since?: string }; when?: string; shot?: ReplayShot }) {
+function Desk({ onInspect, briefing, place, act, title, time, when, shot }: { onInspect: () => void; briefing: FactionBriefing; place?: string; act: string; title: string; time?: { date: string; time: string; zone: string; since?: string }; when?: string; shot?: ReplayShot }) {
   const exhibit: Exhibit | undefined = shot?.exhibit ? briefing.exhibits?.find((x) => x.exhibitId === shot.exhibit) : undefined;
   return (
     <div className="absolute inset-0 flex flex-col overflow-hidden bg-panel px-8 pt-7 pb-6">
@@ -574,7 +574,7 @@ function Desk({ briefing, place, act, title, time, when, shot }: { briefing: Fac
       <div className="flex min-h-0 flex-1 items-center justify-center py-4">
         {exhibit ? (
           <div key={exhibit.exhibitId} className="replay-pop flex h-full max-h-full w-full max-w-[52rem] items-center justify-center">
-            <ExhibitCard briefing={briefing} exhibit={exhibit} />
+            <ExhibitCard onInspect={onInspect} briefing={briefing} exhibit={exhibit} />
           </div>
         ) : shot?.words ? (
           <figure key={shot.text} className="replay-pop max-w-[44rem] border-l-2 border-paper-dim/60 pl-6">
