@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import type { Allegiance, DiagramMark, FactionBriefing, ForceKind, GeoPoint, Replay, ReplayCondition, ReplayFate, ReplayFrame, TheaterId } from '../../../../types/briefing';
 import { flattenReplay, momentAt, openingMoment, shotExtent, peopleAt, tollOf, type ForceMoment, type ReplayMoment } from '../../../../lib/replay';
 import { BASEMAPS } from '../basemaps';
-import { free, inside, textBox, type Box } from '../labels';
+import { free, inside, textBox, textWidth, type Box } from '../labels';
 import { createProjection, graticuleFor, type Camera, type View } from '../projection';
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
 import { ChartFurniture, FURNITURE, locatorUseful } from '../staging/Furniture';
@@ -298,7 +298,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (!playing) sound?.hush();
   }, [playing, sound]);
 
-  // ---- Lettering: forces first, then what the replay writes on the chart, then printed places ----
+  // ---- Lettering: narrative notes first, then forces and other marks, then printed places ----
   const taken: Box[] = [];
   // The instruments of an expedition stand over the chart's top right corner: nothing is lettered under them.
   const parties = replay.forces.filter((f) => f.members?.length);
@@ -323,6 +323,23 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   // The scale, north and the locator stand in the bottom left corner of what is clear.
   const locator = !ghost && locatorUseful(proj, view, w - reserved);
   if (!ghost) taken.push({ x0: reserved, x1: reserved + FURNITURE.inset + FURNITURE.w + 6, y0: h - FURNITURE.inset - FURNITURE.scaleH - (locator ? FURNITURE.locatorH : 0) - 6, y1: h });
+  const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
+  for (const n of moment.notes) {
+    const [x, y] = at(n.at);
+    // The closing pullback can bring several notes together. Try both banks of the
+    // anchor at a full line's spacing before dropping a label that cannot fit.
+    const width = textWidth(n.text, 12.5);
+    const centred = Math.min(w - width - 4, Math.max(4, x - width / 2));
+    const spot = [0, -22, 22, -44, 44, -66, 66].flatMap(dy =>
+      [x + 9, x - 9 - width, centred].map(left => ({ x: left, y: y + 4 + dy }))
+    ).find(p => {
+      const box = textBox(p.x, p.y, n.text, 12.5);
+      return inside(box, w, h) && free(box, taken);
+    });
+    if (!spot) continue;
+    taken.push(textBox(spot.x, spot.y, n.text, 12.5));
+    written.push({ key: n.key, ...spot, text: n.text, color: 'var(--color-lamp)' });
+  }
   // Everything the shot now being told is about, for the whole of the shot: these are lettered plainly and the rest stand back.
   const told = new Set((shot >= 0 ? (shots[shot]?.shot.events ?? []) : []).flatMap((e) => [e.force, e.target, ...(e.forces ?? [])]).filter((id): id is string => !!id));
   const labels: { f: ForceMoment; x: number; y: number; anchor: 'start' | 'middle' | 'end'; name: string; sub: string; alpha: number }[] = [];
@@ -492,13 +509,6 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       if (from && to) ways.set(`${e.site}>${e.toSite}`, [from, ...(e.via ?? []), to].map((p) => at(p)));
     }
   });
-  const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
-  for (const n of moment.notes) {
-    const [x, y] = at(n.at);
-    const spot = [{ x: x + 9, y: y + 4 }, { x: x + 9, y: y - 10 }, { x: x + 9, y: y + 18 }, { x: x + 9, y: y - 24 }, { x: x + 9, y: y + 32 }, { x: x - 9 - n.text.length * 6.6, y: y + 4 }].find((s) => free(textBox(s.x, s.y, n.text, 12.5), taken)) ?? { x: x + 9, y: y + 4 };
-    taken.push(textBox(spot.x, spot.y, n.text, 12.5));
-    written.push({ key: n.key, ...spot, text: n.text, color: 'var(--color-lamp)' });
-  }
   for (const n of moment.finds) {
     const [x, y] = at(n.at);
     const r = Math.max(7, n.radiusKm ? kmToPx(n.radiusKm) : 0);

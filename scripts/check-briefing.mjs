@@ -26,8 +26,12 @@ try {
     await layers.click();
     await click(/Save view/);
     await click(/Remove view 1/);
+    const towns = page.locator('[data-town]:visible');
+    const plotted = await towns.allTextContents();
     await click(/Lift plots/);
     await page.locator('[data-bare=true]').waitFor();
+    const lifted = await towns.allTextContents();
+    assert.ok(lifted.includes('Gembloux') && !plotted.includes('Gembloux'));
     await click(/Restore plots/);
     await click(/Lay the period map/);
     await page.getByLabel('Period map opacity').fill('55');

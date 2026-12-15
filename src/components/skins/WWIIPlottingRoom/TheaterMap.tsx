@@ -253,7 +253,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const root = wrap.current;
     if (!root) return;
     const hide = () => {
-      const ink = [...root.querySelectorAll<SVGGraphicsElement>('[data-ink="pencil"], [data-ink="slip"]')].map((el) => el.getBoundingClientRect()).filter((r) => r.width > 0);
+      const ink = bare ? [] : [...root.querySelectorAll<SVGGraphicsElement>('[data-ink="pencil"], [data-ink="slip"]')].map((el) => el.getBoundingClientRect()).filter((r) => r.width > 0);
       for (const town of root.querySelectorAll<SVGGElement>('[data-town]')) {
         const text = town.querySelector('text');
         const t = text?.getBoundingClientRect();
@@ -358,12 +358,13 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       { x0: 0, x1: size.w, y0: size.h - 57, y1: size.h },
     );
 
-    if (mapState.overlayType !== 'NONE') taken.push({ x0: 0, x1: Math.min(250, size.w * 0.65), y0: 0, y1: 48 });
+    if (bare || mapState.overlayType !== 'NONE') taken.push({ x0: 0, x1: Math.min(250, size.w * 0.65), y0: 0, y1: 48 });
   }
   const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
   const dark = useEased(light === 'NIGHT' ? 1 : light === 'DUSK' ? 0.5 : 0, 1200);
   // The lamp is turned on what is being shown: its pool of light follows the pointer, most of the way.
   const [lampX, lampY] = opening ? [50, 46] : ((([x, y]) => [Math.min(86, Math.max(14, 50 + ((x / size.w) * 100 - 50) * 0.7)), Math.min(84, Math.max(16, 46 + ((y / size.h) * 100 - 46) * 0.7))])(at(frame.cross)) as [number, number]);
+  const furnitureCount = taken.length;
   {
     // Reserve the numbered pins before fitting labels and printed towns.
     const plots = truth ? plotted.map(f => {
@@ -449,6 +450,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   }
   // What the weather's own name must keep clear of.
   const plotBoxes = [...taken];
+  // Keep the plot layout for the fade, but give its label space back to the base chart.
+  if (bare) taken.length = furnitureCount;
   // Printed towns make way for all of the above and for one another, the larger places first.
   // The basemap's own places first, then the generated ones, each in the order of the zoom it appears at.
   const towns: { id: string; name: string; x: number; y: number; sea: boolean; kind?: PlaceKind; size: number }[] = [];
@@ -456,13 +459,13 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   for (const p of printable) {
     if (frame.camera.zoom < p.minZoom) continue;
     const [x, y] = at(p);
-    if (x < -80 || x > size.w + 80 || y < -20 || y > size.h + 20 || pencilled.has(p.name)) continue;
+    if (x < -80 || x > size.w + 80 || y < -20 || y > size.h + 20 || (!bare && pencilled.has(p.name))) continue;
     const sea = 'sea' in p && !!p.sea;
     const kind = 'kind' in p ? p.kind : undefined;
     // A period map prints its own names: the chart's are not set over them a second time.
     if (!sea && underlays.some(({ bounds: b }) => p.lon > b.west && p.lon < b.east && p.lat > b.south && p.lat < b.north)) continue;
     // A plot standing on the place says where it is; the name beside it would only crowd the plot's own.
-    if (!sea && plotted.some((f) => f.position && Math.hypot(at(f.position)[0] - x, at(f.position)[1] - y) < 14)) continue;
+    if (!bare && !sea && plotted.some((f) => f.position && Math.hypot(at(f.position)[0] - x, at(f.position)[1] - y) < 14)) continue;
     const fontSize = kind === undefined || kind === 'CITY' || kind === 'TOWN' ? 11 : 10;
     if (!sea) {
       const box = textBox(x + 5, y - 4, p.name, fontSize);
