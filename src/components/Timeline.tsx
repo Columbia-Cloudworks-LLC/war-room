@@ -177,7 +177,7 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
 
   const inset: AtlasInset = docked ? dockInset(wide) : NO_INSET;
   const credits = useMemo(() => flagCredits(battles), [battles]);
-  const markers = useMemo(() => battles.map((b) => ({ id: b.battleId, lat: b.coordinates.lat, lon: b.coordinates.lon })), [battles]);
+  const markers = useMemo(() => battles.map((b) => ({ id: b.battleId, title: b.title, lat: b.coordinates.lat, lon: b.coordinates.lon })), [battles]);
 
   // Keep the chosen battle in sight once the panel has finished moving.
   useEffect(() => {

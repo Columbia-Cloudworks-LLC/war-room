@@ -634,6 +634,13 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       <div ref={shaker} className="absolute inset-0 will-change-transform">
         <Ground base={base} proj={proj} view={view} w={w} h={h} zoom={camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={1} />
 
+        {/* Tint only the ground, using the recorded conditions. Keep type and marks clear. */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 motion-safe:transition-colors motion-safe:duration-1000"
+          style={{ backgroundColor: moment.conditions.some(c => ['SNOW_LYING', 'SNOWFALL', 'BLIZZARD', 'DRIFT'].includes(c)) ? '#d3ecff24'
+            : moment.conditions.includes('FOG') ? '#b2c2c938'
+            : moment.conditions.includes('RAIN') ? '#07203936'
+            : moment.conditions.includes('MUD') ? '#78533529'
+            : moment.conditions.includes('OVERCAST') ? '#8495a018' : 'transparent' }} />
         {/* Under the fighting: printed places, the works, and the tracks travelled */}
         <svg width={w} height={h} className="absolute inset-0 block font-type" aria-hidden="true">
           <g fontSize="11">

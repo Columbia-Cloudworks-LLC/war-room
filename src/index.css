@@ -506,3 +506,19 @@ svg .replay-pop {
   .briefing-actions { gap: 4px; padding: 8px 4px; }
   .briefing-actions button { flex: auto; font-size: 12px; white-space: nowrap; padding: 6px 2px; }
 }
+
+[data-feature] {
+  --color-friendly: #9dceff;
+  --color-enemy: #ff8978;
+}
+[data-feature][data-active="true"] text,
+[data-feature]:hover text {
+  fill: var(--color-paper);
+  font-weight: 700;
+}
+[data-bare="true"] .tracing { opacity: 0; pointer-events: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .tracing { transition: opacity 280ms ease; }
+  [data-town] text { animation: chart-name 220ms ease-out; }
+  @keyframes chart-name { from { opacity: 0; } }
+}

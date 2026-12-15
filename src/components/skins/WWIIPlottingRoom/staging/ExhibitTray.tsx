@@ -60,9 +60,10 @@ export function ExhibitTray({ briefing, shown, width }: Props) {
 
 /** One exhibit as the table shows it: the image or the slip, its caption, date, credit and licence. */
 export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge }: { briefing: FactionBriefing; exhibit: Exhibit; highlight?: number[]; large?: boolean; onToggleLarge?: () => void }) {
+  const viewer = useRef<HTMLDialogElement>(null);
   const archival = exhibit.provenance === 'ARCHIVAL';
   return (
-    <figure className="pointer-events-auto flex max-h-full w-full flex-col overflow-hidden rounded-sm border border-rule bg-ink/95 shadow-[0_10px_40px_rgba(0,0,0,0.6)]" aria-live="polite">
+    <figure onPointerDown={e => e.stopPropagation()} className="pointer-events-auto flex max-h-full w-full flex-col overflow-hidden rounded-sm border border-rule bg-ink/95 shadow-[0_10px_40px_rgba(0,0,0,0.6)]" aria-live="polite">
       <figcaption className="flex items-baseline justify-between gap-3 border-b border-rule px-3 py-1.5">
         <span className="font-slab text-sm leading-tight text-paper">{exhibit.title}</span>
         <span className={`shrink-0 font-type text-[0.68rem] tracking-wide uppercase ${archival ? 'text-paper-dim' : 'text-lamp'}`}>{archival ? KIND_LABEL[exhibit.kind] : 'Reconstruction'}</span>
@@ -70,7 +71,7 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
 
       <div className="min-h-0 flex-1 overflow-auto">
         {exhibit.image && (
-          <button type="button" className="block w-full cursor-zoom-in bg-black" onClick={onToggleLarge} title={large ? 'Make smaller' : 'Make larger'} style={{ cursor: large ? 'zoom-out' : 'zoom-in' }}>
+          <button type="button" className="block w-full cursor-zoom-in bg-black" onClick={onToggleLarge ?? (() => viewer.current?.showModal())} title={large ? 'Make smaller' : 'Make larger'} style={{ cursor: large ? 'zoom-out' : 'zoom-in' }}>
             <img
               src={assetUrl(exhibit.image.file)}
               width={exhibit.image.width}
@@ -82,11 +83,19 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
             />
           </button>
         )}
+        {exhibit.image && !onToggleLarge && (
+          <dialog ref={viewer} aria-label={exhibit.title} className="m-auto max-h-[92dvh] max-w-[94vw] overflow-auto bg-panel text-paper backdrop:bg-black/80"
+            onKeyDown={e => e.stopPropagation()}>
+            <button type="button" className="room-btn sticky top-1 left-1 bg-panel" onClick={() => viewer.current?.close()}>Close image</button>
+            <img src={assetUrl(exhibit.image.file)} alt={exhibit.title} className="block max-w-none" />
+          </dialog>
+        )}
         {exhibit.sketch && <Sketch sketch={exhibit.sketch} highlight={highlight} />}
       </div>
 
-      <div className="border-t border-rule px-3 py-2 font-type text-xs leading-snug text-paper-dim">
-        <p className="hidden text-paper sm:block">{exhibit.caption}</p>
+      <details className="max-h-[55%] shrink-0 overflow-auto border-t border-rule px-3 py-2 font-type text-xs leading-snug text-paper-dim">
+        <summary className="cursor-pointer text-paper hover:text-lamp">Caption &amp; sources{exhibit.afterTheFact && <span className="text-lamp"> (made afterwards)</span>}</summary>
+        <p className="mt-2 text-paper">{exhibit.caption}</p>
         {archival ? (
           <p className="sm:mt-1">
             {exhibit.dated}
@@ -109,7 +118,7 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
             <Cite briefing={briefing} ids={exhibit.sourceIds} className="ml-1" />
           </p>
         )}
-      </div>
+      </details>
     </figure>
   );
 }

@@ -51,6 +51,7 @@ interface Props {
   terrain?: Terrain | null;
   /** The place the chart is showing just now, marked on the locator. */
   subject?: GeoPoint;
+  onLocate?: (point: GeoPoint) => void;
   /** False where something the sentence names would lie under the locator: it stands down and only the scale stays. */
   locator?: boolean;
   className?: string;
@@ -64,7 +65,7 @@ export function locatorUseful(proj: Projection, view: View, clearW: number): boo
   return clearW * k * view.h * k < LOC.w * LOC.h * 0.42;
 }
 
-export function ChartFurniture({ base, proj, view, clearW, clearLeft = 0, terrain, subject, locator = true, className = '', style }: Props) {
+export function ChartFurniture({ base, proj, view, clearW, clearLeft = 0, terrain, subject, onLocate, locator = true, className = '', style }: Props) {
   const pxPerKm = proj.kmToPx(1, view);
   const [metric, imperial] = bars(pxPerKm, 84);
   const north = proj.northAt(view);
@@ -108,6 +109,20 @@ export function ChartFurniture({ base, proj, view, clearW, clearLeft = 0, terrai
   return (
     <div className={`hud-panel pointer-events-none shrink-0 font-type text-paper ${className}`} style={{ width: FURNITURE.w, ...style }} data-furniture="">
       {useful && (
+        <button type="button" disabled={!onLocate} aria-label="Pan on the overview map. Use arrow keys to move."
+          className="mx-auto block enabled:pointer-events-auto enabled:cursor-crosshair"
+          onPointerDown={e => e.stopPropagation()}
+          onClick={e => {
+            if (!e.detail) return onLocate?.(proj.unproject(LOC.w / 2, LOC.h / 2, sheet.whole));
+            const rect = e.currentTarget.getBoundingClientRect();
+            onLocate?.(proj.unproject(e.clientX - rect.left, e.clientY - rect.top, sheet.whole));
+          }}
+          onKeyDown={e => {
+            const step = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+            if (!step) return;
+            e.preventDefault();
+            onLocate?.(proj.unproject(cx + step[0]! * bw / 3, cy + step[1]! * bh / 3, sheet.whole));
+          }}>
         <svg width={LOC.w} height={LOC.h} className="mx-auto mt-1 block" role="img" aria-label="The whole theater, with the part of it now on the chart boxed.">
           <rect width={LOC.w} height={LOC.h} fill="var(--color-sea)" />
           {sheet.shelf && <path d={sheet.shelf} fill="var(--color-shelf)" />}
@@ -118,6 +133,7 @@ export function ChartFurniture({ base, proj, view, clearW, clearLeft = 0, terrai
           {at && <circle cx={at[0].toFixed(1)} cy={at[1].toFixed(1)} r="1.6" fill="var(--color-lamp)" />}
           <rect x="0.5" y="0.5" width={LOC.w - 1} height={LOC.h - 1} fill="none" stroke="#000" />
         </svg>
+        </button>
       )}
       <div className="flex items-center gap-1.5 px-1.5 py-1" title={trueAt ? `Scale true along ${trueAt}` : undefined}>
         <svg width="18" height="26" aria-label="North" role="img" className="shrink-0">

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { GeoPoint, MapState } from '../../../types/briefing';
-import { MAX_ZOOM, MIN_ZOOM, type Camera } from './projection';
+import { MAX_ZOOM, MIN_ZOOM, type Projection, type Camera } from './projection';
 
 interface CameraFrame {
   camera: Camera;
@@ -30,7 +30,7 @@ function prefersReducedMotion(): boolean {
  * change every frame); the first key after it is dropped flies on from it.
  * `maxZoom` is how close this chart may come (a theater fought over at beach scale sets its own).
  */
-export function useCamera(target: MapState, key: string, flightMs = FLIGHT_MS, hold?: Camera, maxZoom = MAX_ZOOM) {
+export function useCamera(target: MapState, key: string, proj: Projection, width: number, height: number, flightMs = FLIGHT_MS, hold?: Camera, maxZoom = MAX_ZOOM) {
   const clampZoom = (z: number) => Math.min(maxZoom, Math.max(MIN_ZOOM, z));
   const settle = (): CameraFrame => ({
     camera: { ...target.center, zoom: Math.min(maxZoom, Math.max(STAGED_MIN_ZOOM, target.zoom)) },
@@ -57,20 +57,33 @@ export function useCamera(target: MapState, key: string, flightMs = FLIGHT_MS, h
 
     const from = frameRef.current;
     const to = settle();
+    const view = proj.view(from.camera, width, height);
+    const [x, y] = proj.screen(to.camera, view);
+    const dx = x - width / 2, dy = y - height / 2;
+    const ratio = to.camera.zoom / from.camera.zoom;
+    const distance = Math.hypot(dx, dy) * Math.min(1, ratio) / Math.max(1, Math.min(width, height));
+    const [ax, ay] = proj.screen(from.cross, view);
+    const [bx, by] = proj.screen(to.cross, view);
+    const travel = Math.max(distance, Math.hypot(bx - ax, by - ay) / Math.max(1, Math.min(width, height)) * 0.5);
+    const change = Math.abs(Math.log(ratio));
+    if (travel < 0.002 && change < 0.002) return setFrame(to);
+    const duration = Math.min(flightMs + 500, 340 + 940 * Math.log1p(travel) + 480 * change);
     const t0 = performance.now();
     const step = (now: number) => {
-      const t = Math.min(1, (now - t0) / flightMs);
-      const tc = Math.min(1, (now - t0) / Math.min(CROSS_MS, flightMs * 0.6));
-      const e = ease(t);
+      const t = Math.min(1, (now - t0) / duration);
+      const tc = Math.min(1, (now - t0) / Math.min(CROSS_MS, duration * 0.68));
+      const e = t * t * (3 - 2 * t);
+      // As in replay, travel farther while pulled back. Interpolate in chart space even at the pole.
+      const pan = Math.abs(ratio - 1) < 1e-6 ? e : (1 - ratio ** -e) / (1 - 1 / ratio);
+      const lift = 4 * e * (1 - e) * Math.max(0, distance - 0.55) * 0.7;
       const ec = ease(tc);
-      setFrame({
+      setFrame(t === 1 ? to : {
         camera: {
-          lat: lerp(from.camera.lat, to.camera.lat, e),
-          lon: lerp(from.camera.lon, to.camera.lon, e),
-          zoom: Math.exp(lerp(Math.log(from.camera.zoom), Math.log(to.camera.zoom), e)),
+          ...proj.unproject(width / 2 + dx * pan, height / 2 + dy * pan, view),
+          zoom: Math.max(STAGED_MIN_ZOOM, from.camera.zoom * ratio ** e / (1 + lift)),
         },
-        cross: { lat: lerp(from.cross.lat, to.cross.lat, ec), lon: lerp(from.cross.lon, to.cross.lon, ec) },
-        locked: t >= 1,
+        cross: proj.unproject(lerp(ax, bx, ec), lerp(ay, by, ec), view),
+        locked: false,
       });
       if (t < 1) raf.current = requestAnimationFrame(step);
     };

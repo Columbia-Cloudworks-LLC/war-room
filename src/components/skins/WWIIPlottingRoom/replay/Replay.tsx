@@ -469,7 +469,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             </div>
             {/* A paper or a photograph laid beside the telling while this shot is told */}
             {exhibit && !before && (
-              <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto flex min-h-0 flex-1 items-start">
+              <div key={exhibit.exhibitId} className="replay-pop pointer-events-auto relative z-10 flex min-h-0 flex-1 items-start" onPointerDownCapture={clock.playing ? () => clock.pause() : undefined}>
                 <ExhibitCard briefing={briefing} exhibit={exhibit} />
               </div>
             )}
@@ -492,7 +492,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           </div>
         )}
         {!clock.playing && !ended && (
-          <button type="button" onClick={clock.play} className="absolute inset-0 grid cursor-pointer place-items-center bg-ink/25" aria-label="Play">
+          <button type="button" onClick={clock.play} className="absolute inset-0 grid cursor-pointer place-items-center bg-ink/15" style={{ paddingLeft: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined }} aria-label="Play">
             <span className="hud-panel grid h-16 w-16 place-items-center text-lamp">
               <svg width="26" height="26" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M4 2v12l10-6z" />

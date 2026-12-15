@@ -17,6 +17,23 @@ try {
     await click(/Play as French/);
     await page.getByRole('checkbox').uncheck();
     await click(/Begin the briefing/);
+    if (width < 540) {
+      await page.getByRole('separator').press('ArrowDown');
+      assert.equal(await page.getByRole('separator').getAttribute('aria-valuenow'), '47');
+      await click(/^Tools$/);
+    }
+    const layers = page.getByText('Layers', { exact: true });
+    await layers.click();
+    await click(/Save view/);
+    await click(/Remove view 1/);
+    await click(/Lift plots/);
+    await page.locator('[data-bare=true]').waitFor();
+    await click(/Restore plots/);
+    await click(/Lay the period map/);
+    await page.getByLabel('Period map opacity').fill('55');
+    await click(/Lay the period map/);
+    await click(/Terrain lens/);
+    await click(/Close lens/);
     await page.getByText(/Ask a follow-up/).first().click();
     await page.locator('details[open] .inquiry').first().click();
     await click(/^Reports/);
@@ -31,9 +48,19 @@ try {
     await click(/Review orders/);
     assert.ok(await confirm.isDisabled());
     await page.getByRole('radio').first().click();
+    await click(/Inspect map/);
+    await click(/Return to orders/);
+    assert.ok(await confirm.isEnabled());
     await confirm.click();
     await click(/^Debrief$/);
     await page.locator('dialog[open]').waitFor();
+    const papers = page.locator('dialog[open]');
+    await papers.getByRole('button', { name: 'Map', exact: true }).click();
+    const comparison = papers.getByLabel('Compare the two plots');
+    await comparison.fill('50');
+    await papers.getByText(/Intermediate positions/).waitFor();
+    await papers.getByRole('radio').first().click();
+    await page.waitForFunction(() => document.querySelector('dialog[open] input[type=range]')?.value === '0');
     assert.deepEqual(errors, []);
     console.log(width, 'passed');
     await page.close();

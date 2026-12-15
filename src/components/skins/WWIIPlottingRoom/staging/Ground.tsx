@@ -294,7 +294,12 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
         // Over shaded relief a contour is a quieter line: the shading already says where the ground rises, and a lone bright
         // contour across a plateau reads as a coast.
         const quiet = batch.kind === 'CONTOUR' && shade.length > 0 ? 0.55 : 1;
-        stroke(look.ink, look.alpha * linesAlpha * quiet, look.width, look.dash);
+        // Fine casing separates the main roads and river banks from the relief at reading scale.
+        const detail = Math.max(0, Math.min(1, Math.log2(zoom) / 2));
+        const main = batch.rank === 1 && (batch.kind === 'ROAD' || batch.kind === 'STREAM');
+        const width = look.width + (main ? detail * (batch.kind === 'STREAM' ? 1 : 0.45) : 0);
+        if (main && detail) stroke('sea', 0.72 * linesAlpha * detail, width + 1.8);
+        stroke(look.ink, look.alpha * linesAlpha * quiet, width, look.dash);
       }
     }
     ctx.globalAlpha = 1;

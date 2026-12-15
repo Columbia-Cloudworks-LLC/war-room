@@ -75,15 +75,30 @@ function useEased(target: number, ms = 350): number {
  * about must be on the chart, clear of the edges and of the exhibit tray.
  */
 function fitToStage(mapState: MapState, beat: Stage['beat'], features: readonly MapFeature[], proj: ReturnType<typeof createProjection>, w: number, h: number, plate: boolean): MapState {
-  if (!beat) return mapState;
+  if (w < 120 || h < 120) return mapState;
+  if (!beat) {
+    // An unvoiced overview should also protect nearby reports at the edges of the authored frame.
+    const v = proj.view({ ...mapState.center, zoom: mapState.zoom }, w, h);
+    const nearby = features.flatMap(f => {
+      if (!f.position || (f.overlays.length && !f.overlays.includes(mapState.overlayType))) return [];
+      const [x, y] = proj.screen(f.position, v);
+      return x >= -24 && y >= -24 && x <= w + 24 && y <= h + 24 ? [f.position] : [];
+    });
+    const room = Math.max(0.42, Math.min(1, ...[mapState.crosshairTarget, ...nearby].map(p => {
+      const [x, y] = proj.screen(p, v);
+      return Math.min((w / 2 - Math.min(92, w * 0.18)) / Math.max(1, Math.abs(x - w / 2)),
+        (h / 2 - Math.min(88, h * 0.21)) / Math.max(1, Math.abs(y - h / 2)));
+    })));
+    return room === 1 ? mapState : { ...mapState, zoom: mapState.zoom * room };
+  }
   const refs = [...gestureRefs(beat.gesture), ...(beat.focus ?? []).map((featureId) => ({ featureId }))];
   const points = refs.flatMap((r) => resolveRef(r, features)?.points ?? []);
   if (points.length === 0) return mapState;
   // Word that reached a place from a sender nobody names: keep what the node has plotted in view too, so the distance is felt.
   if (gestureChain(beat.gesture).some((g) => g.kind === 'SIGNAL' && g.refs.length === 1))
     for (const f of features) if (f.position && (f.overlays.length === 0 || f.overlays.includes(mapState.overlayType))) points.push(f.position);
-  const mx = Math.min(90, w * 0.2);
-  const my = Math.min(80, h * 0.2);
+  const mx = Math.min(108, w * 0.22);
+  const my = Math.min(100, h * 0.23);
   /** The view that holds every point with `top` px clear above them (the other edges keep their usual margins). */
   const fit = (top: number): MapState => {
     const v = proj.view({ ...mapState.center, zoom: mapState.zoom }, w, h);
@@ -168,10 +183,10 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // A new node flies the camera across the theater; a new sentence only shifts it.
   const hasPlate = !!corner;
   const target = useMemo(() => {
-    const fit = fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h, hasPlate);
+    const fit = !staging ? mapState : fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h, hasPlate);
     // On a polar sheet every longitude is written the way nearest the theater's middle, so a flight never swings round the Pole.
     return proj.curved ? { ...fit, center: proj.near(fit.center, base.origin), crosshairTarget: proj.near(fit.crosshairTarget, base.origin) } : fit;
-  }, [mapState, staging?.stage.beat, features, proj, base, size.w, size.h, padTarget, hasPlate]);
+  }, [mapState, !!staging, staging?.stage.beat, features, proj, base, size.w, size.h, padTarget, hasPlate]);
   // The opening frame follows its inset with an ease, so the chart re-settles as the room is laid out round it.
   const openLeft = useEased(opening?.left ?? 0, 500);
   const openBottom = useEased(opening?.bottom ?? 0, 500);
@@ -183,7 +198,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   useEffect(() => {
     lastScene.current = scene;
   }, [scene]);
-  const { frame, nudge, recentre } = useCamera(target, cameraKey, sameScene ? BEAT_FLIGHT_MS : NODE_FLIGHT_MS, hold, BASEMAPS[theaterId].maxZoom);
+  const { frame, nudge, recentre } = useCamera(target, cameraKey, proj, size.w - padTarget, size.h, sameScene ? BEAT_FLIGHT_MS : NODE_FLIGHT_MS, hold, BASEMAPS[theaterId].maxZoom);
   const terrain = useTerrain(theaterId);
   const morePlaces = usePlaces(theaterId);
 
@@ -200,6 +215,15 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         .sort((a, b) => (b.bounds.east - b.bounds.west) * (b.bounds.north - b.bounds.south) - (a.bounds.east - a.bounds.west) * (a.bounds.north - a.bounds.south)),
     [exhibits],
   );
+  const [toolsOpen, setToolsOpen] = useState(false);
+  const [bareAt, setBareAt] = useState<string>();
+  const page = cameraKey + ':' + staging?.stage.sentenceIndex;
+  const bare = !!staging && !opening && bareAt === page;
+  const [marks, setMarks] = useState<{ label: string; camera: typeof frame.camera }[]>([]);
+  const [magnify, setMagnify] = useState(false);
+  const [lens, setLens] = useState({ x: 0.5, y: 0.5 });
+  const compact = size.w < 540;
+  const [sheetOpacity, setSheetOpacity] = useState(92);
   const [pinned, setPinned] = useState(false);
   const underlays = useMemo(() => {
     const called = periodMaps.filter((m) => beat?.underlay?.includes(m.exhibit.exhibitId));
@@ -208,7 +232,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   }, [beat, periodMaps, pinned]);
   const underlay = underlays[0];
   // The terrain's lines fade out from under a period map, and back in when it is lifted.
-  const linesAlpha = useEased(underlay ? 0 : 1, 800);
+  const linesAlpha = useEased(underlay ? 1 - sheetOpacity / 100 : 1, 400);
   // Sheets stay mounted once shown, so they fade rather than pop.
   const [loaded, setLoaded] = useState<string[]>([]);
   const underlayIds = underlays.map((u) => u.exhibit.exhibitId);
@@ -259,12 +283,18 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const later = [window.setTimeout(hide, 350), window.setTimeout(hide, 1200)];
     return () => later.forEach((id) => window.clearTimeout(id));
   });
+  const moveLens = (e: React.PointerEvent) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    setLens({ x: (e.clientX - rect.left) / rect.width, y: (e.clientY - rect.top) / rect.height });
+  };
   const onPointerDown = (e: React.PointerEvent) => {
+    if (magnify) moveLens(e);
     drag.current = { x: e.clientX, y: e.clientY };
     (e.currentTarget as Element).setPointerCapture(e.pointerId);
   };
   const onPointerMove = (e: React.PointerEvent) => {
     if (!drag.current) return;
+    if (magnify) return moveLens(e);
     const dx = e.clientX - drag.current.x;
     const dy = e.clientY - drag.current.y;
     drag.current = { x: e.clientX, y: e.clientY };
@@ -295,6 +325,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const el = wrap.current;
     if (!el) return;
     const onWheel = (e: WheelEvent) => {
+      if (e.target instanceof Element && e.target.closest("details, figure")) return;
       // Trackpad pinch arrives as a wheel event with ctrlKey set, so it still zooms.
       if (scrollZoomRef.current === 'modifier' && !e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
@@ -338,7 +369,14 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   const locatorBox = { x0: 0, x1: FURNITURE.inset + FURNITURE.w + 6, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - FURNITURE.locatorH - 6, y1: size.h };
   const locator = !opening && size.w >= 540 && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
   if (!opening) taken.push(locator ? locatorBox : { ...locatorBox, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - 6 });
-  // By night or in half-light the room is darker round the lamp: the ground stands back, cooler, and the pool of light draws in.
+  if (!opening) {
+    taken.push(
+      { x0: size.w - (compact && !toolsOpen ? 68 : 100), x1: size.w, y0: 0, y1: compact && !toolsOpen ? 60 : 190 },
+      { x0: 0, x1: size.w, y0: size.h - 57, y1: size.h },
+    );
+
+    if (mapState.overlayType !== 'NONE') taken.push({ x0: 0, x1: Math.min(250, size.w * 0.65), y0: 0, y1: 48 });
+  }
   const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
   const dark = useEased(light === 'NIGHT' ? 1 : light === 'DUSK' ? 0.5 : 0, 1200);
   // The lamp is turned on what is being shown: its pool of light follows the pointer, most of the way.
@@ -463,11 +501,14 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       taken.push(turnedBox(spot.x, spot.y - 7, textWidth(spot.name, 10.5) + 6, 15, spot.angle));
     }
   }
+  const lensSize = Math.min(220, size.w * 0.43, size.h * 0.52);
+  const lx = lens.x * size.w, ly = lens.y * size.h;
   const featureProps = (f: MapFeature) => ({ onSheet: !!underlay, f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
 
   return (
     <div
       ref={wrap}
+      data-bare={bare}
       className={`relative h-full w-full min-w-0 cursor-grab overflow-hidden select-none active:cursor-grabbing ${scrollZoom === 'modifier' ? 'touch-pan-y' : 'touch-none'} ${opening ? 'pointer-events-none' : ''}`}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
@@ -509,8 +550,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
                   width={x.image!.width}
                   height={x.image!.height}
                   preserveAspectRatio="none"
-                  opacity={underlayIds.includes(x.exhibitId) ? 0.92 : 0}
-                  style={{ transition: 'opacity 0.9s', filter: 'sepia(0.35) brightness(0.66) contrast(1.12)' }}
+                  opacity={underlayIds.includes(x.exhibitId) ? sheetOpacity / 100 : 0}
+                  style={{ transition: 'opacity 0.35s', filter: 'sepia(0.35) brightness(0.66) contrast(1.12)' }}
                 />
               </g>
             ))}
@@ -587,7 +628,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
                 {p.name}
               </text>
             ) : (
-              <g key={p.id} data-town="" color="var(--color-paper)" fill="var(--color-paper)" opacity={p.kind === undefined || p.kind === 'CITY' || p.kind === 'TOWN' || p.kind === 'NAMED' ? 0.5 : 0.42}>
+              <g key={p.id} data-town="" color="var(--color-paper)" fill="var(--color-paper)" opacity={p.kind === undefined || p.kind === 'CITY' || p.kind === 'TOWN' || p.kind === 'NAMED' ? 0.63 : 0.45}>
                 <g transform={`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`}>
                   <PlaceMark kind={p.kind} />
                 </g>
@@ -597,6 +638,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           )}
         </g>
 
+        <g className="tracing">
         {/* Tidal shores, with the tide as the room had it: under the weather and the plots */}
         {!truth &&
           staging?.briefing.shores
@@ -606,13 +648,14 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         {/* Weather: over the ground and its names, under the plots */}
         {weather && <WeatherLayer key={weather.weatherId} picture={weather} hold={weatherCall?.frame} at={at} kmToPx={kmToPx} w={size.w} h={size.h} onFrame={setWeatherFrame} avoid={plotBoxes} maxX={size.w - pad} north={proj.northAt(view)} />}
 
+        <rect width={size.w} height={size.h} fill="url(#lamp)" pointerEvents="none" />
         {/* Plotted features for the active overlay */}
         <g key={mapState.overlayType} className="plot-in">
           {visible.map((f) => {
             const entry = corrected.get(f.featureId);
             if (!truth)
               return (
-                <g key={f.featureId} data-feature={f.featureId} opacity={(focus ? focus.has(f.featureId) : !past || pointedAt.has(f.featureId)) ? 1 : 0.42} style={{ transition: 'opacity 0.5s' }}>
+                <g key={f.featureId} data-feature={f.featureId} data-active={focus?.has(f.featureId) || pointedAt.has(f.featureId)} opacity={(focus ? focus.has(f.featureId) : !past || pointedAt.has(f.featureId)) ? 1 : 0.42} style={{ transition: 'opacity 0.5s' }}>
                   <title>{`${f.label}${f.allegiance === 'ENEMY' || f.confidence !== 'CONFIRMED' ? ` (${f.allegiance === 'ENEMY' ? `${(otherSide ?? staging?.briefing.otherSide ?? 'enemy').toLowerCase()}, ` : ''}${f.allegiance === 'NOTIONAL' ? 'notional' : CONFIDENCE_WORD[f.confidence]})` : ''}`}</title>
                   {focus?.has(f.featureId) && <FocusMark f={f} at={at} radiusPx={f.radiusKm ? kmToPx(f.radiusKm) : 0} />}
                   <Feature {...featureProps(f)} />
@@ -713,7 +756,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           </g>
         )}
 
-        <rect width={size.w} height={size.h} fill="url(#lamp)" pointerEvents="none" />
+
 
         {/* The advisor's hand: the mark for this sentence, and a fading trace of the one before */}
         {staging && !truth && (
@@ -736,12 +779,28 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
             {frame.locked && <circle key={cameraKey} r="15" strokeWidth="2" className="reticle-lock" />}
           </g>
         </g>
+        </g>
       </svg>
 
+      {magnify && !opening && (
+        <div className="pointer-events-none absolute overflow-hidden rounded-full ring-2 ring-lamp shadow-2xl"
+          style={{ width: lensSize, height: lensSize, left: lx - lensSize / 2, top: ly - lensSize / 2 }}>
+          <Ground base={base} proj={proj}
+            view={{ ...proj.unproject(lx, ly, view), w: lensSize, h: lensSize, s: view.s * 2 }}
+            w={lensSize} h={lensSize} zoom={frame.camera.zoom * 2} terrain={terrain} backdrop={backdrop}
+            coverage={coverage} graticule={graticule} looking={looking} linesAlpha={1} />
+          <span className="absolute inset-x-0 bottom-2 mx-auto w-fit bg-ink/80 px-2 font-type text-xs text-paper">2&times; terrain</span>
+        </div>
+      )}
+      {magnify && !opening && <button type="button" onPointerDown={e => e.stopPropagation()}
+        className="hud-panel absolute top-1/2 left-2 z-30 p-2 font-type text-xs text-lamp"
+        onClick={() => setMagnify(false)}>Close lens</button>}
+      {bare && <button type="button" className="hud-panel absolute top-3 left-3 z-30 p-2 font-type text-sm text-lamp"
+        onPointerDown={e => e.stopPropagation()} onClick={() => setBareAt(undefined)}>Restore plots</button>}
       {(() => {
         const overlay = (
           <>
-            {truth ? (t > 0.5 ? (truth.revealedLabel ?? 'What happened') : 'What we believed') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
+            {truth ? (t > 0 && t < 1 ? 'Comparing plots' : t > 0.5 ? (truth.revealedLabel ?? 'What happened') : 'What we believed') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
             {underlay && <span className="ml-2 font-type text-xs text-lamp">on the period map</span>}
           </>
         );
@@ -760,7 +819,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
       {/* Bottom left: the scale, north and the locator; beside them what the weather is and where the pointer rests */}
       <div className={`pointer-events-none absolute bottom-3 left-3 flex max-w-[78%] items-end gap-2 transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''}`}>
-        <ChartFurniture base={base} proj={proj} view={view} clearW={size.w - pad} terrain={terrain} subject={pointing ? frame.cross : undefined} locator={locator} />
+        <ChartFurniture base={base} proj={proj} view={view} clearW={size.w - pad} terrain={terrain} subject={pointing ? frame.cross : undefined} locator={locator} onLocate={p => nudge(c => ({ ...c, ...p }))} />
         <div className="flex min-w-0 flex-col items-start gap-1.5">
           {weather && <WeatherCaption picture={weather} frame={Math.min(weatherFrame, weather.frames.length - 1)} />}
           {shown && (
@@ -772,13 +831,34 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       </div>
 
       <div className={`hud-panel absolute right-3 flex flex-col font-type text-paper transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''} ${corner && bar ? 'top-11' : 'top-3'}`} onPointerDown={(e) => e.stopPropagation()}>
+        {compact && <button type="button" className="map-btn w-auto! px-2 text-xs!" aria-expanded={toolsOpen}
+          onClick={() => setToolsOpen(!toolsOpen)}>{toolsOpen ? 'Close' : 'Tools'}</button>}
+        {(!compact || toolsOpen) && <>
         <button type="button" className="map-btn w-auto!" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
         <button type="button" className="map-btn w-auto!" aria-label="Zoom out" onClick={() => zoomAbout(1 / 1.5)}>−</button>
         <button type="button" className="map-btn w-auto! px-2 text-xs!" aria-label="Return to the plotted target" title="Return to the plotted target" onClick={recentre}>Center</button>
-        {(periodMaps.length > 0 || (pictures && pictures.length > 0 && !truth)) && (
+        {(staging || periodMaps.length > 0 || (pictures && pictures.length > 0 && !truth)) && (
           <details className="relative">
             <summary className="cursor-pointer p-2 text-xs hover:text-lamp">Layers</summary>
-            <div className="hud-panel absolute top-0 right-full flex w-28 flex-col">
+            <div className="hud-panel absolute -top-20 right-full flex w-40 flex-col overflow-y-auto overscroll-contain [&>button]:shrink-0" style={{ maxHeight: Math.max(90, size.h - 85) }}>
+              {staging && <>
+                <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={magnify}
+                  onClick={e => {
+                    e.currentTarget.closest('details')?.removeAttribute('open');
+                    setToolsOpen(false);
+                    setMagnify(!magnify);
+                  }}>Terrain lens</button>
+                <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={bare}
+                  onClick={() => setBareAt(bare ? undefined : page)}>{bare ? 'Restore plots' : 'Lift plots'}</button>
+                <button type="button" className="map-btn w-auto! shrink-0 text-xs! disabled:opacity-50" disabled={marks.length >= 3}
+                  onClick={() => setMarks([...marks, { label: formatCoord(frame.camera), camera: frame.camera }])}>Save view ({marks.length}/3)</button>
+                {marks.map((m, i) => <div key={i} className="flex shrink-0 text-xs">
+                  <button type="button" className="min-w-0 flex-1 truncate p-1 text-left hover:text-lamp" title={m.label}
+                    onClick={() => nudge(() => m.camera)}>{i + 1}. {m.label}</button>
+                  <button type="button" className="p-2" aria-label={`Remove view ${i + 1}`}
+                    onClick={() => setMarks(marks.filter(x => x !== m))}>&times;</button>
+                </div>)}
+              </>}
               {periodMaps.length > 0 && (
                 <button
                   type="button"
@@ -791,6 +871,9 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
                   Period map
                 </button>
               )}
+              {underlay && <label className="p-2 text-xs">Map {sheetOpacity}%
+                <input aria-label="Period map opacity" type="range" className="w-full accent-lamp" min="5" max="100" value={sheetOpacity} onChange={e => setSheetOpacity(e.currentTarget.valueAsNumber)} />
+              </label>}
               {pictures && pictures.length > 0 && !truth && (
                 <button
                   type="button"
@@ -806,6 +889,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
             </div>
           </details>
         )}
+        </>}
       </div>
 
       {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}

@@ -72,7 +72,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
   // What the advisor is showing: the sentence being spoken, or one the user has picked to look at again.
   const [picked, setPicked] = useState<{ nodeId: string; index: number } | null>(null);
   const activeSentence = narration.speaking ? narration.sentenceIndex : picked?.nodeId === node.nodeId ? picked.index : -1;
-  const stage = useMemo(() => stageFor(node, phase === 'BRIEFING' ? activeSentence : -1, briefing.mapFeatures), [node, phase, activeSentence, briefing.mapFeatures]);
+  const stage = useMemo(() => stageFor(node, activeSentence, briefing.mapFeatures), [node, activeSentence, briefing.mapFeatures]);
   const pickSentence = (index: number) => {
     stop();
     setPicked((p) => (p?.nodeId === node.nodeId && p.index === index ? null : { nodeId: node.nodeId, index }));
@@ -99,7 +99,10 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
 
   const reports = useRef<HTMLDialogElement>(null);
   const [mapOnly, setMapOnly] = useState(false);
-  const reading = laidOut && !mapOnly;
+  const [split, setSplit] = useState(42);
+  const [inspect, setInspect] = useState(false);
+  const inspecting = phase === 'GATE' && inspect;
+  const reading = laidOut && !mapOnly && !inspecting;
   const restart = () => {
     setMapOnly(false);
     setPicked(null);
@@ -111,9 +114,10 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
     <div className="relative flex h-dvh flex-col bg-ink text-paper">
 
       {/* Chart and transcript share the room by flex-grow, so the transcript can slide in: from the right on a wide screen, from below on a narrow one. */}
-      <main inert={phase !== "BRIEFING" || !laidOut} className="flex min-h-0 flex-1 flex-col lg:flex-row">
+      <main inert={(phase !== "BRIEFING" && !inspecting) || !laidOut} className="flex min-h-0 flex-1 flex-col lg:flex-row">
         <div
-          className={`min-h-0 min-w-0 shrink-0 basis-[42dvh] border-rule transition-[flex-grow] duration-500 ease-in-out motion-reduce:transition-none lg:shrink lg:basis-0 lg:grow-[1.6] ${
+          style={{ '--split': `${split}dvh` } as React.CSSProperties}
+          className={`min-h-0 min-w-0 shrink-0 basis-[var(--split)] border-rule transition-[flex-grow] duration-500 ease-in-out motion-reduce:transition-none lg:shrink lg:basis-0 lg:grow-[1.6] ${
             reading ? 'grow-0 border-b lg:border-r lg:border-b-0' : 'grow'
           }`}
         >
@@ -121,6 +125,21 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
             opening={entered ? undefined : laidOut ? NO_INSET : dockInset(wide)}
           />
         </div>
+        {reading && <div role="separator" aria-orientation="horizontal" aria-label="Resize map" tabIndex={0}
+          aria-valuemin={30} aria-valuemax={65} aria-valuenow={split}
+          className="grid h-5 shrink-0 touch-none cursor-row-resize place-items-center bg-panel lg:hidden"
+          onPointerDown={e => e.currentTarget.setPointerCapture(e.pointerId)}
+          onPointerMove={e => {
+            if (e.currentTarget.hasPointerCapture(e.pointerId))
+              setSplit(Math.min(65, Math.max(30, Math.round(100 * e.clientY / window.innerHeight))));
+          }}
+          onKeyDown={e => {
+            if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+            e.preventDefault();
+            setSplit(Math.min(65, Math.max(30, split + (e.key === 'ArrowUp' ? -5 : 5))));
+          }}>
+          <span className="h-1 w-10 rounded-full bg-paper-dim/60" />
+        </div>}
         <div
           inert={!reading}
           className={`flex min-h-0 min-w-0 basis-0 overflow-hidden transition-[flex-grow,min-width] duration-500 ease-in-out motion-reduce:transition-none ${reading ? 'grow lg:min-w-[22rem] lg:max-w-[28rem]' : 'grow-0'}`}
@@ -167,7 +186,11 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
             <button className="room-btn" aria-haspopup="dialog" onClick={() => reports.current?.showModal()}>
               Reports <span className="hidden sm:inline">{player.heard.size}/{total}</span>
             </button>
-            <button className="order-btn ml-auto" onClick={player.openGate}>
+            <button className="order-btn ml-auto" onClick={() => {
+              setInspect(false);
+              if (narration.speaking) setPicked({ nodeId: node.nodeId, index: activeSentence });
+              player.openGate();
+            }}>
               {player.committed ? 'See outcome' : 'Review orders'}
             </button>
           </footer>
@@ -219,6 +242,8 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
         <DecisionGate
           briefing={briefing}
           gate={briefing.decisionGate}
+          inspecting={inspecting}
+          onInspect={setInspect}
           committed={player.committed}
           heardCount={player.heard.size}
           totalCount={total}

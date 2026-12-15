@@ -48,13 +48,14 @@ const REVEAL_MS = 1100;
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
 /** 0 = as believed, 1 = as it was. Eased; jumps when reduced motion is set. */
-export function useReveal(revealed: boolean): number {
-  const [t, setT] = useState(revealed ? 1 : 0);
+export function useReveal() {
+  const [t, setT] = useState(0);
+  const [target, setTarget] = useState<number | null>(null);
   const tRef = useRef(t);
   tRef.current = t;
 
   useEffect(() => {
-    const target = revealed ? 1 : 0;
+    if (target === null) return;
     if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return setT(target);
     const from = tRef.current;
     if (from === target) return;
@@ -68,9 +69,12 @@ export function useReveal(revealed: boolean): number {
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [revealed]);
+  }, [target]);
 
-  return t;
+  return { t, target, setTarget, scrub(value: number) {
+    setTarget(null);
+    setT(value);
+  } };
 }
 
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;

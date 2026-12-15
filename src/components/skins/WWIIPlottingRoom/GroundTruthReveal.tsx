@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import type { FactionBriefing, GroundTruthMap } from '../../../types/briefing';
 import { Cite, InferenceMark } from './Citations';
 import { TRUTH_LABEL, truthEntries, useReveal, type TruthKind } from './groundTruth';
@@ -19,17 +19,17 @@ const KIND_COLOR: Record<TruthKind, string> = {
 
 /** The briefing's own chart, redrawn with hindsight at the flick of a switch. */
 export function GroundTruthReveal({ briefing, truth }: Props) {
-  const [revealed, setRevealed] = useState(false);
-  const t = useReveal(revealed);
+  const { t, target, setTarget, scrub } = useReveal();
+  const revealed = (target ?? t) > 0;
   const entries = useMemo(() => truthEntries(briefing.mapFeatures, truth), [briefing.mapFeatures, truth]);
 
   const option = (value: boolean, text: string) => (
     <button
       type="button"
       role="radio"
-      aria-checked={revealed === value}
-      onClick={() => setRevealed(value)}
-      className={`min-h-11 flex-1 cursor-pointer px-3 py-1.5 font-type text-sm transition-colors sm:flex-auto ${revealed === value ? 'bg-lamp text-ink' : 'text-paper-dim hover:text-paper'}`}
+      aria-checked={(target ?? t) === Number(value)}
+      onClick={() => setTarget(Number(value))}
+      className={`min-h-11 flex-1 cursor-pointer px-3 py-1.5 font-type text-sm transition-colors sm:flex-auto ${(target ?? t) === Number(value) ? 'bg-lamp text-ink' : 'text-paper-dim hover:text-paper'}`}
     >
       {text}
     </button>
@@ -58,6 +58,10 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
           scrollZoom="modifier"
         />
       </div>
+      <input className="mt-3 block w-full cursor-ew-resize accent-lamp" type="range" min="0" max="100"
+        aria-label="Compare the two plots" aria-valuetext={`${Math.round(t * 100)}% of comparison`}
+        value={Math.round(t * 100)} onChange={e => scrub(e.currentTarget.valueAsNumber / 100)} />
+      {t > 0 && t < 1 && <p className="font-type text-xs text-lamp">Comparing plots. Intermediate positions illustrate the correction, not a route.</p>}
       <p className="mt-1.5 font-type text-xs text-paper-dim">
         {revealed ? 'Numbers match the notes below. Arrows point off the chart.' : 'Switch views to see the numbered corrections.'}
         {' '}Drag to pan. Use + and − to zoom.
