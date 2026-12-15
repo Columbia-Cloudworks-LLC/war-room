@@ -69,6 +69,20 @@ try {
     console.log(width, 'passed');
     await page.close();
   }
+  // Both the desk and the chart must pause for keyboard and pointer inspection.
+  const replay = await browser.newPage({ viewport: { width: 1280, height: 800 }, reducedMotion: 'reduce' });
+  for (const [battle, shot] of [['nagasaki_1945', 1], ['hiroshima_1945', 21]]) {
+    await replay.goto(new URL(`?battle=${battle}&faction=american&replay=1&shot=${shot}&voice=0`, url).href);
+    const image = replay.getByTitle('Make larger').first();
+    await image.waitFor();
+    await replay.getByRole('button', { name: 'Play', exact: true }).first().click();
+    await replay.getByRole('button', { name: 'Pause', exact: true }).waitFor();
+    if (battle === 'nagasaki_1945') await image.press('Enter');
+    else await image.click();
+    await replay.getByRole('button', { name: 'Close image' }).click();
+    await replay.getByRole('button', { name: 'Play', exact: true }).first().waitFor();
+    console.log(battle, 'image inspection passed');
+  }
 } finally {
   await browser.close();
 }

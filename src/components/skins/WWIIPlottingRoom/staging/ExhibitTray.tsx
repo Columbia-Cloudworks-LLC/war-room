@@ -59,7 +59,7 @@ export function ExhibitTray({ briefing, shown, width }: Props) {
 }
 
 /** One exhibit as the table shows it: the image or the slip, its caption, date, credit and licence. */
-export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge }: { briefing: FactionBriefing; exhibit: Exhibit; highlight?: number[]; large?: boolean; onToggleLarge?: () => void }) {
+export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge, onInspect }: { onInspect?: () => void; briefing: FactionBriefing; exhibit: Exhibit; highlight?: number[]; large?: boolean; onToggleLarge?: () => void }) {
   const viewer = useRef<HTMLDialogElement>(null);
   const archival = exhibit.provenance === 'ARCHIVAL';
   return (
@@ -71,7 +71,11 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
 
       <div className="min-h-0 flex-1 overflow-auto">
         {exhibit.image && (
-          <button type="button" className="block w-full cursor-zoom-in bg-black" onClick={onToggleLarge ?? (() => viewer.current?.showModal())} title={large ? 'Make smaller' : 'Make larger'} style={{ cursor: large ? 'zoom-out' : 'zoom-in' }}>
+          <button type="button" className="block w-full cursor-zoom-in bg-black" onClick={() => {
+            onInspect?.();
+            if (onToggleLarge) onToggleLarge();
+            else viewer.current?.showModal();
+          }} title={large ? 'Make smaller' : 'Make larger'} style={{ cursor: large ? 'zoom-out' : 'zoom-in' }}>
             <img
               src={assetUrl(exhibit.image.file)}
               width={exhibit.image.width}
@@ -94,7 +98,7 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
       </div>
 
       <details className="max-h-[55%] shrink-0 overflow-auto border-t border-rule px-3 py-2 font-type text-xs leading-snug text-paper-dim">
-        <summary className="cursor-pointer text-paper hover:text-lamp">Caption &amp; sources{exhibit.afterTheFact && <span className="text-lamp"> (made afterwards)</span>}</summary>
+        <summary onClick={onInspect} className="cursor-pointer text-paper hover:text-lamp">Caption &amp; sources{exhibit.afterTheFact && <span className="text-lamp"> (made afterwards)</span>}</summary>
         <p className="mt-2 text-paper">{exhibit.caption}</p>
         {archival ? (
           <p className="sm:mt-1">
