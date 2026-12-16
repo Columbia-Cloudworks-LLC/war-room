@@ -23,7 +23,7 @@ import { useReplayClock } from './useReplayClock';
 
 interface Props {
   paired?: boolean;
-  journal?: boolean;
+  journal?: string;
   briefing: FactionBriefing;
   replay: ReplayData;
   casting: Casting;
@@ -414,7 +414,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
               Debrief
             </button>
-            {journal ? <button type="button" className="room-btn" onClick={onReturn}>Expedition journal</button> : <>
+            {journal ? <button type="button" className="room-btn" onClick={onReturn}>{journal}</button> : <>
             <button type="button" className="room-btn" aria-label={paired ? 'Compare orders' : 'Back to briefing'} onClick={onReturn}>
               {paired ? 'Compare orders' : 'Briefing'}
             </button>

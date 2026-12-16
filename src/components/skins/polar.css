@@ -1,4 +1,4 @@
-.polar {
+.polar, .journal {
   --color-ink: #0e2230;
   --color-panel: #183545;
   --color-rule: #456373;
@@ -14,18 +14,23 @@
     repeating-linear-gradient(0deg,#030f1c18 0 1px,transparent 1px 3px);
   color: var(--color-paper);
 }
-.expedition-cover {
+.campaign-cover {
   width: 100%;
   border: 1px solid #7894a2;
   text-align: left;
   color: #f6f2dd;
   cursor: pointer;
-  padding: 1.15rem 1.5rem;
-  background: linear-gradient(90deg, #092030 2%, #112a3bec 38%, #10293555),
-    url('/exhibits/terra_nova_1912/man-hauling-1911.jpg') 50% 55% / cover;
+  padding: .8rem;
+  background-position: center;
+  background-size: cover;
   text-shadow: 0 1px 4px #071726;
 }
-.expedition-cover:hover { border-color: var(--color-lamp); }
+.campaign-cover:first-child { grid-column: 1 / -1; }
+.campaign-cover:hover { border-color: var(--color-lamp); }
+.journal[data-campaign="verdun"] { --cloth: #454e41; }
+.journal[data-campaign="stalingrad"] { --cloth: #553936; }
+.journal[data-campaign="emu-war"] { --cloth: #62512e; }
+.journal[data-campaign="guadalcanal"] { --cloth: #1d4b47; }
 .journal {
   background: var(--canvas), radial-gradient(ellipse at 16% 15%, #425d67, transparent 66%), #0f2431;
 }
@@ -37,7 +42,7 @@
 }
 .journal-cover, .journal-page { padding: clamp(1.5rem, 4vw, 3.4rem); }
 .journal-cover {
-  background: var(--canvas), linear-gradient(90deg, #0618234d, transparent 5% 94%, #0004), #183746;
+  background: var(--canvas), linear-gradient(90deg, #0618234d, transparent 5% 94%, #0004), var(--cloth, #183746);
   outline: 1px solid #d5bb815c;
   outline-offset: -12px;
 }

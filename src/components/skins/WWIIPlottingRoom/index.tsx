@@ -302,7 +302,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
             </div>
             <p className="my-5 border-l-2 border-lamp pl-4 font-slab text-xl leading-snug">{briefing.decisionGate.prompt}</p>
             <p className="font-type text-sm leading-relaxed">Read the reports and ask follow-up questions. The map shows only what your side believes. Review your options before you commit.</p>
-            <details className="desk-details mt-5"><summary>{chapter ? 'Expedition party' : 'Briefing notes'}</summary>
+            <details className="desk-details mt-5"><summary>{chapter ? 'Briefing participants' : 'Briefing notes'}</summary>
             <ul className="mt-4 space-y-1 font-type text-sm text-paper-dim">
               {briefing.advisors.filter((a) => !a.document).map((a) => (
                 <li key={a.role} className="flex items-baseline gap-2">

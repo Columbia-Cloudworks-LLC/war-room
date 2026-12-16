@@ -41,16 +41,26 @@ account, and no API key is needed to use it.
 
 ### Campaign Mode
 
-Choose **Scott's Last Expedition** from the scenario screen or open
-`?campaign=terra-nova`. Play the three decisions in sequence, from Camp 55
-through Mount Buckley to the Barrier. Each confirmed order is saved in
-this browser. Reopening the campaign returns to the journal. A chapter
-left before confirmation starts again at its opening briefing.
+Choose a campaign from the scenario screen or open its direct link.
 
-The journal follows the documented expedition, even if your orders differ
-from Scott's. Replays cover later events, so all three open together in
-the final retrospective. Playing any chapter on its own gives an immediate
-replay and leaves the journal untouched.
+| Campaign | Chapters | Link |
+| --- | ---: | --- |
+| Scott's Last Expedition | 3 | `?campaign=terra-nova` |
+| Verdun | 3 | `?campaign=verdun` |
+| The Emu War | 2 | `?campaign=emu-war` |
+| Guadalcanal | 4 | `?campaign=guadalcanal` |
+| Stalingrad, including Operation Blue and Operation Uranus | 7 | `?campaign=stalingrad` |
+
+Each journal saves confirmed orders separately in this browser. A briefing
+left before confirmation starts again at its opening. The journal follows
+the historical record even if your orders differ. Full replays and reports
+open in the retrospective to avoid revealing later events. Standalone play
+gives an immediate replay and leaves campaign progress untouched.
+
+At Guadalcanal you can start each chapter on either side. After your first
+order, **Take the other chair** to compare both choices, **Finish with one
+order** to advance, or **Save for later** to leave the first order sealed.
+Reopen the journal to resume. Both orders count as one chapter.
 
 ### Across the Lines
 
@@ -120,6 +130,8 @@ With the dev server running, `node scripts/check-across.mjs` exercises both
 starting sides of each paired decision in Playwright Chromium.
 `node scripts/check-campaign.mjs` checks the expedition journal, saved
 orders, retrospective and standalone play at desktop and phone widths.
+`node scripts/check-campaigns.mjs` runs the other four campaigns, including
+Guadalcanal's two starting perspectives and interrupted handoffs.
 
 Narration uses the browser's built-in speech synthesis, so the voices depend
 on your browser and operating system. Chrome and Edge on a desktop give the

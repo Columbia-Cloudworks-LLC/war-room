@@ -21,14 +21,14 @@ try {
       await snapshot('journal' + count);
     };
     await page.goto(base);
-    await click(/Campaign · 3 chapters/);
+    await click(/Campaign · 3 chapters Scott/);
     await checkBook(0);
     for (let i = 0; i < 3; i++) {
       if (i === 1) {
         await page.reload();
         await checkBook(1);
         await click(/Scenarios/);
-        await click(/Campaign · 3 chapters/);
+        await click(/Campaign · 3 chapters Scott/);
         await checkBook(1);
       }
       await click(/Jump to chapter/);

@@ -65,7 +65,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
                 ← Back to briefing
               </button>
               <span className="font-type text-xs text-paper-dim">
-                {chapter ? `${chapter} · Your order will be recorded in the expedition journal.`
+                {chapter ? `${chapter} · Your order will be sealed in the journal.`
                   : paired ? 'Final choice. Your order will be sealed.'
                   : briefing.replay ? 'Final choice. The replay shows what happened in history.'
                   : 'Final choice. The debrief follows.'}

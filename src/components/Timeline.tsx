@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { loadBriefing } from '../lib/corpus';
-import { expedition } from '../lib/campaigns';
+import { campaigns, type Campaign } from '../lib/campaigns';
 import type { BattleManifest, BattleSide, HistoricalConfidenceTier, TheaterId } from '../types/briefing';
 import { AtlasMap, type AtlasDetail, type AtlasInset, type AtlasTarget, type GeoRect } from './atlas/AtlasMap';
 import { FlagBand } from './FlagBand';
@@ -100,7 +100,7 @@ function dayLabel(iso: string): string {
 }
 
 interface TimelineProps {
-  onCampaign(): void;
+  onCampaign(campaign: Campaign): void;
   manifest: BattleManifest[];
   onChoose: (battleId: string, factionId: string) => void;
   /** The briefing just left: the chart opens on its map instead of the world. Read once, on mount. */
@@ -214,10 +214,15 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
               <span className="order-btn mt-5 inline-block">Choose your side →</span>
             </button>
           )}
-          {!docked && !query && <button type="button" className="expedition-cover mt-4" onClick={onCampaign}>
-            <span className="block font-type text-xs uppercase tracking-widest">Campaign · 3 chapters</span>
-            <span className="mt-1 block font-slab text-2xl">{expedition.title} →</span>
-          </button>}
+          {!docked && !query && <section aria-label="Campaigns" className="mt-5 grid grid-cols-2 gap-2">
+            {campaigns.map(c => (
+              <button key={c.id} type="button" className="campaign-cover" onClick={() => onCampaign(c)}
+                style={{ backgroundImage: `linear-gradient(95deg,#071b29f5,#10293599),url("${import.meta.env.BASE_URL}exhibits/${c.cover}")` }}>
+                <span className="block font-type text-xs text-lamp">Campaign · {c.chapters.length} chapters</span>
+                <span className="mt-1 block font-slab text-lg leading-tight">{c.title} →</span>
+              </button>
+            ))}
+          </section>}
           <label className="mt-6 block font-slab text-lg">Browse scenarios
             <input type="search" className="mt-2 block w-full rounded-sm border border-paper-dim/50 bg-ink px-3 py-2 font-type text-sm placeholder:text-paper-dim" placeholder="Search by name, year or side" value={query}
               onChange={(e) => { setQuery(e.target.value); setOpenId(null); }} disabled={!!pick} />
@@ -229,6 +234,7 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
           {visible.map((battle, i) => {
             const isOpen = battle.battleId === openId;
             const sides = battle.availableFactions;
+            const campaign = campaigns.find(c => c.chapters.some(entry => entry.battleId === battle.battleId));
             const year = parseDate(battle.date).year;
             // A year is printed once, at its first battle, so a busy year reads as one group on the rail.
             const prev = visible[i - 1];
@@ -303,8 +309,7 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
                         })}
                       </div>
                       <p className="mt-2 font-type text-xs text-paper-dim">{tier.label}</p>
-                      {sides.some(side => expedition.chapters.some(c => c.file === side.briefingFile)) &&
-                        <button className="room-btn mt-3" disabled={!!pick} onClick={onCampaign}>Open expedition campaign →</button>}
+                      {campaign && <button className="room-btn mt-3" disabled={!!pick} onClick={() => onCampaign(campaign)}>Open campaign · {campaign.title} →</button>}
                     </div>
                   )}
                 </div>
