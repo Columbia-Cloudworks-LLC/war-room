@@ -15,13 +15,15 @@ interface Props {
   shown: { exhibit: Exhibit; highlight?: number[] } | undefined;
   /** Width in CSS pixels the tray may take. */
   width: number;
+  /** With too little space beside the map, read the exhibit in a dialog. */
+  onDismiss?(): void;
 }
 
 const EXIT_MS = 320;
 const KIND_LABEL: Record<Exhibit['kind'], string> = { PHOTOGRAPH: 'Photograph', MAP: 'Map', DOCUMENT: 'Paper', SKETCH: 'Sketch' };
 export const assetUrl = (file: string) => `${import.meta.env.BASE_URL}${file}`;
 
-export function ExhibitTray({ briefing, shown, width }: Props) {
+export function ExhibitTray({ briefing, shown, width, onDismiss }: Props) {
   // Keep the outgoing exhibit mounted long enough to slide away.
   const [leaving, setLeaving] = useState<Exhibit | undefined>();
   const [current, setCurrent] = useState(shown?.exhibit);
@@ -37,10 +39,11 @@ export function ExhibitTray({ briefing, shown, width }: Props) {
     return () => window.clearTimeout(id);
   }, [leaving]);
 
+  if (onDismiss) return shown && <ExhibitDialog briefing={briefing} shown={shown} close={onDismiss} />;
   if (!shown && !leaving) return null;
   return (
     <div
-      className="pointer-events-none absolute top-10 right-14 bottom-2 z-10 flex items-center justify-end sm:top-12 sm:bottom-10"
+      className="pointer-events-none absolute top-16 right-4 bottom-16 z-10 flex items-center justify-end"
       style={{ width: large ? 'calc(100% - 5rem)' : width, transition: 'width 0.3s ease' }}
       onPointerDown={(e) => e.stopPropagation()}
     >
@@ -55,6 +58,28 @@ export function ExhibitTray({ briefing, shown, width }: Props) {
         </div>
       )}
     </div>
+  );
+}
+
+function ExhibitDialog({ briefing, shown, close }: {
+  briefing: FactionBriefing;
+  shown: NonNullable<Props['shown']>;
+  close(): void;
+}) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const dialog = ref.current!;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
+  return (
+    <dialog ref={ref} aria-label={shown.exhibit.title} onCancel={close} onPointerDown={e => e.stopPropagation()}
+      className="m-auto max-h-[94dvh] w-[min(95vw,32rem)] max-w-none bg-panel text-paper backdrop:bg-ink/80">
+      <div className="flex justify-end"><button className="room-btn m-2" onClick={close}>Close exhibit</button></div>
+      <div className="flex max-h-[calc(94dvh-4rem)] flex-col overflow-auto">
+        <ExhibitCard briefing={briefing} {...shown} />
+      </div>
+    </dialog>
   );
 }
 

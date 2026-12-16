@@ -75,17 +75,17 @@ export function GroundTruthReveal({ briefing, truth }: Props) {
               <span className="mt-0.5 grid h-5 w-5 place-items-center rounded-full bg-lamp text-xs font-bold text-ink" aria-hidden="true">
                 {e.n}
               </span>
-              <div>
-                <span className="text-paper">{e.feature.label}</span>
+              <details>
+                <summary className="cursor-pointer"><span className="text-paper">{e.feature.label}</span>
                 <span className="ml-2 font-slab text-xs" style={{ color: KIND_COLOR[e.kind] }}>
                   {TRUTH_LABEL[e.kind]}
-                </span>
+                </span></summary>
                 <p className="text-paper-dim">
                   {e.note}
                   <Cite briefing={briefing} ids={e.sourceIds} />
                   <InferenceMark inference={e.inference} className="ml-2" />
                 </p>
-              </div>
+              </details>
             </li>
           ))}
         </ol>

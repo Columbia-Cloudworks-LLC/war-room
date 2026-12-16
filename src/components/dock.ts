@@ -9,7 +9,7 @@ import { useSyncExternalStore } from 'react';
 
 /** Width of the docked panel, and how much of a narrow screen it takes from the bottom. */
 export const PANEL_PX = 384;
-export const SHEET_FRACTION = 0.45;
+export const SHEET_FRACTION = 0.56;
 
 /** How much of the chart a docked panel covers: px from the left, fraction of the height from the bottom. */
 export interface DockInset {

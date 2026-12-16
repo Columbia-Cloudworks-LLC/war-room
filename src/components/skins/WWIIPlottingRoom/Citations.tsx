@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { FactionBriefing, Inference, InferenceSource, SourceKind } from '../../../types/briefing';
 
 const KIND_LABEL: Record<SourceKind, string> = {
@@ -36,26 +37,38 @@ export function InferenceMark({ inference, className = '' }: { inference: Infere
   );
 }
 
-/** Bracketed source numbers, numbered by position in `briefing.sources` so they match the full list. */
-export function Cite({ briefing, ids, className = '' }: { briefing: FactionBriefing; ids: string[]; className?: string }) {
+/** Group citations in prose. In a dedicated Sources disclosure the list is already open. */
+export function Cite({ briefing, ids, className = '', list = false }: {
+  briefing: FactionBriefing;
+  ids: string[];
+  className?: string;
+  list?: boolean;
+}) {
+  const [expanded, setExpanded] = useState(false);
   const refs = ids
     .map((id) => ({ n: briefing.sources.findIndex((s) => s.sourceId === id) + 1, source: briefing.sources.find((s) => s.sourceId === id) }))
     .filter((r): r is { n: number; source: FactionBriefing['sources'][number] } => !!r.source)
     .sort((a, b) => a.n - b.n);
   if (refs.length === 0) return null;
+  const grouped = !list && refs.length > 1;
+  const named = list || grouped;
   return (
-    <span className={`font-type text-xs whitespace-nowrap text-paper-dim ${className}`}>
-      {refs.map(({ n, source }) => (
+    <span className={`font-type text-xs text-paper-dim ${className}`}>
+      {grouped && <button type="button" className="citation-toggle" aria-expanded={expanded}
+        onClick={() => setExpanded(!expanded)}>
+        Sources ({refs.length}) <span aria-hidden>{expanded ? '▴' : '▾'}</span>
+      </button>}
+      {(!grouped || expanded) && refs.map(({ n, source }) => (
         <a
           key={source.sourceId}
           href={source.url}
           target="_blank"
           rel="noreferrer"
-          className="cite"
+          className={named ? "cite cite-title" : "cite whitespace-nowrap"}
           title={`${source.title}, ${source.publisher}`}
           aria-label={`Source ${n}: ${source.title}, ${source.publisher} (opens in a new tab)`}
         >
-          [{n}]
+          [{n}]{named && ` ${source.title} · ${source.publisher}`}
         </a>
       ))}
     </span>

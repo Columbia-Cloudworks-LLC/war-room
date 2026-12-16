@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import regionUrl from './region.json?url';
 import worldJson from './world.json';
 
@@ -55,6 +55,7 @@ interface AtlasMapProps {
   markers: AtlasMarker[];
   activeId: string | null;
   hoverId: string | null;
+  onGroup(ids: string[]): void;
   /** Called once the camera has settled on `target`. */
   onArrive?: (target: AtlasTarget) => void;
 }
@@ -68,8 +69,8 @@ const BETWEEN_STEPS_MS = 500;
 const FLY_OUT_MS = { perStop: 210, min: 600, max: 1700 };
 const REVEAL_MS = 180;
 
-/** The world as framed at rest (the land data stops short of Antarctica). */
-const WORLD: GeoRect = { west: -180, east: 180, south: -58, north: 84 };
+/** Include the expedition markers near the South Pole. */
+const WORLD: GeoRect = { west: -180, east: 180, south: -94, north: 84 };
 const GRATICULE_STEPS = [0.1, 0.25, 0.5, 1, 2, 5, 10, 15, 30];
 
 interface Cam {
@@ -198,7 +199,40 @@ function between(wide: Cam, close: Cam, u: number, stage: Stage): Cam {
   return { lon: close.lon - ox / (k * s), lat: close.lat - oy / s, h, k };
 }
 
-export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }: AtlasMapProps) {
+// Group screen positions, so nearby decisions share a single usable target
+// on small charts and separate naturally on a wider or closer view.
+function clusterMarkers(markers: AtlasMarker[], cam: Cam, stage: Stage) {
+  const scale = stage.h / cam.h;
+  const groups = markers.map(m => ({
+    x: stage.x + stage.w / 2 + (m.lon - cam.lon) * cam.k * scale,
+    y: stage.y + stage.h / 2 - (m.lat - cam.lat) * scale,
+    items: [m],
+  })).filter(p => p.x >= stage.x && p.y >= stage.y && p.x < stage.x + stage.w && p.y < stage.y + stage.h);
+  for (const p of groups) {
+    p.x = clamp(p.x, stage.x + 23, stage.x + stage.w - 23);
+    p.y = clamp(p.y, stage.y + 23, stage.y + stage.h - 23);
+  }
+  for (;;) {
+    let nearest = 44;
+    let pair: [number, number] | undefined;
+    groups.forEach((a, i) => {
+      for (let j = i + 1; j < groups.length; ++j) {
+        const b = groups[j]!;
+        const distance = Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y));
+        if (distance < nearest) { pair = [i, j]; nearest = distance; }
+      }
+    });
+    if (!pair) return groups;
+    const a = groups[pair[0]]!;
+    const b = groups.splice(pair[1], 1)[0]!;
+    a.items.push(...b.items);
+    a.x = lerp(a.x, b.x, b.items.length / a.items.length);
+    a.y = lerp(a.y, b.y, b.items.length / a.items.length);
+  }
+}
+
+export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive, onGroup }: AtlasMapProps) {
+  const [pose, setPose] = useState<{ cam: Cam; stage: Stage; target: AtlasTarget }>();
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const live = useRef({ target, inset, markers, activeId, hoverId, onArrive });
   live.current = { target, inset, markers, activeId, hoverId, onArrive };
@@ -327,10 +361,13 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
       ctx!.stroke();
       ctx!.globalAlpha = 1;
 
-      // A stud for every battle; the chosen one is lit.
+      // The resting atlas has real keyboard-accessible buttons over the canvas.
+      // Keep the individual dots while the camera is travelling.
       const { markers: studs, activeId: active, hoverId: hover } = live.current;
       for (const pass of [false, true]) {
+        if (!driving && !active) break;
         for (const m of studs) {
+          if (!driving && m.id !== active) continue;
           const lit = m.id === active || m.id === hover;
           if (lit !== pass) continue;
           // The copy of the point nearest the camera, so a wrapped world still shows it.
@@ -514,6 +551,7 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
     async function drive() {
       if (driving) return;
       driving = true;
+      setPose(undefined);
       let pauseDue = false;
       try {
         for (;;) {
@@ -566,6 +604,8 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
           if (at !== 'DIRTY' && at.level === 'THEATER' && want.level === 'THEATER' && at.key === want.key && at.frameKey === want.frameKey) break;
           await flyOut();
         }
+        driving = false;
+        setPose({ cam, stage: stage(), target: live.current.target });
         draw();
         if (arrived !== live.current.target) {
           arrived = live.current.target;
@@ -585,7 +625,10 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
       canvas.width = Math.round(w * dpr);
       canvas.height = Math.round(h * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      if (!driving && at !== 'DIRTY') rest();
+      if (!driving && at !== 'DIRTY') {
+        rest();
+        setPose({ cam, stage: stage(), target: live.current.target });
+      }
       draw();
     };
     // Opened on a place rather than the world (coming back from a briefing): start settled there.
@@ -627,5 +670,22 @@ export function AtlasMap({ target, inset, markers, activeId, hoverId, onArrive }
     poke.current?.draw();
   }, [markers, activeId, hoverId]);
 
-  return <canvas ref={canvasRef} aria-hidden className="absolute inset-0 h-full w-full" />;
+  const pins = !activeId && pose?.target === target && target.level !== 'THEATER'
+    ? clusterMarkers(markers, pose.cam, pose.stage) : [];
+  return <>
+    <canvas ref={canvasRef} aria-hidden className="absolute inset-0 h-full w-full" />
+    {pins.map(({ items, x, y }) => {
+      const ids = items.map(m => m.id);
+      const hovered = items.find(m => m.id === hoverId);
+      const names = [...new Set(items.map(m => m.title.split(':')[0]))];
+      const caption = names.slice(0, 2).join(', ') + (names.length > 2 ? '…' : '');
+      return <button key={ids.join('|')} className="atlas-pin" data-lit={!!hovered}
+        style={{ left: x, top: y }} aria-label={items.length === 1 ? items[0]!.title : `${items.length} scenarios · ${caption}`}
+        onClick={() => onGroup(ids)}>
+        <span>{items.length > 1 ? items.length : ''}</span>
+        <small aria-hidden style={{ left: `clamp(${pose!.stage.x + 6 - x + 22}px, -68px, ${pose!.stage.x + pose!.stage.w - x - 162}px)`,
+          ...(y < 68 ? { top: '100%' } : { bottom: '100%' }) }}>{hovered?.title.split(':')[0] ?? caption}</small>
+      </button>;
+    })}
+  </>;
 }

@@ -1,169 +1,156 @@
-import { useMemo } from 'react';
-import type { AdvisorProfile, BriefingNode, FactionBriefing, VoiceProfile } from '../../../types/briefing';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import type { AdvisorProfile, BriefingNode, FactionBriefing, MapFeature, VoiceProfile } from '../../../types/briefing';
 import { splitSentences } from '../../../lib/sentences';
 import { Cite, INFERENCE_LABEL, InferenceMark, LegendMark } from './Citations';
 import { ReplayIcon, StopIcon, VoiceIcon } from './icons';
 import { Likeness } from './Likeness';
 import { ROLE_META } from './roles';
+import { formatCoord } from './projection';
 
 interface Props {
   briefing: FactionBriefing;
   node: BriefingNode;
-  advisor: AdvisorProfile | undefined;
-  voice: VoiceProfile | undefined;
-  heard: ReadonlySet<string>;
+  advisor?: AdvisorProfile;
+  voice?: VoiceProfile;
   speaking: boolean;
-  /** The sentence being spoken or looked at, or -1. */
   sentenceIndex: number;
-  /** Present when the node is staged: show what goes with a sentence. */
-  onPickSentence?(index: number): void;
+  onPickSentence(index: number): void;
   voiceOn: boolean;
   narrationAvailable: boolean;
-  onAnchor(nodeId: string): void;
-  /** Called on hover, focus or touch-down of anything that leads to a node. */
-  onPrefetch(nodeId: string): void;
-  onStepBack(): void;
   onPlay(): void;
   onStop(): void;
   onToggleVoice(): void;
+  guided: boolean;
+  onToggleReader(): void;
+  onFollowUp(): void;
+  onStepBack(): void;
+  selected: MapFeature | null;
+  backToMap: boolean;
+  onDismiss(): void;
 }
 
+/** Summary, guided reading and map inspection share one space. The sentence
+ * index also drives narration and the chart, even if the reader is folded. */
 export function TranscriptPanel(p: Props) {
-  const { briefing, node, advisor } = p;
+  const { briefing, node, advisor, guided, selected } = p;
   const sentences = useMemo(() => splitSentences(node.transcript), [node]);
-  const inferredBy = useMemo(() => new Map((node.inferred ?? []).map((m) => [m.sentence, m.by])), [node]);
-  const marks = [...new Set(inferredBy.values())].sort();
-  const roleColor = ROLE_META[node.advisorRole].color;
-  // A document's passage is headed by the person it records; the document, not they, is speaking.
+  const inferred = useMemo(() => new Map(node.inferred?.map(m => [m.sentence, m.by])), [node]);
+  const marks = [...new Set(inferred.values())];
+  const [full, setFull] = useState(false);
+  const current = Math.max(0, p.sentenceIndex);
+  const line = useRef<HTMLButtonElement>(null);
+  const page = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (full) line.current?.scrollIntoView({ block: 'nearest' });
+    else if (page.current) page.current.scrollTop = 0;
+  }, [current, full, guided, selected]);
+
   const recorded = advisor?.document ? node.records : undefined;
-  const speakerName = recorded ? `${recorded.rank} ${recorded.name}`.trim() : advisor ? `${advisor.rank} ${advisor.name}`.trim() : ROLE_META[node.advisorRole].label;
-  const parent = node.parentId ? briefing.nodes[node.parentId] : undefined;
-  // Pointer-enter covers mouse and pen; pointer-down gives touch a head start
-  // before the click lands; focus covers the keyboard.
-  const warm = (nodeId: string) => ({
-    onPointerEnter: () => p.onPrefetch(nodeId),
-    onPointerDown: () => p.onPrefetch(nodeId),
-    onFocus: () => p.onPrefetch(nodeId),
-  });
-  const surname = (role: BriefingNode['advisorRole']) => briefing.advisors.find((a) => a.role === role)?.name.split(' ').at(-1) ?? ROLE_META[role].label;
+  const name = recorded ? `${recorded.rank} ${recorded.name}`.trim() :
+    advisor ? `${advisor.rank} ${advisor.name}`.trim() : ROLE_META[node.advisorRole].label;
+  const portrait = recorded?.portrait ?? advisor?.portrait;
+  const short = recorded || advisor?.document || advisor?.speaker.assumed ? name :
+    [advisor?.rank, advisor?.name.split(' ').at(-1)].filter(Boolean).join(' ') || name;
+  const audio = (
+    <div className="dispatch-audio">
+      {p.voiceOn && p.narrationAvailable && (
+        <button className="icon-btn" aria-label={p.speaking ? 'Stop narration' : 'Read from the start'}
+          title={p.speaking ? 'Stop narration' : 'Read from the start'} onClick={p.speaking ? p.onStop : p.onPlay}>
+          {p.speaking ? <StopIcon /> : <ReplayIcon />}
+        </button>
+      )}
+      <button className="icon-btn" aria-label={p.voiceOn ? 'Mute narration' : 'Listen to report'} aria-pressed={p.voiceOn}
+        title={!p.voiceOn ? 'Listen to report' : !p.narrationAvailable ? 'No voice available' : `Mute ${p.voice?.displayName ?? 'narration'}`}
+        onClick={p.onToggleVoice}><VoiceIcon on={p.voiceOn} /></button>
+    </div>
+  );
+  const ask = node.keywordAnchors.length > 0 && <button className="quiet-action" aria-haspopup="dialog" onClick={p.onFollowUp}>
+    Follow-ups ({node.keywordAnchors.length})
+  </button>;
+  const tags = <>
+    <LegendMark legend={briefing.legend} className="mr-2" />
+    <InferenceMark inference={node.inference} className="mr-2" />
+    {!guided && marks.map(by => <span key={by} className="mr-2 font-type text-xs" title={INFERENCE_LABEL[by].long}>{INFERENCE_LABEL[by].tag}</span>)}
+  </>;
+  const byline = <Likeness portrait={portrait} name={name} frame={ROLE_META[node.advisorRole].color} className="dispatch-face" />;
+
+  if (selected) {
+    const side = selected.allegiance === 'ENEMY' ? (briefing.otherSide ?? 'Opposing side') :
+      selected.allegiance === 'FRIENDLY' ? briefing.factionName : selected.allegiance === 'NOTIONAL' ? 'Notional' : 'Map feature';
+    return <section key={selected.featureId} className="dispatch feature-note" aria-label="Map detail">
+      <div className="dispatch-copy">
+        <div className="dispatch-by">{side} · {selected.confidence.toLowerCase()}</div>
+        <h2 className="font-slab text-xl leading-tight">{selected.label}</h2>
+        <LegendMark legend={briefing.legend} /><InferenceMark inference={selected.inference} />
+        <details className="evidence">
+          <summary>Sources ({selected.sourceIds.length})</summary>
+          {selected.position && <p>{formatCoord(selected.position)}</p>}
+          {selected.inference?.note}
+          <Cite briefing={briefing} ids={selected.sourceIds} list />
+        </details>
+      </div>
+      <button className="quiet-action" onClick={p.onDismiss}>← Back to {p.backToMap ? 'map' : 'report'}</button>
+    </section>;
+  }
+
+  if (!guided) return (
+    <section className="dispatch strip" aria-label="Report summary">
+      {byline}
+      <div className="dispatch-copy">
+        <div className="dispatch-by">{short} · {node.title}</div>
+        <p className="dispatch-caption">{tags}{node.summaryText}</p>
+      </div>
+      <div className="strip-actions">
+        {audio}
+        <button className="quiet-action reader-toggle" aria-expanded={false} onClick={p.onToggleReader}>Guided reading <span aria-hidden>›</span></button>
+        {ask}
+      </div>
+    </section>
+  );
 
   return (
-    <section className="h-full overflow-y-auto bg-panel" aria-label="Briefing transcript" key={node.nodeId}>
-      <header className="flex items-center flex-row-reverse justify-end gap-3 border-b border-rule px-5 pt-4 pb-3">
+    <section className="dispatch reader" aria-label="Briefing transcript">
+      <header>
+        {byline}
         <div className="min-w-0">
-          <p className="font-slab text-xl leading-tight text-paper">{speakerName}</p>
-          {advisor && <p className="font-type text-sm text-paper-dim">{recorded ? recorded.post : advisor.post}</p>}
-          {advisor?.document && <p className="font-type text-xs text-paper-dim">As {advisor.name.charAt(0).toLowerCase() + advisor.name.slice(1)} record{/s$/i.test(advisor.name) ? '' : 's'} it. The voice is staging, not his.</p>}
-          {advisor?.speaker.assumed && <p className="font-type text-xs text-paper-dim">{briefing.legend ? 'A figure of legend: the voice and age are staging' : 'An unnamed role, not a recorded person'}</p>}
+          <div className="dispatch-by">{short}</div>
+          <h2 className="font-slab text-xl leading-tight">{node.title}</h2>
         </div>
-        <Likeness portrait={recorded ? recorded.portrait : advisor?.portrait} name={speakerName} frame={roleColor} className="h-16 w-13 shrink-0" />
+        <button className="icon-btn" aria-label="Collapse guided reading" aria-expanded={true} title="Back to map first" onClick={p.onToggleReader}>×</button>
       </header>
-
-      <div className="px-5 py-4">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-lamp">
-          <h2 className="min-w-0 font-type text-sm text-lamp">{node.title}</h2>
-          <div className="flex shrink-0 gap-1.5">
-            {p.voiceOn && p.narrationAvailable && (
-              <button
-                type="button"
-                className="room-btn flex items-center gap-1 text-xs [&>svg]:size-4"
-                aria-label={p.speaking ? 'Stop' : 'Hear again from the start'}
-                title={p.speaking ? 'Stop' : 'Hear again from the start'}
-                onClick={p.speaking ? p.onStop : p.onPlay}
-              >
-                {p.speaking ? <><StopIcon /> Stop</> : <><ReplayIcon /> Replay</>}
-              </button>
-            )}
-            <button
-              type="button"
-              className="room-btn flex items-center gap-1 text-xs [&>svg]:size-4"
-              aria-label={p.voiceOn ? "Mute narration" : "Listen to report"}
-              aria-pressed={p.voiceOn}
-              title={!p.voiceOn ? 'Voice off' : !p.narrationAvailable ? 'Voice on, but no voice is available in this browser' : `Voice on${p.voice ? ` (“${p.voice.displayName}”)` : ''}`}
-              onClick={p.onToggleVoice}
-            >
-              <VoiceIcon on={p.voiceOn} /> {p.voiceOn ? "Mute" : "Listen"}
-            </button>
-          </div>
-        </div>
-        <p className="mt-3 max-w-[62ch] font-slab text-[1.125rem] leading-[1.55] text-paper" aria-live="off">
-          {sentences.map((s) => (
-            <span
-              key={s.index}
-              className={`${p.sentenceIndex >= 0 ? (s.index === p.sentenceIndex ? 'sentence-now' : 'sentence-wait') : ''} ${inferredBy.has(s.index) ? `sentence-inferred inference-${inferredBy.get(s.index)!.toLowerCase()}` : ''}`}
-              {...(inferredBy.has(s.index) && { title: INFERENCE_LABEL[inferredBy.get(s.index)!].long })}
-            >
-              {s.index > 0 && s.index % 3 === 0 && <span className="block h-3" />}
-              {s.text}
-            </span>
-          ))}
-        </p>
-        <div className="mt-4 flex flex-wrap items-start gap-2">
-          {p.onPickSentence && (
-            <details className="desk-details">
-              <summary>Show on map</summary>
-              {sentences.map((s) => (
-                <button key={s.index} className="inquiry mt-2" aria-pressed={p.sentenceIndex === s.index}
-                  onClick={() => p.onPickSentence?.(s.index)}>
-                  <span className="text-lamp">{s.index + 1}</span>
-                  {s.text}
-                </button>
-              ))}
-            </details>
-          )}
-          <details className="desk-details">
-            <summary>Sources & notes</summary>
-            <p className="mt-2 font-type text-xs text-paper-dim">
-                Sources
-                <Cite briefing={briefing} ids={node.sourceIds} className="ml-1" />
-                <InferenceMark inference={node.inference} className="ml-2" />
-                <LegendMark legend={briefing.legend} className="ml-2" />
-              </p>
-              {marks.length > 0 && (
-                <ul className="mt-2 space-y-1 font-type text-xs leading-relaxed text-paper-dim" aria-label="How inferred sentences are marked">
-                  {marks.map((by) => (
-                    <li key={by}>
-                      <span className={`sentence-inferred inference-${by.toLowerCase()} text-paper`}>Underlined like this</span>: {INFERENCE_LABEL[by].long}
-                    </li>
-                  ))}
-                </ul>
-              )}
-
-          </details>
-        </div>
-      </div>
-      {node.keywordAnchors.length > 0 && (
-        <details className="sticky bottom-0 max-h-[80%] overflow-y-auto border-t border-rule bg-ink px-5 pb-2">
-          <summary className="sticky top-0 cursor-pointer bg-ink py-2 font-slab text-lg text-paper hover:text-lamp">Ask a follow-up ({node.keywordAnchors.length})</summary>
-          <ul className="mt-2 space-y-1.5">
-            {node.keywordAnchors.map((a) => {
-              const target = briefing.nodes[a.targetNodeId];
-              if (!target) return null;
-              return (
-                <li key={a.anchorId}>
-                  <button type="button" className="inquiry" onClick={() => p.onAnchor(a.targetNodeId)} {...warm(a.targetNodeId)}>
-                    <span className="w-1 shrink-0 self-stretch" style={{ background: ROLE_META[a.targetAdvisorRole].color }} />
-                    <span>
-                      <span className="text-paper">{target.title}</span>
-                      <span className="block text-xs text-paper-dim">
-                        {target.records ? `${target.records.name.split(' ').at(-1)}, as recorded` : `${surname(a.targetAdvisorRole)}, ${ROLE_META[a.targetAdvisorRole].label.toLowerCase()}`}
-                        {p.heard.has(a.targetNodeId) ? ' (read)' : ''}
-                      </span>
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-
+      <div className="reader-page" ref={page}>
+        {advisor?.document && <p className="mb-2 font-type text-xs text-paper-dim">As {advisor.name} records it. The voice is staging.</p>}
+        {advisor?.speaker.assumed && <p className="mb-2 font-type text-xs text-paper-dim">{briefing.legend ? 'A figure of legend. The voice and age are staging.' : 'An unnamed role, not a recorded person.'}</p>}
+        {tags}
+        {full ? <div className="report-lines">
+          {sentences.map(s => <button key={s.index} ref={current === s.index ? line : undefined}
+            onClick={() => p.onPickSentence(s.index)} aria-pressed={current === s.index}
+            className={inferred.has(s.index) ? `sentence-inferred inference-${inferred.get(s.index)!.toLowerCase()}` : ''}
+            title={node.beats ? 'Show on map' : 'Select sentence'}>{s.text}</button>)}
+        </div> : <p className={inferred.has(current) ? `sentence-inferred inference-${inferred.get(current)!.toLowerCase()}` : ''}>
+          {sentences[current]?.text}
+        </p>}
+        {!full && inferred.has(current) && <p className="mt-2 font-type text-xs text-paper-dim">{INFERENCE_LABEL[inferred.get(current)!].long}</p>}
+        <details className="evidence">
+          <summary>Sources &amp; notes ({node.sourceIds.length})</summary>
+          <p>{name} · {recorded?.post ?? advisor?.post}</p>
+          <Cite briefing={briefing} ids={node.sourceIds} list />
+          {node.inference && <p>{node.inference.note}</p>}
+          {marks.map(by => <p key={by} className={`sentence-inferred inference-${by.toLowerCase()}`}>{INFERENCE_LABEL[by].long}</p>)}
         </details>
-      )}
-      <div className="px-5">
-        {parent && (
-          <button type="button" className="room-btn my-3" onClick={p.onStepBack} {...warm(parent.nodeId)}>
-            ← Back to “{parent.title}”
-          </button>
-        )}
+        {node.parentId && <button className="quiet-action" onClick={p.onStepBack}>← {briefing.nodes[node.parentId]?.title}</button>}
+      </div>
+      <div className="reader-foot">
+        <div className="reader-row">
+          <button className="icon-btn" disabled={!current} aria-label="Previous sentence" onClick={() => p.onPickSentence(current - 1)}>‹</button>
+          <span className="font-type text-xs text-paper-dim tabular-nums">{current + 1} of {sentences.length}</span>
+          <button className="quiet-action reader-toggle" disabled={current >= sentences.length - 1} onClick={() => p.onPickSentence(current + 1)}>Next ›</button>
+          {audio}
+        </div>
+        <div className="reader-row">
+          <button className="quiet-action" aria-expanded={full} onClick={() => setFull(!full)}>{full ? 'One sentence' : 'Full transcript'}</button>
+          {ask}
+        </div>
       </div>
     </section>
   );

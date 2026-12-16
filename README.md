@@ -10,20 +10,18 @@ account, and no API key is needed to use it.
 
 ## What a briefing is
 
-1. **The briefing.** Advisors (operations, intelligence, logistics, weather)
-   report in turn, read aloud by the browser's speech voices. Every sentence
-   shows something on the chart: a plotted unit, a pencil gesture, a period
-   map slid under the plots, an archive photograph, or a weather picture.
-   Enemy positions are shown as the staff believed them, confirmed, probable
-   or only suspected.
+1. **The briefing.** Start with the map and the advisor’s summary. Select a
+   mark for its full label, confidence and sources. Zoom in for more names.
+   **Map** holds the key, terrain settings, period maps and saved views.
+   **Guided reading** follows the report one sentence at a time. Choose
+   **Full transcript** to jump to any sentence and see it on the map.
+   Open **Follow-ups** for related reports or **Reports** for the full list.
 2. **The order.** Three choices, one of which is the order that was given in
    history. Once given, it cannot be changed.
-3. **The replay.** The historical order is played out to the end of the battle
-   on the same chart: forces moving, firing, breaking and holding, with a
-   narrator, and a note where an advisor's words were borne out or proved
-   wrong.
-4. **References and caveats.** Every source cited, every doubt and
-   disagreement, and the credit and licence of every image.
+3. **The replay.** Watch the historical outcome with short captions.
+   **Replay details** opens the running account, chapters and references.
+4. **The debrief.** Start with your order and its outcome, then explore
+   reports, alternative orders, sources and the comparison map where available.
 
 ## What is in it
 
@@ -126,7 +124,9 @@ npm run build            # typecheck + production build
 
 Open one briefing directly with `?battle=<battleId>&faction=<factionId>`, and
 its replay with `&replay=1`.
-With the dev server running, `node scripts/check-across.mjs` exercises both
+With the dev server running, `node scripts/check-briefing.mjs` checks the
+atlas, map controls, reader, orders, replay and debrief at desktop and phone
+widths. `node scripts/check-across.mjs` exercises both
 starting sides of each paired decision in Playwright Chromium.
 `node scripts/check-campaign.mjs` checks the expedition journal, saved
 orders, retrospective and standalone play at desktop and phone widths.
@@ -193,7 +193,7 @@ and quoted sources keep their own licences, some of them non-commercial: see
 `NOTICE.md`. The project is non-commercial and educational.
 ## Replay editor
 
-Run `npm run dev` and open **Replay editor** from the scenario list. A direct link such as `?editor=waterloo_1815__french` selects a briefing. The first visit opens the first shot with squares when available.
+Run `npm run dev` and open **Credits & tools** on the world map, then **Replay editor**. Open the relevant section for camera settings, movement or timing. **Draft** contains import, export and restore controls. A direct link such as `?editor=waterloo_1815__french` selects a briefing. The first visit opens the first shot with squares when available.
 
 ### Marching and crowds
 

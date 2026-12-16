@@ -21,7 +21,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
   const [picked, setPicked] = useState<string | null>(null);
 
   if (inspecting) return (
-    <button type="button" autoFocus className="order-btn absolute bottom-3 right-3 z-30" onClick={() => onInspect(false)}>Return to orders</button>
+    <button type="button" autoFocus className="order-btn order-first my-2 shrink-0 self-center" onClick={() => onInspect(false)}>Return to orders</button>
   );
 
   return (
@@ -52,7 +52,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
                   }`}
                 >
                   <span className="block font-slab text-lg text-paper"><span className="mr-3 text-lamp">{picked === c.choiceId ? "◉" : "○"}</span>{c.label}</span>
-                  <span className="mt-1 block font-type text-sm leading-relaxed text-paper-dim">{c.rationale}</span>
+                  {picked === c.choiceId && <span className="mt-1 block font-type text-sm leading-relaxed text-paper-dim">{c.rationale}</span>}
                 </button>
               ))}
             </div>

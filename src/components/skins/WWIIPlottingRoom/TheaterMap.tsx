@@ -24,10 +24,6 @@ interface Props {
   nodeId: string;
   mapState: MapState;
   features: MapFeature[];
-  /** Docked in the top-left corner; the overlay label hangs off it as a tab (the skin's commander card). */
-  corner?: React.ReactNode;
-  /** Contents of a thin bar running from the corner widget across the top of the map (place and clock). */
-  bar?: React.ReactNode;
   /** Debrief only: what to correct, and how far the reveal has run (0 believed, 1 actual). */
   truth?: { entries: TruthEntry[]; t: number; /** What the corrected chart is called (a legend's is not "as it was"). */ revealedLabel?: string };
   /** 'modifier' when the map sits inside a scrolling page: the wheel zooms only with Ctrl or ⌘. */
@@ -36,7 +32,11 @@ interface Props {
    * Briefing only: what the advisor is showing for the sentence being spoken.
    * `mapState` should then be the stage's own (framed and pointed for the beat).
    */
-  staging?: { briefing: FactionBriefing; stage: Stage };
+  staging?: { briefing: FactionBriefing; stage: Stage; guided?: boolean; pause(): void };
+  selectedId?: string;
+  onSelect?(feature: MapFeature): void;
+  onTogglePanel?(): void;
+  mapOnly?: boolean;
   /**
    * Before the briefing begins: the chart rests on the whole theater frame, clear of what a docked
    * panel covers (as the scenario chart left it), with no pointer and no controls. When it is dropped
@@ -54,56 +54,35 @@ const BEAT_FLIGHT_MS = 1100;
  * The beat's frame, widened if need be: whatever the sentence points at or is
  * about must be on the chart, clear of the edges and of the exhibit tray.
  */
-function fitToStage(mapState: MapState, beat: Stage['beat'], features: readonly MapFeature[], proj: ReturnType<typeof createProjection>, w: number, h: number, plate: boolean): MapState {
+function fitToStage(mapState: MapState, beat: Stage['beat'], features: readonly MapFeature[], proj: ReturnType<typeof createProjection>, w: number, h: number): MapState {
   if (w < 120 || h < 120) return mapState;
-  if (!beat) {
-    // An unvoiced overview should also protect nearby reports at the edges of the authored frame.
-    const v = proj.view({ ...mapState.center, zoom: mapState.zoom }, w, h);
-    const nearby = features.flatMap(f => {
-      if (!f.position || (f.overlays.length && !f.overlays.includes(mapState.overlayType))) return [];
-      const [x, y] = proj.screen(f.position, v);
-      return x >= -24 && y >= -24 && x <= w + 24 && y <= h + 24 ? [f.position] : [];
-    });
-    const room = Math.max(0.42, Math.min(1, ...[mapState.crosshairTarget, ...nearby].map(p => {
-      const [x, y] = proj.screen(p, v);
-      return Math.min((w / 2 - Math.min(92, w * 0.18)) / Math.max(1, Math.abs(x - w / 2)),
-        (h / 2 - Math.min(88, h * 0.21)) / Math.max(1, Math.abs(y - h / 2)));
-    })));
-    return room === 1 ? mapState : { ...mapState, zoom: mapState.zoom * room };
-  }
-  const refs = [...gestureRefs(beat.gesture), ...(beat.focus ?? []).map((featureId) => ({ featureId }))];
-  const points = refs.flatMap((r) => resolveRef(r, features)?.points ?? []);
+  // Frame the same nearby plots on tall and wide screens. A point just
+  // outside the short edge is often the subject of the report.
+  const original = proj.view({ ...mapState.center, zoom: mapState.zoom }, w, h);
+  const span = Math.max(w, h) * 0.78;
+  const overview = () => [mapState.crosshairTarget, ...features.flatMap(f => {
+    if (!f.position || (f.overlays.length && !f.overlays.includes(mapState.overlayType))) return [];
+    const [x, y] = proj.screen(f.position, original);
+    return Math.abs(x - w / 2) < span && Math.abs(y - h / 2) < span ? [f.position] : [];
+  })];
+  const refs = [...gestureRefs(beat?.gesture), ...(beat?.focus ?? []).map(featureId => ({ featureId }))];
+  const points = beat ? refs.flatMap(r => resolveRef(r, features)?.points ?? []) : overview();
   if (points.length === 0) return mapState;
   // Word that reached a place from a sender nobody names: keep what the node has plotted in view too, so the distance is felt.
-  if (gestureChain(beat.gesture).some((g) => g.kind === 'SIGNAL' && g.refs.length === 1))
+  if (gestureChain(beat?.gesture).some((g) => g.kind === 'SIGNAL' && g.refs.length === 1))
     for (const f of features) if (f.position && (f.overlays.length === 0 || f.overlays.includes(mapState.overlayType))) points.push(f.position);
-  const mx = Math.min(108, w * 0.22);
+  const mx = Math.min(108, w * (beat ? 0.22 : 0.16));
   const my = Math.min(100, h * 0.23);
-  /** The view that holds every point with `top` px clear above them (the other edges keep their usual margins). */
-  const fit = (top: number): MapState => {
-    const v = proj.view({ ...mapState.center, zoom: mapState.zoom }, w, h);
-    const xy = points.map((p) => proj.screen(p, v));
-    const xs = xy.map((p) => p[0]);
-    const ys = xy.map((p) => p[1]);
-    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-    if (x0 >= mx && x1 <= w - mx && y0 >= top && y1 <= h - my) return mapState;
-    const shrink = Math.min(1, (w - mx * 2) / Math.max(1, x1 - x0), (h - top - my) / Math.max(1, y1 - y0));
-    // The middle of the points goes to the middle of the clear area, which sits lower than the chart's when `top` is deep.
-    return { ...mapState, center: proj.unproject((x0 + x1) / 2, (y0 + y1) / 2 - (top - my) / 2 / shrink, v), zoom: mapState.zoom * shrink };
-  };
-  const first = fit(my);
-  if (!plate || h < 520) return first;
-  // The commander's plate covers the top left corner: nothing the sentence names may lie under it.
-  const v = proj.view({ ...first.center, zoom: first.zoom }, w, h);
-  return points.some((p) => {
-    const [x, y] = proj.screen(p, v);
-    return x < PLATE.w && y < PLATE.h;
-  })
-    ? fit(PLATE.h)
-    : first;
+  const xy = points.map(p => proj.screen(p, original));
+  const xs = xy.map(p => p[0]);
+  const ys = xy.map(p => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  if (x0 >= mx && x1 <= w - mx && y0 >= my && y1 <= h - my) return mapState;
+  const shrink = Math.min(1, (w - mx * 2) / Math.max(1, x1 - x0), (h - my * 2) / Math.max(1, y1 - y0));
+  // Distant outliers shouldn't pull an overview away from its authored scale.
+  if (!beat && shrink < 0.38) return mapState;
+  return { ...mapState, center: proj.unproject((x0 + x1) / 2, (y0 + y1) / 2, original), zoom: mapState.zoom * shrink };
 }
-/** The commander's plate and overlay tab in the chart's top left corner, with a little air, in px. */
-const PLATE = { w: 285, h: 225 };
 /** Half the width of the ring the pencil draws round a place, with a little air. */
 const RING = 25;
 
@@ -129,7 +108,7 @@ const HALO = { paintOrder: 'stroke', stroke: 'var(--color-sea)', strokeWidth: 3,
 const ON_SHEET = { paintOrder: 'stroke', stroke: 'var(--color-ink)', strokeWidth: 5.5, strokeLinejoin: 'round' } as const;
 const CONFIDENCE_WORD: Record<PlotConfidence, string> = { CONFIRMED: 'located', PROBABLE: 'probable', SUSPECTED: 'unconfirmed' };
 
-export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar, truth, scrollZoom = 'always', staging, opening, otherSide }: Props) {
+export function TheaterMap({ theaterId, nodeId, mapState, features, truth, scrollZoom = 'always', staging, opening, otherSide, selectedId, onSelect, onTogglePanel, mapOnly }: Props) {
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
   const wrap = useRef<HTMLDivElement>(null);
@@ -152,22 +131,25 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   const scatterT = useScatter(scattering, beat);
   const exhibits = staging?.briefing.exhibits;
   // The exhibit tray covers the right of the chart, so the chart's optical centre moves left to stay clear of it.
-  const shownExhibit = useMemo(() => {
+  const exhibit = useMemo(() => {
     const x = beat?.exhibit && exhibits?.find((e) => e.exhibitId === beat.exhibit!.exhibitId);
     return x ? { exhibit: x, highlight: beat.exhibit!.highlight } : undefined;
   }, [beat, exhibits]);
+  const [paperOpen, setPaperOpen] = useState(false);
+  useEffect(() => setPaperOpen(false), [nodeId, staging?.guided, exhibit?.exhibit.exhibitId]);
+  const shownExhibit = !selectedId && paperOpen ? exhibit : undefined;
   const wide = shownExhibit?.exhibit.sketch?.form === 'TABLE';
-  const trayWidth = Math.round(size.w >= 640 ? Math.min(size.w * (wide ? 0.46 : 0.34), wide ? 470 : 340) : size.w * 0.7);
-  const padTarget = shownExhibit && size.w >= 640 ? trayWidth + 60 : 0;
+  const trayWidth = Math.round(Math.min(size.w * (wide ? 0.46 : 0.34), wide ? 470 : 340));
+  const separateExhibit = size.w < 640 || size.h < 400;
+  const padTarget = shownExhibit && !separateExhibit ? trayWidth + 32 : 0;
   const pad = useEased(padTarget);
 
   // A new node flies the camera across the theater; a new sentence only shifts it.
-  const hasPlate = !!corner;
   const target = useMemo(() => {
-    const fit = !staging ? mapState : fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h, hasPlate);
+    const fit = !staging ? mapState : fitToStage(mapState, staging?.stage.beat, features, proj, size.w - padTarget, size.h);
     // On a polar sheet every longitude is written the way nearest the theater's middle, so a flight never swings round the Pole.
     return proj.curved ? { ...fit, center: proj.near(fit.center, base.origin), crosshairTarget: proj.near(fit.crosshairTarget, base.origin) } : fit;
-  }, [mapState, !!staging, staging?.stage.beat, features, proj, base, size.w, size.h, padTarget, hasPlate]);
+  }, [mapState, !!staging, staging?.stage.beat, features, proj, base, size.w, size.h, padTarget]);
   // The opening frame follows its inset with an ease, so the chart re-settles as the room is laid out round it.
   const openLeft = useEased(opening?.left ?? 0, 500);
   const openBottom = useEased(opening?.bottom ?? 0, 500);
@@ -196,7 +178,29 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         .sort((a, b) => (b.bounds.east - b.bounds.west) * (b.bounds.north - b.bounds.south) - (a.bounds.east - a.bounds.west) * (a.bounds.north - a.bounds.south)),
     [exhibits],
   );
-  const [toolsOpen, setToolsOpen] = useState(false);
+  const keyRequested = new URLSearchParams(window.location.search).get('key') === '1';
+  const [toolsOpen, setToolsOpen] = useState(keyRequested);
+  const [moreNames, setMoreNames] = useState(false);
+  const [relief, setRelief] = useState(true);
+  const tools = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!toolsOpen) return;
+    const outside = (e: PointerEvent) => {
+      if (!tools.current?.contains(e.target as Node)) setToolsOpen(false);
+    };
+    const close = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      e.preventDefault();
+      setToolsOpen(false);
+      tools.current?.querySelector('button')?.focus();
+    };
+    document.addEventListener('pointerdown', outside, true);
+    document.addEventListener('keydown', close);
+    return () => {
+      document.removeEventListener('pointerdown', outside, true);
+      document.removeEventListener('keydown', close);
+    };
+  }, [toolsOpen]);
   const [bare, setBare] = useState(false);
   const [magnify, setMagnify] = useState(false);
   useEffect(() => {
@@ -210,8 +214,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   const [pinned, setPinned] = useState(false);
   const underlays = useMemo(() => {
     const called = periodMaps.filter((m) => beat?.underlay?.includes(m.exhibit.exhibitId));
-    // Pinned: every sheet there is; the camera decides which of them are in view.
-    return called.length > 0 ? called : pinned ? periodMaps : [];
+    // Prefer the sheet for the current sentence when the map is enabled.
+    return pinned ? (called.length ? called : periodMaps) : [];
   }, [beat, periodMaps, pinned]);
   const underlay = underlays[0];
   // The terrain's lines fade out from under a period map, and back in when it is lifted.
@@ -270,16 +274,21 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const rect = e.currentTarget.getBoundingClientRect();
     setLens({ x: (e.clientX - rect.left) / rect.width, y: (e.clientY - rect.top) / rect.height });
   };
+  const dragged = useRef(false);
   const onPointerDown = (e: React.PointerEvent) => {
+    dragged.current = false;
     if (magnify) moveLens(e);
     drag.current = { x: e.clientX, y: e.clientY };
-    (e.currentTarget as Element).setPointerCapture(e.pointerId);
+    // Capture on the plot itself so tapping it still produces a click.
+    ((e.target as Element).closest('[data-feature]') ?? e.currentTarget).setPointerCapture(e.pointerId);
   };
   const onPointerMove = (e: React.PointerEvent) => {
     if (!drag.current) return;
     if (magnify) return moveLens(e);
     const dx = e.clientX - drag.current.x;
     const dy = e.clientY - drag.current.y;
+    if (!dragged.current && Math.hypot(dx, dy) < 4) return;
+    dragged.current = true;
     drag.current = { x: e.clientX, y: e.clientY };
     const v = viewRef.current;
     const c = proj.unproject(v.w / 2 - dx, v.h / 2 - dy, v);
@@ -308,7 +317,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     const el = wrap.current;
     if (!el) return;
     const onWheel = (e: WheelEvent) => {
-      if (e.target instanceof Element && e.target.closest("details, figure")) return;
+      if (e.target instanceof Element && e.target.closest("details, figure, .chart-tools")) return;
       // Trackpad pinch arrives as a wheel event with ctrlKey set, so it still zooms.
       if (scrollZoomRef.current === 'modifier' && !e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
@@ -328,7 +337,12 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // The pointer is up only while the sentence is about one place as it stands now.
   const pointing = !opening && (staging?.stage.pointer ?? true);
   const [tx, ty] = pointing ? at(frame.cross) : [-9999, -9999];
-  const shown = pointing && (!truth || t > 0.5); // crosshair target names a hindsight fact in the debrief
+  const moved = !opening && frame.locked && (Math.abs(frame.camera.zoom - target.zoom) > 0.01 ||
+    Math.abs(frame.camera.lon - target.center.lon) > 0.00001 || Math.abs(frame.camera.lat - target.center.lat) > 0.00001);
+  const detail = moreNames || bare || frame.camera.zoom > target.zoom * 1.3;
+  const subject = visible.find(f => f.position && Math.hypot(at(f.position)[0] - tx, at(f.position)[1] - ty) < 10);
+  // Keep the caption for a location with no matching plot, without repeating a label.
+  const shown = pointing && !bare && !selectedId && !truth && !subject && !beat?.gesture;
   // A sentence about the past: what is plotted now stands back, but for the places the sentence names.
   const past = !truth && !!beat?.gesture?.earlier;
   const focus = beat?.focus && !truth ? new Set(beat.focus) : null;
@@ -340,25 +354,30 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // Lettering claims its ground in order of importance: plots, the pencil's own names, printed towns, then road and river names.
   const taken: Box[] = [];
   const spotOf = new Map<string, LabelAt>();
+  // Ellipses mark abbreviated names. Keep short qualifiers and never
+  // collapse distinct plots into the same label.
+  const short = (f: MapFeature) => {
+    if (f.label.length <= 28) return f.label;
+    const first = f.label.split(/, | \(/)[0]!;
+    return first.length < f.label.length ? first + '…' : f.label;
+  };
+  const plotLabel = (f: MapFeature) => !onSelect || detail || short(f) === f.label ||
+    visible.some(other => other !== f && short(other) === short(f)) ? f.label : short(f);
   const own = new Map<string, Box>();
   const ringed = new Set<string>();
   const pins = new Map<number, [number, number]>();
   const onChart = (x: number, y: number) => x >= 0 && x <= view.w && y >= 0 && y <= size.h;
-  // The commander's card and the bar along the top cover the chart: nothing is lettered under them.
-  if (corner) taken.push({ x0: 0, x1: PLATE.w, y0: 0, y1: PLATE.h });
-  if (bar) taken.push({ x0: 0, x1: size.w, y0: 0, y1: 34 });
   // The scale and the locator stand in the bottom left corner. The locator stands down when the sentence names something under it.
   const said = [...gestureRefs(beat?.gesture), ...(beat?.focus ?? []).map((featureId) => ({ featureId }))].flatMap((r) => resolveRef(r, features)?.points ?? []).map(at);
   const locatorBox = { x0: 0, x1: FURNITURE.inset + FURNITURE.w + 6, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - FURNITURE.locatorH - 6, y1: size.h };
-  const locator = !opening && size.w >= 540 && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
+  const locator = moved && size.w >= 540 && locatorUseful(proj, view, size.w - pad) && !said.some(([x, y]) => x < locatorBox.x1 && y > locatorBox.y0);
   if (!opening) taken.push(locator ? locatorBox : { ...locatorBox, y0: size.h - FURNITURE.inset - FURNITURE.scaleH - 6 });
   if (!opening) {
     taken.push(
-      { x0: size.w - (compact && !toolsOpen ? 68 : 100), x1: size.w, y0: 0, y1: compact && !toolsOpen ? 60 : 190 },
-      { x0: 0, x1: size.w, y0: size.h - 57, y1: size.h },
+      { x0: 0, x1: 112, y0: 0, y1: 62 },
+      { x0: size.w - 158, x1: size.w, y0: size.h - 62, y1: size.h },
     );
-
-    if (bare || mapState.overlayType !== 'NONE') taken.push({ x0: 0, x1: Math.min(250, size.w * 0.65), y0: 0, y1: 48 });
+    if (exhibit) taken.push({ x0: size.w - 160, x1: size.w, y0: 0, y1: 60 });
   }
   const light = !truth && !opening ? staging?.briefing.setting.light : undefined;
   const dark = useEased(light === 'NIGHT' ? 1 : light === 'DUSK' ? 0.5 : 0, 1200);
@@ -411,7 +430,11 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         own.set(f.featureId, sym);
       }
     }
-    if (pointing) taken.push({ x0: tx - 20, x1: tx + 20, y0: ty - 20, y1: ty + 20 });
+    if (pointing && !selectedId) {
+      taken.push({ x0: tx - 20, x1: tx + 20, y0: ty - 20, y1: ty + 20 });
+      if (subject) ringed.add(subject.featureId);
+    }
+    if (selectedId) ringed.add(selectedId);
     // The pencil's rings: no other label is written inside one, and a ringed plot's own label stands outside it.
     for (const ref of gestureRefs(beat?.gesture)) {
       const r = resolveRef(ref, features);
@@ -425,13 +448,19 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       }
     }
     for (const n of pencilSpots(namedPlaces(beat?.gesture).map((r) => ({ label: r.label, xy: at(r) })), 12.5, offLimits(size.w - pad - 10))) taken.push(textBox(n.at.x, n.at.y, n.label, 12.5, n.at.anchor));
-    const rank = (f: MapFeature) => (focus?.has(f.featureId) || pointedAt.has(f.featureId) ? 0 : 1);
+    const rank = (f: MapFeature) => f.featureId === selectedId ? -1 :
+      focus?.has(f.featureId) || pointedAt.has(f.featureId) || f.featureId === subject?.featureId ? 0 : 1;
+    const labelLimit = compact ? 4 : Math.max(5, Math.min(10, Math.floor(size.w * size.h / 95000)));
     // Points before lines, and what the sentence is about before the rest.
     // Works are the ground the plots stand on: they are lettered last, and only where there is room.
     const order = [...plots].sort((a, b) => rank(a) - rank(b) || Number(a.kind === 'WORKS') - Number(b.kind === 'WORKS') || Number(!!a.path) - Number(!!b.path));
     for (const f of order) {
       if (quiet.has(f.featureId)) continue;
-      const text = f.label + (f.confidence === 'SUSPECTED' ? ' ?' : '');
+      if (!detail && rank(f) > 0 && spotOf.size >= labelLimit) {
+        quiet.add(f.featureId);
+        continue;
+      }
+      const text = plotLabel(f) + (f.confidence === 'SUSPECTED' ? ' ?' : '');
       const { spots, size: fontSize } = labelSpots(f, at, f.radiusKm ? kmToPx(f.radiusKm) : 0, ringed.has(f.featureId) ? RING : 0);
       // A plot off the edge of the chart keeps no label: half a name at the margin says nothing.
       const here = f.position ? at(f.position) : undefined;
@@ -456,7 +485,9 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   // The basemap's own places first, then the generated ones, each in the order of the zoom it appears at.
   const towns: { id: string; name: string; x: number; y: number; sea: boolean; kind?: PlaceKind; size: number }[] = [];
   const printable = useMemo(() => [...[...base.places].sort((a, b) => a.minZoom - b.minZoom), ...(morePlaces?.places ?? [])], [base, morePlaces]);
+  const townLimit = Math.max(2, Math.min(7, Math.floor(view.w * view.h / 120000)));
   for (const p of printable) {
+    if (!detail && towns.length >= townLimit) break;
     if (frame.camera.zoom < p.minZoom) continue;
     const [x, y] = at(p);
     if (x < -80 || x > size.w + 80 || y < -20 || y > size.h + 20 || (!bare && pencilled.has(p.name))) continue;
@@ -470,14 +501,14 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
     if (!sea) {
       const box = textBox(x + 5, y - 4, p.name, fontSize);
       const dot = { x0: x - 3, x1: x + 3, y0: y - 3, y1: y + 3 };
-      if (!free(box, taken) || !free(dot, taken)) continue;
+      if (!inside(box, view.w, size.h) || !free(box, taken) || !free(dot, taken)) continue;
       taken.push(box, dot);
     }
     towns.push({ id: `${p.name}|${p.lat},${p.lon}`, name: p.name, x, y, sea, kind, size: fontSize });
   }
   // Road, railway and stream names take the first clear stretch of their line.
   const names: LineName[] = [];
-  if (!underlay) {
+  if (!underlay && detail) {
     // The theater's own lines first; a river the backdrop carries on past them is the same name, printed once.
     const lines = [...(terrain?.lines ?? []), ...(backdrop.lines?.lines ?? [])];
     for (const spots of lineNames({ lines }, frame.camera.zoom, (lon, lat) => proj.screen({ lat, lon }, view), size.w, size.h)) {
@@ -489,7 +520,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
   }
   const lensSize = Math.min(220, size.w * 0.43, size.h * 0.52);
   const lx = lens.x * size.w, ly = lens.y * size.h;
-  const featureProps = (f: MapFeature) => ({ onSheet: !!underlay, f, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
+  const featureProps = (f: MapFeature) => ({ onSheet: !!underlay, f: { ...f, label: plotLabel(f) }, quiet: quiet.has(f.featureId), labelAt: spotOf.get(f.featureId), at, cross: [tx, ty] as [number, number], zoom: frame.camera.zoom, radiusPx: f.radiusKm ? proj.kmToPx(f.radiusKm, view) : 0, rangePx: f.work?.rangeKm ? proj.kmToPx(f.work.rangeKm, view) : 0, scatter: f.featureId === scattering ? scatterT : 0, north: proj.northAt(f.position ?? f.path?.[0] ?? view) });
 
   return (
     <div
@@ -501,8 +532,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       onPointerUp={onPointerUp}
       onPointerCancel={onPointerUp}
     >
-      <Ground base={base} proj={proj} view={view} w={size.w} h={size.h} zoom={frame.camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={linesAlpha} />
-      <svg width={size.w} height={size.h} role="img" aria-label={`Theater map. ${OVERLAY_LABEL[mapState.overlayType]}, centred on ${mapState.crosshairTarget.label}.`} className="absolute inset-0 block font-type">
+      <Ground base={base} proj={proj} view={view} w={size.w} h={size.h} zoom={frame.camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={linesAlpha} relief={relief} />
+      <svg width={size.w} height={size.h} role={onSelect ? 'group' : 'img'} aria-label={`Theater map. ${OVERLAY_LABEL[mapState.overlayType]}, centred on ${mapState.crosshairTarget.label}.`} className="absolute inset-0 block font-type">
         <defs>
           <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
             <line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" strokeWidth="1" opacity="0.35" />
@@ -553,7 +584,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         </g>
 
         {/* Graticule figures along the top and left edges */}
-        <g fill="var(--color-paper)" fillOpacity="0.85" style={HALO} fontSize="10">
+        <g display={detail ? undefined : "none"} fill="var(--color-paper)" fillOpacity="0.85" style={HALO} fontSize="10">
           {proj.curved
             ? // Meridians fan out of the Pole and parallels ring it: each is lettered where it crosses the middle of the chart.
               [
@@ -639,14 +670,28 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         <g key={mapState.overlayType} className="plot-in">
           {visible.map((f) => {
             const entry = corrected.get(f.featureId);
-            if (!truth)
+            if (!truth) {
+              const point = f.position && at(f.position);
+              const active = selectedId === f.featureId;
+              const pickable = !!onSelect && !opening && !bare && !magnify;
+              const canFocus = pickable && (point ? onChart(...point) : spotOf.has(f.featureId));
               return (
-                <g key={f.featureId} data-feature={f.featureId} data-active={focus?.has(f.featureId) || pointedAt.has(f.featureId)} opacity={(focus ? focus.has(f.featureId) : !past || pointedAt.has(f.featureId)) ? 1 : 0.42} style={{ transition: 'opacity 0.5s' }}>
-                  <title>{`${f.label}${f.allegiance === 'ENEMY' || f.confidence !== 'CONFIRMED' ? ` (${f.allegiance === 'ENEMY' ? `${(otherSide ?? staging?.briefing.otherSide ?? 'enemy').toLowerCase()}, ` : ''}${f.allegiance === 'NOTIONAL' ? 'notional' : CONFIDENCE_WORD[f.confidence]})` : ''}`}</title>
-                  {focus?.has(f.featureId) && <FocusMark f={f} at={at} radiusPx={f.radiusKm ? kmToPx(f.radiusKm) : 0} />}
+                <g key={f.featureId} data-feature={f.featureId} data-active={active || focus?.has(f.featureId) || pointedAt.has(f.featureId)}
+                  role={pickable ? 'button' : undefined} tabIndex={canFocus ? 0 : undefined}
+                  aria-label={`${f.label}, ${f.allegiance === 'NOTIONAL' ? 'notional' : CONFIDENCE_WORD[f.confidence]}`}
+                  aria-pressed={pickable ? active : undefined}
+                  onClick={pickable ? () => { if (!dragged.current) onSelect(f); } : undefined}
+                  onKeyDown={pickable ? e => {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onSelect(f); }
+                  } : undefined}
+                  opacity={active || (focus ? focus.has(f.featureId) : !past || pointedAt.has(f.featureId)) ? 1 : 0.42} style={{ transition: 'opacity 0.5s' }}>
+                  <title>{f.label} · {CONFIDENCE_WORD[f.confidence]}</title>
+                  {(active || focus?.has(f.featureId)) && <FocusMark f={f} at={at} radiusPx={f.radiusKm ? kmToPx(f.radiusKm) : 0} />}
                   <Feature {...featureProps(f)} />
+                  {pickable && point && <circle cx={point[0]} cy={point[1]} r="18" fill="transparent" />}
                 </g>
               );
+            }
             if (!entry) {
               // Nothing is known either way: let it recede behind the corrections.
               return (
@@ -756,10 +801,8 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
           </g>
         )}
 
-        {/* Crosshair: full-bleed X/Y lines that run ahead of the camera, then lock */}
-        <g pointerEvents="none" stroke="var(--color-lamp)" fill="none" opacity={!pointing ? 0 : truth ? t : 1} style={{ transition: 'opacity 0.5s' }}>
-          <line x1={0} x2={size.w} y1={ty} y2={ty} strokeWidth="1" strokeOpacity="0.55" />
-          <line y1={0} y2={size.h} x1={tx} x2={tx} strokeWidth="1" strokeOpacity="0.55" />
+        {/* A local ring leaves the rest of the chart clear. */}
+        <g pointerEvents="none" stroke="var(--color-lamp)" fill="none" opacity={!pointing || selectedId ? 0 : truth ? t : 1} style={{ transition: 'opacity 0.5s' }}>
           <g transform={`translate(${tx} ${ty})`}>
             <circle r="15" strokeWidth="1.5" />
             <path d="M-26 0H-15M15 0H26M0-26V-15M0 15V26" strokeWidth="2.5" />
@@ -782,27 +825,13 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
       {magnify && <button type="button" onPointerDown={e => e.stopPropagation()}
         className="hud-panel absolute top-1/2 left-2 z-30 p-2 font-type text-xs text-lamp"
         onClick={() => setMagnify(false)}>Close lens</button>}
-      {bare && <button type="button" className="hud-panel absolute top-3 left-3 z-30 p-2 font-type text-sm text-lamp"
+      {bare && <button type="button" className="hud-panel absolute top-3 left-28 z-30 p-2 font-type text-sm text-lamp"
         onPointerDown={e => e.stopPropagation()} onClick={() => setBare(false)}>Restore plots</button>}
-      {(() => {
-        const overlay = (
-          <>
-            {truth ? (t > 0 && t < 1 ? 'Comparing plots' : t > 0.5 ? (truth.revealedLabel ?? 'What happened') : 'What we believed') : mapState.overlayType === 'ENEMY_DISPOSITIONS' && (otherSide ?? staging?.briefing.otherSide) ? (otherSide ?? staging?.briefing.otherSide) : OVERLAY_LABEL[mapState.overlayType]}
-            {underlay && <span className="ml-2 font-type text-xs text-lamp">on the period map</span>}
-          </>
-        );
-        if (!corner && (opening || (!truth && !underlay && mapState.overlayType === 'NONE'))) return null;
-        if (!corner) return <div className="hud-panel pointer-events-none absolute top-3 left-3 max-w-[65%] z-20 px-2.5! py-1! font-slab text-sm text-paper">{overlay}</div>;
-        return (
-          <div className={`pointer-events-none absolute inset-x-0 top-0 z-20 flex items-start transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''}`}>
-            <div className="flex shrink-0 flex-col items-start">
-              {corner}
-              <div className="hud-panel hud-tab ml-2 px-2.5! pt-1! pb-1.5! font-slab text-xs text-paper">{overlay}</div>
-            </div>
-            {bar && <div className="hud-panel -ml-px flex h-8 min-w-0 flex-1 items-center gap-3 px-2.5!">{bar}</div>}
-          </div>
-        );
-      })()}
+      {!opening && underlay && !bare && (
+        <div className="hud-panel pointer-events-none absolute top-3 left-28 z-10 hidden px-2.5! py-1! font-type text-xs text-lamp lg:block">
+          Period map · {sheetOpacity}%
+        </div>
+      )}
 
       {/* Bottom left: the scale, north and the locator; beside them what the weather is and where the pointer rests */}
       <div className={`pointer-events-none absolute bottom-3 left-3 flex max-w-[78%] items-end gap-2 transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''}`}>
@@ -817,71 +846,53 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         </div>
       </div>
 
-      <div className={`hud-panel absolute right-3 flex flex-col font-type text-paper transition-opacity duration-500 motion-reduce:transition-none ${opening ? 'invisible opacity-0' : ''} ${corner && bar ? 'top-11' : 'top-3'}`} onPointerDown={(e) => e.stopPropagation()}>
-        {compact && <button type="button" className="map-btn w-auto! px-2 text-xs!" aria-expanded={toolsOpen}
-          onClick={() => setToolsOpen(!toolsOpen)}>{toolsOpen ? 'Close' : 'Tools'}</button>}
-        {(!compact || toolsOpen) && <>
-        <button type="button" className="map-btn w-auto!" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
-        <button type="button" className="map-btn w-auto!" aria-label="Zoom out" onClick={() => zoomAbout(1 / 1.5)}>−</button>
-        <button type="button" className="map-btn w-auto! px-2 text-xs!" aria-label="Return to the plotted target" title="Return to the plotted target" onClick={recentre}>Center</button>
-        {(staging || periodMaps.length > 0 || (pictures && pictures.length > 0 && !truth)) && (
-          <details className="relative">
-            <summary className="cursor-pointer p-2 text-xs hover:text-lamp">Layers</summary>
-            <div className="border border-rule bg-panel absolute -top-20 right-full flex w-40 flex-col overflow-y-auto overscroll-contain [&>button]:shrink-0" style={{ maxHeight: Math.max(90, size.h - 85) }}>
-              {staging && <>
-                <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={magnify}
-                  onClick={e => {
-                    e.currentTarget.closest('details')?.removeAttribute('open');
-                    setToolsOpen(false);
-                    setMagnify(!magnify);
-                  }}>Terrain lens</button>
-                <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={bare}
-                  onClick={() => setBare(!bare)}>{bare ? 'Restore plots' : 'Lift plots'}</button>
-                <button type="button" className="map-btn w-auto! shrink-0 text-xs! disabled:opacity-50" disabled={marks.length >= 3}
-                  onClick={() => setMarks([...marks, { label: formatCoord(frame.camera), camera: frame.camera }])}>Save view ({marks.length}/3)</button>
-                {marks.map((m, i) => <div key={i} className="flex shrink-0 text-xs">
-                  <button type="button" className="min-w-0 flex-1 truncate p-1 text-left hover:text-lamp" title={m.label}
-                    onClick={() => nudge(() => m.camera)}>{i + 1}. {m.label}</button>
-                  <button type="button" className="p-2" aria-label={`Remove view ${i + 1}`}
-                    onClick={() => setMarks(marks.filter(x => x !== m))}>&times;</button>
-                </div>)}
-              </>}
-              {periodMaps.length > 0 && (
-                <button
-                  type="button"
-                  className={`map-btn w-auto! px-2 font-slab text-xs! ${pinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
-                  aria-pressed={pinned}
-                  aria-label="Lay the period map under the plots"
-                  title={pinned ? 'Back to the plain chart' : 'Lay the period map under the plots'}
-                  onClick={() => setPinned((v) => !v)}
-                >
-                  Period map
-                </button>
-              )}
-              {underlay && <label className="p-2 text-xs">Map {sheetOpacity}%
+      {!opening && <>
+        <div className="chart-tools" ref={tools} onPointerDown={e => e.stopPropagation()}>
+          <button type="button" className="chart-action flex items-center gap-2" aria-expanded={toolsOpen} onClick={() => setToolsOpen(!toolsOpen)}>
+            <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeLinejoin="round" strokeWidth="1.5" aria-hidden="true">
+              <path d="M2 6l8-4 8 4-8 4zM2 10l8 4 8-4M2 14l8 4 8-4"/>
+            </svg>Map
+          </button>
+          {toolsOpen && <div className="chart-options" style={{ maxHeight: Math.max(92, size.h - 70) }}>
+            {staging && mapState.overlayType !== 'NONE' && <p className="px-3 py-2 text-paper-dim">
+              {mapState.overlayType === 'ENEMY_DISPOSITIONS' && staging.briefing.otherSide ? staging.briefing.otherSide : OVERLAY_LABEL[mapState.overlayType]}
+            </p>}
+            <button className="chart-action" aria-pressed={moreNames} onClick={() => setMoreNames(!moreNames)}>More place names</button>
+            {!!terrain?.shade?.length && <button className="chart-action" aria-pressed={relief} onClick={() => setRelief(!relief)}>Shaded relief</button>}
+            {onTogglePanel && <button className="chart-action" onClick={() => { setToolsOpen(false); onTogglePanel(); }}>{mapOnly ? 'Show report' : 'Map only'}</button>}
+            {staging && <>
+              <button className="chart-action" aria-pressed={magnify} onClick={() => { setToolsOpen(false); setMagnify(!magnify); }}>Terrain lens</button>
+              <button className="chart-action" aria-pressed={bare} onClick={() => { setBare(!bare); setToolsOpen(false); }}>{bare ? 'Restore plots' : 'Lift plots'}</button>
+              {periodMaps.length > 0 && <button className="chart-action" aria-pressed={!!underlay}
+                onClick={() => setPinned(!underlay)}>Period map</button>}
+              {underlay && <label className="p-3">Map opacity · {sheetOpacity}%
                 <input aria-label="Period map opacity" type="range" className="w-full accent-lamp" min="5" max="100" value={sheetOpacity} onChange={e => setSheetOpacity(e.currentTarget.valueAsNumber)} />
               </label>}
-              {pictures && pictures.length > 0 && !truth && (
-                <button
-                  type="button"
-                  className={`map-btn w-auto! px-2 font-slab text-xs! ${weatherPinned ? 'bg-lamp text-ink hover:bg-lamp' : ''}`}
-                  aria-pressed={weatherPinned}
-                  aria-label="Keep the weather on the chart"
-                  title={weatherPinned ? 'Show the weather only while it is spoken of' : 'Keep the weather on the chart'}
-                  onClick={() => setWeatherPinned((v) => !v)}
-                >
-                  Weather
-                </button>
-              )}
-            </div>
-          </details>
-        )}
-        </>}
-      </div>
+              {pictures && pictures.length > 0 && <button className="chart-action" aria-pressed={weatherPinned} onClick={() => setWeatherPinned(!weatherPinned)}>Keep weather visible</button>}
+              <button className="chart-action" disabled={marks.length >= 3} onClick={() => setMarks([...marks, { label: formatCoord(frame.camera), camera: frame.camera }])}>
+                Save view ({marks.length}/3)
+              </button>
+              {marks.map((m, i) => <div key={i} className="flex">
+                <button className="chart-action flex-1" onClick={() => { nudge(() => m.camera); setToolsOpen(false); }}>{i + 1}. {m.label}</button>
+                <button className="chart-action" aria-label={`Remove view ${i + 1}`} onClick={() => setMarks(marks.filter(x => x !== m))}>×</button>
+              </div>)}
+            </>}
+            {truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend light={light} document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(', ') || undefined} />}
+          </div>}
+        </div>
+        <div className="chart-zoom" onPointerDown={e => e.stopPropagation()}>
+          {moved && <button className="chart-action chart-center" aria-label="Return to the plotted target" onClick={recentre}>Center</button>}
+          <button className="chart-action" aria-label="Zoom out" onClick={() => zoomAbout(1 / 1.5)}>−</button>
+          <button className="chart-action" aria-label="Zoom in" onClick={() => zoomAbout(1.5)}>+</button>
+        </div>
+        {exhibit && !selectedId && <button className="chart-action chart-paper" onPointerDown={e => e.stopPropagation()}
+          aria-expanded={!!shownExhibit} aria-haspopup={separateExhibit ? 'dialog' : undefined} onClick={() => { staging?.pause(); setPaperOpen(!shownExhibit); }}>
+          {shownExhibit && !separateExhibit ? 'Close exhibit' : 'View exhibit'}
+        </button>}
+      </>}
 
-      {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}
-
-      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend light={light} document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(', ') || undefined} />}
+      {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth}
+        onDismiss={separateExhibit ? () => setPaperOpen(false) : undefined} />}
     </div>
   );
 }
@@ -902,14 +913,11 @@ function TruthBadge({ n, x, y }: { n: number; x: number; y: number }) {
  * read without it, but it is never left out). `?key=1` opens it, for screenshots.
  */
 function KeyFold({ children }: { children: React.ReactNode }) {
-  const [open, setOpen] = useState(() => new URLSearchParams(window.location.search).get('key') === '1');
   return (
-    <div className="absolute right-3 bottom-3 hidden flex-col items-end gap-1.5 sm:flex">
-      {open && <ul id="chart-key" className="hud-panel pointer-events-none space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">{children}</ul>}
-      <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls="chart-key" className="hud-panel cursor-pointer px-2.5! py-1! font-slab text-[0.62rem] tracking-[0.14em] text-paper-dim uppercase hover:text-paper">
-        {open ? 'Hide key' : 'Map key'}
-      </button>
-    </div>
+    <details open={new URLSearchParams(window.location.search).get('key') === '1' || undefined}>
+      <summary className="chart-action">Map key</summary>
+      <ul className="space-y-2 px-3 pb-3 text-xs text-paper-dim">{children}</ul>
+    </details>
   );
 }
 

@@ -166,7 +166,7 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
     const Skin = SKINS[side.briefing.eraSkinId] ?? SKINS[DEFAULT_SKIN_ID]!;
     const paired = current.sides.length === 2;
     const heading = pending ? 'First order sealed' : paired ? 'Across the Lines' : polar ? 'Field journal' : campaign.title;
-    return <Skin {...side} onExit={journal} chapter={{
+    return <Skin {...side} scenarioTitle={current.entry.title} onExit={journal} chapter={{
       heading: `${heading} (${count + 1} of ${chapters.length}) ${current.entry.title}`,
       voiceOn: voice,
       record(id, aloud) {
@@ -226,7 +226,9 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
                 const note = recorded && <div className="journal-entry">
                   {recorded.second ? <button className="room-btn" onClick={() => compare(i)}>Compare orders{!current && ' & replays'}</button>
                     : <SingleOrder order={recorded.first} polar={polar} />}
-                  {entry.passage && <p>{entry.passage}<Cite briefing={briefing} ids={briefing.decisionGate.sourceIds} /></p>}
+                  {entry.passage && <details className="desk-details"><summary>Chapter notes</summary>
+                    <p className="mt-3 font-slab text-base">{entry.passage}<Cite briefing={briefing} ids={briefing.decisionGate.sourceIds} /></p>
+                  </details>}
                   {!current && !recorded.second && <button className="room-btn" onClick={() => watch(i, recorded.first)}>Replay chapter {i + 1}</button>}
                 </div>;
                 return <li key={entry.battleId} ref={i === count ? nextStep : undefined} tabIndex={-1} aria-current={i === count ? 'step' : undefined} className={recorded ? 'recorded' : ''}>

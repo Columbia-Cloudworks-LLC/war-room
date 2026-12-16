@@ -13,7 +13,7 @@ try {
       if (process.env.CAPTURE) await page.screenshot({ path: 'tmp/' + width + '-' + name + '.png' });
     };
     const checkBook = async count => {
-      await page.getByText('Campaign · ' + count + ' of 3 recorded').waitFor();
+      await page.getByText(count + ' of 3 chapters recorded').waitFor();
       assert.equal(await page.locator('.journal-stages .recorded').count(), count);
       assert.equal(await page.locator('.journal').evaluate(el => el.scrollWidth > el.clientWidth), false);
       assert.equal(await page.getByRole('button', { name: /Replay chapter/ }).count(), count === 3 ? 3 : 0);
