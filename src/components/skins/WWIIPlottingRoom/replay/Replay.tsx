@@ -22,6 +22,7 @@ import { useReplayClock } from './useReplayClock';
  */
 
 interface Props {
+  paired?: boolean;
   briefing: FactionBriefing;
   replay: ReplayData;
   casting: Casting;
@@ -45,7 +46,7 @@ const VERDICT: Record<AdviceVerdict, { stamp: string; color: string }> = {
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const COLOR = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' } as const;
 
-export function Replay({ briefing, replay, casting, committed, onReturn, onRestart, onExit, start, autoplay, silent = false }: Props) {
+export function Replay({ briefing, replay, casting, committed, onReturn, onRestart, onExit, start, autoplay, silent = false, paired }: Props) {
   const teller = useStoryteller(briefing, casting);
   const sound = useMemo(() => new ReplaySound(), []);
   useEffect(() => {
@@ -412,8 +413,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
               Debrief
             </button>
-            <button type="button" className="room-btn" aria-label="Back to briefing" onClick={onReturn}>
-              Briefing
+            <button type="button" className="room-btn" aria-label={paired ? 'Compare orders' : 'Back to briefing'} onClick={onReturn}>
+              {paired ? 'Compare orders' : 'Briefing'}
             </button>
             <button type="button" className="room-btn" onClick={onRestart}>
               Start again

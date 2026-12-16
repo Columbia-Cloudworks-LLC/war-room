@@ -21,25 +21,36 @@ account, and no API key is needed to use it.
 3. **The replay.** The historical order is played out to the end of the battle
    on the same chart: forces moving, firing, breaking and holding, with a
    narrator, and a note where an advisor's words were borne out or proved
-   wrong. (The five speculative and legendary briefings show a written
-   debrief instead.)
+   wrong.
 4. **References and caveats.** Every source cited, every doubt and
    disagreement, and the credit and licence of every image.
 
 ## What is in it
 
-40 briefings across 31 decisions, from about 2450 BC to 1944:
+46 briefings across 37 decisions, from about 2450 BC to 1945:
 
 | Era | Decisions |
 | --- | --- |
 | Ancient | Lagash and Umma; Megiddo; the Tollense crossing; Troy (the landing, the wooden horse); Cannae; the Rubicon; Rome abandoned |
 | Medieval | Yehuling (the Mongols and the Jin, c. 1211) |
 | 19th century | Waterloo; Gettysburg; Rorke's Drift |
+| Polar exploration | Scott's last expedition (three decisions) |
 | First World War | Verdun (the right bank, the west bank, the reliefs) |
 | Between the wars | The Emu War (sending the guns, calling it off) |
-| Second World War | Poland 1939; Barbarossa; Operation Blue; Stalingrad (five decisions) and Operation Uranus; Guadalcanal (four decisions); Operation Overlord |
+| Second World War | Poland 1939, Barbarossa, Wannsee, Operation Blue, Stalingrad (five decisions) and Operation Uranus, Guadalcanal (four decisions), Operation Overlord, Hiroshima and Nagasaki |
 
-Several can be played from more than one side.
+### Across the Lines
+
+Start on either side at Gettysburg, Waterloo, Cannae, Yehuling, Rorke's Drift
+or any of the four Guadalcanal decisions. Confirm your order, then choose
+**Take the other chair** to hear the other side or **Reveal history** to
+go straight to your replay. Each briefing has its own date and time.
+
+After the second order, compare both choices with the historical orders
+and expand each side's reports to see what they got right or wrong.
+Watch either replay and use **Compare orders** to return to both sides.
+The two orders stay in memory for this visit. Reloading starts a fresh
+briefing for the side in the URL.
 
 ### How far to trust each one
 
@@ -92,6 +103,8 @@ npm run build            # typecheck + production build
 
 Open one briefing directly with `?battle=<battleId>&faction=<factionId>`, and
 its replay with `&replay=1`.
+With the dev server running, `node scripts/check-across.mjs` exercises both
+starting sides of each paired decision in Playwright Chromium.
 
 Narration uses the browser's built-in speech synthesis, so the voices depend
 on your browser and operating system. Chrome and Edge on a desktop give the

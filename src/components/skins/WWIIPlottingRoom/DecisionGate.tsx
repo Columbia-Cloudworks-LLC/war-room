@@ -3,6 +3,7 @@ import type { DecisionChoice, DecisionGate as Gate, FactionBriefing } from '../.
 import { DebriefPapers, verdictLine } from './DebriefPapers';
 
 interface Props {
+  paired: boolean;
   briefing: FactionBriefing;
   gate: Gate;
   committed: DecisionChoice | null;
@@ -15,7 +16,7 @@ interface Props {
   onRestart(): void;
 }
 
-export function DecisionGate({ briefing, gate, committed, inspecting, onInspect, heardCount, totalCount, onCommit, onReturn, onRestart }: Props) {
+export function DecisionGate({ briefing, gate, committed, inspecting, onInspect, heardCount, totalCount, onCommit, onReturn, onRestart, paired }: Props) {
   const [picked, setPicked] = useState<string | null>(null);
 
   if (inspecting) return (
@@ -62,7 +63,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
               <button type="button" className="room-btn" onClick={onReturn}>
                 ← Back to briefing
               </button>
-              <span className="font-type text-xs text-paper-dim">{briefing.replay ? 'Final choice. The replay shows what happened in history.' : 'Final choice. The debrief follows.'}</span>
+              <span className="font-type text-xs text-paper-dim">{paired ? 'Final choice. Your order will be sealed.' : briefing.replay ? 'Final choice. The replay shows what happened in history.' : 'Final choice. The debrief follows.'}</span>
             </div>
           </>
         ) : (

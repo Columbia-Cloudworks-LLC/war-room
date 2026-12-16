@@ -5,6 +5,7 @@ import { isStaged, stageFor } from '../../../lib/staging';
 import { dockInset, NO_INSET, PANEL_PX, useWide } from '../../dock';
 import type { SkinProps } from '../types';
 import { DecisionGate } from './DecisionGate';
+import { Invitation, PairedDebrief } from './AcrossTheLines';
 import { LegendMark } from './Citations';
 import { CommanderLikeness, Likeness } from './Likeness';
 import { usePreload } from './preload';
@@ -27,7 +28,7 @@ const ARRANGE_MS = 560;
  * The 1944 plotting room: a chart table under a lamp, wax-pencil plots, and a
  * typed transcript. Owns look, motion and sound; owns no history.
  */
-export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
+export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProps) {
   const player = useBriefingPlayer(briefing);
   const narration = useNarration(briefing.briefingId, casting);
   const [scene, setScene] = useState<Scene>('INTRO');
@@ -41,7 +42,8 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
     const timer = window.setTimeout(() => setScene(scene === 'FADING' ? 'ARRANGING' : 'OPEN'), still ? 0 : scene === 'FADING' ? FADE_MS : ARRANGE_MS);
     return () => window.clearTimeout(timer);
   }, [scene]);
-  const [voiceOn, setVoiceOn] = useState(true);
+  const [voiceOn, setVoiceOn] = useState(across?.voiceOn ?? true);
+  const [revealed, setRevealed] = useState(false);
 
   // Nothing begins until all the briefing will show has been fetched and decoded.
   const preload = usePreload(briefing);
@@ -80,14 +82,14 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
 
   // A link straight into the replay (?replay=1, or ?replay=other for the telling a different order gets;
   // &shot=4&u=0.5 opens it paused on that moment, &voice=0 without the narrator): the order is given at once and the room is skipped.
-  const direct = useMemo(() => {
+  const [direct, setDirect] = useState(() => {
     const q = new URLSearchParams(window.location.search);
     const mode = q.get('replay');
     if (!mode || !briefing.replay) return null;
     const choice = briefing.decisionGate.choices.find((c) => c.isHistorical === (mode !== 'other'));
     const shot = q.get('shot');
     return choice ? { choiceId: choice.choiceId, silent: q.get('voice') === '0', start: shot === null ? undefined : { index: Number(shot) || 0, u: Number(q.get('u')) || 0 } } : null;
-  }, [briefing]);
+  });
   const { commit, committed } = player;
   const directDone = useRef(false);
   useEffect(() => {
@@ -104,6 +106,8 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
   const inspecting = phase === 'GATE' && inspect;
   const reading = laidOut && !mapOnly && !inspecting;
   const restart = () => {
+    setDirect(null);
+    setRevealed(false);
     setMapOnly(false);
     setPicked(null);
     player.restart();
@@ -225,7 +229,14 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
         </div>
       </div>
 
-      {phase === 'DEBRIEF' && player.committed && briefing.replay ? (
+      {phase === 'DEBRIEF' && committed && across && !direct && !revealed ? (
+        across.first ? (
+          <PairedDebrief first={across.first} second={{ briefing, casting, committed }}
+            restart={() => across.changeSide(undefined, voiceOn)} onExit={onExit} />
+        ) : (
+          <Invitation across={across} order={{ briefing, casting, committed }} voiceOn={voiceOn} reveal={() => setRevealed(true)} />
+        )
+      ) : phase === 'DEBRIEF' && player.committed && briefing.replay ? (
         <Replay
           briefing={briefing}
           replay={briefing.replay}
@@ -240,6 +251,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
         />
       ) : phase !== 'BRIEFING' && (
         <DecisionGate
+          paired={!!across}
           briefing={briefing}
           gate={briefing.decisionGate}
           inspecting={inspecting}
@@ -263,6 +275,9 @@ export function WWIIPlottingRoom({ briefing, casting, onExit }: SkinProps) {
           aria-label="Before the briefing"
         >
           <div className="flex-1 px-5 py-6">
+            {across && <p className="mb-3 border-b border-rule pb-3 font-type text-sm text-lamp">
+              {across.first ? 'Across the Lines · First order sealed. Give your second order to compare both sides.' : 'Across the Lines · After your order, you can hear the other side before the reveal.'}
+            </p>}
             <p className="font-type text-sm text-lamp">
               {briefing.setting.dateLabel}, {briefing.setting.localTime}
             </p>

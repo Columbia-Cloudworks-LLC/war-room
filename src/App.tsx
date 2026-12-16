@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { DEFAULT_SKIN_ID, SKINS } from './components/skins';
+import type { SealedOrder } from './components/skins/types';
 import { Timeline } from './components/Timeline';
 import { castingDirector } from './lib/castingDirector';
 import { loadBriefing, loadManifest } from './lib/corpus';
@@ -10,6 +11,8 @@ type Load<T> = { status: 'loading' } | { status: 'error'; message: string } | { 
 interface Route {
   battle: string | null;
   faction: string | null;
+  first?: SealedOrder;
+  voiceOn?: boolean;
 }
 
 function readRoute(): Route {
@@ -45,9 +48,9 @@ export default function App() {
     return () => window.removeEventListener('popstate', onPop);
   }, []);
 
-  const navigate = useCallback((next: Route) => {
+  const navigate = useCallback((next: Route, replace = false) => {
     const query = next.battle ? `?battle=${encodeURIComponent(next.battle)}${next.faction ? `&faction=${encodeURIComponent(next.faction)}` : ''}` : '';
-    window.history.pushState(null, '', window.location.pathname + query);
+    window.history[replace ? 'replaceState' : 'pushState'](null, '', window.location.pathname + query);
     setRoute(next);
   }, []);
 
@@ -65,6 +68,9 @@ export default function App() {
   const battles = manifest.status === 'ready' ? manifest.value : null;
   const battle = battles?.find((b) => b.battleId === route.battle);
   const file = (battle?.availableFactions.find((f) => f.factionId === route.faction) ?? battle?.availableFactions[0])?.briefingFile;
+  const other = battle?.availableFactions.length === 2
+    ? battle.availableFactions.find((f) => f.briefingFile !== file)
+    : undefined;
 
   useEffect(() => {
     if (!file) return;
@@ -122,7 +128,16 @@ export default function App() {
     <>
       {!file ? null : staged ? (
         // Keyed so a different briefing starts with fresh player state.
-        <Skin key={ready.briefingId} briefing={ready} casting={casting} onExit={exit} />
+        <Skin key={ready.briefingId} briefing={ready} casting={casting} onExit={exit}
+          across={other ? {
+            other, first: route.first, voiceOn: route.voiceOn,
+            changeSide: (first, voiceOn) => {
+              // Both chairs occupy one history entry. Only the current faction goes in the URL.
+              setBriefing({ status: 'loading' });
+              navigate({ battle: ready.battleId, faction: other.factionId, first, voiceOn }, true);
+            },
+          } : undefined}
+        />
       ) : (
         <p className="p-8 font-type text-paper-dim">Loading the briefing…</p>
       )}

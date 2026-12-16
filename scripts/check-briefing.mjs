@@ -56,6 +56,7 @@ try {
     await click(/Return to orders/);
     assert.ok(await confirm.isEnabled());
     await confirm.click();
+    await click(/^Reveal history$/);
     await click(/^Debrief$/);
     await page.locator('dialog[open]').waitFor();
     const papers = page.locator('dialog[open]');
