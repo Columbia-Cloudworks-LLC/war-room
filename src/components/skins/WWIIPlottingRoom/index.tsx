@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useBriefingPlayer } from '../../../hooks/useBriefingPlayer';
 import { useNarration } from '../../../hooks/useNarration';
-import { isStaged, stageFor } from '../../../lib/staging';
+import type { MapFeature } from '../../../types/briefing';
+import { stageFor } from '../../../lib/staging';
 import { dockInset, NO_INSET, PANEL_PX, useWide } from '../../dock';
 import type { SkinProps } from '../types';
 import { DecisionGate } from './DecisionGate';
@@ -16,24 +17,23 @@ import { TranscriptPanel } from './TranscriptPanel';
 
 /**
  * How the room opens. INTRO: the chart alone, on the whole theater, with the introduction docked where
- * the scenario list stood. "Begin" fades the introduction (FADING), then the transcript slides in and
- * the footer rises (ARRANGING), and only then does the briefing start and the camera fly in (OPEN).
+ * the scenario list stood. "Begin" fades the introduction (FADING), then the chart and report strip settle (ARRANGING), and only then does the briefing start and the camera fly in (OPEN).
  */
 type Scene = 'INTRO' | 'FADING' | 'ARRANGING' | 'OPEN';
 const FADE_MS = 400;
-/** A little longer than the layout's own 500 ms, so the chart has its final size before the camera leaves. */
+/** Give the chart its final size before the camera leaves the opening view. */
 const ARRANGE_MS = 560;
 
 /**
  * The 1944 plotting room: a chart table under a lamp, wax-pencil plots, and a
  * typed transcript. Owns look, motion and sound; owns no history.
  */
-export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }: SkinProps) {
+export function WWIIPlottingRoom({ briefing, scenarioTitle, casting, onExit, across, chapter }: SkinProps) {
   const player = useBriefingPlayer(briefing);
   const narration = useNarration(briefing.briefingId, casting);
   const [scene, setScene] = useState<Scene>('INTRO');
   const entered = scene === 'OPEN';
-  /** The transcript and footer are in (or on their way in). */
+  /** The chart and caption are in (or on their way in). */
   const laidOut = scene === 'ARRANGING' || scene === 'OPEN';
   const wide = useWide();
   useEffect(() => {
@@ -64,20 +64,38 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
   const total = Object.keys(briefing.nodes).length;
   const commanderName = briefing.commander ? `${briefing.commander.rank} ${briefing.commander.name}` : briefing.commanderTitle;
 
-  // Speak each report as the user arrives at it.
+  // Returning from orders or the replay should preserve a paused report.
+  const lastSpoken = useRef<string | null>(null);
   const { play, stop } = narration;
   useEffect(() => {
-    if (entered && voiceOn && phase === 'BRIEFING') play(node);
-    else stop();
+    if (!entered || !voiceOn) lastSpoken.current = null;
+    if (!entered || !voiceOn || phase !== 'BRIEFING') stop();
+    else if (lastSpoken.current !== node.nodeId) {
+      lastSpoken.current = node.nodeId;
+      play(node);
+    }
   }, [entered, voiceOn, phase, node, play, stop]);
 
   // What the advisor is showing: the sentence being spoken, or one the user has picked to look at again.
   const [picked, setPicked] = useState<{ nodeId: string; index: number } | null>(null);
-  const activeSentence = narration.speaking ? narration.sentenceIndex : picked?.nodeId === node.nodeId ? picked.index : -1;
+  const [guided, setGuided] = useState(false);
+  const [selected, setSelected] = useState<MapFeature | null>(null);
+  const selectedSentence = picked?.nodeId === node.nodeId ? picked.index : guided ? 0 : -1;
+  const activeSentence = narration.speaking && narration.sentenceIndex >= 0 ? narration.sentenceIndex : selectedSentence;
+  // Keep the last line in view when a spoken report finishes in the reader.
+  useEffect(() => {
+    if (guided && narration.speaking && narration.sentenceIndex >= 0 && lastSpoken.current === node.nodeId) {
+      setPicked({ nodeId: node.nodeId, index: narration.sentenceIndex });
+    }
+  }, [guided, node, narration.speaking, narration.sentenceIndex]);
   const stage = useMemo(() => stageFor(node, activeSentence, briefing.mapFeatures), [node, activeSentence, briefing.mapFeatures]);
   const pickSentence = (index: number) => {
     stop();
-    setPicked((p) => (p?.nodeId === node.nodeId && p.index === index ? null : { nodeId: node.nodeId, index }));
+    setPicked({ nodeId: node.nodeId, index });
+  };
+  const pause = () => {
+    if (narration.speaking && activeSentence >= 0) pickSentence(activeSentence);
+    else stop();
   };
 
   // A link straight into the replay (?replay=1, or ?replay=other for the telling a different order gets;
@@ -100,14 +118,33 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
   }, [direct, preload.ready, committed, scene, commit]);
 
   const reports = useRef<HTMLDialogElement>(null);
+  const [followUps, setFollowUps] = useState(false);
+  const reportList = followUps ? node.keywordAnchors.flatMap(a => briefing.nodes[a.targetNodeId] ?? []) : Object.values(briefing.nodes);
+  const openReports = (follow: boolean) => {
+    setFollowUps(follow);
+    reports.current?.showModal();
+  };
   const [mapOnly, setMapOnly] = useState(false);
   const [split, setSplit] = useState(42);
   const [inspect, setInspect] = useState(false);
   const inspecting = phase === 'GATE' && inspect;
   const reading = laidOut && !mapOnly && !inspecting;
+  useEffect(() => {
+    const close = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape' || event.defaultPrevented || (phase !== 'BRIEFING' && !inspecting) || document.querySelector('dialog[open]')) return;
+      if (selected) setSelected(null);
+      else if (inspecting) setInspect(false);
+      else if (mapOnly) setMapOnly(false);
+      else if (guided) setGuided(false);
+    };
+    window.addEventListener('keydown', close);
+    return () => window.removeEventListener('keydown', close);
+  }, [phase, selected, guided, mapOnly, inspecting]);
   const restart = () => {
     setDirect(null);
     setRevealed(false);
+    setSelected(null);
+    setGuided(false);
     setMapOnly(false);
     setPicked(null);
     player.restart();
@@ -117,25 +154,50 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
   return (
     <div className="relative flex h-dvh flex-col bg-ink text-paper">
 
-      {/* Chart and transcript share the room by flex-grow, so the transcript can slide in: from the right on a wide screen, from below on a narrow one. */}
-      <main inert={(phase !== "BRIEFING" && !inspecting) || !laidOut} className="flex min-h-0 flex-1 flex-col lg:flex-row">
-        <div
-          style={{ '--split': `${split}dvh` } as React.CSSProperties}
-          className={`min-h-0 min-w-0 shrink-0 basis-[var(--split)] border-rule transition-[flex-grow] duration-500 ease-in-out motion-reduce:transition-none lg:shrink lg:basis-0 lg:grow-[1.6] ${
-            reading ? 'grow-0 border-b lg:border-r lg:border-b-0' : 'grow'
-          }`}
-        >
-          <TheaterMap theaterId={briefing.theaterId} nodeId={node.nodeId} mapState={stage.mapState} features={briefing.mapFeatures} staging={{ briefing, stage }}
+      {laidOut && !inspecting && <header inert={phase !== 'BRIEFING'} className="room-head">
+        {onExit && <button className="icon-btn" aria-label={chapter ? 'Journal' : 'Scenarios'} title={chapter ? 'Journal' : 'Scenarios'} onClick={onExit}>←</button>}
+        <h1 title={chapter?.heading ?? scenarioTitle}>{scenarioTitle?.split(': ')[0] ?? briefing.setting.location}</h1>
+        <span className="room-date" title={briefing.setting.localTime}>{briefing.setting.dateLabel}<span className="hidden xl:inline"> · {briefing.setting.localTime}</span></span>
+        <div className="ml-auto flex shrink-0 items-center gap-2">
+          {mapOnly && <button className="quiet-action" onClick={() => { setSelected(null); setMapOnly(false); }}>Show report</button>}
+          <button className="quiet-action" aria-haspopup="dialog" onClick={() => openReports(false)}>
+            Reports <span className="text-paper-dim">{player.heard.size}/{total}</span>
+            <span aria-hidden>⌄</span>
+          </button>
+          <button className="order-btn" aria-label={committed ? 'See outcome' : 'Review orders'} onClick={() => {
+            setInspect(false);
+            pause();
+            player.openGate();
+          }}>
+            {committed ? 'See outcome' : <><span className="hidden sm:inline">Review </span><span className="capitalize sm:normal-case">orders</span></>}
+          </button>
+        </div>
+      </header>}
+
+      <main className={`briefing-room ${reading && guided ? 'expanded' : ''}`}
+        inert={!laidOut || (phase !== 'BRIEFING' && !inspecting)}
+        style={{ '--split': `${split}dvh` } as React.CSSProperties}>
+        <div className="briefing-chart">
+          <TheaterMap theaterId={briefing.theaterId} nodeId={node.nodeId} mapState={stage.mapState} features={briefing.mapFeatures}
+            staging={{ briefing, stage, guided, pause }} selectedId={selected?.featureId}
+            onSelect={f => {
+              pause();
+              setSelected(f === selected ? null : f);
+            }}
+            onTogglePanel={inspecting ? undefined : () => { setSelected(null); setMapOnly(!mapOnly); }}
+            mapOnly={mapOnly}
             opening={entered ? undefined : laidOut ? NO_INSET : dockInset(wide)}
           />
         </div>
-        {reading && <div role="separator" aria-orientation="horizontal" aria-label="Resize map" tabIndex={0}
+        {reading && guided && <div role="separator" aria-orientation="horizontal" aria-label="Resize map" tabIndex={0}
           aria-valuemin={30} aria-valuemax={65} aria-valuenow={split}
-          className="grid h-5 shrink-0 touch-none cursor-row-resize place-items-center bg-panel lg:hidden"
+          className="grid h-5 shrink-0 touch-none cursor-row-resize place-items-center bg-panel md:hidden"
           onPointerDown={e => e.currentTarget.setPointerCapture(e.pointerId)}
           onPointerMove={e => {
-            if (e.currentTarget.hasPointerCapture(e.pointerId))
-              setSplit(Math.min(65, Math.max(30, Math.round(100 * e.clientY / window.innerHeight))));
+            if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+              const top = e.currentTarget.parentElement!.getBoundingClientRect().top;
+              setSplit(Math.min(65, Math.max(30, Math.round(100 * (e.clientY - top) / window.innerHeight))));
+            }
           }}
           onKeyDown={e => {
             if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
@@ -144,90 +206,42 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
           }}>
           <span className="h-1 w-10 rounded-full bg-paper-dim/60" />
         </div>}
-        <div
-          inert={!reading}
-          className={`flex min-h-0 min-w-0 basis-0 overflow-hidden transition-[flex-grow,min-width] duration-500 ease-in-out motion-reduce:transition-none ${reading ? 'grow lg:min-w-[22rem] lg:max-w-[28rem]' : 'grow-0'}`}
-        >
-          <div className="min-h-0 w-full shrink-0 lg:w-[clamp(22rem,38.4615vw,28rem)]">
-            <TranscriptPanel
-              briefing={briefing}
-              node={node}
-              advisor={advisor}
-              voice={casting[node.advisorRole]}
-              heard={player.heard}
-              speaking={narration.speaking}
-              sentenceIndex={activeSentence}
-              onPickSentence={isStaged(node) ? pickSentence : undefined}
-              voiceOn={voiceOn}
-              narrationAvailable={narration.available}
-              onAnchor={player.goTo}
-              onPrefetch={(id) => {
-                const target = briefing.nodes[id];
-                if (voiceOn && target) narration.prefetch(target);
-              }}
-              onStepBack={player.stepBack}
-              onPlay={() => {
-                setPicked(null);
-                play(node);
-              }}
-              onStop={stop}
-              onToggleVoice={() => setVoiceOn((v) => !v)}
-            />
-          </div>
-        </div>
+        {(reading || selected) && <TranscriptPanel key={node.nodeId} briefing={briefing} node={node} advisor={advisor}
+          voice={casting[node.advisorRole]} speaking={narration.speaking} sentenceIndex={activeSentence}
+          onPickSentence={pickSentence} guided={guided} onToggleReader={() => setGuided(!guided)}
+          selected={selected} backToMap={!reading} onDismiss={() => setSelected(null)} onFollowUp={() => openReports(true)}
+          voiceOn={voiceOn} narrationAvailable={narration.available} onStepBack={() => { stop(); setPicked(null); player.stepBack(); }}
+          onPlay={() => { setPicked(null); play(node); }} onStop={pause}
+          onToggleVoice={() => { if (voiceOn) pause(); else setPicked(null); setVoiceOn(!voiceOn); }} />}
       </main>
 
-      <div inert={!laidOut || phase !== "BRIEFING"} className={`grid transition-[grid-template-rows] duration-500 ease-in-out motion-reduce:transition-none ${laidOut ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
-        <div className="min-h-0 overflow-hidden">
-          <footer className="briefing-actions flex items-center gap-2 border-t border-rule bg-ink px-2 py-3 sm:gap-3 sm:px-5">
-            {onExit && <button className="room-btn" onClick={onExit}>{chapter ? 'Journal' : 'Scenarios'}</button>}
-            <div className="hidden min-w-0 flex-1 truncate pl-2 font-slab text-paper-dim lg:block">
-              {chapter?.heading ?? briefing.setting.location}, {briefing.setting.dateLabel}, {briefing.setting.localTime}
-            </div>
-            <button className="room-btn" onClick={() => setMapOnly(!mapOnly)}>
-              {mapOnly ? 'Show report' : 'Map only'}
-            </button>
-            <button className="room-btn" aria-haspopup="dialog" onClick={() => reports.current?.showModal()}>
-              Reports <span className="hidden sm:inline">{player.heard.size}/{total}</span>
-            </button>
-            <button className="order-btn ml-auto" onClick={() => {
-              setInspect(false);
-              if (narration.speaking) setPicked({ nodeId: node.nodeId, index: activeSentence });
-              player.openGate();
+      <dialog ref={reports} className="report-picker" aria-labelledby="reports-heading">
+        <header>
+          <h2 id="reports-heading">{followUps ? 'Ask a follow-up' : `Reports · ${player.heard.size} of ${total} read`}</h2>
+          <button className="icon-btn" aria-label="Close reports" onClick={() => reports.current?.close()}>×</button>
+        </header>
+        {reportList.map(n => {
+          const author = briefing.advisors.find(a => a.role === n.advisorRole);
+          const speaker = n.records ?? author;
+          const warm = () => { if (voiceOn) narration.prefetch(n); };
+          return <button key={n.nodeId} className="inquiry" aria-current={n === node}
+            onPointerEnter={warm} onFocus={warm} onClick={() => {
+              reports.current?.close();
+              setMapOnly(false);
+              setSelected(null);
+              if (n !== node) { stop(); setPicked(null); }
+              player.goTo(n.nodeId);
             }}>
-              {player.committed ? 'See outcome' : 'Review orders'}
-            </button>
-          </footer>
-          <dialog ref={reports} className="m-auto max-h-[85dvh] w-[min(32rem,94vw)] overflow-y-auto border border-rule bg-panel text-paper shadow-2xl backdrop:bg-black/65" aria-label="Reports">
-            <header className="sticky top-0 z-10 flex items-center justify-between border-b border-rule bg-ink p-4">
-              <h2 className="font-slab text-xl">Reports ({player.heard.size} of {total} read)</h2>
-              <button className="room-btn" onClick={() => reports.current?.close()}>Close ×</button>
-            </header>
-            {briefing.advisors.map((a) => {
-              const group = Object.values(briefing.nodes).filter((n) => n.advisorRole === a.role);
-              if (!group.length) return null;
-              return (
-                <section key={a.role} className="border-b border-rule p-4">
-                  <div className="mb-3 flex items-center gap-3">
-                    <Likeness portrait={a.portrait} name={a.name} frame={ROLE_META[a.role].color} className="h-14 w-11 shrink-0" />
-                    <div><h3 className="font-slab text-lg">{a.name}</h3><p className="font-type text-xs text-paper-dim">{a.post}</p></div>
-                  </div>
-                  {group.map((n) => (
-                    <button key={n.nodeId} className="inquiry mt-1.5" aria-current={n === node} onClick={() => {
-                      reports.current?.close();
-                      setMapOnly(false);
-                      player.goTo(n.nodeId);
-                    }}>
-                      {n.title}
-                      <span className="ml-auto whitespace-nowrap text-lamp">{n === node ? 'Current' : player.heard.has(n.nodeId) ? 'Read' : 'New'}</span>
-                    </button>
-                  ))}
-                </section>
-              );
-            })}
-          </dialog>
-        </div>
-      </div>
+            <Likeness portrait={speaker?.portrait} name={speaker?.name ?? n.advisorRole}
+              frame={ROLE_META[n.advisorRole].color} className="h-12 w-10 shrink-0" />
+            <span className="min-w-0">
+              <span className="block font-slab text-lg leading-tight">{n.title}</span>
+              <span className="mt-1 block text-xs text-paper-dim">{speaker?.name ?? ROLE_META[n.advisorRole].label}</span>
+            </span>
+            <span className="ml-auto text-xs">{n === node ? 'Current' : player.heard.has(n.nodeId) ? 'Read' : '→'}</span>
+          </button>;
+        })}
+      </dialog>
 
       {phase === 'DEBRIEF' && committed && across && !direct && !revealed ? (
         across.first ? (
@@ -256,7 +270,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
           briefing={briefing}
           gate={briefing.decisionGate}
           inspecting={inspecting}
-          onInspect={setInspect}
+          onInspect={value => { setSelected(null); setInspect(value); }}
           committed={player.committed}
           heardCount={player.heard.size}
           totalCount={total}
@@ -301,7 +315,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
               {commanderName !== briefing.commanderTitle && <p className="font-type text-sm text-paper-dim">{briefing.commanderTitle}</p>}
             </div>
             <p className="my-5 border-l-2 border-lamp pl-4 font-slab text-xl leading-snug">{briefing.decisionGate.prompt}</p>
-            <p className="font-type text-sm leading-relaxed">Read the reports and ask follow-up questions. The map shows only what your side believes. Review your options before you commit.</p>
+            <p className="font-type text-sm leading-relaxed">The chart shows only what your side believes.</p>
             <details className="desk-details mt-5"><summary>{chapter ? 'Briefing participants' : 'Briefing notes'}</summary>
             <ul className="mt-4 space-y-1 font-type text-sm text-paper-dim">
               {briefing.advisors.filter((a) => !a.document).map((a) => (

@@ -458,8 +458,8 @@ async function shootBriefing(id: string): Promise<void> {
   const open = async (page: Page, begin = true) => {
     await page.clock.resume().catch(() => {});
     await page.goto(`${base}?battle=${briefing.battleId}&faction=${factionId}`);
-    await page.waitForSelector('text=Begin the briefing');
-    await page.uncheck('input[type=checkbox]');
+    await page.getByRole('button', { name: 'Begin the briefing' }).waitFor({ timeout: 90000 });
+    await page.getByLabel('Read the reports aloud').uncheck();
     if (!begin) return;
     await page.click('text=Begin the briefing');
     // The intro fades, the room is laid out, then the camera flies to the first report.
@@ -533,13 +533,17 @@ async function shootBriefing(id: string): Promise<void> {
       if (!pickSentences) for (const f of readdirSync(outDir)) if (f.startsWith(`${nodeId}-`) && /^-(\d\d(\.\d+)?|rest)\.png$/.test(f.slice(nodeId.length))) rmSync(join(outDir, f));
       await open(page);
       for (const step of routeTo(nodeId).slice(1)) {
-        await page.locator('button.inquiry', { hasText: briefing.nodes[step]!.title }).first().click();
+        await page.getByRole('button', { name: /^Follow-ups/ }).click();
+        await page.locator('dialog[open] button.inquiry', { hasText: briefing.nodes[step]!.title }).first().click();
         await page.waitForTimeout(2200);
       }
-      const chart = (await page.locator('main > div').first().boundingBox())!;
       await freeze(page);
       let previous = await page.screenshot(values.rest || whole ? { path: join(outDir, `${nodeId}-rest.png`) } : {});
       if (values.rest || whole) saved++;
+      await page.getByRole('button', { name: 'Guided reading' }).dispatchEvent('click');
+      await page.getByRole('button', { name: 'Full transcript' }).dispatchEvent('click');
+      const chart = (await page.locator('.briefing-chart').boundingBox())!;
+      let periodMap = false;
 
       const sentences = splitSentences(node.transcript);
       const last = pickSentences ? read<NodeShots>(dataFile) : undefined;
@@ -552,7 +556,7 @@ async function shootBriefing(id: string): Promise<void> {
           consecutive = false;
           continue;
         }
-        const pick = page.locator('.sentence-pick').nth(i);
+        const pick = page.locator('.report-lines button').nth(i);
         if ((await pick.count()) === 0) {
           console.warn(`! ${nodeId}: not staged, sentences cannot be picked`);
           break;
@@ -563,6 +567,17 @@ async function shootBriefing(id: string): Promise<void> {
         const frames: Frame[] = [];
         const images: Buffer[] = [];
         await pick.dispatchEvent('click');
+        if (beat?.exhibit) {
+          const exhibit = page.getByRole('button', { name: 'View exhibit' });
+          if (await exhibit.count()) await exhibit.dispatchEvent('click');
+        }
+        if (!!beat?.underlay?.length !== periodMap) {
+          const tools = page.getByRole('button', { name: 'Map', exact: true });
+          await tools.dispatchEvent('click');
+          await page.getByRole('button', { name: /^Period map/ }).dispatchEvent('click');
+          await tools.dispatchEvent('click');
+          periodMap = !periodMap;
+        }
         await page.evaluate('window.__shootStep(0)');
         let ms = 0;
         for (const [k, shot] of shotsFor(beat, briefing).entries()) {
@@ -620,39 +635,46 @@ async function shootBriefing(id: string): Promise<void> {
     for (const [i, choice] of choices.entries()) {
       await page.setViewportSize({ width, height });
       await open(page);
-      await page.click('text=Collapse to decision gate');
+      await page.getByRole('button', { name: 'Review orders' }).click();
       await page.waitForTimeout(500);
       if (i === 0) {
         await fit();
         await shot('_gate.png');
       }
       await page.locator('[role=dialog] [role=radiogroup] [role=radio]').nth(i).click();
-      await page.click('text=Give the order');
+      await page.getByRole('button', { name: 'Confirm order' }).click();
+      if (manifest.find(m => m.battleId === briefing.battleId)?.availableFactions.length === 2) {
+        await page.getByRole('button', { name: 'Reveal history' }).click();
+      }
       await page.waitForTimeout(600);
       if (briefing.replay) {
         await page.getByRole('button', {name: 'Debrief', exact: true}).click();
         await page.waitForTimeout(400);
       }
+      await page.locator('article > details, [aria-label="Decision"] details').evaluateAll(items => {
+        for (const d of items) d.setAttribute('open', '');
+      });
       await fit();
-      // The corrected plot loads its own chart.
       await page.waitForTimeout(1500);
       await shot(`_debrief-${choice.choiceId}.png`);
+      if (!choice.isHistorical || !briefing.decisionGate.groundTruthMap) continue;
+      await page.getByRole('navigation', { name: 'Debrief sections' }).getByRole('button', { name: 'Map' }).click();
       const truth = page.locator('section[aria-labelledby=truth-map-heading]');
-      if (choice.isHistorical && (await truth.count())) {
-        await truth.scrollIntoViewIfNeeded();
-        const clip = await truth.boundingBox();
-        if (!clip || clip.width < 2 || clip.height < 2) {
-          console.warn(`! ${id}: the corrected plot is not on the page (folded away, or not laid out); not shot`);
-          continue;
-        }
-        await shot('_truth-1.png', { clip });
-        await freeze(page);
-        await truth.locator('[role=radio]').nth(1).click(); // "As it was", or "As the story has it" for a legend
-        await advance(page, 500);
-        await shot('_truth-2.png', { clip });
-        await advance(page, 1600);
-        await shot('_truth-3.png', { clip });
+      await truth.waitFor();
+      await fit();
+      await truth.scrollIntoViewIfNeeded();
+      const clip = await truth.boundingBox();
+      if (!clip || clip.width < 2 || clip.height < 2) {
+        console.warn(`! ${id}: the corrected plot is not on the page (folded away, or not laid out); not shot`);
+        continue;
       }
+      await shot('_truth-1.png', { clip });
+      await freeze(page);
+      await truth.locator('[role=radio]').nth(1).click(); // "As it was", or "As the story has it" for a legend
+      await advance(page, 500);
+      await shot('_truth-2.png', { clip });
+      await advance(page, 1600);
+      await shot('_truth-3.png', { clip });
     }
     await page.close();
     writeFileSync(gateFile, JSON.stringify({ stamp: gateStamp }));

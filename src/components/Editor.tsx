@@ -174,24 +174,29 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
     <section className="toolbar">
       <button disabled={!past.length} onClick={() => { setFuture([draft,...future]); install(past.at(-1)!); setPast(past.slice(0,-1)); }}>Undo</button>
       <button disabled={!future.length} onClick={() => { setPast([...past,draft]); install(future[0]!); setFuture(future.slice(1)); }}>Redo</button>
-      <button onClick={() => { setPast([...past,draft]); setFuture([]); install(initial); }}>Original</button>
       <span className="mr-auto">{status}</span>
-      <label className="import">Import<input type="file" accept=".json" className="sr-only" onChange={async e => {
-        const file = e.target.files?.[0];
-        e.target.value = '';
-        if (!file) return;
-        try {
-          const next = readDraft(base, await file.text());
-          setPast([...past,draft]); setFuture([]); install(next);
-        } catch (e) { setStatus(String(e)); }
-      }}/></label>
-      <button disabled={!!check.length} onClick={() => {
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(new Blob([json(draft)], {type:'application/json'}));
-        a.download = base.briefingId + '.draft.json';
-        a.click();
-        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-      }}>Export draft</button>
+      <details className="draft-actions">
+        <summary>Draft</summary>
+        <div className="bar">
+          <label className="import">Import<input type="file" accept=".json" className="sr-only" onChange={async e => {
+            const file = e.target.files?.[0];
+            e.target.value = '';
+            if (!file) return;
+            try {
+              const next = readDraft(base, await file.text());
+              setPast([...past,draft]); setFuture([]); install(next);
+            } catch (e) { setStatus(String(e)); }
+          }}/></label>
+          <button disabled={!!check.length} onClick={() => {
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(new Blob([json(draft)], {type:'application/json'}));
+            a.download = base.briefingId + '.draft.json';
+            a.click();
+            setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+          }}>Export draft</button>
+          <button onClick={() => { setPast([...past,draft]); setFuture([]); install(initial); }}>Original</button>
+        </div>
+      </details>
       <button className="primary" disabled={!!check.length} onClick={() => {play(false); setWatch(true);}}>Watch from here ↗</button>
     </section>
     <div className="workspace">
@@ -216,7 +221,8 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
           <input aria-label="Playhead" type="range" min="0" max="1" step=".001" value={u} onChange={e => { play(false); seek(+e.target.value); }}/>
           <output>{percent(u)} ({(seconds*u).toFixed(1)}s)</output>
         </div>
-        <div className="tracks">
+        <details className="tracks">
+          <summary>Shot timeline · {shot.events.length} events</summary>
           {shot.formations?.map(track => <div key={track.force} className="orders">
             <span>{name(track.force)}</span>
             {track.keys.map(k => <button key={k.time} onClick={() => {select(track.force);play(false);seek(k.time);}}>
@@ -229,7 +235,7 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
             return <button key={i} style={{background:'linear-gradient(90deg,#111b20 '+percent(a)+',#29454e 0 '+percent(e.end ?? 1)+',#111b20 0)'}}
               onClick={() => {play(false); seek(a);}}>{e.kind} {(e.forces ?? (e.force ? [e.force] : [])).map(name).join(', ')} {e.formation} {e.text}</button>;
           })}
-        </div>
+        </details>
       </section>
       <aside>
         {check.length > 0 && <p role="alert">{check.slice(0,3).join(' • ')}</p>}
@@ -248,19 +254,22 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
           },Math.max(0,index-1))}>Delete</button>
         </div>
         {chart !== 'OFF' && <>
-          <h2>Audience reveal</h2>
-          {group.length > 0 && <button className="primary" disabled={!u} onClick={() => reveal(group)}>Reveal squares at {percent(u)}</button>}
-          {cues.map((c,i) => <div key={i}>
-            {c.forces.map(name).join(', ')}
-            <div className="bar">
-              <input aria-label="Reveal time" type="range" min=".005" max="1" step=".005" value={c.atFraction}
-                onChange={e => update({reveals:cues.map((v,j) => j===i ? {...v,atFraction:+e.target.value} : v)})}/>
-              {percent(c.atFraction)}
-              <button onClick={() => update({reveals:cues.length===1 ? undefined : cues.filter(v => v!==c)})}>Remove</button>
-            </div>
-          </div>)}
-          <p>Hide markers until the playhead reaches the cue. Narration and earlier shots stay unchanged.</p>
-          {force && <>
+          <details>
+            <summary>Audience reveal ({cues.length})</summary>
+            {group.length > 0 && <button className="primary" disabled={!u} onClick={() => reveal(group)}>Reveal squares at {percent(u)}</button>}
+            {cues.map((c,i) => <div key={i}>
+              {c.forces.map(name).join(', ')}
+              <div className="bar">
+                <input aria-label="Reveal time" type="range" min=".005" max="1" step=".005" value={c.atFraction}
+                  onChange={e => update({reveals:cues.map((v,j) => j===i ? {...v,atFraction:+e.target.value} : v)})}/>
+                {percent(c.atFraction)}
+                <button onClick={() => update({reveals:cues.length===1 ? undefined : cues.filter(v => v!==c)})}>Remove</button>
+              </div>
+            </div>)}
+            <p>Hide markers until the playhead reaches the cue. Narration and earlier shots stay unchanged.</p>
+          </details>
+          {force && <details>
+            <summary>Forces &amp; movement</summary>
             <select aria-label="Force" value={force.forceId} onChange={e => {setPick(undefined);select(e.target.value);}}>
               {replay.forces.map(f => <option key={f.forceId} value={f.forceId}>{f.label} ({f.kind})</option>)}
             </select>
@@ -276,17 +285,19 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
             {['INFANTRY','CAVALRY','PEOPLE','ANIMALS'].includes(force.kind) &&
               <FormationControls force={force} shot={shot} u={u} seek={t=>{play(false);seek(t);}} update={update}
                 inherited={previous?.byId.get(force.forceId)?.pose.arrangement?.track}/>}
-          </>}
-          <h2>Camera</h2>
-          <div className="bar">
-            <button onClick={() => setPick('Frame')}>Center on…</button>
-            {frame && <>
-              <button onClick={() => update({frame:{...frame,spanKm:frame.spanKm*1.25}})}>−</button>
-              {+frame.spanKm.toPrecision(3)} km
-              <button onClick={() => update({frame:{...frame,spanKm:frame.spanKm*.8}})}>+</button>
-            </>}
-            {shot.frame && <button onClick={() => update({frame:undefined})}>Reset</button>}
-          </div>
+          </details>}
+          <details>
+            <summary>Camera</summary>
+            <div className="bar">
+              <button onClick={() => setPick('Frame')}>Center on…</button>
+              {frame && <>
+                <button onClick={() => update({frame:{...frame,spanKm:frame.spanKm*1.25}})}>−</button>
+                {+frame.spanKm.toPrecision(3)} km
+                <button onClick={() => update({frame:{...frame,spanKm:frame.spanKm*.8}})}>+</button>
+              </>}
+              {shot.frame && <button onClick={() => update({frame:undefined})}>Reset</button>}
+            </div>
+          </details>
           <details><summary>Add to map</summary>
             <input placeholder="Name or annotation" value={label} onChange={e => setLabel(e.target.value)}/>
             <div className="bar">
@@ -301,21 +312,23 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
           {force && <details><summary>Sources for {force.label}</summary>
             <Sources base={base} ids={force.sourceIds ?? []} set={ids => change(r => {r.forces.find(f => f.forceId===force.forceId)!.sourceIds=ids;})}/>
           </details>}
-          <h2>Event timing</h2>
-          {shot.events.map((e,i) => <details key={i}>
-            <summary>{i+1}. {e.kind} {e.force && name(e.force)} {e.formation}</summary>
-            <div className="bar flex-wrap">
-              {(['start','end'] as const).map(k => <label key={k}>{k} %
-                <input type="number" min="0" max="100" step="any" placeholder="auto" value={e[k] === undefined ? '' : +(e[k]*100).toFixed(4)}
-                  onChange={v => eventAt(i,{[k]:v.target.value==='' ? undefined : +v.target.value/100})}/>
-              </label>)}
-              <button onClick={() => update({events:shot.events.filter(x => x!==e)})}>Delete</button>
-            </div>
-            {e.kind === 'MOVE' && <div className="bar">
-              <button onClick={() => setPick(i)}>Destination…</button>
-              <select value={e.pace ?? ''} onChange={v => eventAt(i,{pace:v.target.value as ReplayEvent['pace'] || undefined})}><option value="">Default</option>{REPLAY_PACES.map(p => <option key={p}>{p}</option>)}</select>
-            </div>}
-          </details>)}
+          <details>
+            <summary>Event timing ({shot.events.length})</summary>
+            {shot.events.map((e,i) => <details key={i}>
+              <summary>{i+1}. {e.kind} {e.force && name(e.force)} {e.formation}</summary>
+              <div className="bar flex-wrap">
+                {(['start','end'] as const).map(k => <label key={k}>{k} %
+                  <input type="number" min="0" max="100" step="any" placeholder="auto" value={e[k] === undefined ? '' : +(e[k]*100).toFixed(4)}
+                    onChange={v => eventAt(i,{[k]:v.target.value==='' ? undefined : +v.target.value/100})}/>
+                </label>)}
+                <button onClick={() => update({events:shot.events.filter(x => x!==e)})}>Delete</button>
+              </div>
+              {e.kind === 'MOVE' && <div className="bar">
+                <button onClick={() => setPick(i)}>Destination…</button>
+                <select value={e.pace ?? ''} onChange={v => eventAt(i,{pace:v.target.value as ReplayEvent['pace'] || undefined})}><option value="">Default</option>{REPLAY_PACES.map(p => <option key={p}>{p}</option>)}</select>
+              </div>}
+            </details>)}
+          </details>
         </>}
         <details><summary>Shot sources ({shot.sourceIds?.length ?? 0})</summary>
           <Sources base={base} ids={shot.sourceIds ?? []} set={sourceIds => update({sourceIds})}/>

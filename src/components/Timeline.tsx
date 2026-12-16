@@ -4,19 +4,14 @@ import { campaigns, type Campaign } from '../lib/campaigns';
 import type { BattleManifest, BattleSide, HistoricalConfidenceTier, TheaterId } from '../types/briefing';
 import { AtlasMap, type AtlasDetail, type AtlasInset, type AtlasTarget, type GeoRect } from './atlas/AtlasMap';
 import { FlagBand } from './FlagBand';
-import { dockInset, NO_INSET, PANEL_PX, SHEET_FRACTION, useWide } from './dock';
+import { dockInset, PANEL_PX, SHEET_FRACTION, useWide } from './dock';
 // Map geometry only (frames and coastlines), so the zoom lands on the very map the briefing opens with.
 import { BASEMAPS } from './skins/WWIIPlottingRoom/basemaps';
 
 /**
- * Scenario picker: every battle in the manifest in date order, over a chart
- * of the world. Picking a battle moves the list into a side panel and the
- * chart closes in on the battle's region; picking a side closes in again on
- * that side's own map, and the briefing opens. Coming back from a briefing
- * (`returnFrom`) runs it backwards: the chart starts on that briefing's map
- * and, once released (`held` false), flies out to the world; the list fades
- * in whenever the chart is back on the world. A battle may offer one side
- * only (a surprise attack has no briefing room on the side that was surprised).
+ * A world chart with a docked index. Pick a group of nearby decisions,
+ * search by name, or browse by date. A scenario reveals only its sides,
+ * then the camera hands over to the selected briefing's own chart.
  * Skin-agnostic and fact-free: the list comes from manifest.json, and the
  * only thing read from the briefings is which map each side uses.
  */
@@ -116,25 +111,25 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
   const battles = useMemo(() => [...manifest].sort((a, b) => sortKey(a.date) - sortKey(b.date)), [manifest]);
   const [query, setQuery] = useState('');
   const featured = battles.find((b) => b.battleId === 'waterloo_1815');
-  const visible = battles.filter((b) => [b.title, yearLabel(parseDate(b.date).year), ...b.availableFactions.map((f) => f.factionName)]
+  const [area, setArea] = useState<string[] | null>(null);
+  const [browse, setBrowse] = useState(false);
+  const visible = battles.filter(b => !area || area.includes(b.battleId)).filter((b) => [b.title, yearLabel(parseDate(b.date).year), ...b.availableFactions.map((f) => f.factionName)]
     .join(' ').toLowerCase().includes(query.trim().toLowerCase()));
   const [openId, setOpenId] = useState<string | null>(null);
   const [hoverId, setHoverId] = useState<string | null>(null);
-  /** Once a battle has been picked the list stays in its side panel. */
-  const [docked, setDocked] = useState(false);
   const [pick, setPick] = useState<{ battleId: string; factionId: string } | null>(null);
   const [theaters, setTheaters] = useState<Record<string, Theaters>>({});
   const [from] = useState(returnFrom);
   /** The list is hidden until the chart first rests on the world, then fades in. */
   const [shown, setShown] = useState(false);
   const wide = useWide();
-  const listRef = useRef<HTMLOListElement>(null);
+  const drawer = useRef<HTMLElement>(null);
 
   const open = (battle: BattleManifest) => {
     if (pick) return;
     if (battle.battleId === openId) return setOpenId(null);
     setOpenId(battle.battleId);
-    setDocked(true);
+    setHoverId(null);
     if (theaters[battle.battleId]) return;
     // A side whose briefing will not load has no entry; choosing it opens the app's error screen.
     void Promise.all(
@@ -150,13 +145,20 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
   const known = openId ? theaters[openId] : undefined;
   const target = useMemo<AtlasTarget>(() => {
     if (held && from) return { level: 'THEATER', key: from.battleId, focus: BASEMAPS[from.theaterId].bounds, frameKey: 'return', ...theaterFrame(from.theaterId) };
-    if (!openId || !known) return { level: 'WORLD' };
+    const key = area?.join('|') ?? openId;
+    if (!key) return { level: 'WORLD' };
+    if (!openId || !known) {
+      if (!area) return { level: 'WORLD' };
+      const focus = union(battles.filter(b => area.includes(b.battleId)).map(({ coordinates: { lon, lat } }) =>
+        ({ west: lon - 1, east: lon + 1, south: lat - 1, north: lat + 1 })));
+      return focus ? {level: 'REGION', key, focus} : {level: 'WORLD'};
+    }
     const focus = union(Object.values(known).map((id) => BASEMAPS[id].bounds));
     if (!focus) return { level: 'WORLD' };
     const theaterId = pick?.battleId === openId ? known[pick.factionId] : undefined;
-    if (!pick || !theaterId) return { level: 'REGION', key: openId, focus };
-    return { level: 'THEATER', key: openId, focus, frameKey: pick.factionId, ...theaterFrame(theaterId) };
-  }, [openId, known, pick, held, from]);
+    if (!pick || !theaterId) return { level: 'REGION', key, focus };
+    return { level: 'THEATER', key, focus, frameKey: pick.factionId, ...theaterFrame(theaterId) };
+  }, [openId, known, pick, held, from, area, battles]);
 
   const choose = (battleId: string, factionId: string) => {
     if (pick) return;
@@ -177,162 +179,117 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
     [pick, onChoose],
   );
 
-  const inset: AtlasInset = docked ? dockInset(wide) : NO_INSET;
+  const inset: AtlasInset = dockInset(wide);
   const credits = useMemo(() => flagCredits(battles), [battles]);
-  const markers = useMemo(() => battles.map((b) => ({ id: b.battleId, title: b.title, lat: b.coordinates.lat, lon: b.coordinates.lon })), [battles]);
-
-  // Keep the chosen battle in sight once the panel has finished moving.
-  useEffect(() => {
-    if (!openId) return;
-    const timer = window.setTimeout(() => listRef.current?.querySelector('[aria-expanded="true"]')?.closest('li')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 550);
-    return () => window.clearTimeout(timer);
-  }, [openId]);
-
+  const markers = visible.map(b => ({ id: b.battleId, title: b.title, lat: b.coordinates.lat, lon: b.coordinates.lon }));
   const panel = wide
-    ? { top: 0, bottom: 0, left: docked ? '0%' : '50%', transform: docked ? 'translateX(0%)' : 'translateX(-50%)', width: docked ? `${PANEL_PX}px` : 'min(44rem, 100%)' }
-    : { top: docked ? `${(1 - SHEET_FRACTION) * 100}%` : '0%', bottom: 0, left: 0, width: '100%' };
-  const rail = docked ? 'left-[5.5rem]' : 'left-[5.5rem] sm:left-[7rem]';
+    ? { top: 0, bottom: 0, left: 0, width: PANEL_PX }
+    : { top: `${(1 - SHEET_FRACTION) * 100}%`, bottom: 0, left: 0, width: '100%' };
+  const home = !browse && !query && !openId && !area;
+  const reset = () => {
+    setQuery(''); setOpenId(null); setArea(null); setBrowse(false); setHoverId(null);
+  };
+  const group = (ids: string[]) => {
+    if (pick) return;
+    setHoverId(null);
+    if (ids.length === 1) {
+      const match = battles.find(b => b.battleId === ids[0]);
+      if (match) open(match);
+    } else {
+      setArea(ids);
+      setBrowse(true);
+    }
+  };
+  const current = battles.find(b => b.battleId === openId);
+  const campaign = current && campaigns.find(c => c.chapters.some(entry => entry.battleId === current.battleId));
+  useEffect(() => { if (drawer.current) drawer.current.scrollTop = 0; }, [openId, area, browse, query]);
 
   return (
-    <div className="relative h-dvh overflow-hidden bg-sea text-paper">
-      <AtlasMap target={target} inset={inset} markers={markers} activeId={openId ?? (shown ? null : (from?.battleId ?? null))} hoverId={hoverId} onArrive={arrive} />
+    <main className="relative h-dvh overflow-hidden bg-sea text-paper">
+      <AtlasMap target={target} inset={inset} markers={markers} activeId={openId ?? (shown ? null : (from?.battleId ?? null))}
+        hoverId={hoverId} onArrive={arrive} onGroup={group} />
 
-      <div
-        style={panel}
-        inert={!shown}
-        className={`no-scrollbar absolute overflow-y-auto border-rule transition-[top,left,width,transform,background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${shown ? 'opacity-100' : 'pointer-events-none opacity-0'} ${wide ? 'border-x' : 'border-t'} ${docked ? 'bg-ink/95' : 'bg-ink/90'}`}
-      >
-        <header className={`border-b border-rule px-5 py-6 ${docked ? '' : 'sm:px-10'}`}>
-
-          <h1 className="font-slab text-4xl leading-tight">War Room</h1>
-          <p className="mt-1 font-type text-sm text-paper-dim">Choose a historical briefing and issue your orders.</p>
-          {!docked && featured && (
-            <button className="feature mt-6 w-full text-left" onClick={() => { setQuery(""); open(featured); }}>
-              <span className="block font-type text-sm text-paper">June 1815</span>
-              <span className="mt-1 block font-slab text-3xl">Waterloo</span>
-              <span className="mt-2 block max-w-72 font-slab leading-snug">The Prussians are on the move across rain-soaked ground.</span>
-              <span className="mt-3 block font-type text-sm text-lamp underline underline-offset-4">Choose your side</span>
-            </button>
-          )}
-          {!docked && !query && <section aria-label="Campaigns" className="mt-4">
-            {campaigns.map(c => (
-              <button key={c.id} type="button" className="campaign-cover flex items-center gap-3" onClick={() => onCampaign(c)}>
-                <img src={`${import.meta.env.BASE_URL}exhibits/${c.cover}`} alt="" />
-                <span className="flex-1 font-slab text-lg leading-tight">{c.title}</span>
-                <span className="font-type text-xs text-paper-dim">{c.chapters.length} chapters</span>
-              </button>
-            ))}
-          </section>}
-          <label className="mt-6 block font-slab text-lg">Browse scenarios
-            <input type="search" className="mt-2 block w-full rounded-sm border border-paper-dim/50 bg-ink px-3 py-2 font-type text-sm placeholder:text-paper-dim" placeholder="Search by name, year or side" value={query}
-              onChange={(e) => { setQuery(e.target.value); setOpenId(null); }} disabled={!!pick} />
-          </label>
-          {!visible.length && <p className="mt-3 font-type text-sm">No matches. Try another name or year.</p>}
+      <section ref={drawer} style={panel} inert={!shown || !!pick} aria-label="Choose a scenario"
+        className={`atlas-drawer absolute border-rule transition-opacity motion-reduce:transition-none ${shown ? 'opacity-100' : 'opacity-0'} ${wide ? 'border-r' : 'border-t'}`}>
+        <header>
+          {home ? <h1><span aria-hidden>✧</span> War Room</h1> :
+            <button className="quiet-action" onClick={() => {
+              setHoverId(null);
+              if (current) setOpenId(null);
+              else reset();
+            }}>← {current && (browse || query || area) ? 'Results' : 'World map'}</button>}
+          {home && <p>Choose a point on the map or find a briefing.</p>}
+          {!current && <input type="search" aria-label="Search scenarios" placeholder="Search by name, year or side" value={query}
+            onChange={e => { setArea(null); setQuery(e.target.value); setHoverId(null); }} />}
         </header>
 
-        <ol ref={listRef} className={`px-5 py-8 ${docked ? '' : 'sm:px-10'}`}>
-          {visible.map((battle, i) => {
-            const isOpen = battle.battleId === openId;
-            const sides = battle.availableFactions;
-            const campaign = campaigns.find(c => c.chapters.some(entry => entry.battleId === battle.battleId));
-            const year = parseDate(battle.date).year;
-            // A year is printed once, at its first battle, so a busy year reads as one group on the rail.
-            const prev = visible[i - 1];
-            const sameYear = prev !== undefined && parseDate(prev.date).year === year;
-            const flags = (battle.sides ?? []).map((side) => side.flag);
-            const tier = TIER[battle.historicalConfidenceTier];
-            const { name, decision } = splitTitle(battle.title);
-            return (
-              <li
-                key={battle.battleId}
-                className={`relative grid grid-cols-[5.5rem_1fr] gap-x-5 pb-8 last:pb-0 ${docked ? '' : 'sm:grid-cols-[7rem_1fr]'}`}
-                onMouseEnter={() => setHoverId(battle.battleId)}
-                onMouseLeave={() => setHoverId((id) => (id === battle.battleId ? null : id))}
-              >
-                {/* The rail: a rule down the column with a lamp-coloured stud at each battle. */}
-                <span aria-hidden className={`absolute top-0 bottom-0 w-px bg-rule ${rail}`} />
-                <span aria-hidden className={`absolute top-2.5 h-2.5 w-2.5 -translate-x-1/2 rounded-full border ${rail} ${isOpen ? 'border-lamp bg-lamp' : 'border-paper-dim bg-ink'}`} />
-
-                <div className="pt-0.5 pr-3 text-right">
-                  {!sameYear && <div className="font-slab text-xl leading-tight">{battle.dateApproximate ? 'c. ' : ''}{yearLabel(year)}</div>}
-                  <div className="font-type text-xs text-paper-dim">{dayLabel(battle.date)}</div>
-                </div>
-
-                <div className="pl-3">
-                  <button
-                    type="button"
-                    aria-expanded={isOpen}
-                    onClick={() => open(battle)}
-                    onFocus={() => setHoverId(battle.battleId)}
-                    onBlur={() => setHoverId((id) => (id === battle.battleId ? null : id))}
-                    className={`group relative flex min-h-24 w-full cursor-pointer flex-col items-start justify-center overflow-hidden border-t py-3 pr-8 pl-4 text-left transition-colors ${isOpen ? 'border-lamp bg-panel' : 'border-rule bg-ink/60 hover:border-paper-dim'}`}
-                  >
-                    {flags.length > 0 && (
-                      <>
-                        <FlagBand flags={flags} />
-                        {/* The flags sit back a little until the card is pointed at or open. */}
-                        <span aria-hidden className={`absolute inset-0 bg-ink transition-opacity group-hover:opacity-10 ${isOpen ? 'opacity-10' : 'opacity-35'}`} />
-                      </>
-                    )}
-                    <span className="on-flag relative block font-slab text-xl leading-snug">{name}</span>
-                    {decision && <span className="on-flag relative mt-0.5 block font-slab text-base leading-snug text-lamp">{decision}</span>}
-                    <span className="on-flag absolute top-2 right-3 text-xl" aria-hidden>{isOpen ? '−' : '+'}</span>
-                    <span title={tier.label} className="relative mt-2 bg-ink px-1 font-type text-xs text-paper">
-                      <span aria-hidden className={`mr-1.5 inline-block h-2 w-1 ${tier.tone}`} />
-                      <span aria-hidden>{tier.chip}</span>
-                      <span className="sr-only">{tier.label}</span>
-                    </span>
-                  </button>
-
-                  {isOpen && (
-                    <div className="border-t border-rule bg-panel px-4 py-3">
-                      <p className="font-type text-sm text-paper-dim">{sides.length === 1 ? 'Your command' : 'Choose your side'}</p>
-                      <div className="mt-2 flex flex-col gap-2">
-                        {sides.map((side) => {
-                          const flag = battle.sides?.find((s) => s.factionId === side.factionId)?.flag;
-                          return (
-                            <button
-                              key={side.factionId}
-                              type="button"
-                              className={flag ? 'flag-btn' : 'order-btn text-left'}
-                              disabled={pick !== null && pick.factionId !== side.factionId}
-                              aria-pressed={pick?.factionId === side.factionId}
-                              onClick={() => choose(battle.battleId, side.factionId)}
-                            >
-                              {flag && <FlagBand flags={[flag]} />}
-                              <span className={flag ? 'on-flag relative' : undefined}>Play as {side.factionName}</span>
-                            </button>
-                          );
-                        })}
-                      </div>
-                      <p className="mt-2 font-type text-xs text-paper-dim">{tier.label}</p>
-                      {campaign && <button className="room-btn mt-3" disabled={!!pick} onClick={() => onCampaign(campaign)}>Open {campaign.title}</button>}
-                    </div>
-                  )}
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-        <a className="room-btn mx-5 mb-4 inline-block" href="?editor">Replay editor</a>
-
-        {credits.length > 0 && (
-          <details className={`border-t border-rule px-5 py-4 font-type text-xs text-paper-dim ${docked ? '' : 'sm:px-10'}`}>
-            <summary className="cursor-pointer hover:text-paper">Flags</summary>
-            <ul className="mt-2 space-y-1.5 leading-relaxed">
-              {credits.map((flag) => (
-                <li key={flag.image.file}>
-                  <span className="text-paper">{flag.name}.</span>{' '}
-                  <a href={flag.image.pageUrl} target="_blank" rel="noreferrer" className="underline decoration-rule underline-offset-4 hover:decoration-paper-dim">
-                    {flag.image.credit}
-                  </a>{' '}
-                  ({flag.image.license})
-                </li>
-              ))}
-            </ul>
+        {home ? <>
+          {featured && <button className="feature w-full text-left" onClick={() => open(featured)}
+            onMouseEnter={() => setHoverId(featured.battleId)} onMouseLeave={() => setHoverId(null)}>
+            <span className="block font-type text-xs">June 1815</span>
+            <span className="mt-1 block font-slab text-3xl">Waterloo</span>
+            <span className="mt-2 block max-w-60 font-slab text-base leading-snug">The Prussians are on the move across rain-soaked ground.</span>
+            <span className="mt-3 block font-type text-sm text-lamp">Choose your side →</span>
+          </button>}
+          <button className="atlas-all" onClick={() => setBrowse(true)}>All scenarios <span>{battles.length} ›</span></button>
+          <h2 className="atlas-section">Campaigns</h2>
+          {campaigns.map(c => (
+            <button key={c.id} aria-label={`Campaign · ${c.chapters.length} chapters ${c.title}`} className="campaign-cover flex items-center" onClick={() => onCampaign(c)}>
+              <img src={`${import.meta.env.BASE_URL}exhibits/${c.cover}`} alt="" />
+              <span className="flex-1 font-slab text-base leading-tight">{c.title}</span>
+              <span className="font-type text-xs text-paper-dim">{c.chapters.length} chapters</span>
+            </button>
+          ))}
+          <details className="atlas-info">
+            <summary>Credits &amp; tools</summary>
+            <a className="room-btn" href="?editor">Replay editor</a>
+            <details><summary>Flags</summary>
+              <ul className="space-y-2">
+                {credits.map(flag => <li key={flag.image.file}>
+                  {flag.name}. <a href={flag.image.pageUrl} target="_blank" rel="noreferrer" className="underline">{flag.image.credit}</a> ({flag.image.license})
+                </li>)}
+              </ul>
+            </details>
           </details>
-        )}
-      </div>
-    </div>
+        </> : current ? (
+          <div className="atlas-choice" key={current.battleId}>
+            <p className="font-type text-sm text-lamp">{dayLabel(current.date)} {current.dateApproximate ? 'c. ' : ''}{yearLabel(parseDate(current.date).year)}</p>
+            <h2 className="mt-3 font-slab text-3xl leading-tight">{splitTitle(current.title).name}</h2>
+            <p className="mt-1 font-slab text-lg">{splitTitle(current.title).decision}</p>
+            <p className="my-4 font-type text-xs leading-relaxed text-paper-dim">{TIER[current.historicalConfidenceTier].label}</p>
+            <h3 className="atlas-section">{current.availableFactions.length === 1 ? 'Your command' : 'Choose your side'}</h3>
+            {current.availableFactions.map(side => {
+              const flag = current.sides?.find(s => s.factionId === side.factionId)?.flag;
+              return <button key={side.factionId} className={`mb-2 w-full ${flag ? 'flag-btn' : 'order-btn text-left'}`}
+                disabled={!!pick} aria-pressed={pick?.factionId === side.factionId} onClick={() => choose(current.battleId, side.factionId)}>
+                {flag && <FlagBand flags={[flag]} />}
+                <span className={flag ? 'on-flag relative' : undefined}>Play as {side.factionName}</span>
+              </button>;
+            })}
+            {campaign && <button className="quiet-action mt-3" onClick={() => onCampaign(campaign)}>Open {campaign.title} →</button>}
+          </div>
+        ) : <>
+          <h2 className="atlas-section" aria-live="polite">{area ? 'In this region' : 'Scenarios'} · {visible.length}</h2>
+          {!visible.length && <p className="font-type text-sm text-paper-dim">No matches. Try another name or year.</p>}
+          <ol>
+            {visible.map(battle => {
+              const { name, decision } = splitTitle(battle.title);
+              const tier = TIER[battle.historicalConfidenceTier];
+              return <li key={battle.battleId}>
+                <button className="atlas-row" onClick={() => open(battle)}
+                  onFocus={() => setHoverId(battle.battleId)} onBlur={() => setHoverId(null)}
+                  onMouseEnter={() => setHoverId(battle.battleId)} onMouseLeave={() => setHoverId(null)}>
+                  <span className="atlas-year">{battle.dateApproximate ? 'c. ' : ''}{yearLabel(parseDate(battle.date).year)}</span>
+                  <span>{name}{decision && <small>{decision}</small>}
+                    <small className="flex items-center gap-1"><span className={`inline-block h-2 w-1 ${tier.tone}`} /> {tier.chip}</small>
+                  </span>
+                  <span aria-hidden>›</span>
+                </button>
+              </li>;
+            })}
+          </ol>
+        </>}
+      </section>
+    </main>
   );
 }

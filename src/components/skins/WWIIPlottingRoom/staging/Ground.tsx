@@ -116,12 +116,13 @@ interface Props {
   looking: GeoBox;
   /** 0 to 1: the terrain lines fade out while a period map lies over them. */
   linesAlpha: number;
+  relief?: boolean;
 }
 
 /** Shading on dark land is laid on more lightly than on ice. */
 const FLAT_SHADE = 0.6;
 
-export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, coverage, graticule, looking, linesAlpha }: Props) {
+export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, coverage, graticule, looking, linesAlpha, relief = true }: Props) {
   const canvas = useRef<HTMLCanvasElement>(null);
   const world = useMemo(() => (lon: number, lat: number) => proj.world({ lat, lon }), [proj]);
   const land = useMemo(() => base.land.map((ring) => traceOf(ring, world)), [base, world]);
@@ -270,7 +271,7 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
     }
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = 'high';
-    for (const sh of shade) {
+    for (const sh of relief ? shade : []) {
       if (sh.x > box.x1 || sh.x + sh.w < box.x0 || sh.y > box.y1 || sh.y + sh.h < box.y0) continue;
       // Close in, the shading is coarser than the chart and gives way to the contours.
       ctx.globalAlpha = Math.max(0.3, Math.min(0.85, 0.85 - Math.log2(Math.max(1, zoom / 6)) * 0.17)) * (proj.curved ? 1 : FLAT_SHADE);
@@ -293,7 +294,7 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
         lay(ctx, batch.traces, box, tol, false);
         // Over shaded relief a contour is a quieter line: the shading already says where the ground rises, and a lone bright
         // contour across a plateau reads as a coast.
-        const quiet = batch.kind === 'CONTOUR' && shade.length > 0 ? 0.55 : 1;
+        const quiet = batch.kind === 'CONTOUR' && relief && shade.length > 0 ? 0.55 : 1;
         // Fine casing separates the main roads and river banks from the relief at reading scale.
         const detail = Math.max(0, Math.min(1, Math.log2(zoom) / 2));
         const main = batch.rank === 1 && (batch.kind === 'ROAD' || batch.kind === 'STREAM');
@@ -304,7 +305,7 @@ export function Ground({ base, proj, view, w, h, zoom, terrain, backdrop, covera
     }
     ctx.globalAlpha = 1;
     ctx.setLineDash([]);
-  }, [s, tx, ty, w, h, dpr, zoom, linesAlpha, land, shelf, front, rock, shade, beyond, own, far, coverage, graticule, looking, world, proj]);
+  }, [s, tx, ty, w, h, dpr, zoom, linesAlpha, relief, land, shelf, front, rock, shade, beyond, own, far, coverage, graticule, looking, world, proj]);
 
   return <canvas ref={canvas} aria-hidden="true" className="absolute inset-0 block" style={{ width: w, height: h }} />;
 }

@@ -8,6 +8,7 @@ export interface SealedOrder {
 
 /** Every skin receives the same data and nothing presentation-specific. */
 export interface SkinProps {
+  scenarioTitle?: string;
   chapter?: {
     heading: string;
     voiceOn: boolean;

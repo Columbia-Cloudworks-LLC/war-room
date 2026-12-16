@@ -45,6 +45,7 @@ interface Props {
   /** The chart this map shows: the telling may cut between several. */
   theaterId: TheaterId;
   /** The outgoing chart of a cut, fading over the next: no sound, no legend, no instruments. */
+  simplified?: boolean;
   ghost?: boolean;
   ended?: boolean;
 }
@@ -137,7 +138,7 @@ function alongPx(pts: [number, number][], u: number): [number, number] {
   return pts[0]!;
 }
 
-export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, ghost = false, ended = false, onPick, editRoute }: Props) {
+export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, sound: given, theaterId, simplified = false, ghost = false, ended = false, onPick, editRoute }: Props) {
   const sound = ghost ? null : given;
   const base = BASEMAPS[theaterId];
   const proj = useMemo(() => createProjection(base), [base]);
@@ -166,7 +167,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const norm = Math.sqrt((w * h) / (1000 * 640));
     /** The zoom at which `km` of ground spans `px` of chart. */
     const zoomFor = (km: number, px: number) => px / ((km / 111.2) * proj.scale * norm);
-    const framed = (f: ReplayFrame, ww: number): Camera => ({ ...f.center, zoom: zoomFor(f.spanKm, Math.min(ww, h) * 0.94) });
+    const framed = (f: ReplayFrame, ww: number): Camera => ({ ...f.center, zoom: zoomFor(f.spanKm, Math.min(ww * (simplified ? 0.72 : 0.94), h * 0.94)) });
     // A shot is framed by what it names on this chart: a force far off on another sheet is not in its picture.
     const { west, east, south, north } = base.bounds;
     const [padX, padY] = [(east - west) * 0.5, (north - south) * 0.5];
@@ -200,7 +201,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     // Before the first shot: the opening ground from a little further back.
     const first = each[0] ?? proj.frame(w, h);
     return { each, opening: { ...first, zoom: first.zoom * 0.62 } };
-  }, [shots, replay, proj, base, w, h, briefing, theaterId, reserveFor]);
+  }, [shots, replay, proj, base, w, h, briefing, theaterId, reserveFor, simplified]);
 
   const target = shot < 0 ? frames.opening : (frames.each[shot] ?? frames.opening);
   // Within one chart the camera flies from the last frame; a cut from another chart (or from none) lands at once.
@@ -321,7 +322,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const reserved = shot >= 0 ? reserveFor(shots[shot]?.shot.exhibit) : 0;
   if (reserved > 0) taken.push({ x0: 0, x1: reserved, y0: 0, y1: h });
   // The scale, north and the locator stand in the bottom left corner of what is clear.
-  const locator = !ghost && locatorUseful(proj, view, w - reserved);
+  const locator = !simplified && !ghost && locatorUseful(proj, view, w - reserved);
   if (!ghost) taken.push({ x0: reserved, x1: reserved + FURNITURE.inset + FURNITURE.w + 6, y0: h - FURNITURE.inset - FURNITURE.scaleH - (locator ? FURNITURE.locatorH : 0) - 6, y1: h });
   const written: { key: string; x: number; y: number; text: string; color: string }[] = [];
   for (const n of moment.notes) {
@@ -360,6 +361,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const about = new Set(moment.active.flatMap((a) => [a.event.force, a.event.target, ...(a.event.forces ?? [])]));
   const moving = (f: ForceMoment) => (about.has(f.force.forceId) || f.pace ? 0 : 1);
   for (const f of [...moment.forces].sort((a, b) => moving(a) - moving(b))) {
+    if (simplified && labels.length >= (w < 550 ? 3 : 6) && !told.has(f.force.forceId) && !about.has(f.force.forceId)) continue;
     const c = centres.get(f.force.forceId);
     if (!c) continue;
     const [x, y] = c;
@@ -374,7 +376,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const still = f.force.strength !== undefined ? Math.max(0, f.force.strength * f.fraction - left) : 0;
     // A party with nobody left is not counted as "0 men".
     const men = f.force.strength !== undefined && f.exact && !word && Math.round(still) > 0 ? `${count(still)} ${f.force.counted ?? 'men'}` : '';
-    const sub = word ?? men;
+    const sub = word ?? (simplified ? '' : men);
     const name = f.force.label;
     const wide = sub.length > name.length ? sub : name;
     const spots: { x: number; y: number; anchor: 'start' | 'middle' | 'end' }[] = [
@@ -605,13 +607,14 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const printable = useMemo(() => [...[...base.places].sort((a, b) => a.minZoom - b.minZoom), ...(morePlaces?.places ?? [])], [base, morePlaces]);
   const towns: { id: string; name: string; x: number; y: number; sea: boolean; kind: Parameters<typeof PlaceMark>[0]['kind'] }[] = [];
   for (const p of printable) {
-    if (camera.zoom < p.minZoom || towns.length > 60) continue;
+    if (towns.length >= (simplified ? (w < 550 ? 2 : 6) : 60)) break;
+    if (camera.zoom < p.minZoom) continue;
     const [x, y] = at(p);
     if (x < -40 || x > w + 40 || y < -10 || y > h + 10) continue;
     const sea = 'sea' in p && !!p.sea;
     if (!sea) {
       const box = textBox(x + 5, y - 4, p.name, 11);
-      if (!free(box, taken)) continue;
+      if (!inside(box, w, h) || !free(box, taken)) continue;
       taken.push(box);
     }
     towns.push({ id: `${p.name}|${p.lat},${p.lon}`, name: p.name, x, y, sea, kind: 'kind' in p ? p.kind : undefined });
@@ -937,9 +940,9 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       {!ghost && <Instruments elements={moment.elements} gauges={moment.gauges} roster={onField} forces={parties} north={proj.northAt(camera)} />}
 
       {!ghost && (
-      <div className="absolute bottom-3 hidden flex-col items-end gap-1.5 sm:flex" style={{ right: reckoningH > 0 ? RECKONING_W + 24 : 12 }}>
+      <div className="absolute bottom-3 z-10 flex max-h-[88%] flex-col items-end gap-1.5" style={{ right: reckoningH > 0 && w > 540 ? RECKONING_W + 24 : 12 }}>
       {keyOpen && (
-      <ul id="replay-key" className="hud-panel pointer-events-none max-w-[15.5rem] space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">
+      <ul id="replay-key" className="hud-panel max-w-[15.5rem] overflow-y-auto space-y-0.5 px-2.5! py-2! font-type text-xs text-paper-dim">
         {replay.forces.length > 0 && (
           <li className="flex items-center gap-2">
             <Dots color="var(--color-friendly)" />
@@ -1146,8 +1149,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       </ul>
       )}
       {/* The chart is meant to read without its key: it is there for whoever asks, with what is reconstruction said in it. */}
-      <button type="button" onClick={() => setKeyOpen((v) => !v)} aria-expanded={keyOpen} aria-controls="replay-key" className="hud-panel cursor-pointer px-2.5! py-1! font-slab text-[0.62rem] tracking-[0.14em] text-paper-dim uppercase hover:text-paper">
-        {keyOpen ? 'Hide key' : 'Key: marks, and what is reconstructed'}
+      <button type="button" onClick={() => setKeyOpen((v) => !v)} aria-expanded={keyOpen} aria-controls="replay-key" className="hud-panel shrink-0 cursor-pointer px-3! py-2! font-type text-xs text-paper hover:text-lamp">
+        {keyOpen ? 'Hide key' : 'Map key'}
       </button>
       </div>
       )}

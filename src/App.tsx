@@ -135,7 +135,7 @@ export default function App() {
     <>
       {!file ? null : staged ? (
         // Keyed so a different briefing starts with fresh player state.
-        <Skin key={ready.briefingId} briefing={ready} casting={casting} onExit={exit}
+        <Skin key={ready.briefingId} briefing={ready} casting={casting} onExit={exit} scenarioTitle={battle?.title}
           across={other ? {
             other, first: route.first, voiceOn: route.voiceOn,
             changeSide: (first, voiceOn) => {

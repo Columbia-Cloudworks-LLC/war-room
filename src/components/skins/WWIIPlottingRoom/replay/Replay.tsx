@@ -15,10 +15,9 @@ import { ReplayTimeline } from './Timeline';
 import { useReplayClock } from './useReplayClock';
 
 /**
- * The payoff: the order history records, played out. The story is told down the left (the order,
- * the words being spoken, advice that proved right or wrong, the running count) while it happens
- * on the chart to the right. Everything that qualifies the telling (who says so, where the
- * sources disagree) sits below the narration. The full debrief opens over the chart.
+ * The historical replay opens with the chart, a live caption and transport
+ * controls. The expanded view adds the order, act index, running account
+ * and evidence without creating a second playback clock.
  */
 
 interface Props {
@@ -56,6 +55,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   }, [sound]);
   const [voiceOn, setVoiceOn] = useState(!silent);
   const [soundOn, setSoundOn] = useState(true);
+  const [expanded, setExpanded] = useState(false);
   const [readingPapers, setReadingPapers] = useState(false);
   useEffect(() => sound.setMuted(!soundOn), [sound, soundOn]);
 
@@ -89,7 +89,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   useEffect(() => {
     const node = ended ? resultRef.current : nowRef.current;
     node?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-  }, [index, stage]);
+  }, [index, stage, expanded]);
 
   // Space plays and pauses; the arrows step.
   const keys = useRef(clock);
@@ -139,7 +139,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   // Which sentence of the live shot is being read: from the voice when it speaks, else by reading time.
   const reading = (() => {
     if (!current) return -1;
-    if (voiceOn) return clock.sentence;
+    if (voiceOn && clock.sentence >= 0) return clock.sentence;
     const parts = [...splitSentences(current.shot.text).map((x) => x.text), ...(current.shot.words ? [current.shot.words.text] : [])];
     const counts = parts.map((x) => x.trim().split(/\s+/).length);
     const total = counts.reduce((a, b) => a + b, 0);
@@ -150,12 +150,23 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
     }
     return counts.length - 1;
   })();
-  const mapProps = { briefing, replay, sound };
+  const mapProps = { briefing, replay, sound, simplified: !expanded };
+  const part = current && splitSentences(current.shot.text)[reading];
+  const mark = current && (current.shot.inference?.by ?? current.shot.inferred?.find(m => m.sentence === reading)?.by);
 
   return (
-    <div className="gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink md:flex-row" role="dialog" aria-modal="true" aria-label="What happened">
-      <aside className="flex min-h-0 w-full flex-1 flex-col border-rule md:w-[26rem] md:flex-none md:border-r lg:w-[28rem]">
-        <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-5 pt-5 pb-4">
+    <div className={`gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink ${expanded ? 'md:flex-row' : 'replay-compact'}`} role="dialog" aria-modal="true" aria-label="What happened">
+      <aside className={`flex min-h-0 w-full flex-col border-rule ${expanded ? 'flex-1 md:w-[23rem] md:flex-none md:border-r lg:w-[26rem]' : 'replay-strip'}`}>
+        {!expanded ? (
+          <div className="replay-caption" key={`${stage}-${index}-${reading}`}>
+            <LegendMark legend={briefing.legend} className="mr-2" />
+            {stage === 'FRAME' ? briefing.legend : stage === 'PRELUDE' ? (
+              <><span className="mr-2 text-lamp">{historical?.label}</span>{prelude[Math.max(0, clock.sentence)]}</>
+            ) : ended ? verdictLine(briefing, committed) : part ? (
+              <span className={mark ? `sentence-inferred inference-${mark.toLowerCase()}` : ''} title={mark && INFERENCE_LABEL[mark].long}>{part.text}</span>
+            ) : current?.shot.words ? <em>“{current.shot.words.text}” · {current.shot.words.by}</em> : current?.shot.text}
+          </div>
+        ) : <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-5 pt-5 pb-4">
           <p className="font-type text-xs text-paper-dim">
             {briefing.commanderTitle}, {briefing.setting.dateLabel}
           </p>
@@ -186,8 +197,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             </div>
           )}
 
-          {/* The acts */}
-          <nav className="mt-5 flex flex-wrap gap-1.5" aria-label="Acts">
+          <details className="desk-details mt-4">
+          <summary>Chapters · {scenes.length}</summary>
+          <nav className="mt-2 flex flex-wrap gap-1.5" aria-label="Acts">
             {scenes.map((sc, i) => (
               <button
                 key={i}
@@ -203,6 +215,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               </button>
             ))}
           </nav>
+          </details>
 
           {!before && current && (
             <>
@@ -367,10 +380,10 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               </p>
             </div>
           </details>
-        </div>
+        </div>}
 
         {/* Always in reach */}
-        <div className="border-t border-rule bg-ink px-5 py-3">
+        <div className="replay-controls shrink-0 border-t border-rule bg-ink px-5 py-3">
           <div className="flex h-2.5 items-stretch gap-1" role="group" aria-label="Shots">
             {scenes.map((sc, si) => (
               <div key={si} className="flex gap-px" style={{ flexGrow: sc.shots.length, flexBasis: 0 }}>
@@ -387,7 +400,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               </div>
             ))}
           </div>
-          <div className="mt-3 flex flex-wrap items-center gap-2">
+          <div className="replay-transport mt-3 flex flex-wrap items-center gap-2">
             <button type="button" className="icon-btn" aria-label="Back one step" title="Back one step (←)" onClick={() => clock.go(index - 1)} disabled={before}>
               <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                 <path d="M3 3h2v10H3zM14 3v10L6 8z" />
@@ -410,7 +423,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               Sound
             </label>
           </div>
-          <div className="mt-2.5 flex flex-wrap items-center gap-1 [&_button]:px-1.5 [&_button]:text-xs">
+          <div className="replay-links mt-2 flex flex-wrap items-center gap-1 [&_button]:px-1.5 [&_button]:text-xs">
+            <button className="room-btn" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? 'Hide details' : 'Replay details'}</button>
             <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
               Debrief
             </button>
@@ -418,11 +432,11 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <button type="button" className="room-btn" aria-label={paired ? 'Compare orders' : 'Back to briefing'} onClick={onReturn}>
               {paired ? 'Compare orders' : 'Briefing'}
             </button>
-            <button type="button" className="room-btn" onClick={onRestart}>
+            {expanded && <button type="button" className="room-btn" onClick={onRestart}>
               Start again
-            </button>
+            </button>}
             </>}
-            {onExit && (
+            {expanded && onExit && (
               <button type="button" className="room-btn" onClick={onExit}>
                 Scenarios
               </button>
@@ -432,7 +446,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
       </aside>
       {readingPapers && <DebriefDialog briefing={briefing} committed={committed} close={() => setReadingPapers(false)} />}
 
-      <div className="flex min-h-0 min-w-0 basis-[46dvh] flex-col md:flex-1 md:basis-0">
+      <div className={`flex min-h-0 min-w-0 flex-col ${expanded ? 'basis-[46dvh] md:flex-1 md:basis-0' : 'flex-1'}`}>
       <div className="@container/stage relative min-h-0 min-w-0 flex-1" data-stage={chart}>
         {/* The chart (or the desk, where no chart reaches); on a cut the outgoing one fades over the incoming */}
         {[{ which: chart, out: false }, ...(cutFrom ? [{ which: cutFrom, out: true }] : [])].map(({ which, out }) => (
@@ -495,7 +509,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             <p className="on-flag mx-auto max-w-[42ch] text-balance font-slab text-[clamp(1rem,4cqw,2.25rem)] leading-tight text-paper">{replay.result.text}</p>
           </div>
         )}
-        {!clock.playing && !ended && !(chart === 'OFF' && exhibit) && (
+        {expanded && !clock.playing && !ended && !(chart === 'OFF' && exhibit) && (
           <button type="button" onClick={clock.play} className="absolute inset-0 grid cursor-pointer place-items-center bg-ink/15" style={{ paddingLeft: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined }} aria-label="Play">
             <span className="hud-panel grid h-16 w-16 place-items-center text-lamp">
               <svg width="26" height="26" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -505,7 +519,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           </button>
         )}
       </div>
-      <ReplayTimeline replay={replay} scene={before ? -1 : sceneIndex} shot={before ? -1 : index} names={scenes.map((sc, i) => `${ROMAN[i] ?? i + 1}. ${sc.title}: ${sc.when}`)} onAct={(i) => clock.go(firstShotOf(i))} />
+      {expanded && <ReplayTimeline replay={replay} scene={before ? -1 : sceneIndex} shot={before ? -1 : index} names={scenes.map((sc, i) => `${ROMAN[i] ?? i + 1}. ${sc.title}: ${sc.when}`)} onAct={(i) => clock.go(firstShotOf(i))} />}
       </div>
     </div>
   );

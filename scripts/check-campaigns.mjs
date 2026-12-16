@@ -20,7 +20,7 @@ try {
       if (process.env.CAPTURE) await page.screenshot({ path: 'tmp/' + id + width + name + '.png' });
     };
     const journal = async n => {
-      await page.getByText('Campaign · ' + n + ' of ' + length + ' recorded').waitFor();
+      await page.getByText(n + ' of ' + length + ' chapters recorded').waitFor();
       assert.equal(await page.locator('.journal-stages .recorded').count(), n);
       await page.locator('.journal-photo img').evaluate(img => img.decode());
       assert.equal(await page.locator('.journal').evaluate(el => el.scrollWidth > el.clientWidth), false);
@@ -60,7 +60,7 @@ try {
           await click('Take the other chair');
           await page.getByLabel('Before the briefing').getByText(/First order sealed/).waitFor();
           await commit(i + 1);
-          await page.getByText('Both orders, side by side').waitFor();
+          await page.getByRole('heading', { name: 'Compare orders', exact: true }).waitFor();
           const names = await page.locator('article h3').allTextContents();
           assert.equal(new Set(names).size, 2);
           assert.equal(await page.getByRole('button', { name: 'Watch replay' }).count(), i === length - 1 ? 2 : 0);
