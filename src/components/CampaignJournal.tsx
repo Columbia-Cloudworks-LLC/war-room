@@ -46,7 +46,7 @@ export function CampaignJournal({ campaign, manifest, onExit }: Props & { manife
 
   if (!chapters) return <div className="p-8 font-type text-paper">
     <button className="room-btn" onClick={onExit}>← Scenarios</button>
-    {failed ? <button className="room-btn ml-4" onClick={() => { setFailed(false); setAttempt(attempt + 1); }}>Could not load chapters · Retry</button>
+    {failed ? <button className="room-btn ml-4" onClick={() => { setFailed(false); setAttempt(attempt + 1); }}>Retry loading chapters</button>
       : <p role="status" className="mt-4">Opening the journal…</p>}
   </div>;
   return <Journal campaign={campaign} chapters={chapters} onExit={onExit} />;
@@ -97,7 +97,7 @@ function ChapterReplay({ order, back, silent, label }: {
     {preload.ready ? <Replay {...order} replay={order.briefing.replay!}
       journal={label} silent={silent} onReturn={back} onRestart={back} />
       : <div className="p-8 font-type"><button className="room-btn" onClick={back}>{label}</button>
-        <p className="mt-4" role="status">Preparing the replay · {preload.done} / {preload.total}</p></div>}
+        <p className="mt-4" role="status">Preparing the replay ({preload.done} of {preload.total})</p></div>}
   </div>;
 }
 
@@ -142,14 +142,14 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
     const { first, second } = orders[view.index]!;
     return <main className="h-dvh overflow-y-auto bg-ink px-4 py-8 text-paper">
       <div className="mx-auto max-w-5xl">
-        <p className="font-type text-sm text-lamp">Across the Lines · {chapters[view.index]!.entry.title}</p>
-        <h1 className="mt-3 font-slab text-3xl">Both orders, side by side</h1>
+        <p className="font-type text-sm text-lamp">{chapters[view.index]!.entry.title}</p>
+        <h1 className="mt-3 font-slab text-3xl">Compare orders</h1>
         <p className="mt-2 font-type text-sm text-paper-dim">{current ? 'Replays and reports with hindsight open after the final chapter.' : 'Watch either replay or compare each side’s reports with hindsight.'}</p>
         <div className="my-6 grid gap-5 md:grid-cols-2 md:gap-y-0">
           {[first, second!].map(order => <OrderCard key={order.briefing.briefingId} order={order}
             watch={current ? undefined : () => watch(view.index, order)} />)}
         </div>
-        <button className="order-btn" onClick={journal}>Campaign journal →</button>
+        <button className="order-btn" onClick={journal}>Campaign journal</button>
       </div>
     </main>;
   }
@@ -167,7 +167,7 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
     const paired = current.sides.length === 2;
     const heading = pending ? 'First order sealed' : paired ? 'Across the Lines' : polar ? 'Field journal' : campaign.title;
     return <Skin {...side} onExit={journal} chapter={{
-      heading: heading + ' · ' + (count + 1) + ' of ' + chapters.length + ' · ' + current.entry.title,
+      heading: `${heading} (${count + 1} of ${chapters.length}) ${current.entry.title}`,
       voiceOn: voice,
       record(id, aloud) {
         const order = seal(side, id);
@@ -192,7 +192,7 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
       <div className="mx-auto max-w-6xl px-4 py-5 sm:px-8 sm:py-9">
         <header className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <button className="room-btn" onClick={onExit}>← Scenarios</button>
-          <p className="font-type text-xs uppercase tracking-widest">Campaign · {count} of {chapters.length} recorded</p>
+          <p className="font-type text-sm">{count} of {chapters.length} chapters recorded</p>
           {current && <button className="room-btn" onClick={() => {
             nextStep.current?.focus({ preventScroll: true });
             nextStep.current?.scrollIntoView({ block: 'center' });
@@ -206,8 +206,8 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
               <img src={import.meta.env.BASE_URL + photo.image.file} alt={photo.title} />
               <figcaption className="mt-2 font-type text-xs">
                 <details>
-                  <summary>{photo.title}{photo.afterTheFact && ' · Later image'}{photo.dated && !photo.title.includes(photo.dated) && ' · ' + photo.dated}</summary>
-                  <a href={photo.image.pageUrl} target="_blank" rel="noreferrer" className="mt-2 block underline underline-offset-2">{photo.image.credit} · {photo.image.license}</a>
+                  <summary>{photo.title}{photo.afterTheFact && ' (later image)'}{photo.dated && !photo.title.includes(photo.dated) && ', ' + photo.dated}</summary>
+                  <a href={photo.image.pageUrl} target="_blank" rel="noreferrer" className="mt-2 block underline underline-offset-2">{photo.image.credit} ({photo.image.license})</a>
                 </details>
               </figcaption>
             </figure>}
@@ -217,7 +217,6 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
               </p>}
           </div>
           <section className="journal-page">
-            <p className="journal-label">{polar ? 'Terra Nova' : campaign.title} · {current ? 'Field journal' : 'Complete'}</p>
             <h2 className="mt-3 font-slab text-4xl">{current ? (polar ? 'The journey' : 'Chapters') : (polar ? 'Expedition retrospective' : 'Campaign retrospective')}</h2>
             <ol className="journal-stages">
               {chapters.map(({ sides, entry }, i) => {
@@ -225,33 +224,33 @@ function Journal({ campaign, chapters, onExit }: Props & { chapters: Chapter[] }
                 const recorded = i < count ? orders[i] : undefined;
                 const dates = [...new Set(sides.map(s => s.briefing.setting.dateLabel))];
                 const note = recorded && <div className="journal-entry">
-                  {recorded.second ? <button className="room-btn" onClick={() => compare(i)}>Across the Lines · Compare orders{!current && ' & replays'}</button>
+                  {recorded.second ? <button className="room-btn" onClick={() => compare(i)}>Compare orders{!current && ' & replays'}</button>
                     : <SingleOrder order={recorded.first} polar={polar} />}
                   {entry.passage && <p>{entry.passage}<Cite briefing={briefing} ids={briefing.decisionGate.sourceIds} /></p>}
-                  {!current && !recorded.second && <button className="room-btn" onClick={() => watch(i, recorded.first)}>Replay chapter {i + 1} →</button>}
+                  {!current && !recorded.second && <button className="room-btn" onClick={() => watch(i, recorded.first)}>Replay chapter {i + 1}</button>}
                 </div>;
                 return <li key={entry.battleId} ref={i === count ? nextStep : undefined} tabIndex={-1} aria-current={i === count ? 'step' : undefined} className={recorded ? 'recorded' : ''}>
                   <span className="journal-mark" aria-hidden>{recorded ? '✓' : i + 1}</span>
-                  <p className="journal-label">{dates.join(' / ')}{recorded && ' · Recorded'}</p>
+                  <p className="journal-label">{dates.join(' / ')}{recorded && ' (recorded)'}</p>
                   <h3 className="mt-1 font-slab text-2xl leading-tight">{entry.title}</h3>
                   {current && i < count - 1 ? <details className="desk-details mt-2">
                     <summary>Review chapter {i + 1}</summary>{note}
                   </details> : note}
                   {i === count && <div className="mt-3">
                     {pending ? <>
-                      <p className="font-slab text-lg">First order sealed · {pending.briefing.factionName}</p>
-                      <button className="order-btn mt-3" onClick={() => setView({ page: 'offer' })}>Resume Across the Lines →</button>
+                      <p className="font-slab text-lg">First order sealed for {pending.briefing.factionName}</p>
+                      <button className="order-btn mt-3" onClick={() => setView({ page: 'offer' })}>Resume Across the Lines</button>
                     </> : sides.length === 2 ? <>
-                      <p className="font-slab text-lg">Across the Lines · Choose your first chair</p>
+                      <p className="font-slab text-lg">Choose your first side in Across the Lines</p>
                       {sides.map(side => <button key={side.briefing.briefingId} className="order-btn mt-2 block w-full text-left"
                         onClick={() => setView({ page: 'read', side })}>
-                        {side.briefing.factionName} →
+                        {side.briefing.factionName}
                         <span className="block font-type text-xs">{side.briefing.setting.dateLabel}</span>
                       </button>)}
                     </> : <>
                       <p className="font-slab text-lg">{briefing.setting.location}</p>
                       {!polar && <p className="mt-1 font-type text-sm">{briefing.factionName}</p>}
-                      <button className="order-btn mt-4" onClick={() => setView({ page: 'read', side: sides[0]! })}>{count ? 'Continue to chapter ' + (count + 1) : 'Begin campaign'} →</button>
+                      <button className="order-btn mt-4" onClick={() => setView({ page: 'read', side: sides[0]! })}>{count ? 'Continue to chapter ' + (count + 1) : 'Begin campaign'}</button>
                     </>}
                   </div>}
                 </li>;
@@ -278,8 +277,8 @@ function SingleOrder({ order, polar }: { order: SealedOrder; polar: boolean }) {
   const historical = briefing.decisionGate.choices.find(c => c.isHistorical)!;
   return <>
     {!polar && <p className="font-type text-sm">{briefing.factionName}</p>}
-    <p><strong>Your order</strong> · {committed.label}</p>
-    <p><strong>{polar ? 'Scott’s order' : 'Historical order'}</strong> · {committed.isHistorical ? 'You chose the same order.' : historical.label}
+    <p><strong>Your order</strong><br />{committed.label}</p>
+    <p><strong>{polar ? 'Scott’s order' : 'Historical order'}</strong><br />{committed.isHistorical ? 'You chose the same order.' : historical.label}
       <Cite briefing={briefing} ids={historical.sourceIds} /></p>
   </>;
 }

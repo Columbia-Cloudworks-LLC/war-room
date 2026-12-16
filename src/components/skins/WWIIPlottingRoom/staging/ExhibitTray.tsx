@@ -66,7 +66,7 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
     <figure onPointerDown={e => e.stopPropagation()} className="pointer-events-auto flex max-h-full w-full flex-col overflow-hidden rounded-sm border border-rule bg-ink/95 shadow-[0_10px_40px_rgba(0,0,0,0.6)]" aria-live="polite">
       <figcaption className="flex items-baseline justify-between gap-3 border-b border-rule px-3 py-1.5">
         <span className="font-slab text-sm leading-tight text-paper">{exhibit.title}</span>
-        <span className={`shrink-0 font-type text-[0.68rem] tracking-wide uppercase ${archival ? 'text-paper-dim' : 'text-lamp'}`}>{archival ? KIND_LABEL[exhibit.kind] : 'Reconstruction'}</span>
+        <span className={`shrink-0 font-type text-[0.68rem] tracking-wide ${archival ? 'text-paper-dim' : 'text-lamp'}`}>{archival ? KIND_LABEL[exhibit.kind] : 'Reconstruction'}</span>
       </figcaption>
 
       <div className="min-h-0 flex-1 overflow-auto">
@@ -103,14 +103,14 @@ export function ExhibitCard({ briefing, exhibit, highlight, large, onToggleLarge
         {archival ? (
           <p className="sm:mt-1">
             {exhibit.dated}
-            {exhibit.afterTheFact && <span className="text-lamp"> · made afterwards</span>}
+            {exhibit.afterTheFact && <span className="text-lamp"> (made afterwards)</span>}
             {exhibit.image && (
               <>
-                {' · '}
+                <br />
                 <a href={exhibit.image.pageUrl} target="_blank" rel="noreferrer" className="underline decoration-rule underline-offset-2 hover:text-paper">
                   {exhibit.image.credit}
                 </a>
-                {' · '}
+                {', '}
                 {exhibit.image.license}
               </>
             )}
@@ -147,7 +147,7 @@ function Sketch({ sketch, highlight }: { sketch: SketchContent; highlight?: numb
           {sketch.heading && <p className="mb-1.5 border-b border-[#2b262055] pb-1 text-[0.95rem] font-bold">{sketch.heading}</p>}
           <ol className="space-y-1.5 text-[0.98rem] leading-snug">
             {sketch.lines.map((line, i) => (
-              <li key={i} className="slip-line" data-picked={picked(highlight, i)} style={{ opacity: on(highlight, i) ? 1 : 0.45 }}>
+              <li key={i} className="slip-line" data-picked={picked(highlight, i)}>
                 {line}
               </li>
             ))}
@@ -168,7 +168,7 @@ function Sketch({ sketch, highlight }: { sketch: SketchContent; highlight?: numb
           </thead>
           <tbody>
             {sketch.rows.map((row, i) => (
-              <tr key={i} className="slip-row" data-picked={picked(highlight, i)} style={{ opacity: on(highlight, i) ? 1 : 0.45 }}>
+              <tr key={i} className="slip-row" data-picked={picked(highlight, i)}>
                 {row.map((cell, j) => (
                   <td key={j} className="border-b border-[#2b262033] px-1.5 py-1 align-top">
                     {cell}
@@ -185,7 +185,7 @@ function Sketch({ sketch, highlight }: { sketch: SketchContent; highlight?: numb
   );
 }
 
-const MARK_COLOR: Record<Allegiance, string> = { FRIENDLY: '#1d4a86', ENEMY: '#9c2a1c', NOTIONAL: '#7a6a1d', NEUTRAL: INK };
+const MARK_COLOR: Record<Allegiance, string> = { FRIENDLY: '#1d4a86', ENEMY: '#9c2a1c', NOTIONAL: '#594b14', NEUTRAL: INK };
 
 /** A pencil sketch map: real coordinates, framed to fit, north up. */
 function Diagram({ marks, highlight }: { marks: DiagramMark[]; highlight?: number[] }) {
@@ -251,7 +251,7 @@ function Diagram({ marks, highlight }: { marks: DiagramMark[]; highlight?: numbe
         ({ m, i, color, hot }) =>
           m.label &&
           labels[i] && (
-            <text key={i} x={labels[i].x} y={labels[i].y} fontSize="12" fill={color} fontWeight={hot ? 700 : 400} textAnchor="middle" opacity={on(highlight, i) ? 1 : 0.45} style={{ paintOrder: 'stroke', stroke: '#e9dfc3', strokeWidth: 3, transition: 'opacity 0.4s' }}>
+            <text key={i} x={labels[i].x} y={labels[i].y} fontSize="12" fill={color} fontWeight={hot ? 700 : 400} textAnchor="middle" style={{ paintOrder: 'stroke', stroke: '#e9dfc3', strokeWidth: 3, transition: 'opacity 0.4s' }}>
               {m.label}
             </text>
           ),

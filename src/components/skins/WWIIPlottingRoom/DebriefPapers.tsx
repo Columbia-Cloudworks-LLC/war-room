@@ -51,9 +51,9 @@ export function DebriefDialog({ briefing, committed, close }: PapersProps & { cl
         </div>
       </header>
       <article className="mx-auto max-w-5xl px-4 pt-6 pb-12 wrap-anywhere sm:px-8 sm:pt-9 [&_.cite]:inline-block [&_.cite]:whitespace-nowrap [&_span:has(>.cite)]:whitespace-normal">
-        <p id="order" tabIndex={-1} className="scroll-mt-28 font-type text-xs text-paper-dim">{briefing.factionName} · {briefing.setting.dateLabel} · {briefing.setting.localTime}</p>
+        <p id="order" tabIndex={-1} className="scroll-mt-28 font-type text-xs text-paper-dim">{briefing.factionName}, {briefing.setting.dateLabel}, {briefing.setting.localTime}</p>
         <div className="mt-5 border-l-2 border-lamp pl-4">
-          <p className="font-type text-xs tracking-widest text-lamp uppercase">Your order</p>
+          <p className="font-slab text-base text-lamp">Your order</p>
           <h3 className="mt-1 font-slab text-2xl leading-tight sm:text-3xl">{committed.label}</h3>
           <p className="mt-2 font-slab text-base text-paper-dim">{verdictLine(briefing, committed)}</p>
         </div>
@@ -101,8 +101,8 @@ export function DebriefPapers({ briefing, committed }: PapersProps) {
     )}
 
     {briefing.replay && (
-      <section className="mt-6 border-y border-rule bg-panel px-4 py-4 sm:px-6">
-        <h3 className="font-type text-xs tracking-widest text-lamp uppercase">{briefing.legend ? 'How the story ends' : historical?.inference ? 'The outcome in this reading' : 'How it ended'}</h3>
+      <section className="mt-6 border-t border-rule pt-4">
+        <h3 className="font-slab text-base text-lamp">{briefing.legend ? 'How the story ends' : historical?.inference ? 'The outcome in this reading' : 'How it ended'}</h3>
         <p className="mt-1 max-w-[62ch] font-slab text-xl leading-snug text-paper">
           {briefing.replay.result.text}
           <Cite briefing={briefing} ids={briefing.replay.result.sourceIds} />
@@ -135,11 +135,11 @@ export function DebriefPapers({ briefing, committed }: PapersProps) {
     </div>
 
     <h3 id="choices" tabIndex={-1} className="mt-8 scroll-mt-28 font-slab text-xl text-paper">The orders you did not give</h3>
-    <div className="mt-3 space-y-2">
+    <div className="mt-3 divide-y divide-rule border-y border-rule">
       {gate.choices
         .filter((c) => c.choiceId !== committed.choiceId)
         .map((c) => (
-          <details key={c.choiceId} className="rounded-sm border border-rule bg-panel px-4 py-3">
+          <details key={c.choiceId} className="py-3">
             <summary className="cursor-pointer font-slab text-paper">
               {c.label}
               {c.isHistorical ? (c.inference ? ' (the order the published reading supports)' : briefing.legend ? ' (the order the story tells)' : ' (the historical order)') : ''}

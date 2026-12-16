@@ -133,7 +133,7 @@ export function TranscriptPanel(p: Props) {
         </div>
       </div>
       {node.keywordAnchors.length > 0 && (
-        <details className="sticky bottom-0 max-h-[80%] overflow-y-auto border-y border-rule bg-ink px-5 pb-2 shadow-lg">
+        <details className="sticky bottom-0 max-h-[80%] overflow-y-auto border-t border-rule bg-ink px-5 pb-2">
           <summary className="sticky top-0 cursor-pointer bg-ink py-2 font-slab text-lg text-paper hover:text-lamp">Ask a follow-up ({node.keywordAnchors.length})</summary>
           <ul className="mt-2 space-y-1.5">
             {node.keywordAnchors.map((a) => {
@@ -142,15 +142,14 @@ export function TranscriptPanel(p: Props) {
               return (
                 <li key={a.anchorId}>
                   <button type="button" className="inquiry" onClick={() => p.onAnchor(a.targetNodeId)} {...warm(a.targetNodeId)}>
-                    <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full" style={{ background: ROLE_META[a.targetAdvisorRole].color }} />
+                    <span className="w-1 shrink-0 self-stretch" style={{ background: ROLE_META[a.targetAdvisorRole].color }} />
                     <span>
                       <span className="text-paper">{target.title}</span>
                       <span className="block text-xs text-paper-dim">
                         {target.records ? `${target.records.name.split(' ').at(-1)}, as recorded` : `${surname(a.targetAdvisorRole)}, ${ROLE_META[a.targetAdvisorRole].label.toLowerCase()}`}
-                        {p.heard.has(a.targetNodeId) ? ' · read' : ''}
+                        {p.heard.has(a.targetNodeId) ? ' (read)' : ''}
                       </span>
                     </span>
-                    <span aria-hidden className="ml-auto self-center text-lamp">→</span>
                   </button>
                 </li>
               );

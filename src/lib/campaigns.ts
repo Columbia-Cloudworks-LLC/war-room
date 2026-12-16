@@ -15,7 +15,7 @@ export interface Campaign {
 
 const expedition: Campaign = {
   id: 'terra-nova',
-  label: 'British Antarctic Expedition · 1912',
+  label: 'British Antarctic Expedition, 1912',
   cover: 'terra_nova_1912/man-hauling-1911.jpg',
   intro: 'Take Captain Scott’s place at three moments on the journey.',
   title: "Scott's Last Expedition",
@@ -45,7 +45,7 @@ export const campaigns: Campaign[] = [
   {
     id: 'verdun',
     title: 'Verdun',
-    label: 'France · February–April 1916',
+    label: 'France, February–April 1916',
     cover: 'verdun_right_bank_1916/verdun-pont-chaussee-1910.jpg',
     intro: 'Hear Castelnau on the right bank of the Meuse, cross to Falkenhayn’s headquarters, then return to Pétain as the divisions need relief.',
     chapters: [
@@ -57,7 +57,7 @@ export const campaigns: Campaign[] = [
   {
     id: 'emu-war',
     title: 'The Emu War',
-    label: 'Western Australia · 1932',
+    label: 'Western Australia, 1932',
     cover: 'emu_war_deployment_1932/photo-wubin-bagged-wheat-1922.jpg',
     intro: 'Take George Pearce’s seat twice. First consider the wheat growers’ request for help, then return in December to weigh the results.',
     chapters: [
@@ -68,7 +68,7 @@ export const campaigns: Campaign[] = [
   {
     id: 'guadalcanal',
     title: 'Guadalcanal',
-    label: 'Solomon Islands · August–November 1942',
+    label: 'Solomon Islands, August–November 1942',
     cover: 'guadalcanal_landing_1942/pagoda-hill-aug-1942.jpg',
     intro: 'Choose your starting side in each chapter. Across the Lines lets you hear both briefings and give both orders before seeing the historical choices.',
     chapters: [
@@ -81,7 +81,7 @@ export const campaigns: Campaign[] = [
   {
     id: 'stalingrad',
     title: 'Stalingrad',
-    label: 'Southern Russia · July 1942–January 1943',
+    label: 'Southern Russia, July 1942–January 1943',
     cover: 'stalingrad_city_1942/luftbild-stalingrad-1942-08-13.jpg',
     intro: 'Follow seven decisions from Operation Blue to the Soviet ultimatum. The journal moves between German and Soviet headquarters as the battle unfolds.',
     chapters: [

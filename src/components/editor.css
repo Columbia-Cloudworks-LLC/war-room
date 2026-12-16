@@ -6,7 +6,10 @@
   --edge: 1px solid var(--color-rule);
 }
 .studio header, .studio .toolbar { padding: 10px 18px; border-bottom: var(--edge); }
-.studio h1, .studio h2 { color: var(--color-lamp); text-transform: uppercase; letter-spacing: .1em; font-size: 12px; }
+.studio h1, .studio h2 { font-family: var(--font-slab); }
+.studio h1 { color: var(--color-lamp); font-size: 21px; }
+.studio h2 { font-size: 17px; }
+.studio .toolbar button:not(.primary) { border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 3px; }
 .studio h2 { margin: 18px 0 9px; }
 .studio h2:first-child { margin-top: 0; }
 .studio .workspace { display: grid; flex: 1; min-height: 0; grid-template-columns: minmax(0,1fr) clamp(340px,29vw,460px); }
