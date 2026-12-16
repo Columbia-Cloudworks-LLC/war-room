@@ -61,7 +61,7 @@ export function Instruments({ elements, gauges, roster, forces, north }: { eleme
       )}
       {elements?.surface && (
         <p>
-          <span className="text-paper-dim/80">Surface </span>
+          <span className="text-paper-dim">Surface </span>
           <span className="text-paper">{SURFACE_WORD[elements.surface]}</span>
         </p>
       )}
@@ -87,12 +87,12 @@ export function Instruments({ elements, gauges, roster, forces, north }: { eleme
         <div className="border-t border-rule pt-1.5">
           {parties.map((f) => (
             <div key={f.forceId}>
-              <p className="font-slab text-[0.65rem] tracking-[0.12em] uppercase">{f.label}</p>
+              <p className="font-slab text-xs font-bold">{f.label}</p>
               <ul>
                 {roster
                   .filter((r) => r.forceId === f.forceId)
                   .map((r) => (
-                    <li key={r.name} className={`flex justify-between gap-2 leading-[17px] ${r.gone ? 'text-paper-dim/60' : 'text-paper'}`}>
+                    <li key={r.name} className={`flex justify-between gap-2 leading-[17px] ${r.gone ? 'text-paper-dim' : 'text-paper'}`}>
                       <span className={r.gone ? 'line-through' : undefined}>{r.name}</span>
                       <span className="text-right" style={{ color: r.gone ? undefined : r.fates.length ? 'var(--color-lamp)' : undefined }}>
                         {/* Each fate once, in the order it first befell them; the last two when there are more, so a line stays a line. */}

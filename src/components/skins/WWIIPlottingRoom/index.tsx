@@ -182,7 +182,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
           <footer className="briefing-actions flex items-center gap-2 border-t border-rule bg-ink px-2 py-3 sm:gap-3 sm:px-5">
             {onExit && <button className="room-btn" onClick={onExit}>{chapter ? 'Journal' : 'Scenarios'}</button>}
             <div className="hidden min-w-0 flex-1 truncate pl-2 font-slab text-paper-dim lg:block">
-              {chapter?.heading ?? briefing.setting.location} · {briefing.setting.dateLabel}, {briefing.setting.localTime}
+              {chapter?.heading ?? briefing.setting.location}, {briefing.setting.dateLabel}, {briefing.setting.localTime}
             </div>
             <button className="room-btn" onClick={() => setMapOnly(!mapOnly)}>
               {mapOnly ? 'Show report' : 'Map only'}
@@ -200,7 +200,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
           </footer>
           <dialog ref={reports} className="m-auto max-h-[85dvh] w-[min(32rem,94vw)] overflow-y-auto border border-rule bg-panel text-paper shadow-2xl backdrop:bg-black/65" aria-label="Reports">
             <header className="sticky top-0 z-10 flex items-center justify-between border-b border-rule bg-ink p-4">
-              <h2 className="font-slab text-xl">Reports · {player.heard.size} of {total} read</h2>
+              <h2 className="font-slab text-xl">Reports ({player.heard.size} of {total} read)</h2>
               <button className="room-btn" onClick={() => reports.current?.close()}>Close ×</button>
             </header>
             {briefing.advisors.map((a) => {
@@ -219,7 +219,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
                       player.goTo(n.nodeId);
                     }}>
                       {n.title}
-                      <span className="ml-auto whitespace-nowrap text-lamp">{n === node ? 'Current' : player.heard.has(n.nodeId) ? 'Read' : 'New'} →</span>
+                      <span className="ml-auto whitespace-nowrap text-lamp">{n === node ? 'Current' : player.heard.has(n.nodeId) ? 'Read' : 'New'}</span>
                     </button>
                   ))}
                 </section>
@@ -276,9 +276,9 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
           aria-label="Before the briefing"
         >
           <div className="flex-1 px-5 py-6">
-            {chapter && <p className="mb-3 border-b border-rule pb-3 font-type text-xs uppercase tracking-widest text-lamp">{chapter.heading}</p>}
+            {chapter && <p className="mb-3 border-b border-rule pb-3 font-slab text-base text-paper">{chapter.heading}</p>}
             {across && <p className="mb-3 border-b border-rule pb-3 font-type text-sm text-lamp">
-              {across.first ? 'Across the Lines · First order sealed. Give your second order to compare both sides.' : 'Across the Lines · After your order, you can hear the other side before the reveal.'}
+              {across.first ? 'First order sealed. Give your second order to compare both sides.' : 'After your order, you can hear the other side before the reveal.'}
             </p>}
             <p className="font-type text-sm text-lamp">
               {briefing.setting.dateLabel}, {briefing.setting.localTime}
@@ -306,7 +306,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }:
             <ul className="mt-4 space-y-1 font-type text-sm text-paper-dim">
               {briefing.advisors.filter((a) => !a.document).map((a) => (
                 <li key={a.role} className="flex items-baseline gap-2">
-                  <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: ROLE_META[a.role].color }} />
+                  <span aria-hidden className="w-1 shrink-0 self-stretch" style={{ background: ROLE_META[a.role].color }} />
                   {a.rank} {a.name}, {a.post}
                 </li>
               ))}

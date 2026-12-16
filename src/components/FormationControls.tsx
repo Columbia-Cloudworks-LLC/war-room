@@ -58,7 +58,7 @@ export function FormationControls({force,shot,u,seek,update,inherited}:Props) {
   const time = at(u);
   const conflict = shot.events.some(e => e.kind==='FORM' && (e.force===id || e.forces?.includes(id)));
   return <section className="drill">
-    <h2>Formation · {force.label}</h2>
+    <h2>Formation for {force.label}</h2>
     <div className="bar">
       <select aria-label="Road width" value={roadFiles} onChange={e=>setRoadFiles(+e.target.value)}>
         {[1,2,3,4,5,6].map(n=><option key={n} value={n}>{n===1 ? 'Single file' : n+' abreast'}</option>)}
@@ -75,7 +75,7 @@ export function FormationControls({force,shot,u,seek,update,inherited}:Props) {
         }}>+ Here</button>
         <button onClick={() => write([])}>Clear orders</button>
       </div>
-      <p>Editing the {+(active.time*100).toFixed(1)}% key · {Math.ceil(marks/active.files)} {marks===active.files ? 'rank' : 'ranks'} × {active.files} {active.files===1 ? 'file' : 'files'}{marks%active.files ? ' · partial last rank' : ''}</p>
+      <p>Editing the {+(active.time*100).toFixed(1)}% key, {Math.ceil(marks/active.files)} {marks===active.files ? 'rank' : 'ranks'} × {active.files} {active.files===1 ? 'file' : 'files'}{marks%active.files ? ' (partial last rank)' : ''}</p>
       {idx>0 && <div className="bar">
         {range('Time %',+(active.time*100).toFixed(1),keys[idx+1] ? at(keys[idx+1]!.time-.001)*100 : 100,v=>{
           const t = at(v/100);

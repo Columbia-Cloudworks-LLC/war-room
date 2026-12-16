@@ -13,7 +13,7 @@ function Chair({ briefing }: { briefing: FactionBriefing }) {
     <>
       <CommanderLikeness portrait={commander?.portrait} flag={flag} name={name} />
       <h3 className="mt-3 font-slab text-2xl leading-tight">{name}</h3>
-      <p className="mt-1 font-type text-sm text-paper-dim">{setting.dateLabel} · {setting.localTime}</p>
+      <p className="mt-1 font-type text-sm text-paper-dim">{setting.dateLabel}, {setting.localTime}</p>
     </>
   );
 }
@@ -53,12 +53,12 @@ export function ChairOffer({ next, faction, retry, change, reveal, journal }: {
     <section role="dialog" aria-modal="true" aria-label="Across the Lines"
       className="gate-in absolute inset-0 z-30 grid overflow-y-auto bg-ink/65 p-4">
       <div className="m-auto w-full max-w-2xl border-y border-lamp/60 bg-panel p-6 shadow-2xl sm:p-9">
-        <p className="font-type text-xs uppercase tracking-widest text-lamp">Across the Lines · Order sealed</p>
+        <p className="font-type text-sm text-lamp">Order sealed</p>
         <h2 tabIndex={-1} ref={focusHeading} className="mt-3 font-slab text-3xl outline-none">Take the other chair?</h2>
         <p className="mt-3 font-type leading-relaxed text-paper-dim">Your order stands. Hear the other side and give a second order before opening the historical record.</p>
         <div className="my-6 border-y border-rule py-5" aria-live="polite">
           {next ? <Chair briefing={next} /> : retry ? (
-            <button className="room-btn" onClick={retry}>Briefing unavailable · Try again</button>
+            <button className="room-btn" onClick={retry}>Retry loading briefing</button>
           ) : <p>Loading the other briefing…</p>}
           <p className="mt-2 font-slab text-lg">{faction}</p>
         </div>
@@ -86,11 +86,11 @@ export function OrderCard({ order, watch }: { order: SealedOrder; watch?: () => 
         <Chair briefing={briefing} />
         <p className="mt-2 font-type text-sm">{briefing.factionName}</p>
       </div>
-      <div className="my-5 border-y border-rule py-4">
-        <p className="font-type text-xs uppercase tracking-widest text-lamp">Your order</p>
+      <div className="my-5 border-t border-rule pt-4">
+        <p className="font-type text-sm text-lamp">Your order</p>
         <p className="mt-1 font-slab text-xl">{committed.label}</p>
         {historical && <>
-          <p className="mt-4 font-type text-xs uppercase tracking-widest text-paper-dim">{historical.inference ? 'What the evidence suggests' : 'Historical order'}</p>
+          <p className="mt-4 font-type text-sm text-paper-dim">{historical.inference ? 'What the evidence suggests' : 'Historical order'}</p>
           <p className="mt-1 font-slab text-lg">{committed.isHistorical ? 'You gave this order.' : historical.label}
             <Cite briefing={briefing} ids={historical.sourceIds} />
             <InferenceMark inference={historical.inference} />
@@ -102,8 +102,8 @@ export function OrderCard({ order, watch }: { order: SealedOrder; watch?: () => 
         <summary>Compare reports with hindsight ({gate.groundTruth.length})</summary>
         {gate.groundTruth.map((report, i) => (
           <div key={i} className="mt-4 border-t border-rule pt-4 font-type text-sm leading-relaxed">
-            <p className="text-paper-dim"><strong>Believed · </strong>{report.believed}</p>
-            <p className="mt-2"><strong className="text-lamp">Known later · </strong>{report.actual}
+            <p className="text-paper-dim"><strong>Believed<br /></strong>{report.believed}</p>
+            <p className="mt-2"><strong className="text-lamp">Known later<br /></strong>{report.actual}
               <Cite briefing={briefing} ids={report.sourceIds} />
               <InferenceMark inference={report.inference} />
             </p>
@@ -129,8 +129,7 @@ export function PairedDebrief({ first, second, restart, onExit }: {
     <section role="dialog" aria-modal="true" aria-label="Across the Lines"
       className="gate-in absolute inset-0 z-30 overflow-y-auto bg-ink px-4 py-7 sm:py-12">
       <div className="mx-auto max-w-5xl">
-        <p className="font-type text-xs uppercase tracking-widest text-lamp">Across the Lines · Debrief</p>
-        <h2 tabIndex={-1} ref={focusHeading} className="mt-2 font-slab text-3xl outline-none">Both orders, side by side</h2>
+        <h2 tabIndex={-1} ref={focusHeading} className="mt-2 font-slab text-3xl outline-none">Compare orders</h2>
         <p className="mt-2 font-type text-sm text-paper-dim">Each replay follows the historical record. Open its debrief for maps, alternatives and sources.</p>
         <div className="my-6 grid gap-5 md:grid-cols-2 md:gap-y-0">
           {[first, second].map(order => <OrderCard key={order.briefing.briefingId} order={order} watch={() => setWatching(order)} />)}

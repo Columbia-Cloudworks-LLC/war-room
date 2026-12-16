@@ -661,7 +661,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           <g fontSize="11">
             {towns.map((p) =>
               p.sea ? (
-                <text key={p.id} x={p.x} y={p.y} textAnchor="middle" fill="var(--color-neutral)" fillOpacity="0.35" fontStyle="italic" fontSize="13" letterSpacing="3">
+                <text key={p.id} x={p.x} y={p.y} textAnchor="middle" fill="var(--color-neutral)" fillOpacity="0.85" style={HALO} fontStyle="italic" fontSize="13" letterSpacing="3">
                   {p.name}
                 </text>
               ) : (

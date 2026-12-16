@@ -52,7 +52,7 @@ export function ReckoningPanel({ reckoning, sites, against }: { reckoning?: Reck
   let across = 0;
   return (
     <div className="hud-panel pointer-events-none absolute top-3 right-3 hidden px-3! py-2.5! font-type text-xs text-paper-dim sm:block" style={{ width: RECKONING_W }} aria-label="The count of the murdered so far" data-reckoning>
-      <p className="font-slab text-[0.62rem] tracking-[0.14em] uppercase">Murdered, as counted so far</p>
+      <p className="font-slab text-xs font-bold">Murdered, as counted so far</p>
       <p className="mt-0.5 font-slab text-[1.7rem] leading-none text-paper tabular-nums">
         {reckoning.floor && counted > 0 && <span className="mr-1 align-middle font-type text-xs text-paper-dim">at least</span>}
         {n0(running(counted))}

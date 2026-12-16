@@ -36,7 +36,7 @@
   --color-gunmetal-lo: #161d1a;
   --color-khaki: #d8cfa8;
 
-  --font-slab: Rockwell, 'Roboto Slab', 'Zilla Slab', 'Bitstream Charter', Georgia, serif;
+  --font-slab: Rockwell, 'Zilla Slab', 'Bitstream Charter', Georgia, serif;
   --font-hand: 'Bradley Hand', 'Segoe Print', 'Ink Free', 'Noteworthy', 'Lucida Handwriting', 'Comic Neue', cursive;
   --font-type: 'American Typewriter', 'Courier Prime', 'Cutive Mono', 'Courier New', ui-monospace, monospace;
 }
@@ -57,7 +57,7 @@ body {
 
 @layer components {
   .room-btn {
-    @apply cursor-pointer rounded-sm border border-rule px-2.5 py-1 font-type text-sm text-paper-dim transition-colors hover:border-paper-dim hover:text-paper;
+    @apply cursor-pointer px-2.5 py-1 font-type text-sm text-paper underline decoration-paper-dim/60 underline-offset-4 transition-colors hover:text-lamp;
   }
   .icon-btn {
     @apply grid h-9 w-9 cursor-pointer place-items-center rounded-sm border border-rule text-paper-dim transition-colors hover:border-paper-dim hover:text-paper;
@@ -105,17 +105,15 @@ body {
    * inset, so a panel docked against the viewport edge keeps its whole bevel.
    */
   .hud-panel {
+    --color-paper-dim: var(--color-khaki);
     border: 1px solid #000;
     border-radius: 0;
     background-color: var(--color-gunmetal);
     background-image:
       url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
-      linear-gradient(180deg, #37423c 0%, #2a342f 55%, #212925 100%);
-    box-shadow:
-      inset 2px 2px 0 var(--color-gunmetal-hi),
-      inset -2px -2px 0 var(--color-gunmetal-lo),
-      inset 0 0 0 3px #000;
-    /* Clear of the 3px inset frame. */
+      linear-gradient(180deg, #303b35 0%, #26302b 55%, #212925 100%);
+    box-shadow: inset 1px 1px 0 var(--color-gunmetal-hi), inset -1px -1px 0 #000;
+    /* Keep the controls clear of the metal rim. */
     padding: 3px;
   }
   /* The tab hanging off a panel's bottom edge: same frame, no top band. */
@@ -131,9 +129,7 @@ body {
   .hud-plate {
     background: #121815;
     border: 1px solid #000;
-    box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.16),
-      inset 0 -1px 0 rgba(0, 0, 0, 0.6);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
   }
   /* A picture let into a panel (portrait, flag): bevel and shading are laid over the image. */
   .hud-frame {
@@ -148,10 +144,7 @@ body {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    box-shadow:
-      inset 1px 1px 0 rgba(255, 255, 255, 0.18),
-      inset -1px -1px 0 rgba(0, 0, 0, 0.6),
-      inset 0 0 9px rgba(0, 0, 0, 0.75);
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.55);
   }
   .hud-portrait::after {
     background: radial-gradient(ellipse at 50% 38%, transparent 52%, rgba(0, 0, 0, 0.5) 100%);
@@ -183,7 +176,7 @@ body {
     filter: grayscale(1) sepia(0.28) contrast(1.08) brightness(0.96);
   }
   .inquiry {
-    @apply flex w-full cursor-pointer items-start gap-2.5 rounded-sm border border-rule px-3 py-2 text-left font-type text-sm transition-colors hover:border-paper-dim;
+    @apply flex w-full cursor-pointer items-start gap-2.5 border-t border-rule px-2 py-2 text-left font-type text-sm wrap-anywhere transition-colors hover:border-paper-dim;
   }
   .desk-details {
     @apply font-type text-xs text-paper-dim open:w-full;
@@ -197,7 +190,6 @@ body {
   .cite {
     @apply ml-0.5 cursor-pointer text-paper-dim no-underline hover:text-lamp;
   }
-
 }
 
 .sentence-wait {
@@ -244,7 +236,6 @@ body {
 .gate-in {
   animation: gate-in 0.35s ease-out both;
 }
-
 
 /* Staging: wax-pencil gestures, the focus halo and the exhibit tray. */
 @keyframes pencil-draw {
@@ -335,9 +326,7 @@ body {
 }
 .slip-line,
 .slip-row {
-  transition:
-    opacity 0.4s,
-    background-color 0.4s;
+  transition: background-color 0.4s;
 }
 .slip-line[data-picked='true'],
 .slip-row[data-picked='true'] {
@@ -493,15 +482,12 @@ svg .replay-pop {
 
 .feature {
   cursor: pointer;
-  padding: 1.5rem;
-  border: 1px solid var(--color-paper-dim);
-  background: linear-gradient(100deg, #0c151afc 15%, #0c151a77), url('/exhibits/waterloo_1815/capitaine-sheet-nivelles-field.jpg') center / cover;
-  text-shadow: 0 1px 5px #000;
-}
-.feature .order-btn {
-  text-shadow: none;
+  padding: 1rem 0;
+  border-block: 1px solid var(--color-rule);
+  background: linear-gradient(90deg, #0c151a 0%, #0c151ae6 52%, #0c151a99), url('/exhibits/waterloo_1815/capitaine-sheet-nivelles-field.jpg') center / cover;
 }
 .feature:hover { border-color: var(--color-lamp); }
+
 @media (max-width: 540px) {
   .briefing-actions { gap: 4px; padding: 8px 4px; }
   .briefing-actions button { flex: auto; font-size: 12px; white-space: nowrap; padding: 6px 2px; }

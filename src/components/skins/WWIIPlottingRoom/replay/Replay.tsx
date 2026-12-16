@@ -157,28 +157,28 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
       <aside className="flex min-h-0 w-full flex-1 flex-col border-rule md:w-[26rem] md:flex-none md:border-r lg:w-[28rem]">
         <div className="no-scrollbar min-h-0 flex-1 overflow-y-auto px-5 pt-5 pb-4">
           <p className="font-type text-xs text-paper-dim">
-            {briefing.commanderTitle} · {briefing.setting.dateLabel}
+            {briefing.commanderTitle}, {briefing.setting.dateLabel}
           </p>
-          <p className="mt-3 font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">Your order</p>
+          <p className="mt-3 font-type text-sm text-paper-dim">Your order</p>
           <h2 className="mt-0.5 font-slab text-2xl leading-tight text-paper">{committed.label}</h2>
           <p className="mt-1.5 font-slab text-sm" style={{ color: committed.isHistorical ? 'var(--color-friendly)' : 'var(--color-lamp)' }}>
             {verdictLine(briefing, committed)}
           </p>
 
           {story && (
-            <p className={`mt-3 rounded-sm border px-3.5 py-2.5 font-type leading-relaxed transition-colors duration-500 ${stage === 'FRAME' ? 'border-legendary/70 text-[0.95rem] text-paper' : 'border-rule text-xs text-paper-dim'}`}>
+            <p className={`mt-3 border-t pt-2.5 font-type leading-relaxed transition-colors duration-500 ${stage === 'FRAME' ? 'border-legendary/70 text-[0.95rem] text-paper' : 'border-rule text-xs text-paper-dim'}`}>
               <LegendMark legend={briefing.legend} className="mr-2" />
               {briefing.legend}
             </p>
           )}
 
           {!committed.isHistorical && (
-            <div className={`mt-3 rounded-sm border px-3.5 py-3 transition-colors duration-500 ${stage === 'PRELUDE' ? 'border-lamp/70 bg-lamp/8' : 'border-rule bg-panel'}`}>
-              {historical && <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{historical.inference ? 'The order the evidence suggests' : story ? 'The order the story tells' : 'The order that was given'}</p>}
+            <div className={`mt-3 border-t pt-3 transition-colors duration-500 ${stage === 'PRELUDE' ? 'border-lamp/70' : 'border-rule'}`}>
+              {historical && <p className="font-type text-sm text-paper-dim">{historical.inference ? 'The order the evidence suggests' : story ? 'The order the story tells' : 'The order that was given'}</p>}
               {historical && <p className="mt-0.5 font-slab text-base leading-snug text-paper">{historical.label}</p>}
               <p className={`mt-2 font-type leading-[1.65] ${stage === 'PRELUDE' ? 'text-[0.95rem]' : 'text-sm'}`}>
                 {prelude.map((line, i) => (
-                  <span key={i} className={`transition-colors duration-300 ${stage === 'FRAME' ? 'text-paper-dim/60' : stage !== 'PRELUDE' ? 'text-paper-dim' : clock.sentence === i ? 'text-paper' : clock.sentence > i ? 'text-paper-dim' : 'text-paper-dim/60'}`}>
+                  <span key={i} className={`transition-colors duration-300 ${stage === 'PRELUDE' && clock.sentence === i ? 'text-paper' : 'text-paper-dim'}`}>
                     {line}{' '}
                   </span>
                 ))}
@@ -195,7 +195,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                 onClick={() => clock.go(firstShotOf(i))}
                 aria-current={!before && i === sceneIndex ? 'step' : undefined}
                 className={`cursor-pointer rounded-sm border px-2 py-1 font-type text-xs transition-colors ${
-                  !before && i === sceneIndex ? 'border-lamp text-lamp' : !before && i < sceneIndex ? 'border-rule text-paper-dim hover:text-paper' : 'border-rule text-paper-dim/70 hover:text-paper'
+                  !before && i === sceneIndex ? 'border-lamp text-lamp' : !before && i < sceneIndex ? 'border-rule text-paper-dim hover:text-paper' : 'border-rule text-paper-dim hover:text-paper'
                 }`}
               >
                 <span className="mr-1.5 font-slab">{ROMAN[i] ?? i + 1}</span>
@@ -206,7 +206,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
 
           {!before && current && (
             <>
-              {scene.place && <p className="mt-5 font-slab text-xs tracking-[0.16em] text-lamp uppercase">{scene.offChart ? `${scene.place} · off the chart` : scene.place}</p>}
+              {scene.place && <p className="mt-5 font-type text-sm text-lamp">{scene.offChart ? `${scene.place} (off the chart)` : scene.place}</p>}
               <h3 className={`${scene.place ? 'mt-0.5' : 'mt-5'} font-slab text-xl leading-tight text-paper`}>{scene.title}</h3>
               <p className="font-type text-sm text-lamp">{scene.when}</p>
               <ol className="mt-3 space-y-3">
@@ -227,7 +227,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                         {stamp && (
                           <p className="mb-0.5 font-type text-[0.72rem] text-lamp tabular-nums">
                             {stamp.time}, {stamp.zone}
-                            {stamp.since && <span className="text-paper-dim"> · {stamp.since}</span>}
+                            {stamp.since && <span className="text-paper-dim"> ({stamp.since})</span>}
                           </p>
                         )}
                         <p className={`font-type leading-[1.65] text-paper ${live ? 'text-[1.02rem]' : 'text-sm'}`}>
@@ -248,7 +248,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                           </figure>
                         )}
                         {adv && who && (
-                          <figure className="replay-pop mt-2.5 flex gap-3 rounded-sm border border-rule bg-panel p-2.5" style={{ borderLeftColor: VERDICT[adv.verdict].color, borderLeftWidth: 3 }}>
+                          <figure className="replay-pop mt-2.5 flex gap-3 border-l pl-3" style={{ borderLeftColor: VERDICT[adv.verdict].color, borderLeftWidth: 3 }}>
                             <Likeness portrait={who.portrait} name={`${who.rank} ${who.name}`} frame={ROLE_META[who.role].color} className="h-[4.5rem] w-[3.6rem] shrink-0" />
                             <div className="min-w-0">
                               <figcaption className="flex flex-wrap items-baseline gap-x-2 font-slab text-xs text-paper-dim">
@@ -260,7 +260,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
                                 </span>
                               </figcaption>
                               <blockquote className="mt-1 font-type text-sm leading-snug text-paper-dim">“{adv.said}”</blockquote>
-                              <p className="mt-0.5 font-type text-[0.7rem] text-paper-dim/75">{recorded ? 'As the document records him. ' : ''}In the briefing: {briefing.nodes[adv.nodeId]?.title}</p>
+                              <p className="mt-0.5 font-type text-[0.7rem] text-paper-dim">{recorded ? 'As the document records him. ' : ''}In the briefing: {briefing.nodes[adv.nodeId]?.title}</p>
                             </div>
                           </figure>
                         )}
@@ -281,8 +281,8 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           )}
 
           {ended && (
-            <div ref={resultRef} className="replay-pop mt-5 rounded-sm border border-lamp/60 bg-lamp/8 px-3.5 py-3">
-              <p className="font-slab text-xs tracking-[0.14em] text-paper-dim uppercase">{story ? 'How the story ends' : 'How it ended'}</p>
+            <div ref={resultRef} className="replay-pop mt-5 border-t border-lamp/60 pt-3">
+              <p className="font-type text-sm text-paper-dim">{story ? 'How the story ends' : 'How it ended'}</p>
               <p className="mt-1 font-slab text-lg leading-snug text-paper">{replay.result.text}<Cite briefing={briefing} ids={replay.result.sourceIds} /></p>
             </div>
           )}
@@ -300,7 +300,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
             </dl>
           )}
 
-          <details className="mt-6 rounded-sm border border-rule bg-panel">
+          <details className="mt-6 border-t border-rule">
             <summary className="cursor-pointer px-3.5 py-2.5 font-slab text-sm text-paper">
               References and caveats
               <span className="ml-2 font-type text-xs text-paper-dim">Evidence for each act</span>
@@ -450,7 +450,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
         {chart !== 'OFF' && (
           <div className="pointer-events-none absolute top-3 bottom-3 left-3 flex flex-col gap-3" style={{ width: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined, maxWidth: '70%' }}>
             <div className="hud-panel self-start px-2.5! py-1.5!">
-              <div className="font-slab text-[0.65rem] tracking-[0.14em] text-paper-dim uppercase">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
+              <div className="font-slab text-xs text-paper-dim">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
               {!before && place && <div className="font-slab text-lg leading-tight text-lamp">{place}</div>}
               <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
               {/* A telling by the clock: the moment as the place kept it, and how long that is from the replay's zero */}
@@ -554,8 +554,8 @@ function Desk({ onInspect, briefing, place, act, title, time, when, shot }: { on
     <div className="absolute inset-0 flex flex-col overflow-hidden bg-panel px-8 pt-7 pb-6">
       <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2 border-b border-rule pb-4">
         <div className="min-w-0">
-          <p className="font-slab text-[0.7rem] tracking-[0.2em] text-paper-dim uppercase">
-            Act {act} · off the chart
+          <p className="font-slab text-sm text-paper-dim">
+            Act {act} (off the chart)
           </p>
           <p className="font-slab text-4xl leading-tight text-lamp md:text-5xl">{place ?? title}</p>
           {place && <p className="mt-1 font-slab text-base text-paper">{title}</p>}

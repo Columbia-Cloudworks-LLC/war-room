@@ -30,7 +30,7 @@ export default function Editor() {
   const [error, setError] = useState('');
   useEffect(() => {
     loadManifest().then(list => {
-      const choices = list.flatMap(b => b.availableFactions.map(f => ({ file: f.briefingFile, name: b.title + ' · ' + f.factionName })));
+      const choices = list.flatMap(b => b.availableFactions.map(f => ({ file: f.briefingFile, name: b.title + ' (' + f.factionName + ')' })));
       setOptions(choices);
       const requested = new URLSearchParams(location.search).get('editor') || 'waterloo_1815__french';
       setFile((choices.find(c => c.file === requested + '.json') ?? choices[0])!.file);
@@ -114,7 +114,7 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
     setDraft(d);
     try {
       const checked = validateFactionBriefing({...base, replay:d.replay});
-      if (!checked.ok) { setStatus('Unsaved · fix issues below'); return; }
+      if (!checked.ok) { setStatus('Unsaved. Fix the issues below.'); return; }
       localStorage.setItem(storageKey(base), json(d));
       setStatus('Saved locally');
     } catch { setStatus('Storage full or unavailable. Export to keep edits.'); }
@@ -199,41 +199,41 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
         <div className="bar">
           <button disabled={!index} onClick={() => go(index-1)}>‹</button>
           <select aria-label="Shot" value={index} onChange={e => go(+e.target.value)}>
-            {shots.map(s => <option key={s.index} value={s.index}>{s.index+1} · {s.scene.title} — {s.shot.text.slice(0,62)}</option>)}
+            {shots.map(s => <option key={s.index} value={s.index}>{s.index+1}. {s.scene.title} — {s.shot.text.slice(0,62)}</option>)}
           </select>
           <button disabled={index === shots.length-1} onClick={() => go(index+1)}>›</button>
         </div>
         <div className="relative min-h-0">
-          {chart === 'OFF' ? <p>Off chart · Use Watch to see the papers.</p> :
+          {chart === 'OFF' ? <p>Off chart. Use Watch to see the papers.</p> :
             <ReplayMap briefing={briefing} replay={replay} shot={index} t={seconds*u} seconds={seconds}
               playing={playing} jump={index} theaterId={chart} sound={null} onPick={pick !== undefined ? place : undefined}
               editRoute={typeof pick==='object' ? pick.bend : typeof pick==='number' ? pick : undefined}/>}
-          {pick !== undefined && <button className="absolute top-2 left-1/2 -translate-x-1/2 primary" onClick={() => setPick(undefined)}>Click map · {typeof pick === 'number' ? 'Destination' : typeof pick==='object' ? 'Bend' : pick} ×</button>}
+          {pick !== undefined && <button className="absolute top-2 left-1/2 -translate-x-1/2 primary" onClick={() => setPick(undefined)}>Click map for {typeof pick === 'number' ? 'Destination' : typeof pick==='object' ? 'Bend' : pick} ×</button>}
         </div>
         <div className="bar">
           <button title="Play from start" onClick={() => {play(false); seek(0); setPick(undefined); requestAnimationFrame(() => play(true));}}>↺</button>
           <button className="primary" onClick={() => { if (u >= 1) seek(0); setPick(undefined); play(!playing); }}>{playing ? 'Pause' : 'Play shot'}</button>
           <input aria-label="Playhead" type="range" min="0" max="1" step=".001" value={u} onChange={e => { play(false); seek(+e.target.value); }}/>
-          <output>{percent(u)} · {(seconds*u).toFixed(1)}s</output>
+          <output>{percent(u)} ({(seconds*u).toFixed(1)}s)</output>
         </div>
         <div className="tracks">
           {shot.formations?.map(track => <div key={track.force} className="orders">
             <span>{name(track.force)}</span>
             {track.keys.map(k => <button key={k.time} onClick={() => {select(track.force);play(false);seek(k.time);}}>
-              {percent(k.time)} · {k.files} across
+              {percent(k.time)}, {k.files} across
             </button>)}
           </div>)}
-          {cues.map((c,i) => <button key={'r'+i} onClick={() => {play(false); seek(c.atFraction);}} style={{background:'linear-gradient(90deg,#111b20 '+percent(c.atFraction)+',#74551b 0)'}}>Reveal · {c.forces.map(name).join(', ')} · {percent(c.atFraction)}</button>)}
+          {cues.map((c,i) => <button key={'r'+i} onClick={() => {play(false); seek(c.atFraction);}} style={{background:'linear-gradient(90deg,#111b20 '+percent(c.atFraction)+',#74551b 0)'}}>Reveal {c.forces.map(name).join(', ')} at {percent(c.atFraction)}</button>)}
           {shot.events.map((e,i) => {
             const [a] = eventSpan(e);
             return <button key={i} style={{background:'linear-gradient(90deg,#111b20 '+percent(a)+',#29454e 0 '+percent(e.end ?? 1)+',#111b20 0)'}}
-              onClick={() => {play(false); seek(a);}}>{e.kind} · {(e.forces ?? (e.force ? [e.force] : [])).map(name).join(', ')} {e.formation} {e.text}</button>;
+              onClick={() => {play(false); seek(a);}}>{e.kind} {(e.forces ?? (e.force ? [e.force] : [])).map(name).join(', ')} {e.formation} {e.text}</button>;
           })}
         </div>
       </section>
       <aside>
         {check.length > 0 && <p role="alert">{check.slice(0,3).join(' • ')}</p>}
-        <h2>Shot {index+1} / {shots.length} · {scene.when}</h2>
+        <h2>Shot {index+1} / {shots.length} ({scene.when})</h2>
         <textarea aria-label="Narration" rows={4} value={shot.text} onChange={e => update({text:e.target.value})}/>
         <div className="bar">
           <button onClick={() => change(r => r.scenes[sceneIndex]!.shots.splice(shotIndex+1,0,{text:'', events:[], sourceIds:[]}),index+1)}>+ Shot</button>
@@ -262,7 +262,7 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
           <p>Hide markers until the playhead reaches the cue. Narration and earlier shots stay unchanged.</p>
           {force && <>
             <select aria-label="Force" value={force.forceId} onChange={e => {setPick(undefined);select(e.target.value);}}>
-              {replay.forces.map(f => <option key={f.forceId} value={f.forceId}>{f.label} · {f.kind}</option>)}
+              {replay.forces.map(f => <option key={f.forceId} value={f.forceId}>{f.label} ({f.kind})</option>)}
             </select>
             <div className="bar flex-wrap">
               <button disabled={!u} onClick={() => reveal([force.forceId])}>Reveal at {percent(u)}</button>
@@ -303,7 +303,7 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
           </details>}
           <h2>Event timing</h2>
           {shot.events.map((e,i) => <details key={i}>
-            <summary>{i+1} · {e.kind} {e.force && name(e.force)} {e.formation}</summary>
+            <summary>{i+1}. {e.kind} {e.force && name(e.force)} {e.formation}</summary>
             <div className="bar flex-wrap">
               {(['start','end'] as const).map(k => <label key={k}>{k} %
                 <input type="number" min="0" max="100" step="any" placeholder="auto" value={e[k] === undefined ? '' : +(e[k]*100).toFixed(4)}
@@ -317,7 +317,7 @@ function Desk({base, original}: {base: FactionBriefing; original: Replay}) {
             </div>}
           </details>)}
         </>}
-        <details><summary>Shot sources · {shot.sourceIds?.length ?? 0}</summary>
+        <details><summary>Shot sources ({shot.sourceIds?.length ?? 0})</summary>
           <Sources base={base} ids={shot.sourceIds ?? []} set={sourceIds => update({sourceIds})}/>
         </details>
         <details><summary>Scene and shot data</summary>

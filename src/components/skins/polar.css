@@ -16,17 +16,16 @@
 }
 .campaign-cover {
   width: 100%;
-  border: 1px solid #7894a2;
+  border-bottom: 1px solid var(--color-rule);
   text-align: left;
   color: #f6f2dd;
   cursor: pointer;
-  padding: .8rem;
-  background-position: center;
-  background-size: cover;
-  text-shadow: 0 1px 4px #071726;
+  padding: .65rem 0;
+  gap: .75rem;
 }
-.campaign-cover:first-child { grid-column: 1 / -1; }
-.campaign-cover:hover { border-color: var(--color-lamp); }
+.campaign-cover:hover { color: var(--color-lamp); }
+.campaign-cover img { width: 4.5rem; height: 3rem; object-fit: cover; }
+
 .journal[data-campaign="verdun"] { --cloth: #454e41; }
 .journal[data-campaign="stalingrad"] { --cloth: #553936; }
 .journal[data-campaign="emu-war"] { --cloth: #62512e; }
@@ -36,8 +35,9 @@
 }
 .journal-book {
   display: grid;
-  box-shadow: 0 20px 55px #02111ec9, 0 2px 0 #788386;
-  border: 5px solid #2a4350;
+  box-shadow: 0 10px 26px #02111e80;
+  border: 1px solid #59717b;
+
   border-radius: 5px;
 }
 .journal-cover, .journal-page { padding: clamp(1.5rem, 4vw, 3.4rem); }
@@ -47,18 +47,15 @@
   outline-offset: -12px;
 }
 .journal-label {
-  font: 600 0.72rem/1.5 var(--font-type);
-  color: var(--color-lamp);
-  text-transform: uppercase;
-  letter-spacing: .115em;
+  font: .875rem/1.5 var(--font-type);
+  color: var(--color-paper-dim);
 }
 .journal-photo {
   background: #f6f0dd;
   color: #28373b;
   padding: 10px;
   margin: 2rem 0;
-  transform: rotate(-1.5deg);
-  box-shadow: 0 6px 16px #0006;
+  box-shadow: 0 2px 6px #0004;
 }
 .journal-photo img { width: 100%; max-height: 27vh; object-fit: cover; }
 .journal-photo summary { cursor: pointer; }
@@ -71,7 +68,7 @@
   --color-rule: #bbaf94;
   --color-paper: #142e3c;
   --color-paper-dim: #475759;
-  --color-lamp: #903e20;
+  --color-lamp: #204657;
   color: var(--color-paper);
   background: linear-gradient(90deg,#6d503429,transparent 6% 98%, #98753814),
     repeating-linear-gradient(0deg,transparent 0 27px,#708e990f 27px 28px), #f1ebd9;
@@ -105,18 +102,18 @@
 }
 .journal-entry { font: 1.05rem/1.45 var(--font-slab); }
 .journal-entry > * { margin-top: .65rem; }
-.journal-entry strong { color: #783318; }
+.journal-entry strong { color: #142e3c; }
 .journal .cite { display: inline-block; }
 .journal span:has(> .cite) { white-space: normal; }
 .polar .order-btn { box-shadow: inset 0 0 0 1px #47321933, 0 2px 3px #10192324; }
 .expedition-room aside[aria-label="Before the briefing"] > div:first-child::before {
-  content: "TERRA NOVA   /   FIELD NOTES";
+  content: "Terra Nova field notes";
   display: block;
   padding: 4.4rem 1rem .65rem;
   margin: -1.5rem -1.25rem 1.2rem;
   color: #ffedd3;
   font: 700 .75rem var(--font-type);
-  letter-spacing: .16em;
+  letter-spacing: .02em;
   background: linear-gradient(transparent 10%,#132d3edb),
     url('/exhibits/terra_nova_1912/cloudmaker-camp-bowers-1911.jpg') center 56% / cover;
 }

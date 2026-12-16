@@ -28,7 +28,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
     <div className="gate-in absolute inset-0 z-20 overflow-y-auto bg-ink/35" role="dialog" aria-modal="true" aria-label="Decision">
       <div className="relative mx-auto my-6 max-w-3xl lg:mr-5 lg:max-w-[48vw] lg:my-3 lg:py-5 lg:px-6 border-y border-lamp/50 bg-panel px-5 py-7 shadow-2xl sm:px-10">
         <p className="font-type text-sm text-paper-dim">
-          {briefing.commanderTitle} · {briefing.setting.dateLabel}, {briefing.setting.localTime}
+          {briefing.commanderTitle}, {briefing.setting.dateLabel}, {briefing.setting.localTime}
         </p>
 
         {!committed ? (
@@ -39,7 +39,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
                 {heardCount} of {totalCount} reports read. You can still return to the briefing.
               </p>
             )}
-            <div className="mt-4 space-y-2" role="radiogroup" aria-label="Your order">
+            <div className="mt-4 divide-y divide-rule border-y border-rule" role="radiogroup" aria-label="Your order">
               {gate.choices.map((c) => (
                 <button
                   key={c.choiceId}
@@ -47,8 +47,8 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
                   role="radio"
                   aria-checked={picked === c.choiceId}
                   onClick={() => setPicked(c.choiceId)}
-                  className={`block w-full cursor-pointer rounded-sm border px-4 py-3.5 text-left transition-colors ${
-                    picked === c.choiceId ? 'border-lamp bg-lamp/10' : 'border-rule bg-panel hover:border-paper-dim'
+                  className={`block w-full cursor-pointer px-2 py-3.5 text-left transition-colors ${
+                    picked === c.choiceId ? 'bg-lamp/10' : 'hover:bg-paper/5'
                   }`}
                 >
                   <span className="block font-slab text-lg text-paper"><span className="mr-3 text-lamp">{picked === c.choiceId ? "◉" : "○"}</span>{c.label}</span>
@@ -65,7 +65,7 @@ export function DecisionGate({ briefing, gate, committed, inspecting, onInspect,
                 ← Back to briefing
               </button>
               <span className="font-type text-xs text-paper-dim">
-                {chapter ? `${chapter} · Your order will be sealed in the journal.`
+                {chapter ? `${chapter}. Your order will be sealed in the journal.`
                   : paired ? 'Final choice. Your order will be sealed.'
                   : briefing.replay ? 'Final choice. The replay shows what happened in history.'
                   : 'Final choice. The debrief follows.'}

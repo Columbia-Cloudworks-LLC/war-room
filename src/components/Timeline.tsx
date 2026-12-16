@@ -55,11 +55,11 @@ function union(rects: GeoRect[]): GeoRect | null {
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
-/** How firmly the record holds, as a dot (green, amber, red) whose tooltip says what it means; the fourth and fifth tiers are spelt out on a chip. */
-const TIER: Record<HistoricalConfidenceTier, { label: string; tone: string; chip?: string }> = {
-  TIER_1_DOCUMENTED: { label: 'Documented: minutes, orders or diaries survive for this meeting.', tone: 'bg-role-ops' },
-  TIER_2_RECONSTRUCTED: { label: 'Reconstructed: the event is well sourced, but what was said is reconstructed.', tone: 'bg-lamp' },
-  TIER_3_CONTESTED: { label: 'Contested: the sources disagree on material points.', tone: 'bg-enemy' },
+/** Evidence classification, explained in full on expansion. */
+const TIER: Record<HistoricalConfidenceTier, { label: string; tone: string; chip: string }> = {
+  TIER_1_DOCUMENTED: { label: 'Documented: minutes, orders or diaries survive for this meeting.', tone: 'bg-role-ops', chip: 'Documented' },
+  TIER_2_RECONSTRUCTED: { label: 'Reconstructed: the event is well sourced, but what was said is reconstructed.', tone: 'bg-lamp', chip: 'Reconstructed' },
+  TIER_3_CONTESTED: { label: 'Contested: the sources disagree on material points.', tone: 'bg-enemy', chip: 'Contested' },
   TIER_4_SPECULATIVE: { label: 'Speculative: little survives. Built from fragments, finds and scholars’ readings, with every inference marked.', tone: 'bg-speculative', chip: 'Speculative' },
   TIER_5_LEGENDARY: { label: 'Legendary: epic tradition, not record. Every statement is what a named ancient text tells; the debrief sets the story beside what excavation shows.', tone: 'bg-legendary', chip: 'Legendary' },
 };
@@ -200,26 +200,26 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
       <div
         style={panel}
         inert={!shown}
-        className={`no-scrollbar absolute overflow-y-auto border-rule transition-[top,left,width,transform,background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${shown ? 'opacity-100' : 'pointer-events-none opacity-0'} ${wide ? 'border-x' : 'border-t'} ${docked ? 'bg-ink/95' : 'bg-ink/75'}`}
+        className={`no-scrollbar absolute overflow-y-auto border-rule transition-[top,left,width,transform,background-color,opacity] duration-500 ease-in-out motion-reduce:transition-none ${shown ? 'opacity-100' : 'pointer-events-none opacity-0'} ${wide ? 'border-x' : 'border-t'} ${docked ? 'bg-ink/95' : 'bg-ink/90'}`}
       >
         <header className={`border-b border-rule px-5 py-6 ${docked ? '' : 'sm:px-10'}`}>
 
           <h1 className="font-slab text-4xl leading-tight">War Room</h1>
-          <p className="mt-1 font-type text-sm text-paper-dim">Choose a moment. Hear what the staff knew. Give the order.</p>
+          <p className="mt-1 font-type text-sm text-paper-dim">Choose a historical briefing and issue your orders.</p>
           {!docked && featured && (
             <button className="feature mt-6 w-full text-left" onClick={() => { setQuery(""); open(featured); }}>
-              <span className="block font-type text-xs tracking-widest text-lamp uppercase">Featured · June 1815</span>
-              <span className="my-2 block font-slab text-3xl">Waterloo</span>
-              <span className="block max-w-80 font-slab text-lg leading-snug">The ground is wet. The Prussians are on the move. Whose command will you take?</span>
-              <span className="order-btn mt-5 inline-block">Choose your side →</span>
+              <span className="block font-type text-sm text-paper">June 1815</span>
+              <span className="mt-1 block font-slab text-3xl">Waterloo</span>
+              <span className="mt-2 block max-w-72 font-slab leading-snug">The Prussians are on the move across rain-soaked ground.</span>
+              <span className="mt-3 block font-type text-sm text-lamp underline underline-offset-4">Choose your side</span>
             </button>
           )}
-          {!docked && !query && <section aria-label="Campaigns" className="mt-5 grid grid-cols-2 gap-2">
+          {!docked && !query && <section aria-label="Campaigns" className="mt-4">
             {campaigns.map(c => (
-              <button key={c.id} type="button" className="campaign-cover" onClick={() => onCampaign(c)}
-                style={{ backgroundImage: `linear-gradient(95deg,#071b29f5,#10293599),url("${import.meta.env.BASE_URL}exhibits/${c.cover}")` }}>
-                <span className="block font-type text-xs text-lamp">Campaign · {c.chapters.length} chapters</span>
-                <span className="mt-1 block font-slab text-lg leading-tight">{c.title} →</span>
+              <button key={c.id} type="button" className="campaign-cover flex items-center gap-3" onClick={() => onCampaign(c)}>
+                <img src={`${import.meta.env.BASE_URL}exhibits/${c.cover}`} alt="" />
+                <span className="flex-1 font-slab text-lg leading-tight">{c.title}</span>
+                <span className="font-type text-xs text-paper-dim">{c.chapters.length} chapters</span>
               </button>
             ))}
           </section>}
@@ -265,7 +265,7 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
                     onClick={() => open(battle)}
                     onFocus={() => setHoverId(battle.battleId)}
                     onBlur={() => setHoverId((id) => (id === battle.battleId ? null : id))}
-                    className={`group relative flex min-h-24 w-full cursor-pointer flex-col items-start justify-center overflow-hidden rounded-sm border py-3 pr-8 pl-4 text-left transition-colors ${tier.chip ? "pb-10" : ""} ${isOpen ? 'border-lamp bg-panel' : 'border-rule bg-ink/60 hover:border-paper-dim'}`}
+                    className={`group relative flex min-h-24 w-full cursor-pointer flex-col items-start justify-center overflow-hidden border-t py-3 pr-8 pl-4 text-left transition-colors ${isOpen ? 'border-lamp bg-panel' : 'border-rule bg-ink/60 hover:border-paper-dim'}`}
                   >
                     {flags.length > 0 && (
                       <>
@@ -277,19 +277,16 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
                     <span className="on-flag relative block font-slab text-xl leading-snug">{name}</span>
                     {decision && <span className="on-flag relative mt-0.5 block font-slab text-base leading-snug text-lamp">{decision}</span>}
                     <span className="on-flag absolute top-2 right-3 text-xl" aria-hidden>{isOpen ? '−' : '+'}</span>
-                    {tier.chip ? (
-                      <span title={tier.label} className={`absolute left-4 bottom-2 rounded-sm border-2 border-ink px-1.5 font-type text-[0.68rem] leading-5 font-bold text-ink ${tier.tone}`}>
-                        {tier.chip}
-                        <span className="sr-only">: {tier.label}</span>
-                      </span>
-                    ) : (
-                      <span role="img" aria-label={tier.label} title={tier.label} className={`absolute right-2.5 bottom-2.5 h-3.5 w-3.5 rounded-full border-2 border-ink ${tier.tone}`} />
-                    )}
+                    <span title={tier.label} className="relative mt-2 bg-ink px-1 font-type text-xs text-paper">
+                      <span aria-hidden className={`mr-1.5 inline-block h-2 w-1 ${tier.tone}`} />
+                      <span aria-hidden>{tier.chip}</span>
+                      <span className="sr-only">{tier.label}</span>
+                    </span>
                   </button>
 
                   {isOpen && (
-                    <div className="mt-3 rounded-sm border border-rule bg-panel px-4 py-3">
-                      <p className="font-type text-xs tracking-wide text-paper-dim uppercase">{sides.length === 1 ? 'Your command' : 'Choose your side'}</p>
+                    <div className="border-t border-rule bg-panel px-4 py-3">
+                      <p className="font-type text-sm text-paper-dim">{sides.length === 1 ? 'Your command' : 'Choose your side'}</p>
                       <div className="mt-2 flex flex-col gap-2">
                         {sides.map((side) => {
                           const flag = battle.sides?.find((s) => s.factionId === side.factionId)?.flag;
@@ -303,13 +300,13 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
                               onClick={() => choose(battle.battleId, side.factionId)}
                             >
                               {flag && <FlagBand flags={[flag]} />}
-                              <span className={flag ? 'on-flag relative' : undefined}>Play as {side.factionName} →</span>
+                              <span className={flag ? 'on-flag relative' : undefined}>Play as {side.factionName}</span>
                             </button>
                           );
                         })}
                       </div>
                       <p className="mt-2 font-type text-xs text-paper-dim">{tier.label}</p>
-                      {campaign && <button className="room-btn mt-3" disabled={!!pick} onClick={() => onCampaign(campaign)}>Open campaign · {campaign.title} →</button>}
+                      {campaign && <button className="room-btn mt-3" disabled={!!pick} onClick={() => onCampaign(campaign)}>Open {campaign.title}</button>}
                     </div>
                   )}
                 </div>
@@ -317,7 +314,7 @@ export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = fa
             );
           })}
         </ol>
-        <a className="room-btn mx-5 mb-4 inline-block" href="?editor">Replay editor →</a>
+        <a className="room-btn mx-5 mb-4 inline-block" href="?editor">Replay editor</a>
 
         {credits.length > 0 && (
           <details className={`border-t border-rule px-5 py-4 font-type text-xs text-paper-dim ${docked ? '' : 'sm:px-10'}`}>

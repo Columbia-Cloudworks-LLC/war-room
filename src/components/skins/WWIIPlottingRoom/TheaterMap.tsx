@@ -553,7 +553,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         </g>
 
         {/* Graticule figures along the top and left edges */}
-        <g fill="var(--color-paper)" fillOpacity="0.4" fontSize="10">
+        <g fill="var(--color-paper)" fillOpacity="0.85" style={HALO} fontSize="10">
           {proj.curved
             ? // Meridians fan out of the Pole and parallels ring it: each is lettered where it crosses the middle of the chart.
               [
@@ -610,7 +610,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         <g fontSize="11">
           {towns.map((p) =>
             p.sea ? (
-              <text key={p.id} x={p.x} y={p.y} textAnchor="middle" fill="var(--color-neutral)" fillOpacity="0.35" fontStyle="italic" fontSize="13" letterSpacing="3">
+              <text key={p.id} x={p.x} y={p.y} textAnchor="middle" fill="var(--color-neutral)" fillOpacity="0.85" style={HALO} fontStyle="italic" fontSize="13" letterSpacing="3">
                 {p.name}
               </text>
             ) : (
@@ -827,7 +827,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
         {(staging || periodMaps.length > 0 || (pictures && pictures.length > 0 && !truth)) && (
           <details className="relative">
             <summary className="cursor-pointer p-2 text-xs hover:text-lamp">Layers</summary>
-            <div className="hud-panel absolute -top-20 right-full flex w-40 flex-col overflow-y-auto overscroll-contain [&>button]:shrink-0" style={{ maxHeight: Math.max(90, size.h - 85) }}>
+            <div className="border border-rule bg-panel absolute -top-20 right-full flex w-40 flex-col overflow-y-auto overscroll-contain [&>button]:shrink-0" style={{ maxHeight: Math.max(90, size.h - 85) }}>
               {staging && <>
                 <button type="button" className="map-btn w-auto! shrink-0 text-xs!" aria-pressed={magnify}
                   onClick={e => {
@@ -881,7 +881,7 @@ export function TheaterMap({ theaterId, nodeId, mapState, features, corner, bar,
 
       {staging && <ExhibitTray briefing={staging.briefing} shown={shownExhibit} width={trayWidth} />}
 
-      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend light={light} document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(' · ') || undefined} />}
+      {shownExhibit ? null : truth && t > 0.5 ? <TruthLegend dispersed={truth.entries.some((e) => e.kind === 'DISPERSED')} story={truth.revealedLabel !== undefined} /> : <Legend light={light} document={staging?.briefing.advisors.every((x) => x.document) ?? false} other={otherSide ?? staging?.briefing.otherSide} plotted={new Set(features.map((f) => f.allegiance))} works={visible.flatMap((f) => (f.kind === 'WORKS' && f.work ? [f.work] : []))} herd={visible.some((f) => f.kind === 'HERD')} weather={weather ? [...new Set(weather.frames.flatMap((fr) => fr.systems.map((x) => x.kind)))] : undefined} attribution={underlay ? `Period map${underlays.length > 1 ? 's' : ''} of ${[...new Set(underlays.map((u) => u.exhibit.dated))].join(', ')}, fitted to the ground to about ${Math.round(Math.max(...underlays.map((u) => u.exhibit.georeference!.rmsMetres)) / 10) * 10} m.` : [terrain?.attribution, morePlaces?.attribution, backdrop.lines?.attribution].filter(Boolean).join(', ') || undefined} />}
     </div>
   );
 }
