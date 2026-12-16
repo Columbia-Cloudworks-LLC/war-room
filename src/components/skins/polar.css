@@ -1,0 +1,143 @@
+.polar {
+  --color-ink: #0e2230;
+  --color-panel: #183545;
+  --color-rule: #456373;
+  --color-paper: #f4efde;
+  --color-paper-dim: #c1d2d5;
+  --color-lamp: #ffca78;
+  --color-gunmetal-hi: #8497a0;
+  --color-gunmetal: #395361;
+  --color-gunmetal-lo: #142b38;
+  --color-khaki: #d6e3e3;
+  --font-slab: 'Baskerville', 'Palatino Linotype', Georgia, serif;
+  --canvas: repeating-linear-gradient(95deg,#ffffff06 0 1px,transparent 1px 4px),
+    repeating-linear-gradient(0deg,#030f1c18 0 1px,transparent 1px 3px);
+  color: var(--color-paper);
+}
+.expedition-cover {
+  width: 100%;
+  border: 1px solid #7894a2;
+  text-align: left;
+  color: #f6f2dd;
+  cursor: pointer;
+  padding: 1.15rem 1.5rem;
+  background: linear-gradient(90deg, #092030 2%, #112a3bec 38%, #10293555),
+    url('/exhibits/terra_nova_1912/man-hauling-1911.jpg') 50% 55% / cover;
+  text-shadow: 0 1px 4px #071726;
+}
+.expedition-cover:hover { border-color: var(--color-lamp); }
+.journal {
+  background: var(--canvas), radial-gradient(ellipse at 16% 15%, #425d67, transparent 66%), #0f2431;
+}
+.journal-book {
+  display: grid;
+  box-shadow: 0 20px 55px #02111ec9, 0 2px 0 #788386;
+  border: 5px solid #2a4350;
+  border-radius: 5px;
+}
+.journal-cover, .journal-page { padding: clamp(1.5rem, 4vw, 3.4rem); }
+.journal-cover {
+  background: var(--canvas), linear-gradient(90deg, #0618234d, transparent 5% 94%, #0004), #183746;
+  outline: 1px solid #d5bb815c;
+  outline-offset: -12px;
+}
+.journal-label {
+  font: 600 0.72rem/1.5 var(--font-type);
+  color: var(--color-lamp);
+  text-transform: uppercase;
+  letter-spacing: .115em;
+}
+.journal-photo {
+  background: #f6f0dd;
+  color: #28373b;
+  padding: 10px;
+  margin: 2rem 0;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 6px 16px #0006;
+}
+.journal-photo img { width: 100%; max-height: 27vh; object-fit: cover; }
+.journal-photo summary { cursor: pointer; }
+.journal-photo summary:hover { text-decoration: underline; }
+.journal-page, .expedition-room aside[aria-label="Before the briefing"],
+.expedition-room section[aria-label="Briefing transcript"],
+.expedition-room [aria-label="Decision"] > div {
+  --color-ink: #fff7df;
+  --color-panel: #eee7d5;
+  --color-rule: #bbaf94;
+  --color-paper: #142e3c;
+  --color-paper-dim: #475759;
+  --color-lamp: #903e20;
+  color: var(--color-paper);
+  background: linear-gradient(90deg,#6d503429,transparent 6% 98%, #98753814),
+    repeating-linear-gradient(0deg,transparent 0 27px,#708e990f 27px 28px), #f1ebd9;
+}
+.journal-stages { margin: 1.8rem 0 0 .9rem; }
+.journal-stages li {
+  position: relative;
+  padding: 0 0 1.65rem 1.9rem;
+  border-left: 1px dashed #6a7877;
+}
+.journal-stages li:last-child { border-color: transparent; }
+.journal-mark {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  top: -4px;
+  left: -15px;
+  width: 29px;
+  height: 29px;
+  background: #f1ebd9;
+  border: 1px solid #687979;
+  border-radius: 50%;
+  font: 600 14px var(--font-type);
+}
+.recorded .journal-mark { background: #23555b; color: #fdf4dc; }
+.journal-stages [aria-current] .journal-mark {
+  color: #fff;
+  background: var(--color-lamp);
+  border-color: #fff6e3;
+  box-shadow: 0 0 0 3px #9c452635;
+}
+.journal-entry { font: 1.05rem/1.45 var(--font-slab); }
+.journal-entry > * { margin-top: .65rem; }
+.journal-entry strong { color: #783318; }
+.journal .cite { display: inline-block; }
+.journal span:has(> .cite) { white-space: normal; }
+.polar .order-btn { box-shadow: inset 0 0 0 1px #47321933, 0 2px 3px #10192324; }
+.expedition-room aside[aria-label="Before the briefing"] > div:first-child::before {
+  content: "TERRA NOVA   /   FIELD NOTES";
+  display: block;
+  padding: 4.4rem 1rem .65rem;
+  margin: -1.5rem -1.25rem 1.2rem;
+  color: #ffedd3;
+  font: 700 .75rem var(--font-type);
+  letter-spacing: .16em;
+  background: linear-gradient(transparent 10%,#132d3edb),
+    url('/exhibits/terra_nova_1912/cloudmaker-camp-bowers-1911.jpg') center 56% / cover;
+}
+.expedition-room aside[aria-label="Before the briefing"] > div:last-child {
+  background: var(--canvas), #e3d9bf;
+}
+.expedition-room .briefing-actions, .expedition-room [aria-label="What happened"] aside {
+  background: var(--canvas), #153141;
+  border-top: 1px solid #708894;
+}
+.expedition-room [aria-label="Briefing transcript"] header {
+  background: var(--canvas), #193749;
+  color: #fff4d7;
+  --color-paper: #fff4d7;
+  --color-paper-dim: #d1dee0;
+  --color-lamp: #ffd18d;
+}
+.expedition-room .likeness { transform: rotate(-1deg); box-shadow: 0 2px 4px #07152652; }
+@media (min-width: 850px) {
+  .journal-book { grid-template-columns: 46% 54%; }
+  .journal-cover { padding: clamp(1.75rem, 4vh, 3.4rem) clamp(1.75rem, 3vw, 3.4rem); }
+  .journal-photo { margin: 1.5rem 0; }
+}
+@media (max-width: 849px) {
+  .journal-cover h1 { font-size: 2.25rem; }
+  .journal-photo { margin: 1rem 0; }
+  .journal-photo img { max-height: 18vh; }
+  .journal-cover > p:last-child { font-size: 1rem; line-height: 1.4; }
+}

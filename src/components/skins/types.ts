@@ -8,6 +8,11 @@ export interface SealedOrder {
 
 /** Every skin receives the same data and nothing presentation-specific. */
 export interface SkinProps {
+  chapter?: {
+    heading: string;
+    voiceOn: boolean;
+    record(choiceId: string, voiceOn: boolean): void;
+  };
   briefing: FactionBriefing;
   casting: Casting;
   across?: {

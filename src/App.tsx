@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import { DEFAULT_SKIN_ID, SKINS } from './components/skins';
 import type { SealedOrder } from './components/skins/types';
 import { Timeline } from './components/Timeline';
+import { CampaignJournal } from './components/CampaignJournal';
+import { expedition } from './lib/campaigns';
 import { castingDirector } from './lib/castingDirector';
 import { loadBriefing, loadManifest } from './lib/corpus';
 import type { BattleManifest, FactionBriefing, TheaterId } from './types/briefing';
@@ -9,6 +11,7 @@ import type { BattleManifest, FactionBriefing, TheaterId } from './types/briefin
 type Load<T> = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; value: T };
 
 interface Route {
+  campaign?: string;
   battle: string | null;
   faction: string | null;
   first?: SealedOrder;
@@ -17,6 +20,7 @@ interface Route {
 
 function readRoute(): Route {
   const params = new URLSearchParams(window.location.search);
+  if (params.get('campaign') === expedition.id) return { battle: null, faction: null, campaign: expedition.id };
   return { battle: params.get('battle'), faction: params.get('faction') };
 }
 
@@ -49,7 +53,8 @@ export default function App() {
   }, []);
 
   const navigate = useCallback((next: Route, replace = false) => {
-    const query = next.battle ? `?battle=${encodeURIComponent(next.battle)}${next.faction ? `&faction=${encodeURIComponent(next.faction)}` : ''}` : '';
+    const query = next.campaign ? `?campaign=${next.campaign}` :
+      next.battle ? `?battle=${encodeURIComponent(next.battle)}${next.faction ? `&faction=${encodeURIComponent(next.faction)}` : ''}` : '';
     window.history[replace ? 'replaceState' : 'pushState'](null, '', window.location.pathname + query);
     setRoute(next);
   }, []);
@@ -119,6 +124,7 @@ export default function App() {
     );
   }
   if (!battles) return <p className="p-8 font-type text-paper-dim">Loading…</p>;
+  if (route.campaign) return <CampaignJournal campaign={expedition} onExit={() => navigate({ battle: null, faction: null })} />;
 
   const Skin = ready ? (SKINS[ready.eraSkinId] ?? SKINS[DEFAULT_SKIN_ID]!) : null;
   const staged = ready && Skin && casting && typeof casting !== 'string';
@@ -155,6 +161,7 @@ export default function App() {
           }}
         >
           <Timeline
+            onCampaign={() => navigate({ battle: null, faction: null, campaign: expedition.id })}
             key={visit}
             manifest={battles}
             returnFrom={returning ?? undefined}

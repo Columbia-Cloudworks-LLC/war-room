@@ -28,7 +28,7 @@ const ARRANGE_MS = 560;
  * The 1944 plotting room: a chart table under a lamp, wax-pencil plots, and a
  * typed transcript. Owns look, motion and sound; owns no history.
  */
-export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProps) {
+export function WWIIPlottingRoom({ briefing, casting, onExit, across, chapter }: SkinProps) {
   const player = useBriefingPlayer(briefing);
   const narration = useNarration(briefing.briefingId, casting);
   const [scene, setScene] = useState<Scene>('INTRO');
@@ -42,7 +42,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
     const timer = window.setTimeout(() => setScene(scene === 'FADING' ? 'ARRANGING' : 'OPEN'), still ? 0 : scene === 'FADING' ? FADE_MS : ARRANGE_MS);
     return () => window.clearTimeout(timer);
   }, [scene]);
-  const [voiceOn, setVoiceOn] = useState(across?.voiceOn ?? true);
+  const [voiceOn, setVoiceOn] = useState(chapter?.voiceOn ?? across?.voiceOn ?? true);
   const [revealed, setRevealed] = useState(false);
 
   // Nothing begins until all the briefing will show has been fetched and decoded.
@@ -85,7 +85,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
   const [direct, setDirect] = useState(() => {
     const q = new URLSearchParams(window.location.search);
     const mode = q.get('replay');
-    if (!mode || !briefing.replay) return null;
+    if (chapter || !mode || !briefing.replay) return null;
     const choice = briefing.decisionGate.choices.find((c) => c.isHistorical === (mode !== 'other'));
     const shot = q.get('shot');
     return choice ? { choiceId: choice.choiceId, silent: q.get('voice') === '0', start: shot === null ? undefined : { index: Number(shot) || 0, u: Number(q.get('u')) || 0 } } : null;
@@ -180,9 +180,9 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
       <div inert={!laidOut || phase !== "BRIEFING"} className={`grid transition-[grid-template-rows] duration-500 ease-in-out motion-reduce:transition-none ${laidOut ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
         <div className="min-h-0 overflow-hidden">
           <footer className="briefing-actions flex items-center gap-2 border-t border-rule bg-ink px-2 py-3 sm:gap-3 sm:px-5">
-            {onExit && <button className="room-btn" onClick={onExit}>Scenarios</button>}
+            {onExit && <button className="room-btn" onClick={onExit}>{chapter ? 'Journal' : 'Scenarios'}</button>}
             <div className="hidden min-w-0 flex-1 truncate pl-2 font-slab text-paper-dim lg:block">
-              {briefing.setting.location} · {briefing.setting.dateLabel}, {briefing.setting.localTime}
+              {chapter?.heading ?? briefing.setting.location} · {briefing.setting.dateLabel}, {briefing.setting.localTime}
             </div>
             <button className="room-btn" onClick={() => setMapOnly(!mapOnly)}>
               {mapOnly ? 'Show report' : 'Map only'}
@@ -252,6 +252,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
       ) : phase !== 'BRIEFING' && (
         <DecisionGate
           paired={!!across}
+          chapter={chapter?.heading}
           briefing={briefing}
           gate={briefing.decisionGate}
           inspecting={inspecting}
@@ -259,7 +260,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
           committed={player.committed}
           heardCount={player.heard.size}
           totalCount={total}
-          onCommit={player.commit}
+          onCommit={chapter ? id => chapter.record(id, voiceOn) : player.commit}
           onReturn={player.closeGate}
           onRestart={restart}
         />
@@ -275,6 +276,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
           aria-label="Before the briefing"
         >
           <div className="flex-1 px-5 py-6">
+            {chapter && <p className="mb-3 border-b border-rule pb-3 font-type text-xs uppercase tracking-widest text-lamp">{chapter.heading}</p>}
             {across && <p className="mb-3 border-b border-rule pb-3 font-type text-sm text-lamp">
               {across.first ? 'Across the Lines · First order sealed. Give your second order to compare both sides.' : 'Across the Lines · After your order, you can hear the other side before the reveal.'}
             </p>}
@@ -300,7 +302,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
             </div>
             <p className="my-5 border-l-2 border-lamp pl-4 font-slab text-xl leading-snug">{briefing.decisionGate.prompt}</p>
             <p className="font-type text-sm leading-relaxed">Read the reports and ask follow-up questions. The map shows only what your side believes. Review your options before you commit.</p>
-            <details className="desk-details mt-5"><summary>Briefing notes</summary>
+            <details className="desk-details mt-5"><summary>{chapter ? 'Expedition party' : 'Briefing notes'}</summary>
             <ul className="mt-4 space-y-1 font-type text-sm text-paper-dim">
               {briefing.advisors.filter((a) => !a.document).map((a) => (
                 <li key={a.role} className="flex items-baseline gap-2">
@@ -309,7 +311,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
                 </li>
               ))}
             </ul>
-            <p className="mt-6 font-type text-xs leading-relaxed text-paper-dim">{briefing.editorialNote}</p>
+            {!chapter && <p className="mt-6 font-type text-xs leading-relaxed text-paper-dim">{briefing.editorialNote}</p>}
             </details>
           </div>
           {/* Always in reach, however short the sheet. */}
@@ -331,7 +333,7 @@ export function WWIIPlottingRoom({ briefing, casting, onExit, across }: SkinProp
             </label>
             {onExit && (
               <button type="button" className="room-btn ml-auto" onClick={onExit}>
-                ← Scenarios
+                ← {chapter ? 'Journal' : 'Scenarios'}
               </button>
             )}
           </div>

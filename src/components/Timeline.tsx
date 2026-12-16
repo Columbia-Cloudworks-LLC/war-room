@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { loadBriefing } from '../lib/corpus';
+import { expedition } from '../lib/campaigns';
 import type { BattleManifest, BattleSide, HistoricalConfidenceTier, TheaterId } from '../types/briefing';
 import { AtlasMap, type AtlasDetail, type AtlasInset, type AtlasTarget, type GeoRect } from './atlas/AtlasMap';
 import { FlagBand } from './FlagBand';
@@ -99,6 +100,7 @@ function dayLabel(iso: string): string {
 }
 
 interface TimelineProps {
+  onCampaign(): void;
   manifest: BattleManifest[];
   onChoose: (battleId: string, factionId: string) => void;
   /** The briefing just left: the chart opens on its map instead of the world. Read once, on mount. */
@@ -110,7 +112,7 @@ interface TimelineProps {
 /** Which map each side of a battle opens on, read from its briefing. */
 type Theaters = Record<string, TheaterId>;
 
-export function Timeline({ manifest, onChoose, returnFrom, held = false }: TimelineProps) {
+export function Timeline({ manifest, onChoose, onCampaign, returnFrom, held = false }: TimelineProps) {
   const battles = useMemo(() => [...manifest].sort((a, b) => sortKey(a.date) - sortKey(b.date)), [manifest]);
   const [query, setQuery] = useState('');
   const featured = battles.find((b) => b.battleId === 'waterloo_1815');
@@ -212,6 +214,10 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
               <span className="order-btn mt-5 inline-block">Choose your side →</span>
             </button>
           )}
+          {!docked && !query && <button type="button" className="expedition-cover mt-4" onClick={onCampaign}>
+            <span className="block font-type text-xs uppercase tracking-widest">Campaign · 3 chapters</span>
+            <span className="mt-1 block font-slab text-2xl">{expedition.title} →</span>
+          </button>}
           <label className="mt-6 block font-slab text-lg">Browse scenarios
             <input type="search" className="mt-2 block w-full rounded-sm border border-paper-dim/50 bg-ink px-3 py-2 font-type text-sm placeholder:text-paper-dim" placeholder="Search by name, year or side" value={query}
               onChange={(e) => { setQuery(e.target.value); setOpenId(null); }} disabled={!!pick} />
@@ -297,6 +303,8 @@ export function Timeline({ manifest, onChoose, returnFrom, held = false }: Timel
                         })}
                       </div>
                       <p className="mt-2 font-type text-xs text-paper-dim">{tier.label}</p>
+                      {sides.some(side => expedition.chapters.some(c => c.file === side.briefingFile)) &&
+                        <button className="room-btn mt-3" disabled={!!pick} onClick={onCampaign}>Open expedition campaign →</button>}
                     </div>
                   )}
                 </div>

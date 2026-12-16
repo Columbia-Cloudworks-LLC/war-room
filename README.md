@@ -39,6 +39,19 @@ account, and no API key is needed to use it.
 | Between the wars | The Emu War (sending the guns, calling it off) |
 | Second World War | Poland 1939, Barbarossa, Wannsee, Operation Blue, Stalingrad (five decisions) and Operation Uranus, Guadalcanal (four decisions), Operation Overlord, Hiroshima and Nagasaki |
 
+### Campaign Mode
+
+Choose **Scott's Last Expedition** from the scenario screen or open
+`?campaign=terra-nova`. Play the three decisions in sequence, from Camp 55
+through Mount Buckley to the Barrier. Each confirmed order is saved in
+this browser. Reopening the campaign returns to the journal. A chapter
+left before confirmation starts again at its opening briefing.
+
+The journal follows the documented expedition, even if your orders differ
+from Scott's. Replays cover later events, so all three open together in
+the final retrospective. Playing any chapter on its own gives an immediate
+replay and leaves the journal untouched.
+
 ### Across the Lines
 
 Start on either side at Gettysburg, Waterloo, Cannae, Yehuling, Rorke's Drift
@@ -105,6 +118,8 @@ Open one briefing directly with `?battle=<battleId>&faction=<factionId>`, and
 its replay with `&replay=1`.
 With the dev server running, `node scripts/check-across.mjs` exercises both
 starting sides of each paired decision in Playwright Chromium.
+`node scripts/check-campaign.mjs` checks the expedition journal, saved
+orders, retrospective and standalone play at desktop and phone widths.
 
 Narration uses the browser's built-in speech synthesis, so the voices depend
 on your browser and operating system. Chrome and Edge on a desktop give the
@@ -123,7 +138,7 @@ src/
   components/
     Timeline.tsx         the scenario screen
     atlas/               the world chart behind it
-    skins/               look, motion and sound; one skin so far
+    skins/               WWII plotting room and polar expedition field journal
 research/<briefingId>/   dossier, staging, replay and reports for each briefing
 scripts/                 validation, map and terrain generation, staging, screenshots
 .claude/skills/          the research, fact-check, staging and map workflows
