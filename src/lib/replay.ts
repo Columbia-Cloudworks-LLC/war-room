@@ -126,6 +126,8 @@ export interface SquareHost {
 }
 
 export interface ForceMoment {
+  /** Last intact line for the transition into a rout, discarded after the event. */
+  breakingFrom?: Pose;
   /** Event time for stride and dressing the ranks at a halt. */
   motion?: { progress: number; seconds: number };
   rally?: number;
@@ -504,7 +506,7 @@ function opening(replay: Replay): State {
 
 function copy(s: State): State {
   const forces = new Map<string, ForceMoment>();
-  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, motion: undefined, rally: undefined, change: 1, amid: undefined, squares: f.squares && { ...f.squares, p: 1 }, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
+  for (const [id, f] of s.forces) forces.set(id, { ...f, bands: [...f.bands], pace: undefined, motion: undefined, breakingFrom: undefined, rally: undefined, change: 1, amid: undefined, squares: f.squares && { ...f.squares, p: 1 }, sortie: undefined, sortieP: undefined, drop: undefined, campP: f.camped ? 1 : undefined });
   const works = new Map<string, WorkMoment>();
   for (const [id, w] of s.works) works.set(id, { ...w, was: w.state, change: 1 });
   return {
@@ -700,6 +702,7 @@ function playShot(s: State, shot: ReplayShot, key: string, u: number, bands: boo
         if (!f) break;
         f.cover = undefined;
         f.squares = undefined;
+        if (p < 1) f.breakingFrom = f.pose;
         f.status = 'ROUTED';
         f.change = p;
         if (e.to) travel(f, [f.pose.position, e.to], 'ROUT');

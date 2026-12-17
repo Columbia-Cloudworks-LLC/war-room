@@ -1,5 +1,7 @@
 import type { Allegiance, BombardWeight, ForceKind, GeoPoint, ReplayEvent, ReplayFate, ReplayWeapon, ReplayWork } from '../../../../types/briefing';
 import type { ForceMoment, GasCloud, Pose, ReplayMoment, Scar, SquareHost, WorkMoment } from '../../../../lib/replay';
+import { powder } from './powder';
+import { drawRanks, perimeter, rankOpacity, type RankStyle } from './ranks';
 import { rng } from '../seeded';
 import { lineLength, nearestAlong, pointAlong, spots, type XY } from '../works';
 import { EXPEDITION, detailed, drawBlizzard, drawDrift, drawExpedition, drawFrost, drawStruckCamp, drawSurface, drawTrack, expeditionCount, expeditionSlots, fallenAnimal, figureUnit } from './expedition';
@@ -27,6 +29,8 @@ import { riderPath, type cavalryRuns, type Ride, type Square } from './cavalry';
  */
 
 export interface FieldInput {
+  ranks?: RankStyle;
+  standards?: Record<string,'france'|'britain'|'prussia'>;
   cavalry: ReturnType<typeof cavalryRuns>;
   elapsed: number;
   moment: ReplayMoment;
@@ -255,6 +259,24 @@ export class Field {
     // The fallen lie as they stood when they fell; the living as they stand now.
     const squares = fallen ? fallen.squares : f.squares;
     if (squares && kind === 'INFANTRY' && loose === 0) return this.inSquares(f.force.forceId, pose, squares.count, body, input, towards);
+    const walls = !fallen && !loose && input.ranks && perimeter(f,input.ranks);
+    if (walls && walls.length) {
+      const [cx,cy]=at(pose.position);
+      const slots=new Float32Array(n*2);
+      const m=kmToPx(.001);
+      let rx=0,ry=0;
+      for(let i=0;i<n;i++){
+        const t=i*walls.length/n;
+        const [x,y,u,v]=walls[Math.floor(t)]!;
+        const p=t%1;
+        const dx=(x+(u-x)*p)*m, dy=(y+(v-y)*p)*m;
+        slots[2*i]=dx;
+        slots[2*i+1]=dy;
+        rx=Math.max(rx,Math.abs(dx));
+        ry=Math.max(ry,Math.abs(dy));
+      }
+      return {cx,cy,slots,fx:0,fy:1,rx:rx+4,ry:ry+4,covered:true};
+    }
     const spread = f.scatterKm && kind !== 'GLIDERS' && !AFLOAT.has(kind) && kind !== 'AIRCRAFT' ? kmToPx(f.scatterKm) : 0;
     if (spread > 4 && loose === 0) {
       // Not gathered: each where he came down, or came ashore.
@@ -1392,7 +1414,10 @@ export class Field {
             return [x + (Math.random() - 0.5) * 16, y + (Math.random() - 0.5) * 16];
           };
           const standing = Math.max(1, Math.round((this.bodies.get(f.force.forceId)?.n ?? 1) * f.fraction));
-          this.fire(a.key, f.force.forceId, aim, e.weapon, standing, input);
+          const volley = input.standards && (e.weapon==='MUSKETRY' || e.weapon==='RIFLES');
+          // Three rippling salvos, with the report and smoke driven by the same beat.
+          if (!volley || calm || (a.p*3)%1 < .36)
+            this.fire(a.key, f.force.forceId, aim, e.weapon, standing, input);
         } else if (e.kind === 'BOMBARD' && e.weight) {
           const fall = this.fallOf(e, a.p, input);
           if (!fall) continue;
@@ -1456,7 +1481,12 @@ export class Field {
             for (let j = 0; j < hits; j++) {
               // Along the line where the two bodies meet.
               const [ax, ay] = this.someone(e.forces[0]!);
-              const [bx, by] = this.someone(e.forces[i]!);
+              let [bx, by] = this.someone(e.forces[i]!);
+              // Strike at the nearest sampled opposing rank, not in the centre of a hollow square.
+              if (input.standards) for (let k=0;k<12;k++) {
+                const [x,y]=this.someone(e.forces[i]!);
+                if ((x-ax)**2+(y-ay)**2 < (bx-ax)**2+(by-ay)**2) [bx,by]=[x,y];
+              }
               const k = 0.35 + Math.random() * 0.3;
               const [x, y] = [ax + (bx - ax) * k, ay + (by - ay) * k];
               const ang = Math.random() * TAU;
@@ -1563,6 +1593,46 @@ export class Field {
 
     // ---- Paint ----
     ctx.clearRect(0, 0, w, h);
+    // Rebuild disturbed ground from the same loss bands after a seek or a cut.
+    if(input.standards){
+      ctx.save();
+      // A fixed plume under the live particles keeps a burning landmark legible when paused.
+      for(const burn of moment.burns){
+        if(!burn.at) continue;
+        const [x,y]=at(burn.at);
+        const scale=Math.max(.55,Math.min(2,kmToPx(.004)));
+        const drift=calm ? 0 : this.clock*.6;
+        for(let i=0;i<14;i++){
+          const px=x+(i*1.8+Math.sin(i+drift)*i*.43)*scale;
+          const py=y-i*3.6*scale;
+          const r=(8+i*.72)*scale;
+          const smoke=ctx.createRadialGradient(px,py,0,px,py,r);
+          smoke.addColorStop(0,i<2?'#ff7e21':'#211e1df5');
+          smoke.addColorStop(1,'#29292700');
+          ctx.globalAlpha=1-i/14;
+          ctx.fillStyle=smoke;
+          ctx.fillRect(px-r,py-r,2*r,2*r);
+        }
+      }
+      for(const f of moment.forces) for(const band of f.bands){
+        if(band.afloat || band.hi<=band.lo) continue;
+        const [ax,ay]=at(band.a.position);
+        const [bx,by]=at(band.b.position);
+        const r=Math.max(8,kmToPx(.17));
+        ctx.save();
+        ctx.translate((ax+bx)/2,(ay+by)/2);
+        ctx.rotate(Math.atan2(by-ay,bx-ax));
+        ctx.scale(1+Math.hypot(bx-ax,by-ay)/r*.5,1);
+        const stain=ctx.createRadialGradient(0,0,0,0,0,r);
+        stain.addColorStop(0,'#492616bb');
+        stain.addColorStop(1,'#41201000');
+        ctx.globalAlpha=Math.min(.72,Math.max(0,band.hi-Math.max(f.fraction,band.lo))*3);
+        ctx.fillStyle=stain;
+        ctx.fillRect(-r,-r,2*r,2*r);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
     ctx.lineCap = 'round';
     // The sea, as far up each shore as the tide stands: over whatever lies below it.
     if (moment.tide !== undefined && input.shores) for (const sh of input.shores) this.water(ctx, sh, moment.tide, input);
@@ -1604,6 +1674,7 @@ export class Field {
 
     // Torn ground, under everything that stands or moves on it.
     for (const sc of moment.scars) this.scar(ctx, sc, input);
+    if (input.standards) powder(ctx,input,drawn);
 
     // The snow round a party, the tracks on it and the camps left behind: under everything that stands on them.
     this.surface(ctx, input, drawn, u);
@@ -1754,10 +1825,23 @@ export class Field {
       const alpha = f.presence * gone * (f.status === 'ROUTED' ? 0.8 : 1) * (dark > 0.5 ? 0.92 : 1);
       if (alpha <= 0.01) continue;
       const yielded = f.status === 'SURRENDERED' || f.status === 'CAPTURED';
-      const color = yielded ? colors.paper : colors[f.force.allegiance];
+      const flag = input.standards?.[f.force.forceId];
+      const color = yielded ? colors.paper : flag==='prussia' ? '#292938' : colors[f.force.allegiance];
       const standing = f.status === 'DESTROYED' || f.status === 'SUNK' || f.status === 'PERISHED' ? f.fraction * (1 - f.change) : f.fraction;
       const mag = Math.max(1, Math.min(1.8, kmToPx(0.01) / 3.2));
       ctx.globalAlpha = alpha;
+      const ranks=input.ranks;
+      if (ranks && (f.status==='FORMED' || f.breakingFrom) && standing>0 && !f.squares && !lay.angles && !f.amid && !f.pose.arrangement &&
+          (f.force.kind==='INFANTRY' || f.force.kind==='CAVALRY' || f.force.kind==='ARTILLERY') &&
+          !input.cavalry.runs.get(f.force.forceId)?.some(r => input.elapsed>=r.start && input.elapsed<=r.end)) {
+        const opacity=rankOpacity(kmToPx(1),ranks)*(f.breakingFrom ? Math.max(0,1-f.change*2.4) : 1);
+        if(opacity>0) {
+          ctx.globalAlpha=alpha*opacity;
+          drawRanks(ctx,f,lay,input,ranks,color,flag);
+          if(opacity===1) continue;
+          ctx.globalAlpha=alpha*(1-opacity);
+        }
+      }
       if (EXPEDITION.has(f.force.kind)) {
         this.party(ctx, f, body, lay, input, u, color, standing);
         continue;
@@ -1834,6 +1918,34 @@ export class Field {
             continue;
           }
           ctx.beginPath();
+          if (input.standards && !yielded && mag>1.15 && (kind==='CAVALRY'||kind==='INFANTRY')) {
+            // Maintain the formation's facing, including riders turning between squares.
+            ctx.save();
+            ctx.translate(x,y);
+            ctx.rotate(Math.atan2(fy,fx));
+            ctx.scale(r,r);
+            ctx.fillStyle='#281b166b';
+            ctx.fillRect(-.65,-.33,2.05,1.5);
+            if (kind==='CAVALRY') {
+              ctx.fillStyle=body.seed[i]!<.5?'#452d1e':'#35261d';
+              ctx.beginPath();ctx.ellipse(0,0,1.56,.79,0,0,TAU);ctx.fill();
+              ctx.fillRect(.9,-.35,1.2,.69);
+              ctx.fillRect(-2.05,-.18,.8,.35);
+            }
+            ctx.fillStyle=color;
+            ctx.fillRect(-.77,-.96,1.42,1.92);
+            ctx.strokeStyle='#241b17';
+            ctx.lineWidth=.21;
+            ctx.strokeRect(-.77,-.96,1.42,1.92);
+            ctx.fillStyle='#ffe8be';
+            ctx.fillRect(-.55,-.94,.25,1.88);
+            ctx.fillStyle='#1f1c1a';
+            ctx.beginPath();ctx.arc(.09,0,.54,0,TAU);ctx.fill();
+            ctx.fillStyle='#cfbc94';
+            ctx.fillRect(.3,-.74,1.58,.17);
+            ctx.restore();
+            continue;
+          }
           if (kind === 'CAVALRY') ctx.ellipse(x, y, r * 1.5, r * 0.85, lay.angles?.[i] ?? Math.atan2(lay.fy, lay.fx), 0, TAU);
           else ctx.arc(x, y, r, 0, TAU);
           if (yielded) ctx.stroke();

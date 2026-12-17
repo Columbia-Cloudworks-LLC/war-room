@@ -27,7 +27,8 @@ export interface NarrationRequest {
 
 // fallow-ignore-next-line unused-type
 export interface NarrationCallbacks {
-  onSentence(index: number): void;
+  onSentence(index: number, duration?: number): void;
+  onWord?(index: number, fraction: number): void;
   onEnd(): void;
 }
 
@@ -295,6 +296,10 @@ class WebSpeechEngine implements NarrationEngine {
       u.pitch = req.voice.pitch;
       u.rate = req.voice.rate;
       u.onstart = () => token === this.token && cb.onSentence(i);
+      if (cb.onWord) u.onboundary = event => {
+        if (token === this.token && event.name === 'word' && u.text.length)
+          cb.onWord?.(i, event.charIndex/u.text.length);
+      };
       u.onend = () => speakFrom(i + 1, plain);
       u.onerror = () => {
         if (token !== this.token) return;
@@ -327,7 +332,8 @@ class Narrator {
     const run = ++this.run;
     for (const engine of this.engines) {
       const handled = await engine.speak(req, {
-        onSentence: (i) => run === this.run && cb.onSentence(i),
+        onSentence: (i,duration) => run === this.run && cb.onSentence(i,duration),
+        onWord: cb.onWord && ((i,p) => { if (run === this.run) cb.onWord?.(i,p); }),
         onEnd: () => run === this.run && cb.onEnd(),
       });
       if (run !== this.run) {
@@ -356,10 +362,11 @@ class Narrator {
   }
 }
 
-export function createNarrator(casting: Casting, extra: VoiceProfile[] = []): Narrator {
+export function createNarrator(casting: Casting, extra: VoiceProfile[] = [], local?: NarrationEngine): Narrator {
   const engines: NarrationEngine[] = [];
   const base = import.meta.env.VITE_AUDIO_BASE_URL as string | undefined;
-  if (base) engines.push(new ClipEngine(base));
+  if (local) engines.push(local);
+  if (base && !local) engines.push(new ClipEngine(base));
   engines.push(new WebSpeechEngine(casting, extra));
   return new Narrator(engines);
 }

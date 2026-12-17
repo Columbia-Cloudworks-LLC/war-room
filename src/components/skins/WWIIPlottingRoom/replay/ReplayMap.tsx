@@ -7,6 +7,8 @@ import { createProjection, graticuleFor, type Camera, type View } from '../proje
 import { landCoverage, useBackdrop } from '../staging/Backdrop';
 import { ChartFurniture, FURNITURE, locatorUseful } from '../staging/Furniture';
 import { useEased } from '../useCamera';
+import { landscapes, LandscapeLayer } from './landscape';
+import { direction } from './direction';
 import { Ground } from '../staging/Ground';
 import { PlaceMark, usePlaces, useTerrain } from '../staging/TerrainLayer';
 import { ShoreMark, WorkGlyph, workKeys, WorkMark } from '../staging/Works';
@@ -163,6 +165,33 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const shots = useMemo(() => flattenReplay(replay), [replay]);
   const cavalry = useMemo(() => cavalryRuns(replay, shots), [replay, shots]);
   const reserveFor = useCallback((exhibitId: string | undefined) => (exhibitId && briefing.exhibits?.some((x) => x.exhibitId === exhibitId) ? exhibitWidth(w) + 24 : 0), [briefing, w]);
+  const script = direction[theaterId];
+  // Sample one envelope for the whole maneuver. A moving lead formation must
+  // never drag the other flank or the return leg out of the frame.
+  const groups = useMemo(() => shots.map(fs => {
+    const ids = script?.cues[fs.index]?.ensemble;
+    if (!ids || fs.shot.reveals?.length) return [];
+    const points: GeoPoint[] = [];
+    for (const e of fs.shot.events) {
+      if (!e.force || !ids.includes(e.force)) continue;
+      if (e.to) points.push(e.to);
+      points.push(...(e.via ?? []));
+    }
+    for (const u of [0,.5,1]) {
+      for (const f of momentAt(replay,fs.index,u).forces) {
+        if (ids.includes(f.force.forceId) && f.presence>0)
+          points.push(...(f.pose.front ?? [f.pose.position]));
+      }
+    }
+    return points;
+  }),[shots,script,replay]);
+  const contacts = useMemo(() => shots.map(fs => {
+    const cue = script?.cues[fs.index];
+    if (!cue?.contact || !cue.ensemble || fs.shot.reveals?.length) return [];
+    return cue.contact.slice(1).flatMap(p =>
+      momentAt(replay,fs.index,p).forces.flatMap(f =>
+        cue.ensemble!.includes(f.force.forceId) && f.presence>0 ? f.pose.front ?? [f.pose.position] : []));
+  }),[shots,script,replay]);
   const frames = useMemo(() => {
     const norm = Math.sqrt((w * h) / (1000 * 640));
     /** The zoom at which `km` of ground spans `px` of chart. */
@@ -194,20 +223,60 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
       const reserve = reserveFor(fs.shot.exhibit);
       const ww = Math.max(220, w - reserve);
       let cam = frame ? framed(frame, ww) : fitted(shotExtent(replay, fs.index), ww);
+      const focus = script?.cues[fs.index]?.site;
+      const site = focus && landscapes[theaterId]?.sites[focus[0]];
+      if (site && focus && !fs.shot.reveals?.length) cam = framed({center:site,spanKm:focus[1]},ww);
+      const group = groups[fs.index];
+      if (group?.length) {
+        const all = fitted(group,ww);
+        // Don't magnify a small contact into an unrecognisable close-up.
+        cam = { ...all, zoom: Math.min(cam.zoom*1.18,all.zoom*.94) };
+      }
       if (reserve > 0) cam = { ...proj.unproject(w / 2 - reserve / 2, h / 2, proj.view(cam, w, h)), zoom: cam.zoom };
       // On a polar sheet every longitude is written the way nearest the theater's middle, so the camera never swings round the Pole.
       return proj.near(cam, base.origin);
     });
     // Before the first shot: the opening ground from a little further back.
     const first = each[0] ?? proj.frame(w, h);
-    return { each, opening: { ...first, zoom: first.zoom * 0.62 } };
-  }, [shots, replay, proj, base, w, h, briefing, theaterId, reserveFor, simplified]);
+    const close = contacts.map((points,i) => {
+      if (!points.length || shots[i]?.shot.exhibit) return;
+      const frame = fitted(points,w);
+      return {...frame,zoom:Math.min(frame.zoom*.81,each[i]!.zoom*2.25)};
+    });
+    return { each, close, opening: { ...first, zoom: first.zoom * 0.62 } };
+  }, [shots, replay, proj, base, w, h, briefing, theaterId, reserveFor, simplified, groups, contacts, script]);
 
+  const art = landscapes[theaterId];
+
+  const primaryFriendly = replay.forces.some(f=>script?.standards[f.forceId]==='france' && f.allegiance==='FRIENDLY');
+  const cue = script?.cues[shot];
+  const u = shot < 0 ? 0 : Math.min(1, t / Math.max(0.1, seconds));
   const target = shot < 0 ? frames.opening : (frames.each[shot] ?? frames.opening);
   // Within one chart the camera flies from the last frame; a cut from another chart (or from none) lands at once.
   const sameChart = shot > 0 && chartOf(briefing, shots[shot - 1]?.scene) === theaterId;
   const from = shot <= 0 ? frames.opening : sameChart ? (frames.each[shot - 1] ?? frames.opening) : target;
-  const directed = shot < 0 || calm || from === target ? target : flight(proj, from, target, w, h, t);
+  const drift = (i:number,p:number) => {
+    const move = script?.cues[i]?.move;
+    return calm || !move ? 1 : 1 - .14 * (move==='push' ? 1-p : p);
+  };
+  const lastFrame = {...from,zoom:from.zoom*drift(shot-1,1)};
+  let nextFrame = {...target,zoom:target.zoom*drift(shot,u*u*(3-2*u))};
+  const close = frames.close[shot];
+  if (close && cue?.contact && !calm) {
+    const [start,settle,release] = cue.contact;
+    const p = Math.max(0, Math.min(1,(u-start)/(settle-start),(1-u)/(1-release)));
+    const k = p*p*(3-2*p);
+    const end = proj.screen(close,proj.view(nextFrame,w,h));
+    nextFrame = {
+      ...proj.unproject(w/2+k*(end[0]-w/2),h/2+k*(end[1]-h/2),proj.view(nextFrame,w,h)),
+      zoom:nextFrame.zoom*(close.zoom/nextFrame.zoom)**k,
+    };
+  }
+  // Settle before the first exchange. Keep the camera still through paired charges.
+  const firstContact = shots[shot]?.shot.events.find(e => e.kind==='CLASH' || e.kind==='FIRE');
+  const arrival = cue?.ensemble ? Math.min(1.9,Math.max(.95,(firstContact?.start ?? .2)*seconds)) : 0;
+  const directed = shot < 0 || calm || from === target ? target :
+    flight(proj,lastFrame,nextFrame,w,h,arrival ? 2.2*t/arrival : Math.max(0,t-(cue?.hold ?? 0)) / (script ? 1.45 : 1));
   // Let the last chart recede with the closing text. Leave the replay clock and seeking untouched.
   const pullback = useEased(ended && !calm ? 0.24 : 0, 2300);
   const camera = ended ? { ...directed, zoom: directed.zoom * (1 - pullback) } : directed;
@@ -215,8 +284,24 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   const at = (p: GeoPoint) => proj.screen(p, view);
   const kmToPx = (km: number) => proj.kmToPx(km, view);
 
-  const u = shot < 0 ? 0 : Math.min(1, t / Math.max(0.1, seconds));
   const moment: ReplayMoment = shot < 0 ? openingMoment(replay) : audienceView(momentAt(replay, shot, u), shots[shot]?.shot.reveals, u);
+  const featured = cue?.routes ?? (cue?.trace ? [cue.trace] : []);
+  // Trails carry eased progress and the actual via points of the current leg.
+  // A completed charge cannot keep pointing forward through a withdrawal.
+  const routes = moment.trails.flatMap(tr => {
+    const priority = featured.indexOf(tr.forceId);
+    if (priority<0 || tr.p>=1 || tr.pace==='ROUT' || tr.pace==='WITHDRAW' ||
+        !moment.byId.get(tr.forceId)?.presence) return [];
+    const pts = tr.points.map(at);
+    const length = lineLength(pts);
+    if (length < 40) return [];
+    const drawn = travelled(pts,Math.min(1,tr.p+Math.min(.28,58/length)));
+    if (drawn.length<2) return [];
+    const a = drawn.at(-2)!, b = drawn.at(-1)!;
+    const width = Math.min(priority===0 ? 15 : 11,Math.max(5,length*.065));
+    const alpha = Math.min(1,tr.p*14,(1-tr.p)*7)*(priority===0?.78:.62);
+    return [{id:tr.forceId, drawn, width, alpha, b, angle:Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI}];
+  });
   const edit = editRoute === undefined ? undefined : shots[shot]?.shot.events[editRoute];
   const origin = edit?.force && momentAt(replay,shot,edit.start ?? 0).byId.get(edit.force)?.pose.position;
   const guide = origin && edit?.to ? [origin,...(edit.via ?? []),edit.to].map(at) : [];
@@ -267,6 +352,8 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const css = getComputedStyle(el);
     const ink = (name: string) => css.getPropertyValue(`--color-${name}`).trim();
     const out = field.current!.draw(ctx, {
+      standards: script?.standards,
+      ranks: script?.ranks,
       moment,
       at,
       kmToPx,
@@ -359,8 +446,10 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   }
   // Those the shot is about are lettered first; where bodies stand too close to tell apart, the rest go unnamed.
   const about = new Set(moment.active.flatMap((a) => [a.event.force, a.event.target, ...(a.event.forces ?? [])]));
-  const moving = (f: ForceMoment) => (about.has(f.force.forceId) || f.pace ? 0 : 1);
+  const moving = (f: ForceMoment) => cue?.ensemble?.includes(f.force.forceId) ? -1 : (about.has(f.force.forceId) || f.pace ? 0 : 1);
   for (const f of [...moment.forces].sort((a, b) => moving(a) - moving(b))) {
+    if (simplified && cue?.ensemble && !cue.ensemble.includes(f.force.forceId) && !about.has(f.force.forceId)) continue;
+    if (art && kmToPx(1)<65 && !told.has(f.force.forceId) && !about.has(f.force.forceId)) continue;
     if (simplified && labels.length >= (w < 550 ? 3 : 6) && !told.has(f.force.forceId) && !about.has(f.force.forceId)) continue;
     const c = centres.get(f.force.forceId);
     if (!c) continue;
@@ -368,6 +457,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (x < -40 || x > w + 40 || y < -40 || y > h + 40) continue;
     const e = extents.current.get(f.force.forceId);
     const [rx, ry] = [Math.min(e?.rx ?? 14, 90), Math.min(e?.ry ?? 14, 90)];
+    const pole = script?.standards[f.force.forceId] && kmToPx(1)>60 && kmToPx(1)<(script.ranks?.detail[1] ?? 0) ? 32 : 0;
     const word = STATUS_WORD[f.status];
     // What became of a force is lettered through the act it happened in, and not carried into the next.
     if (f.endedAt !== undefined && shot >= 0 && shots[f.endedAt]?.sceneIndex !== shots[shot]?.sceneIndex) continue;
@@ -376,17 +466,18 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const still = f.force.strength !== undefined ? Math.max(0, f.force.strength * f.fraction - left) : 0;
     // A party with nobody left is not counted as "0 men".
     const men = f.force.strength !== undefined && f.exact && !word && Math.round(still) > 0 ? `${count(still)} ${f.force.counted ?? 'men'}` : '';
-    const sub = word ?? (simplified ? '' : men);
+    const sub = word ?? (simplified || (art && !told.has(f.force.forceId)) ? '' : men);
     const name = f.force.label;
     const wide = sub.length > name.length ? sub : name;
     const spots: { x: number; y: number; anchor: 'start' | 'middle' | 'end' }[] = [
       { x, y: y + ry + 13, anchor: 'middle' },
-      { x, y: y - ry - (sub ? 17 : 6), anchor: 'middle' },
+      { x, y: y - Math.max(ry,pole) - (sub ? 17 : 6), anchor: 'middle' },
       { x: x + rx + 6, y: y + 2, anchor: 'start' },
       { x: x - rx - 6, y: y + 2, anchor: 'end' },
       { x: x + rx * 0.7, y: y + ry + 13, anchor: 'start' },
-      { x: x - rx * 0.7, y: y - ry - (sub ? 17 : 6), anchor: 'end' },
+      { x: x - rx * 0.7, y: y - Math.max(ry,pole) - (sub ? 17 : 6), anchor: 'end' },
     ];
+    if (script?.ranks?.defenses?.[f.force.forceId] && !f.pace) spots.unshift({x:x-kmToPx(.052)-8,y:y+2,anchor:'end'});
     const boxOf = (s: (typeof spots)[number]): Box => {
       const b = textBox(s.x, s.y, wide, 12, s.anchor);
       return sub ? { ...b, y1: b.y1 + 12 } : b;
@@ -395,7 +486,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     if (!spot) continue;
     taken.push(boxOf(spot));
     const gone = f.status === 'DISPERSED' ? 1 - f.change * 0.6 : 1;
-    labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone * (told.size > 0 && !told.has(f.force.forceId) ? 0.6 : 1) });
+    labels.push({ f, ...spot, name, sub, alpha: Math.max(0.35, f.presence) * gone * (told.size > 0 && !told.has(f.force.forceId) ? (art ? .86 : .6) : 1) });
   }
   // ---- A burst: the flash, then the rings, lettered next so a town or a note never takes their words ----
   const here = shots[shot];
@@ -609,7 +700,9 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
   for (const p of printable) {
     if (towns.length >= (simplified ? (w < 550 ? 2 : 6) : 60)) break;
     if (camera.zoom < p.minZoom) continue;
-    const [x, y] = at(p);
+    const site = art?.sites[p.name];
+    const [x, sy] = at(site ?? p);
+    const y = sy - (site ? Math.min(60, 6 + kmToPx(site.kind==='village' ? .12 : .05)) : 0);
     if (x < -40 || x > w + 40 || y < -10 || y > h + 10) continue;
     const sea = 'sea' in p && !!p.sea;
     if (!sea) {
@@ -637,7 +730,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
 
   return (
     <div ref={wrap} className="relative h-full w-full min-w-0 overflow-hidden select-none"
-      style={onPick ? { cursor: 'crosshair' } : undefined}
+      style={{cursor:onPick?'crosshair':undefined,...(art?{'--color-friendly':primaryFriendly?'#184795':'#b4261d','--color-enemy':primaryFriendly?'#b4261d':'#184795'}:{})}}
       onClick={onPick && ((event) => {
         const rect = event.currentTarget.getBoundingClientRect();
         onPick(proj.unproject(event.clientX - rect.left, event.clientY - rect.top, view), Math.min(w,h) * 0.94 / kmToPx(1));
@@ -649,8 +742,12 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           <text textAnchor="middle" y="4" fill="var(--color-lamp)" fontSize="11">{i===0 ? 'A' : i===guide.length-1 ? 'B' : i}</text>
         </g>)}
       </svg>}
-      <div ref={shaker} className="absolute inset-0 will-change-transform">
-        <Ground base={base} proj={proj} view={view} w={w} h={h} zoom={camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={1} />
+      <div ref={shaker} className={`absolute inset-0 will-change-transform ${art?'atlas-day':''}`}>
+        <div className="absolute inset-0" style={art?{filter:'grayscale(.95) brightness(3.6) contrast(.63) brightness(1.19)'}:undefined}>
+        <Ground base={base} proj={proj} view={view} w={w} h={h} zoom={camera.zoom} terrain={terrain} backdrop={backdrop} coverage={coverage} graticule={graticule} looking={looking} linesAlpha={art ? .55 : 1} />
+        </div>
+        {art && <LandscapeLayer art={art} at={at} km={kmToPx(1)} w={w} h={h} marks={marks}/>}
+        {art && <div className="pointer-events-none absolute inset-0" style={{background:`linear-gradient(115deg, #ffe8ae22, transparent 55%, #2a211638),rgba(81,38,17,${Math.max(0,shot+u-20)*.029})`}}/>}
 
         {/* Tint only the ground, using the recorded conditions. Keep type and marks clear. */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 motion-safe:transition-colors motion-safe:duration-1000"
@@ -661,6 +758,12 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             : moment.conditions.includes('OVERCAST') ? '#8495a018' : 'transparent' }} />
         {/* Under the fighting: printed places, the works, and the tracks travelled */}
         <svg width={w} height={h} className="absolute inset-0 block font-type" aria-hidden="true">
+          {routes.map(({id,drawn,width,alpha,b,angle}) => (
+            <g key={id} opacity={alpha} fill="#ffe7a1">
+              <path d={path(drawn)} stroke="#ffe7a1" strokeWidth={width} fill="none" strokeLinejoin="round"/>
+              <path d="M1.2 0L-.4 -1.04V1.04Z" transform={`translate(${b.join(' ')}) rotate(${angle}) scale(${width})`}/>
+            </g>
+          ))}
           <g fontSize="11">
             {towns.map((p) =>
               p.sea ? (
@@ -668,9 +771,9 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
                   {p.name}
                 </text>
               ) : (
-                <g key={p.id} color="var(--color-paper)" fill="var(--color-paper)" opacity="0.5">
+                <g key={p.id} color="var(--color-paper)" fill="var(--color-paper)" opacity={art ? .94 : .5}>
                   <g transform={`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`}>
-                    <PlaceMark kind={p.kind} />
+                    {!art?.sites[p.name] && <PlaceMark kind={p.kind} />}
                   </g>
                   <text x={p.x + 5} y={p.y - 4} style={HALO} data-ink="town">
                     {p.name}
@@ -686,7 +789,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             ))}
           </g>
           <g>
-            {marks.map((m, i) => (
+            {marks.map((m, i) => m.label && (art?.roads.includes(m.label) || art?.gardens.includes(m.label) || art?.trees[m.label]) ? null : (
               <GroundMark key={i} mark={m} points={m.points.map(at)} />
             ))}
             {markLabels.map((l) => (
@@ -720,7 +823,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
             })}
             {/* Where a force on the move is making for: the rest of its track, lightly, with a head where it will stand. A rout has no such aim. */}
             {moment.trails.map((tr, i) => {
-              if (tr.p >= 1 || tr.pace === 'ROUT' || EXPEDITION.has(moment.byId.get(tr.forceId)?.force.kind ?? 'INFANTRY')) return null;
+              if (routes.some(r=>r.id===tr.forceId) || tr.p >= 1 || tr.pace === 'ROUT' || EXPEDITION.has(moment.byId.get(tr.forceId)?.force.kind ?? 'INFANTRY')) return null;
               const pts = ahead(tr.points.map(at), tr.p);
               const [a, b] = [pts.at(-2), pts.at(-1)];
               if (!a || !b || lineLength(pts as XY[]) < 26) return null;
@@ -783,7 +886,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           ))}
           {moment.active.map((a) => {
             const e = a.event;
-            if (e.kind === 'HOLD' && e.force) {
+            if (!script?.ranks && e.kind === 'HOLD' && e.force) {
               const c = centres.get(e.force);
               const d = extents.current.get(e.force);
               if (!c) return null;
@@ -898,7 +1001,7 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
           ))}
           {labels.map(({ f, x, y, anchor, name, sub, alpha }) => (
             <g key={f.force.forceId} style={{ opacity: alpha, transition: playing ? 'opacity 0.5s' : undefined }} data-feature={f.force.forceId}>
-              <text x={x} y={y} textAnchor={anchor} fontSize="12" fontWeight={told.has(f.force.forceId) ? 600 : undefined} fill={COLOR[f.force.allegiance]} style={HALO} data-ink="plot">
+              <text x={x} y={y} textAnchor={anchor} fontSize="12" fontWeight={told.has(f.force.forceId) ? 600 : undefined} fill={art ? '#fff9df' : COLOR[f.force.allegiance]} style={HALO} data-ink="plot">
                 {name}
               </text>
               {sub && (
