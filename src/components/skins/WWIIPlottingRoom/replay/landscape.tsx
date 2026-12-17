@@ -74,7 +74,24 @@ function stand(mark:DiagramMark, kind:'wood'|'orchard') {
   c.translate(pad,pad);
   c.fillStyle=wood?'#4b50231f':'#66773544';
   c.fill(boundary);
-  for(const [x,y,radius] of crowns) canopy(c,r,x,y,radius);
+  if(!wood){
+    c.save(); c.clip(boundary);
+    for(let x=0;x<width;x+=pitch){
+      c.fillStyle='#633f2780';c.fillRect(x,0,pitch*.83,height);
+      c.fillStyle='#dcc687aa';c.fillRect(x,0,1,height);
+    }
+    c.restore();
+    c.strokeStyle='#524531';c.lineWidth=2;c.stroke(boundary);
+  }
+  for(const [x,y,radius] of crowns){
+    canopy(c,r,x,y,radius);
+    // Small overlapping sunlit boughs break the circular silhouette.
+    for(let i=0;i<4;i++){
+      const a=i*1.57+r()*.6;
+      c.fillStyle=['#858946','#626d35','#48502a','#9b9956'][i]!;
+      c.beginPath();c.arc(x+Math.sin(a)*radius*.68,y-Math.cos(a)*radius*.68,radius*(.29+r()*.28),0,Math.PI*2);c.fill();
+    }
+  }
   return {image,pad,width,height};
 }
 
@@ -118,10 +135,18 @@ export function LandscapeLayer({art,at,km,w,h,marks}:{
         c.stroke();
         c.clip();
         const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]);
-        const spacing=Math.max(2,km*.008);
-        for(let y=Math.min(...ys)+spacing;y<Math.max(...ys);y+=spacing){
-          c.fillStyle='#585d30';
-          c.fillRect(Math.min(...xs),y,Math.max(...xs)-Math.min(...xs),spacing*.4);
+        const left=Math.min(...xs),top=Math.min(...ys);
+        const dx=(Math.max(...xs)-left)/4,dy=(Math.max(...ys)-top)/2;
+        const bed=rng(mark.label);
+        for(let row=0;row<2;row++)for(let col=0;col<4;col++){
+          const x=left+dx*col,y=top+dy*row;
+          c.fillStyle=bed()<.5?'#6d712f':'#826040';
+          c.fillRect(x+dx*.08,y+dy*.09,dx*.84,dy*.82);
+          for(let k=1;k<=5;k++){
+            c.fillStyle=bed()<.5?'#445526':'#5d6635';
+            c.fillRect(x+dx*k*.15,y+dy*.15,dx*.085,dy*.7);
+          }
+          if(km>200)canopy(c,bed,x+dx*.15,y+dy*.17,km*.0035);
         }
       }else if(road){
         c.strokeStyle='#624c32';

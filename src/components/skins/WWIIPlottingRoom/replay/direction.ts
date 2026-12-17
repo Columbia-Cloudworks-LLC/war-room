@@ -1,6 +1,7 @@
 import type { TheaterId } from '../../../../types/briefing';
 
 type Cue = {
+  breach?: import('./breach').Breach;
   /** Centre the shot on a mapped site with this much ground in view (km). */
   site?: [string, number];
   /** Keep these forces together in frame across overlapping moves and fire. */
@@ -29,11 +30,11 @@ export const direction: Partial<Record<TheaterId,Direction>> = {
     },
     sentences: {
       waterloo_1815__french: {
-        8:[.4], 9:[.4], 11:[.23], 12:[.53], 13:[.35], 14:[.3],
+        3:[.46], 8:[.4], 9:[.4], 11:[.23], 12:[.53], 13:[.35], 14:[.3],
         17:[.19], 21:[.6], 22:[.7], 23:[.75], 24:[.2],
       },
       waterloo_1815__anglo_allied: {
-        5:[.78], 8:[.4], 9:[.4], 11:[.23], 12:[.35], 13:[.35], 14:[.55],
+        5:[.78], 3:[.46], 8:[.4], 9:[.4], 11:[.23], 12:[.35], 13:[.35], 14:[.55],
         17:[.48,.82], 21:[.6], 22:[.1], 23:[.75], 24:[.2],
       },
     },
@@ -48,7 +49,10 @@ export const direction: Partial<Record<TheaterId,Direction>> = {
     },
     cues: {
       0:{move:'push'}, 1:{trace:'bulow',hold:.7}, 2:{trace:'reille'},
-      3:{move:'push',site:['Hougoumont',.71]}, 4:{move:'widen'}, 5:{trace:'derlon', ensemble:['battery','derlon','picton']}, 6:{move:'push'},
+      3:{move:'push',site:['Hougoumont',.61],breach:{
+        attacker:'reille',defender:'hougoumont',begin:.18,end:.95,
+        approach:[[-96,162],[-74,88],[-61,38],[-56,-14],[-18,-25],[0,-18]],entry:[0,22],
+      }}, 4:{move:'widen'}, 5:{trace:'derlon', ensemble:['battery','derlon','picton']}, 6:{move:'push'},
       8:{trace:'heavies'}, 9:{contact:[.19,.53,.8],move:'widen',ensemble:['heavies','battery','milhaud'],routes:['heavies','milhaud']}, 10:{move:'push'},
       11:{trace:'milhaud',ensemble:['battery','alten','milhaud','maitland']}, 12:{move:'push',ensemble:['alten','maitland','milhaud']},
       14:{contact:[.16,.49,.85],ensemble:['kellermann','maitland','milhaud','alten'],routes:['kellermann','milhaud']},

@@ -354,6 +354,11 @@ export function ReplayMap({ briefing, replay, shot, t, seconds, playing, jump, s
     const out = field.current!.draw(ctx, {
       standards: script?.standards,
       ranks: script?.ranks,
+      breach: cue?.breach && !shots[shot]?.shot.reveals?.length ? (() => {
+        const note=shots[shot]?.shot.events.find(e=>e.kind==='NOTE' && e.at && e.start!==undefined);
+        if(note?.at && note.start!==undefined && replay.ground?.marks?.some(m=>m.points.some(p=>p.lat===note.at!.lat && p.lon===note.at!.lon)))
+          return {cue:cue.breach,gate:note.at,forced:note.start,u};
+      })() : undefined,
       moment,
       at,
       kmToPx,

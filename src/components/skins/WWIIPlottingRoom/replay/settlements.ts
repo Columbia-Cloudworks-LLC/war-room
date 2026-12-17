@@ -62,6 +62,20 @@ function courtyard(c:Pen,estate:boolean){
   c.fillStyle='#ad8556';
   c.fillRect(-6,-38,12,65);
   c.fillRect(-30,-5,60,9);
+  if(estate){
+    const random=rng('cobbles');
+    for(let i=0;i<270;i++){
+      c.fillStyle=random()<.5?'#8b69384f':'#fff7ce69';
+      c.fillRect(random()*53-28,random()*49-25,1.8,1.2);
+    }
+    lane(c,[[-37,30],[-65,14],[-72,-43],[-47,-95]],4);
+    for(let i=0;i<10;i++){
+      c.fillStyle='#403716ad';
+      c.beginPath();c.arc(-79+i*.7,-48+7*i,5.8,0,Math.PI*2);c.fill();
+      c.fillStyle=i%2?'#727839':'#595f29';
+      c.beginPath();c.arc(-81+i*.7,-50+7*i,4.8,0,Math.PI*2);c.fill();
+    }
+  }
   roof(c,-34,-6,54,15,Math.PI/2);
   roof(c,-20,-34,26,13);
   roof(c,18,-34,22,12);

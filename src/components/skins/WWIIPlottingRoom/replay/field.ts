@@ -28,7 +28,10 @@ import { riderPath, type cavalryRuns, type Ride, type Square } from './cavalry';
  * Fact-free: it draws what the replay's events say and nothing else.
  */
 
+import { drawBreach, type Breach } from './breach';
+
 export interface FieldInput {
+  breach?: {cue:Breach; gate:GeoPoint; forced:number; u:number};
   ranks?: RankStyle;
   standards?: Record<string,'france'|'britain'|'prussia'>;
   cavalry: ReturnType<typeof cavalryRuns>;
@@ -1675,6 +1678,7 @@ export class Field {
     // Torn ground, under everything that stands or moves on it.
     for (const sc of moment.scars) this.scar(ctx, sc, input);
     if (input.standards) powder(ctx,input,drawn);
+    if (input.breach) drawBreach(ctx,input);
 
     // The snow round a party, the tracks on it and the camps left behind: under everything that stands on them.
     this.surface(ctx, input, drawn, u);

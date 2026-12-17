@@ -1,4 +1,5 @@
 import type { FieldInput, Drawn } from './field';
+import { perimeter } from './ranks';
 import { rng } from '../seeded';
 
 /** Persistent parts of the action. Derive age from each event independently,
@@ -30,11 +31,14 @@ export function powder(c: CanvasRenderingContext2D, input: FieldInput, ranks: Ma
       const dx=b.x-a.x, dy=b.y-a.y;
       const range=Math.max(1,Math.hypot(dx,dy));
       const breadth=Math.max(12,Math.min(100,Math.hypot(a.rx,a.ry)));
+      const walls=input.ranks && perimeter(f,input.ranks);
       const count=guns?10:16;
       for(let i=0;i<count;i++){
         const k=(i+.5)/count;
-        const x=front ? front[0]![0]*(1-k)+front[1]![0]*k : a.x+dy/range*(k-.5)*breadth*1.6;
-        const y=front ? front[0]![1]*(1-k)+front[1]![1]*k : a.y-dx/range*(k-.5)*breadth*1.6;
+        const wall=walls?.[i%(walls?.length || 1)];
+        const fraction=walls ? (Math.floor(i/walls.length)+.5)/Math.ceil(count/walls.length) : 0;
+        const x=wall ? a.x+input.kmToPx(.001)*(wall[0]+fraction*(wall[2]-wall[0])) : front ? front[0]![0]*(1-k)+front[1]![0]*k : a.x+dy/range*(k-.5)*breadth*1.6;
+        const y=wall ? a.y+input.kmToPx(.001)*(wall[1]+fraction*(wall[3]-wall[1])) : front ? front[0]![1]*(1-k)+front[1]![1]*k : a.y-dx/range*(k-.5)*breadth*1.6;
         const age=p*3-(guns ? random()*.85 : k*.23);
         const phase=age-Math.floor(age);
         const radius=(guns?11:7)*scale;

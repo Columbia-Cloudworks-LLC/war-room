@@ -5,7 +5,13 @@ import type { FactionBriefing } from '../src/types/briefing';
 import { direction } from '../src/components/skins/WWIIPlottingRoom/replay/direction';
 import { score, advanceScore, sentenceAt } from '../src/components/skins/WWIIPlottingRoom/replay/score';
 
+import { along } from '../src/components/skins/WWIIPlottingRoom/replay/breach';
 import { lag, rankOpacity, perimeter } from '../src/components/skins/WWIIPlottingRoom/replay/ranks';
+
+const corner: [number, number][] = [[0,0],[0,3],[1,3]];
+assert.deepEqual(along(corner,.5),[0,2]);
+assert.deepEqual(along(corner,1),[1,3]);
+assert.deepEqual(along(corner,0),[0,0]);
 
 const style = direction.BELGIAN_BRABANT!.ranks!;
 assert.equal(rankOpacity(style.detail[0],style),1);
@@ -27,6 +33,10 @@ for (const pace of ['MARCH','CHARGE','WITHDRAW','ROUT'] as const) {
 for (const [id, anchors] of Object.entries(direction.BELGIAN_BRABANT!.sentences!)) {
   const briefing: FactionBriefing = JSON.parse(readFileSync(`public/corpus/${id}.json`,'utf8'));
   const replay = briefing.replay!;
+  const gate = flattenReplay(replay)[3]!.shot.events.find(e=>e.kind==='NOTE')!;
+  const breach = direction.BELGIAN_BRABANT!.cues[3]!.breach!;
+  assert.ok(replay.ground?.marks?.some(m=>m.label==='North gate' && m.points.some(p=>p.lat===gate.at?.lat && p.lon===gate.at?.lon)));
+  assert.ok(breach.begin < anchors[3]![0]! && anchors[3]![0]! <= gate.start! && gate.start! < breach.end);
   for(const [shot,id] of [[3,'hougoumont'],[15,'baring']] as const){
     const garrison=momentAt(replay,shot,.4).byId.get(id)!;
     assert.ok(perimeter(garrison,style)?.length, id+' mans the walls');
