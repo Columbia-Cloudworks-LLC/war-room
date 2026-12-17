@@ -137,6 +137,49 @@ Narration uses the browser's built-in speech synthesis, so the voices depend
 on your browser and operating system. Chrome and Edge on a desktop give the
 widest choice.
 
+### Documentary replays
+
+Choose **Cinema** and play to expand the map. Move over the lower-right
+controls or use Tab to reveal them. Escape leaves cinema mode.
+
+For optional on-device English narration, open **Replay details** and enable
+**Local neural voice**. The first use fetches Kokoro-82M, a voice and the
+WebAssembly runtime from Hugging Face and jsDelivr (roughly 100 MB).
+The browser generates speech locally. No API key or recordings are needed.
+Wait for **Ready** before playing to hear the current shot with Kokoro.
+If a shot starts before all its sentences are ready, it uses system speech.
+The worker prepares the current and following shots and keeps up to 32
+spoken lines in memory. Editing a line changes its cache key. Closing the
+replay releases the worker and audio buffers.
+
+The shared renderer lives in `src/components/skins/WWIIPlottingRoom/replay/`.
+Waterloo uses the Belgian Brabant landscape in `landscape.tsx`. Fields and
+building footprints are illustrative. The landmarks follow replay coordinates.
+To reuse the terrain, set the landscape seed, crop palette, soil tint,
+hedge and grove densities, and separate terrain and lighting spans in km.
+Assign the replay's named polygons to wood or orchard. The canopy is
+generated in metres and stays fixed through zooms and seeks.
+
+The optional `ranks` profile sets group spacing in km and the zoom range
+(pixels/km) for the transition to individuals. Groups illustrate relative
+mass. Their count is symbolic. Bespoke formations and cavalry weaving
+among squares keep their individual paths.
+
+The `direction.ts` profile selects portraits, standards, camera motion and
+routes from existing events. When inserting or reordering shots, check the
+zero-based cue and portrait indices for both perspectives. Other theaters
+retain the original chart until assigned their own profiles.
+
+For an overlapping maneuver, give a cue an `ensemble` of force IDs to frame
+together and `routes` for the advances to emphasize. An optional `contact`
+triple gives the fractions of the shot at which the camera begins closing,
+settles, and starts to widen. All forces share the shot's event timeline.
+Use `sentences[briefingId][shotIndex]` for the start fractions of sentences
+after the first. These values must increase within (0,1). Rewrites with a
+different sentence count fall back to word weights. Check both sides with
+`npx tsx scripts/test-replay-score.ts`. The timeline takes durations from
+local synthesis and word boundaries where available from system voices.
+
 ## How it is put together
 
 ```

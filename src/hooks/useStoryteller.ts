@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { createNarrator, splitSentences } from '../audio/narrator';
+import { createNarrator, splitSentences, type NarrationEngine } from '../audio/narrator';
 import { storytellerFor } from '../lib/castingDirector';
 import type { Casting, FactionBriefing } from '../types/briefing';
 
@@ -10,14 +10,14 @@ export interface Storyteller {
    * Speaks `text`; `onEnd` is called once, when it has been said (or at once if nothing can speak).
    * `onSentence` is called as each sentence of it begins. `id` names the clip.
    */
-  say(id: string, text: string, onEnd: () => void, onSentence?: (index: number) => void): void;
+  say(id: string, text: string, onEnd: () => void, onSentence?: (index: number, duration?: number) => void, onWord?: (index: number, fraction: number) => void): void;
   stop(): void;
 }
 
 /** The replay's narrator: one voice outside the cast, speaking whatever it is handed. Skin-agnostic. */
-export function useStoryteller(briefing: FactionBriefing, casting: Casting): Storyteller {
+export function useStoryteller(briefing: FactionBriefing, casting: Casting, local?: NarrationEngine): Storyteller {
   const voice = useMemo(() => storytellerFor(briefing), [briefing]);
-  const narrator = useMemo(() => createNarrator(casting, [voice]), [casting, voice]);
+  const narrator = useMemo(() => createNarrator(casting, [voice], local), [casting, voice, local]);
   const [available, setAvailable] = useState(true);
   const alive = useRef(true);
   /** Each `say` and `stop` starts a new turn; a superseded turn reports nothing. */
@@ -31,7 +31,7 @@ export function useStoryteller(briefing: FactionBriefing, casting: Casting): Sto
   }, [narrator]);
 
   const say = useCallback(
-    (id: string, text: string, onEnd: () => void, onSentence?: (index: number) => void) => {
+    (id: string, text: string, onEnd: () => void, onSentence?: (index: number, duration?: number) => void, onWord?: (index: number, fraction: number) => void) => {
       const mine = ++turn.current;
       let ended = false;
       const end = () => {
@@ -39,7 +39,7 @@ export function useStoryteller(briefing: FactionBriefing, casting: Casting): Sto
         ended = true;
         onEnd();
       };
-      void narrator.speak({ briefingId: briefing.briefingId, nodeId: id, role: 'NARRATOR', voice, sentences: splitSentences(text) }, { onSentence: (i) => alive.current && mine === turn.current && onSentence?.(i), onEnd: end }).then((handled) => {
+      void narrator.speak({ briefingId: briefing.briefingId, nodeId: id, role: 'NARRATOR', voice, sentences: splitSentences(text) }, { onSentence: (i,duration) => alive.current && mine === turn.current && onSentence?.(i,duration), onWord: (i,p) => { if (alive.current && mine === turn.current) onWord?.(i,p); }, onEnd: end }).then((handled) => {
         if (!alive.current || mine !== turn.current) return;
         setAvailable(handled);
         if (!handled) end();

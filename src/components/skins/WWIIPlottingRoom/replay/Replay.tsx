@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useStoryteller } from '../../../../hooks/useStoryteller';
-import { clockSeconds, otherwiseSentences, shotSeconds } from '../../../../lib/replay';
+import { direction } from './direction';
+import { LocalVoice, type VoiceState } from '../../../../audio/localVoice';
+import { shotSpoken, clockSeconds, otherwiseSentences, shotSeconds } from '../../../../lib/replay';
 import { splitSentences } from '../../../../lib/sentences';
 import type { AdviceVerdict, Casting, DecisionChoice, Exhibit, FactionBriefing, Replay as ReplayData, ReplayClock, ReplayShot } from '../../../../types/briefing';
 import { Cite, INFERENCE_LABEL, InferenceMark, LegendMark } from '../Citations';
@@ -47,7 +49,11 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
 const COLOR = { FRIENDLY: 'var(--color-friendly)', ENEMY: 'var(--color-enemy)', NOTIONAL: 'var(--color-notional)', NEUTRAL: 'var(--color-neutral)' } as const;
 
 export function Replay({ briefing, replay, casting, committed, onReturn, onRestart, onExit, start, autoplay, silent = false, paired, journal }: Props) {
-  const teller = useStoryteller(briefing, casting);
+  const [voiceState,setVoiceState] = useState<VoiceState>('off');
+  const local = useMemo(()=>new LocalVoice(setVoiceState),[]);
+  useEffect(()=>()=>local.dispose(),[local]);
+  const teller = useStoryteller(briefing, casting, local);
+  const [cinema,setCinema] = useState(false);
   const sound = useMemo(() => new ReplaySound(), []);
   useEffect(() => {
     sound.wake();
@@ -60,8 +66,15 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   useEffect(() => sound.setMuted(!soundOn), [sound, soundOn]);
 
   const historical = briefing.decisionGate.choices.find((c) => c.isHistorical);
-  const clock = useReplayClock({ replay, prelude: !committed.isHistorical, framing: briefing.legend, teller, voiceOn, sound, start, autoplay });
+  const anchors = direction[briefing.theaterId]?.sentences?.[briefing.briefingId];
+  const clock = useReplayClock({ replay, anchors, prelude: !committed.isHistorical, framing: briefing.legend, teller, voiceOn, sound, start, autoplay });
   const { stage, index, shots } = clock;
+  useEffect(()=>{
+    const here=shots[index];
+    const next=shots[index+1];
+    const text=stage==='FRAME'?briefing.legend:stage==='PRELUDE'?replay.otherwise.text:here && shotSpoken(here.shot);
+    local.prepare(voiceOn && stage!=='END' ? text ?? '' : '',voiceOn && next && stage!=='END'?shotSpoken(next.shot):'');
+  },[local,shots,index,voiceOn,stage,briefing,replay]);
   const before = stage === 'PRELUDE' || stage === 'FRAME';
   const current = before ? undefined : shots[index];
   const prelude = useMemo(() => otherwiseSentences(replay), [replay]);
@@ -97,6 +110,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement | null;
+      if (e.key==='Escape') setCinema(false);
       if (el?.closest('dialog, button, input, a, summary')) return;
       const c = keys.current;
       if (e.key === ' ') {
@@ -140,6 +154,9 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
   const reading = (() => {
     if (!current) return -1;
     if (voiceOn && clock.sentence >= 0) return clock.sentence;
+    const marks = anchors?.[index];
+    if (marks && marks.length === splitSentences(shotSpoken(current.shot)).length-1)
+      return marks.filter(a => clock.t >= a*clock.seconds).length;
     const parts = [...splitSentences(current.shot.text).map((x) => x.text), ...(current.shot.words ? [current.shot.words.text] : [])];
     const counts = parts.map((x) => x.trim().split(/\s+/).length);
     const total = counts.reduce((a, b) => a + b, 0);
@@ -151,11 +168,14 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
     return counts.length - 1;
   })();
   const mapProps = { briefing, replay, sound, simplified: !expanded };
+  const film = direction[briefing.theaterId];
+  const openingPortrait = index===0 ? film?.openingPortraits?.[briefing.briefingId] : undefined;
+  const portrait = current && !expanded && !ended && (openingPortrait ?? film?.portraits?.[index]);
   const part = current && splitSentences(current.shot.text)[reading];
   const mark = current && (current.shot.inference?.by ?? current.shot.inferred?.find(m => m.sentence === reading)?.by);
 
   return (
-    <div className={`gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink ${expanded ? 'md:flex-row' : 'replay-compact'}`} role="dialog" aria-modal="true" aria-label="What happened">
+    <div className={`gate-in absolute inset-0 z-20 flex flex-col-reverse bg-ink ${cinema && !expanded && clock.playing ? "replay-cinema" : ""} ${expanded ? 'md:flex-row' : 'replay-compact'}`} role="dialog" aria-modal="true" aria-label="What happened">
       <aside className={`flex min-h-0 w-full flex-col border-rule ${expanded ? 'flex-1 md:w-[23rem] md:flex-none md:border-r lg:w-[26rem]' : 'replay-strip'}`}>
         {!expanded ? (
           <div className="replay-caption" key={`${stage}-${index}-${reading}`}>
@@ -423,7 +443,20 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
               Sound
             </label>
           </div>
+          {expanded && <div className="mt-2 font-slab text-xs text-paper-dim">
+            <button type="button" className="room-btn" aria-pressed={voiceState==='ready'||voiceState==='preparing'} onClick={()=>{
+              if(voiceState==='off'||voiceState==='failed'){
+                setVoiceOn(true);
+                local.enable();
+              }else{
+                local.dispose();
+                setVoiceState('off');
+              }
+            }}>Local neural voice · {voiceState==='failed'?'Retry':voiceState==='off'?'Enable':voiceState==='ready'?'Ready':'Preparing…'}</button>
+            <p className="mt-1">{voiceState==='failed'?'Local voice unavailable. Using browser speech.':'Kokoro · English · downloads a model (about 100 MB). Browser speech handles unprepared shots.'}</p>
+          </div>}
           <div className="replay-links mt-2 flex flex-wrap items-center gap-1 [&_button]:px-1.5 [&_button]:text-xs">
+            {!expanded && <button type="button" className="room-btn" aria-pressed={cinema} onClick={()=>setCinema(!cinema)}>{cinema?'Exit cinema':'Cinema'}</button>}
             <button className="room-btn" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? 'Hide details' : 'Replay details'}</button>
             <button type="button" aria-haspopup="dialog" className="room-btn border-lamp/60! text-lamp!" onClick={() => { clock.pause(); setReadingPapers(true); }}>
               Debrief
@@ -463,7 +496,7 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
 
         {chart !== 'OFF' && (
           <div className="pointer-events-none absolute top-3 bottom-3 left-3 flex flex-col gap-3" style={{ width: exhibit ? `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` : undefined, maxWidth: '70%' }}>
-            <div className="hud-panel self-start px-2.5! py-1.5!">
+            <div className="hud-panel replay-act self-start px-2.5! py-1.5!">
               <div className="font-slab text-xs text-paper-dim">{before ? 'Before the action' : `Act ${ROMAN[sceneIndex] ?? sceneIndex + 1} of ${ROMAN[scenes.length - 1] ?? scenes.length}`}</div>
               {!before && place && <div className="font-slab text-lg leading-tight text-lamp">{place}</div>}
               <div className="font-slab text-sm leading-tight text-paper">{before ? replay.title : scene.title}</div>
@@ -494,6 +527,12 @@ export function Replay({ briefing, replay, casting, committed, onReturn, onResta
           </div>
         )}
 
+        {portrait && <figure key={portrait[0]} className="pointer-events-none absolute right-5 top-5 hidden items-center gap-3 bg-linear-to-l from-black/85 via-black/65 to-transparent py-2 pl-10 pr-2 text-right @3xl/stage:flex">
+          <figcaption className="font-slab text-lg text-paper">{portrait[1]}
+            <span className="block font-type text-xs text-lamp">{portrait[2]}</span>
+          </figcaption>
+          <img className="h-20 w-16 border border-[#ceb27c] object-cover object-top" src={`${import.meta.env.BASE_URL}exhibits/${briefing.battleId}/portraits/${portrait[0]}.jpg`} alt=""/>
+        </figure>}
         {/* Each act opens with its title across the chart. */}
         {opened && chart !== 'OFF' && (
           <div key={sceneIndex} className="replay-title pointer-events-none absolute inset-x-0 top-[18%] px-6 text-center" style={exhibit ? { paddingLeft: `min(${EXHIBIT_SHARE * 100}%, ${EXHIBIT_MAX_PX}px)` } : undefined}>

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Storyteller } from '../../../../hooks/useStoryteller';
 import { flattenReplay, shotSeconds, shotSpoken, type FlatShot } from '../../../../lib/replay';
 import type { Replay } from '../../../../types/briefing';
+import { advanceScore, score, type SpeechCue } from './score';
 import type { ReplaySound } from './sound';
 
 /**
@@ -49,8 +50,12 @@ interface State {
 const HOLD_S = 0.55;
 const readingSeconds = (text: string) => Math.max(3, 1.2 + text.trim().split(/\s+/).length * 0.36);
 
-export function useReplayClock({ replay, prelude, framing, teller, voiceOn, sound, start, autoplay = true }: { replay: Replay; prelude: boolean; /** Said before everything else, when given. */ framing?: string; teller: Storyteller; voiceOn: boolean; sound: ReplaySound; /** False: wait for the user to press play (a browser will not speak before a click). */ autoplay?: boolean; /** Open paused on this shot, this far through it (for a link straight to a moment). */ start?: { index: number; u: number } }): ReplayPlayhead {
+export function useReplayClock({ replay, prelude, framing, teller, voiceOn, sound, start, autoplay = true, anchors }: { anchors?: Record<number,number[]>; replay: Replay; prelude: boolean; /** Said before everything else, when given. */ framing?: string; teller: Storyteller; voiceOn: boolean; sound: ReplaySound; /** False: wait for the user to press play (a browser will not speak before a click). */ autoplay?: boolean; /** Open paused on this shot, this far through it (for a link straight to a moment). */ start?: { index: number; u: number } }): ReplayPlayhead {
   const shots = useMemo(() => flattenReplay(replay), [replay]);
+  const beats = useMemo(() => shots.map(fs => score(fs.shot,anchors?.[fs.index])),[shots,anchors]);
+  const speech = useRef<SpeechCue | undefined>(undefined);
+  const elapsed = useRef(0);
+  const speechStart = useRef(0);
   const secondsOf = useCallback((i: number) => (shots[i] ? shotSeconds(shots[i].shot) : 1), [shots]);
   const [state, setState] = useState<State>(() =>
     start ? { stage: 'SHOW', index: Math.max(0, Math.min(shots.length - 1, start.index)), t: start.u * secondsOf(start.index), playing: false, jump: 0, sentence: -1 } : { stage: framing ? 'FRAME' : prelude ? 'PRELUDE' : 'SHOW', index: 0, t: 0, playing: autoplay, jump: 0, sentence: -1 },
@@ -68,6 +73,8 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
       stop();
       return;
     }
+    speech.current = undefined;
+    elapsed.current = 0;
     said.current = !voiceOn;
     if (!voiceOn) {
       stop();
@@ -87,7 +94,20 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
         const now = ref.current;
         if (`${now.stage}:${now.index}:${now.jump}` === mine) said.current = true;
       },
-      stage === 'PRELUDE' || stage === 'SHOW' ? (i) => setState((s) => (`${s.stage}:${s.index}:${s.jump}` === mine ? { ...s, sentence: i } : s)) : undefined,
+      stage === 'PRELUDE' || stage === 'SHOW' ? (i,duration) => {
+        const now = ref.current;
+        if (!now.playing || `${now.stage}:${now.index}:${now.jump}` !== mine) return;
+        if (speech.current?.index !== i) {
+          speechStart.current = performance.now();
+          speech.current = {index:i,since:0,duration};
+        }
+        setState(s => s.index === index && s.jump === jump && s.stage === stage ? {...s,sentence:i} : s);
+      } : undefined,
+      (i,fraction) => {
+        const cue = speech.current;
+        if (cue?.index === i && !cue.duration && fraction >= (cue.word?.fraction ?? 0))
+          cue.word = {fraction, at:(performance.now()-speechStart.current)/1000};
+      },
     );
   }, [stage, index, jump, playing, voiceOn, replay, framing, shots, say, stop]);
 
@@ -100,10 +120,15 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
       const dt = Math.min(0.1, (now - last) / 1000);
       last = now;
       const s = ref.current;
-      const t = s.t + dt;
+      elapsed.current += dt;
+      const cue = speech.current;
+      if (cue) cue.since = Math.max(0,(now-speechStart.current)/1000);
+      const waiting = voiceOn && !said.current && !cue && elapsed.current < 1.25;
+      const t = s.stage !== 'SHOW' ? s.t + dt : waiting ? s.t :
+        advanceScore(beats[s.index] ?? [],secondsOf(s.index),s.t,dt,cue,said.current);
       const need = s.stage === 'FRAME' ? (voiceOn ? 1.5 : readingSeconds(framing ?? '')) : s.stage === 'PRELUDE' ? (voiceOn ? 1.5 : readingSeconds(replay.otherwise.text)) : secondsOf(s.index) + HOLD_S;
       // A voice that never reports finishing must not strand the story.
-      const done = (t >= need && said.current) || t > need * 2.5 + 8;
+      const done = (t >= need && said.current) || elapsed.current > need * 2.5 + 8;
       if (!done) {
         // Without a voice the three sentences light up in turn, by reading time.
         const sentence = s.stage === 'PRELUDE' && !voiceOn ? Math.min(2, Math.floor((t / need) * 3)) : s.sentence;
@@ -122,7 +147,7 @@ export function useReplayClock({ replay, prelude, framing, teller, voiceOn, soun
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [playing, voiceOn, replay, framing, prelude, shots, secondsOf]);
+  }, [playing, voiceOn, replay, framing, prelude, shots, secondsOf, beats]);
 
   const play = useCallback(() => {
     sound.wake();

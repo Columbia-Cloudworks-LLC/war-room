@@ -740,3 +740,34 @@ a.cite.cite-title {
   [data-town] text { animation: chart-name 220ms ease-out; }
   @keyframes chart-name { from { opacity: 0; } }
 }
+/* Documentary replay. Keep the text selectable and transport keyboard reachable. */
+.atlas-day text[data-ink] { font-family: Georgia, serif; font-size: 14px; stroke: #261f14; stroke-width: 2.7px; }
+.atlas-day text[data-ink=town] { font-variant: small-caps; letter-spacing: .45px; fill: #fff2cc; }
+.atlas-day text[data-ink=pencil] { fill: #ffdf80; font-size: 15px; }
+.replay-compact .replay-act {
+  border: none; border-left: 2px solid #deb671; padding: .68rem 1.2rem !important;
+  background: linear-gradient(95deg,#151912f2,#151912b8 82%,transparent); box-shadow: none;
+}
+.replay-act > :first-child { text-transform: uppercase; letter-spacing: .2em; font-size: .65rem; }
+.replay-act > .text-sm { font: 1.4rem/1.35 Georgia,serif; }
+.replay-compact .replay-strip { background: linear-gradient(115deg,#191f1d,#101919); border-color:#bea06570; }
+.replay-compact .replay-caption { font-family: Georgia, serif; color:#f6ecd7; }
+.replay-links button[aria-pressed=true] { color:var(--color-lamp); border-color:currentColor; }
+.replay-cinema .replay-strip {
+  position:absolute; inset:auto 0 0; z-index:12; display:flex; align-items:center;
+  border:0; background:none; pointer-events:none; max-height:none;
+}
+.replay-cinema .replay-caption {
+  background:#0a100fed; font-size:clamp(1rem,1.5vw,1.4rem); line-height:1.4;
+  padding:.4em .9em; text-align:center; text-wrap:balance; max-width:min(70%,52rem);
+  margin:0 auto 2rem; pointer-events:auto;
+}
+.replay-cinema .replay-controls {
+  position:absolute; bottom:0; right:0; width:min(100%,26rem); background:#101919fa;
+  pointer-events:auto; opacity:0; transition:opacity .25s;
+}
+.replay-cinema .replay-controls:hover, .replay-cinema .replay-controls:has(:focus-visible) { opacity:1; }
+@media (hover:none), (max-width:767px) {
+  .replay-cinema .replay-controls { position:relative; opacity:1; }
+  .replay-cinema .replay-caption { max-width:100%; margin:0; }
+}
